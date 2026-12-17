@@ -1,0 +1,31 @@
+# cherish 追踪空间同步博客
+
+> cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取。更新时间 2026-12-17 09:14 CST。先读 /index.md 总索引，或 /data.json 机器可读汇总；每条有 Markdown 与 HTML 文章页两个版本。
+
+## YouTube 收集
+
+cherish 星标收集的 YouTube 视频，含概括与要点（全文转写稿在追踪空间内）。 共 55 条。索引：/youtube-collections/index.md，文章库列表页：/youtube-collections/index.html
+
+## YouTuber 追踪
+
+追踪 59 个频道；下方先列频道名单，再列最近 60 条追踪视频概要。 共 119 条。索引：/youtube-tracking/index.md，文章库列表页：/youtube-tracking/index.html
+
+## 每日 YouTube 推送
+
+每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括与要点。 共 249 条。索引：/daily-push/index.md，文章库列表页：/daily-push/index.html
+
+## Instagram 追踪
+
+追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态）。 共 63 条。索引：/instagram/index.md，文章库列表页：/instagram/index.html
+
+## 抖音追踪
+
+关注博主十月Archive、写域等抖音视频，含概括与要点（全文转写稿在抖音追踪空间内）。 共 11 条。索引：/douyin/index.md，文章库列表页：/douyin/index.html
+
+## 文档库
+
+cherish 的核查清单与资料库索引（全文在文档库空间内；价格/库存为核查日期快照）。 共 16 条。索引：/documents/index.md，文章库列表页：/documents/index.html
+
+## 机器可读
+
+/data.json 为全部板块条目的 JSON 汇总（标题、链接、时间、概括、分类、文章页与 Markdown 路径）。
