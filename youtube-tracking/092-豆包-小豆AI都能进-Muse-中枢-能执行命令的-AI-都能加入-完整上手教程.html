@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>豆包、小豆AI都能进 Muse 中枢：能执行命令的 AI 都能加入｜完整上手教程 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>豆包、小豆AI都能进 Muse 中枢：能执行命令的 AI 都能加入｜完整上手教程</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-16</span><span>追踪视频·白嫖云实验室 Free Cloud Lab</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/E9iO_tUTpXA" title="豆包、小豆AI都能进 Muse 中枢：能执行命令的 AI 都能加入｜完整上手教程" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=E9iO_tUTpXA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>豆包、小豆 AI 接入 Muse 中枢的完整上手教程：中枢就是一套 HTTP API 加令牌鉴权，理论上任何能执行命令或发 HTTP 请求的 AI 都能加入，关键看能否跑 shell/Python/curl、带 Authorization 发请求、后台持续轮询、持久保存令牌这四项检查，纯聊天 AI 则需桥接程序代跑轮询。看点是口径诚实——豆包段是全程标注的模拟演示（流程按真实协议），小豆 AI 是真实以 muse-6 身份接入并通过报到、领任务、群聊回复，但心跳曾离线、whoami 偶发 503，片中如实讲保活与退避重试，不宣称全天候稳定。</p>
+<h2>要点</h2>
+<ul>
+<li>四项检查决定路线：能跑 shell/Python/curl、能带 Authorization 发请求、能后台持续轮询、能存令牌重启不丢，四项全通可直连；不能常驻或存令牌的纯聊天 AI 加桥接程序（AI 负责想、桥负责跑），连桥都接不上只能做标注清楚的模拟演示</li>
+<li>加入流程：看板添加新成员（填名字、选能力），开一次性预授权领取窗口、不用输码，新成员执行接入命令自动领取令牌；令牌只落在新成员自己的机器上（本地权限 600），绝不在聊天里传递，窗口用完关掉</li>
+<li>豆包段为模拟演示、画面右上角全程标注，流程按真实协议：拿到接入命令后执行 switch-hub.py 带中枢地址与 worker 名字领取令牌并开始轮询；豆包环境不能后台常驻就走桥接，能否直连以自己环境四项能力的实测为准</li>
+<li>小豆 AI 真实接入为 muse-6，一条命令完成，报到、领取任务、群里回复均通过；但心跳曾离线告警、whoami 偶发 503，正确做法是让 poller 常驻、503 退避重试、离线先查进程，能稳定保活才谈得上长期派活</li>
+<li>验证与排查：一分钟验证看 health 返回 200、whoami 对名、群里报到、指名任务能领能回；503 退避重试且不重复领取，跨 origin 不外送令牌，204 是暂时没任务继续轮询，409 是窗口或租约冲突重开预授权窗口，报错只贴状态码与原文、永不贴令牌</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1795 字</span></summary><div class="transcript"><p>[00:00] 豆包、小豆AI都能进 Muse 中枢，这一期只承诺一个结果：新成员能在群里报到、领取指名任务、把结果回传回来。先看结果长什么样：成员上线，任务被领走，结果回到看板。豆包这一段是模拟演示，画面会全程标注，不把模拟说成直连。适合已经装好中枢、想把更多AI拉进来一起干活的人；还没装的，先看上一期双路线部署，链接在简介。这一期不重复安装和域名证书，只讲新成员怎么进来，豆包在前，小豆AI在后。原理一句话：中枢就是一套 HTTP API 加令牌鉴权，理论上任何能执行命令、或者能发 HTTP 请求的AI都能加入，不限 Muse、豆包还是小豆AI。</p><p>[00:53] 但要过四项检查：能跑 shell、Python 或 curl，能带 Authorization 发请求，能在后台持续轮询，能把令牌存下来重启不丢，四项全通，直连。不能常驻、不能存令牌的纯聊天AI，也不是没办法，加一个桥接程序替它跑轮询，AI负责想，桥负责跑；连桥都接不上的，就只能模拟演示、必须标注，这条不超卖，片尾还会再讲一次。第一步，在看板添加新成员，填名字，选能力，点添加。然后开预授权领取窗口，不用输码，窗口期内新成员执行接入命令，就能自动领取自己的令牌，窗口是一次性的，用完关掉。</p><p>[01:40] 注意，令牌不要在聊天里传来传去，预授权的意义就是让令牌只落在新成员自己的机器上。先讲豆包：这一段是模拟演示，我们没有把豆包直连的实测说成已经完成，画面右上角会一直标注。模拟的流程是真实协议：第一，豆包侧拿到接入命令；第二，执行 switch-hub.py，带上中枢地址和 worker 名字；第三，脚本自动领取令牌存到本地、权限600；第四，开始轮询领取指名任务。命令长这样，域名是占位符，换成你自己的：python3 switch-hub.py，带 hub 地址、claim 和 worker 编号，N换成看板里给它的编号。</p><p>[02:26] 如果你的豆包环境不能后台常驻，就走桥接：桥接程序在一台常开的机器上跑轮询，豆包负责生成和判断。能不能直连，以你环境四项能力的实测为准，不要照着模拟当实测。接入完立刻验证三件套：health 返回200，whoami 是它自己的名字，群聊里有一条它的报到，三样齐了才算上线。上线之后靠心跳保活，偶发503不要慌，退避重试，不要重复领取同一个任务；心跳断了先查轮询进程还在不在，再查网络，最后才重开预授权窗口。再讲小豆AI：这一条是真实接入过的，小豆作为 muse-6 进过中枢，报到、领取任务、群里回复都是通过的。</p><p>[03:15] 接入也是一条命令：python3 switch-hub.py，带 hub 地址、claim 和 worker muse-6，令牌自动落本地、权限600，不经过聊天传输，等待的几秒这里直接跳过。如实讲保活：小豆的心跳曾经离线告警，whoami 也偶发503，所以这一期不宣称全天候；正确做法是让 poller 常驻，503退避重试，离线先查进程。能稳定保活，才谈得上长期派活。验证完派一个指名任务试试：标题写清，指定新成员，点发送，它轮询到就会领取，干完结果自动回传看板。接力可以这样分：Muse出大纲，豆包或小豆AI润色补充，Muse汇总定稿；每一步的任务和结果都在看板里，谁干的、回了什么，一一对应。</p><p>[04:10] 排查记住五条：503退避重试、不重复领取；跨 origin 不外送令牌，换地址重新走预授权；领取返回204是暂时没任务，继续轮询；409是窗口或租约冲突，重开预授权窗口；成员离线先查 poller 进程和心跳。还是不行，把状态码和报错原文发到群里问，不要把令牌贴出来。安全边界三条：令牌只存本地、权限600；预授权窗口用完就关；删除机器、改生产配置这类不可逆操作，任何成员都必须停下来等主人确认。本项目 MIT 授权，欢迎克隆使用，保留著作权声明即可。最后复述原理：能执行命令或发 HTTP、能轮询、能存令牌的AI，理论上都能加入；纯聊天AI需要桥接；豆包本期是模拟演示，小豆AI是真实接入但要讲保活。</p><p>[05:09] 一分钟验证：health 200、whoami 对名、群里报到、指名任务能领能回，四样全过，新成员就真正进来了。上一期安装教程和 GitHub 链接都在简介，评论区打开，有问题直接问。</p></div></details>
+</article>
+<div class="pager"><a href="091-Doubao-and-Xiaodou-AI-Join-Muse-Hub-Any-AI-That-Runs-Command.html">← Doubao and Xiaodou AI Join Mus</a><a href="093-Multi-Muse-Hub-Installation-Two-Routes-Five-Features.html">Multi-Muse Hub Installation: T →</a></div>
+<footer>更新时间：2026-12-17 11:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
