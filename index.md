@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-17 09:41 CST
+更新时间：2026-12-17 10:28 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -16,7 +16,7 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
 ## [YouTuber 追踪](youtube-tracking/index.md)（359 条）
 
-追踪 59 个频道，全部 300 条追踪视频（按日期→频道折叠），频道名单在最后。
+追踪 59 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
 - [半路极客（@halfgeek）](youtube-tracking/001-半路极客-halfgeek.md)（2026-12-17）
 - [极客指南（@geekzhinan）](youtube-tracking/002-极客指南-geekzhinan.md)（2026-12-16）
