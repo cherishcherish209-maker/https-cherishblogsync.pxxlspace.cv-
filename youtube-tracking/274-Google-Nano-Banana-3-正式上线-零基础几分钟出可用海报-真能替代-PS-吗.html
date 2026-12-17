@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Nano Banana 3 正式上线，零基础几分钟出可用海报，真能替代 PS 吗？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Google Nano Banana 3 正式上线，零基础几分钟出可用海报，真能替代 PS 吗？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-10</span><span>追踪视频·墨染</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/sUMX6qlbAWQ" title="Google Nano Banana 3 正式上线，零基础几分钟出可用海报，真能替代 PS 吗？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=sUMX6qlbAWQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染实测了 12 月 9 日上线的谷歌新一代图像模型 Nano Banana 3：纯生图画质相比上一代 2.1 提升有限，真正的变化在于对象级编辑、拆图层和按字体、色号改图。视频用一张真实海报完整跑了一遍——换风格、改年份文字、调尺寸，零基础几分钟就能出高于平均水平的可用海报；但复杂背景和精细中文改字仍有破绽，精细定稿还得导回传统软件收尾。</p>
+<h2>要点</h2>
+<ul>
+<li>[00:00–01:15] Nano Banana 3 于 12 月 9 日上线，已出现在 Gemini 首页；相比 2.1，纯生图画质提升不大，重点是编辑能力。</li>
+<li>[01:15–03:37] 三大新能力：点选单个物体拖动、换材质（镜中倒影同步变化）；Expand 拆图层，挪/删前景后自动补全被遮挡的背景；框选改文字，可精细控制字体、字号和颜色，更像用 Illustrator。</li>
+<li>[03:37–04:15] Flow 和 Gemini API 还支持导出透明底 PNG 和带可编辑文字的分层 SVG；但完整图层编辑器和 SVG 导出主要在 Flow/API 端，普通账号在 Gemini 网页/App 只能用基础生图和局部改图。</li>
+<li>[04:15–07:18] 实测：用提示词生成 3:4 瑞士网格风格胶片摄影海报后，可一键换风格、点选把“2026”改成“2027”而其他部分不动，还能调尺寸、清元素；零基础几分钟能出可用海报。</li>
+<li>[07:18–09:59] 能否替代 PS 要分情况：自媒体封面、抠透明底、挪位置、换背景色等快速出图场景可以省大量时间；商业定稿、品牌指定字体、大量小号中文排版时仍可能出现笔画变形或背景穿帮，建议拆图层导出后回传统软件收尾。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3559 字</span></summary><div class="transcript"><p>[00:00] 哈喽大家好我是墨染最近这两天谷歌正式发布了新一代图像模型 Nano Banana 3我现在屏幕上放的这条推文就是他们在 12 月 9 日刚刚上线的</p><p>[00:12] 最新图像模型我在今天录制视频之前测试了一下确实和之前相比有非常大的改善我们现在打开目前最新的Gemini 网页端的时候就可以直接看到他们把 Nano Banana</p><p>[00:28] 3 放到了整个 Gemini 首页通过本期视频就和各位小伙伴们来实测一下谷歌这一次更新的 Nano Banana3 到底带来哪些新功能后面我会拿一张现成的海报和各位小伙伴们拆解一下移动一下前景</p><p>[00:45] 或者修改文字能改到什么样的程度都和各位小伙伴们讲清楚首先新一代 Nano Banana 和我们之前用过的 AI 生图工具到底有什么区别以前我们用 AI 生成一张海报或者修一张图的时候</p><p>[00:59] 基本上出来的就是一张压平的图片如果画面里的某一个东西位置不对或者想改里面的几个文字的时候一般来说我们只能重新写一次提示词再去生成一次或者需要把我们想修改的地方涂抹重绘一下</p><p>[01:15] 稍微改一点但是旁边原本没有问题的地方也有可能会跟着变样所以这一次谷歌的更新我们可以直接对照官方的这几张演示图来看一下首先就是我现在演示的第一张图片</p><p>[01:28] 它是可以直接点选画面里的单个物体去操作比如说像左下角这个小蘑菇可以直接拖动挪动位置右边这只青花瓷青蛙我们也可以直接点击更换它的材质在更换材质的同时</p><p>[01:45] 我们也可以看到它镜子里的样子也是跟着变动的其他的这些元素其实都是同时根据我们这个场景的变化而发生一定变化而不会被改乱掉再往下看第二张图中间的这个 Expand 图标</p><p>[02:00] 其实就是目前这一次大家讨论最多的拆图层 也就是说我们可以把一张已经做好的成品图传进去传进去之后它会把当前前景的手 帽子 中间人物石头还有后面的背景都拆成独立的图层</p><p>[02:17] 挪动或者删掉前景的时候后面原本遮挡住的一块背景它会自己给补充出来这是一个我觉得只有 PS 才有可能做到的功能第三张图对于平时做海报和做封面的各位小伙伴们来说可能会更加实用一些</p><p>[02:33] 这里可以直接框选唱片封面这个位置左边可以把文字换成某一个特定的格式我们也可以修改这张图片的颜色其实整体来说的话就可以直接选择字体 字号</p><p>[02:48] 去精细化控制我们想要的图片生成内容了其实某种程度上给我感觉更有一点矢量图形的感觉了有点像不是使用 PS倒是有一点使用 Illustrator 的感觉了最后这张图是官方自己放出来的</p><p>[03:04] 2.1 和 3.0 的并排画质对比左右两张图片放在一起看的话其实右边 3.0 的衣服毛绒纹理前景冰块和色彩对比上确实是更加扎实一些但是整体看下来其实单论纯生图的画质</p><p>[03:22] 两代之间并没有拉开特别夸张的差距所以说真正第三代重点我们需要关注的其实是前面三张图演示出来的它有一个拆解图层和局部修改的能力除了这几个在页面上我们</p><p>[03:37] 可以直接看到的变化之外在 Google Flow 和 Gemini API 这边官方也补上了导出透明底 PNG 和带可编辑文字的分层 SVG 文件不过有一点各位小伙伴们需要注意一下就是现在的这几个功能入口是分开的普通账号在 Gemini 网页端和手机 App 里已经陆续能够</p><p>[03:57] 使用基础生图和局部改图了像完整的图层编辑器和分层的 SVG 导出主要还是放在 Google Flow 和 API 这一边理清楚这些之后接下来我们可以拿一张真实的海报来测试一遍我这边是给了它一个提示词让它设计一张现代设计感</p><p>[04:15] 十足的胶片摄影竖版海报3:4 的比例瑞士网格排版风格背景是这些设置前景主体是什么包括文字排版包括整体要求这是它目前生成出来的这张海报</p><p>[04:30] 这张图片我们点开之后它有非常多的功能 这些功能我们就可以局部去修改了比如说我们可以调整它的风格这边有非常多的风格可以去选择等它加载出来之后</p><p>[04:44] 我们可以看到这里有街头风格还有工整网格还有一些挪用艺术包括对角线 光波醒目之类的都可以当我们随便点击一个我们想要的风格之后它现在就可以</p><p>[04:57] 立马在这边帮我们生成当然我个人感觉目前前端的这个展示 UI我个人还是比较喜欢的因为感觉有一种在变魔术的感觉我们可以稍等片刻看看它能生成什么样的风格我们可以看到很快</p><p>[05:13] 这个风格就已经生成了这一张图片这个海报这个风格其实总体来说我个人感觉还可以和之前那一张相比的话可能这一张更加活跃一些如果说我们</p><p>[05:25] 想要修改这里面的文字比如说像这个 2026或者这个胶片未死之类的这些文字或者这些格式我们不是非常喜欢的话那我们就可以从左边找到选择然后</p><p>[05:38] 它还会继续分析这里面的一些文字比如说像这个 2026我们点击完之后这边我们可以看到如果是 2027 的话我们可以把它改成 2027我们发给它之后它就会立马修改这里面的文字</p><p>[05:53] 其他的地方并不会发生变化而仅仅会改变右上角我们这个 2026 的年份因为这一边其实它可以精准地把当前识别到的某一个位置我们点击这个发光的小白点之后</p><p>[06:08] 它就可以自动帮我们生成了可以看到它已经是把 2026 改成 2027 了这边也可以看到这里面有很多选择包括像复古相机如果觉得这个相机风格或者这个样式不是非常喜欢</p><p>[06:21] 或者这个详情文本或者这个年份包括垂直的这些文字英文的 slogan包括中文标语这些的话基本上就是哪里不会点哪里我们可以先在最开始</p><p>[06:33] 选择风格的时候先调整一个我们喜欢的风格然后再去选择当前我们喜欢的样式最后再调整它的大小比如 16:9还是 4:3 还是3:4 这些</p><p>[06:46] 包括我们不喜欢什么东西需要清除我们调整好之后那么一张我觉得还算看得过去的海报其实就已经生成了虽然说它现在的生图能力可能还比不上专业的广告设计公司</p><p>[07:01] 但是它的这种基础保底功能至少能让我们普通人或者绝大多数人在没有使用专业软件没有受过专业训练的基础上能拿出一个还不错的至少能高于平均分水平的海报</p><p>[07:18] 那我觉得 Nano Banana 3的目的也就达到了聊到这里的话可能很多小伙伴们也会问既然现在像拆图层 补背景包括改文字都可以直接做了那是不是以后就可以不用再开 PS 或者 Figma 了</p><p>[07:33] 因为 PS 大家也都知道最近这段时间 Adobe 公司他们其实承压也是挺多的而且好像又重新对国内的这些使用盗版 Photoshop包括 Illustrator 这些软件重新进行了一次弹窗</p><p>[07:48] 如果是盗版的话可能已经没法使用 PS 了当然也有一些方法可以继续使用但不管怎么说其实对于 PS 来说确实是用起来比较复杂或者麻烦一些了 但是</p><p>[08:00] 我个人感觉其实还是要分情况来看如果平时是做自媒体像我这样的做封面或者做一些社交媒体配图或者手里已经有一张现成的底图想快速把主体抠一个透明底</p><p>[08:15] 或者挪一下位置或者换一个背景颜色那我觉得用 Nano Banana 3 的话确实能省下非常多的时间几分钟就可以出一个能用的版本没必要再从头打开传统软件像 PSPhotoshop 这样的</p><p>[08:28] 慢慢去抠我觉得会挺浪费时间的如果是商业定稿对品牌指定字体有严格要求的话或者一张图里有很多排小号中文字需要精细对齐那么在这种情况下</p><p>[08:42] 我目前还不是非常建议完全交给它一步出完因为只要背景一复杂字一变多了之后还是有一定概率出现笔画变形或者背景穿帮的更稳妥的用法其实就是</p><p>[08:56] 把它的主体和背景拆开导出最后排字对齐的那个步骤我们还是放回自己使用比较顺手的软件里收个尾这样的话其实效率更高成品也更稳定一些所以在视频最后还是简单总结</p><p>[09:10] 一下今天的几个要点第一 谷歌这一次发布的 Nano Banana 3纯生图画质和上一代 2.1 其实没有拉开特别夸张的差距真正大的变化在于对象级编辑拆解图层以及按字体色号改图第二就是拿真实海报实际跑下来 挪前景</p><p>[09:30] 抠透明底和简单背景的补全其实它的实用度还是不错的但是在复杂背景纹理和精细的中文改字上其实仍然能看到一点点破绽第三就是日常拿它作为拆解图层或者改版</p><p>[09:46] 或者出一些素材还是非常顺手的真正想要做精细文字定稿的话还是建议导出来配合传统的排版软件一起用还是比较合适的当然这仅仅是我个人</p><p>[09:59] 实测下来的一些小建议仅供参考本期视频内容就这些谢谢大家</p></div></details>
+</article>
+<div class="pager"><a href="273-白嫖党狂喜-0元搭建个人专属VPN-不用买VPS-不用绑卡-纯小白5分钟搞定-4K流畅播放-VPN-Tutorial.html">← 白嫖党狂喜！0元搭建个人专属VPN，不用买VPS、不用绑卡，</a><a href="275-真香-免费云电脑2核4G-完整root权限-不用绑卡-额度每月重置.html">真香！免费云电脑2核4G，完整root权限，不用绑卡，额度每 →</a></div>
+<footer>更新时间：2026-12-17 16:15 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
