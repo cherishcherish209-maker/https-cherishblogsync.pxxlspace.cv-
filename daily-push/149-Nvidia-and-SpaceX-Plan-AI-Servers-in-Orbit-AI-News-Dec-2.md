@@ -18,4 +18,18 @@
 - 挑战：难维修、辐射损芯片、发射贵，还要进一步降发射成本
 - 目标是把算力搬离地球；这会改变 AI 怎么做、由谁控制
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+0:00 NVIDIA servers head for orbit. Also, chat GPT assistants go worldwide and
+0:05 Britain backs homegrown AI. This is the developer 312 daily AI report.
+0:11 Nvidia and SpaceX have designed Kyber Galaxy, an AI server system built for
+0:18 orbit. Nvidia says it launches next year on solarp powered SpaceX satellites.
+0:26 Open AI is bringing DOTS, its proactive chat GPT assistance to the $20 plus plan
+0:33 worldwide. They also arrive in Europe and Britain with plus Access rolling out
+0:38 gradually from London. Britain has awarded the first contracts from its
+0:43 sovereign AI research program. They [clears throat] go to Aerondite for
+0:46 defense AI and doubleword for cheaper computing.
+0:50 In open models, Google DeepMind has released Cell Gemma, which predicts how
+0:54 human cells respond to drugs. Its weights are open and results so far come
+1:00 from lab tests. That's the report. Full breakdowns are
+1:05 on the blog at developer12.com. See you tomorrow.

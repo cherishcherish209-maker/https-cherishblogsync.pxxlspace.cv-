@@ -18,4 +18,21 @@
 - 37:03 December Bluehour；40:39 Fireside in Norway；44:09 Northern Snowdreams；48:29 Winter Holds December
 - 约 52 分钟循环一轮，全长 1:44:31；适合做背景音乐
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+（说明：本视频自动字幕为错听歌词，未采信。以下为按视频简介整理的曲目单。）
+0:00 December Snowlines
+4:10 Nordic Winterdream
+7:14 Snowfall by Fjords
+10:37 Little Red Cabin
+13:49 Frosted Lakehouse
+17:49 December Pinewood
+21:39 Snow Over Stillwater
+25:33 Winter Fjordlight
+30:28 Cabin Across Water
+33:42 Snowy Mountain Silence
+37:03 December Bluehour
+40:39 Fireside in Norway
+44:09 Northern Snowdreams
+48:29 Winter Holds December
+约 52 分钟循环一轮，全长 1:44:31。

@@ -2,43 +2,62 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Thursday, December 3, 2026 - 5 Minute AI News | 5 Minute AI News - Daily · cherish 追踪空间同步博客</title>
-<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音、文档库。">
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
 <style>
 *{box-sizing:border-box}
-:root{--bg:#faf9f7;--surface:#fff;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd}
-@media(prefers-color-scheme:dark){:root{--bg:#16140f;--surface:#201d16;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:820px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
 header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
-.top-in{max-width:820px;margin:0 auto;padding:12px 16px 8px}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
 .site-name{font-size:20px;font-weight:700}
 .site-name span{color:var(--accent)}
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
 nav a{color:var(--muted);padding-bottom:2px}
 nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
-.hero{padding:28px 0 8px}
-.hero h1{font-size:26px;margin:0 0 6px}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
 .hero p{color:var(--muted);margin:0;font-size:14px}
-.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:20px 0 8px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
 .sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
 .sec-card b{display:block;font-size:15px}
 .sec-card span{color:var(--muted);font-size:13px}
 .sec-card:hover{border-color:var(--accent)}
-h2.list-title{font-size:18px;margin:28px 0 6px}
-.strip{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
 .strip:hover{border-color:var(--accent)}
-.strip img{width:104px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
-.strip .body{min-width:0}
-.strip h3{margin:2px 0 4px;font-size:16px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.strip p{margin:0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
 .more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
 .more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
 article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
@@ -47,20 +66,28 @@ blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;co
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
-@media(max-width:520px){.strip img{width:84px;height:56px}.hero h1{font-size:22px}article h1{font-size:21px}}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../documents/index.html">文档库</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
 <article>
 <h1>Thursday, December 3, 2026 - 5 Minute AI News | 5 Minute AI News - Daily</h1>
 <div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-04</span><span>科技前沿</span></div>
-<img class="cover" src="https://i.ytimg.com/vi/OOK2GrstpXc/hqdefault.jpg" alt="" onerror="this.remove()">
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/OOK2GrstpXc" title="Thursday, December 3, 2026 - 5 Minute AI News | 5 Minute AI News - Daily" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=OOK2GrstpXc" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
 <p>12 月 3 日 AI 日报 5 条：Google 发布 Gemini 4 Live 和实时翻译版，能主动看屏幕、不用等你提问就开口，响应 0.39 秒；OpenAI 的 Dots 主动助手向全球 Plus 用户开放，欧洲也包括在内，但钱包支付功能目前只限美国；AWS 与 Anthropic 合作，企业可以在自己的数据中心本地跑 Claude 前沿模型；前 Google 首席科学家 Jeff Dean 的新公司 Discovery Loop 拿了 12 亿美元种子轮；美国 NSA 等机构警告 AI 对现有加密的威胁，8 家大公司联合支持新的抗量子加密标准。</p>
@@ -73,9 +100,9 @@ footer a{color:var(--accent)}
 <li>Jeff Dean 新公司 Discovery Loop 获 12 亿美元种子轮</li>
 <li>8 家科技公司联合支持抗量子加密标准</li>
 </ul>
-<blockquote>全文转写稿在每日推送空间内，本站只同步概括与要点。</blockquote>
+<details class="grp"><summary>全文转写稿<span class="cnt">5871 字</span></summary><div class="transcript"><p>0:00 Google just updated its real-time audio models, and the new version can actually</p><p>0:04 watch your screen and speak up without you asking. We will break down exactly</p><p>0:08 how it works. Welcome to 5minute AI news for Thursday, December 3rd, 2026. We are</p><p>0:15 also tracking a billion dollar seed round for a familiar face and a major</p><p>0:19 shift in digital security protocols. &gt;&gt; Let us start with Google&#x27;s latest</p><p>0:23 release. They just unveiled Gemini 4 Live and Gemini 4 Live Translate. The</p><p>0:28 standout feature here is something they are calling proactive video for</p><p>0:31 developers. Essentially, the AI can continuously analyze live camera feeds</p><p>0:36 or screens and it will actually speak up unprompted when the visual context</p><p>0:40 changes. That is a notable shift in how we interact with these models. Instead</p><p>0:44 of the user initiating every single prompt, the system acts more like an</p><p>0:48 observer that chimes in when relevant. It is also notably faster. The new model</p><p>0:53 starts responding in 0.39 seconds. That&#x27;s more than three times faster than</p><p>0:58 the previous version. &gt;&gt; The speed improvement is critical for</p><p>1:01 natural conversation, keeping Google highly competitive in the race for low</p><p>1:05 latency multimodal assistance. It also ranks fourth on the TWVO 2.0 customer</p><p>1:10 service benchmark, which gives us a good sense of its enterprise capabilities. It</p><p>1:14 will be interesting to see how developers integrate this continuous</p><p>1:17 monitoring capability into daily applications considering the obvious</p><p>1:21 privacy implications of an always watching camera feed. Speaking of</p><p>1:24 proactive AI, OpenAI is making its own move in that direction. They are rolling</p><p>1:28 out their DOTS proactive agents to ChatGpt Plus subscribers globally. The</p><p>1:33 Chat GPT mobile app has been redesigned with a dedicated tab just for these</p><p>1:37 agents which are designed to handle everyday tasks, monitor connected</p><p>1:41 services, and reach out to users when action is needed.</p><p>1:44 &gt;&gt; What stands out here is the global rollout, specifically the inclusion of</p><p>1:48 the European economic area. By successfully launching in the EU, OpenAI</p><p>1:52 is getting ahead of rivals like Meta and Anthropic in the European market with</p><p>1:56 these always on consumer agents. They are navigating the regional regulatory</p><p>1:59 hurdles that have slowed others down. &gt;&gt; They are certainly cementing their lead</p><p>2:03 in consumer AI adoption. However, it is worth noting that while the agents</p><p>2:07 themselves are available worldwide, the new chat GPT wallet payment feature</p><p>2:11 remains restricted to users in the United States for now. Moving over to</p><p>2:14 enterprise infrastructure, Amazon Web Services and Anthropic have expanded</p><p>2:18 their partnership. They are now allowing enterprise customers to run Anthropics</p><p>2:22 Frontier Cloud models locally right in their own data centers. This on premises</p><p>2:26 deployment is being managed through the AWS AI factories infrastructure service.</p><p>2:30 &gt;&gt; This is the first time cla on premises deployment and it opens up a lot of</p><p>2:35 doors. Highly regulated industries like banking, healthcare, and government</p><p>2:40 often have strict legal or internal policies that prohibit them from sending</p><p>2:44 sensitive data to the public cloud. &gt;&gt; Exactly. By offering a fully managed</p><p>2:48 infrastructure service that keeps the data local, AWS and Anthropic are</p><p>2:51 unlocking frontier AI capabilities for organizations that were previously</p><p>2:55 locked out. It provides the security and compliance those sectors require without</p><p>2:59 sacrificing the performance of a top tier model. On the investment front,</p><p>3:03 we&#x27;re seeing some serious capital flowing to established AI leaders.</p><p>3:06 Discovery Loop, a new startup founded by former Google chief scientist Jeff Dean,</p><p>3:11 just raised $1.2 billion in a seed funding round.</p><p>3:14 &gt;&gt; A seed round of that size is highly unusual, but it highlights the</p><p>3:18 confidence investors still have in proven technical talent. The round was</p><p>3:21 co-led by Radical Ventures and Kosla Ventures with Alphabet and other venture</p><p>3:25 capital firms also participating. The company&#x27;s primary goal is to accelerate</p><p>3:29 scientific research across multiple disciplines.</p><p>3:31 &gt;&gt; They are taking an interesting technical approach to get there, too. Discovery</p><p>3:35 Loop reportedly built its own internal infrastructure entirely from scratch,</p><p>3:39 and they used AI agents to do the heavy lifting. It&#x27;s a very clear example of AI</p><p>3:43 being used to build the next generation of AI companies from the ground up.</p><p>3:47 &gt;&gt; In the security sector, there&#x27;s a coordinated industry shift happening</p><p>3:50 today. The NSA, CISA, and the Office of the National Cyber Director issued a</p><p>3:54 formal warning regarding AI risks to current encryption systems. In response,</p><p>3:58 eight major tech companies released a joint statement backing the rapid</p><p>3:59 adoption of new postquantum cryptography standards. That coalition includes</p><p>4:05 Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI. While the</p><p>4:10 government agencies noted there is no immediate threat, adversaries are</p><p>4:13 reportedly already harvesting encrypted data now with the intention of decryting</p><p>4:17 it later when AI and quantum computing advance further. The tech firms are</p><p>4:21 standardizing on protocols from the National Institute of Standards and</p><p>4:24 Technology. Seeing the US government and top tech firms align so quickly shows</p><p>4:27 they are taking the need to secure our digital infrastructure very seriously.</p><p>4:31 &gt;&gt; That brings us to the end of today&#x27;s update. Whether it&#x27;s Google&#x27;s models</p><p>4:34 watching your screen or agents handling your tasks, the shift toward proactive</p><p>4:38 AI is clearly accelerating. &gt;&gt; Please remember to like, subscribe, and</p><p>4:41 leave us a review on Spotify and Apple Podcasts. It really helps the show.</p><p>4:45 Thanks for listening and have a great day.</p></div></details>
 </article>
 <div class="pager"><a href="138-Start-an-AI-Video-Editing-Side-Hustle-for-0-Step-by-Step.html">← Start an AI Video Editing Side</a><a href="140-How-to-Turn-Saving-Into-Investing-in-5-Steps.html">How to Turn Saving Into Invest →</a></div>
-<footer>更新时间：2026-12-17 09:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，全文转写稿与文档全文在空间内，本站只同步概括与要点。<br>
+<footer>更新时间：2026-12-17 09:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
