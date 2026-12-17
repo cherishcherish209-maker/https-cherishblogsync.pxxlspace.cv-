@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini 网页能开客户端却报区域不支持，别乱删付款资料，Antigravity 4 步排查指南 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Gemini 网页能开客户端却报区域不支持，别乱删付款资料，Antigravity 4 步排查指南</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-14</span><span>追踪视频·墨染</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/yEptg0v7LIQ" title="Gemini 网页能开客户端却报区域不支持，别乱删付款资料，Antigravity 4 步排查指南" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=yEptg0v7LIQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染针对 Gemini 网页能开、Antigravity 客户端却报区域不支持的问题，给出四步排查：先开 TUN/虚拟网卡模式接管客户端流量并退号重登，再核对账号关联地区、付款资料地区与出口 IP 是否都在支持名单内。视频特别提醒不要为凑齐同一国家删除正在扣费的付款资料，并说明香港节点跑 Gemini 可以、但 Claude 模型与 AI Studio 仍受限，需要全功能时应固定日/美/新节点。</p>
+<h2>要点</h2>
+<ul>
+<li>网页能进但客户端报错，多半是桌面端没走系统代理：开 Clash 等工具的 TUN/虚拟网卡模式（可关系统代理、选全局），检查 googleapis.com 等域名别在直连列表，然后彻底退号、关客户端再重登；大陆环境使用时也不能关代理直连。</li>
+<li>中国大陆关联地区账号只挂日区 IP 不够，Antigravity 还校验账号地区与成年验证，可能识别不到 Pro 权益；需在谷歌账号关联地区页提交修改申请（先切到目标国干净节点），或新注册日/美区工具小号与主号分开。</li>
+<li>混区不必三区一致：账号地区、Google Pay 付款资料地区、实时出口 IP 只要各自都在支持名单内即可（如美区账号+日区付款+日区 IP）；切勿删除正在扣费的付款资料，否则订阅中断甚至触发付款风控。</li>
+<li>混区仍报错时查 pay.google.com 是否默认激活了旧的不支持地区资料、清理无效空资料；再查出口 IP 归属地漂移、风险值与 DNS 泄露，共享节点易被拉黑误报，宜换干净的日/美/新静态节点。</li>
+<li>视频称 12 月初港澳已进 Gemini 网页版与 Antigravity 支持名单，但香港节点跑第三方 Claude 模型、以及 AI Studio/Gemini API 仍会报区域不支持；只用 Gemini 可用香港节点，要全功能固定日本、美国或新加坡节点。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3704 字</span></summary><div class="transcript"><p>哈喽大家好，我是墨染。代理明明开着，Pro 会员也买了，登录 Antigravity 还是提示区域不支持。最近评论区被问得最多的是客户端 TUN 模式和账号混区这两个问题，今天一次帮各位小伙伴们讲清楚。尤其是后面的混区问题，千万不要随便删付款资料。</p><p>先从大家最容易漏掉的第一个地方开始，就是网页版 Gemini 明明可以正常打开，但一进到 Antigravity 的客户端就报错区域不支持。这种情况十有八九是桌面客户端没有走代理，加上本地报错把状态缓存住了。平时我们在电脑上勾选的是系统代理模式，只对 Chrome 这类浏览器生效；但 Antigravity 桌面客户端底层跑的是独立的登录和模型请求进程，默认不一定认系统代理，会直接从本地网络直连出去。如果谷歌在后端看到的是不支持地区的 IP，那么大概率还是不支持地区的 IP，所以就会出现网页可以打开，但客户端却登录不进去。</p><p>这种情况下处理方法有两步。第一步就是打开我们平时使用的代理软件，比如像 Clash 这类工具，把里面的 TUN 模式打开，也就是现在改名为虚拟网卡模式。这个打开之后，我们就直接把系统代理关闭就可以了，让虚拟网卡把整台电脑的客户端流量全部接管走代理节点。同时顺手看一眼分流规则，比如不要把 googleapis.com 或者 Antigravity 的相关域名放错在直连列表里。如果不放心的话，在代理这边直接选点击全局，就不会出现存在那种直连的情况了。</p><p>第二步就是开完 TUN 模式之后，不要直接停在原界面反复点重试，因为客户端之前连接失败的时候，本地已经存了一条失败的登录状态。这时需要在软件里彻底退出当前的谷歌账号，然后把客户端整个关掉、退干净，再在 TUN 模式开启的状态下重新打开，走一遍浏览器授权重新登录。一般到这个时候就可以正常进去了。</p><p>这里回答一下评论区里面小伙伴的一个高频问题，就是开了 TUN 模式、用日本节点登录完 Gemini Pro 之后，以后能不能关掉代理直连，还是每次开软件都需要切到 TUN 模式？其实结论是这样的：如果是大陆的网络环境，登完之后是不能关闭代理直连的，每次启动和使用 Antigravity 都需要保持 TUN 模式或者等效全局接管开着。中途如果切回直连，或者节点自动漂移到了不支持的地区，它立马还会弹地区校验报错。所以在我看来，我自己日常使用电脑的时候，就是一直保持全局模式加一个 TUN 的虚拟网卡模式，也就是 TUN 模式，这两个长时间保持开启的状态就可以了。</p><p>搞定客户端流量之后，接下来看评论区问得最多的第二个情况，就是账号底层现在是在中国，但已经花钱开了 Pro 套餐，平时只挂日本 IP，能不能不改国家地区直接使用？结论是这样的是不可以的。因为哪怕你挂着一个很干净的日本原生 IP，网页版偶尔是可以进的，但在 Antigravity 里大概率还是会提示区域不支持，或者识别不到 Pro 会员权益，只会给免费档的基础额度。</p><p>为什么会这样？可以打开这个谷歌官方界面，这个界面是我之前发的一个账号关联地区更改请求的网站，也就是谷歌账号关联地区的查询页。点进来之后先看右上角头像，确认没有登错账号，再看当前页面里显示的当前关联的国家或地区。谷歌对 Antigravity 的准入校验看的是账号关联地区、实时出口 IP 和 18 岁是否成年验证，这三项同时达标。只要账号底层户籍还写着中国大陆，单纯靠一个外区节点是不可以的。</p><p>但如果这里确实显示不支持地区，可以在这个页面下面直接提交修改申请。操作的时候需要注意两点：第一就是提交之前确保当前代理已经切换到了目标国家，比如日本、美国或者新加坡，而且节点本身是干净的；第二，表单里选择好对应国家之后，原因按实际情况勾选搬迁或者长期居住，或者就是想用 Antigravity。提交之后等谷歌发确认邮件就可以了，快的话一般几个小时，慢的话一两天。收到通过邮件之后，再按照刚才第一步的方法，在 TUN 模式下把账号退出再重新登录一次就可以了。</p><p>不过我个人看下来，如果出问题这个号是使用了多年的主邮箱，里面存着大量网盘资料和绑定服务，我个人不是很建议拿主号去反复折腾修改地区。更省心的方法是在一个干净的日区或者美区节点下，新注册一个专门用来跑 AI 工具的谷歌小号，主号和工具号分开，后面维护起来压力会小非常多。</p><p>理清楚中国区账号问题之后，第三个问得最多的场景就是混区。评论区经常有小伙伴留言说，自己的谷歌账号底层是美区，商店和付款资料是日区，平时挂的也是日区 IP，这样登录 Antigravity 到底可不可以，需不需要把三个地区全部改成一模一样的？</p><p>在先点开后台之前，先给准备动手改付款资料的小伙伴们提个醒：千万不要为了强行凑成同一个国家，就把自己正在扣费的付款资料删除了。因为一旦删除当前正在生效的付款资料，原本买好的 Google AI Pro 订阅会直接中断，甚至还可能触发谷歌的付款风控。其实混区这件事，标准主要就是三个：账号的底层地区、Google Pay 的付款资料地区，以及实时出口 IP。这三项不需要硬凑成同一个国家，真正要卡死的红线是这三项里面必须每一项都在谷歌官方的支持名单里。比如刚才说的美区账号配日区的付款资料，再加日区或美区的 IP，这三个全部都在支持名单里，就可以正常使用了，没有必要去改区。</p><p>那为什么有些美区配日区的账号登录还是会报错？可以打开我现在看的这个界面，这个是 pay.google.com，进入设置页看一眼。因为很多人其实在同一个谷歌账号下面建过不止一个付款资料，当我们点开顶部国家地区或付款资料切换栏的时候，会发现这里面还有一个旧的中国大陆资料和一个新建的日区或美区资料，比如我现在在视频里演示的这一个。如果默认激活的还是旧资料，或者账号里还绑着不支持地区的旧卡记录，就有可能把地区校验卡住。所以我们需要确认一下当前激活的是支持地区的付款资料，而且把多余的无效空资料清理掉，这样比我们直接去改主账号要更安全。</p><p>如果账号地区和付款资料都没有毛病，我们最后就查出口 IP 本身。可以打开 ping0.cc 或者这个 Claude AI IP 检测，核心只需要看三个指标：IP 归属地有没有漂移到不支持的地区、风险值高不高、DNS 有没有泄露，主要就是这三个。因为如果使用机场的共享节点，经常几百人共用一个出口，谷歌一拉黑就会误报地区不支持，所以换一条干净的日区、美区或新加坡静态节点，基本上就没有这个问题了。</p><p>最后还有第四个，也就是 12 月刚刚出现的新问题。很多小伙伴最近排查了半天也没有找到原因，就是 12 月初谷歌把中国香港和中国澳门加进了 Gemini 网页版和 Antigravity 的支持名单，但是不少人切换到香港节点之后发现，有的地方能用，换个地方照样还是报区域不支持。我们可以看一下谷歌和 Antigravity 的官方地区说明，这里面有两条非常明确的边界。</p><p>第一条就是用香港节点登录 Antigravity，我们跑谷歌自家的 Gemini 系列模型是没有太大问题的；但如果在 Antigravity 里面切换到集成的第三方模型，比如 Anthropic 的 Claude 模型，因为 Claude 本身不支持香港地区，照样还是会报错或者提示地区受限。第二个就是在面向开发者的 Google AI Studio 和 Gemini API，虽然消费端的 Gemini 网页版和 Antigravity 对香港放开了，但 AI Studio 和直连 API 官方支持名单里其实仍然没有香港。所以同一个账号、同一个香港线路，会出现网页版和 Antigravity 跑 Gemini 一切都没问题，但一进入到 AI Studio 里面，或者选择 Claude 模型，就会弹出地区不支持这种有点割裂的情况。</p><p>所以当我们理清这两条边界之后，选择节点的策略就比较简单了。如果平时只使用 Gemini 网页版外加 Antigravity 里谷歌自家的模型，稳定的香港原生节点是完全够用的。如果日常工作流里面需要把 Antigravity 里的 Claude 模型和 AI Studio 全部一起用起来，最省事的办法就是一步到位，固定在日本、美国或者新加坡节点，这样就不用每次报错都要猜测到底是什么问题了。</p><p>在视频最后简单总结一下今天的要点：第一，网页能进但客户端报错，打开 TUN 模式后退号重新登录，大陆环境登完也不能直连。第二是中国区账号光靠日区 IP 是不可以的，需要走官方表单修改地区，或者起一个干净的小号。第三是美区账号即使配日区付款和日区 IP，不需要强行去改区，不要乱删正在扣费的付款资料。第四是香港节点无法跑 Claude 模型和 AI Studio，所以如果你需要全功能满血版，还是需要固定美国、日本、新加坡这些支持地区的节点。这是我个人的小建议，仅供参考。如果各位小伙伴们排查完之后还有其他报错，也欢迎留在评论区。本期视频内容就这些，谢谢大家。</p></div></details>
+</article>
+<div class="pager"><a href="167-AI订阅神卡-免KYC开通虚拟卡-AI订阅全搞定-ChatGPT-Claude-Grok-Gemini-Muse订阅教程.html">← AI订阅神卡：免KYC开通虚拟卡｜AI订阅全搞定：ChatG</a><a href="169-2026最新-Neverless-保姆级注册与实测教程-前-Revolut-团队打造-零手续费交易-自动套利理财详解.html">2026最新 Neverless 保姆级注册与实测教程｜前  →</a></div>
+<footer>更新时间：2026-12-17 13:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
