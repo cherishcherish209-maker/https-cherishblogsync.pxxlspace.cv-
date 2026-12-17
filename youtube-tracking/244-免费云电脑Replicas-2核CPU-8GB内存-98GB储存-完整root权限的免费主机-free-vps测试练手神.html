@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费云电脑Replicas：2核CPU、8GB内存、98GB储存，完整root权限的免费主机，free vps测试练手神器 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>免费云电脑Replicas：2核CPU、8GB内存、98GB储存，完整root权限的免费主机，free vps测试练手神器</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-11</span><span>追踪视频·半路极客</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wjqdOBJ53mA" title="免费云电脑Replicas：2核CPU、8GB内存、98GB储存，完整root权限的免费主机，free vps测试练手神器" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=wjqdOBJ53mA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频实测了 Replicas 的免费云电脑：注册赠送 100 美元额度、无需绑定信用卡，small 套餐为 2 核 CPU、8GB 内存、98GB 硬盘的 Linux 主机，带浏览器和完整 root 权限。作者演示了用免费的智谱 API Key 接入 OpenCode、连接 GitHub 并完成邮箱验证后进入后台，还实测了远程桌面、网速和 sudo -i 拿 root，适合拿来测试练手。</p>
+<h2>要点</h2>
+<ul>
+<li>注册赠送 100 美元额度，不需要绑定信用卡；small 套餐 2 核 CPU、8GB 内存（实测约 7.7GB）、98GB 硬盘（可用约 80GB）</li>
+<li>按时长计费：不休眠约可运行 417 小时（约 17 天），休眠唤醒的话至少可用一个月以上</li>
+<li>接入大模型需付费订阅，作者改用免费的智谱：注册领 TOKEN 资源包、创建 API Key，在 Replicas 后台选 OpenCode 并以 OpenAI 兼容端点填入</li>
+<li>还需连接 GitHub、安装并完成邮箱验证码验证，跳过调研等步骤后进入后台，账单可见 100 美元已到账</li>
+<li>支持文件管理、远程桌面、远程浏览器和远程终端；实测主机在美国弗吉尼亚州，平均速度约 8.4G，终端 sudo -i 可拿到 root 权限</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1442 字</span></summary><div class="transcript"><p>这就是我免费申请的云主机电脑它是Linux系统的而且是带谷歌浏览器的然后的话我们可以看一下注册后它就会赠送我们100美金嗯然后我们看一下它的配置目前它的配置的话是两核的CPU然后8G的内存实际占用的话大概就是7.7G然后硬盘的话是98G然后现在可用的话是80G而且它还是root权限的如果你也想要一台这样子的免费云电脑用来做测试或者练手用可以跟着我的视频一步步操作下面我就把整个申请流程和实测体验完整展示一遍大家好欢迎来到半路极客的Youtube频道今天给大家分享的是一款带root权限的两核CPU8G内存的免费云电脑然后我们来到官网它这里有写就是免费赠送100刀额度然后是不需要绑定信用卡的然后我们来到定价页面它这里有很多套餐我们可以看这个small的套餐就是两核CPU8G的内存然后的话它这里虽然是按时间来进行计算的我们折算了一下不休眠的情况下大概可以运行417个小时也就是17天的样子如果中间有休眠再唤醒的话它可以至少是运行一个月以上这个云电脑的话我们可以用来做测试或者练手用然后我们点击开始使用OK它这里的注册的话可以用邮箱注册也能用谷歌账号我们这里就方便一点就直接用谷歌账号进行注册然后我们点击然后我们点击继续OK我们进来之后它需要我们选择一个大模型大模型的话因为我们这个是领取免费的云电脑那么这一些的话都是要付费订阅的我给大家分享一个免费的就是这个智谱等一下链接我会放到视频简介里面然后我们注册之后它这里会赠送我们的TOKEN资源包然后我们直接来到apikey这里创建一个新的apikey我这里就已经创建好了大家自己创建一下这里的话就是apikey在我这里是隐藏的然后我们再来到replicas后台这里的话我们直接选择open code然后连接方式我们选择Openai的兼容端点这里的话我们就写智谱的API接口名称的话我们写一下智谱然后我们把我们的api key复制进来下面的不用管我们直接点击保存然后我们直接点击下一步他这里要做个调研就是如何知道replicas的我们直接点谷歌搜索然后这里的话还要连接一下git Hub我们连接一下然后我们点击安装然后我们验证一下邮件OK他会给我们的邮箱发一封验证码我们到邮箱去看一下OK验证码已经出来了我们复制验证码然后粘贴然后验证然后我们随便选一个项目然后点击下一步然后我们这些都不管我们直接跳过OK我们就已经来到了后台了然后我们看一下我们的账户然后看一下账单OK这里赠送的100美金就已经到账了然后我们接下来返回一下我们点击环境目前我们的环境是就绪的状态然后我们创建一个工作组然后这里的话我们随便输入比如说帮我优化一下当前仓库的功能OK这边报错的话我们就不需要管它然后我们再来到右边我们点击这个按钮它这里的话可以文件管理然后可以远程桌面还能远程浏览器还能远程终端我们先看一下我们这个桌面我们点击桌面然后我们用鼠标控制OK桌面就已经出来了然后我们放大一下OK我们再打开浏览器这里的话我们首先看一下我们的速度怎么样嗯OK它这个平均速度都有8.4个g然后我们再看一下我们这个主机在哪个位置对这里的话我们这台主机的话它是在美国的弗吉尼亚州如果桌面大家用的不习惯的话其实我们还能够用终端进行管理然后我们关掉然后这边它有一个终端管理这里的话我们输入sudo -i OK这里我们还能拿到root权限好了如果你也想拥有一台这样的免费云电脑给自己做测试或者练手用可以参考我的流程申请和创建今天的分享就到此结束喜欢我视频的朋友可以点赞关注我们下期再见</p></div></details>
+</article>
+<div class="pager"><a href="243-强烈推荐-英国免费虚拟主机-5GB硬盘-无限流量-每人可创建3个主机-20多种免费子域名任选.html">← 强烈推荐！英国免费虚拟主机，5GB硬盘、无限流量，每人可创建</a><a href="245-最新Muse注册方法-解除等待区实操教程-小白也能一次注册成功-快速拿邀请码白得10亿词元.html">最新Muse注册方法！解除等待区实操教程，小白也能一次注册成 →</a></div>
+<footer>更新时间：2026-12-17 11:39 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
