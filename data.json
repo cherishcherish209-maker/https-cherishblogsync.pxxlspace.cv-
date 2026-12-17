@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17 11:39 CST",
+ "generatedAt": "2026-12-17 12:23 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
@@ -13,7 +13,7 @@
      "url": "https://www.youtube.com/watch?v=H32RJUv9HnQ",
      "date": "2026-12-17",
      "summary": "数码解码实测 GitHub 开源工具 Xerife：用手机扫码把 Telegram 账号挂载成 Windows 本地 T 盘，显示 1PB（约 1024TB）空间，私密频道对应硬盘文件夹，可像普通硬盘一样拖拽上传下载。视频演示了下载安装、扫码登录、把收藏夹/资源频道历史文件零流量同步并自动分类，以及缓存、盘符和 AES-256 加密等设置，最后提醒测试版、索引频道勿删、单文件 2GB 上限三点风险。",
-     "category": "未分类",
+     "category": "免费主机/域名/存储",
      "page": "youtube-collections/001-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.html",
      "md": "youtube-collections/001-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.md"
     },
