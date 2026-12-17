@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPS 跑 Claude 第二步：Tailscale 内网打通 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html" class=on>抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">抖音追踪</a></div>
+<article>
+<h1>VPS 跑 Claude 第二步：Tailscale 内网打通</h1>
+<div class="meta"><span class="tag">抖音追踪</span><span></span><span>AI 嘉豪</span></div>
+
+<a class="orig-btn" href="https://v.douyin.com/Hi88_3JjQ6w/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Magpie 没有手机版。用 Tailscale 把 VPS 和自用电脑组进同一内网，确认内网能登后再把 VPS 防火墙入站改成只放行 Tailscale，关掉公网入口，防端口扫描爆破和 Claude 入口被蹭。</p>
+<p>作者：AI 嘉豪</p>
+<h2>要点</h2>
+<ul>
+<li>三步：注册 Tailscale → 电脑和 VPS 各装并登录同一账号 → 不会装把提示词丢给 AI</li>
+<li>先确认内网能登录，再关公网，否则把自己锁在外面</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2367 字</span></summary><div class="transcript"><p># VPS 跑 Claude 第二步：Tailscale 内网打通</p><p>- 来源：https://v.douyin.com/Hi88_3JjQ6w/</p><p>- 时长：约 2 分 12 秒</p><p>- 作者：转写中自称「AI佳豪」（未校对，字形可能有误）</p><p>- 说明：faster-whisper small 中文语音识别，未校对；Cloud=Claude、Mac Pie=Magpie、Telescale=Tailscale、工网=公网 等为识别同音误字。</p><p>[00:00-00:02] 我就是用这个方法分给朋友一起用</p><p>[00:02-00:04] 目前三个人一起合租Cloud的Pro套餐</p><p>[00:04-00:07] 每个人平坦成本45元左右一个月</p><p>[00:07-00:08] 买完VPS</p><p>[00:08-00:10] 千万别把端口直接挂在工网上</p><p>[00:10-00:13] 上期教大家如何用VPS跑起的Cloud</p><p>[00:13-00:15] 这期教大家如何让自己的VPS保持稳定</p><p>[00:15-00:16] 评论区有人问</p><p>[00:16-00:17] 手机能不能用</p><p>[00:17-00:18] 先说答案</p><p>[00:18-00:20] Mac Pie没有手机版</p><p>[00:20-00:21] 这套在手机上用不了</p><p>[00:21-00:23] 今天先把电脑到VPS的路修通</p><p>[00:23-00:25] 顺手把门锁好</p><p>[00:25-00:27] 很多人把端口往工网移挂</p><p>[00:27-00:28] 又不管了</p><p>[00:28-00:31] 可工网上一直有程序在挨个敲门</p><p>[00:31-00:32] 端口一开</p><p>[00:32-00:35] 就会有人拿密码一遍遍细着当你的VPS</p><p>[00:35-00:38] 连Cloud的入口钥匙也录在外面</p><p>[00:38-00:39] 还可能被人蹭着用</p><p>[00:39-00:42] 额度和帐号风险都算你的</p><p>[00:42-00:43] 所以上期</p><p>[00:43-00:45] 我把防火墙对外全关了</p><p>[00:45-00:47] 外面连门都找不到</p><p>[00:47-00:48] 那我自己怎么进</p><p>[00:48-00:49] 套Telescale</p><p>[00:49-00:51] 它能帮你组一个自己的内网</p><p>[00:51-00:53] 当了你帐号的设备才进得来</p><p>[00:53-00:55] VPS不用对工网开门</p><p>[00:55-00:56] 你的电脑直接加密连过去</p><p>[00:56-00:58] 也有人用Cloud Flare</p><p>[00:58-01:00] 那个更适合把网站开放给外人看</p><p>[01:00-01:01] 还得先绑个域名</p><p>[01:01-01:03] 只给自己的电脑用Telescale装上</p><p>[01:03-01:04] 登个号就通</p><p>[01:04-01:05] 就三步</p><p>[01:05-01:06] 官网注册个人帐号</p><p>[01:06-01:08] 电脑和VPS各装一个</p><p>[01:08-01:10] 当同一个号VPS不会装</p><p>[01:10-01:11] 就把这句话丢给AI</p><p>[01:11-01:13] 提示词和Telescale官网</p><p>[01:13-01:15] 我会放评论区和视频下方简介处</p><p>[01:16-01:16] 记住</p><p>[01:16-01:18] 先确认内网能登进去</p><p>[01:18-01:19] 再关工网</p><p>[01:19-01:21] 不然会把自己锁在门外</p><p>[01:21-01:21] Mac</p><p>[01:21-01:22] Windows</p><p>[01:22-01:23] 家里的台式机</p><p>[01:23-01:23] 都装上</p><p>[01:23-01:25] 当同一个号就在一张网里</p><p>[01:25-01:26] Telescale个人版</p><p>[01:26-01:27] 目前免费</p><p>[01:27-01:28] 设备布线</p><p>[01:28-01:29] 我就是用这个方法</p><p>[01:29-01:30] 分给朋友一起用</p><p>[01:30-01:31] 目前三个人一起合租</p><p>[01:31-01:32] Cloud的Pro套餐</p><p>[01:32-01:33] 每个人平摊成本</p><p>[01:33-01:35] 四十五元左右一个月</p><p>[01:35-01:36] 上期的Mac Passion Remote</p><p>[01:36-01:38] 填内网地址就行</p><p>[01:38-01:39] Cloud的登录和使用</p><p>[01:39-01:40] 都在同一台VPS上</p><p>[01:40-01:42] 不会今天换一个网络</p><p>[01:42-01:43] 明天又换一个</p><p>[01:43-01:44] Telescale能干的不止这个</p><p>[01:44-01:46] 连家里电脑跑本地模型</p><p>[01:46-01:48] 在外面连公共Wi-Fi时</p><p>[01:48-01:49] 让网络先绕回自己家</p><p>[01:49-01:50] 还能把自己搭的工具</p><p>[01:50-01:51] 分享给家人</p><p>[01:51-01:53] 后面有机会一个个讲</p><p>[01:53-01:54] 怎么算搭好</p><p>[01:55-01:57] VPS和电脑都在线</p><p>[01:57-01:58] 拿公网地址去连VPS</p><p>[01:58-02:00] 连不上就对了</p><p>[02:00-02:00] 先截个图</p><p>[02:00-02:02] 搭的时候对着看</p><p>[02:02-02:03] 我是AI佳豪</p><p>[02:03-02:03] 关注我</p><p>[02:03-02:04] 带更多普通人</p><p>[02:04-02:06] 用较低成本用前沿AI工具</p><p>[02:06-02:07] 下期讲普通人</p><p>[02:07-02:08] 如何不用谷歌邮箱</p><p>[02:08-02:09] 也可以从0到1</p><p>[02:09-02:11] 注册Cloud和美区AppleID</p></div></details>
+</article>
+<div class="pager"><a href="015-全国代驾系列上海站-第一人称视角沉浸式代驾丰田埃尔法.html">← 全国代驾系列上海站：第一人称视角沉浸式代驾丰田埃尔法</a><a href="017-普通人低成本稳定用上-Claude.html">普通人低成本稳定用上 Claude →</a></div>
+<footer>更新时间：2026-12-18 00:16 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

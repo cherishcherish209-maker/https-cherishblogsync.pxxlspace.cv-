@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18 00:05 CST",
+ "generatedAt": "2026-12-18 00:16 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
@@ -6649,7 +6649,7 @@
   "douyin": {
    "title": "抖音追踪",
    "description": "关注博主十月Archive、写域等抖音视频，含概括、要点与全文转写稿。",
-   "count": 16,
+   "count": 17,
    "items": [
     {
      "title": "视频怎么加音效？AI配的太假，我给它装了3个Skill",
@@ -6778,13 +6778,22 @@
      "md": "douyin/014-现实主义-做成-3D-粒子哲学大片.md"
     },
     {
+     "title": "全国代驾系列上海站：第一人称视角沉浸式代驾丰田埃尔法",
+     "url": "https://www.douyin.com/video/7707202556870528271",
+     "date": "2026-11-12",
+     "summary": "博哥在上海街头搭讪免费代驾+商业访谈，车主是92年新疆酒庄二代（父辈1996年起经营酒庄），伦敦大学硕士后接班。企业种植、酿造、生产、销售、营销推广全产业链一体，年营收口述约五亿（识别未校对）；新疆签13万亩葡萄、保收四千多个农户家庭，被迫发展自有品牌。谈国产酒偏见、富二代接班与父辈理念矛盾、组建新团队渗透混血；贵人是新疆农业农村厅公益助农直播主任，零佣金教拍农户，去年帮其他品牌拍摄意外去世。结尾江边喝酒敬创业者、加微信约新疆见。",
+     "category": "离了大谱的CEO博哥",
+     "page": "douyin/015-全国代驾系列上海站-第一人称视角沉浸式代驾丰田埃尔法.html",
+     "md": "douyin/015-全国代驾系列上海站-第一人称视角沉浸式代驾丰田埃尔法.md"
+    },
+    {
      "title": "VPS 跑 Claude 第二步：Tailscale 内网打通",
      "url": "https://v.douyin.com/Hi88_3JjQ6w/",
      "date": "",
      "summary": "Magpie 没有手机版。用 Tailscale 把 VPS 和自用电脑组进同一内网，确认内网能登后再把 VPS 防火墙入站改成只放行 Tailscale，关掉公网入口，防端口扫描爆破和 Claude 入口被蹭。",
      "category": "AI 嘉豪",
-     "page": "douyin/015-VPS-跑-Claude-第二步-Tailscale-内网打通.html",
-     "md": "douyin/015-VPS-跑-Claude-第二步-Tailscale-内网打通.md"
+     "page": "douyin/016-VPS-跑-Claude-第二步-Tailscale-内网打通.html",
+     "md": "douyin/016-VPS-跑-Claude-第二步-Tailscale-内网打通.md"
     },
     {
      "title": "普通人低成本稳定用上 Claude",
@@ -6792,8 +6801,8 @@
      "date": "2026-12-08",
      "summary": "把 Claude 的登录和运行放到一台常开的低配 VPS 上（约 $5/月），本地电脑装 Magpie，用 Tailscale 连过去选 Remote Magpie，配置全程交给 AI。作者称已稳定用了一个月。",
      "category": "AI 嘉豪",
-     "page": "douyin/016-普通人低成本稳定用上-Claude.html",
-     "md": "douyin/016-普通人低成本稳定用上-Claude.md"
+     "page": "douyin/017-普通人低成本稳定用上-Claude.html",
+     "md": "douyin/017-普通人低成本稳定用上-Claude.md"
     }
    ]
   },

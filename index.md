@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 00:05 CST
+更新时间：2026-12-18 00:16 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -44,7 +44,7 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [《火影脑洞｜我爱罗还是佐助》🧡](instagram/004-火影脑洞-我爱罗还是佐助.md)（2026-12-16）
 - [Comment “Truth” and I’ll send you the full prompt 👇](instagram/005-Comment-Truth-and-I-ll-send-you-the-full-prompt.md)（2026-12-16）
 
-## [抖音追踪](douyin/index.md)（16 条）
+## [抖音追踪](douyin/index.md)（17 条）
 
 关注博主十月Archive、写域等抖音视频，含概括、要点与全文转写稿。
 
