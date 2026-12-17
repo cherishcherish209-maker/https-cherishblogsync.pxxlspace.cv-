@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloudflare零成本部署EdgeEver云笔记个人知识管理系统，支持多设备同步变成统一的个人知识库，Evernote、Obsidian、Notion、思源笔记免费平替 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Cloudflare零成本部署EdgeEver云笔记个人知识管理系统，支持多设备同步变成统一的个人知识库，Evernote、Obsidian、Notion、思源笔记免费平替</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·半路极客</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Nh2ZDakewWk" title="Cloudflare零成本部署EdgeEver云笔记个人知识管理系统，支持多设备同步变成统一的个人知识库，Evernote、Obsidian、Notion、思源笔记免费平替" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Nh2ZDakewWk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>半路极客演示把开源笔记与个人知识管理系统 EdgeEver 零成本部署到 Cloudflare 免费额度内：先 fork 项目，再建 D1 数据库存笔记、R2 储存桶存图片附件，创建 Worker 并设置至少 32 位的管理密钥，连接 GitHub 仓库、给 API 令牌补上 D1 读取权限，最后用 GitHub Actions 触发部署，约 6 分钟后用默认账号 admin 登录并绑定自定义域名实测新建笔记和插入图片。看点在于它主打自己掌握数据、多设备瞬时同步和接入 AI，可作为 Notion、Evernote、Obsidian、思源笔记的平替并支持从这些平台迁移资料，免去买 VPS、维护服务器和为同步付订阅费。</p>
+<h2>要点</h2>
+<ul>
+<li>EdgeEver 是开源笔记/个人知识库（视频称 GitHub 4400 多 star），支持多端瞬时同步、经典三栏、多维表格、白板图表与原生 MCP/ACP，也可 Docker 自托管，并支持从 Evernote、Obsidian、Notion、思源笔记迁移资料。</li>
+<li>部署前置资源：fork 项目到自己仓库；在 Cloudflare 创建 D1 数据库存笔记数据，创建 R2 对象储存桶存图片和附件（R2 需先订阅激活，视频提到可用虚拟卡）。</li>
+<li>创建 Cloudflare Worker（从 Hello World 开始，命名 EdgeEver）并添加变量设置管理密码，密钥至少 32 个字符；再连接 GitHub 仓库。</li>
+<li>配置部署权限：创建 Cloudflare API 令牌后到 API 凭据里编辑，给账户策略补上 D1 读取权限并改名 EdgeEver；然后在 GitHub Actions 启用工作流、运行“更新部署”，等待约 6 分钟部署完成。</li>
+<li>用分配的网址以 admin 和自设的 32 位密码登录开启工作区，可再绑定自定义域名（如视频中的 halfgeek.CV），实测新建笔记、上传附件插入图片均可即时完成。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2582 字</span></summary><div class="transcript"><p>不用购买 VPS，不用维护服务器，手机、平板、电脑自动同步，这就是我刚刚通过 Cloudflare 零成本搭建的一个属于自己的云笔记系统。大家好，欢迎来到半路极客的 YouTube 频道。</p><p>你有没有这种烦恼：手机上记了一堆东西，电脑上又有一份，然后微信收藏里面还有一堆的文章，想找以前的收藏资料经常翻半天。Notion 好用，但部分功能需要订阅；Obsidian 很强，但多设备同步对新手不太友好。今天介绍一个值得研究的开源项目，就是这个 EdgeEver，它目前有 4000 多个 star。它可以把自己的电脑、手机、平板变成一个统一的个人知识库，最重要的是可以部署在 Cloudflare 免费额度内，不需要购买 VPS，也不需要自己维护服务器。咱们现在从零开始搭建一套属于自己的云笔记系统。</p><p>OK，我们首先来到 EdgeEver 的官网。EdgeEver 是一个开源的笔记和个人知识管理系统，可以理解为就是 Notion、Evernote、Obsidian 的结合。它支持多端瞬时同步，而且它保留经典的三栏效率，它内置了多维表格、白板图表与原生的 MCP、ACP，而且它是免费部署在 Cloudflare 上的，或者也能用 Docker 自托管。它还有一个比较实用的功能，就是支持从 Evernote、Obsidian、Notion、思源笔记等平台迁移资料。</p><p>好了，相关的介绍就到这里，我们来到它的 GitHub，目前它的 GitHub 有 4400 多个 star。我们首先第一步是 fork 一下它的项目到我们的仓库，然后我们创建 fork。好了，我们就已经把它的项目 fork 到我们自己的仓库了。</p><p>然后第二步，我们来到 Cloudflare 的后台，来到存储和数据库，我们首先创建一个 D1 的数据库。D1 数据库是用来储存笔记数据的，然后我们点击创建数据库，名称我们写一下，相关的资料到时候我会放到我的视频简介链接里面，然后我们点击创建。</p><p>然后接下来，我们需要创建一个附件的储存空间，也就是 R2 对象储存。这里需要订阅一下，大家如果没有订阅的话可以自己订阅一下；如果也不想用自己的信用卡进行订阅的话，可以用一些虚拟的信用卡进行订阅，如果没有的话可以看我的右上角，这里大家可以使用沃薇娅的虚拟卡进行订阅。然后我们将它添加到我们的账户，OK，我们同意相关的服务，然后激活 R2。OK，我这里就已经购买完成了，然后我们点击继续前往 R2，然后我们创建储存桶，这里的名称我们写一下，然后我们点击创建储存桶。R2 主要是用来保存图片和附件的。好了，这两个我们就已经创建完成了。</p><p>然后第三步，我们就来创建 Cloudflare Worker。我们来到计算，然后 Workers 和 Pages，然后我们创建一个应用程序，然后我们从 Hello World 开始，名称我们就写 EdgeEver，然后我们点击部署。部署完成之后我们来到设置，然后我们添加一个变量，变量的名称我们写一下，相关的资料到时候我会放到我的视频简介的链接里面。这个密钥值至少需要 32 个字符，我们写一下，我们把密钥勾上，然后点击添加一个变量。OK，我们的管理密码就已经设置完成了。</p><p>接下来的话是第五步，连接我们的 GitHub 仓库。我们往下拉，然后我们连接我们的 GitHub，我们选择储存库，然后选中我们的项目，然后我们点击连接。OK。</p><p>接下来的话我们来到第六步，就是配置一下我们的 Cloudflare 的部署权限。然后我们来到 API 令牌这个位置，我们选择一下，我们创建新的令牌，然后我们点击保存。OK，令牌已经创建了，然后我们需要给令牌加一个权限。我们来到右上角点击头像，然后我们打开设置，这里我们点击 API 凭据、API 令牌，这就是我们刚刚构建的，然后我们点击三个点，然后点击编辑。然后我们来到账户策略，我们点击编辑，这里我们搜索一下 D1，OK，它这里只有编辑权限，我们把读取权限也勾上，然后我们把名称改一下，改成 EdgeEver，然后我们点击继续已显示摘要，然后我们点击更新令牌。OK，现在就已经改好了。</p><p>然后接下来是第七步，启动部署。现在我们打开自己的 GitHub 仓库，来到我们的 Actions，然后我们点击“我了解我的工作流，继续启用它们”，对，然后我们左边这边往下拉，我们选择更新部署，然后我们点击启动工作流，然后我们点击运行工作流。OK，GitHub 这边已经更新完成了，然后我们再来到 Cloudflare 后台，然后我们点击部署，这里正在进行中，大家稍等一下。</p><p>（稍等片刻）OK，经过 6 分钟的等待，我们这个部署就已经完成了，然后我们来到概述，这里有给我们分配一个网址，我们打开看一下。OK，现在就能打开了，默认的账号就是 admin，然后密码就是我们先设置的 32 位字符，然后我们输入一下，然后开启工作区。OK，现在我们就进入到了我们自己专属的云笔记系统了。</p><p>然后我们再来到 Cloudflare 后台，这里可以添加自定义的域名。我们点击域，然后我们点击添加域名，这里我们选一个自己喜欢的域名，然后我们就选 halfgeek.CV，前缀我们就不写，我们点击添加域名。OK，我们这个顶级域名就能直接打开了，然后我们测试一下。好了，我们现在就能够打开属于我们自己的专属云笔记系统了，然后我们再登录一下，然后我们开启工作区。好了，我们现在就进入了我们自己的云笔记系统了。</p><p>这里我们测试一下，我们新建一个笔记，然后我们随便写，然后我们测试一下插入一张图片，我们点击上传附件，然后我们插入这张图片，OK，图片也就能马上就插入进来了。</p><p>好了，我们现在来总结一下 EdgeEver 最大的价值：它不是多了一个笔记软件，而是让普通人也能拥有一套自己掌握数据、可以多设备同步、还能接入 AI 的个人知识库。不用每年为笔记同步交订阅费，不用买 VPS，也不必自己维护复杂的服务器。对于喜欢收藏资料、整理文章、做知识管理的人，值得研究。</p><p>这期搭建教程就到这里，如果你也想拥有一个属于自己的专属云笔记系统，可以参考我的教程进行搭建。喜欢我视频的朋友可以点赞关注，下一期我将带大家了解 EdgeEver 的各项实用小技巧，我们下期再见。</p></div></details>
+</article>
+<div class="pager"><a href="065-挡住屏幕只拍手背-AI-猜中手机密码-5-段命中-4-段-科技资讯-AI-手机安全-Shorts.html">← 挡住屏幕只拍手背，AI 猜中手机密码？5 段命中 4 段 #</a><a href="067-谷歌账号注册报错-此电话号码无法用于验证-验证次数过多-怎么解决-2026最新.html">谷歌账号注册报错：“此电话号码无法用于验证”/“验证次数过多 →</a></div>
+<footer>更新时间：2026-12-17 11:39 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
