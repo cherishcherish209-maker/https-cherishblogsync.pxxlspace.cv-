@@ -2,43 +2,62 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys) · cherish 追踪空间同步博客</title>
-<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音、文档库。">
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
 <style>
 *{box-sizing:border-box}
-:root{--bg:#faf9f7;--surface:#fff;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd}
-@media(prefers-color-scheme:dark){:root{--bg:#16140f;--surface:#201d16;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:820px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
 header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
-.top-in{max-width:820px;margin:0 auto;padding:12px 16px 8px}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
 .site-name{font-size:20px;font-weight:700}
 .site-name span{color:var(--accent)}
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
 nav a{color:var(--muted);padding-bottom:2px}
 nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
-.hero{padding:28px 0 8px}
-.hero h1{font-size:26px;margin:0 0 6px}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
 .hero p{color:var(--muted);margin:0;font-size:14px}
-.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:20px 0 8px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
 .sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
 .sec-card b{display:block;font-size:15px}
 .sec-card span{color:var(--muted);font-size:13px}
 .sec-card:hover{border-color:var(--accent)}
-h2.list-title{font-size:18px;margin:28px 0 6px}
-.strip{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
 .strip:hover{border-color:var(--accent)}
-.strip img{width:104px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
-.strip .body{min-width:0}
-.strip h3{margin:2px 0 4px;font-size:16px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.strip p{margin:0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
 .more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
 .more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
 article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
@@ -47,20 +66,28 @@ blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;co
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
-@media(max-width:520px){.strip img{width:84px;height:56px}.hero h1{font-size:22px}article h1{font-size:21px}}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../documents/index.html">文档库</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
 <article>
 <h1>Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)</h1>
 <div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-16</span><span>未分类</span></div>
-<img class="cover" src="https://i.ytimg.com/vi/ZLorvjom7Ns/hqdefault.jpg" alt="" onerror="this.remove()">
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ZLorvjom7Ns" title="Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=ZLorvjom7Ns" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
 <p>视频用两只猴子做新年理财决心对比：Buck 走无聊但自动化的存钱计划，Chad 靠买课、2 月暴富的捷径话术。结论是决心多在 1 月 19 日前后“Quitter&#x27;s Day”夭折，原因是目标模糊、靠意志力、想走捷径；一年后 Buck 存下 600 根香蕉并还清信用卡，Chad 只剩卖课。看点在于把存钱、应急基金和信用卡利息都换算成香蕉，用具体数字拆穿暴富课。</p>
@@ -74,9 +101,9 @@ footer a{color:var(--accent)}
 <li>信用卡要快还：1000 根香蕉、约 22% 年利率时每月还 25 要 6 年多、利息 852；每月还 100 一年还清、利息 117，省 735。</li>
 <li>多笔债务二选一：雪崩法先还最高利息更省钱（示例省 80），雪球法先还最小额更快清掉第一笔（3 个月 vs 7 个月），能坚持的才是更好的；另别忘了花掉闲置礼品卡。</li>
 </ul>
-<blockquote>全文转写稿在 YouTuber 追踪空间内（收集 id 55），本站只同步概括与要点。</blockquote>
+<details class="grp"><summary>全文转写稿<span class="cnt">3440 字</span></summary><div class="transcript"><p>3 2 1 Happy New Year. This year I will save 1,000 bananas. 19 days later, I saved four bananas and I ate two. That was Buck last year. This year it&#x27;s a challenge. Same paycheck, two plans. Who has more bananas next New Year&#x27;s Eve? Chad here, my plan. Get rich by February. Follow for more. My plan is boring, but it works. Buck versus Chad. New Year&#x27;s money resolutions explained by monkeys. First, Buck is not alone. Most Americans are thinking about a money resolution this year. The top three, save more, pay off debt and spend less. And then January happens. Look at the gym. January 2nd, is there a line for the treadmill? January 19th, hello anybody? Researchers call it Quitter&#x27;s Day. It&#x27;s around when most resolutions quietly die. Why? Reason one, the goal is fuzzy. Save more is not a plan. How much, when, where? Reason two, it needs willpower every single day and willpower runs out, usually around the snack aisle. Reason three, a shortcut, which brings us to Chad&#x27;s plan. Step one, buy my course, 999 bananas. Step two, buy my second course. What&#x27;s step three? Tell your friends to buy my course. If a plan only works when you buy someone&#x27;s course, it&#x27;s their plan, not yours. Here&#x27;s Buck&#x27;s plan. Trick one, make it specific and make it small. Not save more. 25 bananas every payday. 25 bananas twice a month for a year. That&#x27;s 600 bananas without feeling it much. In my day, we called that a jar. Trick two, pay yourself first. Most monkeys save what&#x27;s left at the end of the month. And at the end of the month, what&#x27;s left is usually nothing. So flip it. On payday, an automatic transfer moves your savings first. Then you spend the rest. Automatic, so you don&#x27;t even need willpower. Nope, it happens before I can see the snacks. Trick three, start an emergency fund. Only about three in 10 say they&#x27;d pay a surprise 1,000 banana bill from savings because surprises happen. Hum that noise. That&#x27;s an 800 banana noise, buddy. With an emergency fund, a surprise is a bad day. Without one, it&#x27;s a new credit card bill. Checkpoint, January 19th. I bought a better ring light. I&#x27;m investing in my brand. Now the January bill. We did the math with real numbers. Say Christmas cost 1,000 bananas on a card. The average card rate in America is about 22% says the Federal Reserve. Pay 25 bananas a month and it takes over 6 years. 852 bananas just in interest. Pay 100 a month and it&#x27;s gone in a year for 117 in interest. Same Christmas, 735 bananas cheaper. Got more than one debt? Two ways. The avalanche pay the highest interest first. The snowball pay the smallest debt first for a quick win. We ran both on these three debts with 300 bananas a month. The avalanche saved 80 bananas. The snowball cleared the first debt in 3 months instead of seven. So which one is better? The one you&#x27;ll actually stick to. I use the avalanche too, an avalanche of new cards. Rick, bonus trick right now. Check your sock drawer. A gift card from two Christmases ago. Americans are sitting on billions in unused gift cards and store credit. Use them before you forget them. So make it specific and small. Pay yourself first automatically. Build an emergency fund. Pay the card down fast and spend those gift cards. One year later, final score. 600 bananas. Card paid off and I didn&#x27;t even have to remember. Bro, want to buy my course? No, but wins. If this help your bananas, subscribe. Happy New Year, not financial advice, especially chats. Hey.</p></div></details>
 </article>
 <div class="pager"><a href="001-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.html">← 强烈推荐！PXXL 免费主机：1GB 内存、0.5 核 CP</a><a href="003-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.html">California Wants a Kill Switch →</a></div>
-<footer>更新时间：2026-12-17 09:14 CST · 本站是 cherish 各追踪空间的静态同步镜像，全文转写稿与文档全文在空间内，本站只同步概括与要点。<br>
+<footer>更新时间：2026-12-17 09:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
