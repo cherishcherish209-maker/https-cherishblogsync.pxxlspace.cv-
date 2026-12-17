@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>claude opus 5.5， 看笔记猜字能行吗？实测！一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>claude opus 5.5， 看笔记猜字能行吗？实测！一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-16</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RhHVLtDgGyw" title="claude opus 5.5， 看笔记猜字能行吗？实测！一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RhHVLtDgGyw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技用上期同一段「只拍到手和笔杆、看不到笔尖和纸」的 23 秒写字视频、同一份提示词，实测 Claude Opus 5.5（投入程度超高）靠笔杆晃动和划纸声猜字。它用了 18 分钟答「我们也要学习」，实际写的是「举头望明月」，5 个字一个没对上；但过程并不乱来——靠声音切笔画几乎全对，两个字笔画数一笔不差，错在把「望」切成两半、且只追笔帽没还原笔尖轨迹，只能拿笔画数凑句。</p>
+<h2>要点</h2>
+<ul>
+<li>素材与规则：手机从对面拍、笔尖被手挡住、字拍不到，能用的只有笔杆晃动和划纸沙沙声；提示词要求逐字推断、画轨迹图、标最没把握的字、不上网、不中途提问。用 Claude 桌面版 Cowork（识别为「扣子」）模式，因更强的 Fable 5.2 在 Pro 套餐要另买用量，本期测 Opus 5.5 超高投入。</li>
+<li>空手上场：电脑上只有 ffmpeg 和 Python，没有 NumPy/OpenCV 等图像处理库，提示词不让上网它就没装，追踪画图全靠自己写代码（上期 Codex 用的是现成库）；先列六步计划、每秒抽一帧拼大图看全片。</li>
+<li>声音这步几乎做对：把音频分频段比对，划纸声集中在 6000Hz 以上，按此切出 39 段短促沙声（约一笔一段），静默超半秒判为抬笔换字，两分多钟完成；最终分组笔画数 7/5/3/9/8/3，头（5 笔）、明（8 笔）一笔不差，王（3 笔）也对。</li>
+<li>画面追踪的补救很像人：用背景椅子扶手校正手持相机晃动、追笔帽代替看不见的笔尖；追踪框飘到墙上后自己发现，放大 8 个关键帧打网格亲手标笔帽位置再双向重追；并正确判断笔杆往左上挪说明相机在对面、字是倒的，做了左右上下翻转。</li>
+<li>没有画图库就借 Edge 浏览器：自己写网页代码画轨迹（实线落笔、虚线抬笔）后台截图；换三组透视参数验结论稳不稳，去掉每组末尾长笔放大看小笔画，思考近 4 分钟后以笔画数凑出「我们也要学习」，并诚实标注整体把握不高、追的是笔帽不是笔尖。</li>
+<li>与上期对比：GPT Astra 10 分钟 5 字全对（追笔杆标签并延长估笔尖、用纸面波浪线校正镜头），DeepSeek 一字未对且同样把「望」拆成两字；Opus 5.5 用时 18 分钟介于两者之间，Pro 用量条从 10% 涨到 20%，这次还不能看笔迹识字，Fable 5.2 未测。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4709 字</span></summary><div class="transcript"><p>（注：该视频字幕下载被 YouTube 限流，以下为本地语音识别转写，可能有同音错字，如 Claude 被识别为 Cloud、Opus 为 OpenS、库为酷，专名以标题为准。）</p><p>[00:00] 大家好,欢迎来到三少科技</p><p>[00:02] 上期我们拍了一段写字的视频</p><p>[00:04] 只拍到手和笔杆</p><p>[00:06] 看不到笔尖也看不到纸</p><p>[00:08] 让GPT6.3Astra和DeepSync去拆我写的是什么字</p><p>[00:13] 结果Astra10分钟5个字全对</p><p>[00:15] DeepSync一个都没对上</p><p>[00:17] 这期轮到Cloud</p><p>[00:18] 同一段视频</p><p>[00:19] 同一份提示词</p><p>[00:21] 实测Cloud的OpenS 5.5</p><p>[00:23] 投入程度开到超高</p><p>[00:25] 还是看三样</p><p>[00:26] 拆对几个字</p><p>[00:27] 用了多久</p><p>[00:27] 还有他这一路到底是怎么推的</p><p>[00:30] 先说结果</p><p>[00:31] 他用了18分钟</p><p>[00:32] 给出的答案是我们也要学习</p><p>[00:35] 我们写的是</p><p>[00:36] 举头望明月</p><p>[00:37] 5个字</p><p>[00:38] 一个都没对上</p><p>[00:39] 不过先别急着下结论</p><p>[00:41] 这18分钟里</p><p>[00:42] 他做对的事其实不少</p><p>[00:44] 有两个字的笔画数他一笔都没数错</p><p>[00:46] 那我们从头看</p><p>[00:50] 先简单交代一下素材</p><p>[00:51] 手机从对面拍</p><p>[00:53] 只拍到手和笔杆</p><p>[00:54] 笔尖被手挡住</p><p>[00:55] 写出来的字也拍不到</p><p>[00:57] 一共23秒多</p><p>[00:58] 能用的就两样</p><p>[01:00] 笔杆怎么晃</p><p>[01:01] 还有笔划过纸的沙沙声</p><p>[01:08] 提示词和上期一字不差</p><p>[01:10] 只根据笔杆的动作和划纸的声音</p><p>[01:12] 推断我写了什么</p><p>[01:14] 一个字一个字地推</p><p>[01:16] 写出一句</p><p>[01:17] 把笔记划成一张图</p><p>[01:18] 最后标出最没把握的字</p><p>[01:20] 不要上网搜索</p><p>[01:21] 中途不要停下来问我</p><p>[01:23] 这次用的是Cloud桌面板的扣子模式</p><p>[01:25] Cloud现在最强的是Fable 5.2</p><p>[01:28] 但Pro套餐要另外买用量才能用</p><p>[01:30] 所以这是测的是Opus 5.5</p><p>[01:32] 投入程度选的是超高</p><p>[01:34] 发出去</p><p>[01:35] 计时开始</p><p>[01:38] 他先列了一个六步的计划</p><p>[01:40] 看文件</p><p>[01:41] 抽针提声音追笔杆</p><p>[01:43] 听华纸声</p><p>[01:44] 逐字推断画图</p><p>[01:46] 最后汇总</p><p>[01:47] 接着他查了一下电脑上有什么工具</p><p>[01:49] FFM pack有</p><p>[01:51] 拍摄也有</p><p>[01:52] 但做图像处理</p><p>[01:53] 素质计算的那几个酷</p><p>[01:55] Numpi OpenCV</p><p>[01:56] 一个都没有</p><p>[01:57] 提示词不让上网</p><p>[01:58] 他也就没去装</p><p>[02:00] 他的决定是</p><p>[02:01] 只用FFM pack加上Python自带的东西</p><p>[02:04] 自己写</p><p>[02:05] 公平起见说一句</p><p>[02:06] 上期Codex那边</p><p>[02:07] 用的就是Numpi和OpenCV这些现成的酷</p><p>[02:11] 这次Cloud等于是空着手上场</p><p>[02:13] 然后他把视频每秒抽一张</p><p>[02:15] 拼成一张大图</p><p>[02:16] 从头到尾看了一遍</p><p>[02:20] 他没有先追笔杆</p><p>[02:21] 而是先去听声音</p><p>[02:22] 他把声音按高低切成4段</p><p>[02:24] 一段一段笔</p><p>[02:25] 笔下来</p><p>[02:26] 画纸声集中在最尖的那一段</p><p>[02:28] 6000Hz以上</p><p>[02:29] 按这个频段</p><p>[02:30] 他切出了39段短处的杀声</p><p>[02:33] 每段0.0几秒到半秒</p><p>[02:35] 差不多就是一笔</p><p>[02:36] 中间安静超过半秒的地方</p><p>[02:38] 就当做台笔</p><p>[02:39] 换字</p><p>[02:40] 两分多钟</p><p>[02:41] 声音这一步就做完了</p><p>[02:45] 接下来才轮到画面</p><p>[02:47] 他先抽了几张大图加上网格</p><p>[02:49] 看清楚画面里都有什么</p><p>[02:51] 手 笔杆 袖子</p><p>[02:52] 还有背景里的一把椅子</p><p>[02:54] 相机是手拿的</p><p>[02:56] 会晃</p><p>[02:56] 他就盯住背景里的椅子扶手</p><p>[02:58] 扶手本身不会动</p><p>[03:00] 他在画面里挪了多少</p><p>[03:01] 就是相机晃了多少</p><p>[03:03] 笔尖看不到他就去追笔杆最上面的笔帽</p><p>[03:07] 但第一遍追下来出了问题</p><p>[03:09] 追着追着</p><p>[03:10] 框飘到墙上去了</p><p>[03:11] 他自己发现了</p><p>[03:12] 补救的办法很像人</p><p>[03:14] 把八个关键针放大</p><p>[03:16] 打上网格</p><p>[03:17] 一张一张看</p><p>[03:18] 亲手标出笔帽黑色顶环的位置</p><p>[03:20] 再拿这八个点当路标</p><p>[03:22] 往前追一遍</p><p>[03:23] 往后追一遍</p><p>[03:24] 两边对不上的针单独拎出来查</p><p>[03:26] 光是这一步</p><p>[03:27] 就花了将近两分钟</p><p>[03:31] 追出来以后</p><p>[03:32] 他注意到一件事</p><p>[03:33] 整段视频里</p><p>[03:35] 笔杆一直往画面的左上方挪</p><p>[03:37] 我们写字是从左往右写的</p><p>[03:39] 画面里却往左走</p><p>[03:41] 说明相机在写字的人对面</p><p>[03:42] 拍到的字是倒过来的</p><p>[03:44] 所以他把左右</p><p>[03:45] 上下都翻了过来</p><p>[03:47] 这个判断是对的</p><p>[03:50] 到第七分多钟</p><p>[03:52] 要画图了</p><p>[03:53] 又卡住了</p><p>[03:54] 没有画图的库</p><p>[03:56] 他就去找电脑上有没有浏览器</p><p>[03:58] 找到了Edge</p><p>[04:01] 自己写网页代码把轨迹画出来</p><p>[04:03] 再让Edge在后台打开截图</p><p>[04:06] 这就是他画出来的第一张图</p><p>[04:08] 出现是有声音的落笔</p><p>[04:09] 虚线是没声音的台笔</p><p>[04:11] 然后他把39笔</p><p>[04:13] 每一笔都算出一个方向</p><p>[04:14] 横 竖 撇 点 提</p><p>[04:19] 接着他按停顿把这些笔画分成6组</p><p>[04:22] 也就是6个字</p><p>[04:23] 他发现每组最后一笔都特别长</p><p>[04:26] 他看错</p><p>[04:27] 他换了三组透视参数</p><p>[04:29] 各画一遍</p><p>[04:30] 看结论稳不稳</p><p>[04:31] 又把每个字最后那一场笔拿掉</p><p>[04:33] 单独放大里面的小笔画</p><p>[04:35] 然后他停下来</p><p>[04:36] 想了将近4分钟</p><p>[04:39] 想问他说</p><p>[04:40] 找到了关键吻合</p><p>[04:42] 6组的笔画数是</p><p>[04:44] 7 5 3 9 8 3</p><p>[04:47] 正好对上我们也要学习</p><p>[04:49] 我7笔 门5笔</p><p>[04:50] 也3笔 要9笔</p><p>[04:52] 学8笔 习3笔</p><p>[04:54] 最后他画了一张总图</p><p>[04:56] 画完自己看了眼</p><p>[04:57] 觉得有两个字的小笔画被长笔压得太小</p><p>[04:59] 又改了一版才教</p><p>[05:01] 他的结论是我们也要学习</p><p>[05:03] 整体把握不高</p><p>[05:04] 最没把握的是我</p><p>[05:06] 可能是你</p><p>[05:07] 要可能是4</p><p>[05:08] 门也可能是他</p><p>[05:10] 他还补了一句</p><p>[05:11] 我追到的是笔帽不是笔尖</p><p>[05:13] 字的形状只能当旁正</p><p>[05:17] 现在对答案</p><p>[05:18] 视频最后几秒</p><p>[05:19] 镜头转到了纸上</p><p>[05:21] 我们写的是</p><p>[05:22] 举头望明月</p><p>[05:23] 5个字</p><p>[05:24] 一个个没对上</p><p>[05:25] 但把他切出来的每一组</p><p>[05:27] 跟真实的字对一下</p><p>[05:28] 就会发现他并没有乱来</p><p>[05:31] 第一组</p><p>[05:31] 他说是我实际是举</p><p>[05:33] 前面几下很轻的声音</p><p>[05:35] 他当成了4笔</p><p>[05:36] 算进去就是10笔</p><p>[05:38] 举是9笔</p><p>[05:39] 已经很接近了</p><p>[05:40] 第二组</p><p>[05:41] 他说门5笔</p><p>[05:42] 实际是头也是5笔</p><p>[05:44] 一笔不差</p><p>[05:45] 第三第四组最有意思</p><p>[05:47] 他说是野和药</p><p>[05:49] 其实这两组合起来</p><p>[05:50] 是一个望字</p><p>[05:51] 看时间</p><p>[05:52] 应该是写完左上角的王</p><p>[05:54] 停了半秒</p><p>[05:55] 他就当成一个字写完了</p><p>[05:56] 他数的也是3笔</p><p>[05:58] 王正好也是3笔</p><p>[05:59] 第五组</p><p>[06:00] 他说学8笔</p><p>[06:02] 实际是明也是8笔又是一笔不差</p><p>[06:05] 最后一组</p><p>[06:06] 他说习3笔实际是月4笔</p><p>[06:09] 所以声音这一步</p><p>[06:10] 他几乎是做对了的</p><p>[06:11] 什么时候录笔</p><p>[06:13] 在哪换字</p><p>[06:13] 都切得很准</p><p>[06:14] 错在两件事</p><p>[06:15] 一是把忘</p><p>[06:17] 切成了两半</p><p>[06:18] 多出一个字</p><p>[06:19] 二是字形没还原出来</p><p>[06:21] 只能拿笔画数去凑</p><p>[06:23] 再挑一句独的通的话</p><p>[06:25] 我们也要学习</p><p>[06:26] 就是这么来的</p><p>[06:29] 跟上期的Estra放在一起看</p><p>[06:31] 差就差在</p><p>[06:33] 能不能把笔尖走过的路还原干净</p><p>[06:36] Estra追的是笔杆上的标签</p><p>[06:38] 在顺着笔杆往下延长</p><p>[06:40] 孤出笔尖在哪</p><p>[06:41] 还拿纸上的一条波浪线来较正镜头</p><p>[06:44] Claude追的是笔帽就停在了笔帽上</p><p>[06:47] 笔帽在笔的最上头</p><p>[06:48] 手指一转</p><p>[06:49] 他走的路跟笔尖不一样</p><p>[06:51] 字的形状也就跟着变了</p><p>[06:53] 这一点他自己在最后也承认了</p><p>[06:56] 再加上这次他手上一个线程的裤都没有</p><p>[06:59] 追踪画图全靠自己一行一行写</p><p>[07:02] 用时尚他18分钟</p><p>[07:04] 比Estra慢比Deep Seek快</p><p>[07:06] 用量上</p><p>[07:07] Pro套餐的用量条从10%涨到了20%</p><p>[07:11] 还有个巧合</p><p>[07:12] 上期Deep Seek也把忘拆成了两个字</p><p>[07:15] 也是拆了六个字</p><p>[07:19] 所以Opus 5.5能不能看笔记十字</p><p>[07:22] 这一次还不能</p><p>[07:23] 但这18分钟里有三件事我印象挺深</p><p>[07:27] 没有酷就自己写</p><p>[07:28] 最终飘了</p><p>[07:29] 自己发现</p><p>[07:30] 自己标点中追</p><p>[07:31] 没有画图工具就借浏览器来画</p><p>[07:33] 而且他最后没有硬说自己对</p><p>[07:36] 老老实实写了</p><p>[07:37] 整体把握不高</p><p>[07:38] Claude更强的Fable 5.2</p><p>[07:40] 这是没有测</p><p>[07:41] 想看他来挑战这段视频的评论区告诉我</p><p>[07:44] 我是三少科技</p><p>[07:46] 我们下期见</p></div></details>
+</article>
+<div class="pager"><a href="078-openai-Skydive-开源替代品-freefall-一天13k-star-实测.html">← openai Skydive 开源替代品，freefall </a><a href="080-DeepSeek-V4-1-Flash-1214-vs-gpt-6-3-astra-看笔迹猜字实测对比.html">DeepSeek V4.1 Flash 1214  vs   →</a></div>
+<footer>更新时间：2026-12-17 13:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
