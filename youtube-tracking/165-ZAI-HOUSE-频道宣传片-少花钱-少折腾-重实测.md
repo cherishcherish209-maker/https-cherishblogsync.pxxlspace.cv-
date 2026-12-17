@@ -1,0 +1,13 @@
+# ZAI HOUSE 频道宣传片｜少花钱 · 少折腾 · 重实测
+
+- 原链接：https://www.youtube.com/watch?v=Wcd3ovAS-r4
+- 时间：2026-12-13
+- 分类：追踪视频·ZAIHOUSE
+- 板块：YouTuber 追踪
+
+## 概括
+
+
+
+## 要点
+

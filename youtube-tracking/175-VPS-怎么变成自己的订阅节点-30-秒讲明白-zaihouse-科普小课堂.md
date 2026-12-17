@@ -1,0 +1,13 @@
+# VPS 怎么变成自己的订阅节点？30 秒讲明白｜zaihouse 科普小课堂
+
+- 原链接：https://www.youtube.com/watch?v=6PdhiL8ggSQ
+- 时间：2026-12-13
+- 分类：追踪视频·ZAIHOUSE
+- 板块：YouTuber 追踪
+
+## 概括
+
+
+
+## 要点
+
