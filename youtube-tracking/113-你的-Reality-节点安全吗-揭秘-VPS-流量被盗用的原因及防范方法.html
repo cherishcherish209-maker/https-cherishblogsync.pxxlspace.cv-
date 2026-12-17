@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你的 Reality 节点安全吗？揭秘 VPS 流量被盗用的原因及防范方法 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>你的 Reality 节点安全吗？揭秘 VPS 流量被盗用的原因及防范方法</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·爱分享的marco</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/rJ28I9sAXyc" title="你的 Reality 节点安全吗？揭秘 VPS 流量被盗用的原因及防范方法" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=rJ28I9sAXyc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>从一位博主搬瓦工流量被偷跑 190G 的案例出发，解释 Reality 回落机制为何会让 VPS 流量被盗用：鉴权失败的连接会被转发到伪装目标 Target，若 Target 是套了 CDN 的域名，VPS 就变成通往该 CDN 的免费中继甚至中转加速服务器，攻击者还能靠 FOFA、Hunter 等测绘平台扫描发现节点的 IP 和端口。视频现场复现了把套 Cloudflare 的美国 VLESS 节点地址改成日本 Reality 节点 IP 后仍可正常访问，并给出防范办法：Target 不要选套 CDN 的域名，用 DNS 解析出的 IP 数量来判断。</p>
+<h2>要点</h2>
+<ul>
+<li>原理：Reality 鉴权成功并通过 VLESS 用户验证才正常代理；鉴权失败则把连接回落转发到 Target 伪装网站，未通过鉴权的人也能经你的 VPS 与目标服务器通信</li>
+<li>Target 指向共享 CDN 时风险最大：CDN 同一 IP 承载多个网站且按 TLS SNI 区分，回落转发原始 TCP 可访问同 CDN 的其他资源，VPS 变成免费中继/反代，CN2 GIA 等优化线路更会被当作中转加速</li>
+<li>节点会被扫描发现：FOFA、Hunter 等网络空间测绘平台持续扫描公网 IP、开放端口和 TLS 证书，换随机端口只是增加发现成本，不能彻底避免</li>
+<li>现场复现：日本 Reality 节点的 Target 设为套 Cloudflare 的 Speedtest，把套 Cloudflare 的美国 VLESS+WS+TLS 节点地址改成日本节点 IP 后，出口仍是美国且可正常访问 YouTube</li>
+<li>防范：搭建时仔细检查 Target 域名，不要选套了 CDN 的；看 DNS 解析记录，解析出多个 IP 说明套了 CDN、只有一个 IP 说明没套，也可把域名发给 ChatGPT、Gemini 等 AI 帮忙判断</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1619 字</span></summary><div class="transcript"><p>大家好,欢迎来到Marco的YouTube频道本期视频内容是Reality节点流量被偷跑的问题先来看一个真实的案例这是一位博主在 X 上分享自己的搬瓦工流量被别人偷跑了190G下面从Reality的原理上来分析为什么Reality的流量会被偷跑Reality为了抵抗主动探测需要设置一个真实的HTTPS网站作为伪装目标也就是服务端配置中的Target当有人连接Reality服务端时会出现两种情况</p><p>如果Reality鉴权成功并通过后续的VLESS用户验证就正常提供代理服务如果Reality鉴权失败则可以将连接转发给目标网站让探测者误以为这是一台普通的HTTPS网站服务器问题就出在这个回落机制上没有通过鉴权的用户也能通过你的VPS与目标服务器通信普通独立的IP网站与CDN网站存在一个重要区别CDN的同一个IP地址可能承载多个不同的网站由于Reality回落转发的是原始TCP数据</p><p>而CDN可以根据TLS SNI等信息区分不同的网站因此当Target指向共享CDN服务器时回落连接可能访问至该CDN上的其他资源此时你的VPS就相当于一个通往该CDN的免费中继服务器也可以叫做CDN的反代服务器如果黑客的服务器也套用了该CDN那么流量最终会转发到黑客的服务器上如果你的服务器是一台优化线路的VPS如CN2 GIA这种线路那么你的VPS就变成了它的中转加速服务器那么黑客是如何得知你Reality节点的IP和端口的</p><p>套了CDN的网站在网络上都是有特征的由于Reality的回落机制一旦将Reality节点的目标网站设置成了CDN域名那么这台服务器也会具有反代服务器的特征黑客利用互联网上存在的大量网络空间测绘平台如FOFA、Hunter等这些平台会持续扫描公网地址记录服务器暴露的服务比如IP地址和开放端口、TLS证书等信息因此只要你的VPS对公网开放了Reality监听端口就存在被这些扫描系统发现的可能</p><p>即使你没有使用443端口而是使用其他随机端口也只是增加了发现成本并不能彻底避免扫描这里拿FOFA举例这条语法可以筛选出美国地区反代了CDN的亚马逊服务器IP和开放端口如果再进一步筛选是有可能筛选出那些Reality设置了Cloudflare CDN网站的服务器的IP和开放端口的下面来简单复现一下视频开头的那个案例我这里准备了两个节点一个是一个美国的节点</p><p>另一个是日本的Reality节点首先我们来看一下这两个节点的IP地址比如说我们先看一下这个美国的把它设为活动服务器然后我们查看一下它的IP地址可以看到这是一台美国的服务器然后我们再看一下这个Reality节点然后我们再刷新一下可以看到这是一台日本的服务器我们可以检查一下这个Reality节点可以看到它这里的目标网站设置成了Speedtest</p><p>Speedtest这个网站呢它是套了Cloudflare的CDN的这个VLESS加WS加TLS的美国节点是套了Cloudflare的CDN的我只需要将这个VLESS节点的地址改成这个日本Reality节点的IP地址就能把日本的这台服务器当成我的一个中转加速服务器给这个美国节点中转加速比如说我把这里呢它的IP复制一下然后把这个美国节点的地址这里</p><p>改成日本的这个IP地址然后点击确定然后设为活动然后刷新一下使用的是美国节点可以看到IP地址呢它依然是美国然后我们是可以正常地访问YouTube的利用这台日本服务器来进行加速的要解决这个问题我们在搭建Reality代理节点时目标网站的域名一定要仔细检查</p><p>不要设置成套了CDN的域名要看这个域名是否套了CDN也十分简单可以看一下它的DNS解析记录如果是解析出来多个IP地址那就是套了CDN如果只解析出来一个IP地址说明是没有套CDN的当然如果这样你还觉得麻烦你可以直接把这个域名发给AI比如说像ChatGPT或者Gemini这些AI直接让它帮你看一下这个网站是不是套了CDN</p></div></details>
+</article>
+<div class="pager"><a href="112-Telegram-搜资源必备-Telegram-12款搜索工具大全实测-找频道-搜资料消息-挖海外资源.html">← ✅Telegram 搜资源必备：Telegram 12款搜索</a><a href="114-Lauren-Tan-土豆姐-狂暴式提示词-一期看懂.html">Lauren Tan 土豆姐「狂暴式提示词」，一期看懂 →</a></div>
+<footer>更新时间：2026-12-17 11:39 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
