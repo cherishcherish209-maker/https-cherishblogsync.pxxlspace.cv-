@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gpt-6.3-astra ，真的能读唇语？三组实测，一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>gpt-6.3-astra ，真的能读唇语？三组实测，一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0KI9X_KtvXk" title="gpt-6.3-astra ，真的能读唇语？三组实测，一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0KI9X_KtvXk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技用三段去掉音频、标题和烧录字幕的近景说话视频（两段英文、一段中文），在禁止联网、禁止下载专用读唇模型的条件下，实测 GPT-6.3 Astra 能否只靠唇形还原台词。结果三段的意思都没读准：两段英文的逐词准确率约 11% 和 6%，中文段 132 个字只对了 8 个。看点在于它全程自己写唇部追踪、逐帧拼图比对并标注不确定处，过程很强，但唇形本身丢失的信息太多，口型看对了也选不对词。</p>
+<h2>要点</h2>
+<ul>
+<li>素材与规则：OpenAI 安全团队成员 40 秒英文、Altman 在 A16Z 的 30 秒英文、孙宇晨 28 秒中文，均为单人近景一镜到底，去音频、标题、横幅、Logo 和烧录字幕；ChatGPT 桌面版 Codex 模型 GPT-6.3 Astra、推理 High，每段新建文件夹和会话隔离，禁止联网和下载外部专用读唇模型。</li>
+<li>它的做法：三段都先在电脑里搜现成的读唇模型（没找到），再用 Apple 系统人脸识别逐帧标唇部点位、裁出嘴部拼成序列图逐张看，画上下唇距离曲线判断停顿，把相似口型并排放大比对，最后交带时间戳和判断理由的图表；三段分别耗时 18 分 39 秒、13 分 22 秒、10 分 50 秒。</li>
+<li>实测结果：第一段 118 个词对 13 个（约 11%），第二段 72 个词对 4 个（约 6%），中文段 132 个字对 8 个，三段原意无一读准；但个别口型判断是对的，如两处 and so、maybe maybe 的四次闭唇、下唇碰上齿的 v 音，只是选错了词。</li>
+<li>读不准的原因：说话靠唇、齿、舌和声带，镜头只拍得到唇和一点牙齿；p/b/m 都是双唇闭合、f/v 都是下唇碰上齿，中文里「不/并/必/们」同为闭唇、声调完全看不见，一个口型对应多个音、再对应许多词，拼出的句子通顺不等于正确。</li>
+<li>作者提醒：看网上「读唇很准」的演示要核对两件事——是否偷偷用了专用读唇模型、画面是否足够清晰（本期已是 1080p 裁出的近景仍读不准，更小更糊的更要打折）；同时承认只测了三段、样本小，换片段结果可能不同。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11678 字</span></summary><div class="transcript"><p>Hello everyone, welcome to Shan-Shao Tech. Lately, everyone is saying GPT-6.3 Astra is incredible. We previously tested it with note-taking; it only saw the hand and pen, not the paper. It got all five characters right in 10 minutes. Some online even claim it can read lips, or even guess dice rolls. This episode, we&#x27;ll try something harder: guessing dialogue from lip movements. Three speaking videos, with all audio removed, leaving only the talking face to see if it can actually read lips reliably. First, let me introduce the materials: there are three segments in total. The first: a clip from OpenAI&#x27;s Skydive event, featuring a security team member speaking for 40 seconds in English. The second: an Altman interview at A16Z, 30 seconds in English. The third: an interview with Su Yuchen, 28 seconds in Mandarin. All three are close-up, single-take shots with only one person speaking, audio removed, and all titles, banners, logos, and burned-in subtitles stripped away. No textual clues given, just a mouth.</p><p>Testing the Codex model GPT-6.3 Astra on the ChatGPT desktop version with reasoning set to &quot;High,&quot; creating a new folder and a fresh chat session for each video to keep them isolated. The prompt is identical for all three: deduce what is said based solely on lip movement, sentence by sentence, noting when lip shapes change, visualizing the analysis, and providing the original text and translation with uncertainty highlighted. One more rule: no internet access and no downloading external models, because specialized lip-reading models exist, and downloading one would mean it&#x27;s not reading it itself. First segment, Tom&#x27;s 40 seconds, sent off—timer starts. The first thing it did was scan its system for any existing lip-reading models; finding none, it decided to do it itself. It wrote a script using Apple&#x27;s built-in facial recognition to map 40 points on the lips across 1,212 frames, cropped the mouth area for each frame, arranged these small images into sequences, and reviewed them one by one, looking through over 30 composite images. It also calculated the distance between the upper and lower lips to plot a curve, treating prolonged lip closures as sentence pauses, and compared similar-looking mouth shapes side by side. For example, at 12 seconds and 31 seconds, the mouth shapes are almost identical—opening, showing teeth, then rounding—it identified both as &quot;and so&quot; and eventually drew this chart. Ten segments, each with eight mouth screenshots, labeled with time stamps and the reasoning behind its judgment. After finishing the drawing, it deleted all temporary files and submitted the answer. It took a total of 18 minutes and 39 seconds, with no internet connection and nothing installed throughout the process. The gist it read was that this person was talking about how they usually use ChatGPT and how they write prompts. The original speech was actually about: &gt;&gt; Yeah, so in prior versions of ChatGPT, uh computer use was all turn based. So you would start off by taking a screenshot. &gt;&gt; It talked about how, in the past, ChatGPT&#x27;s computer operation was step-by-step, allowing for security checks between steps, whereas Skyvern is real-time now, without those pauses. How should security be handled? The meaning is completely wrong. The main words were right, matching 13 out of 118 words, about one layer. However, the two instances of &quot;and so&quot; it identified earlier were indeed &quot;and so&quot; in the original speech. The best reading was the opening sentence; the original was &quot;so in prior versions of ChatGPT,&quot; but it read it as &quot;so in my version of ChatGPT.&quot; That was already very close. There are a few other places that look similar but aren&#x27;t. &quot;we don&#x27;t want&quot; it read as &quot;we know what,&quot; and &quot;breakpoints&quot; was read as &quot;prompt.&quot; Looking at the mouth shapes alone, these pairs are indeed hard to distinguish.</p><p>For the second segment, Automan starts a new conversation with the same prompt. This time, it searched for the model more carefully, specifically looking for the names of several famous vision-only models, but even after searching twice, it still didn&#x27;t find any. The following approach was the same as the first segment: using the system&#x27;s facial recognition, it located lips frame by frame across 732 frames, cropped them, arranged them into a large image, and checked them one by one. When it spotted suspicious areas, it would pull out those frames, zoom in, and compare them side by side. This is the chart it submitted: eight segments with 64 mouth screenshots, each labeled with the second and what the lips were doing—opening, rounding, closing, or showing teeth. This time it took 13 minutes and 22 seconds, faster than the first segment. What it read out was, &quot;I hope we are about five or six,&quot; which is quite surprising. Altman&#x27;s original words were: &gt;&gt; I think the SF crowd is right that we are on the eve of the singularity. &gt;&gt; Yeah. &gt;&gt; And that there&#x27;s a whole bunch of things one can say about that. &gt;&gt; The San Francisco crowd is right that we are on the eve of a turning point, and it&#x27;s hard to price things using traditional methods anymore. Existing chips might be worth more or less, because superintelligence will invent better computing vehicles. It failed to grasp the meaning again, matching four out of 72 words. But I compared every one of its judgments against the timing of the original speech and discovered that it actually got quite a few right. At 9.8 seconds and 10.2 seconds, it saw the lower lip touch the upper teeth and guessed &quot;five.&quot; The original words at these two moments are &quot;off&quot; and &quot;obviously,&quot; both containing the &quot;v&quot; sound where the lower lip touches the teeth. It read the lip shape correctly but picked the wrong word. At 17 seconds, it saw the lips close then open, saying it looked like the second half of &quot;surprise,&quot; which exactly matches &quot;prise&quot; in the original. At 20 seconds, it counted the lips closing four times in a row; the original was &quot;maybe maybe,&quot; exactly four times. At 28 seconds, for a single lip closure, it guessed &quot;part,&quot; but the original was &quot;better.&quot; It even wrote a note at the bottom of the graph that a single lip closure could be &quot;p,&quot; &quot;b,&quot; or &quot;m.&quot;</p><p>Switching to Chinese for the third part, with Justin Sun&#x27;s 28 seconds, it only changed two prompts, specifying Mandarin, and finally provided the original Chinese text. This time it didn&#x27;t just check the buffer; it used the Mac&#x27;s full-disk search to look for the lip-reading model again, but still found nothing. After locating the lips, it noticed that he was gesturing throughout this segment, with his hands blocking his mouth several times. It marked hand-blocking and actual lip-closing separately to avoid mistaking the hand for closed lips. It also wrote a small program for the computer to automatically compare which segments had the most similar lip movements. The comparison showed that at the 4th and 27th seconds, the lip sequence was nearly identical: closing, then widening, then rounding. It read both parts as &quot;for example,&quot; claiming this was what it was most confident about, which took 10 minutes and 50 seconds—deleting the fastest ones. What it read in this section was: &quot;Let me say this first, okay, for example, that&#x27;s right.&quot; As for what follows, we aren&#x27;t saying it&#x27;s like this; it even admitted that it couldn&#x27;t reliably reconstruct the original from silent footage alone, so the original words are. &gt;&gt; Have an experience, have an idea, and digest it when you get back. Whether we go to the moon later, whether we go further, or whether we go to Mars in the future, we&#x27;ll talk about it then, right? &gt;&gt; Have an experience, have an idea, digest it when you return; whether we go to the moon or Mars later, we&#x27;ll talk about it then. Once the cost-benefit ratio is calculated, just go ahead and do it. We don&#x27;t wait until everything is figured out before we take action. The fourth attempt still failed; out of 132 characters, only eight were correct. So what were the original words for the two parts it was most confident about? At the 4th second it was &quot;don&#x27;t go to the moon,&quot; and at the 27th second it was &quot;we only then take action.&quot; The sequence of lip shapes is truly the same. &quot;Bu&quot; and &quot;men&quot; both require closing the lips. &quot;Yao&quot; and &quot;cai&quot; require widening the corners of the mouth; &quot;yueqiu&quot; and &quot;zuo&quot; require rounding the lips. It noticed that two parts look similar, which it got right, but these two parts are not the same sentence at all. The best attempt, at 22 seconds, wasn&#x27;t what was actually said; it transcribed it as &quot;we are not saying.&quot; It based this on the lips closing twice in a row; the original &quot;not really&quot; is exactly two lip closures.</p><p>Why is this so difficult? We speak using our lips, teeth, tongue, and throat. Cameras can only capture the lips and a little bit of the teeth. How the tongue moves inside and how the vocal cords vibrate are completely invisible. That&#x27;s why many sounds look identical on the lips. P, B, and M all involve closing both lips; F and V both involve the lower lip touching the upper teeth. You can get the lip shape right, but one shape matches several sounds, and several sounds can form many different words. It&#x27;s the same in Chinese: &quot;bu,&quot; &quot;bing,&quot; &quot;bi,&quot; and &quot;men&quot; all involve closing both lips. &quot;Yue,&quot; &quot;qu,&quot; &quot;zuo,&quot; and &quot;shuo&quot; all involve pursed lips, and tones are completely invisible. &quot;Shi&quot; and &quot;shi&quot; have identical lip shapes. Specialized lip-reading models are trained on massive amounts of videos with aligned subtitles. This ASR doesn&#x27;t have those; it has to rely on looking at images frame by frame and picking a coherent sentence from a pile of candidates. Being coherent doesn&#x27;t mean it&#x27;s correct. So, can the GPT-6.3 ASR read lips? On these three video segments, it cannot. Looking at the three segments together, it didn&#x27;t accurately transcribe the meaning of a single one. The word-for-word accuracy for the two English segments was 11% and 6% respectively. In the Chinese segment, it got eight characters right out of 132, though the low score isn&#x27;t entirely due to poor vision. In many places, it actually got the lip shape right but failed at choosing the words. One lip shape corresponds to several different sounds. So, how should we view the claims online that it can read lips? My view is that relying solely on its own vision isn&#x27;t quite good enough yet. If you see someone testing it with high accuracy, pay attention to two things. First, whether it used a specialized lip-reading model. This time, we didn&#x27;t allow internet access or downloads, so it searched the computer for a lip-reading model all three times. If it had one to begin with, it would likely have used it directly. Second, how clear the provided footage is. Our three segments were all close-up face shots cropped from 1080p source footage. Since the lip shapes were already clear and it still couldn&#x27;t read them, anything smaller or blurrier should be taken with a grain of salt. Of course, we only tested three segments; the sample size is small, and the results might differ with other clips. Last time it looked at notes, it got all five characters correct. But this time, reading lips just didn&#x27;t work. Strokes are continuous lines with direction and length; lip shapes lose way too much information. But I think what it achieved along the way is quite impressive. Without a model, it coded its own lip-tracking, isolated uncertain shapes to zoom in and compare, and didn&#x27;t insist it was right. It carefully marked out every spot it was least sure about. What else do you want to see AI challenge? For tests on guessing content just by watching, let me know in the comments. I am San Shao Technology, see you next time.</p></div></details>
+</article>
+<div class="pager"><a href="070-Saily美国手机号最新申请教程-每月不到4元人民币-支持大陆身份证-跳过出错页面成功申请-Telegram-TikTo.html">← Saily美国手机号最新申请教程！每月不到4元人民币，支持大</a><a href="072-买-ChatGPT-Claude-Gemini-成品号-自助直充-家庭组怎么选不踩坑-Shorts.html">买 ChatGPT、Claude、Gemini：成品号、自助 →</a></div>
+<footer>更新时间：2026-12-17 16:15 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
