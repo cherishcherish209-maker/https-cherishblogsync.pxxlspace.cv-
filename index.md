@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-17 10:28 CST
+更新时间：2026-12-17 11:10 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -14,15 +14,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略](youtube-collections/004-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md)（2026-07-16）
 - [openai Skydive 开源替代品，freefall ，一天13k star ，实测](youtube-collections/005-openai-Skydive-开源替代品-freefall-一天13k-star-实测.md)（2026-12-16）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（359 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（361 条）
 
-追踪 59 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 61 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [半路极客（@halfgeek）](youtube-tracking/001-半路极客-halfgeek.md)（2026-12-17）
-- [极客指南（@geekzhinan）](youtube-tracking/002-极客指南-geekzhinan.md)（2026-12-16）
-- [Ricky情感（@natural_ricky）](youtube-tracking/003-Ricky情感-natural_ricky.md)（2026-12-16）
-- [Hush爬坡记（@hushjournal）](youtube-tracking/004-Hush爬坡记-hushjournal.md)（2026-12-16）
-- [Cloud Skills Matrix（@cloudskillsmatrix）](youtube-tracking/005-Cloud-Skills-Matrix-cloudskillsmatrix.md)（2026-12-16）
+- [三少科技（@san-shao）](youtube-tracking/001-三少科技-san-shao.md)（2026-12-17）
+- [ZAIHOUSE（@zaihouse-com）](youtube-tracking/002-ZAIHOUSE-zaihouse-com.md)（2026-12-17）
+- [半路极客（@halfgeek）](youtube-tracking/003-半路极客-halfgeek.md)（2026-12-17）
+- [极客指南（@geekzhinan）](youtube-tracking/004-极客指南-geekzhinan.md)（2026-12-16）
+- [Ricky情感（@natural_ricky）](youtube-tracking/005-Ricky情感-natural_ricky.md)（2026-12-16）
 
 ## [每日 YouTube 推送](daily-push/index.md)（249 条）
 
