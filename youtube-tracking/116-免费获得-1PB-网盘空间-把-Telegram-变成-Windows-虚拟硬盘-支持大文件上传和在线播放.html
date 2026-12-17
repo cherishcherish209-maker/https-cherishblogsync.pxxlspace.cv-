@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费获得 1PB 网盘空间？把 Telegram 变成 Windows 虚拟硬盘，支持大文件上传和在线播放！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>免费获得 1PB 网盘空间？把 Telegram 变成 Windows 虚拟硬盘，支持大文件上传和在线播放！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·科技自习室</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/mpzMvkkqikY" title="免费获得 1PB 网盘空间？把 Telegram 变成 Windows 虚拟硬盘，支持大文件上传和在线播放！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=mpzMvkkqikY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期介绍 Tele2Drive 工具，能把 Telegram 映射成 Windows 本地一块显示 1PB 的虚拟硬盘，拖入的文件存到 Telegram 云端，超过 2G 的文件会自动分片。视频完整演示了从 GitHub 下载安装、申请 Telegram API（App ID 与哈希）、扫码登录到文件双向同步的搭建过程，并提醒它更适合当临时网盘，不要存放重要资料。</p>
+<h2>要点</h2>
+<ul>
+<li>准备 Win10/Win11 与 Telegram 账号，从 GitHub 下载 Tele2Drive 的 Windows setup.exe 安装</li>
+<li>在 Telegram 开发者页面申请 API：手机号加验证码登录后进 Development Tools，平台选 Desktop，保存 App ID 与哈希（申请需较干净的网络/IP）</li>
+<li>在 Tele2Drive 填入 ID 与哈希后扫码登录；卡在灰色按钮多半要开本地代理 Tun 全局模式，二步验证账号需填密码，账号被封控需先解封</li>
+<li>本地网盘文件夹与 Telegram 私有频道一一对应、双向同步，包括「我的收藏」；默认每15分钟同步一次，也可点 Sync now 立即同步</li>
+<li>面板可统计文件/文件夹数与已用空间，可 Open In Explorer 打开网盘；作者建议只当临时网盘存不重要的视频图片，重要资料不要上传</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3383 字</span></summary><div class="transcript"><p>大家好，欢迎来到我的频道。今天呢给大家介绍一个把 Telegram 变成这个 Windows 虚拟硬盘的工具，就是这个 Tele2Drive。大家可以看一下，我这个电脑里面呢多出了一块 1PB 的这个硬盘，这里面呢就是这个软件映射出来的这个本地硬盘。我们把这个文件拖进去呢，就会存到这个 Telegram 这个云端。如果你上下的文件超过 2G，它这个超出的部分呢会进行自动分片。我们可以点击看一下，我这里面的硬盘上面呢已经上传了一些个图片，并且呢我这里还建了一个文件夹，这每个文件夹呢在这个 Telegram 中对应的就是一个频道。</p><p>好了，现在呢就让我们一起来搭建一下这个项目。我提前呢给这个项目写了一个博客，大家呢可以看我这个博客，然后呢结合我这个视频教程进行操作。首先呢我们看一下它这个项目的准备工作，我们要准备一个 Win10 或 Win11 的这个系统，然后呢一个 Telegram 账号，另外呢我们还需要去这个 GitHub 上面下载它这个项目。现在呢我已经来到这个项目的下载地址，我们往下拉可以看到这里面呢有一个 Windows 这个安装文件，我们下载这一个就可以了，下载这个 setup.exe 这一个安装文件。下载好之后呢我们需要安装一下这个客户端，大家呢按照这个步骤进行这个安装就可以了。</p><p>这个客户端安装成功之后呢，我们就需要去申请这个 Telegram 这个 API，因为呢我们是通过这个 API 对这个 Telegram 进行管理的。申请这个 API 呢大家需要准备一个好点的这个网络，如果你这个 IP 比较脏的话呢，它可能会提示申请不成功。这个申请 API 的过程呢我给大家演示一下。首先呢我们就来到它这个网址，然后呢在这里面输入你这个 Telegram 账号的手机号，然后呢点击下一步。然后呢这里面需要你填写这个验证码，这个验证码呢它会自动发送到你这个 Telegram 上，然后呢你把这个 Telegram 上面这个验证码填写到这里，然后呢点击这个登录。接下来呢就来了这个页面，然后呢我们点击这里面有一个 Development Tools，然后呢点击这个空白处，点击一下。接下来呢你就需要填写这个表单，然后呢这里面填写着一个 APP Title，然后呢填写这个 Short Name，另外呢这个描述里面你也可以填写一下。然后呢这一个平台这里面我们要注意，这里选择这个 Desktop。确认没有问题的话呢，你就可以点击这个创建了。创建好之后呢就会来到这样一个页面，我们可以看到这个 APP 这个 ID 还有这个哈希都已经给我们申请好了。它这个哈希呢默认是隐藏的，然后呢你点击这里面有个小眼睛可以进行查看。接下来呢我们就需要把这个 ID 还有这个哈希给它复制保存下来，保存到你的记事本里面。</p><p>这个 Telegram 这个 API 申请成功之后呢，我们就可以打开这个 Tele2Drive 这个软件，然后呢我们把这个 ID 还有这个哈希填写到这里面。接下来呢它就会让你登录一下，你把这个手机打开，然后呢用这个 Telegram 扫描一下它这个二维码进行登录。现在呢我们可以看到它就已经登录成功了。现在呢我给大家讲一下在登录过程中可能会遇到的问题。有的小伙伴呢输入这个 ID 和这个哈希之后呢，一直会停留在这个界面不往下走了，可以看到这个按钮呢也是灰色的，它就一直停留在这个界面。这是因为它这个软件呢如果连接的话需要使用这个代理，你最好呢把你这个本地的代理开启这个 Tun 模式，就是这个 Tun 全局模式。开启成功之后呢，你再填写一下这个 ID 和哈希，然后重新登录一下，应该就可以了。另外呢，如果你这个 Telegram 账号开启了二步验证呢，它这里面还会让你填写这个二步验证的密码，大家呢在这里面填写一下。有时候你填写完这个二步验证码之后呢，它可能会出现底下这个提示，这就证明了你这个账号它被封控了，你需要去解除一下这个封控。如果你真的出现这个问题呢，你可以去问一下这个 AI，它会告诉你怎么在这个频道里面解除一下封控。以上问题都解决之后呢，这个软件就可以登录成功了。</p><p>我们可以看一下它这个面板，它这里面呢是无限的一个空间，然后呢我之前在里面上传的一些个文件。这时候呢它还会在你这个电脑本地创建一个这种网盘，大家可以看到这个网盘呢显示是 1PB，然后呢你就可以点开这个网盘，像使用其他网盘一样往里面上传文件了。现在呢我就给这个网盘拖入一个文件试一下，我们在这个测试资源里面随便找一个资源吧，然后呢我们复制一下。可以看到现在呢已经上传上去了，它这里面呢会有一个进度条，走到头呢就已经证明刷新完成了。我们在这个网盘里面上传了一个视频之后呢，我们可以发现它这个 Telegram 中呢，这一个 Tele2Drive 它这里面有个频道，它这里面呢也是给我们上传的这一个视频。也就是说呢，我们这个 Telegram 和我们这个本地的网盘呢，它这个数据是同步的。</p><p>另外呢，如果你在这个网盘下面新建一个文件夹，比如说我这里面新建一个文件夹叫测试2，然后呢我们可以来到这个 Telegram，这个 Telegram 呢它这里面就会创建一个叫测试2的一个频道。如果你在这个频道里面上传一些文件呢，它也会同步到我们这个网盘之中的。我们在这里面上传一个图片，然后呢我们来到我们这个本地的网盘，接下来呢我们点开这个测试2，现在呢它提示这个文件夹是空的，接下来我们怎么做呢？我们点开这个客户端，然后呢第二项有一个同步，然后呢我们就给它同步一下就可以了。可以看到这里面呢有两个这个频道，我们可以同步一下。好了，已经同步完成了。现在呢我们再次来到这个测试2这个文件夹，然后呢我们刷新一下，可以看到这里面呢已经有一张图片了，就是我们刚才在这个频道里面上传的这张图片。同样的操作，如果我们给这个文件夹上传一个图片呢，它也会在这个频道里面进行显示。比如说就给它来一个文档吧，然后呢我们在这里面粘贴一下。接下来呢我们来到我们这个频道，可以看到它这里面呢已经有一个新建文本文档的这个资源了。也就是说呢，它这个 Telegram 和我们这一个网盘，它是这个同步的一个关系。你可以在里面建立任意数量的文件夹，然后呢对应的 Telegram 就会有对应的频道被新建，当然了这些频道都是私有的频道。</p><p>另外呢，这个 Telegram 上面自有的一些频道，比如说这一个我的收藏这个频道，你如果在这个频道里面上传这个文件呢，它也会同步到我们这一个网盘中。我们可以在这个我的收藏这里面上传一张图片试一下。我们上传这个第三张图片，然后呢我们打开。接下来呢我们就来到我们这一个文件夹，它这个文件夹呢现在就是 Telegram 自带的文件夹，是这一个。打开之后呢就是这个我的收藏这里面，然后照片，它现在还没有，这就需要我们去同步一下，点击这个同步就可以了。它这个同步呢你可以设置，它默认是每隔15分钟同步一次，你想立即同步的就点击这个 Sync now。好了，现在呢我们可以发现，我们这一个文件夹下呢就有我们刚才上传这张图片了，第三张这个大海的图片。</p><p>当然呢这个软件还有许多其他的选项，你可以点击这个 Options，它这里面呢有许多选项，你可以自己研究一下。我这里呢只给大家演示一下这个文件的同步，告诉大家这一个原理。因为录制课程的原因呢，不可能给大家把所有的选项都讲一遍，大家自己研究一下吧，最重要的就是这一个同步的功能。接下来呢我们看一下它这个主面板，它这主面板呢有统计有几个文件、有几个文件夹、用了多少空间，它都会给你显示出来。另外呢我们还可以点击这个 Open In Explorer，点开它就会打开我们本地的这一个网盘，十分的方便。</p><p>好了，到现在为止呢，我就给大家讲了一下这个 Tele2Drive 它这个项目的搭建和使用。它这个项目呢可以把这个 Telegram 变成这个 Windows 本地的一个网盘。这个网盘呢我建议大家可以当做一个临时的网盘使用，可以上传一些不太重要的视频、图片，重要的资料呢大家最好不要往上传。好了，今天呢就给大家讲这么多，大家如果感兴趣的话呢就来搭建一个这种项目。今天的课程就到这里，希望大家呢能够喜欢我的频道，多多点赞订阅，感谢大家的收看。</p></div></details>
+</article>
+<div class="pager"><a href="115-DeepSeek-V4-1-Flash-1214-重磅发布-免费开源-实力究竟怎么样-一起来实测下-附最新模型下载-本地.html">← DeepSeek V4.1 Flash 1214 重磅发布！</a><a href="117-FlClash-加了直连规则反而打不开-先怀疑-DNS-Windows-避坑实测.html">FlClash 加了直连规则反而打不开？先怀疑 DNS！Wi →</a></div>
+<footer>更新时间：2026-12-17 13:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
