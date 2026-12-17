@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-> cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取。更新时间 2026-12-17 16:51 CST。先读 /index.md 总索引，或 /data.json 机器可读汇总；每条有 Markdown 与 HTML 文章页两个版本。
+> cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取。更新时间 2026-12-17 21:58 CST。先读 /index.md 总索引，或 /data.json 机器可读汇总；每条有 Markdown 与 HTML 文章页两个版本。
 
 ## YouTube 收集
 
@@ -21,6 +21,10 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 ## 抖音追踪
 
 关注博主十月Archive、写域等抖音视频，含概括、要点与全文转写稿。 共 11 条。索引：/douyin/index.md，文章库列表页：/douyin/index.html
+
+## Bilibili 追踪
+
+追踪 1 位 UP主（柏拉图梦见电子羊），含概括、要点、全文转写稿、原视频/文章链接与评论区要点概括，待补的如实标注。 共 1 条。索引：/bilibili/index.md，文章库列表页：/bilibili/index.html
 
 ## 机器可读
 

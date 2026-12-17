@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI发布的Skydive，是今年最被低估的技术，具身行业要被借过了... · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html" class=on>Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Bilibili 追踪</a></div>
+<article>
+<h1>OpenAI发布的Skydive，是今年最被低估的技术，具身行业要被借过了...</h1>
+<div class="meta"><span class="tag">Bilibili 追踪</span><span>2026-12-15</span><span>柏拉图梦见电子羊</span></div>
+
+<a class="orig-btn" href="https://www.bilibili.com/video/BV1mcUuzVE2U/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者认为，OpenAI发布的Skydive是今年最被低估的技术，它能以毫秒级延迟实时操控电脑，解决语音操作电脑的问题。作者进一步认为，这项技术会让电脑变成数字员工，并作为具身智能的前置技术，对具身智能行业形成降维打击。</p>
+<p>UP主：柏拉图梦见电子羊</p>
+<p>原视频：https://www.bilibili.com/video/BV1mcUuzVE2U/</p>
+<p>UP主空间：https://space.bilibili.com/271283277</p>
+<p>文章链接：简介里没有附文章/相关链接。</p>
+<h2>要点</h2>
+<ul>
+<li>Skydive能实时读取音视频流，在执行动作的同时持续观察环境，用户话还没说完模型就可以开始执行，用户也可随时打断、纠正或改变任务；其延迟降到毫秒级，1分钟能点击鼠标322次，比之前快了26倍。</li>
+<li>对普通人来说它只是速度快一点且Token消耗更多，但作者认为它可能是计算机交互的革命；对盲人、残疾人和习惯语音输入的人来说，电脑操作问题已被解决，OpenAI还演示了患有肌肉萎缩症的电影创作者Danny Kurzman用它语音操作视频剪辑软件。</li>
+<li>作者称，电脑可以变成全能的数字员工，用户说话派活后它能自己完成，且智力比普通人高；随着模型升级，所有靠操作电脑能完成的工作明年都很危险。</li>
+<li>作者称它是具身智能的前置技术，能操作电脑也就能操作机器人和机械臂；此前大模型已涌现无示范操作机械臂的能力，后来兴起的机器人操作智能体主要受限于大模型执行速度太慢，而现在这个问题已经解决。</li>
+<li>作者预测，2027年也许能看到通用大模型真正取代VLA、WAM之类的具身模型；结合OpenAI最近在国内开了一家供应链公司，作者认为它明年会在机器人领域发力，到时候很多具身模型可以不用再做了。</li>
+<li>作者认为现在的具身模型毫无智能、毫无泛化能力，只能做底层的运动控制和操作；做机器人本体的公司暂时不慌，因为OpenAI短期内应该不会做出机器人硬件，可以用别的机器人接入它的模型。</li>
+</ul>
+<h2>简介</h2>
+<p>skydive能实时读取音视频流，模型在执行动作的同时持续观察环境，用户话还没说完，模型就可以开始执行，用户可以随时打断、纠正、改变任务，延迟降还到了毫秒级，一分钟能点击鼠标322次，比之前快了26倍。</p>
+<p>配合上RUA，这将是对具身行业的降维打击，又一个行业被借过了。</p>
+<h2>评论区要点概括</h2>
+<p>在共513条评论中已收集的39条置顶、热门、最新及楼中楼样本里，最高赞评论吐槽标题中“最被低估”的说法，UP主则回应称讨论度确实不大、但技术前景很大。样本中多条评论以调侃方式讨论大模型实时控制机器人对具身智能路线和从业者的冲击，也出现了对延迟、技术路线及就业影响的不同看法。</p>
+<p>评论共 513 条，已收集 39 条（置顶/热门/最新及楼中楼样本）。</p>
+<ul>
+<li>标题争议与UP主回应：最高赞评论（670赞）称“前天发布今天就最被低估了，取标题这一块”；UP主回复（175赞）称“确实讨论度不大啊，但技术前景其实很大”。</li>
+<li>高赞梗与情绪：155赞评论称其为“霍金模拟器”，另有评论指出霍金没法说话，UP主回复称是“反向霍金”；置顶评论（140赞）用遥操采集、清洗数据、VLA微调24w步、挑ckpt、DAgger纠偏、固定条件下录demo等流程，对比“直接用大模型毫秒级实时控制机器人”，并有“贾维斯，我拉裤裆了”等调侃。</li>
+<li>对具身行业冲击的看法：有评论称身边讨论度很大、“哀鸿遍野”，也有评论担心具身从业者失业、相关研究生专业危险；Metaphor715认为做VLA、WAM的具身大脑初创公司“都得完蛋”，并提出未来壁垒将是算力、原矿、能源等重资产，本体门槛更低。</li>
+<li>技术质疑与补充信息：有评论询问是本地还是联网，并称若靠联网接入GPT就能达到这种效果，具身智能便没什么事了；登峰造极CPA表示不太相信LLM的延迟可以直接做具身，认为需要H-JEPA之类。UP主回复称是联网的、这种级别的模型不可能本地，且Skydive延迟已经很低、以后还有下降空间。</li>
+<li>UP主对行业格局的判断：UP主称做具身硬件还行、不看好做具身模型的公司，本体做得比较好的也许还有活路；同时提到国内有制造业优势、具身离商用还有一段距离且短期利润不多，并回复称世界模型大概率是错误路线。</li>
+<li>宏观延伸讨论：Metaphor715与UP主讨论了AGI实现后的经济体系、文明级革命、岗位被取代的阵痛期及社保保障，并多次提到“大睡觉”；UP主还称AI领域三个月后是什么样都很难想象。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2068 字</span></summary><div class="transcript"><p># OpenAI发布的Skydive，是今年最被低估的技术，具身行业要被借过了...</p><p>&gt; 全文转写稿：本地 faster-whisper small 语音识别生成，带时间戳；识别未校对，英文专名与同音词可能有误（如「具身」可能被识别为「巨声」等），请以原视频为准。</p><p>&gt; 原视频：https://www.bilibili.com/video/BV1mcUuzVE2U/</p><p>**[00:00]** OpenAI发布的Skydive可以毫秒级实施操控电脑</p><p>**[00:03]** 这绝对是今年最被低估的技术</p><p>**[00:05]** 不仅彻底解决电脑操作问题</p><p>**[00:07]** 还会降为打击具身智能行业</p><p>**[00:09]** Skydive能实施读取音视频流</p><p>**[00:11]** 模型在执行动作的同时持续观察环境</p><p>**[00:14]** 用户话还没说完</p><p>**[00:15]** 模型就可以开始执行</p><p>**[00:16]** 用户可以随时打断纠正改变任务</p><p>**[00:18]** 延迟还降到了毫秒级</p><p>**[00:20]** 1分钟能点击鼠标322次</p><p>**[00:22]** 比之前快了26倍</p><p>**[00:23]** 这个对普通人来说只是速度快一点</p><p>**[00:26]** Token消耗还多</p><p>**[00:27]** 但它可能会是计算机交货的革命</p><p>**[00:29]** 应用前景很大</p><p>**[00:30]** 2018年罗云号发布TNT的时候</p><p>**[00:32]** 语音操控电脑被全网群吵</p><p>**[00:34]** 还诞生了经典的你吵到我用TNT了</p><p>**[00:36]** 8年之后OpenAI实现罗云号</p><p>**[00:38]** 梦想中的自己</p><p>**[00:39]** 它可以几乎无言迟地用语音操控电脑</p><p>**[00:41]** 对盲人、残疾人和习惯语音输入的人来说</p><p>**[00:44]** 电脑操作的问题已被解决</p><p>**[00:46]** OpenAI还演示一位换有肌肉伪缩症的电影创作者</p><p>**[00:48]** Danny Kurzman</p><p>**[00:49]** 使用Skydive语音操作视频剪辑软件</p><p>**[00:52]** 但同一项技术让一部分人重获工作的能力</p><p>**[00:55]** 也会让另一部分人失去工作</p><p>**[00:57]** 你的电脑可以变成一个全能的数字员工</p><p>**[00:59]** 你跟他说话就能派活</p><p>**[01:01]** 让他自己去完成</p><p>**[01:02]** 而且智力还比普通人高</p><p>**[01:03]** 随着模型的升级</p><p>**[01:04]** 所有操作电脑能完成的工作</p><p>**[01:06]** 明年都很危险了</p><p>**[01:08]** 再进一步</p><p>**[01:08]** 它是巨声智能的前置技术</p><p>**[01:10]** 能操作电脑</p><p>**[01:11]** 那把鼠标键盘换成是机器人和机械臂</p><p>**[01:13]** 也一样可以操作</p><p>**[01:15]** 实际上早在9月份GPD6S出来</p><p>**[01:17]** 这已经开始涌现操作机器人的能力了</p><p>**[01:19]** 无示范操作机械臂</p><p>**[01:20]** 成功率比很多巨声模型都高</p><p>**[01:22]** 后面又进一步兴起了RUA机器人操作智能体</p><p>**[01:25]** 让大模型像操作电脑一样操作机器人</p><p>**[01:27]** 但是RUA最大的问题是</p><p>**[01:29]** 大模型执行速度太慢</p><p>**[01:31]** 放在真实场景里不太实用</p><p>**[01:32]** 现在这个问题已经解决了</p><p>**[01:34]** 2027年也许我们可以看到</p><p>**[01:36]** 通用大模型真正取代VLA和WAM之类的</p><p>**[01:38]** 巨声模型了</p><p>**[01:39]** 在结合Openinga最近在国内</p><p>**[01:41]** 开了一家供应链公司</p><p>**[01:43]** Openinga明年会在机器人领域发力了</p><p>**[01:45]** 到时候很多巨声模型真的可以不用再做了</p><p>**[01:47]** 现在的巨声模型可以说是毫无智能</p><p>**[01:50]** 毫无泛化能力</p><p>**[01:50]** 只能用来做底层的运动控制和操作了</p><p>**[01:53]** 做机器人本体的公司倒是暂时不慌</p><p>**[01:55]** 毕竟Openinga短期内应该不会有机器人硬件做出来</p><p>**[01:58]** 到时候用别的机器人接入它的模型就可以了</p><p>**[02:01]** 巨声智能的GPT时刻很快就要来了</p><p>**[02:03]** 只不过它不是由巨声公司来实现的</p><p>**[02:06]** 大模型要借过一下巨声领域了</p><p>**[02:08]** 我是博拉同参见电子扬</p><p>**[02:09]** 点赞关注收藏</p><p>**[02:10]** 看懂AI时代的人和事儿</p></div></details>
+</article>
+<div class="pager"><span></span><span></span></div>
+<footer>更新时间：2026-12-17 21:58 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
