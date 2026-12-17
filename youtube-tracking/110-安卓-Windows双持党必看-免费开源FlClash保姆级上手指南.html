@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安卓/Windows双持党必看：免费开源FlClash保姆级上手指南 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>安卓/Windows双持党必看：免费开源FlClash保姆级上手指南</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·安迪跨境 Andy Cross Border</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/k45yah-F0G8" title="安卓/Windows双持党必看：免费开源FlClash保姆级上手指南" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=k45yah-F0G8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期介绍免费开源的 FlClash：安卓与 Windows 同一套界面（mihomo 内核、无 iOS 版），从 GitHub 官方下载、导入订阅、选低延迟节点到开启规则模式完整演示，并分享实测的分流与排坑经验。看点在于两个真实踩坑——直连规则打不开多半是海外 DNS 解析问题、安卓本地 YAML 导入路径报错，以及对机场订阅链接与自研客户端取舍的判断。</p>
+<h2>要点</h2>
+<ul>
+<li>下载只认 GitHub 官方仓库：安卓选 arm64 包、Windows 选 windows-amd64 包（portable 免安装版不用选），慎用下载站/群转发安装包</li>
+<li>导入订阅后在代理页选 Proxy 主开关测延迟挑低延迟节点，仪表盘出站模式日常固定用规则模式（国内直连、国外走节点），全局仅临时试、直连用于排查</li>
+<li>安卓分流可在扩展里加 GEOIP,CN,DIRECT 给国内流量加保险；GEOIP 看 IP 所在地不看域名归属，请求列表可验证是否生效</li>
+<li>Windows 日常开系统代理即可，游戏/命令行等不读系统代理的软件再开虚拟网卡接管全部流量</li>
+<li>排坑：加直连规则反而打不开先怀疑 DNS，用扩展脚本给直连域名指定国内 DNS；粘贴脚本前先删编辑器自带三行模板，且无全局脚本、换配置要重选；安卓本地 YAML 放 Download 根目录再导入</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2066 字</span></summary><div class="transcript"><p>安卓手机用一个客户端，Windows电脑又用另一个，界面不一样，设置还得学两遍，这是很多朋友的日常。这一期给大家介绍FlClash，它安卓和电脑是同一套界面，学一次，两边都能用。今天我从下载、导入订阅、开规则模式，到两个我踩过的坑，一次讲清楚。</p><p>FlClash是开源免费的Clash客户端，内核是mihomo，也就是以前的Clash Meta，支持的协议很全。界面分四块：仪表盘管启动和模式，配置管订阅，代理页选节点，工具里放设置。它没有iOS版，苹果手机的朋友继续用小火箭，前面有专门的一期。</p><p>下载只认GitHub官方仓库FlClash的发布页。最近他的仓库名字变了，下载的时候看这里的星最多就对了。点击这里最新的版本，安卓手机选文件名带arm64的安装包，绝大多数手机都是这个；Windows选windows-amd64的安装包，portable是免安装版，不用选。搜索引擎里的下载站和群里转发的安装包，建议谨慎使用。代理客户端接管的是你全部流量，来源干净很重要。</p><p>装好FlClash后打开软件，先导入订阅。现在很多机场为了保护自己已经没有订阅链接，大都是自研客户端。上一期视频我有介绍Roxi机场，他家除了有自研客户端以外，还有订阅链接可供使用，只不过订阅链接的节点没有自研客户端的节点多而已。如果你要使用，还是建议用他的自研客户端，节点多也更稳定。具体如何使用可以看我上期视频，本次只是做订阅链接的使用演示。</p><p>我们复制Roxi的订阅链接，在FlClash配置页右上角添加配置，选择链接，将Roxi订阅链接粘贴到链接这里，名称可以随便起一个，这里就填Roxi，提交，导入成功。配置页会出现带有Roxi名字的订阅卡片，上面有流量用量和到期时间，要选中这个卡片。点击代理，可以看到Roxi已经提前预设好了几个策略组。如果想要使用专门的策略，还是自己在他家的自研客户端上设置选节点才精准。先选择Proxy这个主开关，测下延迟，选一个延迟低的节点。</p><p>回到仪表盘，出站模式选择规则模式。规则模式的意思是国内流量直连，国外流量走节点，日常一直放在这里，不用切来切去。全局模式是所有流量都走代理，国内网站也要绕一圈，又慢又费流量，一般只在个别网站规则模式打不开的时候，临时切过去试一下。直连就是全部直连，等于代理没开，排查问题的时候用得上。然后点这里的启动按钮，第一次启动，安卓会弹VPN授权，点允许就可以上外网了。</p><p>接下来是我在安卓上实测的分流设置。很多订阅自带规则其实已经能分流，我在扩展里多加了一条规则：GEOIP,CN,DIRECT，意思是中国大陆的IP全部直连，其余流量跟随配置走节点，算是给国内流量再加一道保险。加完我打开请求列表验证过：谷歌的请求走节点；有个谷歌的静态资源请求解析到了国内缓存节点，就走了直连。GEOIP看的是IP所在地，不看域名归谁，这正好说明这条规则真的生效了。这一条规则，博客图文版里有现成的，照着加就行。</p><p>电脑端操作和手机基本一样，区别在两个开关：系统代理和虚拟网卡。日常上网开系统代理就够了。有些软件不读系统代理，比如部分游戏和命令行工具；遇到浏览器能翻、某个软件不行的情况，把虚拟网卡打开，它会接管全部流量。</p><p>然后讲我在Windows上踩到的一个真实的坑。我给甲骨文控制台加了直连规则，结果加完反而打不开，页面报连接被关闭；把代理关掉、纯直连打开却正常。后来定位下来，是订阅自带海外DNS给直连域名解析出了不对的地址。我的解决办法是给配置加一个扩展脚本，给这几个直连域名指定国内DNS，改完甲骨文控制台就正常了。要是遇到加了直连规则反而打不开，先怀疑DNS，不一定是规则写错了。</p><p>加脚本的时候有个细节：编辑器里自带三行模板文字，粘贴之前先全选删掉，再粘贴脚本，不然脚本不生效。还有一点，FlClash没有全局脚本，换一份新配置，要重新给这份配置选一次脚本，这个我一开始也漏过。脚本在博客图文版里，照着做就行。</p><p>安卓这边再补一个我踩过的小坑：用本地YAML文件导入配置的时候，如果从最近文件里选，可能会报找不到路径的错误。把文件放到Download根目录，再从那里选，就正常了。用订阅链接导入的朋友不用管这一条。</p><p>最后总结：安卓加Windows双设备、想学一次用两边的朋友，FlClash很合适，界面干净，上手快。只用苹果手机的，继续小火箭；电脑上已经把Clash Verge用顺手的，也不用换。客户端没有绝对的好坏，顺手、稳定、规则模式跑通，就是适合你的。</p><p>有个关注点：为什么现在机场都很少带订阅链接了？因为容易受到攻击，即使带了订阅链接，也没有那么稳定。所以如果你手里有稳定的订阅链接，那么你用FlClash、小火箭、Clash Verge等客户端，肯定比机场自研客户端要好用；如果你使用的是机场，那么还是建议使用机场自带的客户端，节点多，稳定。</p><p>这一期的图文版在博客，脚本和规则都在里面，链接放简介和置顶评论，全部邀请码合集也在博客。觉得有用的话点个订阅，我们下期见。</p></div></details>
+</article>
+<div class="pager"><a href="109-Lauren-Tan-土豆姐-狂暴式提示词-一期看懂.html">← Lauren Tan 土豆姐「狂暴式提示词」，一期看懂</a><a href="111-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.html">ChatGPT Plus 免费领一个月！0元开通保姆级教程｜ →</a></div>
+<footer>更新时间：2026-12-17 10:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

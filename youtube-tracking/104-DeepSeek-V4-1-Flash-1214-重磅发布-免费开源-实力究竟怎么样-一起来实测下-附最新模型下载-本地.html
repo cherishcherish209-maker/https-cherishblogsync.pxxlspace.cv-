@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4.1 Flash 1214 重磅发布！免费开源，实力究竟怎么样？一起来实测下，附最新模型下载、本地部署！ | 零度解说 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>DeepSeek V4.1 Flash 1214 重磅发布！免费开源，实力究竟怎么样？一起来实测下，附最新模型下载、本地部署！ | 零度解说</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·零度解说</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/aUfa0vnj-HA" title="DeepSeek V4.1 Flash 1214 重磅发布！免费开源，实力究竟怎么样？一起来实测下，附最新模型下载、本地部署！ | 零度解说" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=aUfa0vnj-HA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>零度解说实测 DeepSeek 新发布的开源模型 V4.1 Flash 1214：官方主打智能体能力，可并行调用多个工具、减少人工介入，跑分五项核心测试全面提升，SWE 编程测试甚至超过竞品拿下第一。视频演示了用 Locmodel 一键本地部署（内存需 64GB 左右），并用 3D 鹈鹕骑自行车、FPS 射击游戏等案例实测编程能力——简短提示词做出的游戏很粗糙，但换上详细提示词后生成的 FPS 游戏在场景、枪械建模和射击手感上都相当精致。最后还展示了让 AI 编写全自动视频粗剪工具，以及网友用模糊提示生成 3D 海岛、Blender 场景等案例，并提醒网上也有失败案例，需自己实测判断。</p>
+<h2>要点</h2>
+<ul>
+<li>DeepSeek V4.1 Flash 1214 已开源发布到 Hugging Face，可下载、网页/App 使用或 API 调用，核心升级是智能体并行调用工具、更自主更省力</li>
+<li>官方跑分五项核心测试全面提升，科学类得分约为上一代 4 倍，SWE 编程测试超过竞品拿第一，但作者强调实际体验更重要</li>
+<li>本地部署：内存 64GB 左右可用 Locmodel 一键部署（也有量化版），或用 llama.cpp、Ollama；非海外环境需先解决外网或手动导入模型</li>
+<li>实测对比鲜明：3D 鹈鹕骑自行车单文件实现且细节精致；简短提示词生成的 FPS 游戏画面简陋，详细提示词经近半小时生成后场景、光影、射击反馈和敌人 AI 都很完整</li>
+<li>还演示了让 AI 编写按音频内容自动粗剪口播视频的工具，并汇总网友的 3D 海岛、Blender 指环王场景等案例，同时提醒有失败案例、需自行实测</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3511 字</span></summary><div class="transcript"><p>【语音识别转写，未逐字校对；专名已按视频标题与简介校正，如 DeepSeek、Hugging Face、Locmodel、鹈鹕等】</p><p>[00:00] 大家好，这里是零度解说。就在刚刚，DeepSeek 再次迎来重磅更新，正式发布了最新的开源模型 DeepSeek V4.1 Flash 1214。这次更新的核心，用官方的四个字来概括就是：更自主、更省力。目前这款最新的开源模型已经发布到 Hugging Face 上，任何人都可以下载使用，也可以通过网页端、手机 App 或者通过 API 来调用。</p><p>从官方公布的数据来看，这次 DeepSeek 重点强化了智能体能力，可以并行调用多个工具，在速度、长度基本不变的情况下，大幅缩短整个任务的执行时间。简单来说，就是给它布置一个复杂任务，它现在可以同时干好几件事情，而且中途需要你插手的地方也更少。通过目前公布的数据来看，它的综合性能已经可以媲美体量数倍于它的开源大模型，虽然距离顶级的闭源模型仍有一点差距，但在性价比和模型能力上都相当有竞争力。</p><p>从这组跑分来看，新版的 DeepSeek V4.1 Flash 1214 五项核心测试都有了全面提升，其中科学类得分更是达到上一代的 4 倍左右。而且更难得的是，在 SWE 编程测试中，它甚至超越了 GPT 和 Claude Opus，直接拿下了本轮测试的第一名。当然跑分归跑分，实际体验才是我们最关心的，接下来我们就通过几个实测案例，来看看这最新版本的 DeepSeek V4.1 Flash 1214 到底怎么样。</p><p>[01:25] 好，在开始之前，首先我们需要打开零度博客上这篇文章，链接会放到视频下方。打开以后往下拉，上面有这次所需的全部资料，包括开源模型下载、本地一键部署工具、测试案例的提示词等等，都可以在这里获取。</p><p>先说第一步：如果你的内存是 64GB 或者更高的，那么可以通过下方链接来下载开源模型进行本地部署，因为它的开源模型已经公布到 Hugging Face 上了，同时量化版也一起同步发布，越狱版的话到时候我也会同步更新到这篇文章里。如果你的硬件达标的话，那么你可以在自己电脑上来进本地部署。这个一键部署的话，我们这次同样使用这款 Locmodel 来进行本地部署就可以了，非常适合新手，也非常方便。当然你也可以通过 llama.cpp 或者 Ollama 进行部署，这个就看你自己喜欢哪个用哪个就可以了。</p><p>然后现在我们点击前往打开它，去下载一下。打开以后，在上方这里我们选择对应版本，比如我这里选 Windows 版本，点击下载。下载好以后，先打开它去安装一下，默认安装就可以了。安装好以后我们打开它，启动一下。下载安装好 Locmodel 以后，先点左上方有个「模型」，打开以后上方有一个 Hugging Face，接着回到刚才的文章里，复制一下 DeepSeek V4.1 Flash 1214 的下载地址，点击复制。复制好以后我们粘贴进来，直接下载就可以了。只要内存是 64GB 或更高的，就可以本地跑起来，到时候直接下载安装就可以了。当然这里需要注意一下，如果你不在海外的话，需要先解决外网环境，或者你把模型从 Hugging Face 下载好以后，通过上方导入按钮来导入这个本地模型就可以了。</p><p>[03:00] 然后先来测试一道 AI 编程界非常经典的考题，就是鹈鹕骑自行车。不过这次我把难度再往上提一提，我们直接挑战的是 3D 版本。我们先把这个提示词复制出来，点击 Copy，复制好以后粘贴进来，让它发送一下，这样它就开始了，我们稍等一会。这个写代码的过程我就快速跳过了，否则的话视频太长了。好，过几分钟以后，它就终于完成了，我们现在看一下效果怎么样。这画面非常精致，大家仔细看一下，这个鹈鹕踩踏板的动作、随风飘动的围巾，甚至连鹈鹕肚子上的肉都在抖动。</p><p>这道题它主要是考验模型的空间推理、三维建模以及物理运动模拟能力。看似简单的一个骑车动作，但实际上它涉及了大量复杂的数学计算，尤其是鹈鹕身体各个关节和自行车机械结构之间的协调配合，非常考验 AI 的综合编程能力。最离谱的是，这整个三维画面它仅仅通过一个 HTML 文件就能实现，而且还能 360 度自由旋转、加速奔跑，观看都没问题，一次就搞定了，而且非常不错，流畅度非常高。</p><p>[04:02] 接下来来测试一下这个模型对简短提示词的理解和完成能力。比如现在我输入一个简单的要求，就让它帮我编写一个 FPS 射击游戏，一切要极致、解释速度。写好要求以后我们发送一下。好，它就开始了，我们来看一下效果怎么样，看它最终的成品能否让我们满意。只过了一分钟不到，它就完成了，这个代码不多，看它提示是简单的话，速度就开始泛滥了，估计质量也不会高到哪里去。我们先直接运行一下，看效果怎么样。果不其然，这效果只能说一般般吧，这个游戏画面和枪支模型非常简陋，就像是毛坯房，几乎没有什么好看的地方。但是有一说一，功能它都按要求实现了，这个射击反馈也还可以，只不过这游戏的 UI 做得很粗糙。看来要想让这个 AI 输出的结果更加完美的话，我们必须从提示词下手。</p><p>现在我们就通过 Locmodel 上这个 Agent，来调用这个 DeepSeek V4.1 Flash 模型。接下来我们创建一个工作文件夹，打开以后，在桌面上先建一个工作文件夹，选择命名一下。命名好以后我们选择它，选择以后，拿出我准备的更详细的提示词，让它重新生成一个超逼真的 FPS 射击游戏。这个提示词我也会放到零度博客上，需要的话可以去获取。它就开始了，稍等一会，这个过程我就快速跳过了，因为这个提示词非常详细，这个游戏写代码的过程应该需要小半个小时。</p><p>好，过了将近半个小时，它终于完成了。我们先打开看一下，进入以后可以看到，这个就是它当前写入工作文件夹里的一个游戏代码了。然后先打开启动文件，打开以后可以看到，它是可以正常打开的。然后我们最大化一下，再试一下。打开以后是可以正常打开的。打开这个游戏，说句实在话，看到游戏内容我真的有点怀疑，是不是搞错了，这真的是 DeepSeek 写出来的吗？这整个游戏场景，无论是建筑的纹理、环境的光影，还是枪械的建模，都比我预想的要精致很多。不过最让我惊喜的，还是它的射击手感，这种开枪时的震动、枪口的火光，还有击中物体以后的溅射效果，再配合战斗音效，打击感相当到位。</p><p>我们现在切换把武器来试一下这个效果，也是相当可以，射击手感非常不错，几乎可以媲美 3A 级的效果了。再试下手雷的效果，哦，这效果可以啊，这火焰、浓烟、碎片，还有整个画面的震动，细节处理得非常不错。而且里面敌人还会主动追击和攻击，也有完整的生命值、弹药，还有计分系统。要知道，这只是通过一段几百字的提示词，就可以让这个 DeepSeek 生成一个非常精美的游戏。就这次的表现来讲，它的编程能力确实有点让我刮目相看了。</p><p>[06:40] 当然测试游戏代码只是其中的一个部分，我们还可以测试更复杂的项目。比如现在我让它帮我编写一个全自动的视频音频编辑器，这个对于口播视频的博主来说是非常实用的。因为我们平时录制视频的时候，口播内容不是一次就能搞定的，很多时候我们会说错，或者出现重复的音频内容，这在后期剪辑视频的时候，这些我们是全手动编辑的，非常消耗时间。但是现在，我让这个 AI 帮我编写一个根据音频内容进行全自动粗剪视频的工具，它一下就搞定了，直接帮我编写、设计出一个全自动的视频粗剪工具。等到录完视频以后，就可以自动剪辑、自动删除出错、重复的口播内容，这样可以大大减少我们后期视频的剪辑时间。所以说有了 AI 以后，很多软件都可以直接让它帮你编写。</p><p>当然网上也有很多用户，通过使用这个最新的 DeepSeek V4.1 Flash 来做测试。比如就是使用极其模糊的提示，直接用 Three.js 手搓一座 3D 海岛，还能周围循环、6 个机位，还有自带海浪、海鸥的音效，效果相当不错。还有像这个，这个也是用 DeepSeek V4.1 Flash 1214 生成的 3D 鹈鹕骑自行车动画，效果相当可以，感觉至少有 GPT 的水平。还有这个案例更厉害，没有使用 MCP、没有外部 3D 资产、零预设配置，只需通过一条提示，就能生成一个完整的 Blender 工程文件，从零手搓出《指环王》里的经典场景。</p><p>当然网上也有失败的案例，这个就需要大家自己判断、自己去实测吧，到底是骡子是马，拉出来溜溜便知。今天视频所用的全部资料、它们的下载链接，我都放在视频下方了。</p></div></details>
+</article>
+<div class="pager"><a href="103-WIN-FREE-SONU-NIGAM-CONCERT-TICKETS.html">← 🎤🔥 WIN FREE SONU NIGAM CONCERT</a><a href="105-免费获得-1PB-网盘空间-把-Telegram-变成-Windows-虚拟硬盘-支持大文件上传和在线播放.html">免费获得 1PB 网盘空间？把 Telegram 变成 Wi →</a></div>
+<footer>更新时间：2026-12-17 10:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

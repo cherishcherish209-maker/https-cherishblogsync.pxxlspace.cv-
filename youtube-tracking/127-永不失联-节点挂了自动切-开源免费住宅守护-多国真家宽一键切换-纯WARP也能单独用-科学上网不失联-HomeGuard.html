@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>永不失联！节点挂了自动切！开源免费住宅守护，多国真家宽一键切换，纯WARP也能单独用，科学上网不失联 | HomeGuardian · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>永不失联！节点挂了自动切！开源免费住宅守护，多国真家宽一键切换，纯WARP也能单独用，科学上网不失联 | HomeGuardian</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·科技共享</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/66eOYVhqXUo" title="永不失联！节点挂了自动切！开源免费住宅守护，多国真家宽一键切换，纯WARP也能单独用，科学上网不失联 | HomeGuardian" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=66eOYVhqXUo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频实测开源免费工具「住宅守护」（HomeGuardian）：免安装、解压双击即用，先连纯 WARP，再一键开启多国住宅（家宽）IP，当前节点断开时可自动切到备用线路。作者演示切换日本东京与韩国住宅 IP 并检测纯净度，又介绍了多 WARP 账户、端点订阅与前置代理链式加速等设置，定位是注册 Claude 等账号时更稳、日常科学上网不失联。</p>
+<h2>要点</h2>
+<ul>
+<li>双开关设计：纯 WARP 可单独使用，连接成功后才能开启住宅 IP，可按国家/地区一键切换</li>
+<li>视频实测（作者检测结果）：日本东京住宅 IP 纯净度 6%、原生 IP；韩国住宅 IP 纯净度 1%、共享人数仅 1-10、原生 IP</li>
+<li>防失联机制：当前住宅 IP 断开后还有两条预备线路，会自动连接；建议优先选条数多的地区，切换更易成功</li>
+<li>支持多 WARP 账户导入/导出密钥，账户被拉黑可换备用账户；也支持端点订阅、手动添加 IP，以及用机场/Clash 节点作前置代理链式加速</li>
+<li>目前仅支持 Windows（安卓版在开发中），免安装；作者称软件零日志，可一键卸载/重置清除资料，并实测 ChatGPT、Netflix、X 等可正常打开</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2881 字</span></summary><div class="transcript"><p>好，显示已经连通100%，我们可以刷新一下。好，可以看到呢，确实是日本东京都的日本的住宅IP，家庭宽带IP，纯净度呢是6%，原生IP，非常不错。我们呢也可以切换你其他想要的，我们就要先断开。在这里我们可以看到韩国呢有28条，我们切往韩国，可以看到它的延迟呢是比较高的，我们来连接试一下。好，已经连接成功，我们刷新一下，好，就成功切换到韩国住宅IP了，同样也是家宽IP，这个纯净度是极度纯净1%，共享人数呢仅1-10，同样也是原生IP。</p><p>Hello各位小伙伴，欢迎大家来到我的频道，我是爱吃辣条小强。今天来跟小伙伴分享一款全新的开源免费神器——住宅守护，注册Claude更加的稳定，多国IP家宽呢一键切换，哪怕节点挂了也会自动切换各种备用的IP，纯WARP呢也可以单独使用，免安装双击可以直接使用了，科学上网永不失联。本期的相关资源呢都整理到我博客这里了，博客链接呢我会放到视频下方的评论区和简介区，咱们打开就可以来到我们博客了。好，下面废话不多说，我们进入实操。</p><p>直接来找到这个项目地址，点击前往，这里呢是下载页面。如果懂代码的小伙伴也可以点击回到首页，这个代码呢全部都是开源的，懂的小伙伴可以自行查看。另外的小伙伴记得给我们的项目点个心心，感谢小伙伴的支持。然后呢我们再回到下载，目前呢仅支持Windows版本，安卓版本呢还在实施中，后期呢会进行这个发布，小伙伴记得点赞关注，等待我们的最新更新。好，小伙伴点击就可以进行下载，是一个压缩包，下载之后呢小伙伴只需要将它点击解压就可以进行使用了。解压之后我们打开文件夹，这个呢就是软件，双击打开它。第一次使用呢，你可以选择注册新的WARP账号，或者呢你原来有的话也可以导入。我们呢可以点击注册新的WARP账号，注册成功之后呢可以看到它会自动直接连接了。好，连接成功，默认呢是分两个开关，一个呢是纯WARP连接，一个呢是纯住宅。默认呢它只会首连这个WARP，连接成功之后呢才可以开启这个住宅。住宅这边呢我们可以看到有不同的地区和国家的IP，小伙伴可以根据自身需求选择你想要的。</p><p>下面我们先来实测一下单纯WARP的实测情况。这个WARP呢默认呢是自动推荐，在这里也有IPv4、IPv6供你选择，下面还有很多端点实测，小伙伴如果发现比较慢的话，可以选择延迟比较低的。像这个呢有800多，目前呢是延迟最低的。如果你IPv6的话可以切换为IPv6，相对呢会比较快。好，下面我们打开我们的YouTube实测一下，打开我们的4K视频。好，可以看到呢我们的4K是可以正常秒开的，模式是1080，我把它切换到4K，好也是可以正常打开的。我们看一下参数，6,000多Kbps、8,000多，正常的话呢是可以跑到1至2万的，现在是9,000多，好现在是29,000、35,000。在这里的实测呢也是仅供参考的，毕竟不同的地区和运营商实测的结果呢是不一样的。我们再来看一下当前的IP，好可以看到呢我们默认使用的是美国的CDN节点，是原生IP，纯净度还是比较可以的。</p><p>我们软件最强悍呢就是住宅IP了。下面我们直接来开启住宅IP，我们点击住宅守护，然后住宅守护这里默认呢它是推荐日本的，因为日本的延迟是最低的，我们呢直接点击开启。好，显示已经联通100%，我们可以刷新一下。好，可以看到呢确实是日本东京都的日本的住宅IP，家庭宽带IP，纯净度呢是6%，原生IP，非常不错。我们呢也可以切换你其他想要的，我们就要先断开。在这里我们可以看到韩国呢有28条，我们切往韩国，可以看到它的延迟呢是比较高的，我们来连接试一下。好，已经连接成功，我们刷新一下，好，就成功切换到韩国住宅IP了，同样也是家宽IP，这个纯净度是极度纯净1%，共享人数呢仅1-10，同样也是原生IP。当然如果小伙伴要切换的话呢，建议选择条数比较多的，切换呢比较容易成功。在这里可以看到预备呢还有两条，也就说如果你当前的住宅IP断了之后呢，还有两条备用的，它呢会自动连接上，每天它能自动接上呢在这里也会显示，就是这款软件最强悍的地方了。</p><p>在这里还有很多，在这里啊还有一些基础的设置，我们可以点击打开。Mode呢是启用智能分流，在这里呢也有全局代理，但是呢你开启之后呢，国内部分软件呢有可能会变得很慢或者呢无法发送信息，这里也要注意。最重要就是这个账户，默认呢会有一个账户，你可以增加一个，或者呢点击导入密钥添加我们的账户。如果你的WARP账户一不小心被拉黑的话呢，那你访问各种网站都是会非常慢的，所以说呢这里支持多账户。我们呢可以导入现有的账户，或者呢注册一个新的账户，但是不建议小伙伴一个IP注册多个啊，否则你的IP被拉黑之后呢，你以后就注册不了。尽量呢我们每次注册之后导出我们的密钥保存起来，下一次要用的话直接点击这个导入，点击文件粘贴上去，点击导入。开着呢是无法导入的，我们呢要先断开，点击首页，点击断开。好，断开之后呢我们再重新点击账户，导入密钥，选择文件，粘贴上我们文件的名称，重新导入我们的账户。在这里我们就可以看到有两个默认账户了，这一个呢就是我们刚刚导入的，这一个呢就是当前在使用的。我们呢可以改个名字方便自己，这样呢你以后可以用一个账户专门访问一些特定的网站，哪怕被拉黑了，你以后直接删除，换我们的备用账户就可以了。</p><p>在这里呢支持这个端点订阅，如果你自己有这个端点订阅的话呢，也可以点击高级，在这里粘贴上你自己的订阅链接，或者手动添加这个IP都是可以的。如果你发现我们的WARP用了端点之后还是很慢，你可以通过粘贴机场的节点链接，或者呢我们自己搭建的Clash节点作为这个前置代理都是可以的。或者呢如果你有其他软件，直接填上这个软件的代理端口就可以了，然后呢保持这个链式加速就可以了。最重要就是我们这款软件是零日志的，不会进行任何收藏。如果小伙伴不想用的话呢，可以直接点击卸载或者重置，这样呢你所有的资料都会消失，不会保存你的任何个人信息。</p><p>好，下面我们重新连接。好，连接成功，但是我们可以看到这个延迟非常低，我们就直接点击刷新，这样呢我们可以看到就可以刷新到一个延迟最低的。下面我们来进行网站实测一下，比如说我们来访问ChatGPT，好可以看到是可以正常访问的，也都是可以正常打开的，奈飞呢也都是可以正常打开的，好X呢也都是可以正常打开的。</p><p>好了，我们本期这款住宅守护的免费开源软件就简单的给小伙伴实测和演示到这里了。小伙伴可以根据自身的需求选择纯WARP连接，如果你有注册账号，如果你要注册Claude等其他一些重要的账号啊，在这里可以切换你想要的住宅IP。不同国家地区数量都是不一样的，每一次刷新也都是不一样的，可以看到多了几个啊。如果小伙伴还有其他问题或者更好建议呢，欢迎在视频下方进行这个留言，我看的话也会一一进行这个回复的。并且呢我们频道呢也给小伙伴分享了很多各种VPN啊、开源软件啊，甚至端到端的加密聊天室啊、无限空间的网盘啊，在这里都有，小伙伴可以根据自己需求进行搜索一下，都可以找到你想要的教程进行查看的。我们下个视频再见，拜拜。</p></div></details>
+</article>
+<div class="pager"><a href="126-飞牛-NAS-全自动追剧一键安装包-NasTools-停更后的替代方案-Sonarr-Radarr-Prowlarr-q.html">← 飞牛 NAS 全自动追剧一键安装包｜NasTools 停更后</a><a href="128-DeepSeek-V4-1-Flash-1214-突发发布-英伟达-昇腾950DT联训-开源支持电脑操控且零涨价-2分半.html">DeepSeek-V4.1-Flash-1214 突发发布： →</a></div>
+<footer>更新时间：2026-12-17 10:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
