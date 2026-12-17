@@ -2,43 +2,62 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>不要错过！Sitequest 德国免费主机，支持 SSH 连接，1GB 存储、每月 10GB 流量！ · cherish 追踪空间同步博客</title>
-<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音、文档库。">
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
 <style>
 *{box-sizing:border-box}
-:root{--bg:#faf9f7;--surface:#fff;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd}
-@media(prefers-color-scheme:dark){:root{--bg:#16140f;--surface:#201d16;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:820px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
 header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
-.top-in{max-width:820px;margin:0 auto;padding:12px 16px 8px}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
 .site-name{font-size:20px;font-weight:700}
 .site-name span{color:var(--accent)}
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
 nav a{color:var(--muted);padding-bottom:2px}
 nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
-.hero{padding:28px 0 8px}
-.hero h1{font-size:26px;margin:0 0 6px}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
 .hero p{color:var(--muted);margin:0;font-size:14px}
-.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:20px 0 8px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
 .sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
 .sec-card b{display:block;font-size:15px}
 .sec-card span{color:var(--muted);font-size:13px}
 .sec-card:hover{border-color:var(--accent)}
-h2.list-title{font-size:18px;margin:28px 0 6px}
-.strip{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
 .strip:hover{border-color:var(--accent)}
-.strip img{width:104px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
-.strip .body{min-width:0}
-.strip h3{margin:2px 0 4px;font-size:16px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.strip p{margin:0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
 .more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
 .more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
 article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
@@ -47,20 +66,28 @@ blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;co
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
-@media(max-width:520px){.strip img{width:84px;height:56px}.hero h1{font-size:22px}article h1{font-size:21px}}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../documents/index.html">文档库</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
 <article>
 <h1>不要错过！Sitequest 德国免费主机，支持 SSH 连接，1GB 存储、每月 10GB 流量！</h1>
 <div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-14</span><span>追踪·科技自习室</span></div>
-<img class="cover" src="https://i.ytimg.com/vi/10iorPeXI94/hqdefault.jpg" alt="" onerror="this.remove()">
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/10iorPeXI94" title="不要错过！Sitequest 德国免费主机，支持 SSH 连接，1GB 存储、每月 10GB 流量！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=10iorPeXI94" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
 <p>科技自习室介绍德国免费主机 SiteQuest 的注册与使用全流程：免费套餐提供 1GB 硬盘空间、每月流量（标题为每月 10GB）、PHP 8.5 与预装 WordPress，用 Google 账号登录即可领取，长期免费。视频重点演示 SSH 连接：须生成并上传 ED25519 公钥后用 PowerShell 直连，面板内也内置网页终端；另有在线文件管理、一键备份和数据库面板。需要注意的是免费套餐不支持绑定自定义域名，需升级付费计划才能使用。</p>
@@ -73,9 +100,9 @@ footer a{color:var(--accent)}
 <li>免费套餐不支持添加自定义域名，需升级付费计划</li>
 <li>附带在线文件管理器、一键备份和数据库管理面板，无需另登 phpMyAdmin</li>
 </ul>
-<blockquote>全文转写稿在每日推送空间内，本站只同步概括与要点。</blockquote>
+<details class="grp"><summary>全文转写稿<span class="cnt">4031 字</span></summary><div class="transcript"><p>[00:00] 大家好欢迎来到我的频道</p><p>[00:01] 今天呢给大家介绍一个免费的主机就是这个SiteQuest</p><p>[00:06] 这个主机提供1G的硬盘空间每个月呢给我们实际的流量</p><p>[00:10] 并且呢这个主机还可以进行SSH连接</p><p>[00:14] 好了现在呢就让我们一起来注册一下</p><p>[00:17] 首先呢我们来到它这个官网然后点击这里面有一个Start Free</p><p>[00:22] 可以看到这个套餐呢是一个免费的套餐我们点击这个Sign In to Claim</p><p>[00:28] 然后我们使用谷歌账号登录</p><p>[00:31] 确定</p><p>[00:33] 现在呢我们可以看到它这个右上角呢这个购物车它有一个产品了已经</p><p>[00:39] 然后呢我们再次点击这个Start Free</p><p>[00:41] 可以看到它这里面呢提醒我们感谢您的这个订阅</p><p>[00:46] 然后呢我们点击底下的这个Go To Dashboard</p><p>[00:49] 接下来呢我们在这里面填上我们这个用户名</p><p>[00:53] 然后呢我们点击继续</p><p>[00:55] 好了现在呢我们就已经成功了注册了</p><p>[00:57] 这个账号并且呢已经获得了一个免费的空间</p><p>[01:01] 我们可以看到这里面呢有个WebSpaces</p><p>[01:04] 我们可以给它点开</p><p>[01:06] 然后这里面呢它给我们创建好了一个免费的空间</p><p>[01:09] 我们可以看到它这个硬盘呢是一级的一个硬盘</p><p>[01:13] 然后这个PHP上传这个限制呢是256M</p><p>[01:16] PHP的版本呢是这个8.5的一个版本</p><p>[01:21] 接下来呢我们点击进去</p><p>[01:23] 然后这里面呢是这个用量 磁盘用了多少?</p><p>[01:25] 流量用了多少?</p><p>[01:27] 后边这一个可用呢我们可以看到它这里面写的是30天</p><p>[01:31] 大家呢不用害怕</p><p>[01:32] 我查了一下</p><p>[01:34] 它这个30天呢应该是说这个周期还有这个30天</p><p>[01:38] 然后呢它这个套餐呢其实是这个免费的一个套餐</p><p>[01:43] 长期免费的一个套餐</p><p>[01:45] 好了接下来呢我们往下看</p><p>[01:47] 它已经给我们自动安装了一个WordPress</p><p>[01:50] 现在呢我们就可以给它打开</p><p>[01:51] 我们点击这个网址</p><p>[01:53] 这个WordPress呢是可以这个进行打开的</p><p>[01:56] 当然了底下还有这一个域名的使用情况</p><p>[02:00] 然后还有SSH这个情况</p><p>[02:03] 它这个地址都给我们写好了</p><p>[02:05] 底下呢还有这个BackUp</p><p>[02:08] 还可以这个进行备份</p><p>[02:10] 好了我们点击这个第二项WordPress</p><p>[02:13] 在这个里面呢我们就可以对这个WordPress进行一个设置了</p><p>[02:17] 我们可以看到它这里面呢写的也非常的这个全面</p><p>[02:21] 包括这个主题还有这个版本</p><p>[02:23] 都可以进行这个设置</p><p>[02:25] 包括密码保护</p><p>[02:26] 然后呢我们点击这个右上角有一个Admin Panel</p><p>[02:31] 点击一下呢就可以进入这个WordPress这个后台面板了</p><p>[02:36] 可以看到已经进入这个面板了</p><p>[02:39] 我们在这里面呢可以写文章</p><p>[02:41] 发博客都是可以的</p><p>[02:43] 在这个最底下呢还有两个危险的这个区域</p><p>[02:46] 这里面呢可以更改这个WordPress这个版本</p><p>[02:49] 然后呢还可以这个就更改PHP的版本</p><p>[02:52] 大家如果需要的话呢就在这里面切换一下</p><p>[02:55] 修改一下就可以了</p><p>[02:57] 好了接下来呢我们看第三项</p><p>[02:59] 这里面呢是关于你当前的这个套餐的这个情况</p><p>[03:03] 如果你想升级呢可以点击右方的这个升级 你升级他们这个复位套餐</p><p>[03:07] 第四项就是这个Domain</p><p>[03:09] 就是这个域名</p><p>[03:10] 这个域名呢可以点击这个Link Domain</p><p>[03:13] 然后我们可以看到这里面的提醒没有这个没有这个允许的域名</p><p>[03:18] 它这里面应该是不可以添加自定义域名的</p><p>[03:22] 包括这个额外的</p><p>[03:23] 这个额外的这个域名呢它应该也是需要升级这个计划</p><p>[03:28] 接下来呢我们就进行一下SSH链接</p><p>[03:31] 我们来到这个SSH</p><p>[03:33] 其实它默认的是带一个终端的</p><p>[03:35] 只不过呢它是一个网页版的一个终端</p><p>[03:38] 就在这个最底下</p><p>[03:39] Terminal我们可以看一下</p><p>[03:41] 它现在正在给我们准备这个终端</p><p>[03:44] 现在呢可以稍微刷新一下</p><p>[03:46] 好了这个终端呢已经准备好了</p><p>[03:49] 其实在这里面呢我们就可以对它进行操作了</p><p>[03:51] 比如说我们可以看一下这个目录下有什么文件夹</p><p>[03:54] 它这里面呢有一个public_html</p><p>[03:57] 我们可以cd到这个public_html</p><p>[04:02] 然后呢可以看到我们当前的这个网站的这些个文件都在里面</p><p>[04:08] 它这个终端呢本身就是可用的</p><p>[04:12] 接下来呢我们来到这个SSH</p><p>[04:14] 我们要想用本地的电脑进行这个远程连接呢</p><p>[04:17] 我们需要把我们电脑这个公钥给它上传上来</p><p>[04:20] 然后呢就可以进行连接了</p><p>[04:23] 好了现在呢我已经来到了我这个电脑的.ssh这个文件夹</p><p>[04:27] 这个文件夹呢在这个c盘 用户</p><p>[04:31] 然后你的用户名这个目录下</p><p>[04:33] 可以看到现在呢我这个目录下呢已经有这个ED25519</p><p>[04:38] 它这一个密钥对了</p><p>[04:40] 如果你没有这个公钥私钥对呢</p><p>[04:42] 你就可以用这一个命令给它生成一下</p><p>[04:46] 大家一定要注意</p><p>[04:47] 一定要用这个命令进行生成</p><p>[04:49] 一定要生成ED25519的这种类型</p><p>[04:53] 因为我们可以看到它这里面呢需要这种类型呢</p><p>[04:56] 就是ED25519的</p><p>[04:59] 生成了好之后呢我们就可以在这里面把这个公钥给它打开</p><p>[05:05] 然后呢我们复制一下</p><p>[05:07] 接下来呢我们来到这个平台</p><p>[05:10] 点击上传</p><p>[05:12] 然后呢在这里面起个名字</p><p>[05:16] 然后给它这个粘贴进去</p><p>[05:18] 上传</p><p>[05:20] 好了</p><p>[05:21] 现在呢我们就点击底下的一个连接的这条命令</p><p>[05:24] 后边有一个复制按钮</p><p>[05:27] 然后呢我们就给它来到这个Powershell</p><p>[05:30] 连接一下</p><p>[05:35] 可以看到现在的已经这个连接成功了 因为我之前连接过</p><p>[05:39] 所以说它直接就连接上来了</p><p>[05:41] 如果你第一次连接呢 它会为你是否允许继续连接</p><p>[05:46] 是否允许授权一类的</p><p>[05:47] 你点击yes就可以了</p><p>[05:49] 好了</p><p>[05:50] 现在呢我们已经连接成功了</p><p>[05:52] 接下来呢我们给它这个清下屏</p><p>[05:54] 然后ls一下</p><p>[05:56] 然后cd到这个public_html</p><p>[06:01] 可以看到当前目录下呢</p><p>[06:04] 有它的这个网站文件</p><p>[06:05] 都是没有问题的</p><p>[06:08] 这个运行这个命令呢还是非常快的</p><p>[06:10] 没有问题</p><p>[06:11] 好了</p><p>[06:12] 大家呢可以按照我这个方法来进行这个ssh链接</p><p>[06:16] 一定要注意</p><p>[06:17] 它这个公钥的类型是ed25519这种类型</p><p>[06:21] 大家呢不要生成错了</p><p>[06:23] 这个生成的这个命令呢</p><p>[06:24] 我到时候我会写成一篇博客</p><p>[06:26] 放在博客里面 好了</p><p>[06:28] 接下来呢我们再讲一下它这个其他功能</p><p>[06:31] 它底下呢有一个backups</p><p>[06:33] 有一个备份</p><p>[06:34] 大家呢可以在这里面创建自己的这个备份</p><p>[06:37] 比如说呢 现在我创建一个</p><p>[06:40] 然后呢给它起个名字</p><p>[06:44] 然后按住去创建</p><p>[06:48] 现在呢就已经创建一个备份了</p><p>[06:50] 可以说呢这个创建备份也是非常的方便的</p><p>[06:53] 然后底下呢就是这个connect</p><p>[06:55] 关于连接的一些问题</p><p>[06:56] 刚才呢我也给大家说了 它有一个终端是可以进行这个</p><p>[07:00] 在里面进行操作的</p><p>[07:02] 然后这里面呢还有一个files</p><p>[07:04] 我们点开</p><p>[07:05] 它这里面呢可以在线操纵它这个网站的这些个文件</p><p>[07:10] 比如说这里面这个public_html文件</p><p>[07:11] 我们可以点进去</p><p>[07:13] 然后在这里面呢对它进行操作</p><p>[07:15] 最底下呢还有一个数据库</p><p>[07:17] 这个数据库的这个表</p><p>[07:19] 我们可以在这里面也是自己能够看到的</p><p>[07:22] 但这个数据库的管理呢都在这个一个页面就进行完成了</p><p>[07:26] 不用让我们再登录其他的</p><p>[07:28] 比如说这个phpmyadmin这种软件的</p><p>[07:31] 我觉得它这个页面的做的还是非常不错的</p><p>[07:35] 重要的是这个比较便于这个操作</p><p>[07:39] 好了到现在为止呢我就给大家讲了一下这个sitequest它这个主机的申请和使用</p><p>[07:45] 它这个主机我觉得最大的亮点呢就是带这个ssh</p><p>[07:49] 比较容易管理</p><p>[07:51] 如果大家有需要呢就来注册一个</p><p>[07:54] 今天的课程就到这里</p><p>[07:55] 希望大家呢能够喜欢我的频道</p><p>[07:57] 多多点赞订阅 感谢大家的收看</p></div></details>
 </article>
 <div class="pager"><a href="030-7-AI-Side-Hustles-600-a-Month-Start-This-Weekend-Make-Money-.html">← 7 AI Side Hustles = £600 a Mon</a><a href="032-Windows-端-Clash-Verge保姆级上手与5大排坑指南.html">Windows 端 Clash Verge保姆级上手与5大排 →</a></div>
-<footer>更新时间：2026-12-17 09:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，全文转写稿与文档全文在空间内，本站只同步概括与要点。<br>
+<footer>更新时间：2026-12-17 09:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>

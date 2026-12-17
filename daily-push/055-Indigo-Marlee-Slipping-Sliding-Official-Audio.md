@@ -20,4 +20,41 @@
 - 桥段：好好珍惜她的心、把她当世界，她会成为他的星星
 - 转写稿为歌词原文
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+[00:23] I'm looking for trust. I don't ask for
+[00:27] much. I'm a real good woman, a diamond
+[00:33] in the rough. At times it seems like you
+[00:38] don't understand
+[00:40] that all I want is a real real man.
+[00:46] You're slipping and sliding
+[00:49] all over my loving.
+[00:52] You better take caution before it's all
+[00:56] over. You're slipping and sliding.
+[01:00] You're slipping and sliding.
+[01:03] You're slipping and sliding.
+[01:07] Get it together.
+[01:10] What's the problem?
+[01:15] Trying to make up your mind.
+[01:21] I'm not patiently waiting
+[01:26] for no peace of mind.
+[01:32] I got my own. I'm grown. Money cause you
+[01:37] name it. So no wasting my time. Leave
+[01:41] the same way you came in. You're
+[01:44] slipping and sliding
+[01:47] all over my loving. You better take
+[01:51] caution before it's all over. You're
+[01:56] slipping and sliding.
+[01:58] You're slipping and sliding.
+[02:01] You're slipping and sliding.
+[02:04] Get it together.
+[02:31] better handle me right.
+[02:34] Take care of my heart.
+[02:37] Make me your world. I'll be your star.
+[02:55] Oh, you're slipping and sliding
+[02:59] all over my loving. You better take
+[03:03] caution before it's all over. You're
+[03:08] slipping and sliding.
+[03:11] You're slipping and sliding.
+[03:13] You're slipping and sliding.
+[03:17] Get it together.

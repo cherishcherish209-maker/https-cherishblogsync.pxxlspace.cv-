@@ -2,43 +2,62 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sleep Timing Beats Sleep Hours (60,977 People Studied) · cherish 追踪空间同步博客</title>
-<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音、文档库。">
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
 <style>
 *{box-sizing:border-box}
-:root{--bg:#faf9f7;--surface:#fff;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd}
-@media(prefers-color-scheme:dark){:root{--bg:#16140f;--surface:#201d16;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:820px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
 header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
-.top-in{max-width:820px;margin:0 auto;padding:12px 16px 8px}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
 .site-name{font-size:20px;font-weight:700}
 .site-name span{color:var(--accent)}
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
 nav a{color:var(--muted);padding-bottom:2px}
 nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
-.hero{padding:28px 0 8px}
-.hero h1{font-size:26px;margin:0 0 6px}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
 .hero p{color:var(--muted);margin:0;font-size:14px}
-.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:20px 0 8px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
 .sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
 .sec-card b{display:block;font-size:15px}
 .sec-card span{color:var(--muted);font-size:13px}
 .sec-card:hover{border-color:var(--accent)}
-h2.list-title{font-size:18px;margin:28px 0 6px}
-.strip{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
 .strip:hover{border-color:var(--accent)}
-.strip img{width:104px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
-.strip .body{min-width:0}
-.strip h3{margin:2px 0 4px;font-size:16px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.strip p{margin:0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
 .more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
 .more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
 article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
@@ -47,20 +66,28 @@ blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;co
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
-@media(max-width:520px){.strip img{width:84px;height:56px}.hero h1{font-size:22px}article h1{font-size:21px}}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../documents/index.html">文档库</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
 <article>
 <h1>Sleep Timing Beats Sleep Hours (60,977 People Studied)</h1>
 <div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-14</span><span>健康生活</span></div>
-<img class="cover" src="https://i.ytimg.com/vi/sHoMs3XolJQ/hqdefault.jpg" alt="" onerror="this.remove()">
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/sHoMs3XolJQ" title="Sleep Timing Beats Sleep Hours (60,977 People Studied)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=sHoMs3XolJQ" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
 <p>核心观点：睡得规不规律，可能比睡几小时更重要。60,977名UK Biobank成人腕表数据（2024年Sleep期刊）显示，睡眠规律性高的人全因死亡风险比最不规律组低20–48%，且在模型里规律性预测力强于时长；周末补觉造成的“社交时差”与更高BMI、腰围、HbA1c相关，但多为观察性证据、不能证明因果。实操是7天协议：起床时间7天都控制在1小时窗口内、醒后1小时内见光、欠觉靠早睡补不靠晚起补。提醒：这是一般信息，不是医疗建议，失眠/呼吸暂停请就医。</p>
@@ -73,9 +100,9 @@ footer a{color:var(--accent)}
 <li>7天协议：固定起床锚点+晨光+早睡补觉+短午睡</li>
 <li>证据多为观察性，相关不等于因果</li>
 </ul>
-<blockquote>全文转写稿在每日推送空间内，本站只同步概括与要点。</blockquote>
+<details class="grp"><summary>全文转写稿<span class="cnt">6847 字</span></summary><div class="transcript"><p>[0:00] Everyone knows the sleep rule. Get eight hours. But what if the number on your sleep tracker is not the most important number? What if the clock on your wall matters more? Today we look at sleep regularity, going to sleep and waking up at roughly the same times every day. A study of more than 60,000 adults found it predicted the risk of dying more strongly than sleep duration itself. We will walk through the mechanism, the big studies, the honest limits of the evidence, and a practical protocol you can start tonight. One warning up front. Most of this evidence is observational, so we will say associated with when that is what the data show.</p><p>[0:41] Your body clock is not just about sleep. Clocks in your brain and in nearly every cell schedule when you release hormones, when your gut expects food, and when your body handles blood sugar best. Morning light anchors that schedule. When your sleep times drift, light, meals, and activity drift with them. So internal processes start happening at times your clock is not promoting them. That is why an irregular schedule can feel like permanent low-grade jet lag. Not one big disruption, but a small misalignment repeated every single day.</p><p>[1:13] In 2006, researchers Wittmann, Dinich, Roenneberg, gave the weekend version of this problem a name, social jet lag, the gap between your sleep timing on workdays and on free days. Wake at 6:30 all week, then sleep until 10:00 on Saturday, and your sleep midpoint has shifted by hours, comparable to flying across time zones then flying back on Monday morning. In their survey of 501 volunteers, people with later body clocks showed the biggest workday to weekend gaps. Later larger questionnaire data sets found that a majority of people carry at least an hour of social jet lag every week. Sleeping in does repay some lost sleep. The catch is that it repays the debt by moving the clock, which is exactly what makes Monday feel so rough.</p><p>[1:58] The strongest single data set here comes from and colleagues, published in the journal Sleep in 2024. They calculated a sleep regularity index from more than 10 million hours of wrist accelerometer data in 60,977 UK biobank adults. The index asks a simple question. How likely are you to be asleep or awake at the same time today as you were exactly 24 hours ago? Higher scores mean a steadier schedule. Over up to 7.8 years of follow-up, people in the more regular groups had a 20 to 48% lower risk of dying from any cause than the least regular group. The pattern also held for cancer and cardiometabolic deaths. And in head-to-head statistical models, regularity was a stronger predictor of all-cause mortality than sleep duration. Both mattered, but in this data set, timing beat totals.</p><p>[2:45] Does the same pattern show up in metabolism? A 2023 systematic review and meta-analysis in the Journal of Sleep Research pooled 68 studies on social jet lag and metabolic markers. People with social jet lag had on average a higher body mass index, about 0.49 kg per square meter, a waist circumference about 1.1 cm larger, and higher HbA1c, a marker of longer-term blood sugar in the high-quality studies. But honesty matters. The review found no significant association with metabolic syndrome or type 2 diabetes as diagnoses. The studies disagreed with each other a lot, and most were cross-sectional, a snapshot, not a timeline. So the fair summary is this. Irregular timing tracks with worse metabolic markers, but the evidence does not yet prove that social jet lag causes diabetes. Anyone who tells you otherwise is ahead of the data.</p><p>[3:35] Regular does not mean robotic. Nobody needs to wake at 6:47 every day for the rest of their life. In the regularity research, the most consistent sleepers typically fell asleep and woke within about a 1-hour window on most days. The least regular groups drifted across windows of 3 hours or more. That gives us a practical target. Keep your wake time within roughly an hour, 7 days a week, and let bedtime follow your sleepiness. Wake time is the anchor because it sets your first light exposure and builds sleep pressure through the day, which makes falling asleep at a consistent time easier over the following week. Think of it as a window, not a minute. A one hour window is a habit you can keep on holidays, work trips and bad nights. A three hour drift is a different schedule every day and your clock notices the difference even when your tracker total looks fine.</p><p>[4:30] Myth one, I will just catch up on the weekend. Catch up sleep can restore some alertness, but a three hour lie in also shifts your clock later. So Sunday night sleep gets harder and Monday gets worse. Myth two, eight hours is eight hours whenever. Duration still matters. Short sleep carries its own risks, but the 2024 data say a steady seven hours can out predict an erratic eight in mortality models. Timing and totals are partners, not rivals. Myth three, I am a night owl, so regularity is not for me. Chronotype is real and late types suffer the most social jet lag. Regularity for a night owl means a consistent late schedule where life allows it, not forcing a 5:00 a.m. club membership.</p><p>[5:13] Here is the protocol. Pick a wake time you can hold seven days a week within one hour. Set one alarm for weekdays and the same alarm or one hour later at most for weekends. Get outside for light within an hour of waking. Five to 10 minutes on a sunny day, 20 to 30 when it is cloudy. That light is the strongest daily signal your clock receives. If you are sleep deprived, repay the debt by going to bed earlier, not by sleeping in later. And if you nap, keep it short and early. About 10 minutes of sleep early afternoon beats a long late nap that steals tonight&#x27;s sleep pressure. Run it for seven days, then judge it by two things. How hard waking up feels and whether the Monday crash still shows up. One chaotic weekend proves nothing either way. Two honest caveats. Shift workers and new parents cannot always hold one wake time. And this protocol is not a treatment for insomnia or sleep apnea. If you regularly cannot sleep despite a steady schedule, that is a conversation for a qualified health professional, not a comment section.</p><p>[6:20] So the ranking of evidence looks like this. Sleep regularity predicts mortality risk at least as strongly as duration in the largest objective data set. Social jet lag tracks with worse metabolic markers in pooled studies. And the mechanism, a clock that expects light, food, and sleep on schedule, is well established circadian science. You do not need a perfect schedule. You need a steadier one. Same wake time within an hour, morning light, earlier bedtime instead of later lions. Pick your anchor time tonight. One habit every day. And tell us in the comments, what is your weekday versus weekend wake-up gap?</p></div></details>
 </article>
 <div class="pager"><a href="035-Jake-Sparks---Christmas-Memories-Official-Audio.html">← Jake Sparks - Christmas Memori</a><a href="037-5-Steps-to-Build-Memory-Retention-How-to-Learn-Once-and-Reme.html">5 Steps to Build Memory Retent →</a></div>
-<footer>更新时间：2026-12-17 09:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，全文转写稿与文档全文在空间内，本站只同步概括与要点。<br>
+<footer>更新时间：2026-12-17 09:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
