@@ -2,7 +2,7 @@
 
 追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（58/65 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-共 65 条，更新时间 2026-12-17 23:51 CST。
+共 65 条，更新时间 2026-12-18 00:01 CST。
 
 - [Comment “Human” and I’ll send you the full guide 👇](001-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 介绍让 ChatGPT 写作避开 AI 检测的方法，称可达 0% AI 生成，并引导评论领取完整指南。
 - [This is absolutely wild 😳](002-This-is-absolutely-wild.md)（2026-12-16，@mavgpt）— 文案仅以“太疯狂了”表达惊叹，主题涉及 AI 与 ChatGPT，未说明具体内容。
