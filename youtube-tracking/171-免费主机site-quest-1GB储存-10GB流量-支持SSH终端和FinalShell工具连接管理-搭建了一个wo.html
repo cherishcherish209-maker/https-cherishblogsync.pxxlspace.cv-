@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费主机site.quest：1GB储存、10GB流量、支持SSH终端和FinalShell工具连接管理，搭建了一个wordpress网站、还能做文件和图片的外链 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>免费主机site.quest：1GB储存、10GB流量、支持SSH终端和FinalShell工具连接管理，搭建了一个wordpress网站、还能做文件和图片的外链</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-14</span><span>追踪视频·半路极客</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/eRutoC2sGcE" title="免费主机site.quest：1GB储存、10GB流量、支持SSH终端和FinalShell工具连接管理，搭建了一个wordpress网站、还能做文件和图片的外链" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=eRutoC2sGcE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>半路极客实测德国免费主机 site.quest：1GB 储存、每月 10GB 流量、PHP 内存上限 256MB、可做一个备份，用谷歌账号登录即可领取，主机已预装 WordPress。视频完整演示了改简体中文、换主题、建菜单和发布文章的建站流程，并用 ED25519 密钥通过电脑终端和 FinalShell 以 SSH 连接管理文件，最后把图片和 JSON 文件拖入网站目录做成外链。</p>
+<h2>要点</h2>
+<ul>
+<li>免费套餐规格：1GB 储存、每月 10GB 流量、PHP 内存上限 256MB、可有一个备份，预装 WordPress。</li>
+<li>申请流程：官网点 start free，用谷歌账号登录，在购物车免费领取托管服务，创建用户名后进入仪表盘即可看到网站地址。</li>
+<li>WordPress 建站演示：后台改简体中文和站点标题、添加文章分类、上传启用自定义主题、创建菜单与社交链接、阅读设置选最新文章，并发布了 20 篇文章。</li>
+<li>SSH 管理：主机支持 ED25519 密钥，本地终端生成密钥对后上传公钥，即可用终端命令或 FinalShell（22 端口、公钥认证）登录，网站文件位于 public html 文件夹。</li>
+<li>外链演示：把图片或 JSON 文件直接拖入网站目录上传，再在网站地址后加上文件名即可得到图片/文件外链。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3037 字</span></summary><div class="transcript"><p>这就是我刚刚申请的 site.quest 免费的主机，它有 1G 的储存，然后有 10G 的流量。我给它搭建了一个 WordPress 的网站，大家可以看一下。它不仅可以搭建网站，还可以做图片的外链，也还可以做文件的外链。而且它还有 SSH 的功能，大家可以看一下，我们可以通过电脑的终端对它进行连接管理，还可以通过 FinalShell 连接和管理，而且还可以对免费主机里面的文件进行管理。如果你也想申请一个这样子的免费主机，做网站或者图片及文件外链使用，可以跟着我的视频一步步操作。下面我就把整个申请流程和实测体验完整的展示一遍。</p><p>大家好，欢迎来到半路极客的 YouTube 频道。今天给大家分享的是一款德国的免费主机 site.quest。我们来到官网，我们看一下它的套餐，我们点击 start free。这里的话我们可以看到它有 1G 的储存，PHP 内存上限是 256 兆，可以有一个备份，然后每个月的话它有 10G 的流量。然后我们点击登录并领取，这里的话它有三个登录模式，我们就选择最方便的谷歌账号进行登录，然后我们点击谷歌账号登录。OK，我们点击右上角的购物车，然后我们点击免费领取托管服务，这里的话显示我们创建订单已经成功了，然后我们点击前往仪表盘。这里的话需要我们创建一个用户名，我们写一下，然后点击继续。好了，我们就来到了后台，这里的话就有显示我们有一个网页的空间，然后我们点击进去，然后在这里的话有我们的网站地址，然后我们点击进去。OK，现在就来到了我们的免费主机的页面，这里的话显示有 1G 的储存，然后的话有 10G 的流量，这里的话他给我们安装的是 WordPress 7.2 的版本，然后这是我们的官方网站的首页，然后我们打开一下。OK，这里就是我们安装的网站，我们在右上角可以看到这里有 WordPress 的控制面板，也就是我们的 WordPress 网站的后台。</p><p>我们打开看一下，OK，我们就进入到我们的 WordPress 后台了。来到后台我们第一步的话是点设置，然后我们把我们的网站语言改成简体中文，然后我们点击保存。好了，现在我们的后台就是简体中文了。然后我们再把我们的站点标题改一下，然后我们点击保存。OK，现在就已经保存了。然后第二步的话我们对我们的网站分类进行设置，我们来到文章分类目录，然后我们添加一下分类。大家稍等，好了，分类就已经添加完毕了。然后第三步的话我们看一下我们的 WordPress 的皮肤主题，我们点击主题，这里是默认安装好的主题，如果大家有喜欢的话可以自己选，如果不喜欢的话我们可以点击安装主题，这里就是 WordPress 的模板市场，大家可以选择自己喜欢的主题。如果还是没有看中的话，我们可以安装我们自己喜欢的主题，我们点击上传主题，然后点击选择，这里的话我们安装一个我们自己常用的主题，然后点击立即安装。</p><p>OK，我们点击启用，好了，我们的主题已经安装好了。然后我们来到我们的菜单，我们要给我们的网站创建一个菜单，菜单的名称我们随便写，然后勾上这两个，然后点击创建菜单。然后我们设置一个首页，添加至菜单，然后我们把分类目录查看所有，把这些都勾选上，然后点击添加菜单，我们点击保存。好了，我们到前台看一下，刷新一下，OK，我们前台的导航栏就已经出来了。然后我们再来到后台，然后点击主题设置，然后点击社交网络，这里的话我们把图标打开，然后填写我们对应的链接，我这里就作为演示，全部填写我的 YouTube 频道，然后我们点击保存。然后我们来到前台，我们刷新一下，OK，我们上面的导航栏也出来了，我们下面尾部的导航栏也出来了。好了，我们再来到后台，然后我们点设置，然后点击阅读，这里的话我们选择最新的文章，然后我们点击保存。OK，我们刷新一下前台，好了，现在的话就是显示文章页。大家稍等，我去发布 20 篇文章。</p><p>a few moments later。好了，这就是我刚刚搭建好的网站，大家可以看一下。我们网站搭建完成之后，接下来我们再来到后台。这款免费的主机它其实还是有 SSH 功能的，我们可以看一下，目前它的密钥协议是 ED25519，那么我们需要创建一个 ED25519 的密钥，然后进行上传。这里的话我给大家做个演示：首先我们打开我们的终端，然后在终端里面输入这串命令创建我们的密钥。这里提示我们密钥创建的目录，它的目录的话就是 Windows 账号下的个人文件夹，然后密钥默认存在它下面的 SSH 这个文件夹。每个人的用户名它其实是不一样的，你看到的路径中间那段会是你自己的用户名，照着默认回车就行了。我们就存放到这个默认的目录里面，然后我们可以看一下这个目录，目前的话它里面是空的，大家可以看一下。然后我们点击回车，这里的话要我们输入一个密码，我们不需要设置密码，我们就点击回车，然后再输入密码，我们还是回车。OK，就已经创建完成了。然后我们再打开这个文件夹，OK，它就已经创建了两个密钥，这一个的话是公钥，这一个的话是私钥。我们需要把公钥上传到这个里面来，我们首先打开我们的公钥，然后全选复制，然后我们点击上传，这里的名称的话我们可以随便写，然后粘贴我们的公钥，然后点击上传。OK，我们的公钥就已经上传了。</p><p>接下来的话我们就用终端来访问一下我们的免费主机，我们复制这串命令，然后来到终端，然后我们粘贴回车。OK，这里终端就已经登录了。它不仅可以用终端进行管理，还能用我们的 FinalShell 工具进行管理，我们用 FinalShell 测试一下。我们打开 FinalShell，我们点击文件夹，然后我们点击创建，然后 SSH 连接，名称的话我们随便写，我们就写 site.quest。然后主机地址的话就是这个地址，大家要注意不要全部复制，在这个 @ 后面有个 WS 开头，这个的话就是它的连接地址。然后的话它这里有写默认端口的话它就是 22 号，我们就不用改。然后名称的话就是 WS_7DA09，大家根据自己实际的来，这个就是用户名。然后方法的话我们就选择公钥，然后我们点击浏览，然后点击导入，名称的话我们就写 site.quest，然后这个的话要选择我们的私钥，我们点击浏览，OK，我们选择这个是私钥，然后我们点击打开。私钥密码我们先没有设置，然后这里我们就留空，然后我们点确定。然后选中这个 site.quest，我们点击确定，然后点击确定，然后我们双击。OK，我们就登录到了这个免费主机的后台了，而且我们还能对它的文件进行管理。我们网站所有的文件都是放在这个 public html 文件夹下面，我们打开看一下，这里就是经典的 WordPress 网站程序的文件。</p><p>接下来我给大家演示一下如何利用我们这款免费主机做图片外链和文件外链。首先我们找到一个图片，我们这里准备了一个图片，我们直接把它拖进来，OK，我们就已经上传了。然后我们来到网站的首页，然后我们输入一点 JPEG 回车，OK，我们的图片外链就已经完成了。然后我们再测试一下做文件的外链，我们上传一个 json 的文件，然后我们直接拖进来，OK，已经完成。好了，我们直接把这里改一下 Json 回车，OK，我们的文件外链也完成了。好了，如果你也想拥有一个这样子的免费主机，搭建自己的网站或者做图片以及文件外链使用，可以参考我的流程申请和创建。今天的分享就到此结束，喜欢我视频的朋友可以点赞关注，我们下期再见。</p></div></details>
+</article>
+<div class="pager"><a href="170-2026年GitHub十大-离谱-AI-Skill-第一名33万星.html">← 2026年GitHub十大「离谱」AI Skill！第一名3</a><a href="172-有了虚拟卡订阅ChatGPT还报错-原因在这里-chatgpt-usdt-claude.html">有了虚拟卡订阅ChatGPT还报错，原因在这里 #chatg →</a></div>
+<footer>更新时间：2026-12-17 16:15 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

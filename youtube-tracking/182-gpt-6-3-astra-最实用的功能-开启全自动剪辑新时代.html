@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>gpt-6.3-astra， 最实用的功能，开启全自动剪辑新时代 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>gpt-6.3-astra， 最实用的功能，开启全自动剪辑新时代</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-14</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RKFen-AXuQ0" title="gpt-6.3-astra， 最实用的功能，开启全自动剪辑新时代" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RKFen-AXuQ0" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技实测让 GPT-6.3 Astra（ChatGPT 桌面版 Codex 模式、extra high 推理加电脑插件）全自动剪一条 1 分 53 秒、含 13 处口误/重复/长停顿的口播素材：只给一句指令，要求它看懂后进剪映（CapCut）用鼠标键盘剪辑、导出 1080p 并保留可编辑草稿，不许用 FFmpeg 后台硬切。结果 39 分钟导出 29 秒成片，13 处全清、11 个切点都落在呼吸间隙、没切掉一个音节，还靠看屏幕文字纠正了剪映把 OpenAI developers 误听成 David Robert 的错误；但真正看懂视频只花不到 3 分钟，其余时间耗在拖拽素材上时间线反复失败、远程连接卡顿上。结论是理解能力已像剪辑师、软件操作还很笨拙，现阶段适合把口播素材丢给它做初剪、自己回来微调，但成本不低，吃掉约半个 5 小时 Plus 额度、约 9% 周额度。</p>
+<h2>要点</h2>
+<ul>
+<li>测试素材 1 分 53 秒，同一句说四遍、含口误重启清嗓长停顿共 13 处需剪，最难的末句 OpenAI developers 被拆成三段、中间隔数秒静默，按停顿乱剪易误删。</li>
+<li>理解极快：约 2 分 42 秒给出精确剪辑方案（保留 12 段、删 13 段、预估 29 秒），会看波形找呼吸点、不确定处回看高清画面；两次独立会话的切点最多差 2 帧。</li>
+<li>操作拉胯：素材拖不上时间线耗了约 20 分钟，试了双击、复制粘贴、查快捷键、网上搜教程，连接还卡了 3 次等了近一刻钟；最后在剪映全局设置里打开默认关闭的导入功能，手写一个极短 FCPXML 工程文件才把素材放上主轨，事后还把设置关回去。</li>
+<li>上轨后剪得专业：从最后一句往前倒着剪避免时间码位移，每刀留备注，删 13 段加检查只用 4 分钟，导出后还自己通听成片核对 29 秒无残留重复，并留下可随时改的剪映草稿。</li>
+<li>使用建议：发指令前就开好完全访问模式、授权框一弹立刻点允许（第一次中途切换导致超时、授权失效整轮重跑）；现阶段最实用的用法是丢给它做口播初剪，影视解说/混剪/多机位粗剪只是展望、尚未实测，下期拟与剪映自带口播自动剪同素材对比。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11527 字</span></summary><div class="transcript"><p>[YouTube 自动字幕（英文原轨）整理，专有名词可能有误听，如 Astra 被识别为 Extra、Astra/Aster 等]</p><p>What’s the most torturous part of being a YouTuber or a content creator? It’s definitely editing talking-head videos. When we record, stumbling over words, slip-ups, and long pauses are just part of the routine. Sometimes, you have to record the same sentence four or five times. Facing a pile of raw footage afterward, sitting at the computer listening segment by segment and cutting it piece by piece, can drive you crazy.</p><p>GPT-6.3 Extra was released recently, and I think it’s an absolute game-changer. It truly bridges native audio understanding with &quot;computer use,&quot; which is the ability to operate a computer. Simply put, AI now doesn&#x27;t just have eyes and ears to see videos and understand speech; it has hands to operate editing software for you. To test how powerful it is, I just recorded a messy 1-minute and 53-second clip, saying the same sentence four times, with slips, restarts, throat clearing, and long pauses—thirteen spots needed editing. This time, I didn’t make a single cut; I just threw the video at GPT-6.3 Extra and gave one instruction: watch it, listen to it, and once you understand, go into Jianying and edit it for me.</p><p>39 minutes later, a 29-second final cut was exported in Jianying. The official claim is that it’s better at understanding needs, following instructions, and interpreting workflows, with native support for audio and video input. It kept my script exactly as requested, cleaned up all 13 spots, placed all 11 edit points in the gaps for breathing, and didn&#x27;t chop off a single syllable. What’s even better is that it correctly identified English words that Jianying’s own speech recognition got wrong, just by &quot;watching&quot; the screen. But don&#x27;t go shouting that editors are out of a job just yet.</p><p>In those 39 minutes, it spent less than three minutes actually &quot; watching&quot; the video; the rest was spent stuck on tasks that a complete Jianying beginner could do with their eyes closed. Hello everyone, I’m San Shao Tech. Today, we’re breaking down these 39 minutes to see how AI actually edits videos. Can we, as video creators, actually use this right now? Without further ado, let’s get started.</p><p>First, listen to how messy the prompt I gave it was. Fol-fol- Fol- Following following instructions. This is the verbatim transcript of the original footage, not a single word changed. It&#x27;s about the news of the GPT -6.3 Astra release. My recording was a complete disaster, with sentences starting three times and mistakes requiring four or five retakes throughout.</p><p>The trickiest part is the final sentence, &quot;OpenAI developers.&quot; I stumbled in the middle, forcing myself to say it in three parts with several seconds of silence between each. If you just cut based on pauses, it’s easy to mistake them for filler and delete them. To cut it correctly, the AI must truly understand it. Only when these three words are connected do they form a complete sentence. I ran this in the Codex mode of the ChatGPT desktop version.</p><p>With GPT-6.3 Astra reasoning set to &quot;extra high&quot; and the computer plugin enabled. I set strict rules for it. First, use built-in capabilities to watch and listen to the video. Distinguish between what should be kept and what is a slip of the tongue. Second, it must use CapCut Pro for Mac, honestly using the mouse and keyboard to edit—no coding allowed.</p><p>No taking the easy way out by force-cutting in the background with FFmpeg. Because as content creators, we ultimately need to keep the CapCut draft for packaging and fine-tuning. Third, export in 1080p after editing; don’t stop to ask me anything in between. Once the prompt was sent, its speed of understanding really shocked me. It first initiated its proprietary video understanding tool, listening to the full audio while glancing at the screen every seven or eight seconds.</p><p>To pinpoint my breathing, it even mapped the audio into a waveform, clearly seeing where I started speaking and where I caught my breath. When it encountered uncertain spots, it would rewind to check the high-definition visuals again. Then came the highlight. How easy is it to mess up by relying solely on audio? I ran the original clip through CapCut’s built-in speech-to-text.</p><p>CapCut mistakenly transcribed &quot;OpenAI developers&quot; as &quot;David Robert.&quot; It wrote &quot;Astra&quot; as &quot;ostra.&quot; But GPT-6.3 Astra didn&#x27;t miss a beat. Because while I was recording, the news article was open on my screen, showing the text &quot;OpenAI developers.&quot; It listened to my voice while cross-referencing the text on screen, confirming that the words I sputtered out in three parts were actually the same sentence. From sending the prompt to producing a truly precise editing plan. Which 12 segments to keep, which 13 to delete, with an estimated runtime of 29 seconds. It only took two minutes and 42 seconds in total.</p><p>There’s one more detail that shows it wasn’t just guessing. I actually ran this test twice. They were two completely independent chat sessions. The cut points in the two editing plans differed by at most two frames. As for why the first run didn&#x27;t finish, I&#x27;ll explain later.</p><p>It’s lightning fast. But then, when it moved to take action in CapCut, the drama began. It smoothly imported the video into the CapCut media library. The next step was dragging the footage onto the timeline. We usually just drag and drop with a mouse, right?</p><p>It tried dragging it over, but it didn&#x27;t stick; it tried another spot, but still nothing. For the next 20 minutes or so, I just watched from the screen as it tried every trick it could think of. Double-clicking the footage, copy-pasting, checking shortcuts, even searching online for how to add clips to the timeline in CapCut. In the middle, CapCut’s auto-captioning even misidentified &quot;Aster&quot; as &quot;Oscar.&quot; It ignored those subtitles, sticking firmly to the timecodes it had determined itself. Plus, throughout the whole process, the remote control connection lagged three times.</p><p>Just sitting there waiting took up nearly a quarter of an hour. Just when I thought it was going to crash, it actually found a backdoor. In CapCut’s global settings, it dug up an import feature that was turned off by default. It turned this setting on, then hand-wrote a very short FCPXML project file. It only contained the raw footage, uncut, but by using this project file, it successfully placed the entire clip perfectly onto the main timeline.</p><p>After finishing the edit, it even turned the setting back off for me. Strictly speaking, it did write a bit of code for this part. But the code only did one thing: putting the video onto the timeline. The actual editing wasn&#x27;t done by code at all. Does this count as cheating?</p><p>Let me know what you think in the comments. Once the footage was on the timeline, the actual editing was surprisingly fast. It used a very seasoned technique, starting from the last sentence and working backward. Anyone who edits video will immediately understand why. If you edit from start to finish, deleting each segment shifts all subsequent timestamps, ruining the carefully calculated timecodes.</p><p>It’s like tearing pages out of a book from the back; the page numbers in the front never change. For every cut, it left notes for itself, like keeping the full gospel, maintaining a buffer at the end, cutting nearly four seconds of silence between &quot; OpenAI&quot; and &quot;developers&quot;—deleting 13 segments and checking them took only four minutes in total. Exporting the 1080P final product took just a few seconds. It didn&#x27;t stop there; it used its own tools to listen to the final product from start to finish, confirming it was exactly 29 seconds with no remaining repeats or throat-clearing, before officially calling it done. It even left me a draft in CapCut that I can edit at any time.</p><p>It said the edit was clean, and I verified it myself. This is the original script before editing, with every part it actually cut crossed out segment by segment. What remains is the post-edit script. I fed the final product back into CapCut for recognition, and not a single word was added or missing. I checked the volume on those 11 cuts, and they all landed perfectly in the silent pauses.</p><p>The tightest cut was between &quot;OpenAI&quot; and &quot;developers.&quot; It waited until the final syllable of &quot;AI&quot; completely faded out before making the cut. Listen to this edited sentence; in the original footage, it was stumbled through in three separate takes. Shortly after, OpenAI developers released their development guides for audio and video understanding. I mentioned running it twice, but the first attempt was actually a disaster. It finished watching and listening in two minutes, but as soon as it tried to operate CapCut, the computer control froze.</p><p>I waited for 12 minutes. I switched to full-access mode halfway through, and only then did the approval prompt pop up. I clicked to allow the session, but the connection on the other end had already timed out. After that, every time it touched CapCut, it reported a lack of authorization, so I had to start a new chat and run it all over again. Alright, back to the question everyone cares about: for those of us making videos or YouTube content, can we actually use this now?</p><p>First, the cost: running it isn&#x27;t cheap, nor is it fast. It took 39 minutes to edit a two-minute talking head video, and it used up half of my five-hour Plus member quota. That&#x27;s 9%of the weekly quota. An experienced editor could do it in just a few minutes. If you want to try it, remember two things.</p><p>Set your full-access mode before sending instructions; don&#x27;t switch halfway through. As soon as the approval box pops up, click allow immediately; don&#x27;t make it wait. But never underestimate the significance of this. The slowness is mainly due to software operation; drag-and-drop actions fail, and the connection hangs occasionally. I believe these issues can be resolved in future updates.</p><p>But the core capability— understanding the visuals, grasping the meaning, and finding the right breath— like an editor would...It managed that in under three minutes. The most convenient way to use it right now is to just dump all your raw talking head footage to it. You can then turn around and focus on other tasks, like writing your next script. By the time you come back, a clean first draft is already sitting there in CapCut. You just need to listen through it once and make a few minor adjustments, and it&#x27;s good to go.</p><p>The most tedious grunt work of initial editing can finally be offloaded. Looking further ahead, this is exactly why I find this upgrade so impressive. When AI has both the brain to understand audio and video and the hands to operate professional software, it can help us edit talking heads today. As it gets more proficient, it might eventually handle film commentary, montage edits, or multi-cam rough cuts—watching hours of footage, picking out highlights and lines, and assembling them for you in your editing software. Of course, I haven&#x27;t tested those yet.</p><p>Today I’m only testing this one-minute and 53-second talking head clip. By the way, some might ask, doesn&#x27;t CapCut already have an auto-cut feature for talking heads? So, what exactly is the difference? Let me know in the comments if you want to see that. Next time, we’ll take the same raw footage and compare the two side-by-side.</p><p>What part of your video editing process takes the most time? Would you dare to let it edit your footage? Feel free to discuss it in the comments. I&#x27;m Sanshao Tech, see you in the next one.</p></div></details>
+</article>
+<div class="pager"><a href="181-2026最新-Saily-eSIM-网页端注册教程-突破APP限制-低成本小白卡完美写入-立减5美金.html">← 2026最新 Saily eSIM 网页端注册教程｜突破AP</a><a href="183-免费-2TB-网盘-绑定-Telegram-解锁无限存储空间-还支持磁力离线下载.html">免费 2TB 网盘！绑定 Telegram，解锁无限存储空间 →</a></div>
+<footer>更新时间：2026-12-17 16:15 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
