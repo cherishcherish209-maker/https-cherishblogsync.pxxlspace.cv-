@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18 00:01 CST",
+ "generatedAt": "2026-12-18 00:05 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
@@ -6652,13 +6652,13 @@
    "count": 16,
    "items": [
     {
-     "title": "视频怎么加音效？AI配的太假，我给它装了3个Ski...",
+     "title": "视频怎么加音效？AI配的太假，我给它装了3个Skill",
      "url": "https://www.douyin.com/video/7719106803052645641",
-     "date": "",
-     "summary": "按分享标题：再花点时间讨论视频加音效，认为 AI 配音效太假，并给它装了 3 个 Skill（分享文案截断）。短链抓取超时，逐字转写待补，未按标题扩写具体工具与步骤。",
+     "date": "2026-12-14",
+     "summary": "再花点时间用同一 AI、同一段画面做有无 Skill 的音效对照：没装时 AI 听不见、随手算个声音交差（画面听感真实度 0.32）；装上 Lumina、守拙、earshot 三个 Skill 后达 0.81，再换代码做的 Kitto 宣传片演示。Lumina 是真实录音音效库，守拙按动作快慢给屏幕动效现场生成声音，earshot 让 AI 听见并测出没对上画面、听着假的声音（89% 音效落在画面动作上、听感真实度 0.94）。装法写成一段话放评论区，复制给 Agent 即可装。",
      "category": "再花点时间",
-     "page": "douyin/001-视频怎么加音效-AI配的太假-我给它装了3个Ski.html",
-     "md": "douyin/001-视频怎么加音效-AI配的太假-我给它装了3个Ski.md"
+     "page": "douyin/001-视频怎么加音效-AI配的太假-我给它装了3个Skill.html",
+     "md": "douyin/001-视频怎么加音效-AI配的太假-我给它装了3个Skill.md"
     },
     {
      "title": "Workbuddy5.13指定子代理模型攻略",
