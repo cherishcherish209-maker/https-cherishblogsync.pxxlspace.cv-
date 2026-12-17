@@ -2,43 +2,62 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>全新玩法！Cloudflare 优选加速中国大陆访问，AxisNow 两步配置，真实实测效果！ · cherish 追踪空间同步博客</title>
-<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音、文档库。">
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
 <style>
 *{box-sizing:border-box}
-:root{--bg:#faf9f7;--surface:#fff;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd}
-@media(prefers-color-scheme:dark){:root{--bg:#16140f;--surface:#201d16;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:820px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
 header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
-.top-in{max-width:820px;margin:0 auto;padding:12px 16px 8px}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
 .site-name{font-size:20px;font-weight:700}
 .site-name span{color:var(--accent)}
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
 nav a{color:var(--muted);padding-bottom:2px}
 nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
-.hero{padding:28px 0 8px}
-.hero h1{font-size:26px;margin:0 0 6px}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
 .hero p{color:var(--muted);margin:0;font-size:14px}
-.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:20px 0 8px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
 .sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
 .sec-card b{display:block;font-size:15px}
 .sec-card span{color:var(--muted);font-size:13px}
 .sec-card:hover{border-color:var(--accent)}
-h2.list-title{font-size:18px;margin:28px 0 6px}
-.strip{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
 .strip:hover{border-color:var(--accent)}
-.strip img{width:104px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
-.strip .body{min-width:0}
-.strip h3{margin:2px 0 4px;font-size:16px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.strip p{margin:0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
 .more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
 .more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
 article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
@@ -47,20 +66,28 @@ blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;co
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
-@media(max-width:520px){.strip img{width:84px;height:56px}.hero h1{font-size:22px}article h1{font-size:21px}}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../documents/index.html">文档库</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
 <article>
 <h1>全新玩法！Cloudflare 优选加速中国大陆访问，AxisNow 两步配置，真实实测效果！</h1>
 <div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-11</span><span>网络工具</span></div>
-<img class="cover" src="https://i.ytimg.com/vi/CZ-rbzGbWKw/hqdefault.jpg" alt="" onerror="this.remove()">
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/CZ-rbzGbWKw" title="全新玩法！Cloudflare 优选加速中国大陆访问，AxisNow 两步配置，真实实测效果！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=CZ-rbzGbWKw" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
 <p>科技自习室讲用 AxisNow 给 Cloudflare 做优选加速：Cloudflare 默认地址在国内访问慢，AxisNow 的调度中心按运营商分流（电信/移动走优选、联通和海外走默认），每 5 分钟探测一次、按评分自动切换。风险先说清：要给 AxisNow 一个 Cloudflare API 令牌（约 21 个权限，能改 Worker 代码是最危险的），第三方优选域名可能失效或违反 Cloudflare 服务条款；缓解办法是先用测试域名、令牌只限一个域名、有效期设 7 天。实测数据：优化前全国平均约 230 毫秒、最慢 807 毫秒；电信规则后平均 179 毫秒、电信 119 毫秒；移动优选最快 28 毫秒、平均 148 毫秒。配置步骤：域名托管到 Cloudflare 并开代理 + Cloudflare for SaaS，注册 AxisNow 账号，源站是一台美国 VPS（WordPress + NPM 反代），租户 kjzxs6，按模板生成 API 令牌，添加源站域名和源站证书后切换；再加电信/移动优选域名和规则（质量优选、大陆探测点），评分实时更新，不满意可一键恢复默认记录。</p>
@@ -73,9 +100,9 @@ footer a{color:var(--accent)}
 <li>实测：优化前全国平均约 230 毫秒、最慢 807 毫秒；电信规则后平均 179 毫秒，移动优选最快 28 毫秒</li>
 <li>配置：域名托管 Cloudflare + 开代理和 SaaS，源站美国 VPS，添加源站域名和证书后切换，评分实时更新、可一键恢复</li>
 </ul>
-<blockquote>全文转写稿在每日推送空间内，本站只同步概括与要点。</blockquote>
+<details class="grp"><summary>全文转写稿<span class="cnt">9209 字</span></summary><div class="transcript"><p>大家好欢迎来到我的频道</p><p>今天给大家讲一下怎么让CloudFlare上的网站在大陆打开速度更快</p><p>很多用CloudFlare的网站都有这个问题国外打开很快</p><p>但是大陆地区打开却很慢</p><p>原因其实很简单CloudFlare给你的默认地址对大陆线路它是不太友好的</p><p>以前解决这个问题有个老办法叫域名优选自己去找大陆线路好的CloudFlare地址</p><p>手动改这个解析让大陆访客走这个地址</p><p>但这个方法很麻烦地址呢会变</p><p>变了就要重新找还要重新改这个解析</p><p>电信移动还有这个联通呢还得各配各的</p><p>今天这个工具呢叫AxisNow聚合边缘就是把这个这套流程呢做成自动的</p><p>配好这个规则之后呢它自己在各地进行这个拨测</p><p>哪个地址走得快就让访客走哪个地址</p><p>地址不行了它就自动的在切换</p><p>好了接下来呢我们看一下它这个原理图</p><p>这张图的左边呢是这个访客分四种</p><p>有这个中国电信中国移动还有这个中国联通</p><p>第四种呢就是这个海外访客 他们访问的呢都是同一个域名</p><p>域名没有直接指向这个CloudFlare它是直接指向了这一个AxisNow这个调度中心</p><p>这个调度中心呢会看你是从哪个运营商来的</p><p>电信和移动就走上边的这条优选地址</p><p>联通和海外的用户呢就走下方这一个默认地址</p><p>这个默认地址呢就是CloudFlare这个默认地址</p><p>这里要说一句联通不是不能进行优选</p><p>是现在我找到这几个优选域名呢在联通线路上跑的不如这个默认这个线路快</p><p>所以说呢我就把这个联通的线路给归到和这个海外这个线路一起了</p><p>它都走这个默认的这条线路</p><p>如果以后找到这个好的这个联通优选域名呢一样可以加一套这个联通的规则</p><p>让联通的这个线路呢也走这个优选的这个线路</p><p>这两条线路呢最后回的都是同一个源站</p><p>就是我这次用的美国服务器上的这个wordpress都访问这个网址</p><p>我们可以看到这个图下边呢有一个黄色的这个区域</p><p>平台呢它是有自己的这个拨测点的它每五分钟呢测一次各家的这个线路</p><p>按分数呢进行这个切换哪个快呢它就会用哪个</p><p>也就是说呢这个平台会对每一条线路进行这个评分哪个评分高呢</p><p>它就会切换到哪个线路</p><p>所以说呢我们这个网站基本上怎能够保持这个最优的线路进行这个访问</p><p>好了以上讲的这些知识呢都是关于这个AxisNow这个优选加速的一个原理</p><p>接下来呢我们就具体的这个实操一下看下它是怎么实现的</p><p>在实操之前呢我首先把这个风险给大家讲清楚</p><p>因为这个AxisNow它这个平台呢需要自动修改我们这个域名的DNS解析</p><p>所以说呢我们需要提供这个CloudFlare这个API token</p><p>我们需要呢给这个token开启一些权限</p><p>这个平台需要的这个权限呢大概有这个21项这个权限</p><p>这个权限开启之后呢它这个AxisNow就可以对我们这个域名进行管理了</p><p>其实最危险呢它就是可以操纵我们这个Worker script</p><p>它可以修改我们这个所有的这个Worker的项目这个代码</p><p>并且呢它还可以修改这个回源这个配置</p><p>还有这个跳转规则呀WAF</p><p>其实后边这几项呢风险倒不是很高</p><p>最危险呢就是它可以修改我们这个Worker这个代码</p><p>所以说呢大家呢一定要斟酌使用</p><p>第二个风险呢就是说它这个优选域名呢是第三方维护的</p><p>不是这个CloudFlare这个接入方式</p><p>可能会失效</p><p>还有可能会违反这个CloudFlare它这个服务条款</p><p>不过一般的这个个人使用呢应该没有什么问题</p><p>只要你不是这个大规模的这个进行这个滥用应该是没有问题的</p><p>还有就是第三项这个效果呢就是这个优选效果是这个因为这个不同的运营商</p><p>而有所不同的</p><p>没有哪个这个域名呢能够三网通吃</p><p>所以说电信移动联通要分开测分开建这个规则</p><p>还有第四项就是这个拨测</p><p>它这个平台呢会对我们这个网站进行一些个拨测也就是说呢会产生一些个流量</p><p>这个风险呢还是可以承受的</p><p>这里呢我给大家总结了一个降低风险的这个方法</p><p>就是你测试的时候呢用这个测试域名进行这个测试</p><p>用一个不重要的域名进行测试</p><p>然后这个token这个范围呢只选你自己测试的这个域名</p><p>它只对你这个当前测试这个域名起作用</p><p>别的域名呢它也操纵不了</p><p>然后呢这个token的这个过期时间呢我们设的短一些</p><p>设七天</p><p>测完之后呢我们就可以删除了吧</p><p>这个测试呢你可以持续一段时间</p><p>如果过了这段时间之后呢你觉得这个它这个平台比较好用呢</p><p>并且它这些风险你能够承受呢你就可以这个继续使用这个这个平台</p><p>对你这个网站进行优选了</p><p>好了这个风险讲完了之后呢我们看一下我实际测试的一个效果</p><p>昨天呢我用这个阿斯闹这个平台进行了一下这个优选测试</p><p>我们可以看一下这张表</p><p>最上面这一行呢是还没有进行测试之前</p><p>就是这个预名优选之前我们可以看到这个全国平均速度呢大概是230毫秒</p><p>这个最慢的这个节点呢有这个807毫秒</p><p>这个第二行呢就是我用这个AxisNow这个平台添加了这个一键解锁之后</p><p>它的一个速度</p><p>可以看到这个速度呢它是有所提高的</p><p>尤其是这个最慢节点这个方向速度它是有所提高的</p><p>它此时呢还没有加这个规则</p><p>只是用了这个阿斯闹它这个默认的这个到CloudFlare这条线路</p><p>另外呢第三条就是我加了一条规则之后电信规则之后</p><p>我们可以看到这个全国平均速度呢它会它得到了大幅的这个提升</p><p>已经有这个179毫秒了</p><p>然后呢这个最慢这个节点这个速度也是下降了进一步下降了</p><p>尤其是这个电信的这个方向速度它大大的这个提高了变成119毫秒了</p><p>然后呢我又加了一条移动的规则</p><p>可以看到大概呢就是这个速度</p><p>它这个电信呢有所这个回落</p><p>然后呢这个移动这个速度呢反而提高了</p><p>这就是实际测试的一个效果</p><p>当然呢我不是说它这个加上这个优选线路之后它就一定会提高</p><p>虽然我们加上了这些个优选规则但是呢这个AxisNow这个平台</p><p>还是会对这个线路进行综合的这个评测</p><p>不是看哪条线路最快它就立马切换过来</p><p>它是对这条线路进行这个评分</p><p>这个评分规则呢还包括这个线路是否稳定</p><p>如果这个线路虽然比较快但是它老是掉线呢</p><p>它这个平台这个AxisNow这个平台</p><p>它也是不会切换这条线路的</p><p>接下来呢我们看一下我们需要准备哪些东西</p><p>首先呢我们需要准备一个测试的这个域名</p><p>然后这个域名呢已经托管到这个CloudFlare上面</p><p>并且呢已经这个开启了这个小黄云的这个代理状态</p><p>然后呢这个域名还需要开启这个CloudFlare for SaaS</p><p>另外呢我们需要准备一个AxisNow这个账户</p><p>还有呢我们就需要这个源站能正常访问</p><p>也就是说呢我们需要用这个域名搭建一个网站</p><p>这个网站呢给它安装好证书并且呢还能够正常访问</p><p>大家可以看一下这就是我这次测试的这个网站的这个结构图</p><p>首先呢我这个域名是托管到这个口罗弗赖上面的</p><p>我这个后端呢是一个美国的云服务器</p><p>用这个Docker容器搭建了一个Wordpress网站</p><p>前端呢使用的是这个NPM进行这个反向代理</p><p>并且呢我已经给这个域名安装好了一个证书</p><p>现在呢我给大家打开了这一个NPM</p><p>可以看到我已经呢在上面搭建了一个网站</p><p>这一个就是我搭建的这一个网站</p><p>wp.kjzxs.bond</p><p>然后呢这个网站我们可以打开一下</p><p>可以是正常访问的</p><p>这个证书呢也已经安装好了</p><p>然后呢我们来到这个CloudFlare</p><p>大家可以看到我已经呢把这个域名解析到了我这个IP地址</p><p>这个呢就是源站的这个IP地址</p><p>好了现在呢我们来到左侧边点击这个SSL/TLS</p><p>然后呢我们看一下这个自定义主机名</p><p>如果大家是这样一个界面呢就证明你这个Saas功能已经开启了</p><p>现在这个域名的这个Saas功能应该都是自动开启的</p><p>如果大家没有开启这个Saas功能呢大家自己就这个开启一下</p><p>这个免费用户呢也是可以开启的</p><p>好了现在呢我们就来到这个AxisNow这个平台</p><p>创建一个聚合边缘租户</p><p>我们在这里面呢输入一个域名的前缀</p><p>这里面呢我就叫kjzxs6</p><p>然后呢我们点击创建</p><p>然后点击谷歌账号进行这个注册</p><p>好了现在呢这个账号已经注册成功了</p><p>接下来呢我们点击这里面有一个是一键解锁</p><p>这个域名呢我们就输入我们网站的这个域名</p><p>我们来到这个Cloudflare</p><p>然后呢找到我们这一个测试的这个域名</p><p>接下来呢我们就需要填写这个Token</p><p>这个Token呢我们可以通过它上面的这一个模板进行创建</p><p>我们点击这一个模板创建的这个链接</p><p>它会自动的给我们跳远到这个Token的这个创建界面</p><p>这个令牌的名称呢我们可以这个给它重命名一下</p><p>然后呢我们需要修改编辑策略</p><p>这底下有一个所有域名我们点开</p><p>我们不让它控制我们所有的域名</p><p>只让它控制我们这个指定的这个域名</p><p>然后呢在这里面我们选择我们要托管的这个域名</p><p>wp.kjzxs.bond</p><p>其实呢大家可以看到这个指定域名这里面</p><p>这个策略这里面也可以让它控制这个指定的这个Worker</p><p>并不是所有的Worker它都能够控制的</p><p>刚才呢我讲的可能不太对</p><p>大家呢这里面如果让它控制指定的这个Worker可以进行这个修改</p><p>这里面呢我就不修改了</p><p>好了我们往下拉</p><p>然后呢这个过去时间我们选择7天</p><p>接下来呢我们点击审核令牌</p><p>好了现在大家呢再次审核一下它这个权限</p><p>这个权限的只针对这一个域名起作用</p><p>这里面再次提醒大家一下</p><p>这个权限的开启呢它是有一定的这个风险的 大家呢一定要注意</p><p>我在这个视频开头的时候呢也已经讲过了</p><p>好了确认没有问题呢我们点击这个创建令牌</p><p>这个令牌呢已经这个创建成功了</p><p>接下来呢我们把这个令牌给它复制一下</p><p>我们把这个令牌呢保存到我们这一个记事本里面</p><p>因为它这个令牌呢只会出现一次</p><p>大家呢一定要记录下来</p><p>好了我们点击这个完成</p><p>接下来呢我们把这个令牌给它复制一下</p><p>然后呢来到这个AxisNow这个平台</p><p>把这个令牌呢粘贴进去</p><p>然后我们点击继续</p><p>它现在呢就在检查这些个权限是否开启了</p><p>如果没有开启呢它会给我们报错的</p><p>让我们继续检查</p><p>好了我们可以看到</p><p>现在呢它已经可以识别到我们这个域名的解析记录了</p><p>证明呢我们这些权限已经是开启成功了</p><p>只不过呢它现在提示源站不接受该域名</p><p>底下呢它有一个提醒</p><p>我们可以看到</p><p>这个Cloudflare将用这一个域名来连接源站</p><p>所以说呢我们需要在源站上面再添加一个域名</p><p>也就是这个域名</p><p>我们给它复制一下</p><p>接下来呢我们来到我们这个npm这里面</p><p>我们点击这个add proxy host</p><p>然后呢在这里面添加一个域名</p><p>这个主机呢还是指向我们这个wordpress</p><p>然后这个端口（口误）呢我们填写这个80</p><p>这里面呢我给大家讲解一下它是什么意思</p><p>其实呢它这个域名就是给这个AxisNow它这个平台使用的</p><p>这个AxisNow它这个平台连接我们这个源站的时候呢它是通过这个域名来这个识别的</p><p>如果大家使用的不是这个npm这个代理服务器</p><p>比如说是这个nginx</p><p>大家呢也需要在这个ngix里面添加一条这样的这个主机记录</p><p>好了接下来呢我们首先给它保存一下</p><p>然后呢我们可以看到它这里面呢是这个http only还没有证书</p><p>我们需要呢给它这个添加一个证书</p><p>这个证书呢我们需要在上方有一个证书这个选项</p><p>我们点开</p><p>在这里面呢我们给它添加一个证书</p><p>这个证书呢我们可以通过这个CloudFlare进行这个申请</p><p>我们来到这个CloudFlare</p><p>在这个域名下我们点击这个左侧边的有一个源服务器</p><p>然后呢我们点击这里面有一个创建证书</p><p>它这里面呢默认会创建一个泛域名证书</p><p>这些选项呢我们不用动</p><p>直接点击这里面创建</p><p>可以看到这个证书呢已经这个创建完成了</p><p>接下来呢我们需要把这个证书呢给它保存下来</p><p>大家呢看我这个操作</p><p>首先呢我们复制这个源证书</p><p>我们复制一下</p><p>然后呢我们在这里面新建一个文档</p><p>这里面呢我给它起个名字</p><p>这个这个公导呢我们给它命名为这个pem这个后缀结尾的</p><p>然后呢我们给它编辑一下</p><p>在这里面呢给它粘贴保存一下</p><p>保存一下 然后呢我们再创建一个文档</p><p>这就是一个私钥的文档</p><p>私钥的文档呢我们给后缀起名为这个key</p><p>然后呢我们给它编辑一下</p><p>接下来呢我们来到这一个CloudFlare</p><p>在这里面呢复制这个私钥</p><p>然后呢我们在这里面给它粘贴保存一下</p><p>现在呢我们可以发现这两个文件呢都已经这个设置完成了</p><p>接下来呢我们来到我们这个网站的这个npm这里面</p><p>然后呢我们点击这个紫色的添加证书</p><p>选择自定义证书</p><p>接下来呢我们给它起个名字</p><p>然后呢我们就选择这个证书文件</p><p>首先呢我们选择这个私钥文件</p><p>我们选择这个私钥</p><p>然后呢我们再选择这个公钥</p><p>底下这一个呢我们不用选择</p><p>我们点击保存</p><p>它现在提示呢这个证书还没有使用</p><p>接下来呢我们来到这个主机这里面</p><p>然后呢我们找到我们刚才创建的这一个域名</p><p>它这里面还没有证书</p><p>然后我们点击这个编辑</p><p>然后我们点击SSL</p><p>然后在这里面呢我们选择这个证书</p><p>我们刚才创建的这个kjzxs6</p><p>然后我们点击开启这一个强制SSL</p><p>保存一下</p><p>可以看到 它现在的这个证书呢已经生效了</p><p>好了接下来呢我们来到这个AxisNow这个平台</p><p>然后呢我们点击这里面有一个刷新</p><p>好了它现在呢提示可以这个一键解锁证明呢我们这个证书也已经这个设置成功了</p><p>我们点击这个开始设置</p><p>现在呢它正在给我们进行这个检查</p><p>我们稍等一下</p><p>好了现在呢已经检查完成</p><p>等这个源服务器自定义主机名这个证书还有这个站点都已经是正常的一个状态</p><p>可以看到现在呢这个AxisNow它这个平台就给我们把这个解析这个线路给我们列出来了</p><p>当前的这个线路呢我们还是走着这一个Cloudflare它的一个线路</p><p>这是一个默认的一个线路</p><p>然后底下这个线路呢就经过这个AxisNow这个平台了</p><p>我们可以看到我们这个域名呢这个访问请求会经过这个AxisNow它这个平台</p><p>然后呢再解析到这个Cloudflare这个平台再到这个源站</p><p>确认没有问题呢我们就点击这个切换</p><p>好了它现在呢已经给我们切换到这个AxisNow这个平台的这个线路了</p><p>如果我们不想要它这条线路呢我们还可以点击这个恢复记录</p><p>它就会自动给我们恢复到默认的这条线路</p><p>好了现在呢我们点击这个左侧边有一个服务</p><p>然后我们点击我们刚才添加的这一个服务</p><p>现在呢我们可以点击这个边缘提供商</p><p>我们可以看到现在呢它走的是这个AxisNow它这个平台到Cloudflare这条线路</p><p>这条线路呢我们也不能保证它是一个很快的线路</p><p>因为它现在呢还没有进行这个优选</p><p>我们现在呢看一看它这个速度怎么样吧</p><p>我们把这个域名呢给它复制一下</p><p>我们现在呢来到这个itdog然后呢测试一下</p><p>现在呢是没有进行这个优选之前呢我们可以看到这个平均这个速度就是212毫秒</p><p>接下来呢我们给它添加一个优选域名</p><p>现在呢我们点击这个上方的有一个添加边缘提供商</p><p>然后呢我们选择第一个仅调度已有的这个边缘</p><p>接下来呢我们就给它添加一个这个电信的这个优选域名</p><p>然后呢这个边缘提供商我们选择这个Cloudflare</p><p>然后添加</p><p>然后呢我们点击这个右侧有一个未加入</p><p>在这里面呢我们创建一条规则</p><p>添加规则</p><p>然后呢我们选择地域</p><p>这个地域呢我们就选这个中国电信</p><p>然后这个模式呢我们就选这个质量优选</p><p>然后这个拨测URL我们就选择我们这个默认的这个网站的首页就可以了</p><p>接下来呢这个拨测点我们选择这个使用推荐</p><p>然后呢在这个中国大陆这里面我们勾选一下</p><p>我们可以把这个前面的箭头给它打开</p><p>然后呢因为我们是对这个中国电信这个线路的优选</p><p>所以说呢我们把这一个其他的这个都给它去掉</p><p>只选这个中国电信</p><p>然后底下这个边缘提供商呢 我们把默认这条给它勾选上</p><p>然后还有电信的这一条线路</p><p>这个优选域名我们也给它勾选上</p><p>接下来呢我们点击创建规则</p><p>可以看到现在呢它很快的就生效了</p><p>它现在走的呢还是这条默认的这个线路</p><p>拨测到我们这个中国电信这个优选域名</p><p>它这个综合评分更高呢 它会走这条线路的 它会给我们自动切换</p><p>好了接下来呢我们再一次点击这个边缘提供商</p><p>我们给它再添加一个优选域名</p><p>我们点击这个添加边缘提供商</p><p>然后选择仅调度已有的边缘</p><p>我们在这里面呢输入另一个域名</p><p>这是另外一个对电信优选的一个域名</p><p>然后呢我们点击CloudFlare选择添加</p><p>接下来呢还是同样的这个步骤 我们点击这个未加入这里面</p><p>接下来呢我们点击关于这个中国电信优选的这个规则</p><p>它后边有一个编辑</p><p>然后呢我们在这里面选择一下 还是中国电信</p><p>接下来呢我们把这条 这个优选域名给它构选上</p><p>这也是一个提供商</p><p>我们刚才添加的更新规则</p><p>好了我们可以看到现在呢 这个中国电信它就有这个三条规则了</p><p>现在生效的是这个默认规则</p><p>我们可以看到它这里面都是有评分的</p><p>这个评分呢是实时变动的</p><p>如果底下这个优选域名的这个评分更高呢 它会自动切换到这个优选域名的这条线路上来</p><p>这个AxAxisNow它这个平台呢 每隔五分钟都会对这个线路进行这个拨测进行这个测试</p><p>哪个评分高呢它就会切换到哪一个线路上去</p><p>我们现在呢可以刷新一下</p><p>我们可以看到现在的这个评分又变了 这个默认的线路呢是53.8</p><p>然后呢这一个优选的这个线路呢是41.3</p><p>哪个评分高它就切换到哪个上面去</p><p>好了现在呢我们再去itdog上面测试一下</p><p>我们点击单次测试</p><p>现在呢我们可以看到它这个图呢有所变化</p><p>这个中国电信这个速度呢最快是158毫秒</p><p>然后呢平均是233</p><p>其实呢变化也不大 为什么呢?</p><p>因为我们现在它还没有切换到我们这个优选域名这个线路上来</p><p>如果我们这个优选域名真的这个非常快 而且非常稳定的话呢它就会自动给我们切换过来的</p><p>为什么这个优选域名这个评分迟迟的上不去呢?</p><p>其实大家应该也明白</p><p>这个优选域名呢用的人其实太多了 用的人也非常多</p><p>所以说呢它这个线路其实也是非常拥挤的</p><p>并没有说它优选的就一定快</p><p>大家呢如果有好的这个优选域名可以自己添加上来</p><p>在这个边缘提供商这里面</p><p>然后呢添加这个边缘提供商就可以了</p><p>添加自己的这个优选域名</p><p>好了现在呢我们再添加一条移动的这个优选域名</p><p>我们点击这个添加边缘提供商</p><p>仅调度</p><p>然后呢把这个域名给它粘贴上去</p><p>选择这个边缘提供商是CloudFlare</p><p>添加</p><p>然后呢我们点击这里面有一个位加入</p><p>然后呢我们添加规则</p><p>这个地域呢我们就选择这个中国移动</p><p>然后这里面这个拨测点呢我们给它打开</p><p>可以看到自动的</p><p>现在它自动的选择的是中国移动</p><p>接下来呢我们把这个默认的这个兜底的这一条提供商给它选上</p><p>接下来呢我们选择我们刚才添加这一个移动的这一个优选域名</p><p>其他两个呢是电信的</p><p>我们不要勾选</p><p>然后点击创建</p><p>可以看到它现在呢这一个移动的这一个优选域名呢已经自动生效了</p><p>我们可以看到</p><p>我们刷新一下</p><p>证明这个移动的这一个优选域名呢这个评分它是非常高的</p><p>接下来呢我们再去测试一下</p><p>我们可以看到现在呢这一个效果明显的比刚才就好多了</p><p>我们再刷新一下</p><p>我们可以看到现在这个效果呢明显的就比刚才这个好多了</p><p>这个绿色的这个区域呢已经变多了</p><p>这就是我们刚才那条移动的这个优选域名的这个功劳</p><p>我们可以看一下这个中国移动</p><p>它最快呢已经达到了这个28毫秒</p><p>然后这个平均速度呢也是有这个148毫秒</p><p>这个移动这一个域名呢已经给我们进行这个优选了</p><p>这个区域可以看到很多的这种绿色</p><p>总之呢它哪个平份高就切换到哪个上面去</p><p>这个CloudFlare这一个长长的这一个域名呢它是一个兜底的一个域名</p><p>就是默认的一个域名</p><p>底下呢是我们优选这个域名</p><p>它现在已经生效了</p><p>刚才这个电信它为什么没有变快呢?</p><p>因为它这个电信这个优选域名它评分呢没有那么高</p><p>当然它这个评分呢也是实时变动的</p><p>可能过个一小时半小时的它这一个评分呢就会上来</p><p>评分就会变高</p><p>到时候呢这个AxisNow它这个平台就会自动给我们切换到它这个这两条 评分高的这个域名上去</p><p>现在呢我再添加一条这个关于移动的这个优选域名</p><p>我们还是来到这个边缘提供商</p><p>然后呢我们添加</p><p>选择这个CloudFlare添加</p><p>这里面呢就是另一个这个移动的优选域名</p><p>然后呢我们给它这个加入</p><p>然后我们来到移动这里面</p><p>然后点击后边的这个编辑</p><p>我们点开这个中国大陆这里面</p><p>然后呢选择这个中国移动</p><p>接下来呢我们把这个默认的这一条 兜底的这条规则给它勾选上</p><p>然后还有这一个也是移动的</p><p>然后这里面这个CF877774 这一个是我们刚才添加的</p><p>我们勾选上</p><p>然后呢更新一下</p><p>然后呢我们可以看到 它现在呢这个中国移动也有这个三条规则了</p><p>一个是默认的 两条的是这个优选的规则</p><p>中国电信也是三条规则</p><p>这个中国联通呢我没有添加</p><p>这个中国联通呢我没有找到一个特别好的优选域名</p><p>优选和不优选的这个速度呢都差不多</p><p>所以说这个中国联通呢我就不添加了</p><p>大家如果有这个比较好的中国联通的优选域名呢 可以来这里面添加一下</p><p>跟我刚才这个步骤呢是一样的</p><p>相信经过我刚才的操作呢 大家对这个步骤应该也熟悉了</p><p>对这个原理呢应该也已经掌握了</p><p>现在呢我们刷新一下</p><p>可以看到现在中国移动呢 还是这个优选域名这个评分最高</p><p>它现在的默认是在这里面生效的</p><p>其实大家呢应该也明白这个平台的这个原理了</p><p>比如说这里面有两个优选域名</p><p>它呢每隔五分钟就会对这两个域名呢进行这个测试</p><p>看哪个域名呢这个速度比较快</p><p>哪个域名速度快呢它就会把这个DNS记录 给解析到这条这个域名上面来</p><p>这样呢就省去我们之前 在优选域名的时候 每次呢都要进行这个人工测试</p><p>进行这个手动的这个解析 手动这个筛选</p><p>现在这些操作呢</p><p>它这个平台都会给我们自动完成十分的这个方便</p><p>最后呢提醒大家一点</p><p>这些个优选域名呢 都是社区第三方维护的</p><p>有可能会失效</p><p>而且作者自己也说了 使用社区优选域名呢 有可能会违反CloudFlare这个服务条款</p><p>甚至呢可能会导致这个CloudFlare封号</p><p>所以说大家如果想正经用的话呢 完全可以接入其他的这个边缘提供商</p><p>我们可以看一下</p><p>它这个平台呢 也是支持很多其他的这个边缘提供商</p><p>比如说这个CloudFont EdgeOne 还有这个ESA 它都是支持的</p><p>我认为它这个CloudFlare域名优选呢 只适合这个个人站 还有一些个测试环境的这个使用</p><p>拿来练练手还是非常不错的</p><p>好了接下来呢 我给大家做一个补充</p><p>告诉大家呢 怎么这个恢复这个记录</p><p>首先呢 我们来到它这个服务这个面板</p><p>然后呢 我们选择我们这个服务</p><p>接下来呢 我们选择域名</p><p>然后呢 我们可以看到这里面以生效这后边有一个详情</p><p>我们点开 然后我们点击这里的恢复记录</p><p>就可以把这个CloudFlare这个解析记录 恢复成这个默认的了</p><p>好了 到现在为止呢 我就给大家讲解了 AxisNow这个工具</p><p>它就是把这个CloudFlare这个优选流程给做成了自动的</p><p>这个域名接进调度之后呢 平台自己在各地拨测</p><p>哪个线路快 就让访客走哪个</p><p>实测下来呢 它确实能够让这个网站变快</p><p>最重要呢 它解放了我们这个双手 让这个优选域名呢 完全的这个自动化</p><p>这一点呢 做的还是非常不错的</p><p>如果大家感兴趣的话呢 就来测试一下</p><p>好了 今天呢 就给大家讲这么多</p><p>大家如果有什么不懂的问题呢 可以来到我这个TG群</p><p>大家呢一起 讨论一下</p><p>今天的课程就到这里</p><p>希望大家呢 能够喜欢我的频道</p><p>多多点赞订阅</p><p>感谢大家的收看</p></div></details>
 </article>
 <div class="pager"><a href="062-我100-无限注册美区谷歌账号-无限嫖谷歌AI-Pro.html">← 我100%无限注册美区谷歌账号+无限嫖谷歌AI Pro</a><a href="064-Webb-May-Have-Found-3-Newborn-Moons-So-We-Checked-the-Maths-.html">Webb May Have Found 3 Newborn  →</a></div>
-<footer>更新时间：2026-12-17 09:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，全文转写稿与文档全文在空间内，本站只同步概括与要点。<br>
+<footer>更新时间：2026-12-17 09:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
