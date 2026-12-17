@@ -19,4 +19,19 @@
 - 3–4.5 分钟完成
 - 无旁白短片，适合在家练手冲
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+0:01 [Laughter]
+0:04 [Music]
+第 2 章：THE PERFECT POUR AN ODE TO THE HARIO V60
+0:13 [Music]
+0:45 [Music]
+0:52 [Music]
+1:07 [Music]
+1:33 [Music]
+2:22 [Music]
+第 3 章：HASSAN NAJFI
+第 4 章：MARK AYALA
+第 5 章：THE I AM PROJECT
+第 6 章：FIVE & HOEK COFFEE
+（注：面板中第 3–6 章为章节标题，无对应时间戳台词；转写稿在 2:22 的 [Music] 后无更多条目，视频总长 3:38。）

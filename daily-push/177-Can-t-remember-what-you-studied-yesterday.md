@@ -18,4 +18,8 @@
 - 简介列出 5 个方法：主动回忆、间隔重复、睡够觉、先理解再记、短暂休息
 - 概括按视频简介写，非转写稿原文
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+0:00 [музыка]
+0:07 [музыка]
+（转写面板仅有以上两条音乐标记，无任何语音文本，标“待补”。画面文字仅供参考：“Studied for hours but forgot everything the next day?”“Your BRAIN needs more than just repeated Reading! Here's how to improve your memory!”）
