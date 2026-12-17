@@ -26,4 +26,37 @@
 - 8 个改善睡眠的习惯：固定起床时间、醒后晒日光、卧室保持 18 到 20 度凉爽黑暗安静、睡前 30 到 60 分钟关屏、睡前 8 小时停咖啡因、每天运动、建立睡前放松程序、20 分钟睡不着就起床等困了再睡。
 - 打鼾伴呼吸暂停、长期失眠、白天打瞌睡、夜间腿部不适应去看医生，可能是睡眠呼吸暂停、失眠或不宁腿综合征。
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+[0.500 - 12.620]  Welcome back to the science of healthy living. Today, we're talking about sleep, your body's overnight repair shop. What really happens while you sleep and how can you sleep better? Let's look at the science.
+[18.580 - 20.900]  You will spend about one third of your life asleep.
+[22.160 - 25.520]  For a 75 year life, that's roughly 25 years.
+[26.760 - 41.320]  Yet, according to the US, centers for disease control, more than one in three adults regularly sleep less than the recommended seven hours. But sleep isn't wasted time. It's when your body does some of its most important work.
+[43.910 - 57.850]  In this episode, we'll cover five things. How much sleep you really need, what happens in your body while you sleep, what short sleep does to your hunger, blood sugar and immunity, your body clock, caffeine and food and eight
+[57.850 - 59.810]  science-backed habits for better sleep.
+[69.410 - 89.130]  So, how much sleep do you need? School-aged children need 9 to 12 hours a night. Teenagers need 8 to 10. Most adults need 7 to 9 hours. And adults over 65 usually do best with 7 to 8. But it's not only about quantity. Deep, unbroken sleep is what truly restores you.
+[97.790 - 112.470]  Sleep isn't one long switchoff. Each night, you pass through 4 to 6 cycles of roughly 90 minutes. In each cycle, you move from light sleep into deep sleep and then into REM sleep, the stage where most vivid dreaming happens.
+[113.730 - 117.770]  Most of your deep sleep comes in the first half of the night. Toward morning,
+[118.250 - 124.000]  REM periods grow longer. That's why cutting your night short costs you so much REM sleep.
+[132.480 - 162.340]  So, what is your body actually doing during this night shift? In deep sleep, growth hormone is released. Muscles and tissues are repaired. And your immune system is strengthened. Animal studies even show that the brain clears waste faster during sleep. In REM sleep, your brain stores and strengthens new memories, processes emotions and gives your problem solving and creativity a boost. So, skipping sleep doesn't just make you tired. It cuts short the repair work.
+[167.510 - 177.990]  Here's something many people don't realize. Short sleep makes you hungrier. When you sleep too little, G. rellen, the hunger hormone, tends to rise. While leptin, the hormone that
+[177.990 - 193.000]  tells you you're full, tends to fall. In an analysis of 11 studies, people who lost sleep ate, on average, about 385 extra calories a day. That's about 4.5 slices of bread, with a shift toward fattier foods.
+[209.760 - 236.580]  Short sleep affects your blood sugar, too. In a classic study, healthy young men were allowed only 4 hours of sleep a night for 6 nights. Afterwards, their bodies cleared sugar from the blood about 40% more slowly. Their results looked like the early stages of insulin resistance, and they improved again after catch-up sleep. Over the years, regular short sleep is linked with a higher risk of weight gain and type 2 diabetes.
+[241.090 - 261.110]  Sleep is also part of your immune defense. In one study, 164 healthy adults had their sleep tracked for a week and were then exposed to a common cold virus. Compared with people who slept more than 7 hours, those who slept 6 hours or less were 4.2 times more likely to catch the cold.
+[276.410 - 297.870]  And your heart, brain and mood keep score. Long-term short sleep is linked with higher blood pressure and more heart disease. After a poor night, attention, reaction time, learning and memory all drop. Unless sleep means more irritability, stress and low mood, it works both ways. Stress also makes sleep harder. Good sleep is one of the
+[297.870 - 301.300]  most powerful and completely free health habits you have.
+[306.640 - 335.500]  Your body clock runs on light. A master clock in your brain keeps a roughly 24-hour rhythm and light is the signal that sets it. In the evening, as it gets dark, your body releases melatonin, the hormone that prepares you for sleep. It peaks in the middle of the night and falls by morning. Bright daylight in the morning sets your clock and boosts alertness. But bright light in the evening, especially from screens, can delay melatonin and with it your sleep.
+[336.120 - 340.280]  Melatonin usually starts rising about two hours before your usual bedtime.
+[347.870 - 357.990]  Now let's talk about caffeine, the hidden sleep thief. It works by blocking adenosine, your brain's sleep pressure signal. And it lingers. If you drink a large
+[357.990 - 382.500]  coffee with about 200 milligrams of caffeine at two in the afternoon, about half is still in your body at 7 and more than a quarter is still there at an 11 o'clock bedtime. In a controlled study, caffeine take even 6 hours before bed cut total sleep by more than an hour. So try to have your last coffee, tea, cola or energy drink at least 8 hours before bed.
+[389.170 - 417.590]  From a clinical nutrition point of view, what you eat and when you eat it matters at night, too. Try to finish dinner 2 to 3 hours before bed. A balanced evening meal with complex carbohydrates and some protein can help. Foods containing triptophen and magnesium such as milk, yogurt, eggs, oats, nuts, seeds and bananas are good choices. Kiwi and tart cherries look promising, although the studies so far are small. On the other hand,
+[417.870 - 436.580]  avoid heavy, very fatty or spicy meals late at night. Alcohol may help you fall asleep faster, but your sleep becomes lighter and more broken with less REM. Avoid large drinks right before bed. And watch out for hidden caffeine and cola, energy drinks, strong tea and dark chocolate.
+[441.110 - 470.350]  Here are 8 science-backed habits for better sleep. One, wake up at the same time every day. Yes, even at weekends. Two, get 10 to 30 minutes of daylight soon after waking. Three, keep your bedroom cool, dark and quiet at around 18 to 20 degrees. Four, switch off screens 30 to 60 minutes before bed. Five, set a caffeine cutoff at least 8 hours before bedtime. Six, move every day. Just avoid intense workouts right before bed.
+[470.890 - 477.770]  Seven, build a wind down routine. Reading, a warm shower, gentle stretching or slow breathing. And eight,
+[478.290 - 485.500]  if you can't fall asleep after about 20 minutes, get up, do something calm in dim light and go back to bed when you feel sleepy.
+[490.950 - 517.610]  Finally, when should you talk to a doctor? If you snore loudly, gasp or stop breathing during sleep. If you have trouble sleeping three or more nights a week for three months or longer. If you doze off during the day, especially while driving. Or if you feel an urge to move your legs or uncomfortable sensations in them at night. These can be signs of treatable conditions such as sleep apnea, insomnia or restless leg syndrome.
+[522.650 - 537.890]  So remember three things. Sleep is active repair. Overnight your body restores your tissues, memory, metabolism and immunity. Aim for seven to nine hours on a regular schedule and keep light early and darkness late. Morning
+[537.890 - 541.460]  daylight, dim evenings and caffeine before early afternoon.
+[548.800 - 549.580]  Sleep well tonight.
+[550.620 - 560.360]  If this video helped, please subscribe for more of the science of healthy living. And tell us in the comments, what's your bedtime routine? See you in the next episode.
+

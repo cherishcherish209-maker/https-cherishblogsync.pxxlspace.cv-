@@ -2,43 +2,62 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Weeknd - Hong Kong (feat. 王菲季候風) · cherish 追踪空间同步博客</title>
-<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音、文档库。">
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
 <style>
 *{box-sizing:border-box}
-:root{--bg:#faf9f7;--surface:#fff;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd}
-@media(prefers-color-scheme:dark){:root{--bg:#16140f;--surface:#201d16;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b}}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:820px;margin:0 auto;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
 header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
-.top-in{max-width:820px;margin:0 auto;padding:12px 16px 8px}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
 .site-name{font-size:20px;font-weight:700}
 .site-name span{color:var(--accent)}
-nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
 nav a{color:var(--muted);padding-bottom:2px}
 nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
-.hero{padding:28px 0 8px}
-.hero h1{font-size:26px;margin:0 0 6px}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
 .hero p{color:var(--muted);margin:0;font-size:14px}
-.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:20px 0 8px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
 .sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
 .sec-card b{display:block;font-size:15px}
 .sec-card span{color:var(--muted);font-size:13px}
 .sec-card:hover{border-color:var(--accent)}
-h2.list-title{font-size:18px;margin:28px 0 6px}
-.strip{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:10px 0}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
 .strip:hover{border-color:var(--accent)}
-.strip img{width:104px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
-.strip .body{min-width:0}
-.strip h3{margin:2px 0 4px;font-size:16px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.strip p{margin:0;color:var(--muted);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
 .more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
 .more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
 article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
@@ -47,20 +66,28 @@ blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;co
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
-@media(max-width:520px){.strip img{width:84px;height:56px}.hero h1{font-size:22px}article h1{font-size:21px}}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../documents/index.html">文档库</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
 <article>
 <h1>The Weeknd - Hong Kong (feat. 王菲季候風)</h1>
 <div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-11-24</span><span>音乐娱乐</span></div>
-<img class="cover" src="https://i.ytimg.com/vi/UeQsQd6gvNk/hqdefault.jpg" alt="" onerror="this.remove()">
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/UeQsQd6gvNk" title="The Weeknd - Hong Kong (feat. 王菲季候風)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=UeQsQd6gvNk" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
 <p>这是一首英文歌词为主、穿插粤语采样的歌曲。英文歌词讲述一段在香港发生的短暂恋情：相遇时空气中有种特别的感觉，主角愿为对方付出一切却无法停留；一夜亲密后清晨两人又变回陌生人，只有上帝能将他们分开；重逢的记忆里仍有未曾消散的张力，如今对方睡在自己床边，这段还没真正开始的感情似乎已走向终结；每当感觉如此美好，结局总是悲剧，主角已习惯这种变化，并说如果对方改变主意，自己会在香港等她。歌中反复出现粤语采样，内容与王菲《季候风》的歌词相关，包括“你只怪我疯”“说你对我好”等句（机器转写存在同音错字，未校对）。歌曲后段重复副歌与粤语采样直至结束。</p>
@@ -78,9 +105,9 @@ footer a{color:var(--accent)}
 <li>歌中反复穿插王菲《季候风》的粤语采样，如“你只怪我疯”“说你对我好”。</li>
 <li>转写稿为机器识别结果，粤语采样部分存在同音错字，未经校对。</li>
 </ul>
-<blockquote>全文转写稿在每日推送空间内，本站只同步概括与要点。</blockquote>
+<details class="grp"><summary>全文转写稿<span class="cnt">1232 字</span></summary><div class="transcript"><p>[14.280 - 19.120]  There was something in the air</p><p>[20.640 - 32.560]  I knew that in that moment I would burn the world to keep you old But my life won&#x27;t let me stay</p><p>[34.280 - 41.660]  So if we never speak again I&#x27;d be still as old</p><p>[43.140 - 48.000]  And only God could separate us</p><p>[49.140 - 55.860]  On my skin you left your mark That night you held me close</p><p>[57.160 - 61.140]  And in the morning we turn to strangers</p><p>[63.180 - 71.020] But don&#x27;t you hesitate to callI&#x27;m posted in home card你只怪我瘋</p><p>[73.120 - 74.380]  說你對我好</p><p>[76.080 - 81.960] 花花塞從一切 已經消失所中</p><p>[83.020 - 89.880] 你只怪我瘋你只怪我瘋 說你對我好</p><p>[92.400 - 96.800] 花花塞從一切 已經消失所中</p><p>[98.940 - 100.340] Zither Harp</p><p>[112.800 - 117.380]  Still remember when we met</p><p>[118.680 - 145.640] We barely knew each other but that tension never left Now you&#x27;re sleeping in my bed I think that never started already comes to an end And I know God would separate us</p><p>[147.180 - 158.760]  Anytime it felt this good it ends in tragic soul I&#x27;m so used to whether it changes</p><p>[160.200 - 176.040]  So if you ever change your mind I&#x27;m waiting in home card 你只怪我瘋 說你對我好 花花塞從一切</p><p>[176.040 - 179.560]  已經消失所中</p><p>[181.040 - 183.040] 中 你只怪我瘋</p><p>[184.700 - 207.980]  說你對我好 花花塞從一切 已經消失所中 你只怪我瘋 說你對我好 花花塞</p><p>[215.000 - 216.400] Zither Harp</p></div></details>
 </article>
 <div class="pager"><a href="239-0成本制作黄果短剧-AI视频免费无限生成-MiniMax-H3-被硬砍至13-7B-ComfyUI-Locmodel-双.html">← 0成本制作黄果短剧！AI视频免费无限生成，MiniMax H</a><a href="241-提升免疫力的8个日常方法你可能忽略了.html">提升免疫力的8个日常方法你可能忽略了！ →</a></div>
-<footer>更新时间：2026-12-17 09:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，全文转写稿与文档全文在空间内，本站只同步概括与要点。<br>
+<footer>更新时间：2026-12-17 09:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
