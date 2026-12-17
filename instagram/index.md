@@ -1,0 +1,69 @@
+# Instagram 追踪
+
+追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态）。
+
+共 63 条，更新时间 2026-12-17 09:14 CST。
+
+- [謝謝 @openai 的肯定，skydive](001-謝謝-openai-的肯定-skydive.md)（2026-12-16，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 834，播放 19957。
+- [《火影脑洞｜我爱罗还是佐助》](002-火影脑洞-我爱罗还是佐助.md)（2026-12-16，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 41，播放 1915。
+- [Comment “Truth” and I’ll send you the full prompt](003-Comment-Truth-and-I-ll-send-you-the-full-prompt.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 82，播放 12093。
+- [Comment “Privacy” and I’ll send you the full guide](004-Comment-Privacy-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 12，播放 2478。
+- [Comment “Effects” and I’ll send you 200 more](005-Comment-Effects-and-I-ll-send-you-200-more.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 91，播放 6572。
+- [People are now using ChatGPT to put shredded documents back together](006-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 21，播放 1736。
+- [Craziest ChatGPT use case I’ve ever seen](007-Craziest-ChatGPT-use-case-I-ve-ever-seen.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 1102，播放 101660。
+- [Comment “Secrets” and I’ll send you the prompts](008-Comment-Secrets-and-I-ll-send-you-the-prompts.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 16，播放 2421。
+- [Comment “Human” and I’ll send you the full guide](009-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 24，播放 4174。
+- [《火影脑洞｜佐助变成女生后》](010-火影脑洞-佐助变成女生后.md)（2026-12-16，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 47，播放 2462。
+- [《火影真人版｜第七班全员集合》](011-火影真人版-第七班全员集合.md)（2026-12-16，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 737，播放 18303。
+- [《我在木叶女大的留学生活14｜长门归来》](012-我在木叶女大的留学生活14-长门归来.md)（2026-12-15，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 49，播放 3016。
+- [Valorant agents' daily life on vacation](013-Valorant-agents-daily-life-on-vacation.md)（2026-12-15，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 893，播放 10212。
+- [《我在木叶女大的留学生活13｜佩恩登场》](014-我在木叶女大的留学生活13-佩恩登场.md)（2026-12-15，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 154，播放 7764。
+- [《我在木叶女大的留学生活12｜君麻吕登场》](015-我在木叶女大的留学生活12-君麻吕登场.md)（2026-12-15，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 156，播放 7040。
+- [Comment “Wi-Fi” and I’ll send you the setup guide（Claude 查 Wi-Fi 设备）](016-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide-Claude-查-Wi-.md)（2026-12-15，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 565，播放 73172。
+- [《我在木叶女大的留学生活11｜雏田与蛇姨》](017-我在木叶女大的留学生活11-雏田与蛇姨.md)（2026-12-15，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 568，播放 16567。
+- [Comment “Skills” and I’ll send you 20 more](018-Comment-Skills-and-I-ll-send-you-20-more.md)（2026-12-15，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 0，播放 150。
+- [Comment “Viral” and I’ll send you the full guide](019-Comment-Viral-and-I-ll-send-you-the-full-guide.md)（2026-12-15，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 0，播放 155。
+- [Comment “Resume” and I’ll send you the full guide](020-Comment-Resume-and-I-ll-send-you-the-full-guide.md)（2026-12-15，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 1714，播放 109570。
+- [Comment “Plugin” and I’ll send you the codes](021-Comment-Plugin-and-I-ll-send-you-the-codes.md)（2026-12-15，@mavgpt）— Maverick Maltin（@mavgpt）的 Instagram 帖子/Reel。点赞 68，播放 4527。
+- [《我在木叶女大的留学生活10｜辉夜降临》](022-我在木叶女大的留学生活10-辉夜降临.md)（2026-12-14，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 215，播放 9694。
+- [KAY/O Laughing](023-KAY-O-Laughing.md)（2026-12-14，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 58，播放 1751。
+- [《我在木叶女大的留学生活09｜凯皇登场》](024-我在木叶女大的留学生活09-凯皇登场.md)（2026-12-14，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 148，播放 7424。
+- [《篮球有嘻哈06｜狼王 VS 石佛（下）》](025-篮球有嘻哈06-狼王-VS-石佛-下.md)（2026-12-14，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 174，播放 9530。
+- [《木叶万事屋·外勤篇01｜樱花河堤私奔特训》](026-木叶万事屋-外勤篇01-樱花河堤私奔特训.md)（2026-12-14，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 9650，播放 182333。
+- [《木叶万事屋05｜香磷上门算账》](027-木叶万事屋05-香磷上门算账.md)（2026-12-14，@gskh00799）— GSKH（@gskh00799）的 Instagram 帖子/Reel。点赞 653，播放 66514。
+- [Agents! Next stop Sanya! Welcome to Sanya!](028-Agents-Next-stop-Sanya-Welcome-to-Sanya.md)（2026-12-13，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 3345，播放 42581。
+- [Today, the teacher will teach you a trick to make memories disappear.](029-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md)（2026-12-11，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 503。
+- [第一次看還真的以為又有什麼 AI 應用了（遊戲《Judas》預告反應）](030-第一次看還真的以為又有什麼-AI-應用了-遊戲-Judas-預告反應.md)（2026-12-11，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 14099，播放 359042。
+- [歡迎留言拿十億 Token，一起當代幣富翁！](031-歡迎留言拿十億-Token-一起當代幣富翁.md)（2026-12-09，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 6464，播放 225581。
+- [.... #valorant](032-valorant.md)（2026-12-09，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 5950，播放 58955。
+- [DDU-DU DDU-DU [ BLACKPINK ]](033-DDU-DU-DDU-DU-BLACKPINK.md)（2026-12-08，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 2004，播放 17888。
+- [Halloween](034-Halloween.md)（2026-12-06，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 19832，播放 158018。
+- [When VALORANT Agents Take a Day Off](035-When-VALORANT-Agents-Take-a-Day-Off.md)（2026-12-05，@vm_radiant7）— VM Radiant（@vm_radiant7）的 Instagram 帖子/Reel。点赞 7456，播放 68675。
+- [AI 剪片，踩到這幾個坑，小心燒光你的額度](036-AI-剪片-踩到這幾個坑-小心燒光你的額度.md)（2026-11-29，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 20，播放 1933。
+- [ABT2027 EP1 徵夥伴！](037-ABT2027-EP1-徵夥伴.md)（2026-11-29，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 502，播放 23219。
+- [32歲，我的人生從0開始](038-32歲-我的人生從0開始.md)（2026-11-19，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 37，播放 2373。
+- [男友們注意！女友睡爛計畫正式啟動！](039-男友們注意-女友睡爛計畫正式啟動.md)（2026-11-18，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 242，播放 23531。
+- [今年最後一場耶耶耶](040-今年最後一場耶耶耶.md)（2026-11-17，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 283，播放 14745。
+- [老闆出來找人啦！！Luna Spa 尋找按摩神隊友](041-老闆出來找人啦-Luna-Spa-尋找按摩神隊友.md)（2026-11-15，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 57，播放 16054。
+- [（无文案 Reel）](042-无文案-Reel.md)（2026-11-13，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 956，播放 45491。
+- [這集我用 Claude 做了三種動畫](043-這集我用-Claude-做了三種動畫.md)（2026-11-10，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 24，播放 2174。
+- [第一次按摩好緊張？師傅迪伍解除新手焦慮](044-第一次按摩好緊張-師傅迪伍解除新手焦慮.md)（2026-11-09，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 201，播放 32137。
+- [如何幫女朋友放鬆肩頸（爆款，播放 77 万）](045-如何幫女朋友放鬆肩頸-爆款-播放-77-万.md)（2026-11-07，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 10106，播放 771554。
+- [里程碑 get，謝謝親子天下 & NTSRL 的肯定](046-里程碑-get-謝謝親子天下-NTSRL-的肯定.md)（2026-11-06，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 271，播放 15201。
+- [用 Claude 拆解頂尖創作者的剪片流程（4 步）](047-用-Claude-拆解頂尖創作者的剪片流程-4-步.md)（2026-11-06，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 1269，播放 70409。
+- [第一次來按摩的客人，通常都有點小緊張吧？師傅肖戰](048-第一次來按摩的客人-通常都有點小緊張吧-師傅肖戰.md)（2026-11-05，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 139，播放 34232。
+- [你也有被AI搞到崩潰的經驗嗎?](049-你也有被AI搞到崩潰的經驗嗎.md)（2026-11-04，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 6，播放 525。
+- [一小時的講座直接變一頁重點筆記（yt-dlp＋faster-whisper）](050-一小時的講座直接變一頁重點筆記-yt-dlp-faster-whisper.md)（2026-11-03，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 7，播放 498。
+- [第一次來按摩很緊張？師傅肖戰](051-第一次來按摩很緊張-師傅肖戰.md)（2026-11-02，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 37，播放 18227。
+- [這 AI 眼鏡真的要愛瘋（Even Realities G2）](052-這-AI-眼鏡真的要愛瘋-Even-Realities-G2.md)（2026-11-02，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 39312，播放 961524。
+- [不要再學剪輯軟體了，毛片丟給 AI](053-不要再學剪輯軟體了-毛片丟給-AI.md)（2026-11-01，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 4，播放 565。
+- [你也有叫AI做事崩潰的經驗嗎?](054-你也有叫AI做事崩潰的經驗嗎.md)（2026-10-31，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 11，播放 1361。
+- [自動剪片系統，我直接免費送。](055-自動剪片系統-我直接免費送.md)（2026-10-29，@jeff.creatorflow）— Jeff｜懶人創作流（@jeff.creatorflow）的 Instagram 帖子/Reel。点赞 11，播放 338。
+- [謝謝 @vos_hong 臨演殭屍](056-謝謝-vos_hong-臨演殭屍.md)（2026-10-21，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 543，播放 29134。
+- [下次來拍喪屍片好了](057-下次來拍喪屍片好了.md)（2026-10-19，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 1009，播放 48216。
+- [歡迎留言拿我設計的這條 AI 生圖流程！！](058-歡迎留言拿我設計的這條-AI-生圖流程.md)（2026-10-16，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 962，播放 52513。
+- [最後四天，歡迎留言了解](059-最後四天-歡迎留言了解.md)（2026-10-15，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 310，播放 25345。
+- [屁股緊到不行？你可能真的需要好好放鬆一下了！](060-屁股緊到不行-你可能真的需要好好放鬆一下了.md)（2026-10-14，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 43，播放 18056。
+- [女友腰痠怎麼辦？男友的加分時刻來了！](061-女友腰痠怎麼辦-男友的加分時刻來了.md)（2026-10-13，@lunaspa_tw）— Luna SPA仕女按摩（@lunaspa_tw）的 Instagram 帖子/Reel。点赞 79，播放 18338。
+- [AI 更新速度快得離譜（親子天下教育創新國際年會分享）](062-AI-更新速度快得離譜-親子天下教育創新國際年會分享.md)（2026-09-24，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 208。
+- [巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official](063-巡演的-12-天都洗-greenvines_official-跟-auscentic_official.md)（2026-06-08，@nuva.now）— 林上哲（@nuva.now）的 Instagram 帖子/Reel。点赞 190。
