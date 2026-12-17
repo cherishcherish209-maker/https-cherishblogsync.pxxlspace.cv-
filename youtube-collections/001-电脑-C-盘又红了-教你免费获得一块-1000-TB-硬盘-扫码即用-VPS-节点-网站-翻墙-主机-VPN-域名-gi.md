@@ -2,7 +2,7 @@
 
 - 原链接：https://www.youtube.com/watch?v=H32RJUv9HnQ
 - 时间：2026-12-17
-- 分类：未分类
+- 分类：免费主机/域名/存储
 - 板块：YouTube 收集
 
 ## 概括
