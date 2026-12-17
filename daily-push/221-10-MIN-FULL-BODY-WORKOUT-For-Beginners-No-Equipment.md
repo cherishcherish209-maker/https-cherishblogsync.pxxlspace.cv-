@@ -20,4 +20,7 @@
 - 章节：0:00 介绍、0:35 热身、1:21 上肢、4:43 腹部核心、8:18 下肢臀部
 - 本视频主体为音乐配示范动作，只有开场白有讲话，转写稿仅含开场部分
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+[0.340 - 30.240]  Hey everyone, welcome to my channel. This is the first video in my beginner workout series This playlist is for everyone who wants to start working out, but has no idea where to begin or which exercise to do All you need is the motivation to start and the determination to keep going Think of this playlist as your step-by-step guide to getting started with fitness No gym and no equipment needed
+[31.280 - 33.920]  So let's start this journey together
