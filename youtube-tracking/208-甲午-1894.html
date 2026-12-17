@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>甲午 1894 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>甲午 1894</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-11</span><span>追踪视频·贝吉塔Again™</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/a6Y4jDppkto" title="甲午 1894" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=a6Y4jDppkto" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是一支约25分钟的甲午战争主题影视混剪：以配乐和战争场面为主、台词稀疏，从1894年朝鲜东学党起义、中日宣战讲起，战火经平壤、黄海海战一路烧到辽东与山东半岛。画面与台词聚焦北洋水师的惨烈战斗——致远、经远、超勇、扬威等舰被击沉，摩天岭与威海卫炮台相继丢失，官兵退守刘公岛、誓死守定远舰，以“今日只能为国尽忠了”收尾。看点不在讲解，而在用影视片段营造的悲壮氛围。</p>
+<h2>要点</h2>
+<ul>
+<li>导火线：1894年朝鲜东学党起义，清朝应邀出兵、日本趁机出兵挑起冲突，中日于8月1日正式宣战（视频简介）</li>
+<li>主要战事：平壤战役、黄海海战、旅顺与威海卫之战，北洋水师在战事中重创覆灭（视频简介）</li>
+<li>黄海海战台词节点：西南方向发现日舰、各舰起锚迎战；超勇、扬威被击中多次，致远、经远被日舰击沉</li>
+<li>陆上战场：摩天岭丢失、倭旗升起，南方炮台都丢了，部队被迫撤回刘公岛</li>
+<li>结尾悲壮基调：陆战队员奉命夺回炮台“有去无回”，守舰者誓言“我守着定远……咱们黄泉路上见”，以“为国尽忠”作结</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">750 字</span></summary><div class="transcript"><p>【说明】本视频没有字幕（yt-dlp Android/iOS/mweb 等客户端均显示无字幕、无自动字幕）。以下为下载音频后用 faster-whisper（small，中文）语音识别得到的转写，并对明显同音误识做了轻微整理（如扬威、致远、经远、日舰、摩天岭），删去了配乐/炮火声中明显幻听的片段。视频以配乐和战争影视画面混剪为主、台词稀疏，个别词句仍可能有误，请结合画面理解。</p><p>[02:28] 左帅是山东费县人，是我们山东人的榜样。</p><p>[04:50] 看我们海军的……</p><p>[05:36] 西南方向发现日舰！通知各舰管带，起锚，迎战！</p><p>[06:33] 左帅，我们这边也打起来了。</p><p>[07:06] 下一步你带队……</p><p>[08:41] 放我在甲板上，你继续督战，我不走。</p><p>[08:51] 军门、管带，超勇、扬威被倭舰击中多次，怕是不行了。——知道了。</p><p>[10:34] 听说好像致远沉了。</p><p>[10:56] 致远舰、经远舰被日舰击沉。</p><p>[12:14] 一个陆师长官没了，他教我们怎么打，我们就怎么打。</p><p>[12:28] 日舰……炸了，接着打！</p><p>[13:03] 我们赢了吗？速报中堂今日之战况，全军回旅顺修船。</p><p>[15:11] 家都没了……拉一个（垫背）算一个。</p><p>[16:17] 致远……摩天岭的陆军……</p><p>[17:28] 摩天岭丢了！升起了倭旗，打掉倭旗！打掉倭旗！</p><p>[18:02] 南方炮台都丢了。——军门，炮台都丢了，撤回刘公岛。</p><p>[18:31] 今晚军门要求我陆战队员前去配合陆军夺回炮台，这是有去无回的。——知道了，你们先去，我守着定远。定远要是没了，咱们黄泉路上见。</p><p>[19:14] 爹、娘，儿不孝，今日只能为国尽忠了。</p><p>（19:20 之后至片尾约 25:06 主要为配乐与战争场面，未识别出清晰台词。）</p></div></details>
+</article>
+<div class="pager"><a href="207-GPT-6-3-Astra-发布-真回来了-还是又一轮营销.html">← GPT-6.3 Astra 发布，真回来了，还是又一轮营销？</a><a href="209-muse-太笨了-怎么办-试试-muse-find-a-way-这个技能.html">muse 太笨了，怎么办？试试 muse-find-a-wa →</a></div>
+<footer>更新时间：2026-12-17 11:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
