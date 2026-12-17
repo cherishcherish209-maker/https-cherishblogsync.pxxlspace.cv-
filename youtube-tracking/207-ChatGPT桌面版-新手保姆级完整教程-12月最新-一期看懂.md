@@ -1,0 +1,13 @@
+# ChatGPT桌面版，新手保姆级完整教程，12月最新，一期看懂
+
+- 原链接：https://www.youtube.com/watch?v=Xwb5k2KZnno
+- 时间：2026-12-11
+- 分类：追踪视频·三少科技
+- 板块：YouTuber 追踪
+
+## 概括
+
+
+
+## 要点
+
