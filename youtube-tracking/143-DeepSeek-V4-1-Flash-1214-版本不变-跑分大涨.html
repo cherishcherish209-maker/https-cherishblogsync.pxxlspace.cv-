@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4.1 Flash 1214，版本不变，跑分大涨 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>DeepSeek V4.1 Flash 1214，版本不变，跑分大涨</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-14</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/DqBO2jBaNf8" title="DeepSeek V4.1 Flash 1214，版本不变，跑分大涨" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=DqBO2jBaNf8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>DeepSeek V4.1 Flash 1214 当晚发布：版本号不变、只把日期从 1017 换成 1214，价格不涨，网页/App/API 全更新且权重继续开源，官方称更自主、更高效，终端操作分从 39 涨到 61。三少科技发布一小时后用五个问题拆解：涨了多少、是否追上旗舰、是否真变快、电脑操控怎么用、首批用户做出了什么，结论是同价做得明显更多、追上上一代闭源旗舰但仍落后最新 Astra/Opus，真正的创新是学会操控电脑和并行调用多个工具。</p>
+<h2>要点</h2>
+<ul>
+<li>五项官方跑分全涨：终端任务 39→61、终端研究 11→46（四倍）、代码修复 4.9→13.1、独立操控电脑 75→83、清华 65 道研究级数学 43→66；均为 DeepSeek 自测，编码任务用 CloudCoder 跑</li>
+<li>不是新模型：三版配置文件相同，总参 5500 亿+、每次只激活 80–160 亿故称 Flash，靠持续训练提升；训练用了英伟达与华为昇腾 950DT，写芯片算子通过率 50%→65%、速度快 3 倍以上</li>
+<li>与旗舰差距：通用分 61.1 约等于上一代闭源旗舰，代码修复全表最高，电脑操控接近 Opus，研究与数学明显落后；网传对比图有数字张冠李戴，看跑分要看谁测的；价格每百万输出 token 0.60 美元 vs Astra 40 美元</li>
+<li>变快靠并行工具调用：以前逐个等结果、现在一次发多个，官方编程任务 40 多分钟压到 20 分钟内；但最高档思考久仍显慢，有人等 53 分钟茶壶还散架，token 速度不等于任务速度</li>
+<li>电脑操控三种接法：DeepSeek 自家插件开启、Codex 选 DeepSeek 模型输 addcomputer、Claude Code/Cursor 装官方 MCP；需 macOS 14+ 或 Windows 11，付款输密码等步骤建议自己来；首批作品有 8 元跑 1.5 小时的秦始皇统一六国教学视频、2.35 美元的 3D 陀飞轮表</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10574 字</span></summary><div class="transcript"><p>[00:00] It opened JD.com on its own, picked out a keyboard, mouse, and monitor, checked</p><p>[00:03] buyer reviews, asked customer service, and stopped right before checkout,</p><p>[00:07] waiting for you to pay. It opened Blender to build a room, switched to</p><p>[00:10] Photoshop to create a poster, and after being shown a few reference videos, it</p><p>[00:13] used 3D to replicate a robotic hand solving a Rubik&#x27;s cube. These are all</p><p>[00:17] from the new model DeepSeek just released tonight: DeepSeek V 4.1 Flash</p><p>[00:21] 1214. At 8:30 PM Beijing time, the official account posted that it is more</p><p>[00:24] autonomous and more efficient. Terminal operation scores rose from 39 to 61,</p><p>[00:28] with no price increase at all. The website, app, and API have all been</p><p>[00:32] updated to the new model, and the weights remain open-source. The internet</p><p>[00:36] is buzzing; some are asking if Liang Wenfeng forgot that he released a &quot;</p><p>[00:39] Flash&quot; version. Others are saying it might have been the Pro version released</p><p>[00:42] under the Flash label. Yet the version number hasn&#x27;t changed at all; only the</p><p>[00:46] date shifted from 1017 to 1214. The official statement admits it still lags</p><p>[00:50] behind the top closed-source models, so for the same price, how much did it</p><p>[00:53] really improve? Hello everyone, I am San Shao Tech. In this episode, we’ll</p><p>[00:57] understand it through five questions. Just over an hour after the launch, I’ve</p><p>[01:01] reviewed the official documentation, benchmark tables, and the first wave of</p><p>[01:03] user tests. First question: how much has it actually improved? Compared to the</p><p>[01:07] 1017 version from two months ago, the official figures show increases across</p><p>[01:10] all five benchmarks. Terminal tasks went from 39 to 61 points; terminal-based</p><p>[01:14] research tasks went from 11 to 46, a fourfold increase; code fixing went from</p><p>[01:19] 4.9 to 13.1. Operating a computer independently went from 75 to 83 points</p><p>[01:23] ; on 65 research-level math problems from Tsinghua University, it went from</p><p>[01:27] 43 to 66 points. Note that these were all tested by DeepSeek itself. The</p><p>[01:30] coding tasks were run using CloudCoder. So, is it a brand new model? No. The</p><p>[01:35] configuration files for all three versions are identical. The official</p><p>[01:38] specs for this generation state a backbone of over 550 billion parameters</p><p>[01:41] , using only 8 to 16 billion at a time, so it&#x27;s called &quot;Flash,&quot; but it&#x27;s</p><p>[01:45] certainly not small. This improvement comes from continued training of the</p><p>[01:48] same model. One detail: this version was trained using both NVIDIA and Huawei</p><p>[01:52] Ascend 950DT chips. The team also conducted a special internal test,</p><p>[01:55] having it write operators for generated chips. The previous version had a 50%</p><p>[01:58] pass rate; this version is at 65%. The resulting operators also run more than</p><p>[02:01] three times faster than those of the previous version. The official</p><p>[02:04] explanation is that this is preparation for the model to train itself in the</p><p>[02:06] future. The second question: has it really caught up to the flagships? Let’s</p><p>[02:09] open the columns for its rivals in the official chart. General-purpose scores</p><p>[02:13] are 61.1, similar to OpenAI’s previous-gen GPT-4o, five points lower</p><p>[02:17] than Claude 3 Opus, and seven points behind Kimi k 1.5. In the coding repair</p><p>[02:21] category, it’s the highest on the entire chart. Computer use is slightly higher</p><p>[02:25] than GPT-4o and lower than Opus, but it’s still significantly behind in</p><p>[02:28] research and math. Math is 20 points lower than GPT-4o, and remember, the</p><p>[02:32] chart is comparing it to OpenAI’s previous generation. The GPT-4o Astra</p><p>[02:35] released the day before yesterday isn&#x27;t even in the chart. On third-party</p><p>[02:38] leaderboards, Astra’s general-purpose score is 66.7. There’s a comparison</p><p>[02:42] chart circulating quickly online. It claims GPT-4o Astra scores 68.2. But on</p><p>[02:47] third-party leaderboards, 68.2 is actually Kimi’s score. I couldn&#x27;t find</p><p>[02:51] the source for several other numbers in that chart, so always check who</p><p>[02:54] conducted the testing when looking at benchmarks. My conclusion: it has caught</p><p>[02:57] up to the previous-gen closed-source flagships in coding and general tasks,</p><p>[03:01] is close to Opus in computer use, and trails in research and math, but the</p><p>[03:04] price is just a fraction of theirs. For the same 1 million output tokens, it’s $</p><p>[03:09] 0.60, while GPT-4o Astra is $ 40. The third question: is it actually faster?</p><p>[03:14] The company says the biggest change this time is parallel tool calling.</p><p>[03:17] Previously, it would call one tool, wait for the result, then call the next; now</p><p>[03:21] it can send several out at once and wait for them together. On this official</p><p>[03:24] chart, at the highest setting, a programming task took over 40 minutes on</p><p>[03:27] the last version, but under 20 minutes on this one, with a higher score.</p><p>[03:31] same goes for general tasks: time reduced by a third, score increased by</p><p>[03:34] over 20 points. Users also tested it: with the same prompt in DeepSeek’s own</p><p>[03:38] harness, the last version took 40 minutes, while this one took 27, costing</p><p>[03:42] about the same, roughly 50 cents. The new version has many more visual details</p><p>[03:46] , but some users still say it&#x27;s slow. For a one-sentence short animation, it</p><p>[03:49] thought for 18 and a half minutes, and someone else waited 53 minutes, only for</p><p>[03:52] the resulting teapot to fall apart. Some ask: if it can output over 200 tokens</p><p>[03:56] per second, why is it still so slow? The reason is that token speed doesn&#x27;t equal</p><p>[03:59] task speed; at the highest setting, it thinks for a long time, and</p><p>[04:02] parallelization only saves time spent waiting for tools. Some on foreign</p><p>[04:06] forums ask: shouldn&#x27;t calling multiple tools at once be the job of the external</p><p>[04:09] framework? Actually, you need both: the model must learn to plan multiple steps</p><p>[04:13] at once, and the framework must support concurrent execution. So if you want it</p><p>[04:16] to be fast, external tools must also support concurrent execution, like the</p><p>[04:20] new version. Question four, how does it operate your computer? Back to the demo</p><p>[04:24] at the beginning, it was actually just helping me put together a keyboard,</p><p>[04:27] mouse, and monitor set, with a total price under 3000. The monitor needs to</p><p>[04:30] be 27-inch 2K, and the mouse and keyboard should preferably be wireless.</p><p>[04:33] Compare several sellers for a better price. Ask customer service if you have</p><p>[04:35] questions, and don&#x27;t pay when placing the final order. Its principle is to</p><p>[04:38] watch your screen, decide where to click , what to type, where to scroll, and</p><p>[04:41] then have the tools on your computer execute it. After execution, it checks</p><p>[04:44] the screen again to decide the next step . The official statement is that this is</p><p>[04:47] the first version specifically trained to operate a computer. The previous 1017</p><p>[04:50] version and WisePro were not recommended for such use. There are three ways to</p><p>[04:54] use it if you want to. First, DeepSeek&#x27;s own, just enable it in the plugins.</p><p>[04:58] Second, Codex; select the DeepSeek model and type &quot;addcomputer&quot;. Third,</p><p>[05:02] ClaudeCode and Cursor require installing an official MCP. System requirements are</p><p>[05:07] macOS 14 or higher, or Windows 11. It will get stuck if Windows locks the</p><p>[05:10] screen or pops up an administrator confirmation. A final reminder: in the</p><p>[05:13] official version, it will ask for your permission before using any app. Before</p><p>[05:17] clicking &quot;Agree,&quot; see clearly which app it is; steps like paying or entering</p><p>[05:21] passwords are best done yourself. Question five, what did the first batch</p><p>[05:24] of users create with it? The most interesting one is this: an educational</p><p>[05:28] video about Qin Shi Huang unifying the six states. Dynamic maps, advance arrows</p><p>[05:31] , subtitles, voiceover, and background music. The creator said he did it all</p><p>[05:35] himself, it ran for an hour and a half, and cost about 8 yuan.</p><p>[05:39] &gt;&gt; In 230 BC, King Zheng of Qin led his troops east, starting the war of</p><p>[05:42] unification, with Han being the first to bear the brunt.</p><p>[05:45] &gt;&gt; The creator&#x27;s critique was that the script still carried a hint of</p><p>[05:48] artificiality. This foreign netizen did a comparison with the same prompt and</p><p>[05:51] settings, only changing the model. The left is the new version, the right is</p><p>[05:54] the previous version. He said the token usage was similar, but the results were</p><p>[05:58] underwhelming; it hadn&#x27;t improved. Another person connected it to</p><p>[06:01] ClaudeCode with just one sentence: &quot;Use Three.js to create a 3D mechanical</p><p>[06:05] tourbillon watch.&quot; It requested back and forth 169 times, using over 38 million</p><p>[06:09] tokens. The user said the bill totaled two dollars and thirty-five cents. A</p><p>[06:12] person riding a bicycle while holding a teapot is everyone&#x27;s favorite test</p><p>[06:15] prompt. This netizen compared it with Gemini and the local Qwen; the new</p><p>[06:18] version finished it in five and a half minutes on the first try. Running it</p><p>[06:22] again with a more detailed prompt added depth, headlights, and a night scene.</p><p>[06:26] The user&#x27;s verdict is that it beat the local Qwen but is still a bit behind</p><p>[06:29] Gemini. Someone even just gave a single sentence, asking for a video of a teapot</p><p>[06:33] riding a bicycle. The creator said it cost about ten cents and took thirteen</p><p>[06:36] minutes. Interestingly, this creator&#x27;s bio mentions they are a research intern</p><p>[06:40] at Alibaba Qwen. Of course, some are skeptical; a user tried it in their own</p><p>[06:44] product and said it&#x27;s barely different from the boss without &quot;thinking mode&quot;</p><p>[06:47] enabled, just more fun at first. To sum up, first, for the same price, it</p><p>[06:51] certainly does a lot more. Second, it’s a stretch to say it caught up with the</p><p>[06:55] flagships; it caught up to the previous generation, but still trails the latest</p><p>[06:58] Astra and Opus. Third, the real innovation is its ability to operate a</p><p>[07:02] computer, and it’s learned to use multiple tools at once to get work done</p><p>[07:05] . If you want to try it, the web and app versions are already updated; you don&#x27;t</p><p>[07:09] need to change the API model name, the pricing is the same, and the weights are</p><p>[07:12] available on ModelScope and Hugging Face . Which software do you most want it to</p><p>[07:16] operate for you? Let me know in the comments. If you&#x27;re interested, in the</p><p>[07:19] next episode, we&#x27;ll test for ourselves just how reliable it is at using a</p><p>[07:22] computer.</p></div></details>
+</article>
+<div class="pager"><a href="142-三国故事-篡.html">← 三国故事 : 篡</a><a href="144-成果展示-如何用-Antigravity-与-Colab-将-人鱼-MV-4K-1-1-复刻成写实-2-5D-2D-三版.html">成果展示｜如何用 Antigravity 与 Colab，将 →</a></div>
+<footer>更新时间：2026-12-17 11:39 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
