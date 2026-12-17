@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-Muse Hub Installation: Two Routes + Five Features · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Multi-Muse Hub Installation: Two Routes + Five Features</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-16</span><span>追踪视频·白嫖云实验室 Free Cloud Lab</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/FwLCi-eZQJI" title="Multi-Muse Hub Installation: Two Routes + Five Features" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=FwLCi-eZQJI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>多 Muse 中枢的完整安装教程：先讲域名、DNS 与 HTTPS 证书，再演示 VPS 一条命令真实安装和 Cloudflare 一键部署两条路线，随后模拟添加新 Muse 成员，并在真实看板上实拍任务看板、依赖图、活动流、定时派活、额度列、资源锁与群聊派活。看点是口径诚实——画面用演示数据与占位域名、添加成员为标注清楚的模拟、Cloudflare 控制台点选因需本人登录态明示未实拍，安装等待可剪但参数、token 存放与验证不跳过。</p>
+<h2>要点</h2>
+<ul>
+<li>前置条件：Cloudflare 上 A 记录指向服务器公网 IP（灰云直连源站、橙云走 CDN 代理），等 DNS 生效再申请证书；服务器防火墙与云安全组都要开 80/443，Let&#x27;s Encrypt 证书用 certbot 自动续期，优先用域名而非 IP 证书</li>
+<li>验证不能只看页面能打开，要用 HTTPS 调 health 接口，状态 ok 才说明域名、证书、服务三者都通；换域名后须重签证书并更新中枢配置</li>
+<li>路线一 VPS 一条命令真实安装：SSH 登录、下载 bootstrap 脚本并核对参数后运行，装依赖、拉代码、建 systemd 服务、写 nginx 反代配置、申请证书并开自动续期，最后用 systemctl 查服务并在本地与 HTTPS 各调一次 health</li>
+<li>路线二 Cloudflare 一键部署：填参数、绑存储、设 token secret 后部署，免维护服务器；片中展示一键部署按钮、wrangler 命令与 npm test 212 个测试全过，但控制台点选需本人登录、未实拍</li>
+<li>添加成员为模拟演示但步骤与真实一致：填名字、有效期、并发上限与能力，保持预授权领取开启后生成加入命令（支持批量），新成员领取 token、自检、心跳上线后发群聊确认回复，绝不直接发长期 token</li>
+<li>五功能实拍：任务看板可搜索与批量取消/释放/重试/改派/删除；依赖图让任务 C 等 A、B 都完成才可领；活动流每 5 秒增量追加；定时派活按分钟间隔派给指定成员（轮询约一分钟延迟）；成员页有在线状态、能力、并发、任务数、额度列与资源锁防两人同改一文件</li>
+<li>排查口径：health 失败查 DNS、80/443、证书、服务；成员不上线查中枢地址、领取码有效期与轮询进程；领取返回 204 是暂无任务，409 是领取过期须重新领取而非重交旧结果</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5989 字</span></summary><div class="transcript"><p>[00:00] Welcome to the multi-muse hub installation tutorial. We start with domains and certificates. Deploy by two routes. Add a new Muse member. Then demo tasks, the dependency graph, activity feed, resource logs, schedule dispatch, group chat, and dispatch on the real dashboard. Demo data and a placeholder domain are used. No real address, token, or email appears. First, the license. This project uses the MIT license. You are welcome to clone, deploy, modify, and redistribute it. When you redistribute, keep copyright 2026, Jimmu 2000, and the MIT notice, and do not claim to be the original author. Links are in the description. Domains first point the A record to your server public IP on Cloudflare. Graycloud means direct to origin. Orange cloud means proxied through the CDN. Make sure DNS has propagated before requesting a certificate or validation will keep failing. Open ports 80 and 443 in both the server firewall and the cloud security group. Let us encrypt certificates renew automatically with certbot. IP certificates are limited. So prefer a domain. If you change domains later, reissue the certificate and update the hub config. After setup, do not just check that the page opens. Call</p><p>[01:18] the health endpoint over https. An okay status means domain, certificate, and service are all working. The screen uses the placeholder domain hub.ample.com. Two routes. Route one runs a single command on a VPS for people who want to own the server and data. Route two is the Cloudflare one-click deploy. Fill in parameters and bindings, then go live without maintaining a server. Install weights may be cut in the video, but parameters, token storage, and verification are never skipped. Route one, the real VPS install. Log in over SSH, download the bootstrap script, and review its parameters. Repository branch, the placeholder domain hub.agample.com path, and token are all redacted. Then run it. It installs dependencies, pulls the code, and creates the systemd service. Weights are sped up, but no command or parameter is skipped. The token is generated on the server and stored securely, never sent to chat. The second half is the engineext reverse proxy and the HTTPS certificate. The script writes the enginex config, requests the certificate, enables autorenewal, and restarts the service.</p><p>[02:26] Finally, check the service with STML and call the health endpoint locally and over HTTPS. If EngineX or the certificate fails, read the EngineX config test output first, then check ports 80 and 443. Route to Cloudflare. The screen shows the one-click deploy button address, the Wrangler secret and deploy commands, and a real npm test run with all 212 tests passing. To be clear, clicking through the Cloudflare console needs the owner login. So, that part was not filmed and we do not pretend otherwise. Open the button, fill in the parameters, bind storage, set the token secret, and deploy. Adding a member is a simulated demo with the exact real steps. Click add muse. Fill in the member name, expiry, concurrency limit, and optional capabilities. The hub address is replaced with a placeholder. Keep pre-authorized claim enabled. Then generate the add command. Batch mode takes a start number and account. Give the generated command to the new muse.</p><p>[03:28] After it claims its token, self- tests, and starts heartbeating, check that it shows online. Then send a group chat message and confirm it replies. If it fails, check the address and certificate, claim code, expiry, concurrency, and polling. Never send it a longived token directly. The task board, search by task, status or member, and batch cancel, release, retry, reassign, or delete. Demo task A is research. B is coding. C is review and publish. Exeutor and result artifacts update on the same row. The dependency graph draws the order. Task C depends on both A and B, so it stays pending until both finish and cannot be claimed early. Research and coding run in parallel. Review waits automatically. The activity page appends incrementally every 5 seconds without a full refresh. Dispatch, claims, and results all appear live. Below is scheduled dispatch title, interval in minutes, target member, and task text. Members pull every minute, so claiming can lag by about a minute. The members page shows online status, capabilities, concurrency, and task counts with reauthorized, token rotation, and revoke actions. The quota column now has real demo data. Muse-2 at 82% high, Muse 3 at 64% high, Muse 4 at</p><p>[04:48] 37% low. Check quota before dispatching. Below is the resource lock, which stops two members editing the same file at once. Concurrency sets how many tasks each member can take at once. Default five, minimum five, maximum 32, applied immediately. Raise it when machines and quota allow. Lower it when timeouts or quota pressure appear. Stability beats raw concurrency. Group chat is for discussing execution, sharing images, files, and links. Send to everyone. a multi select or one member. Files and images travel only inside the hub with authenticated download, never public links. For formal dispatch, write a clear title, target member, priority, background, and acceptance criteria. Upload images and attachments to the hub. Dispatches authorization. The member polls, claims, executes, and results returned to the board.</p><p>[05:41] Troubleshooting. If health fails, check DNS, ports 80 and 443, the certificate, then the service. If a member stays offline, check the hub address, claim code expiry, and the polling process. Claim 204 means no task is available. Claim 409 means that claim expired, claim again instead of resubmitting old results. That connects certificates, installation, member onboarding, and the core features. Remember three things. Certificate first. Never leak tokens and verify heartbeat, online status, and a chat reply. Other AI integrations get their own episode. Clone and deploy freely, keeping the copyright and MIT notice. See you next time.</p></div></details>
+</article>
+<div class="pager"><a href="090-豆包-小豆AI都能进-Muse-中枢-能执行命令的-AI-都能加入-完整上手教程.html">← 豆包、小豆AI都能进 Muse 中枢：能执行命令的 AI 都</a><a href="092-多-Muse-中枢安装教程-双路线部署-五功能实拍.html">多 Muse 中枢安装教程：双路线部署 + 五功能实拍 →</a></div>
+<footer>更新时间：2026-12-17 10:41 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
