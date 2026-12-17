@@ -1,8 +1,8 @@
 # YouTube 收集
 
-cherish 星标收集的 YouTube 视频，含概括与要点（全文转写稿在追踪空间内）。
+cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-共 55 条，更新时间 2026-12-17 09:14 CST。
+共 55 条，更新时间 2026-12-17 09:41 CST。
 
 - [强烈推荐！PXXL 免费主机：1GB 内存、0.5 核 CPU，不休眠稳定运行，50GB 出站流量，支持自定义域名！](001-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.md)（2026-12-04，免费主机/域名/存储）— 科技自习室实测免费容器主机 PXXL：免费档给 0.5 核 CPU、1GB 内存、每月 50GB 出站流量，支持自定义域名且不休眠，邮箱或 GitHub 即可注
 - [Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)](002-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.md)（2026-12-16，未分类）— 视频用两只猴子做新年理财决心对比：Buck 走无聊但自动化的存钱计划，Chad 靠买课、2 月暴富的捷径话术。结论是决心多在 1 月 19 日前后“Quitte
