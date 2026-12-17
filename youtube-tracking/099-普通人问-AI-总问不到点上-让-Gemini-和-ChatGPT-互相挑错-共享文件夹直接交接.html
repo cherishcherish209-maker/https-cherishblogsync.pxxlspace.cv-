@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>普通人问 AI 总问不到点上？让 Gemini 和 ChatGPT 互相挑错，共享文件夹直接交接 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>普通人问 AI 总问不到点上？让 Gemini 和 ChatGPT 互相挑错，共享文件夹直接交接</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-16</span><span>追踪视频·墨染</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Ro5vi3AJdTg" title="普通人问 AI 总问不到点上？让 Gemini 和 ChatGPT 互相挑错，共享文件夹直接交接" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Ro5vi3AJdTg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染指出普通人用 AI 时常陷入“许愿式”催改：看得出不对劲，却问不出内行问题。他用一个旅行 AA 分账小工具演示，让第二个 AI 独立挑错、把查出的标准写成固定规则文档，再通过共享文件夹交接给主力 AI 修订。看点在于这套方法不要求懂代码，也能迁移到租房合同、搬家报价等日常决策，但作者强调涉及钱和签字时仍须真人亲自验证。</p>
+<h2>要点</h2>
+<ul>
+<li>核心提问法：把初版产出和原始要求一起交给第二个 AI，不提前指方向，只问“最影响实际使用的问题是什么”，要求结合原文指出具体位置并给出可验证的测试步骤。</li>
+<li>演示案例的三个硬伤：没记垫付人、算不出谁转给谁；数据只放内存、刷新即丢；0.1+0.2 浮点小数尾巴且不拦截负数。</li>
+<li>三步交接：建共享交接文件夹（01 待审交接说明、02 独立审稿意见，原稿不动）；把好标准写成项目规范文档（强制本地保存、金额换整数分并拦截负数空项、记垫付人并算最少转账清单）；主力 AI 读审稿意见和规范后交修订版并留修改说明。</li>
+<li>如实说明：每一轮仍需人手动提醒两边读文件，并非两个 AI 后台全自动互发消息；好处是原稿、意见、规则、修订版同目录可核对，人不用当复制粘贴的传话筒。</li>
+<li>日常迁移与边界：偶尔审合同、比报价，复制文字加免费版/新开空白对话自查即可，不必急着买两份会员；两个 AI 都点头也不等于 100% 没问题，真金白银、合同签字、关键数据须按测试步骤亲自检验再拍板。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3131 字</span></summary><div class="transcript"><p>哈喽大家好，我是墨染。最近有很多人笑话新人搞什么许愿式编程，不懂代码，只会许愿。但其实拿 AI 干活，单靠人去追问，我觉得水平往往是不够的。今天拿一个零代码小工具，演示一下怎么让两个 AI 互相挑错、定规则，甚至直接交接修改。</p><p>各位小伙伴们用 AI 都有过这种体验：写小工具、做方案或者看合同的时候，AI 几秒钟就能做出一些看着挺整齐的东西，这些都能做好，但真觉得不对劲，外行又说不出来错在哪儿，只能反复许愿，说帮我优化一下，或者再改一版，结果就越改越乱了。我的办法很简单：把第一个 AI 的产出和原始要求都交给第二个 AI 去挑刺，照着这句话接着问：这个初版方案最影响实际使用的问题是什么？请结合原文指出具体位置，并给出可以验证的测试步骤。这句话不提前给 AI 指方向，让另一个 AI 替自己提出内行才会问的尖锐问题，再交回第一个 AI 去修改。</p><p>光说原理有点抽象，我们直接看一个专门为这期视频搭的演示。假设一个完全不懂代码的新人，想让 AI 帮忙做个旅行 AA 分账小工具，和两三个朋友出去玩，记账用。第一个 AI 很快就交出了初版网页。我们打开浏览器一看，界面干干净净，上面填消费项目、金额、人数，底下也能自动算出总支出和人均应付。普通人随手输两笔饭钱，看着数字能出来，大概率就觉得已经做好了。但如果真拿去用，里面可能还藏着几个问题，新手压根就问不出来。</p><p>我们直接在初版页面里测三下。第一下，随便加两笔消费，然后按一下浏览器的刷新键，刚才记的账瞬间就全没了。因为初版把数据全放在内存里，压根就没在本地保存。出门旅游切一下微信，或者手滑刷新了一下，记的账就直接清零了。第二下，先输一笔 0.1 元，再输一笔 0.2 元，总支出就冒出一长串小数尾巴。如果手滑多按了一个负号，输个 -50 进去，它不仅不会提示有问题，还会把总支出直接倒扣 50 块钱。第三下更要命：出去玩 AA 分账，大家头疼的其实不是张三垫了 300 块钱吃饭，还是李四垫了 120 块钱打车，而是最后谁转给谁多少钱才能结清。初版连谁垫付的这个格子都没有，只把总金额除以人数，最后结账时还得拿手机上的计算器重新算。</p><p>所以到这儿，各位小伙伴们可能会想：我学会了这些，以后提醒 AI 注意不就可以了吗？但问题在于，这次我们记住的是分账工具的这几个坑，下一次如果换成别的任务，新的盲区外行照样看不出来。单靠人自己去回复 AI，我觉得水平确实不够。怎么用 AI 对 AI 解决这个问题呢？我把它拆成了三个步骤，而且越往后越省事。</p><p>第一步，告别来回复制粘贴，建一个干净的共享交接文件夹。以前很多人同时开 ChatGPT 和 Gemini，自己一直当传话筒，把大段代码和文字在两个模型之间来回复制，最后自己也容易搞晕。现在很多桌面端的 AI 工具都能直接读写电脑里的同一个本地目录，我们完全可以让它们通过文件交接。我在电脑上专门新建了一个演示目录，里面放好初版网页，再建一个交接文件夹，让负责干活的 AI 写一份简短的 01 待审交接说明，交代清楚目标和源文件的位置，放上开头那句不提示方向的审核问题，同时再加一条要求：先别直接重写，只挑最影响实际使用的两三个漏洞，写清楚怎么在浏览器里测出来，把意见单独存成 02 文件，原稿先别动。接着打开第二个 AI，让它读 01 交接说明和初版网页。它看完整份源码之后，会把独立审核意见直接写进 02 文件里。</p><p>我们可以对照这份 02 审稿意见，它一句废话都没写，按影响从大到小，刚才测出来的三个硬伤都能发现：第一，没记垫付人，算不出谁转给谁；第二，没做本地保存，一刷新就会丢；第三，浮点运算带了很多小数尾巴，没有拦截负数，除不尽的问题也没交代。每一条都标了源码行号和浏览器里的复现步骤。</p><p>更关键的就是第二步：把查出来的好标准写成固定的规则文档。很多新人用 AI 时还有个问题：同一个毛病提醒了它 10 遍，下次再新开一个对话，它可能还会犯这个错误。所以在 02 审稿意见的最后，我让审稿的 AI 总结了三条硬规矩，单独写进同一目录下的项目规范文档里：第一，强制本地保存，防止刷新丢失；第二，金额统一换成整数分来算，并拦截负数和空项；第三，必须记录垫付人，并自动算出转账次数最少的清单。各位小伙伴们可以把这份规范文档理解成给 AI 定的一本固定交接手册。以后不管是修改这个小工具，还是再做一个类似的记账网页，只要把这份规范放在项目目录里，让主力 AI 开工前先读一遍，我们工作的下限就能尽可能提高。</p><p>到了第三步，通知主力 AI 直接去读 02 审稿意见和项目规范，按意见交出修订版网页，顺便留一份修改说明。需要跟大家如实说明一点：在整个交接过程里，每一轮都是我手动提醒两边去读对应文件的，并不是两个 AI 在后台全自动地互发消息。但好处已经很明显了：原稿、审核意见、规则文档和修订版全都在同一个目录里，哪一条改了、为什么改，回头一眼就能核对，不用再来回复制粘贴，当两个 AI 之间的传话筒。</p><p>我们现在直接打开修订版网页，拿刚才那三下现场检验一遍。第一，输入 0.1 和 0.2，总支出干干净净地显示 0.30，小数尾巴就彻底没了。故意输一个 -50，再点击添加，页面直接弹出红字拦截，不让这笔钱入账。第二，填上张三垫付的 300 元晚餐费、李四垫付的 120 元打车费，下面就自动算出最终的结账方案：王五转给张三 140 元，李四转给张三 20 元，两笔转账就直接结清了。第三，按一下浏览器的刷新键，所有账单和转账方案原封不动，全都在，再也不用担心手滑清零了。</p><p>如果平时完全不写代码，这套 AI 对 AI 的思路放到日常生活里也很好用。比如签租房合同，或者对比两家搬家公司的报价单，第一个 AI 整理完表格，说第一家便宜 200 块钱，看着很省钱。这时候如果把原合同或者两份原始报价单，连同这张表一起交给第二个 AI，照样别让它重写，就问它：凭这些信息能直接签字吗？有没有漏掉什么隐藏费用？等第二个 AI 发现，比如第一家上楼费那一栏是空白的，或者提前退租扣全额押金这类外行容易忽略的条款，再让第一个 AI 拟一句发给房东或商家的确认话术，补齐条件再做决定就可以了。像这种偶尔做一次的事，复制几段文字就能跑通，完全不用折腾本地文件夹。</p><p>最后再回答大家关心的两个问题。第一个，平时想这么用，一定要同时买两份付费会员吗？我个人看下来，偶尔审个稿、比个报价，完全不用急着多花钱。先在手头的主力 AI 里新建一个空白对话自查一下，或者搭配另一家的免费版，我觉得就能抓出大多数漏洞了。只有每天都需要高频使用、反复撞上免费额度的上限，或者需要本地文件读写权限时，再考虑多开一份会员。第二个，两个 AI 互相审完之后，两边都点头了，是不是就可以闭着眼睛直接用了呢？其实不行。两个 AI 都同意一件事，并不代表它 100% 没有问题。涉及真金白银、合同签字或者关键数据的时候，最后一步还是得靠人按照测试步骤亲自检验一遍，然后亲自做决定。</p><p>所以在视频的最后，简单总结一下今天的要点：第一，人回复 AI 的水平往往不够，别再对着一个 AI 反复许愿式催改。遇到重要的代码或者方案，先提一个不带方向提示的问题，让第二个 AI 独立挑错。第二，查出漏洞之后别只改这一次，把关键检查项写进固定的规则文档里，让主力 AI 以后开工前先核对一遍，这样就能减少反复犯错。第三，长期项目可以建一个共享交接目录，原稿不动，审核意见单独另存，让两个 AI 通过文件交接，人从复制粘贴里退出来，专注做测试和最终拍板。这是我个人的一个小建议，仅供参考。本期视频内容就这些，谢谢大家。</p></div></details>
+</article>
+<div class="pager"><a href="098-南京-1937.html">← 南京 1937</a><a href="100-Google-AI-Pro-最新免费订阅一年实测-零门槛解锁最新Gemini模型-AI订阅虚拟卡推荐-免费领一年-Gem.html">Google AI Pro 最新免费订阅一年实测！零门槛解锁 →</a></div>
+<footer>更新时间：2026-12-17 16:15 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
