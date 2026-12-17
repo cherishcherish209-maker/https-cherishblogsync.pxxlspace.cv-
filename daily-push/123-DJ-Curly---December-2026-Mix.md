@@ -19,4 +19,6 @@
 - 1:02:45 Grace, Paul Oakenfold & Julian Fijma - Not Over Yet；1:11:33 Odd Mob, SCRIPT & Goodboys - Out Of Sight, Out Of Mind
 - 全长 1:14:54，21 首；适合做背景音乐
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+【说明】本视频为 DJ 混音歌单（1:14:54，21 首），无讲话内容；自动字幕均为错听的歌词碎片，未采信。曲目单见本条概括。

@@ -20,4 +20,6 @@
 - Don Toliver × Tame Impala × FKA twigs《VOGUE》；Jack Harlow《610 MAGNOLIA》
 - IVE《Renegade》；ATEEZ《Doomsday》；LE SSERAFIM《Made My Night》（假日混音版）
 
-> 全文转写稿在每日推送空间内，本站只同步概括与要点。
+## 全文转写稿
+
+无讲话内容；自动字幕均为错听的歌词碎片，未采信。曲目单见本条概括。
