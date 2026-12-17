@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 00:16 CST
+更新时间：2026-12-18 00:17 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -14,15 +14,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [California Wants a Kill Switch for AI. OpenAI Has a Different Plan. Who Should Hold It?](youtube-collections/004-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.md)（2026-12-16）
 - [CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略](youtube-collections/005-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md)（2026-07-16）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（365 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（366 条）
 
-追踪 65 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 66 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [Linseng（@linseng516）](youtube-tracking/001-Linseng-linseng516.md)（2026-12-17）
-- [Cloud Skills Matrix（@cloudskillsmatrix）](youtube-tracking/002-Cloud-Skills-Matrix-cloudskillsmatrix.md)（2026-12-17）
-- [ZAIHOUSE（@zaihouse-com）](youtube-tracking/003-ZAIHOUSE-zaihouse-com.md)（2026-12-17）
-- [亚蕾克斯（@alexsuen）](youtube-tracking/004-亚蕾克斯-alexsuen.md)（2026-12-17）
-- [影享者（@yingxiangzhe）](youtube-tracking/005-影享者-yingxiangzhe.md)（2026-12-17）
+- [麓安先生（@mr_luann）](youtube-tracking/001-麓安先生-mr_luann.md)（2026-12-17）
+- [三少科技（@san-shao）](youtube-tracking/002-三少科技-san-shao.md)（2026-12-17）
+- [一瓶奶油（@naiyou）](youtube-tracking/003-一瓶奶油-naiyou.md)（2026-12-17）
+- [婁哥教你學 AI | Lou Teaches AI（@louteachesai）](youtube-tracking/004-婁哥教你學-AI-Lou-Teaches-AI-louteachesai.md)（2026-12-17）
+- [贝吉塔Again™（@0xjackkk）](youtube-tracking/005-贝吉塔Again-0xjackkk.md)（2026-12-17）
 
 ## [每日 YouTube 推送](daily-push/index.md)（249 条）
 
