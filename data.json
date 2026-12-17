@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17 16:15 CST",
+ "generatedAt": "2026-12-17 16:51 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
@@ -6056,14 +6056,14 @@
   },
   "instagram": {
    "title": "Instagram 追踪",
-   "description": "追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文。",
+   "description": "追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（58/65 条）、原文转写稿与画面文字，无语音/图片帖如实标注。",
    "count": 65,
    "items": [
     {
      "title": "Comment “Human” and I’ll send you the full guide 👇",
      "url": "https://www.instagram.com/reel/DhBvKo8ySH6/",
      "date": "2026-12-16",
-     "summary": "Comment “Human” and I’ll send you the full guide 👇  Is it possible to make ChatGPT’s writing pass every single AI detector?  I tried this and my text literally ",
+     "summary": "介绍让 ChatGPT 写作避开 AI 检测的方法，称可达 0% AI 生成，并引导评论领取完整指南。",
      "category": "@mavgpt",
      "page": "instagram/001-Comment-Human-and-I-ll-send-you-the-full-guide.html",
      "md": "instagram/001-Comment-Human-and-I-ll-send-you-the-full-guide.md"
@@ -6072,7 +6072,7 @@
      "title": "This is absolutely wild 😳",
      "url": "https://www.instagram.com/reel/DhBod7zBK2q/",
      "date": "2026-12-16",
-     "summary": "This is absolutely wild 😳  #ai #chatgpt",
+     "summary": "文案仅以“太疯狂了”表达惊叹，主题涉及 AI 与 ChatGPT，未说明具体内容。",
      "category": "@mavgpt",
      "page": "instagram/002-This-is-absolutely-wild.html",
      "md": "instagram/002-This-is-absolutely-wild.md"
@@ -6081,7 +6081,7 @@
      "title": "謝謝 @openai 的肯定，skydive 🐮",
      "url": "https://www.instagram.com/reel/DhAzRdjzY5Q/",
      "date": "2026-12-16",
-     "summary": "謝謝 @openai 的肯定，skydive 🐮",
+     "summary": "感谢 @openai 的肯定，并提及 skydive，文案未说明具体事项。",
      "category": "@nuva.now",
      "page": "instagram/003-謝謝-openai-的肯定-skydive.html",
      "md": "instagram/003-謝謝-openai-的肯定-skydive.md"
@@ -6090,7 +6090,7 @@
      "title": "《火影脑洞｜我爱罗还是佐助》🧡",
      "url": "https://www.instagram.com/reel/DhAt0v5BtRK/",
      "date": "2026-12-16",
-     "summary": "《火影脑洞｜我爱罗还是佐助》🧡 要是我爱罗和佐助同时来赴约，你会先走向谁？ 鸣人，先别急着回答！😂 AI 创作｜非官方二创 #火影忍者 #鸣人 #我爱罗 #佐助 #AI视频",
+     "summary": "AI 二创《火影忍者》脑洞内容，设问我爱罗与佐助同时赴约时先走向谁。",
      "category": "@gskh00799",
      "page": "instagram/004-火影脑洞-我爱罗还是佐助.html",
      "md": "instagram/004-火影脑洞-我爱罗还是佐助.md"
@@ -6099,7 +6099,7 @@
      "title": "Comment “Truth” and I’ll send you the full prompt 👇",
      "url": "https://www.instagram.com/reel/DhAo_b9y8vc/",
      "date": "2026-12-16",
-     "summary": "Comment “Truth” and I’ll send you the full prompt 👇  #ai #chatgpt #truthmode",
+     "summary": "引导评论“Truth”领取完整 prompt，主题与 ChatGPT 的 truthmode 相关。",
      "category": "@mavgpt",
      "page": "instagram/005-Comment-Truth-and-I-ll-send-you-the-full-prompt.html",
      "md": "instagram/005-Comment-Truth-and-I-ll-send-you-the-full-prompt.md"
@@ -6108,7 +6108,7 @@
      "title": "Comment “Privacy” and I’ll send you the full guide 👇",
      "url": "https://www.instagram.com/reel/DhAowsTyskD/",
      "date": "2026-12-16",
-     "summary": "Comment “Privacy” and I’ll send you the full guide 👇  #ai #chatgpt #privacy",
+     "summary": "引导评论“Privacy”领取完整指南，主题涉及 AI、ChatGPT 与隐私。",
      "category": "@mavgpt",
      "page": "instagram/006-Comment-Privacy-and-I-ll-send-you-the-full-guide.html",
      "md": "instagram/006-Comment-Privacy-and-I-ll-send-you-the-full-guide.md"
@@ -6117,7 +6117,7 @@
      "title": "Comment “Effects” and I’ll send you 200 more 👇",
      "url": "https://www.instagram.com/reel/DhAo-Lty0Dy/",
      "date": "2026-12-16",
-     "summary": "Comment “Effects” and I’ll send you 200 more 👇  #ai #claude #videoediting #secretcodes",
+     "summary": "引导评论“Effects”领取另外 200 个相关内容，主题涉及 Claude、视频剪辑与 secret codes。",
      "category": "@mavgpt",
      "page": "instagram/007-Comment-Effects-and-I-ll-send-you-200-more.html",
      "md": "instagram/007-Comment-Effects-and-I-ll-send-you-200-more.md"
@@ -6126,7 +6126,7 @@
      "title": "People are now using ChatGPT to put shredded documents back together 😳",
      "url": "https://www.instagram.com/reel/DhAooDuyDn8/",
      "date": "2026-12-16",
-     "summary": "People are now using ChatGPT to put shredded documents back together 😳  Follow for more insane ChatGPT use cases.  #ai #chatgpt #chatgptusecase #privacy",
+     "summary": "称人们正用 ChatGPT 拼回碎纸文件，并引导关注更多 ChatGPT 惊人用法。",
      "category": "@mavgpt",
      "page": "instagram/008-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.html",
      "md": "instagram/008-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.md"
@@ -6135,7 +6135,7 @@
      "title": "Craziest ChatGPT use case I’ve ever seen…😳",
      "url": "https://www.instagram.com/reel/DhAoBU7yT7l/",
      "date": "2026-12-16",
-     "summary": "Craziest ChatGPT use case I’ve ever seen…😳  People are now using ChatGPT to put shredded documents back together.   This guy shredded his Social Security card, ",
+     "summary": "介绍用ChatGPT还原碎纸文件的案例，称GPT-6.3 Astra不到20分钟拼回多份敏感文件。",
      "category": "@mavgpt",
      "page": "instagram/009-Craziest-ChatGPT-use-case-I-ve-ever-seen.html",
      "md": "instagram/009-Craziest-ChatGPT-use-case-I-ve-ever-seen.md"
@@ -6144,7 +6144,7 @@
      "title": "Comment “Secrets” and I’ll send you the prompts 👇",
      "url": "https://www.instagram.com/reel/DhAnkzASDil/",
      "date": "2026-12-16",
-     "summary": "Comment “Secrets” and I’ll send you the prompts 👇  #ai #chatgpt",
+     "summary": "引导评论“Secrets”以获取提示词，文案未说明提示词的具体内容。",
      "category": "@mavgpt",
      "page": "instagram/010-Comment-Secrets-and-I-ll-send-you-the-prompts.html",
      "md": "instagram/010-Comment-Secrets-and-I-ll-send-you-the-prompts.md"
@@ -6153,7 +6153,7 @@
      "title": "Comment “Human” and I’ll send you the full guide 👇",
      "url": "https://www.instagram.com/reel/DhAnEyRyhCf/",
      "date": "2026-12-16",
-     "summary": "Comment “Human” and I’ll send you the full guide 👇  #ai #chatgpt #humanizer",
+     "summary": "引导评论“Human”以获取完整指南，主题与humanizer相关。",
      "category": "@mavgpt",
      "page": "instagram/011-Comment-Human-and-I-ll-send-you-the-full-guide.html",
      "md": "instagram/011-Comment-Human-and-I-ll-send-you-the-full-guide.md"
@@ -6162,7 +6162,7 @@
      "title": "《火影脑洞｜佐助变成女生后》😂",
      "url": "https://www.instagram.com/reel/DhAVtVtBP-g/",
      "date": "2026-12-16",
-     "summary": "《火影脑洞｜佐助变成女生后》😂 鸣人还没想好怎么开口，猪鹿蝶就先来截胡了！ 这回你看好佐助还是雏田？ AI 创作｜非官方二创 #火影忍者 #鸣人 #佐助 #雏田 #AI视频",
+     "summary": "火影AI二创脑洞：佐助变成女生后，鸣人未开口猪鹿蝶先截胡，邀观众选佐助或雏田。",
      "category": "@gskh00799",
      "page": "instagram/012-火影脑洞-佐助变成女生后.html",
      "md": "instagram/012-火影脑洞-佐助变成女生后.md"
@@ -6171,7 +6171,7 @@
      "title": "《火影真人版｜第七班全员集合》🍃",
      "url": "https://www.instagram.com/reel/DhAICjeBvth/",
      "date": "2026-12-16",
-     "summary": "《火影真人版｜第七班全员集合》🍃 卡卡西老师，这次全员都到了，你还在路上吗？😂 大战在即，第七班出发！你想和谁坐同一辆车？ AI 创作｜非官方二创 #火影忍者 #第七班 #鸣人 #佐助 #卡卡西",
+     "summary": "火影真人版AI二创第七班全员集合，大战在即出发，调侃卡卡西是否还在路上。",
      "category": "@gskh00799",
      "page": "instagram/013-火影真人版-第七班全员集合.html",
      "md": "instagram/013-火影真人版-第七班全员集合.md"
@@ -6180,7 +6180,7 @@
      "title": "《我在木叶女大的留学生活14｜长门归来》🔥",
      "url": "https://www.instagram.com/reel/Dg_6P2FqA7z/",
      "date": "2026-12-15",
-     "summary": "《我在木叶女大的留学生活14｜长门归来》🔥 当长门重新站起来，半藏还能坐得住吗？ 如果能让长门再见一个人，你会选谁？ AI 创作｜非官方二创 #火影忍者 #长门 #半藏 #木叶女大 #AI短剧",
+     "summary": "《我在木叶女大的留学生活》第14集长门归来，抛出半藏反应及想让长门再见谁的问题。",
      "category": "@gskh00799",
      "page": "instagram/014-我在木叶女大的留学生活14-长门归来.html",
      "md": "instagram/014-我在木叶女大的留学生活14-长门归来.md"
@@ -6189,7 +6189,7 @@
      "title": "Valorant agents' daily life on vacation: What happens to the Valorant agents at the arcade",
      "url": "https://www.instagram.com/reel/Dg_xPxnojhL/",
      "date": "2026-12-15",
-     "summary": "Valorant agents' daily life on vacation: What happens to the Valorant agents at the arcade...?  #valorant",
+     "summary": "展示Valorant特工度假日常，提问他们在游戏厅会发生什么。",
      "category": "@vm_radiant7",
      "page": "instagram/015-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.html",
      "md": "instagram/015-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.md"
@@ -6198,7 +6198,7 @@
      "title": "《我在木叶女大的留学生活13｜佩恩登场》🧡",
      "url": "https://www.instagram.com/reel/Dg_ez_HpWs6/",
      "date": "2026-12-15",
-     "summary": "《我在木叶女大的留学生活13｜佩恩登场》🧡 认出这双轮回眼了吗？ 佩恩一出场，你最想看谁来接招？👀 AI 创作｜非官方二创 #火影忍者 #佩恩 #轮回眼 #木叶女大 #AI短剧",
+     "summary": "《我在木叶女大的留学生活》第13集佩恩登场，以轮回眼为卖点邀观众选接招人选。",
      "category": "@gskh00799",
      "page": "instagram/016-我在木叶女大的留学生活13-佩恩登场.html",
      "md": "instagram/016-我在木叶女大的留学生活13-佩恩登场.md"
@@ -6207,7 +6207,7 @@
      "title": "《我在木叶女大的留学生活12｜君麻吕登场》🔥",
      "url": "https://www.instagram.com/reel/Dg-JAzCQxau/",
      "date": "2026-12-15",
-     "summary": "《我在木叶女大的留学生活12｜君麻吕登场》🔥 小李和我爱罗遇上君麻吕，难题来了。 就算把斑也叫来，这一关能过吗？😂 AI 创作｜非官方二创 #火影忍者 #君麻吕 #我爱罗 #木叶女大 #AI短剧",
+     "summary": "《我在木叶女大的留学生活》第12集君麻吕登场，小李和我爱罗遇上难题，属AI二创短剧。",
      "category": "@gskh00799",
      "page": "instagram/017-我在木叶女大的留学生活12-君麻吕登场.html",
      "md": "instagram/017-我在木叶女大的留学生活12-君麻吕登场.md"
@@ -6216,7 +6216,7 @@
      "title": "Comment “Wi-Fi” and I’ll send you the setup guide 👇",
      "url": "https://www.instagram.com/reel/Dg9zh5ay_CF/",
      "date": "2026-12-15",
-     "summary": "Comment “Wi-Fi” and I’ll send you the setup guide 👇  You can now have Claude hack into your Wi-Fi and find every single device that’s connected to it.  I tried ",
+     "summary": "教用Claude Code登录路由器排查Wi-Fi连接设备，并识别、封锁可疑设备以加固网络。",
      "category": "@mavgpt",
      "page": "instagram/018-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.html",
      "md": "instagram/018-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.md"
@@ -6225,7 +6225,7 @@
      "title": "《我在木叶女大的留学生活11｜雏田与蛇姨》💜",
      "url": "https://www.instagram.com/reel/Dg9w_cdtDH4/",
      "date": "2026-12-15",
-     "summary": "《我在木叶女大的留学生活11｜雏田与蛇姨》💜 雏田和蛇姨一同框，我才发现这两个人的气场完全不同。 这一集，谁让你移不开眼？👀 AI 创作｜非官方二创 #火影忍者 #雏田 #大蛇丸 #木叶女大 #AI短剧",
+     "summary": "《我在木叶女大的留学生活》第11集雏田与蛇姨同框，对比两人截然不同的气场。",
      "category": "@gskh00799",
      "page": "instagram/019-我在木叶女大的留学生活11-雏田与蛇姨.html",
      "md": "instagram/019-我在木叶女大的留学生活11-雏田与蛇姨.md"
@@ -6234,7 +6234,7 @@
      "title": "Comment “Skills” and I’ll send you 20 more 👇",
      "url": "https://www.instagram.com/reel/Dg9t8u-yj1V/",
      "date": "2026-12-15",
-     "summary": "Comment “Skills” and I’ll send you 20 more 👇  #ai #claude #skills",
+     "summary": "帖子以Claude Skills为主题，邀请评论“Skills”领取另外20个相关内容。",
      "category": "@mavgpt",
      "page": "instagram/020-Comment-Skills-and-I-ll-send-you-20-more.html",
      "md": "instagram/020-Comment-Skills-and-I-ll-send-you-20-more.md"
@@ -6243,7 +6243,7 @@
      "title": "Comment “Viral” and I’ll send you the full guide 👇",
      "url": "https://www.instagram.com/reel/Dg9tkUiSFaZ/",
      "date": "2026-12-15",
-     "summary": "Comment “Viral” and I’ll send you the full guide 👇  #ai #chatgpt",
+     "summary": "帖子围绕AI与ChatGPT的走红主题，邀请评论“Viral”领取完整指南。",
      "category": "@mavgpt",
      "page": "instagram/021-Comment-Viral-and-I-ll-send-you-the-full-guide.html",
      "md": "instagram/021-Comment-Viral-and-I-ll-send-you-the-full-guide.md"
@@ -6252,7 +6252,7 @@
      "title": "Comment “Resume” and I’ll send you the full guide 👇",
      "url": "https://www.instagram.com/reel/Dg9tqMly2i7/",
      "date": "2026-12-15",
-     "summary": "Comment “Resume” and I’ll send you the full guide 👇  #ai #chatgpt #jobsearch",
+     "summary": "帖子以AI、ChatGPT与求职简历为主题，邀请评论“Resume”领取完整指南。",
      "category": "@mavgpt",
      "page": "instagram/022-Comment-Resume-and-I-ll-send-you-the-full-guide.html",
      "md": "instagram/022-Comment-Resume-and-I-ll-send-you-the-full-guide.md"
@@ -6261,7 +6261,7 @@
      "title": "Comment “Plugin” and I’ll send you the codes 👇",
      "url": "https://www.instagram.com/reel/Dg9tOtCSpeE/",
      "date": "2026-12-15",
-     "summary": "Comment “Plugin” and I’ll send you the codes 👇  #ai #chatgpt",
+     "summary": "帖子以AI与ChatGPT插件为主题，邀请评论“Plugin”领取相关代码。",
      "category": "@mavgpt",
      "page": "instagram/023-Comment-Plugin-and-I-ll-send-you-the-codes.html",
      "md": "instagram/023-Comment-Plugin-and-I-ll-send-you-the-codes.md"
@@ -6270,7 +6270,7 @@
      "title": "《我在木叶女大的留学生活10｜辉夜降临》🌕",
      "url": "https://www.instagram.com/reel/Dg9VkA_CAxH/",
      "date": "2026-12-14",
-     "summary": "《我在木叶女大的留学生活10｜辉夜降临》🌕 本来只想在木叶读完这学期，怎么连大筒木辉夜都来了？😂 换作是你，这时候会去找谁帮忙？ AI 创作｜非官方二创 #火影忍者 #大筒木辉夜 #鸣人 #木叶女大 #AI短剧",
+     "summary": "《我在木叶女大的留学生活》第10集辉夜降临，本想读完学期却迎来大筒木辉夜。",
      "category": "@gskh00799",
      "page": "instagram/024-我在木叶女大的留学生活10-辉夜降临.html",
      "md": "instagram/024-我在木叶女大的留学生活10-辉夜降临.md"
@@ -6279,7 +6279,7 @@
      "title": "KAY/O Laughing 😅",
      "url": "https://www.instagram.com/reel/Dg9FFhAov-K/",
      "date": "2026-12-14",
-     "summary": "KAY/O Laughing 😅  #valorant",
+     "summary": "Valorant主题帖子，标题为“KAY/O Laughing”，展示KAY/O大笑相关内容。",
      "category": "@vm_radiant7",
      "page": "instagram/025-KAY-O-Laughing.html",
      "md": "instagram/025-KAY-O-Laughing.md"
@@ -6288,7 +6288,7 @@
      "title": "《我在木叶女大的留学生活09｜凯皇登场》🔥",
      "url": "https://www.instagram.com/reel/Dg86CSvOAQD/",
      "date": "2026-12-14",
-     "summary": "《我在木叶女大的留学生活09｜凯皇登场》🔥 斑等来了一位不用忍术的对手。 凯皇登场，这回你觉得斑还能笑得出来吗？👀 AI 创作｜非官方二创 #火影忍者 #迈特凯 #宇智波斑 #木叶女大 #AI短剧",
+     "summary": "AI短剧《我在木叶女大的留学生活》第09集，凯皇登场对上宇智波斑。",
      "category": "@gskh00799",
      "page": "instagram/026-我在木叶女大的留学生活09-凯皇登场.html",
      "md": "instagram/026-我在木叶女大的留学生活09-凯皇登场.md"
@@ -6297,7 +6297,7 @@
      "title": "《篮球有嘻哈06｜狼王 VS 石佛（下）》🏀",
      "url": "https://www.instagram.com/reel/Dg7Z9DQK5C5/",
      "date": "2026-12-14",
-     "summary": "《篮球有嘻哈06｜狼王 VS 石佛（下）》🏀 加内特的狠话，碰上邓肯的冷幽默。🎤 最后一轮，狼王和石佛，谁赢了你的票？ AI 创作｜非官方二创 #篮球有嘻哈 #NBA #加内特 #邓肯 #AI说唱",
+     "summary": "AI说唱《篮球有嘻哈》第06集下篇，加内特与邓肯最后一轮对决。",
      "category": "@gskh00799",
      "page": "instagram/027-篮球有嘻哈06-狼王-VS-石佛-下.html",
      "md": "instagram/027-篮球有嘻哈06-狼王-VS-石佛-下.md"
@@ -6306,7 +6306,7 @@
      "title": "《木叶万事屋·外勤篇01｜樱花河堤私奔特训》🌸",
      "url": "https://www.instagram.com/reel/Dg7Wd9vnYjK/",
      "date": "2026-12-14",
-     "summary": "《木叶万事屋·外勤篇01｜樱花河堤私奔特训》🌸 鸣人和雏田在樱花树下特训，练的居然是私奔？😂 这事要是让水门知道了，他会怎么说？ AI 创作｜非官方二创 #火影忍者 #木叶万事屋 #鸣人 #雏田 #水门",
+     "summary": "AI短剧《木叶万事屋·外勤篇》第01集，鸣人与雏田樱花河堤私奔特训。",
      "category": "@gskh00799",
      "page": "instagram/028-木叶万事屋-外勤篇01-樱花河堤私奔特训.html",
      "md": "instagram/028-木叶万事屋-外勤篇01-樱花河堤私奔特训.md"
@@ -6315,7 +6315,7 @@
      "title": "《木叶万事屋05｜香磷上门算账》🧾",
      "url": "https://www.instagram.com/reel/Dg7TzQbBvQK/",
      "date": "2026-12-14",
-     "summary": "《木叶万事屋05｜香磷上门算账》🧾 “咬完就跑？”香磷连清算单都带来了！😂 佐助，这笔账你打算怎么还？ AI 创作｜非官方二创 #火影忍者 #木叶万事屋 #香磷 #佐助 #小樱",
+     "summary": "AI短剧《木叶万事屋》第05集，香磷带着清算单上门找佐助算账。",
      "category": "@gskh00799",
      "page": "instagram/029-木叶万事屋05-香磷上门算账.html",
      "md": "instagram/029-木叶万事屋05-香磷上门算账.md"
@@ -6324,7 +6324,7 @@
      "title": "Agents! Next stop Sanya! Welcome to Sanya!",
      "url": "https://www.instagram.com/reel/Dg5AcrpoJRT/",
      "date": "2026-12-13",
-     "summary": "Agents! Next stop Sanya! Welcome to Sanya!  #valorant",
+     "summary": "Valorant主题帖子，宣布特工们下一站是三亚，并欢迎来到三亚。",
      "category": "@vm_radiant7",
      "page": "instagram/030-Agents-Next-stop-Sanya-Welcome-to-Sanya.html",
      "md": "instagram/030-Agents-Next-stop-Sanya-Welcome-to-Sanya.md"
@@ -6333,7 +6333,7 @@
      "title": "Today, the teacher will teach you a trick to make memories disappear.",
      "url": "https://www.instagram.com/p/Dg1xO3fCPuj/",
      "date": "2026-12-11",
-     "summary": "Today, the teacher will teach you a trick to make memories disappear.  #Valorant #Fanart #Comic",
+     "summary": "Valorant同人漫画帖子，老师将传授让记忆消失的技巧。",
      "category": "@vm_radiant7",
      "page": "instagram/031-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.html",
      "md": "instagram/031-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md"
@@ -6342,7 +6342,7 @@
      "title": "第一次看還真的以為又有什麼 AI 應用了，真的嚇爛🥲",
      "url": "https://www.instagram.com/reel/Dgz66qqTy3u/",
      "date": "2026-12-11",
-     "summary": "第一次看還真的以為又有什麼 AI 應用了，真的嚇爛🥲  這是遊戲《Judas》的預告片 在 The Game Awards 2026 用一場假的 AI 新品發表開場 《BioShock》創作者 Ken Levine 的新作，預告片最後寫著 2027 年推出  — 影片出處 The Game Awards 2026｜Ju",
+     "summary": "评论游戏《Judas》预告片，其以假AI新品发布开场，令人误以为真。",
      "category": "@nuva.now",
      "page": "instagram/032-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.html",
      "md": "instagram/032-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md"
@@ -6351,7 +6351,7 @@
      "title": "歡迎留言拿十億 Token，一起當代幣富翁！",
      "url": "https://www.instagram.com/reel/DgwN3i5Tnjc/",
      "date": "2026-12-09",
-     "summary": "歡迎留言拿十億 Token，一起當代幣富翁！",
+     "summary": "邀请观众留言领取十亿 Token，一起成为代币富翁的互动帖。",
      "category": "@nuva.now",
      "page": "instagram/033-歡迎留言拿十億-Token-一起當代幣富翁.html",
      "md": "instagram/033-歡迎留言拿十億-Token-一起當代幣富翁.md"
@@ -6360,7 +6360,7 @@
      "title": ".... ",
      "url": "https://www.instagram.com/reel/DgwNNq_T6R-/",
      "date": "2026-12-09",
-     "summary": "....   #valorant",
+     "summary": "文案仅有省略号与 #valorant 标签，未说明具体内容。",
      "category": "@vm_radiant7",
      "page": "instagram/034-34.html",
      "md": "instagram/034-34.md"
@@ -6369,7 +6369,7 @@
      "title": "DDU-DU DDU-DU [ BLACKPINK ]",
      "url": "https://www.instagram.com/reel/Dgty--lMKv9/",
      "date": "2026-12-08",
-     "summary": "DDU-DU DDU-DU [ BLACKPINK ]  #valorant  #kpop  #blackpink",
+     "summary": "以 BLACKPINK 的《DDU-DU DDU-DU》为题，结合 VALORANT 与 K-pop 标签。",
      "category": "@vm_radiant7",
      "page": "instagram/035-DDU-DU-DDU-DU-BLACKPINK.html",
      "md": "instagram/035-DDU-DU-DDU-DU-BLACKPINK.md"
@@ -6378,7 +6378,7 @@
      "title": "Halloween🎃👻🍬 ",
      "url": "https://www.instagram.com/reel/Dgo75enI7kU/",
      "date": "2026-12-06",
-     "summary": "Halloween🎃👻🍬   #valorant",
+     "summary": "以 Halloween 为主题，搭配南瓜、幽灵、糖果表情与 #valorant 标签。",
      "category": "@vm_radiant7",
      "page": "instagram/036-Halloween.html",
      "md": "instagram/036-Halloween.md"
@@ -6387,7 +6387,7 @@
      "title": "When VALORANT Agents Take a Day Off #valorant",
      "url": "https://www.instagram.com/reel/DgmTFGXMXDa/",
      "date": "2026-12-05",
-     "summary": "When VALORANT Agents Take a Day Off #valorant",
+     "summary": "标题设想 VALORANT 特工休假一天的情景，属 VALORANT 主题帖。",
      "category": "@vm_radiant7",
      "page": "instagram/037-When-VALORANT-Agents-Take-a-Day-Off-valorant.html",
      "md": "instagram/037-When-VALORANT-Agents-Take-a-Day-Off-valorant.md"
@@ -6396,7 +6396,7 @@
      "title": "AI 剪片，踩到這幾個坑，小心燒光你的額度：",
      "url": "https://www.instagram.com/reel/DgU40ayAWfj/",
      "date": "2026-11-29",
-     "summary": "AI 剪片，踩到這幾個坑，小心燒光你的額度：  ① 同樣的錯，下一支又來 → 剪出一支滿意的片，再叫 AI 記成規則 ② 只說「不好看」，它可能只換個顏色 → 直接講你要的效果 ③ 素材一丟就叫它開剪 → 先粗剪確認人聲、字幕，再做後製  完整版有10大坑，先追蹤，再留言「真香」，避坑指南直接傳給你 📦  #懶人創作流",
+     "summary": "提醒 AI 剪片三大坑会烧光额度，并给出对应避坑做法与完整指南领取方式。",
      "category": "@jeff.creatorflow",
      "page": "instagram/038-AI-剪片-踩到這幾個坑-小心燒光你的額度.html",
      "md": "instagram/038-AI-剪片-踩到這幾個坑-小心燒光你的額度.md"
@@ -6405,7 +6405,7 @@
      "title": "ABT2027 EP1 徵夥伴！",
      "url": "https://www.instagram.com/reel/DgUdNtZTQ0w/",
      "date": "2026-11-29",
-     "summary": "ABT2027 EP1 徵夥伴！  歡迎寄作品集到 hello@meetnuva.com <3 （私訊可能會漏掉，以信箱為主ㄛ！）",
+     "summary": "ABT2027 EP1 招募伙伴，邀请将作品集寄至指定邮箱报名。",
      "category": "@nuva.now",
      "page": "instagram/039-ABT2027-EP1-徵夥伴.html",
      "md": "instagram/039-ABT2027-EP1-徵夥伴.md"
@@ -6414,7 +6414,7 @@
      "title": "32歲，我的人生從0開始",
      "url": "https://www.instagram.com/reel/Df7VNCxER8c/",
      "date": "2026-11-19",
-     "summary": "32歲，我的人生從0開始 後來才懂，抱怨不會讓人生變好  人生沒有所謂失敗 要不成功，要不成長 對了就慶祝，錯了就記住  最怕的不是重新開始 而是你中途放棄自己  如果你也正在低潮、迷惘， 希望這支影片可以給你一點鼓勵， 祝福你找到屬於自己的路，一起加油!  Music: \"Easy Day\", \"Constancy ",
+     "summary": "作者分享32岁人生从零开始的感悟，鼓励低潮迷惘者不要放弃自己。",
      "category": "@jeff.creatorflow",
      "page": "instagram/040-32歲-我的人生從0開始.html",
      "md": "instagram/040-32歲-我的人生從0開始.md"
@@ -6423,7 +6423,7 @@
      "title": "🚨 男友們注意！女友睡爛計畫正式啟動！😴💗",
      "url": "https://www.instagram.com/reel/Df4WtCRvyqc/",
      "date": "2026-11-18",
-     "summary": "🚨 男友們注意！女友睡爛計畫正式啟動！😴💗  女友每天喊累、翻來翻去睡不著？ 別再只會說「寶貝早點睡～」🤣  這次師傅小七直接傳授 3 招女友放鬆術！🙌✨  💆‍♀️ 按得好，女友舒服到不想動！ 💕 按得巧，貼心男友分數直接爆表！ 💤 按得對，女友直接開啟懶洋洋模式！  原本只是想幫她按一下， 結果她舒服到連晚安都懶得",
+     "summary": "Luna Spa 師傅小七傳授男友3招女友放鬆術，助睡不好的女友睡前放鬆，並提醒收藏或標記男友學習。",
      "category": "@lunaspa_tw",
      "page": "instagram/041-男友們注意-女友睡爛計畫正式啟動.html",
      "md": "instagram/041-男友們注意-女友睡爛計畫正式啟動.md"
@@ -6432,7 +6432,7 @@
      "title": "\\ 今年最後一場耶耶耶 /",
      "url": "https://www.instagram.com/reel/Df3vfYVTod-/",
      "date": "2026-11-17",
-     "summary": "\\ 今年最後一場耶耶耶 / 好久沒主辦活動，哇哭！",
+     "summary": "文案宣布「今年最後一場」，並感嘆好久沒主辦活動，帶著興奮又想哭的心情。",
      "category": "@nuva.now",
      "page": "instagram/042-今年最後一場耶耶耶.html",
      "md": "instagram/042-今年最後一場耶耶耶.md"
@@ -6441,7 +6441,7 @@
      "title": "📣 老闆出來找人啦！！🤣🔥",
      "url": "https://www.instagram.com/reel/Dfy2-KKPz9t/",
      "date": "2026-11-15",
-     "summary": "📣 老闆出來找人啦！！🤣🔥  Luna Spa 主理人「幾羹」親自出馬！ 這次不是要幫大家放鬆～ 而是要尋找下一位按摩神隊友！💆‍♂️✨  👀 你是不是也有一雙讓人放鬆的魔法雙手？ 🙌 喜歡與人互動、懂得傾聽與照顧他人？ 💗 想加入一個重視專業與服務品質的團隊？  那我們可能正在找你！😎  不管你是經驗豐富的按摩師， ",
+     "summary": "Luna Spa 主理人幾羹公開招募按摩師，歡迎有經驗或對按摩有熱情者透過官網私訊了解。",
      "category": "@lunaspa_tw",
      "page": "instagram/043-老闆出來找人啦.html",
      "md": "instagram/043-老闆出來找人啦.md"
@@ -6459,7 +6459,7 @@
      "title": "這集我用 Claude 做了三種動畫：",
      "url": "https://www.instagram.com/reel/DfkdVKhjTwf/",
      "date": "2026-11-10",
-     "summary": "這集我用 Claude 做了三種動畫： ① 讓一句話帶出整個場景 ② 先把觀眾的視線帶到重點 ③ 把一口氣講不完的流程，拆成一格一格看得懂的畫面  我把三種做法、指令，還有練習素材整理成懶人包。 留言「動畫」，我傳給你!  #AI剪片 #短影音剪輯 #AI動畫 #懶人創作流",
+     "summary": "示範用 Claude 製作三種動畫的方法，並提供含做法、指令與練習素材的懶人包，留言「動畫」可索取。",
      "category": "@jeff.creatorflow",
      "page": "instagram/045-這集我用-Claude-做了三種動畫.html",
      "md": "instagram/045-這集我用-Claude-做了三種動畫.md"
@@ -6468,7 +6468,7 @@
      "title": "第一次按摩好緊張？😳",
      "url": "https://www.instagram.com/reel/DfhnziBvEXy/",
      "date": "2026-11-09",
-     "summary": "第一次按摩好緊張？😳 不知道要怎麼開始？怕尷尬？還是擔心自己不會配合？  別緊張！師傅迪伍來幫你解除新手焦慮啦！🙌  從一開始的耐心溝通， 到按摩過程中的細心引導， 迪伍會慢慢帶著你熟悉每個環節， 也會隨時確認你的感受與需求 ❤️  不用假裝很放鬆，也不用不好意思！ 有問題就問、有不舒服就說～  第一次體驗也能安心自在",
+     "summary": "針對第一次按摩的緊張與尷尬，介紹師傅迪伍如何以溝通與引導陪新手安心體驗放鬆。",
      "category": "@lunaspa_tw",
      "page": "instagram/046-第一次按摩好緊張.html",
      "md": "instagram/046-第一次按摩好緊張.md"
@@ -6477,7 +6477,7 @@
      "title": "📣 男友們！這堂課真的要認真學起來！🤣",
      "url": "https://www.instagram.com/reel/DfcXK97vJBK/",
      "date": "2026-11-07",
-     "summary": "📣 男友們！這堂課真的要認真學起來！🤣  女朋友每天喊肩膀痠、脖子緊， 你是不是只會回：「那妳多休息啦～」😂  這次讓師傅迪伍來教大家！ 如何幫女朋友放鬆肩頸，從手法到力道都有小技巧 🙌  不用你變成專業按摩師， 但至少要讓女朋友知道： 「嗯！這個男友還有在認真照顧我！」🥰  偷偷學起來，說不定哪天就派上用場了！💗  ",
+     "summary": "師傅迪伍教男友幫女友放鬆肩頸的手法與力道技巧，讓男友能實際照顧喊痠的另一半。",
      "category": "@lunaspa_tw",
      "page": "instagram/047-男友們-這堂課真的要認真學起來.html",
      "md": "instagram/047-男友們-這堂課真的要認真學起來.md"
@@ -6486,7 +6486,7 @@
      "title": "里程碑 get 🥺😭",
      "url": "https://www.instagram.com/reel/DfbIv75z-B_/",
      "date": "2026-11-06",
-     "summary": "里程碑 get 🥺😭 謝謝親子天下 @cw_parenting & NTSRL 的肯定！",
+     "summary": "分享達成一項里程碑，並感謝親子天下與 NTSRL 的肯定。",
      "category": "@nuva.now",
      "page": "instagram/048-里程碑-get.html",
      "md": "instagram/048-里程碑-get.md"
@@ -6495,7 +6495,7 @@
      "title": "用 Claude 拆解頂尖創作者的剪片流程！",
      "url": "https://www.instagram.com/reel/DfZnGizj1w3/",
      "date": "2026-11-06",
-     "summary": "用 Claude 拆解頂尖創作者的剪片流程！ 只要 4 步，就能剪出有自己風格的影片。  留言「我要」，我把懶人包傳給你～  教學畫格來源：Can We Build This?（@canwebuildthis） https://www.instagram.com/reel/DePGWqgThxq/ https://ww",
+     "summary": "介紹用 Claude 以4步拆解頂尖創作者剪片流程、剪出個人風格影片，留言「我要」可索取懶人包。",
      "category": "@jeff.creatorflow",
      "page": "instagram/049-用-Claude-拆解頂尖創作者的剪片流程.html",
      "md": "instagram/049-用-Claude-拆解頂尖創作者的剪片流程.md"
@@ -6504,7 +6504,7 @@
      "title": "第一次來按摩的客人，通常都有點小緊張吧？🤣",
      "url": "https://www.instagram.com/reel/DfYnjiRP6P3/",
      "date": "2026-11-05",
-     "summary": "第一次來按摩的客人，通常都有點小緊張吧？🤣  師傅肖戰偷偷觀察到， 很多新客人一開始都會有點害羞、不知道該怎麼辦～  別擔心！這時候就交給師傅啦！🙌  從一開始的簡單溝通、了解需求， 到過程中慢慢引導、確認力道， 肖戰會一步一步帶著你熟悉整個過程 ❤️  不需要逞強，也不用不好意思， 有任何問題都可以放心說出來！  畢",
+     "summary": "Luna Spa 師傅肖戰安撫首次按摩緊張害羞的新客人，強調會溝通引導、確認力道，讓客人安心放鬆。",
      "category": "@lunaspa_tw",
      "page": "instagram/050-第一次來按摩的客人-通常都有點小緊張吧.html",
      "md": "instagram/050-第一次來按摩的客人-通常都有點小緊張吧.md"
@@ -6513,7 +6513,7 @@
      "title": "你也有被AI搞到崩潰的經驗嗎?",
      "url": "https://www.instagram.com/reel/DfWH6FKid1E/",
      "date": "2026-11-04",
-     "summary": "你也有被AI搞到崩潰的經驗嗎? 留言告訴我~ #懶人創作流 #AI配音 #自媒體創作 #AI員工  配樂署名： Sneaky Snitch / Funeral March for Brass / Winner Winner! Kevin MacLeod (incompetech.com) Licensed under ",
+     "summary": "作者邀請觀眾分享被 AI 搞到崩潰的經驗，並附上配樂與素材來源署名。",
      "category": "@jeff.creatorflow",
      "page": "instagram/051-你也有被AI搞到崩潰的經驗嗎.html",
      "md": "instagram/051-你也有被AI搞到崩潰的經驗嗎.md"
@@ -6522,7 +6522,7 @@
      "title": "一小時的講座，不用看完",
      "url": "https://www.instagram.com/reel/DfR7pvUjpKb/",
      "date": "2026-11-03",
-     "summary": "一小時的講座，不用看完 直接變一頁重點筆記  yt-dlp＋faster-whisper，兩個免費開源工具 每個重點都標好時間，點一下就跳回那一段  留言「筆記」，完整用法直接送到你私訊 📦  #懶人創作流 #AI工具 #開源工具 #讀書筆記",
+     "summary": "介紹用 yt-dlp 加 faster-whisper，把一小時講座自動整理成一頁附時間標記的重點筆記。",
      "category": "@jeff.creatorflow",
      "page": "instagram/052-一小時的講座-不用看完.html",
      "md": "instagram/052-一小時的講座-不用看完.md"
@@ -6531,7 +6531,7 @@
      "title": "第一次來按摩很緊張？🥹",
      "url": "https://www.instagram.com/reel/DfRPwa2PPul/",
      "date": "2026-11-02",
-     "summary": "第一次來按摩很緊張？🥹 手不知道放哪、腳不知道怎麼擺，連呼吸都突然變得很客氣？🤣  別怕別怕～💕 第一次來的新手寶寶，交給師傅就對啦！🙌  從一開始的害羞小緊張， 到慢慢卸下防備、放鬆身體， 師傅會一步步帶著你，讓你安心享受按摩的過程 🫶  不用會按摩，也不用做功課！ 你只需要帶著疲憊來，剩下的就慢慢交給專業 ✨  想",
+     "summary": "Luna Spa 安撫首次按摩緊張的新手，強調交給師傅引導即可安心放鬆，不必預先做功課。",
      "category": "@lunaspa_tw",
      "page": "instagram/053-第一次來按摩很緊張.html",
      "md": "instagram/053-第一次來按摩很緊張.md"
@@ -6540,7 +6540,7 @@
      "title": "這 AI 眼鏡真的要愛瘋 😭 ",
      "url": "https://www.instagram.com/reel/DfO3KTQTo5q/",
      "date": "2026-11-02",
-     "summary": "這 AI 眼鏡真的要愛瘋 😭  眼鏡：Even Realities G2 AI 智慧眼鏡 @evenrealitiestaiwan",
+     "summary": "作者表達對 Even Realities G2 AI 智慧眼鏡的喜愛與驚豔。",
      "category": "@nuva.now",
      "page": "instagram/054-這-AI-眼鏡真的要愛瘋.html",
      "md": "instagram/054-這-AI-眼鏡真的要愛瘋.md"
@@ -6549,7 +6549,7 @@
      "title": "不要再學剪輯軟體了",
      "url": "https://www.instagram.com/reel/DfNMvqsCvFH/",
      "date": "2026-11-01",
-     "summary": "不要再學剪輯軟體了 毛片丟給 AI，成片用講的改  工具、指令、7 種特效的 prompt 都整理好了 留言「剪片」，懶人包直接送到你私訊 📦  #懶人創作流 #AI剪片 #自媒體創作 #剪輯教學",
+     "summary": "主張不用再學剪輯軟體，將毛片交給 AI 後用口述方式修改成片。",
      "category": "@jeff.creatorflow",
      "page": "instagram/055-不要再學剪輯軟體了.html",
      "md": "instagram/055-不要再學剪輯軟體了.md"
@@ -6558,7 +6558,7 @@
      "title": "你也有叫AI做事崩潰的經驗嗎?",
      "url": "https://www.instagram.com/reel/DfKfIDrgA6H/",
      "date": "2026-10-31",
-     "summary": "你也有叫AI做事崩潰的經驗嗎? 歡迎留言區分享  #懶人創作流 #AI剪片 #自媒體創作 #AI員工",
+     "summary": "作者邀請觀眾在留言區分享叫 AI 做事時崩潰的經驗。",
      "category": "@jeff.creatorflow",
      "page": "instagram/056-你也有叫AI做事崩潰的經驗嗎.html",
      "md": "instagram/056-你也有叫AI做事崩潰的經驗嗎.md"
@@ -6567,7 +6567,7 @@
      "title": "自動剪片系統，我直接免費送。",
      "url": "https://www.instagram.com/reel/DfFAystgULc/",
      "date": "2026-10-29",
-     "summary": "自動剪片系統，我直接免費送。 想用的先追蹤，下支影片見！  #躺剪 #自動剪片 #懶人創作流",
+     "summary": "作者宣布免費送出自動剪片系統，呼籲想用的人先追蹤，詳情待下支影片。",
      "category": "@jeff.creatorflow",
      "page": "instagram/057-自動剪片系統-我直接免費送.html",
      "md": "instagram/057-自動剪片系統-我直接免費送.md"
@@ -6576,7 +6576,7 @@
      "title": "謝謝 @vos_hong 臨演殭屍😍",
      "url": "https://www.instagram.com/reel/DewfC6czRq3/",
      "date": "2026-10-21",
-     "summary": "謝謝 @vos_hong 臨演殭屍😍",
+     "summary": "作者感谢 @vos_hong 客串扮演僵尸。",
      "category": "@nuva.now",
      "page": "instagram/058-謝謝-vos_hong-臨演殭屍.html",
      "md": "instagram/058-謝謝-vos_hong-臨演殭屍.md"
@@ -6585,7 +6585,7 @@
      "title": "下次來拍喪屍片好了😍",
      "url": "https://www.instagram.com/reel/DerPoSoT1xJ/",
      "date": "2026-10-19",
-     "summary": "下次來拍喪屍片好了😍   #HiggsfieldCreator @higgsfield.ai",
+     "summary": "作者提议下次拍摄丧尸片，并标注 Higgsfield 相关账号与话题。",
      "category": "@nuva.now",
      "page": "instagram/059-下次來拍喪屍片好了.html",
      "md": "instagram/059-下次來拍喪屍片好了.md"
@@ -6594,7 +6594,7 @@
      "title": "歡迎留言拿我設計的這條 AI 生圖流程！！",
      "url": "https://www.instagram.com/reel/DejkvU0z-Pn/",
      "date": "2026-10-16",
-     "summary": "歡迎留言拿我設計的這條 AI 生圖流程！！  12/31 前購機送地端 AI 軟體 Armor EdgeAI 還可透過華碩訂閱制，輕鬆彈性享受超算力 ProArt P16：https://tw.asus.click/dpdwol  #ASUS #ProArt #超算力 #RTXSpark超級晶片",
+     "summary": "作者邀请留言领取自设计的 AI 生图流程，并推广华硕 ProArt P16 的购机与订阅优惠。",
      "category": "@nuva.now",
      "page": "instagram/060-歡迎留言拿我設計的這條-AI-生圖流程.html",
      "md": "instagram/060-歡迎留言拿我設計的這條-AI-生圖流程.md"
@@ -6603,7 +6603,7 @@
      "title": "最後四天，歡迎留言了解 🪖",
      "url": "https://www.instagram.com/reel/Deic9nPT5gr/",
      "date": "2026-10-15",
-     "summary": "最後四天，歡迎留言了解 🪖",
+     "summary": "作者提醒只剩最后四天，并邀请读者留言了解详情。",
      "category": "@nuva.now",
      "page": "instagram/061-最後四天-歡迎留言了解.html",
      "md": "instagram/061-最後四天-歡迎留言了解.md"
@@ -6612,7 +6612,7 @@
      "title": "🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！",
      "url": "https://www.instagram.com/reel/DeeafJSvEsm/",
      "date": "2026-10-14",
-     "summary": "🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！  久坐辦公室、整天開車，或是運動完覺得臀部緊繃？ 別以為只有肩頸需要照顧，臀部深層肌肉也值得好好放鬆一下！🙌  有時候不是你不累， 是身體真的撐太久啦～🥹  ✨ 適當放鬆臀部肌肉，讓緊繃的身體找回舒服的感覺！  想了解更多深層肌肉放鬆技巧？ 🔍 上網搜尋「Luna SP",
+     "summary": "Luna Spa 指出久坐、开车或运动后臀部易紧绷，提醒放松臀部深层肌肉，并引导搜寻了解技巧。",
      "category": "@lunaspa_tw",
      "page": "instagram/062-屁股緊到不行-你可能真的需要好好放鬆一下了.html",
      "md": "instagram/062-屁股緊到不行-你可能真的需要好好放鬆一下了.md"
@@ -6621,7 +6621,7 @@
      "title": "女友腰痠怎麼辦？男友的加分時刻來了！💗",
      "url": "https://www.instagram.com/reel/Debhll3PP5n/",
      "date": "2026-10-13",
-     "summary": "女友腰痠怎麼辦？男友的加分時刻來了！💗  別只會問「還好嗎？」 學會幫她放鬆一下，貼心程度直接升級！🙌  不需要多會說情話， 有時候，一個溫柔的小動作， 就能讓日常多一點幸福感 🥰  男友們，這招學起來了嗎？ 快分享給那個需要被提醒的人！🤣  想學更多按摩技巧？ 🔍 搜尋 Luna Spa 一起探索親密關係中的放鬆小技",
+     "summary": "帖子建议男友在女友腰酸时以温柔按摩帮忙放松，以贴心行动提升幸福感，并引导搜寻 Luna Spa 学技巧。",
      "category": "@lunaspa_tw",
      "page": "instagram/063-女友腰痠怎麼辦-男友的加分時刻來了.html",
      "md": "instagram/063-女友腰痠怎麼辦-男友的加分時刻來了.md"
@@ -6630,7 +6630,7 @@
      "title": "AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......",
      "url": "https://www.instagram.com/p/DdqtioATGBX/",
      "date": "2026-09-24",
-     "summary": "AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......  努法(nuva)有限公司創辦人 林上哲表示，如同我們不會因為書跟不上出版社的速度而感到焦慮，所以應對 AI 夠用就好。林上哲分享 AI 大致可以分成兩種，執行力：協助達到更多的時間；生產力：協助達到更多的精力，而其中最重要的事是「累積更多的腳印」。 ",
+     "summary": "林上哲谈 AI 更新迅速时不必焦虑、够用就好，应善用其执行力与生产力累积脚印、连接与学习。",
      "category": "@nuva.now",
      "page": "instagram/064-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.html",
      "md": "instagram/064-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md"
@@ -6639,7 +6639,7 @@
      "title": "巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道",
      "url": "https://www.instagram.com/p/DZUesGeE7EI/",
      "date": "2026-06-08",
-     "summary": "巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道也很喜歡，今年提了小合作，很開心今年的巡演可以跟兩個這麼棒的品牌一起走完臺灣。  也推推他們的 覺醒 呼吸精萃，讓我在工作繁忙的每個夜晚，都",
+     "summary": "作者分享巡演12天使用两个品牌产品，今年与之小合作走完台湾，并推荐觉醒呼吸精萃。",
      "category": "@nuva.now",
      "page": "instagram/065-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.html",
      "md": "instagram/065-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md"

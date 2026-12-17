@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-17 16:15 CST
+更新时间：2026-12-17 16:51 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -36,7 +36,7 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
 ## [Instagram 追踪](instagram/index.md)（65 条）
 
-追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文。
+追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（58/65 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
 - [Comment “Human” and I’ll send you the full guide 👇](instagram/001-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16）
 - [This is absolutely wild 😳](instagram/002-This-is-absolutely-wild.md)（2026-12-16）

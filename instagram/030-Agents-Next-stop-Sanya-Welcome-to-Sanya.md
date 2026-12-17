@@ -7,7 +7,7 @@
 
 ## 概括
 
-Agents! Next stop Sanya! Welcome to Sanya!  #valorant
+Valorant主题帖子，宣布特工们下一站是三亚，并欢迎来到三亚。
 
 账号：VM Radiant（@vm_radiant7）
 
@@ -15,8 +15,21 @@ Agents! Next stop Sanya! Welcome to Sanya!  #valorant
 
 播放：43042
 
+## 要点
+
+- 下一站目的地为三亚
+- 向特工们致欢迎语
+- 带#valorant话题标签
+
 ## 文案全文
 
 Agents! Next stop Sanya! Welcome to Sanya!
 
 #valorant
+
+> 中文转写稿待补/无语音转写（图片帖或无口播，空间内暂无转写）。
+
+
+## 画面文字
+
+ERROR 加载中
