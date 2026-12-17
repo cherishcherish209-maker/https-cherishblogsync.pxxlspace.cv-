@@ -1,22 +1,22 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-17 11:10 CST
+更新时间：2026-12-17 11:39 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（55 条）
+## [YouTube 收集](youtube-collections/index.md)（56 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [强烈推荐！PXXL 免费主机：1GB 内存、0.5 核 CPU，不休眠稳定运行，50GB 出站流量，支持自定义域名！](youtube-collections/001-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.md)（2026-12-04）
-- [Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)](youtube-collections/002-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.md)（2026-12-16）
-- [California Wants a Kill Switch for AI. OpenAI Has a Different Plan. Who Should Hold It?](youtube-collections/003-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.md)（2026-12-16）
-- [CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略](youtube-collections/004-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md)（2026-07-16）
-- [openai Skydive 开源替代品，freefall ，一天13k star ，实测](youtube-collections/005-openai-Skydive-开源替代品-freefall-一天13k-star-实测.md)（2026-12-16）
+- [电脑 C 盘又红了？教你免费获得一块 1000 TB 硬盘，扫码即用！VPS｜节点｜网站｜翻墙｜主机｜VPN｜域名｜github｜API｜模型](youtube-collections/001-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.md)（2026-12-17）
+- [强烈推荐！PXXL 免费主机：1GB 内存、0.5 核 CPU，不休眠稳定运行，50GB 出站流量，支持自定义域名！](youtube-collections/002-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.md)（2026-12-04）
+- [Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)](youtube-collections/003-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.md)（2026-12-16）
+- [California Wants a Kill Switch for AI. OpenAI Has a Different Plan. Who Should Hold It?](youtube-collections/004-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.md)（2026-12-16）
+- [CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略](youtube-collections/005-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md)（2026-07-16）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（361 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（363 条）
 
-追踪 61 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 63 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
 - [三少科技（@san-shao）](youtube-tracking/001-三少科技-san-shao.md)（2026-12-17）
 - [ZAIHOUSE（@zaihouse-com）](youtube-tracking/002-ZAIHOUSE-zaihouse-com.md)（2026-12-17）
