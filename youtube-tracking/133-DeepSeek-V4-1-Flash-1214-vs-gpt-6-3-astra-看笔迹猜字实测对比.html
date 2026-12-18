@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4.1 Flash 1214  vs  gpt-6.3-astra，看笔迹猜字实测对比 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>DeepSeek V4.1 Flash 1214  vs  gpt-6.3-astra，看笔迹猜字实测对比</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-16</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/z6aVcK7lW48" title="DeepSeek V4.1 Flash 1214  vs  gpt-6.3-astra，看笔迹猜字实测对比" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=z6aVcK7lW48" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技自拍一段只看得见手和笔杆、看不见笔尖与字迹的 23 秒写字视频（实际写的是「举头望明月」），让推理拉满的 GPT-6.3 Astra（Codex）与 DeepSeek V4.1 Flash 1214 用同一提示词仅凭笔杆运动和纸面刮擦声猜字。Astra 用 10 分 37 秒五字全对，DeepSeek 用 31 分 14 秒猜成六个字的「明天会更美好」、零字正确；两者思路几乎一致，胜负取决于能否干净重建笔的轨迹。</p>
+<h2>要点</h2>
+<ul>
+<li>Astra 的方法：锁定笔杆上的白色产品标签逐帧追踪（685 帧）算出笔的位置与倾斜，沿笔杆延伸出虚拟笔尖，再用落笔沙沙声区分落笔/抬笔，按停顿切成五组笔画</li>
+<li>Astra 用笔记本顶部的波浪线当「尺子」校准相机抖动，先认出「举头」，再到视频中寻找与诗句相符的证据（两段「月」的笔画轨迹），四组参数结果一致，笔画数也对得上</li>
+<li>DeepSeek 路径几乎相同且做得更多（扫描 80–360 像素笔尖延伸、四个子代理交叉验证、比对两万多汉字模板、调用苹果系统 OCR），耗时 31 分 14 秒、180 步、3640 万 token，但轨迹重建成一团乱麻</li>
+<li>DeepSeek 分段其实基本对齐（第一段「举」、第二段「头」），只是把「望」拆成两段多出一字；认不出字形便只能拼出通顺但无关的「明天会更美好」，自评置信度仅 20%</li>
+<li>作者提醒：这只是一次单视频测试，字大、写得慢、笔上有标签、声音清晰；字更小、草书或无声时结果可能完全不同，真正惊人的是模型把标签、波浪线、沙沙声都当尺子用的找线索能力</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2498 字</span></summary><div class="transcript"><p>大家好，欢迎来到三少科技。最近网上传着一个说法，说 GPT-6.3 Astra 可以观察你的手部动作，猜出你在写什么。今天我们在看不到笔尖和纸张的情况下，自己拍一段视频来验证。两个参赛者：Codex 里的 GPT-6.3 Astra，推理设为最高；以及刚更新的 DeepSeek V4.1 Flash 1214，推理同样设为最高。同一个视频、同一个提示词，我们比较三件事：准确率、字数和所用时间。它到底是怎么推出结果的？先公布结果：Astra 用时 10 分 37 秒，五个字全部猜对；DeepSeek 用了 31 分钟，猜了六个字，一个也没对。更有意思的是，两者的思路几乎完全相同，差别只在于一点：能不能把笔的运动轨迹干净地重建出来。我们开始吧。</p><p>先看我们拍的视频。手机从桌子对面拍摄，画面里只能看到一只手和笔杆，笔尖被手挡住，看不到字迹。视频略长于 23 秒，唯一的数据就是笔的运动方式和笔尖在纸上的刮擦声。笔杆上有一个白色产品标签，这在后面会起到关键作用。视频最后几秒镜头扫到了纸上，我们写的是「举头望明月」。我们把最后几秒剪掉，以免模型看到；文件改名为 clip.mp4，并清除了所有元数据，防止它从别处找到答案。提示词是：「仅根据笔杆的运动和笔尖在纸上的声音，推断我写了什么。先制定分析计划，然后逐字推断并给出各自的理由，勾勒出推断出的笔画，最后标出你最不确定的字。不要上网搜索，也不要中途停下来问我。」</p><p>先从 Codex 开始。发送后，它先说明了计划：追踪笔杆，对齐转弯、停顿和刮擦声，然后按字分割。十几秒后，它把视频分解成帧，从头到尾扫了一遍。接着它注意到一个关键细节：因为相机与书写者相对，文字是倒置的，而且相机抖动让笔看起来在不规则地移动。它锁定了笔上的标签——白色、边缘清晰，最容易追踪。它裁剪出标签模板，逐一检查了 685 帧，再把标签边缘拟合成线条，计算笔的位置和倾斜度。笔尖藏在手里看不见，它就沿笔杆向下延伸大约一个笔尖的长度。声音也一样：笔尖压在纸上会发出沙沙声，抬起在空中移动则没有声音，所以它用声音把每个动作分成落笔和抬笔两类。</p><p>大约六分钟后，第一张图出来了。有声音的线条画成粗线，无声音的画成浅灰色，按停顿分成五组，这五组就是五个字。看完这张图，它说前两个字的动作看起来像「举头」：第一个字顶部有三笔短笔画，中间一根长横，底部一根竖笔穿过两根短横；第二个字是两个点，然后一横、一撇、一捺。接着它思考这句诗的后半部分，逐一检查后面三段，特别看最后一个字是否重复了前一个字右半部分的笔画顺序。它没明说，但大家都知道「举头」后面是什么——「举头望明月」，「明」字的右半边是「月」，最后一个字也是「月」。它在用这首诗到视频里找证据。</p><p>找证据之前有个障碍：相机在晃。它的解决办法是手指边上的一条波浪线——笔记本的顶线呈波浪形，像一把尺子，一个峰接着一个峰。镜头向左移，峰就向右移；算出峰移动了多少，就知道相机晃了多少。看到这一步，我真的很佩服。校准后，它用不同的参数画了四次，四组结果都是同样的五个字，并找到了证据：15.9 秒到 17.2 秒、19.5 秒到 21.2 秒，两段笔画都先向左下移动，再横折向下，最后加两根短横，这正是「月」字的写法。我们把算出的轨迹做成动画，和原视频对照着看。</p><p>最后它提交了这张图：顶行是按笔画顺序描出的字，中行是根据视频算出的原始轨迹，底行是笔在纸上的时间。它的答案是「举头望明月」，最不确定的是「望」和最后的「月」。它甚至数了笔画：9、5、10、1、8、4，和这五个汉字的笔画数完全吻合。用时 10 分 37 秒。回头核对答案，我们写的就是「举头望明月」，五个字全部正确。这时你可能会想：这首诗这么有名，它是不是先猜出诗、再往上套？我的看法是，前两个字确实是认出来的，当时它甚至还没提到这首诗；后三个字是靠寻找与诗句相符的证据确定的，而它找到的证据确实对得上。最后一个「月」描得确实很扁，它自己也标了不确定。这其实和我们人类猜字的方式完全一样。</p><p>再看 DeepSeek。同样的视频、同样的提示词，它的方法和 Astra 几乎完全相同：追踪笔上的标记、消除相机漂移、延伸出虚拟笔尖、用纸面声音定义每一笔的起止。而且它做得更多：笔尖延伸长度从 80 像素到 360 像素全扫了一遍；派出四个子代理识别轨迹并交叉验证；把结果和两万多个汉字的模板比对；甚至尝试调用苹果的系统文字识别来读它画出的轨迹图。它总共花了 31 分 14 秒，跑了 180 步，用掉 3640 万个 token，最终给出「明天会更美好」，共六个字。它只给自己 20% 的置信度，「更」最不确定，其次是「明」和「美」。它一个字都没对。</p><p>但这不是乱猜。对比分段，它的六段和 Astra 的五段基本一致：第一段正是「举」，第二段是「头」，只是它把「望」拆成了两部分，多出一个字。真正的问题在形状：它重建出的轨迹是一团乱麻，谁也认不出来；Astra 的笔画干净利落，一笔是一笔，尽管它也提到方向可能反了。我们试着旋转它的轨迹，还是认不出来，所以这不只是方向问题，轨迹本身就没有被清晰地重建。认不出字，它就没法像 Astra 那样先认出两个字、再去找证据，只能从六个片段里挑一句最通顺的话：「明天会更美好。」这句话意思通顺，但和我们写的内容毫无关系。</p><p>总结一下：猜对几个字？Astra 五分，DeepSeek 零分。花了多久？Astra 10 分 37 秒，DeepSeek 31 分 14 秒。这说明什么？两条路径几乎完全相同，差别在于能否清楚地重建轨迹。但要说明的是，这次测试只有一个视频，里面慢慢写着五个大字，笔上有可供追踪的标签，声音也清晰。如果字更小、是草书、或者没有声音，结果可能完全不同。在我看来，这次最让我惊讶的不是它的「读心术」，而是它寻找线索的能力：产品标签、波浪线、沙沙声——我们通常会忽略的东西，都被它当成了尺子。所以在以后的视频里，镜头前的手写动作可能泄露比你想象中更多的信息。你还希望它挑战什么？在评论区告诉我。我是三少科技，下次见。</p></div></details>
+</article>
+<div class="pager"><a href="132-claude-opus-5-5-看笔记猜字能行吗-实测-一期看懂.html">← claude opus 5.5， 看笔记猜字能行吗？实测！一</a><a href="134-香港号码-新加坡原生IP-最强跨境双卡组合-长期保号-海外接码-全球高速漫游-实体SIM卡和eSIM任选-国际长效卡实测.html">香港号码+新加坡原生IP！最强跨境双卡组合：长期保号、海外接 →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
