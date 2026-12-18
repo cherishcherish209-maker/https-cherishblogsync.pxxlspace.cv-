@@ -1,28 +1,28 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 00:17 CST
+更新时间：2026-12-18 08:03 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（56 条）
+## [YouTube 收集](youtube-collections/index.md)（62 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [电脑 C 盘又红了？教你免费获得一块 1000 TB 硬盘，扫码即用！VPS｜节点｜网站｜翻墙｜主机｜VPN｜域名｜github｜API｜模型](youtube-collections/001-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.md)（2026-12-17）
-- [强烈推荐！PXXL 免费主机：1GB 内存、0.5 核 CPU，不休眠稳定运行，50GB 出站流量，支持自定义域名！](youtube-collections/002-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.md)（2026-12-04）
-- [Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)](youtube-collections/003-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.md)（2026-12-16）
-- [California Wants a Kill Switch for AI. OpenAI Has a Different Plan. Who Should Hold It?](youtube-collections/004-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.md)（2026-12-16）
-- [CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略](youtube-collections/005-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md)（2026-07-16）
+- [1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox | Sir Kyun](youtube-collections/001-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md)（2026-12-17）
+- [Earn 5% on Your Cash Safely (Dec 2026 Rates)](youtube-collections/002-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.md)（2026-12-16）
+- [月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程](youtube-collections/003-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md)（2026-12-10）
+- [中国短剧正在毁掉多少人？一场全民精神麻醉的狂欢。｜麓安说261106（重制版）](youtube-collections/004-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md)（2026-11-07）
+- [美区 Gemini Pro 到期别急着花钱！无需学生认证、不用转日区，亲测 0 元再续杯 1 年！](youtube-collections/005-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.md)（2026-12-17）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（366 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（369 条）
 
-追踪 66 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 69 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [麓安先生（@mr_luann）](youtube-tracking/001-麓安先生-mr_luann.md)（2026-12-17）
-- [三少科技（@san-shao）](youtube-tracking/002-三少科技-san-shao.md)（2026-12-17）
-- [一瓶奶油（@naiyou）](youtube-tracking/003-一瓶奶油-naiyou.md)（2026-12-17）
-- [婁哥教你學 AI | Lou Teaches AI（@louteachesai）](youtube-tracking/004-婁哥教你學-AI-Lou-Teaches-AI-louteachesai.md)（2026-12-17）
-- [贝吉塔Again™（@0xjackkk）](youtube-tracking/005-贝吉塔Again-0xjackkk.md)（2026-12-17）
+- [Sir Kyun（@sirkyunofficial）](youtube-tracking/001-Sir-Kyun-sirkyunofficial.md)（2026-12-17）
+- [白嫖云实验室 Free Cloud Lab（@freecloudlab）](youtube-tracking/002-白嫖云实验室-Free-Cloud-Lab-freecloudlab.md)（2026-12-17）
+- [麓安先生（@mr_luann）](youtube-tracking/003-麓安先生-mr_luann.md)（2026-12-17）
+- [AI 玩家 Kevin（@aiplayerkevin）](youtube-tracking/004-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-17）
+- [三少科技（@san-shao）](youtube-tracking/005-三少科技-san-shao.md)（2026-12-17）
 
 ## [每日 YouTube 推送](daily-push/index.md)（249 条）
 
