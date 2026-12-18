@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOXI UK eSIM 保姆级教程+拉Wi-Fi Calling方法 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>VOXI UK eSIM 保姆级教程+拉Wi-Fi Calling方法</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-09</span><span>追踪视频·贝吉塔Again™</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/psI93m2Raww" title="VOXI UK eSIM 保姆级教程+拉Wi-Fi Calling方法" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=psI93m2Raww" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本视频逐屏演示英国沃达丰旗下 VOXI eSIM 从官网选 £10/月套餐下单、用 8 位生日解密 PDF 二维码、国内漫游激活与 iOS/Android APN 排障，到充 £5 转 Pay As You Go 低成本保号的完整流程。看点在于把最容易踩坑的环节讲透：先在国内基站激活再谈 Wi-Fi Calling、充值只充 £5 避免自动续订月套餐、以及 210 天首次保号与每 180 天一次余额变动的续期规则。</p>
+<h2>要点</h2>
+<ul>
+<li>申领前备齐海外邮箱（Gmail/Outlook）、外币 Visa/万事达卡、英国地址邮编和支持原生 eSIM 的设备，国行机可用写卡器写小白卡</li>
+<li>官网选最便宜的 £10/月套餐并务必勾选 eSIM；出生日期按日/月/年填写，后续用 8 位生日（DDMMYYYY）解密含二维码的 PDF，且二维码通常只能扫一次</li>
+<li>先在国内漫游基站激活拿到联通/移动信号，不要先折腾 Wi-Fi Calling；无信号时改 APN 为 payg.talkmobile.co.uk，安卓勿改 MCC/MNC 并开启 VoLTE</li>
+<li>充值走沃达丰官方 Pay As You Go 页、填 07 开头本地号码且只充 £5，余额达 £10 会自动续订月套餐无法保号；首月到期且余额低于 £10 自动转 PAYG</li>
+<li>保号周期：首月 30 天+180 天约 210 天，之后每 180 天须主动发短信/打电话/充值产生余额变动（免费收短信不算）；大陆漫游收短信免费、发短信 £0.08、流量 £0.12/MB 极贵须关数据漫游，建议设每 5 个月日历提醒</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3141 字</span></summary><div class="transcript"><p>【注：本视频无字幕，以下为音频语音识别转写并校正明显同音误识后的全文；屏幕上展示但未口播的参数以视频画面为准。】</p><p>[00:00] 想办一张低成本的英国实体级 eSIM 吗？今天这条视频不省步骤，从官网下单、PDF 解密、APN 排障到 5 英镑充值保号，逐屏带你跑通 VOXI 全流程。VOXI 是英国电信巨头沃达丰（Vodafone）旗下的轻量自有品牌，号码权重非常高，而且在中国大陆漫游状态下，接收短信完全免费。只要转为按需付费（Pay As You Go）状态，每半年产生一次任意余额变动就能续期；大陆漫游发一条短信仅需 0.08 英镑，折合人民币不到 8 毛钱。不过 VOXI 在国内激活、配置 APN 和充值转保号环节确实有一定门槛，新手很容易踩坑，接下来六大步骤直接跟着屏幕演示照做就行。</p><p>[00:50] 第一步，申领前先备好四样东西。第一是长期可用的海外邮箱，强烈建议用 Gmail 或 Outlook，避免国内邮箱收不到 eSIM 激活邮件。第二是一张支持外币结算的 Visa 或万事达卡，实体卡和虚拟卡都可以，用于下单验卡以及后面充值。第三是一个有效的英国街道地址和邮编。第四是支持海外原生 eSIM 的手机；如果你手头只有国行或不支持原生 eSIM 的设备，也可以用写卡器把 eSIM 写进实体小白卡里正常使用。</p><p>[01:27] 第二步，正式去 VOXI 官网下单。打开浏览器进入 voxi.co.uk 的套餐页面，可以看到从 10 英镑到 20 英镑多档月套餐。直接选最便宜的每月 10 英镑套餐，点击选择此计划。反正首月结束后，我们都要转成按需付费模式来保号，没必要选更贵的档位。进入结账页面后，在卡类型这里千万别选错成实体邮寄卡，务必点击勾选 eSIM，再点 Continue 进入下一步。</p><p>[02:01] 接下来填写个人资料页，这里有三个重点：第一，邮箱必须长期可用；第二，电话号码一栏留空不填就好；第三点最关键，出生日期必须按日、月、年的格式认真填写并牢记，因为后面解密 eSIM 二维码 PDF 全靠这个日期。到了地址页，把英国邮编粘贴进去按回车，下拉列表会自动列出这个邮编对应的标准地址，点选你的地址，再点击 Continue。最后按要求设置账号登录密码，填入 Visa 或万事达卡完成支付。页面跳出带有 VOXI 订单号的感谢页，就说明下单成功了。</p><p>[02:44] 第三步，去刚才填的邮箱里等待几分钟到几小时，会收到一封标题类似 “Here&#x27;s How to Set Up Your eSIM” 的邮件，里面带着一个加密的 PDF 附件。点开附件，会弹出密码框，按照日日月月年年年年的八位数字格式，输入你注册填的生日，比如就输入 10121991。解锁后，就能看到你的 eSIM 二维码。切记备份好这封邮件，因为 VOXI 原始二维码通常只允许扫一次，以后换手机必须在官网提交转移，不能直接复扫旧码。</p><p>[03:22] 第四步，开始安装和激活。支持海外原生 eSIM 的手机，可以直接扫码添加；如果不支持，就用写卡器把配置文件写入实体小白卡，再插进手机。这里有一个非常核心的原则：务必先在国内漫游基站完成激活、拿到信号，千万不要一上来就去折腾 Wi-Fi 通话。刚开始看不到号码属于正常现象。在蜂窝网络里打开数据漫游，耐心等待几分钟到一个小时；当状态栏搜到中国联通或中国移动信号并显示号码，收到 VOXI 欢迎短信，就代表激活成功了。</p><p>[04:02] 如果等了很久还是一直无信号，或者无法激活，最有效的解决办法就是修改 APN。下面把 iOS 和安卓的完整参数逐行展示出来，方便你暂停抄作业。在 iOS 里点进蜂窝数据网络，把蜂窝数据和 LTE 设置这两栏的 APN 都改成 payg.talkmobile.co.uk，用户名和密码统一填 web。继续往下滑，可视化语音信箱三项留空；彩信栏 APN 同样填 payg.talkmobile.co.uk，账号、密码填 wap，MMSC 填图上网址，彩信代理填 212.183.137.12:8799，最大彩信大小填 307200（以屏幕参数为准）；最底部的个人热点一栏也同样填上 payg.talkmobile.co.uk 和 wap。检查无误后返回上一页，就会自动保存生效。</p><p>[04:58] 在安卓端，新建一个名称叫 TalkMobile PAYG 的接入点，照着屏幕填好 APN、wap、MMSC、彩信代理与端口 8799，APN 类型填 default,supl,mms。安卓特别注意一个大坑：部分机型手动修改 MCC 和 MNC、导致与实体卡不一致时，保存后整个 APN 会被系统自动隐藏消失。所以新建时保留系统默认带出的 MCC 和 MNC 不动就好。保存后，务必在列表里勾选新建的 TalkMobile PAYG，然后开飞行模式 5 秒再关闭。如果还搜不到信号，就关掉自动选择网络，手动尝试锁定中国联通或中国移动，通常联通握手成功率更高。另外务必确认手机里的 VoLTE 开关已经打开，因为英国及主流运营商都在逐步关停 2G 和 3G，不开 VoLTE 很容易注册失败。</p><p>[05:57] 激活后能正常收短信了，就来到第五步：充值余额并准备转为按需付费。打开 voxi.co.uk 点击 Sign in，输入邮箱和密码，填上手机收到的短信验证码，进入管理后台。进入后台后，留意左上角或账号信息里那一串 07 开头的数字，这就是你号码的英国本地格式，先把它记下来，待会充值必须填这串号码。VOXI 充值常见有三个渠道：管理后台直接充，经常报错不稳定；第三方买沃达丰礼品券，通常会多收大约 1 英镑手续费；所以最推荐直接用沃达丰官方的 Pay As You Go 充值页，零手续费又稳定。</p><p>[06:42] 打开沃达丰官方的 Pay As You Go top-up 页面，在 mobile number 这里，填入刚才记下的 07 开头英国本地号码。接下来是最核心的避坑点：金额下拉框里只选 5 英镑就够了，千万不要贪省事充 10 英镑或以上，因为余额大于等于 10 英镑时，系统可能会自动帮你续订月套餐，反而没法保号。填好 Visa 或万事达卡信息完成支付，5 英镑就会直接进入你的余额。等当前首月套餐到期且余额低于 10 英镑时，账号会自动切换成 Pay As You Go，号码保持有效，收短信免费，余额也一直保留。</p><p>[07:23] 最后第六步，汇总日常 Wi-Fi 通话设置、保号周期和资费。激活完成后，在官方支持的设备和网络环境下，可以在蜂窝网络里按需开启常规 Wi-Fi 通话功能。再看保号有效期计算：首月 30 天加上套餐暂停后的 180 天，首次最长可以保留约 210 天。转成按需付费后，每 180 天内必须主动产生至少一次余额变动，比如主动发一条短信、打一通电话或者充值，有效期就会顺延 180 天。注意，免费收短信不扣费，是无法触发保号的。</p><p>[08:02] 大陆漫游参考资费一定要心里有数：接收短信免费，发一条漫游短信约 0.08 英镑，拨打电话每分钟 0.60 英镑，接听电话每分钟 0.36 英镑。最需要注意的是，漫游数据流量高达每兆 0.12 英镑，非常贵。所以一旦激活出号，日常务必把数据漫游开关关掉，避免后台偷跑流量扣光余额。官方会在号码被回收前 90 天下发短信提醒，但一旦超期回收，就彻底无法找回。强烈建议你现在就在手机日历里设一个每 5 个月的循环提醒，主动发一条短信，顺延半年。如果这条全细节教程帮到了你，别忘了点赞、收藏加订阅。</p></div></details>
+</article>
+<div class="pager"><a href="347-Telegram电报突然强制更新-苹果Apple-ID丢失怎么办-iPhone-正确更新教程-3-步保住账号-避免永久登.html">← Telegram电报突然强制更新？苹果Apple ID丢失怎</a><a href="349-小火箭全局路由选-配置-内置规则不用改-Clash配置还能整份导入.html">小火箭全局路由选「配置」！内置规则不用改，Clash配置还能 →</a></div>
+<footer>更新时间：2026-12-18 08:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
