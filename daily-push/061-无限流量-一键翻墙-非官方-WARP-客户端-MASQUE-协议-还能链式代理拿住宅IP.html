@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无限流量、一键翻墙！非官方 WARP 客户端：MASQUE 协议，还能链式代理拿住宅IP · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>无限流量、一键翻墙！非官方 WARP 客户端：MASQUE 协议，还能链式代理拿住宅IP</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-12</span><span>网络工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/mNkUm3WNy5Y" title="无限流量、一键翻墙！非官方 WARP 客户端：MASQUE 协议，还能链式代理拿住宅IP" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=mNkUm3WNy5Y" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>一路向前介绍非官方 Cloudflare WARP 客户端 Usque（基于 Rust MASQUE 引擎，全平台通用），演示了三种用法：一键连接 WARP 免费上网；通过 Proton VPN 做链式代理切换出口；以及用 VPNGate 的 OpenVPN 配置拿到风控值仅 2% 的韩国住宅 IP。视频还演示了 3.6 版新增的端点订阅功能，可以批量导入 WARP 端点并测速切换。看点在于链式代理拿纯净住宅 IP 的完整实操，以及不同出口 IP 的风控值对比。</p>
+<p>推送日期：2026-12-12 第 10 条</p>
+<h2>要点</h2>
+<ul>
+<li>Usque非官方WARP客户端，Rust MASQUE引擎，Win/macOS/Linux/安卓/安卓TV；下3.6版才有端点订阅</li>
+<li>最简单：创建免费WARP账号一键连接走WARP流量</li>
+<li>链式Proton VPN免费节点（日/加/美/法/新等），出口机房IP风控82%，不适合注册账号</li>
+<li>VPNGate选会话少带UDP的节点导入OpenVPN，韩国住宅IP风控2%，ChatGPT可用但速度慢</li>
+<li>3.6端点订阅：复制端点IP订阅地址添加后测延迟快速切换</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3091 字</span></summary><div class="transcript"><p>哈喽大家好今天给大家带来一个非常好的软件Usque它自带无限流量一键翻墙它是官方Cloudflare Web mask的客户端适用于Windows macos Linux安卓安卓TV支持链式代理和路由规则它不仅能够快速使用WARP来实现免费科学上网同时也可以采用链式代理的方式和VPN get来获得住宅IP并且最新版本还支持端点订阅可以说是功能非常强大的一款软件值得大家尝试和使用好我们一起来看一下首先我们打开这个WARP MASQUE导航的网站我们点击下方的应用按钮点击下在这里我们可以看到有PC端的Usque的客户端我们打开这个链接打开之后的话我们直接返回上一层选择这个按钮这个项目的大概的情况我们可以直接往下面看在这里我们可以看到它是一款非官方客户端兼容Cloudflare Web服务然后使用的是rust mask引擎我们来看一下基本的一些情况比如说窗口页面还有它适配的话包括一些安卓和安卓TV全部都是适配的还有macos基本上我们常用的平台它全部都是适配的下面的话我们可以看到它的运行方式大家可以有兴趣的话了解一下好我们直接返回最上方在这里我们要点击这个发行或者说点击流量池按钮这里要特别注意一下啊不要选择这个3.5点版本我们要选择这个3.6的版本那这个版本的话有一个特点就是可以进行端点订阅这就是这个版本的特点如果说之前的版本的话可能没有这个功能我们直接往下面看客户端的话大家可以自行选择一下包括一些常见的客户端这里我们可以看到都是有的我这边的话选择Windows客户端进行下载就可以了下载好了之后的话我们在桌面打开这个软件我们双击打开它打开之后的话我们直接安装在c盘或者是更改一下盘符也是可以的点击我同意许可然后点击下方的安装按钮安装完成之后的话我们把这个在桌面创建快捷方式勾上然后完成并打开这边我们可以看到第一次使用的话请从开始菜单打开这个软件或者更改你的Windows设置我们点击下方的跳过并完成接着我们来到我们的开始按钮然后打开这个软件我们可以看到它有一个简单的设置我们点击继续按钮然后点击继续这边的话是一些使用条款我们点击勾上条款然后点击下方的继续按钮然后这边的话我们可以看到它是有三种方式的一般情况下的话我们都会采用第一种方式创建免费Web账号因为这样子的话会比较简单一点然后点击完成设置按钮这就是这款软件那首先的话我们来看一下最简单的一个使用方式也就是第一种连接方式我们把这个虚拟网卡关闭掉然后把这个系统代理的话打开那常规的方式就是我们采用WARP的连接方式我们直接可以点击这个按钮进行连接好我们可以看到已经连接成功了刚才的话我们注册的时候是采用了默认自动注册warp账号的所以说的话进入软件之后直接点击连接的话它就能够进行使用下面的话就是一个实时流量我们打开我们打开网页看一下看看能否使用好我们可以看到是能够打开网页的没问题啊我们可以看到也是没问题的是可以使用的那这种方式的话连接最简单可以说的话是一键翻墙并且走的话也是Cloudflare WARP的流量接下来我们来看第2种方式链式代理好的回到软件这里我们把它下方有一个链式代理的按钮我们把它点击一下那进入之后的话我们可以看到它有一个出口来源我的配置有一个Openvpn还有一个服务方面我们可以看到有protovpn还有VPN get这里的话有两种方式一种的话我们直接采用这个protovpn我们点击一下然后登录方式的话一种是以游客的方式登录一种是直接登录这个账号我建议你们的话直接登录这个protovpn的账号比较稳定一些如果说没有账户的朋友们我们可以直接打开这个protonvpn的官方网址点击上方的登录按钮然后点击下方的创建账户按钮然后点击这边的免费注册按钮继续使用免费版然后输入你的邮箱进行注册下就可以了还是非常简单的注册成功之后的话我们重新回到软件这里然后进行登录一下就可以了点击继续按钮登录成功之后的话我们选择我们的账号然后下面的服务器的话我们可以自行选择一下或者说自动选择也是可以的我们可以看到服务器方面的话有加拿大的有日本的还有一些其他国家像法国新加坡美国全部都是有的这些的话全部都是免费使用的我们直接选择一个比如说是日本的然后点击下方的应用修改按钮这样子的话我们的出口就是通过protonvpn的修改成功之后的话我们点击上方的首页按钮然后点击连接成功之后我们可以看到这个在列式代理这个按钮下面的话有我们Proton VPN的显示了包括我们的账号包括下面已经显示了已连接了proxovpn进行连接了我们来看一下IP情况怎么样我们可以我们可以看到这个IP的话是来自日本大阪的是一个机房的IP然后风控值的话我们可以看到是82%是有有风险的那这个的话是广播IP适用场景我们可以看到是Tiktok跨境电商社媒的话都是不建议使用的你正常使用的话完全没有任何问题但是想要注册某些账号或者说进行其他使用的话我们就需要获得一个干净的IP接下来我们来看一下如何获得一个干净的住宅IP同样的我们回到这个软件在这里的话我们重新点击回这个链式代理按钮打开这个vpnget的网址我们直接往下面看我们要尽量选择一个相对会话数较少还有时间比较短的一个IP进行在选择的时候的话我们要尽量选择有UDP的配置文件比如说我们选择这个韩国的我们选择这个文件请点击一下进入之后的话我们直接选择下面的是包含IP地址的Openvpn的文件我们要选择这个UDP的配置文件然后点击这个按钮进行下载好成功的话我们返回软件然后我们点击这个我的配置有一个Openvpn我们点击一下然后我们点击下方的导入文件按钮选择刚才我们下载的文件然后点击一下选择之后的话我们点击下方的保存并选用按钮接着我们点击下方的应用并重新连接着我们返回首页我们把这个断开我们再重新连接一次看一下好连接成功我们可以看到是一个韩国的地址我们重新打开这个测试地址的网站看一下我们来看一下好我们可以看到这个是韩国首尔的IP地址然后风控值这里我们可以看到是2%极度纯净IP类型这里我们可以看到是家庭宽带IP适用场景方面我们可以看到是非常合适各种摄美和AI的好的我们可以看到chatgpt的话是可以打开的我输入字符的话它是也是有回复的同时我们可以看到GIMDA的话也是有回复的是没问题的这样子的话我们就完成了这个住宅IP的使用但是相对来说的话这个住宅IP通常情况下速度速度都是比较慢的常用一些注册网站或者注册账号以及特殊场景的话都是能够进行使用的接下来的话我们来看一下这个软件有一个特殊功能那就是端点订阅回到这个软件上在右边我们可以看到有一个配置按钮我们点击一下在这边我们可以看到有一个端点订阅和场景的选项我们选择这个端点订阅然后点击这边的添加订阅按钮那订阅名称的话我们可以随便起订阅地址的话我们回到这个WASP MASUEQ的导航地导航网址然后我们点击下方的端点IP按钮在这里的话我们可以看到有很多的端点IP我们可以直接把它复制一下复制好了之后的话我们回到软件然后在这里进行粘贴一下粘贴之后的话我们点击下方的添加订阅按钮好我们可以看到已经出现了几个节点然后我们测试一下延迟选择一个进行使用然后我们回到首页再进行点击连接一下好我们可以看到这个端点的话是12344就是刚才我起的名称是一个韩国的地址如果说你点击这个地址的话也可以进行快速的切换然后我们来打开看一下看看能否使用好我们可以看到是没问题的也都是可以使用的好的这就是Usque这款软件它主要的特点就是这个链式代理的功能的话非常强大尤其是可以获得非常纯净的住宅IP这点的话是非常不容易的本期视频到这里为止感谢你们的观看下次再见</p></div></details>
+</article>
+<div class="pager"><a href="060-5-Genius-Ways-to-Make-Money-From-Home-in-2026-Using-AI.html">← 5 Genius Ways to Make Money Fr</a><a href="062-强烈推荐-Enzonic-免费服务器-1核CPU-512MB-内存-支持多种运行环境-轻松搭建各种应用.html">强烈推荐！Enzonic 免费服务器，1核CPU,  512 →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Grip Predicts Your Death Better Than Blood Pressure · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Your Grip Predicts Your Death Better Than Blood Pressure</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-13</span><span>健康生活</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/sbv0fIIHJHw" title="Your Grip Predicts Your Death Better Than Blood Pressure" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=sbv0fIIHJHw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>标题很耸动，内容其实在泼冷水：三十年数据里握力和腿部力量强的人确实更长寿，2026 年哈佛 147,374 人队列也发现力量训练与更低死亡风险的关联在每周约两小时趋于平台。但作者强调至今没有试验证明“练得更强”本身让人活更久，握力更像整体健康状态的指标。提醒：这是一般信息，不是医疗建议。</p>
+<p>推送日期：2026-12-13 第 5 条</p>
+<h2>要点</h2>
+<ul>
+<li>握力/腿力强与更长寿相关，不等于因果</li>
+<li>力量训练关联在每周约 2 小时趋于平台</li>
+<li>没有试验证明变强本身延长寿命</li>
+<li>把力量当健康指标看，别被播客话术带跑</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10295 字</span></summary><div class="transcript"><p>[0:00.60] On May 13th, 2015,</p><p>[0:02.50] the Lancet published a study of almost</p><p>[0:04.40] 140,000 [music]</p><p>[0:05.90] people in 17 countries who did one</p><p>[0:08.40] simple thing.</p><p>[0:09.60] They squeezed a handle.</p><p>[0:11.60] About four years later, 3,379</p><p>[0:15.00] of them were dead. And how hard they</p><p>[0:17.10] squeezed predicted it better than their</p><p>[0:18.90] blood pressure did.</p><p>[0:20.60] This year, two more big studies pointed</p><p>[0:22.80] the same way. One in older women, one</p><p>[0:25.90] with 30 years of data on health workers.</p><p>[0:29.00] So, yes, strength is [music] one of the</p><p>[0:31.10] clearest signs of who stays alive. But</p><p>[0:33.70] does getting stronger actually keep</p><p>[0:35.37] [music] you alive? Nobody has run that</p><p>[0:37.50] trial.</p><p>[0:38.70] I&#x27;m Gio, and that last sentence is the</p><p>[0:40.80] one that people selling you grip gadgets</p><p>[0:42.60] keep skipping.</p><p>[0:44.20] And they&#x27;re out in force. On November</p><p>[0:46.60] 13th, Star Talk sat down with the</p><p>[0:48.40] scientist Ronda Patrick to talk about</p><p>[0:50.60] exercising for longevity. The anti-aging</p><p>[0:53.20] organ workout videos are everywhere.</p><p>[0:55.60] Strength is this season&#x27;s longevity</p><p>[0:57.50] story.</p><p>[0:58.70] Its catchiest slogan came from this</p><p>[1:00.50] physician on the Huberman Lab podcast in</p><p>[1:03.00] June 2024.</p><p>[1:05.10] &gt;&gt; Oh, muscle.</p><p>[1:06.20] &gt;&gt; Well, first of all, muscle is the organ</p><p>[1:08.00] of longevity.</p><p>[1:09.90] &gt;&gt; Great podcast line. Even better book</p><p>[1:12.40] blurb. Now, let&#x27;s check it against the</p><p>[1:14.40] actual data.</p><p>[1:16.00] Start with that Lancet study called</p><p>[1:18.00] Pure. Grip was measured with a hydraulic</p><p>[1:20.50] gauge. For every 5 kg weaker, the risk</p><p>[1:23.70] of dying from any cause was 16% higher.</p><p>[1:27.60] Lead author Darryl Leong of McMaster</p><p>[1:29.70] University [music] told the news site</p><p>[1:31.40] Heartwire this that May.</p><p>[1:34.00] Now, jump to February 13th, 2026. JAMA</p><p>[1:37.60] Network Open published a study of 5,472</p><p>[1:41.10] women aged 63 to 99 [music]</p><p>[1:43.70] followed for about eight years.</p><p>[1:45.90] They tested grip and how fast each woman</p><p>[1:48.50] could stand up from a chair five times</p><p>[1:50.50] without using her arms. By the paper&#x27;s</p><p>[1:52.80] own numbers, every 7 kg of grip went</p><p>[1:55.70] with about 15% lower risk of death.</p><p>[1:58.40] Every 6 seconds faster the chairs, 9%</p><p>[2:01.18] [music] lower.</p><p>[2:02.49] What made it stand out? Their movement</p><p>[2:04.59] was tracked with a hip-worn sensor for a</p><p>[2:06.49] week, [music] not a questionnaire.</p><p>[2:08.59] Even women who missed the standard 150</p><p>[2:10.69] minutes of weekly cardio [music] did</p><p>[2:12.29] better if they were strong.</p><p>[2:14.09] And when the researchers accounted for</p><p>[2:15.39] inflammation in the blood, the link</p><p>[2:17.19] held.</p><p>[2:18.39] Then on June 2nd, the British Journal of</p><p>[2:20.89] Sports Medicine [music] published the</p><p>[2:22.19] big one.</p><p>[2:23.29] Three Harvard cohorts, 147,374</p><p>[2:27.79] people [music] followed for up to 30</p><p>[2:29.69] years. That&#x27;s a small city tracked for</p><p>[2:32.29] three decades.</p><p>[2:33.89] 35,798</p><p>[2:36.09] of them died.</p><p>[2:37.49] People who reported lifting 90 to 119</p><p>[2:40.19] minutes a week had [music] a 13% lower</p><p>[2:42.59] risk of dying from anything, 19% lower</p><p>[2:45.59] from cardiovascular disease, 27% lower</p><p>[2:48.69] from neurological disease.</p><p>[2:50.59] Past 120 minutes, no [music] extra</p><p>[2:52.59] benefit.</p><p>[2:53.89] Cancer was the odd one. Lower cancer</p><p>[2:56.09] deaths showed up only at small amounts,</p><p>[2:58.49] 21% lower at under 30 minutes a week,</p><p>[3:01.29] 18% at 30 to 59. With more lifting than</p><p>[3:04.59] that, the cancer benefit didn&#x27;t show.</p><p>[3:07.39] 13% is real, and it&#x27;s not nothing. It&#x27;s</p><p>[3:10.49] just a lot smaller than the number the</p><p>[3:11.99] podcast circuit was selling a few years</p><p>[3:13.79] back.</p><p>[3:14.99] Here&#x27;s Peter Attia on the Joe Rogan</p><p>[3:16.79] Experience in November 2021.</p><p>[3:19.89] &gt;&gt; It matters. It&#x27;s about a threefold</p><p>[3:22.29] reduction in all-cause mortality when</p><p>[3:24.59] you compare high strength to low</p><p>[3:26.09] strength.</p><p>[3:26.98] &gt;&gt; [music]</p><p>[3:27.49] &gt;&gt; To be fair, he&#x27;s comparing the strongest</p><p>[3:29.59] people with the weakest, which isn&#x27;t the</p><p>[3:31.59] same as asking what lifting does for</p><p>[3:33.29] you.</p><p>[3:34.09] But threefold [music] and 13% are very</p><p>[3:36.89] different promises. Guess which one ends</p><p>[3:39.09] up in the ads.</p><p>[3:40.79] And here&#x27;s the part the headlines left</p><p>[3:42.39] out. The right amount of lifting keeps</p><p>[3:44.59] moving, depending on which year you read</p><p>[3:46.69] about it. Three studies, three answers.</p><p>[3:50.09] In February 2022, a review of 16 studies</p><p>[3:53.39] put the peak benefit at 30 to [music] 60</p><p>[3:55.59] minutes a week. Then it shrank. In May</p><p>[3:58.49] 2022, a review of 10 studies put it near</p><p>[4:01.29] 60 minutes, and a published reply said</p><p>[4:03.69] the benefit fell to zero around 150.</p><p>[4:06.69] This June, Harvard found it simply</p><p>[4:08.49] flattens past 2 hours [music] with no</p><p>[4:10.39] sign of harm.</p><p>[4:11.89] The 2022 lead author, Haruki Momma, told</p><p>[4:14.79] UPI a higher volume may require caution.</p><p>[4:18.19] He also told TCTMD that lifting could</p><p>[4:20.69] never replace aerobic activity in the</p><p>[4:22.59] guidelines. [music]</p><p>[4:23.69] The 2026 data found no harm past 2 hours</p><p>[4:26.89] and no extra payoff either. So the</p><p>[4:29.29] perfect dose is somewhere between half</p><p>[4:31.39] an hour and 2 hours. Very precise.</p><p>[4:34.89] And lifting alone wasn&#x27;t the winner. In</p><p>[4:37.19] a 2022 study in the British Journal of</p><p>[4:39.29] Sports Medicine of nearly 100,000 older</p><p>[4:41.99] Americans, lifting went with 9 to 22%</p><p>[4:45.29] lower death risk.</p><p>[4:46.89] Lifting plus cardio, [music] 41 to 47%.</p><p>[4:50.79] In the Harvard data, heavy cardio alone</p><p>[4:52.99] did about as well, however much people</p><p>[4:54.89] lifted.</p><p>[4:56.19] Then there are legs. [music] In 2015,</p><p>[4:58.89] the American Journal of Medicine</p><p>[5:00.29] reported on 1,314</p><p>[5:02.89] Japanese heart patients. Those in the</p><p>[5:04.99] top half for thigh [music] strength had</p><p>[5:06.59] 60 to 62% lower risk of death than the</p><p>[5:09.79] weakest quarter.</p><p>[5:11.39] In 2023 at a European Society of</p><p>[5:13.89] Cardiology meeting, researchers reported</p><p>[5:16.19] on 932 heart attack survivors. The</p><p>[5:19.39] weakest legs went with more than twice</p><p>[5:21.29] the rate of heart failure.</p><p>[5:22.89] And in October, a 16-year study in the</p><p>[5:25.09] Journal of Cachexia, Sarcopenia and</p><p>[5:27.09] Muscle called Leg [music] Press Strength</p><p>[5:29.09] a potent predictor of death.</p><p>[5:31.59] So, case closed? Not even close. Every</p><p>[5:35.09] study here shares one problem. Sick</p><p>[5:37.49] people get weak. A failing heart or a</p><p>[5:39.99] growing tumor drains strength before it</p><p>[5:42.09] kills. [music] So weak grip might be the</p><p>[5:44.09] smoke, not the fire. That&#x27;s not a</p><p>[5:46.29] nitpick. It&#x27;s the whole damn question.</p><p>[5:49.09] On March 9th, critics wrote to JAMA</p><p>[5:51.19] Network Open about that women&#x27;s study</p><p>[5:53.19] where the average age was near 80. Their</p><p>[5:55.59] verdict? The data presented cannot</p><p>[5:57.89] support the inference that improving</p><p>[5:59.39] strength will reduce mortality. In plain</p><p>[6:01.89] English, maybe the strong women lived</p><p>[6:03.99] longer partly because they weren&#x27;t</p><p>[6:05.50] already sick.</p><p>[6:07.00] Problem two, almost all of the lifting</p><p>[6:09.50] data is self-reported. The Harvard</p><p>[6:11.60] minutes came from questionnaires every</p><p>[6:13.50] two years, and nobody has ever rounded</p><p>[6:16.39] up their gym time on a form.</p><p>[6:18.89] Problem three, there&#x27;s exactly one big</p><p>[6:21.69] randomized trial in this space. [music]</p><p>[6:23.69] In Denmark, the Lisa trial reported in</p><p>[6:26.00] 2024 put 451 people [music] at</p><p>[6:28.89] retirement age into a year of heavy</p><p>[6:30.80] lifting, moderate training, or nothing.</p><p>[6:33.50] Four years later, the heavy lifters had</p><p>[6:35.39] held on to their leg strength. The other</p><p>[6:37.39] two groups lost some.</p><p>[6:39.50] That&#x27;s a real result, but it measured</p><p>[6:41.80] strength, not death.</p><p>[6:43.89] Back in 2015, the pure authors listed</p><p>[6:46.30] whether getting stronger lowers</p><p>[6:47.69] mortality as an open question. 11 years</p><p>[6:50.60] later, it still is, which hasn&#x27;t stopped</p><p>[6:53.00] anyone from selling the answer.</p><p>[6:55.19] The other side deserves its due, though.</p><p>[6:57.19] The link holds across 17 countries. It</p><p>[6:59.89] shows up with sensors, not just surveys.</p><p>[7:02.50] It survives adjusting for inflammation,</p><p>[7:03.79] [music]</p><p>[7:04.80] and it shows up in legs as well as</p><p>[7:06.60] hands. That&#x27;s hard to wave away.</p><p>[7:09.30] Atia made the grip case again on the</p><p>[7:11.10] diary of a CEO in April [music] 2025.</p><p>[7:15.10] &gt;&gt; Um grip strength of all the strength</p><p>[7:17.10] metrics, it&#x27;s one of the most highly</p><p>[7:18.80] correlated with longevity. We actually</p><p>[7:21.80] &gt;&gt; And grip may well be a great readout of</p><p>[7:23.80] the whole body, [music] but a readout is</p><p>[7:25.80] a thermometer.</p><p>[7:27.39] Buying a $20 squeeze gadget to push your</p><p>[7:29.39] number up is like warming the</p><p>[7:30.89] thermometer and calling the fever cured.</p><p>[7:33.69] So what does this mean for you and your</p><p>[7:35.30] parents? These are the tests [music]</p><p>[7:37.30] behind the headlines. A grip gauge, five</p><p>[7:40.00] chair stands, a thigh strength test.</p><p>[7:42.30] Cheap, quick, no lab. They tell you</p><p>[7:44.89] something real about the body. Whether</p><p>[7:46.89] improving them moves your date has not</p><p>[7:48.80] been tested.</p><p>[7:50.30] Who gets it first? Unlike gene therapy,</p><p>[7:53.10] nobody holds a patent on a chair, but</p><p>[7:55.50] the minutes in these studies are what</p><p>[7:56.89] people said they did, not a dose anyone</p><p>[7:59.19] tested, and none of this is a</p><p>[8:00.89] prescription.</p><p>[8:02.10] Cheap is good. Cheap isn&#x27;t proven.</p><p>[8:05.30] Three things to watch. One, [music]</p><p>[8:07.50] whether anyone funds a trial with death</p><p>[8:09.50] as the endpoint, the test nobody has</p><p>[8:11.60] run.</p><p>[8:12.50] Two, the muscle loss argument around</p><p>[8:14.60] Ozempic and Mounjaro back in the news</p><p>[8:16.70] this week. Three, whether guidelines</p><p>[8:19.20] start treating grip like a vital sign</p><p>[8:21.30] next to blood pressure.</p><p>[8:23.10] 30 years of data says lifting tracks</p><p>[8:25.10] survival. Nobody has proven it buys it,</p><p>[8:27.63] [music] and that gap is exactly where</p><p>[8:29.40] the grifters set up shop.</p><p>[8:31.20] I&#x27;m Gio. Come back next time, and we&#x27;ll</p><p>[8:33.30] heed the next big longevity promise to</p><p>[8:35.10] its own data.</p></div></details>
+</article>
+<div class="pager"><a href="055-Contradusk---Can-t-Believe-It-s-Christmas-Already-Official-A.html">← Contradusk - Can&#x27;t Believe It&#x27;</a><a href="057-What-Actually-Happens-If-You-Get-1-Better-Every-Day.html">What Actually Happens If You G →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
