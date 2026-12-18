@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI 新出 Skydive，语音操控 Mac 电脑，一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>OpenAI 新出 Skydive，语音操控 Mac 电脑，一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Ul2g3YZO83U" title="OpenAI 新出 Skydive，语音操控 Mac 电脑，一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Ul2g3YZO83U" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>OpenAI 清晨新发布 Skydive，内置于 Mac 版 ChatGPT，说话或打字即可让它看屏幕代点代打，官方称比传统电脑操控快 10 倍以上，Altman 说顺畅时像超级英雄、彭博称其为 ChatGPT 以来最大新功能。三少科技用五个问题讲清它与旧截图式操控的区别、到底多快、首批用户在玩什么、教学与无障碍价值，以及谁能用、值不值——目前仅 Pro 与企业/团队用户，欧洲英国瑞士暂不可用、无 Windows 版，额度烧得很快。</p>
+<h2>要点</h2>
+<ul>
+<li>原理不同：旧法是截图—思考—点击循环，Skydive 把整个桌面实时视频流给模型、语音不转文字直送，可能你话没说完它已动手，底层是 10 月发布的 GPT-6.1 Terra；Ctrl+空格唤起，动鼠标或双击 ESC 交还控制，永久删文件前会暂停确认</li>
+<li>速度实测（官方）：随机方块点击普通操控 12 次/分、反应 4.5 秒，Skydive 默认 210 次/分、0.3 秒内，最快模式 320+ 次/分但仅 Pro 500 独占；真实任务约 11 分钟压到 2 分钟</li>
+<li>首批玩法：一句话在 Blender 建太阳朋克小镇、语音指挥赛车与发推、Premiere/浏览器/Codex 三程序切换、镜像 iPhone 打手游、星际2 快攻、GeoGuessr 开 Google 查车牌作弊拿 24827/25000 分</li>
+<li>不止代劳还能教学：在屏幕上画箭头高亮教你抠图、折纸鹤；受伤后没法用键盘的剪辑师靠语音剪片，说找回了以为永远失去的东西</li>
+<li>门槛与争议：Pro 100 每周约 5 小时、Pro 200 约 10 小时、Pro 500 约 25 小时（最快档仅 2.7 小时），光听你说话也耗额度；有人吐槽解释需求比自己点还累，隐私上官方称不存屏幕音频但安全标记会留文本日志，HN 800+ 评论拿它比微软 Recall</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10156 字</span></summary><div class="transcript"><p>[00:00] In a nutshell, it uses Blender to build a small town with windmills, starting</p><p>[00:04] from just a few gray blocks. Some people just use their voice to have it play</p><p>[00:08] racing games for them, others have it play mobile games, or even play</p><p>[00:11] geoguessr. It just opens Google to cheat ; it clicks the mouse, hitting over 300</p><p>[00:16] clicks per minute. This is the new feature OpenAI just released early this</p><p>[00:20] morning, called Skydive. The official description is simple: it&#x27;s built into</p><p>[00:24] the Mac version of ChatGPT; you talk or type, and it watches your screen,</p><p>[00:28] clicking and typing for you. The company claims it&#x27;s over 10 times faster than</p><p>[00:32] traditional computer operation. Altman says when it works smoothly, you feel</p><p>[00:36] like a superhero. Bloomberg reporters say this is the biggest new feature in</p><p>[00:40] the AI world since ChatGPT debuted. But for now, only Pro and Team users can use</p><p>[00:44] it; it&#x27;s not available in Europe, the UK , or Switzerland, and there&#x27;s no Windows</p><p>[00:47] version yet. Early users are already complaining that their quotas are</p><p>[00:50] burning through too fast. Is controlling a computer just by talking really that</p><p>[00:54] amazing? Hello everyone, I’m Shanshao Tech. In this video, we’ll understand it</p><p>[00:58] through five questions. It’s only been a few hours since the release, and I’ve</p><p>[01:01] gone through all the official documentation and the first batch of</p><p>[01:03] real-world tests in Chinese, English, and Japanese. Question one: How is it</p><p>[01:06] different from previous computer control methods? ChatGPT could control computers</p><p>[01:10] before, but it relied on looking at individual screenshots. It would take a</p><p>[01:14] screenshot, send it to the model, think , click, and then take another. Skydive</p><p>[01:18] takes a new approach, streaming your entire desktop as real-time video to the</p><p>[01:22] model. Your spoken words don&#x27;t need to be transcribed first; they are sent</p><p>[01:25] directly as audio. So, it might have already taken action before you even</p><p>[01:28] finish your sentence. The model running in the background is the GPT-6.1 Terra</p><p>[01:32] that OpenAI released in October. Two streamers tested it live and asked it to</p><p>[01:35] explain this difference itself. It wrote a paragraph and had a voice-over tool</p><p>[01:39] read it out. &gt;&gt; Think of old computer use like sending</p><p>[01:42] postcards. Screenshot, wait, act, repeat . Skydive is more like a co-pilot</p><p>[01:47] looking at the same dashboard in real time.</p><p>[01:51] &gt;&gt; And wherever it reads, it draws arrows on the screen to point it out. How do</p><p>[01:54] you open it? Update your Mac version of ChatGPT to the latest; a new icon will</p><p>[01:58] appear next to your profile picture in the bottom left, or you can press Ctrl +</p><p>[02:02] Space. The first time you use it, you need to grant it screen recording and</p><p>[02:05] accessibility permissions. If you want it to stop, just move the mouse, and</p><p>[02:08] control returns to you. Or simply press the ESC key twice. Before it sends a</p><p>[02:12] command to permanently delete a file, it will pause for a few seconds for your</p><p>[02:16] confirmation. Question two: Is it really that much faster? Officials ran a test:</p><p>[02:19] a square pops up randomly on screen to see who can click it fastest and most</p><p>[02:22] accurately. On the left is standard mouse control: 12 clicks per minute with</p><p>[02:26] a 4.5-second reaction time. In the middle is Skydive’s default mode: 210</p><p>[02:30] clicks per minute, reacting in under 0.3 seconds. On the right is the fastest</p><p>[02:34] mode: over 320 clicks per minute, reacting in under 0.2 seconds. However,</p><p>[02:37] this fastest mode is exclusive to the expensive Pro 500 model. Clicking</p><p>[02:41] squares is just a small test. In real tasks, original times were 11 minutes;</p><p>[02:45] Skydive takes about two, with similar accuracy. Note: these are OpenAI&#x27;s own</p><p>[02:50] tests. If a page loads slowly or the app hangs, it has to wait too. An</p><p>[02:54] entrepreneur who used it for weeks said it’s ridiculously fast. The moment you</p><p>[02:58] speak, it starts zipping between web pages, spreadsheets, and emails.</p><p>[03:02] Following a demo prompt: open a stock chart and ask when the last Fed meeting</p><p>[03:06] was. What happened? Then, have it switch to a 5-minute chart and circle that</p><p>[03:10] specific candlestick. Third question: what have the first wave of users been</p><p>[03:13] doing with it? Look at this small town: starting with gray blocks in Blender,</p><p>[03:17] adding spherical trees, cutting windows , coloring, paving, and finally placing</p><p>[03:22] a windmill. The author wrote just one line: &quot;Skydive, build a solar-punk city</p><p>[03:26] in Blender.&quot; This is an OpenAI Codex ambassador; he says he refreshed for an</p><p>[03:30] hour to get the update. First, he tests : &quot;Can you hear me?&quot;&quot;Change the text to</p><p>[03:35] blue, draw a smiley face.&quot; &gt;&gt; Hello, Skydive, can you hear me?</p><p>[03:42] Um, can you change the color of the text to blue?</p><p>[03:46] That&#x27;s awesome. Can you draw a smiley face?</p><p>[03:50] &gt;&gt; Then he has it open his own Codex-made racing game to play for 30 seconds. He</p><p>[03:54] shouts from the side: &quot;Hit the nitro! Don&#x27;t go off the track!&quot; Finally, he has</p><p>[03:59] it write a tweet for him and post it directly. He says this whole video was</p><p>[04:02] edited by voice command; it&#x27;s not perfect, but it&#x27;s insanely fast. A</p><p>[04:06] Japanese editing tutorial creator has it open a custom plugin in Premiere, switch</p><p>[04:10] to a browser, open an OpenAI article, and summarize it on the side. Finally,</p><p>[04:15] it switches to Codex to organize today&#x27;s news. Switching back and forth between</p><p>[04:19] three different programs. Others are using iPhone mirroring on Mac to command</p><p>[04:22] it to play games like Huang&#x27;s War. The author says they won, though the video</p><p>[04:25] didn&#x27;t show the score screen. Another creator had it play Starcraft 2, saying</p><p>[04:29] it beat the computer with a fast rush of SCVs and Marines. The &quot;cheating&quot; at the</p><p>[04:33] beginning was also those two streamers. He played GeoGuessr, first telling the</p><p>[04:36] streamer to let go of the mouse, then opening Google to search for the Korean</p><p>[04:40] text on the license plate. &gt;&gt; Look at this.</p><p>[04:43] It&#x27;s googling. &gt;&gt; Oh, cheater. 5K. What?</p><p>[04:48] &gt;&gt; How did he do that? That&#x27;s insane.</p><p>[04:50] &gt;&gt; He ended up with 24,827 points, out of a maximum of 25,000. Some even asked him</p><p>[04:55] to play origami tutorials and teach them how to fold a paper crane. When he got</p><p>[04:58] stuck, he asked, and it answered him step-by-step on the screen. Right, fold</p><p>[05:01] this side the same way. No, either point works as the head; tuck the tip inward.</p><p>[05:05] The fourth question: aside from doing the work for you, what else can it do?</p><p>[05:09] It can also teach you. For example, if you ask how to cut out this cherry</p><p>[05:12] blossom branch, it won&#x27;t do it for you, but will highlight it on the screen.</p><p>[05:15] First, use the Quick Selection tool on the left. During the stream, the host</p><p>[05:19] first had it draw a self-portrait, then switched to Russian and Hebrew</p><p>[05:22] instructions, which it understood perfectly, adding a mustache to the</p><p>[05:25] portrait. Finally, it drew a person skydiving, calling that its</p><p>[05:28] self-portrait. The company also shared a real-life story. These two are best</p><p>[05:32] friends, building a platform to tell stories about people with disabilities.</p><p>[05:35] Since his injury, one of them hadn&#x27;t used a keyboard, even though editing</p><p>[05:38] videos was his first love. Now he just speaks: move the playhead to 15:50, make</p><p>[05:43] a cut, set saturation to 130, and export it as &quot;I love myself.&quot; He said, &quot;I got</p><p>[05:48] back something I thought I had lost forever.&quot; Finally, the question remains</p><p>[05:52] : who can use it? Is it worth it? Currently, it&#x27;s only available to Pro</p><p>[05:55] members and Enterprise/Business users. Pro users in Europe, the UK, and</p><p>[05:59] Switzerland will have to wait a little longer. The official word on the Windows</p><p>[06:02] version is just &quot;coming soon,&quot; and it shares a usage limit with ChatGPT and</p><p>[06:06] Codex. The company calculated that for &quot; Skydive Pro 100,&quot; you get about five</p><p>[06:10] hours a week, 10 hours for Pro 200, and 25 hours for Pro 500. If you run it at</p><p>[06:14] the fastest setting, the Pro 500 tier only lasts 2.7 hours a week. Plus, even</p><p>[06:18] if it&#x27;s just listening to you talk, it&#x27;s consuming your quota. One entrepreneur</p><p>[06:21] who had early access calculated that if you use it for an hour a day, five days</p><p>[06:25] a week, the Pro 100 limit is gone. Others say the speed is impressive, but</p><p>[06:28] just chatting back and forth burns through the limit, so they&#x27;ll wait until</p><p>[06:31] it&#x27;s cheaper. A venture capitalist put it more bluntly: it&#x27;s fast, but it</p><p>[06:34] didn&#x27;t make*me*faster. Explaining exactly what needs to be done is more</p><p>[06:37] exhausting than just clicking it myself . However, it is very well-suited for</p><p>[06:39] filling out forms and repetitive workflows. Some also found it doesn&#x27;t</p><p>[06:42] really know who you are or what you&#x27;re working on. It made several foolish</p><p>[06:45] decisions right off the bat. Regarding privacy, officials say they don&#x27;t save</p><p>[06:48] your screen or audio, but if a security check flags something, it will keep a</p><p>[06:52] text log, a summary of your screen, and the actions it performed. On Hacker News</p><p>[06:55] , where developers often hang out, this discussion has over 800 comments. Some</p><p>[06:59] are comparing it to Microsoft&#x27;s Recall, which constantly takes screenshots. To</p><p>[07:02] sum it up, it&#x27;s genuinely fast, moving from static screenshots to watching</p><p>[07:05] real-time video. Users are testing everything with it, from video editing</p><p>[07:09] and 3D modeling to gaming. It can even draw on your screen to show you how to</p><p>[07:12] do things. But the barrier to entry is high: you need a Pro account, a Mac, and</p><p>[07:15] the usage limits burn through quickly. Also, to get good results, you have to</p><p>[07:18] be very clear with your instructions. We posted in Chinese, English, and Japanese</p><p>[07:22] , but in the Chinese community, we haven&#x27;t seen a single hands-on test yet</p><p>[07:26] . If you could use it, what would you most want it to do for you? Let me know</p><p>[07:29] in the comments.</p></div></details>
+</article>
+<div class="pager"><a href="204-谷歌账号注册又卡扫码-这次没填手机号账号建好了.html">← 谷歌账号注册又卡扫码？这次没填手机号账号建好了</a><a href="206-Claude-Duet-每周免费-500-今日必看AI福利-AI优惠日报-12-15-Shorts.html">Claude Duet 每周免费 500 ！今日必看AI福利 →</a></div>
+<footer>更新时间：2026-12-18 08:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

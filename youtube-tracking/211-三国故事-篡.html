@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三国故事 : 篡 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>三国故事 : 篡</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-14</span><span>追踪视频·贝吉塔Again™</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-uZ0Zv1hBkI" title="三国故事 : 篡" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=-uZ0Zv1hBkI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是一部讲司马家篡魏的历史短剧：司马师废曹芳、立曹髦，平淮南之乱后病死；司马昭接掌大权、平诸葛诞并受九锡，曹髦以“龙在井中”“司马昭之心路人所知”表达不甘，最终带人冲出皇宫与司马家当面决裂。看点在于曹髦诵《观沧海》《短歌行》自比夸父精卫的悲壮独白，与司马家步步进逼的对照；创作者简介将后续补至灭蜀、司马炎代魏建晋。</p>
+<h2>要点</h2>
+<ul>
+<li>司马师废立：254年废皇帝曹芳、立13岁曹髦，臣子废帝使魏国上下看清谁是真主子（创作者简介）</li>
+<li>淮南三叛：毌丘俭、文钦与诸葛诞先后起兵讨司马，皆被镇压；司马师平叛后病死，权归司马昭</li>
+<li>九锡进逼：司马昭平诸葛诞后被拜相国、加九锡，曹髦问“非加不可吗”，君臣名分只剩窗户纸</li>
+<li>曹髦的反抗：以井中之龙、刀俎鱼肉、夸父精卫自喻，喊出“司马昭之心，路人所知也”，决意不坐受废辱</li>
+<li>结局脉络（创作者简介）：260年曹髦被当街杀死；此后司马昭灭蜀封晋王，265年司马炎逼曹奂退位建立西晋</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2051 字</span></summary><div class="transcript"><p>【转写说明】本视频无字幕、无自动字幕，以下为下载音频后本地语音识别（whisper-small）得到的全文对白，按语境加标点，并校正明显同音误识的人名（如司马师、司马昭、曹髦、诸葛诞、九锡）；个别词句仍可能有误。视频全长约20分08秒，对白主要集中在前17分钟，末段以战斗/配乐为主。</p><p>[00:02-00:16] 王凌问我一封书信召他，他敢不来吗？但他其实一封书信能召来的吗？能召他来的，只有实力。</p><p>[00:22-00:39] 我死后……（交代后事）交给你了。守我……生杀予夺，切莫留情。</p><p>[00:43-00:59] 皇太后令：……皇帝曹芳……避皇位。（废黜曹芳的诏令宣读）</p><p>[01:26-01:51] ……我还只是人臣而已……盯住淮南，偌大魏江山还要……走了，走了，臣等告退。</p><p>[01:57] 魏将军。</p><p>[02:08-02:16] 为兄帮你平了文钦、毌丘俭，司马家交给你了。</p><p>[02:30-02:41] 报陛下，大将军司马师薨于许昌。召司马昭留守许昌，不得还洛阳。</p><p>[03:03] 开城门，是魏将军！</p><p>[03:51] 谁在那儿？</p><p>[04:15-05:07] 启禀陛下，最近大魏多地井中屡有龙现，这是吉兆，是我大魏之福。——龙者，君德也，上不在天，下不在田，而屈于井中，这是吉兆吗？龙在井中，那身边的不都是鳅鳝吗？骂我们是鳅鳝？谁是刀俎，谁是鱼肉？</p><p>[04:59-05:22] 大将军息怒，陛下年少，让他安居宫中好生看管即可，其他不必理会。如今淮南诸葛诞是心腹大患，解决淮南，再加九锡……然后我才是在井中……大将军说得是，大将军说得是。</p><p>[05:29-05:47] 谁？出来！朕可是天下之主，武帝曾孙，尔等妖魔，朕当斩之！你出来！大将军到！</p><p>[06:01-06:52] 启奏陛下，诸葛诞伏诛，淮南之叛已平。——大将军请起，卿乃我大魏股肱之臣。启禀陛下，按例陛下应拜大将军为相国，加九锡，以彰殊勋。——非加不可吗？启禀陛下，太祖当年便是如此。</p><p>[06:44-07:14] 陛下，司马家三代秉政，朝堂上没几个是陛下的人，连陛下都是司马家立的。臣本不该说这话……山阳公可是得了善终的。</p><p>[07:03-07:48]（诵曹操《观沧海》）东临碣石，以观沧海。水何澹澹，山岛竦峙。树木丛生，百草丰茂。秋风萧瑟，洪波涌起。日月之行，若出其中；星汉灿烂，若出其里。幸甚至哉，歌以咏志。</p><p>[07:57-08:05] 陛下，大将军九锡固辞不受。——知道了，该怎样便怎样吧。</p><p>[08:08-08:41] 贾伯（？），朝堂上还有几个是曹家的人？——陛下，自司马懿杀曹爽而今十年，曹氏已无人矣。司马懿指洛水为誓，保曹爽平安，最后一人三族……可笑。陛下当垂拱而治，莫做他想。</p><p>[08:30-09:07] 你说人生在世，所谓何来？与鸟兽鱼虫、树木百草有何不同呢？夸父又为何逐日，精卫为何填海？朕可以做鸟兽鱼虫，也可以做夸父精卫，你说呢？——陛下，世间万物自有定数，臣于别的不知，但只知夸父精卫最后都是死了的。</p><p>[09:15-09:34] 也罢，朕就做个……逍遥公。陛下，大将军在此不受，案例该当如何？——应当再下诏。——那就办吧。大将军，这是陛下加九锡的诏书。</p><p>[09:37-09:56] 陛下最近如何？——陛下近来只读诗书，九锡的事并无一言。——是小儿若安分，我自不会薄待他。把那个给陛下送去。</p><p>[09:55-10:09]（诵曹操《短歌行》）对酒当歌，人生几何。譬如朝露，去日苦多。</p><p>[10:19-11:23] 朕当如何……出来，你到底是谁？明明如月，何时可掇？忧从中来，不可断绝。太祖，子孙无能，愧对祖宗。司马昭让我做这吃喝不愁的笼中鸟……山不厌高，海不厌深。周公吐哺，天下归心。</p><p>[11:56-12:47] 朕今日之情形，与山阳公不同。山阳公的天下是太祖打下来的，太祖到死都没有受那个禅让。司马家不一样，三代人蚕食我太祖基业，用阴谋斗争消除异己，把持朝政，到如今步步逼我禅让。陛下慎言。司马氏是……盗贼，行的是窃国之事，此等罪臣当共讨之。——陛下，宫中宿卫兵甲寡弱，大将军手握天下之兵，讨之无异于以卵击石。</p><p>[12:40-13:12] 司马昭之心，路人所知也。朕不能坐受废辱。——陛下请收回成命，陛下此事体大，三思。——朕远不及太祖之万一，高山仰止，景行行止，虽不能至，然心向往之。臣等告退。</p><p>[13:18-13:32] 确有此事？贾充已经处理好，别让这竖子办蠢事。——死何难，那也得我让他死。</p><p>[14:16-14:32] 陛下，王沈、王业去了大将军府，现在收回成命还来得及。——知道了。王经，竹帛之上会有你的名字。</p><p>[15:02-15:08] 尔等退下，朕乃当今天子，尔等要造反不成？</p><p>[16:04-17:07] 天子在此，尔等退让！天子在此，谁挡我，我杀谁！你们都忘了这是谁打的天下吗？把你们的武器收起来，朕便恕你们无罪。这是太祖打的天下，朕绝不会拱手让与司马氏！</p><p>（此后至结尾主要为冲突与配乐声，无可辨识的成段对白。）</p></div></details>
+</article>
+<div class="pager"><a href="210-万历朝鲜-命.html">← 万历朝鲜：命</a><a href="212-DeepSeek-V4-1-Flash-1214-版本不变-跑分大涨.html">DeepSeek V4.1 Flash 1214，版本不变， →</a></div>
+<footer>更新时间：2026-12-18 08:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
