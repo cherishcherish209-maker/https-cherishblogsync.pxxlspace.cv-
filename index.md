@@ -1,18 +1,18 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 10:05 CST
+更新时间：2026-12-18 10:59 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（62 条）
+## [YouTube 收集](youtube-collections/index.md)（63 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox | Sir Kyun](youtube-collections/001-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md)（2026-12-17）
-- [Earn 5% on Your Cash Safely (Dec 2026 Rates)](youtube-collections/002-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.md)（2026-12-16）
-- [月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程](youtube-collections/003-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md)（2026-12-10）
-- [中国短剧正在毁掉多少人？一场全民精神麻醉的狂欢。｜麓安说261106（重制版）](youtube-collections/004-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md)（2026-11-07）
-- [美区 Gemini Pro 到期别急着花钱！无需学生认证、不用转日区，亲测 0 元再续杯 1 年！](youtube-collections/005-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.md)（2026-12-17）
+- [300+节点全部测通延迟仅27ms！0元白嫖Cloudflare个人专属高速节点，纯小白一键部署，4K秒开解锁ChatGPT奈飞X｜Free Cloudflare Node Next_Kit](youtube-collections/001-300-节点全部测通延迟仅27ms-0元白嫖Cloudflare个人专属高速节点-纯小白一键部署-4K秒开解锁ChatG.md)（2026-12-17）
+- [1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox | Sir Kyun](youtube-collections/002-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md)（2026-12-17）
+- [Earn 5% on Your Cash Safely (Dec 2026 Rates)](youtube-collections/003-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.md)（2026-12-16）
+- [月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程](youtube-collections/004-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md)（2026-12-10）
+- [中国短剧正在毁掉多少人？一场全民精神麻醉的狂欢。｜麓安说261106（重制版）](youtube-collections/005-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md)（2026-11-07）
 
 ## [YouTuber 追踪](youtube-tracking/index.md)（370 条）
 
@@ -24,15 +24,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [AI 玩家 Kevin（@aiplayerkevin）](youtube-tracking/004-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-17）
 - [三少科技（@san-shao）](youtube-tracking/005-三少科技-san-shao.md)（2026-12-17）
 
-## [每日 YouTube 推送](daily-push/index.md)（249 条）
+## [每日 YouTube 推送](daily-push/index.md)（259 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [香港保号神卡 SoSIM｜33港币开卡全额返｜新用户免费保号2年 支持eSIM](daily-push/001-香港保号神卡-SoSIM-33港币开卡全额返-新用户免费保号2年-支持eSIM.md)（2026-12-17）
-- [最新顶级免费域名.CV申请教程，零成本超短后缀顶级域名申请free domain，ola.cv完美托管 Cloudflare 全过程！](daily-push/002-最新顶级免费域名-CV申请教程-零成本超短后缀顶级域名申请free-domain-ola-cv完美托管-Cloudfla.md)（2026-12-17）
-- [一年仅 ¥280！iOS 端 X 降级 12.31 免更新包 + 土区会员订阅保姆级教程（附工具）](daily-push/003-一年仅-280-iOS-端-X-降级-12-31-免更新包-土区会员订阅保姆级教程-附工具.md)（2026-12-17）
-- [Clouds Don't Float. They're Falling Right Now](daily-push/004-Clouds-Don-t-Float-They-re-Falling-Right-Now.md)（2026-12-17）
-- [Avrora – It's Christmas, Let the Lights Shine (Official Audio 2026)](daily-push/005-Avrora-It-s-Christmas-Let-the-Lights-Shine-Official-Audio-20.md)（2026-12-17）
+- [月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程](daily-push/001-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md)（2026-12-18）
+- [Google Nano Banana 3 正式上线，零基础几分钟出可用海报，真能替代 PS 吗？](daily-push/002-Google-Nano-Banana-3-正式上线-零基础几分钟出可用海报-真能替代-PS-吗.md)（2026-12-18）
+- [真香！免费云电脑2核4G，完整root权限，不用绑卡，额度每月重置！](daily-push/003-真香-免费云电脑2核4G-完整root权限-不用绑卡-额度每月重置.md)（2026-12-18）
+- [Learn 20 Photo Composition Techniques in JUST 20 Minutes!](daily-push/004-Learn-20-Photo-Composition-Techniques-in-JUST-20-Minutes.md)（2026-12-18）
+- [Solara Véra – First Time Christmas Magic (Official Audio) | Christmas 2026](daily-push/005-Solara-Véra-First-Time-Christmas-Magic-Official-Audio-Christ.md)（2026-12-18）
 
 ## [Instagram 追踪](instagram/index.md)（82 条）
 

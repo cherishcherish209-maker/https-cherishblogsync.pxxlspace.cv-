@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iPhone小火箭(Shadowrocket)保姆级教程：从安装到正常使用，手把手排查5个新手必卡点！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>iPhone小火箭(Shadowrocket)保姆级教程：从安装到正常使用，手把手排查5个新手必卡点！</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-16</span><span>网络工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Pdd7X0Ds41w" title="iPhone小火箭(Shadowrocket)保姆级教程：从安装到正常使用，手把手排查5个新手必卡点！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Pdd7X0Ds41w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>安迪手把手教 iPhone 用户从零用起 Shadowrocket：先讲清它只是不带节点的客户端，需自备订阅链接；再演示美区 App Store 下载（2.99 美元买断）、导入订阅、连通性测试选节点；重点讲全局路由要选「配置」，才能按自带 555 条规则实现国内直连、国外走代理；最后逐个排查账号搜不到软件、不会导订阅、全局路由选错、连上刷不出来、更新后节点没了这 5 个新手必卡点。</p>
+<p>推送日期：2026-12-16 第 8 条</p>
+<h2>要点</h2>
+<ul>
+<li>小火箭只是一个客户端，本身不带节点，买了软件仍需自备订阅链接；软件买断费和订阅费是分开的两笔钱。</li>
+<li>在美区 App Store 下载，2.99 美元一次买断，认准开发者 Shadow Launch Technology Limited；共享账号有被踢、被锁的风险，只在 App Store 登录该账号，不要拿它登录 iCloud。</li>
+<li>首页右上角加号选 Subscribe，粘贴订阅 URL 保存即可导入；先做连通性测试挑低延迟节点再开开关，多份订阅互不影响，订阅链接要单独备份。</li>
+<li>全局路由日常选「配置」，才会按自带 default.conf 的 555 条规则分流：国内直连、国外走代理；选「代理」会全走代理又慢又费流量，选「直连」则国外网站打不开。</li>
+<li>5 个新手必卡点：账号搜不到软件、不会导订阅、全局路由选错、连上刷不出来（按路由→测速→更新订阅→重启开关的顺序查）、更新后节点没了（先确认订阅链接和正在使用的配置）。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3247 字</span></summary><div class="transcript"><p>大家好，欢迎来到安迪跨境，本期视频跟大家分享小火箭，也就是 Shadowrocket，在 iPhone 上的安装与使用。电脑端 Clash Verge 那期我刚讲完，这期轮到苹果手机端。最后还有 5 个新手容易卡住的地方，一个一个带你排查。我在 iPhone 上一直用的就是小火箭，用了很多年，日常就是打开开关、选个节点，其他基本不用管。但新手刚上手的时候，卡住的地方其实就那么几个，而且大多不是节点的问题，是账号、导入、模式这几步没对上。这期我就按我自己的用法，从下载讲到能正常用，中间把这几个卡点逐个说清楚。先说清楚一件事：小火箭只是一个客户端，它自己不带节点。买了软件，没有订阅，还是连不上网。所以开始之前，先准备一个订阅链接，就是你用的服务给你的那个链接，里面是你所有节点的清单。如果没有订阅的话，可以用 EqualVPN，他家有订阅可以使用，链接我会放到评论区。先看这张总表，全片就四件事：下载安装，别在账号这一步翻车；导入订阅，让节点进来；选对全局路由，让规则生效；第四，5 个新手必卡点，逐个排查。这 5 个卡点是：账号搜不到软件、买了不会导订阅、全局路由选错、连上刷不出来、更新后节点没了，待会儿一个一个过。第一个卡点，下载。我自己是用美区账号在 App Store 里下载的，价格是 2.99 美元，一次买断。下载之前看一眼开发者，认准 Shadow Launch Technology Limited，别下到名字相近的仿冒应用。账号这件事多说一句：共享账号有被踢出、被锁的风险，能自己注册就自己注册。登录的时候，只在 App Store 里登录这个账号，不要拿它去登录 iCloud，这是我们一直用的做法。美区或港区账号怎么注册、怎么充值，可以看我往期视频。还有一句，软件买断的是客户端本身，节点和订阅是另外的，这两笔钱是分开的，买之前先想清楚，别以为买了软件就什么都有了。装好打开，先认识一下界面。底部有四个页签：首页、配置、数据、设置。日常用得最多的是首页，节点、开关、全局路由、连通性测试都在这一页；配置页管的是规则文件；设置页一般不用动。这期主要就讲首页和配置页这两页。接下来导订阅。先把你的订阅链接复制好，回到小火箭首页，点右上角的加号，进到添加节点页。类型这一项选 Subscribe，它下面写的是订阅 URL 或 Clash YAML URL；然后把链接粘到 URL 那一栏，点右上角保存。导进来之后，首页会出现你这份订阅，点开它，节点就列出来了。我手机上现在有好几份订阅，都放在首页，点开哪一份就用哪一份的节点，互不影响。订阅用久了，节点会变，记得更新：长按订阅，在菜单里点更新，节点就重新拉下来了。这个菜单里还有测试、二维码、复制网址这些选项，日常用得最多的就是更新。这里多说一句多订阅怎么管。两份订阅都放在首页，互不影响，哪份的节点好用就点开哪份。哪份快到期了，订阅名字下面会显示流量和到期时间，扫一眼就知道。有一份不用了，长按它，菜单里点删除就行，另一份不受影响。订阅链接也别只存在软件里，单独存一份，换手机的时候直接粘贴导入，省得再去服务商后台翻。导进来之后先别急着连，先测一下。首页有一项叫连通性测试，点它，节点后面会显示延迟，单位是毫秒，数字越小一般越快；显示超时的节点，这一轮就先别选它。挑一个延迟低的节点点中，再打开首页最上面的开关，第一次打开，系统可能会问你要不要允许添加 VPN 配置，点允许。延迟只是参考，真正稳不稳，得打开网页试一下。节点用着用着变慢了，不用重新导订阅，直接在首页换一个就行。接下来是第三个卡点，也是最容易被忽略的一个：全局路由。首页开关下面有一项叫全局路由，点进去有四个选项：配置、代理、直连、场景，我这里选的是配置。界面上写得很清楚，配置是根据配置文件规则转发流量，选它，小火箭才会按规则分流，国内网站直连，国外网站走代理。代理是通过代理转发流量，全部都绕代理，国内网站也绕一圈，又慢又费流量；直连是不使用代理转发流量，连上了国外网站还是打不开。很多人连上刷不出来，问题就出在这里。所以记住一句：日常用，全局路由选配置。那配置文件要不要自己改？这是我这期想重点讲的。点底部的配置页，本地文件里有一份自带的 default.conf，这就是小火箭的默认配置。我点开看过，里面规则有 555 条，开头是百度、淘宝这些国内域名，走直连；翻到最底下，最后两条是：中国的 IP 走直连，剩下的全部走代理。规则底下还有几条内网地址走直连，家里局域网的设备不会被绕出去。也就是说，国内直连、国外走代理这套逻辑，它自带就有了，不用你再去下载别人的配置文件，也不用改。我自己一直就这么用，日常够用了。万一你把配置改乱了，配置页最上面有一项恢复默认配置，点它就能回到自带的那份。配置页再多看一眼。点开 default.conf，里面分了好几项：通用、规则、Hosts、URL 重写这些。规则那一项后面标着 555，就是刚才说的 555 条。日常使用，你只需要知道规则在这里、数量对得上就行，里面的内容不用动。真想研究，点进规则，搜一个域名，就能看到它走的是直连还是代理，排查某个网站为什么打不开的时候，这个搜索用得上。再讲一个我自己实测过的用法，电脑端用 Clash 的朋友用得上。我电脑上的 Clash 配置文件，是一份 YAML 文件，我把它导进小火箭试过：配置页点导入，选好文件，它自动转成了一份同名的 conf 配置，切换成正在使用之后，里面的三个节点都进来了，规则也在，连上之后网页能正常打开。也就是说，电脑上配好的东西，手机上不用从零再配一遍。导入之后怎么切换，也说清楚：点开导入进来的那份配置，菜单里点使用配置，它后面会出现一个对勾，代表正在使用；自带的 default.conf 还在列表里，随时能切回去。提醒一句，这只是我这份文件实测的结果，你的文件能不能整份搬过来，得看你自己的配置，导之前先备份。第四个卡点，连上刷不出来。开关打开了，节点也选了，网页就是打不开，先别急着换节点，按这个顺序查。先看全局路由是不是选的配置，刚才讲过，这里选错，规则就不生效。再回到首页做一次连通性测试，看你选的节点是不是超时了，超时就换一个延迟正常的。然后长按订阅点更新，把节点重新拉一次，节点过期或者服务商换了节点，都会出现连上没流量的情况。这三查走完还不行，把开关关掉再打开，或者重启一次小火箭，再试一次。最后一个卡点，更新。软件更新、订阅更新，都不用怕，怕的是更新完发现节点没了、配置变了。我的习惯是，更新之前先确认两件事：订阅链接还在不在，配置页里正在使用的是哪一份。万一更新后节点没了，先长按订阅点更新，重新拉一次；配置不对了，去配置页确认正在使用的是 default.conf，或者你自己导入的那份，还不行就恢复默认配置。订阅链接建议单独存一份在备忘录里，换手机、重装软件的时候，直接粘贴导入，几分钟就恢复了。更新软件本身也一样，更新完先打开看一眼，开关、全局路由、正在使用的配置，这三样对不对，对了就放心用，不对就按刚才的顺序查。还有一个日常小习惯，顺手说一下。节点不是延迟最低就一定最好，延迟测的是这一瞬间，晚高峰的时候，同一个节点可能就慢下来了。我的做法是，首页留两三个常用的节点，哪个慢了就换一个，不用每次都重新测一遍。订阅也一样，一份状态不好，就切到另一份，两份订阅就是这么用的。最后验证一下。全局路由选配置，选一个延迟正常的节点，打开开关，先打开一个国内网站，应该直接就能开；再打开 YouTube，能正常打开，这期要做的事情就全做完了。下载、导订阅、选全局路由，再加上 5 个卡点的排查，照着做，iPhone 上这套就能跑起来。博客里有这期的图文版和完整清单，遇到问题可以对着查，查不到的，评论区留言，我看到会回。电脑端的用法，去看上一期 Clash Verge 那期。这期就到这里，我是安迪，我们下期见。</p></div></details>
+</article>
+<div class="pager"><a href="022-长期持有英国-44-手机号-英国-Lebara-eSIM-购买保姆级全攻略-可在中国大陆开通-支持-Wi-Fi-Call.html">← 长期持有英国 +44 手机号！英国 Lebara eSIM </a><a href="024-The-Mariana-Trench-Is-Hiding-an-Impossible-Volcanic-Mystery.html">The Mariana Trench Is Hiding a →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
