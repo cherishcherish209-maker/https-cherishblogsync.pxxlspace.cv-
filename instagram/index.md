@@ -1,71 +1,88 @@
 # Instagram 追踪
 
-追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（58/65 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（75/82 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-共 65 条，更新时间 2026-12-18 08:03 CST。
+共 82 条，更新时间 2026-12-18 10:05 CST。
 
-- [Comment “Human” and I’ll send you the full guide 👇](001-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 介绍让 ChatGPT 写作避开 AI 检测的方法，称可达 0% AI 生成，并引导评论领取完整指南。
-- [This is absolutely wild 😳](002-This-is-absolutely-wild.md)（2026-12-16，@mavgpt）— 文案仅以“太疯狂了”表达惊叹，主题涉及 AI 与 ChatGPT，未说明具体内容。
-- [謝謝 @openai 的肯定，skydive 🐮](003-謝謝-openai-的肯定-skydive.md)（2026-12-16，@nuva.now）— 感谢 @openai 的肯定，并提及 skydive，文案未说明具体事项。
-- [《火影脑洞｜我爱罗还是佐助》🧡](004-火影脑洞-我爱罗还是佐助.md)（2026-12-16，@gskh00799）— AI 二创《火影忍者》脑洞内容，设问我爱罗与佐助同时赴约时先走向谁。
-- [Comment “Truth” and I’ll send you the full prompt 👇](005-Comment-Truth-and-I-ll-send-you-the-full-prompt.md)（2026-12-16，@mavgpt）— 引导评论“Truth”领取完整 prompt，主题与 ChatGPT 的 truthmode 相关。
-- [Comment “Privacy” and I’ll send you the full guide 👇](006-Comment-Privacy-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 引导评论“Privacy”领取完整指南，主题涉及 AI、ChatGPT 与隐私。
-- [Comment “Effects” and I’ll send you 200 more 👇](007-Comment-Effects-and-I-ll-send-you-200-more.md)（2026-12-16，@mavgpt）— 引导评论“Effects”领取另外 200 个相关内容，主题涉及 Claude、视频剪辑与 secret codes。
-- [People are now using ChatGPT to put shredded documents back together 😳](008-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.md)（2026-12-16，@mavgpt）— 称人们正用 ChatGPT 拼回碎纸文件，并引导关注更多 ChatGPT 惊人用法。
-- [Craziest ChatGPT use case I’ve ever seen…😳](009-Craziest-ChatGPT-use-case-I-ve-ever-seen.md)（2026-12-16，@mavgpt）— 介绍用ChatGPT还原碎纸文件的案例，称GPT-6.3 Astra不到20分钟拼回多份敏感文件。
-- [Comment “Secrets” and I’ll send you the prompts 👇](010-Comment-Secrets-and-I-ll-send-you-the-prompts.md)（2026-12-16，@mavgpt）— 引导评论“Secrets”以获取提示词，文案未说明提示词的具体内容。
-- [Comment “Human” and I’ll send you the full guide 👇](011-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 引导评论“Human”以获取完整指南，主题与humanizer相关。
-- [《火影脑洞｜佐助变成女生后》😂](012-火影脑洞-佐助变成女生后.md)（2026-12-16，@gskh00799）— 火影AI二创脑洞：佐助变成女生后，鸣人未开口猪鹿蝶先截胡，邀观众选佐助或雏田。
-- [《火影真人版｜第七班全员集合》🍃](013-火影真人版-第七班全员集合.md)（2026-12-16，@gskh00799）— 火影真人版AI二创第七班全员集合，大战在即出发，调侃卡卡西是否还在路上。
-- [《我在木叶女大的留学生活14｜长门归来》🔥](014-我在木叶女大的留学生活14-长门归来.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第14集长门归来，抛出半藏反应及想让长门再见谁的问题。
-- [Valorant agents' daily life on vacation: What happens to the Valorant agents at the arcade](015-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.md)（2026-12-15，@vm_radiant7）— 展示Valorant特工度假日常，提问他们在游戏厅会发生什么。
-- [《我在木叶女大的留学生活13｜佩恩登场》🧡](016-我在木叶女大的留学生活13-佩恩登场.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第13集佩恩登场，以轮回眼为卖点邀观众选接招人选。
-- [《我在木叶女大的留学生活12｜君麻吕登场》🔥](017-我在木叶女大的留学生活12-君麻吕登场.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第12集君麻吕登场，小李和我爱罗遇上难题，属AI二创短剧。
-- [Comment “Wi-Fi” and I’ll send you the setup guide 👇](018-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.md)（2026-12-15，@mavgpt）— 教用Claude Code登录路由器排查Wi-Fi连接设备，并识别、封锁可疑设备以加固网络。
-- [《我在木叶女大的留学生活11｜雏田与蛇姨》💜](019-我在木叶女大的留学生活11-雏田与蛇姨.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第11集雏田与蛇姨同框，对比两人截然不同的气场。
-- [Comment “Skills” and I’ll send you 20 more 👇](020-Comment-Skills-and-I-ll-send-you-20-more.md)（2026-12-15，@mavgpt）— 帖子以Claude Skills为主题，邀请评论“Skills”领取另外20个相关内容。
-- [Comment “Viral” and I’ll send you the full guide 👇](021-Comment-Viral-and-I-ll-send-you-the-full-guide.md)（2026-12-15，@mavgpt）— 帖子围绕AI与ChatGPT的走红主题，邀请评论“Viral”领取完整指南。
-- [Comment “Resume” and I’ll send you the full guide 👇](022-Comment-Resume-and-I-ll-send-you-the-full-guide.md)（2026-12-15，@mavgpt）— 帖子以AI、ChatGPT与求职简历为主题，邀请评论“Resume”领取完整指南。
-- [Comment “Plugin” and I’ll send you the codes 👇](023-Comment-Plugin-and-I-ll-send-you-the-codes.md)（2026-12-15，@mavgpt）— 帖子以AI与ChatGPT插件为主题，邀请评论“Plugin”领取相关代码。
-- [《我在木叶女大的留学生活10｜辉夜降临》🌕](024-我在木叶女大的留学生活10-辉夜降临.md)（2026-12-14，@gskh00799）— 《我在木叶女大的留学生活》第10集辉夜降临，本想读完学期却迎来大筒木辉夜。
-- [KAY/O Laughing 😅](025-KAY-O-Laughing.md)（2026-12-14，@vm_radiant7）— Valorant主题帖子，标题为“KAY/O Laughing”，展示KAY/O大笑相关内容。
-- [《我在木叶女大的留学生活09｜凯皇登场》🔥](026-我在木叶女大的留学生活09-凯皇登场.md)（2026-12-14，@gskh00799）— AI短剧《我在木叶女大的留学生活》第09集，凯皇登场对上宇智波斑。
-- [《篮球有嘻哈06｜狼王 VS 石佛（下）》🏀](027-篮球有嘻哈06-狼王-VS-石佛-下.md)（2026-12-14，@gskh00799）— AI说唱《篮球有嘻哈》第06集下篇，加内特与邓肯最后一轮对决。
-- [《木叶万事屋·外勤篇01｜樱花河堤私奔特训》🌸](028-木叶万事屋-外勤篇01-樱花河堤私奔特训.md)（2026-12-14，@gskh00799）— AI短剧《木叶万事屋·外勤篇》第01集，鸣人与雏田樱花河堤私奔特训。
-- [《木叶万事屋05｜香磷上门算账》🧾](029-木叶万事屋05-香磷上门算账.md)（2026-12-14，@gskh00799）— AI短剧《木叶万事屋》第05集，香磷带着清算单上门找佐助算账。
-- [Agents! Next stop Sanya! Welcome to Sanya!](030-Agents-Next-stop-Sanya-Welcome-to-Sanya.md)（2026-12-13，@vm_radiant7）— Valorant主题帖子，宣布特工们下一站是三亚，并欢迎来到三亚。
-- [Today, the teacher will teach you a trick to make memories disappear.](031-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md)（2026-12-11，@vm_radiant7）— Valorant同人漫画帖子，老师将传授让记忆消失的技巧。
-- [第一次看還真的以為又有什麼 AI 應用了，真的嚇爛🥲](032-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md)（2026-12-11，@nuva.now）— 评论游戏《Judas》预告片，其以假AI新品发布开场，令人误以为真。
-- [歡迎留言拿十億 Token，一起當代幣富翁！](033-歡迎留言拿十億-Token-一起當代幣富翁.md)（2026-12-09，@nuva.now）— 邀请观众留言领取十亿 Token，一起成为代币富翁的互动帖。
-- [.... ](034-34.md)（2026-12-09，@vm_radiant7）— 文案仅有省略号与 #valorant 标签，未说明具体内容。
-- [DDU-DU DDU-DU [ BLACKPINK ]](035-DDU-DU-DDU-DU-BLACKPINK.md)（2026-12-08，@vm_radiant7）— 以 BLACKPINK 的《DDU-DU DDU-DU》为题，结合 VALORANT 与 K-pop 标签。
-- [Halloween🎃👻🍬 ](036-Halloween.md)（2026-12-06，@vm_radiant7）— 以 Halloween 为主题，搭配南瓜、幽灵、糖果表情与 #valorant 标签。
-- [When VALORANT Agents Take a Day Off #valorant](037-When-VALORANT-Agents-Take-a-Day-Off-valorant.md)（2026-12-05，@vm_radiant7）— 标题设想 VALORANT 特工休假一天的情景，属 VALORANT 主题帖。
-- [AI 剪片，踩到這幾個坑，小心燒光你的額度：](038-AI-剪片-踩到這幾個坑-小心燒光你的額度.md)（2026-11-29，@jeff.creatorflow）— 提醒 AI 剪片三大坑会烧光额度，并给出对应避坑做法与完整指南领取方式。
-- [ABT2027 EP1 徵夥伴！](039-ABT2027-EP1-徵夥伴.md)（2026-11-29，@nuva.now）— ABT2027 EP1 招募伙伴，邀请将作品集寄至指定邮箱报名。
-- [32歲，我的人生從0開始](040-32歲-我的人生從0開始.md)（2026-11-19，@jeff.creatorflow）— 作者分享32岁人生从零开始的感悟，鼓励低潮迷惘者不要放弃自己。
-- [🚨 男友們注意！女友睡爛計畫正式啟動！😴💗](041-男友們注意-女友睡爛計畫正式啟動.md)（2026-11-18，@lunaspa_tw）— Luna Spa 師傅小七傳授男友3招女友放鬆術，助睡不好的女友睡前放鬆，並提醒收藏或標記男友學習。
-- [\ 今年最後一場耶耶耶 /](042-今年最後一場耶耶耶.md)（2026-11-17，@nuva.now）— 文案宣布「今年最後一場」，並感嘆好久沒主辦活動，帶著興奮又想哭的心情。
-- [📣 老闆出來找人啦！！🤣🔥](043-老闆出來找人啦.md)（2026-11-15，@lunaspa_tw）— Luna Spa 主理人幾羹公開招募按摩師，歡迎有經驗或對按摩有熱情者透過官網私訊了解。
-- [(无文案)](044-无文案.md)（2026-11-13，@nuva.now）
-- [這集我用 Claude 做了三種動畫：](045-這集我用-Claude-做了三種動畫.md)（2026-11-10，@jeff.creatorflow）— 示範用 Claude 製作三種動畫的方法，並提供含做法、指令與練習素材的懶人包，留言「動畫」可索取。
-- [第一次按摩好緊張？😳](046-第一次按摩好緊張.md)（2026-11-09，@lunaspa_tw）— 針對第一次按摩的緊張與尷尬，介紹師傅迪伍如何以溝通與引導陪新手安心體驗放鬆。
-- [📣 男友們！這堂課真的要認真學起來！🤣](047-男友們-這堂課真的要認真學起來.md)（2026-11-07，@lunaspa_tw）— 師傅迪伍教男友幫女友放鬆肩頸的手法與力道技巧，讓男友能實際照顧喊痠的另一半。
-- [里程碑 get 🥺😭](048-里程碑-get.md)（2026-11-06，@nuva.now）— 分享達成一項里程碑，並感謝親子天下與 NTSRL 的肯定。
-- [用 Claude 拆解頂尖創作者的剪片流程！](049-用-Claude-拆解頂尖創作者的剪片流程.md)（2026-11-06，@jeff.creatorflow）— 介紹用 Claude 以4步拆解頂尖創作者剪片流程、剪出個人風格影片，留言「我要」可索取懶人包。
-- [第一次來按摩的客人，通常都有點小緊張吧？🤣](050-第一次來按摩的客人-通常都有點小緊張吧.md)（2026-11-05，@lunaspa_tw）— Luna Spa 師傅肖戰安撫首次按摩緊張害羞的新客人，強調會溝通引導、確認力道，讓客人安心放鬆。
-- [你也有被AI搞到崩潰的經驗嗎?](051-你也有被AI搞到崩潰的經驗嗎.md)（2026-11-04，@jeff.creatorflow）— 作者邀請觀眾分享被 AI 搞到崩潰的經驗，並附上配樂與素材來源署名。
-- [一小時的講座，不用看完](052-一小時的講座-不用看完.md)（2026-11-03，@jeff.creatorflow）— 介紹用 yt-dlp 加 faster-whisper，把一小時講座自動整理成一頁附時間標記的重點筆記。
-- [第一次來按摩很緊張？🥹](053-第一次來按摩很緊張.md)（2026-11-02，@lunaspa_tw）— Luna Spa 安撫首次按摩緊張的新手，強調交給師傅引導即可安心放鬆，不必預先做功課。
-- [這 AI 眼鏡真的要愛瘋 😭 ](054-這-AI-眼鏡真的要愛瘋.md)（2026-11-02，@nuva.now）— 作者表達對 Even Realities G2 AI 智慧眼鏡的喜愛與驚豔。
-- [不要再學剪輯軟體了](055-不要再學剪輯軟體了.md)（2026-11-01，@jeff.creatorflow）— 主張不用再學剪輯軟體，將毛片交給 AI 後用口述方式修改成片。
-- [你也有叫AI做事崩潰的經驗嗎?](056-你也有叫AI做事崩潰的經驗嗎.md)（2026-10-31，@jeff.creatorflow）— 作者邀請觀眾在留言區分享叫 AI 做事時崩潰的經驗。
-- [自動剪片系統，我直接免費送。](057-自動剪片系統-我直接免費送.md)（2026-10-29，@jeff.creatorflow）— 作者宣布免費送出自動剪片系統，呼籲想用的人先追蹤，詳情待下支影片。
-- [謝謝 @vos_hong 臨演殭屍😍](058-謝謝-vos_hong-臨演殭屍.md)（2026-10-21，@nuva.now）— 作者感谢 @vos_hong 客串扮演僵尸。
-- [下次來拍喪屍片好了😍](059-下次來拍喪屍片好了.md)（2026-10-19，@nuva.now）— 作者提议下次拍摄丧尸片，并标注 Higgsfield 相关账号与话题。
-- [歡迎留言拿我設計的這條 AI 生圖流程！！](060-歡迎留言拿我設計的這條-AI-生圖流程.md)（2026-10-16，@nuva.now）— 作者邀请留言领取自设计的 AI 生图流程，并推广华硕 ProArt P16 的购机与订阅优惠。
-- [最後四天，歡迎留言了解 🪖](061-最後四天-歡迎留言了解.md)（2026-10-15，@nuva.now）— 作者提醒只剩最后四天，并邀请读者留言了解详情。
-- [🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！](062-屁股緊到不行-你可能真的需要好好放鬆一下了.md)（2026-10-14，@lunaspa_tw）— Luna Spa 指出久坐、开车或运动后臀部易紧绷，提醒放松臀部深层肌肉，并引导搜寻了解技巧。
-- [女友腰痠怎麼辦？男友的加分時刻來了！💗](063-女友腰痠怎麼辦-男友的加分時刻來了.md)（2026-10-13，@lunaspa_tw）— 帖子建议男友在女友腰酸时以温柔按摩帮忙放松，以贴心行动提升幸福感，并引导搜寻 Luna Spa 学技巧。
-- [AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......](064-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md)（2026-09-24，@nuva.now）— 林上哲谈 AI 更新迅速时不必焦虑、够用就好，应善用其执行力与生产力累积脚印、连接与学习。
-- [巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道](065-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md)（2026-06-08，@nuva.now）— 作者分享巡演12天使用两个品牌产品，今年与之小合作走完台湾，并推荐觉醒呼吸精萃。
+- [Comment “YouTube” and I’ll send you the full guide 👇](001-Comment-YouTube-and-I-ll-send-you-the-full-guide.md)（2026-12-17，@mavgpt）— 帖子引导评论“YouTube”获取完整指南，主题为用Claude技能做YouTube。
+- [Comment “YouTube” and I’ll send you the full setup 👇](002-Comment-YouTube-and-I-ll-send-you-the-full-setup.md)（2026-12-17，@mavgpt）— 介绍可连接Claude到YouTube频道的免费YouTube agent技能组，共11项，可规划并撰写频道内容。
+- [Comment “Invest” and I’ll send you the exact setup 👇](003-Comment-Invest-and-I-ll-send-you-the-exact-setup.md)（2026-12-17，@mavgpt）— 帖子引导评论“Invest”获取具体设置，主题为用Claude进行投资。
+- [Comment “Human” and I’ll send you the link 👇](004-Comment-Human-and-I-ll-send-you-the-link.md)（2026-12-17，@mavgpt）— 帖子引导评论“Human”获取链接，主题涉及AI、Claude与humanize。
+- [Comment “Tricks” and I’ll send you the full guide 👇](005-Comment-Tricks-and-I-ll-send-you-the-full-guide.md)（2026-12-17，@mavgpt）— 帖子引导评论“Tricks”以获取完整指南，主题涉及AI、ChatGPT与secret codes。
+- [Comment “Upgrade” and I’ll send you the link 👇](006-Comment-Upgrade-and-I-ll-send-you-the-link.md)（2026-12-17，@mavgpt）— 帖子引导评论“Upgrade”以获取链接，主题涉及AI与Claude。
+- [Comment “Codes” and I’ll send you 200 more 👇](007-Comment-Codes-and-I-ll-send-you-200-more.md)（2026-12-17，@mavgpt）— 帖子引导评论“Codes”以再获取200个，主题涉及AI、Claude与secret codes。
+- [\ 溫馨提醒 /](008-溫馨提醒.md)（2026-12-17，@nuva.now）— 提醒处理机敏资料时不要使用 Codex 的 Skydive，因为它会持续录制屏幕。
+- [《火影脑洞｜鸣人地板下的秘密》👀](009-火影脑洞-鸣人地板下的秘密.md)（2026-12-17，@gskh00799）— 火影AI二创短片：纲手上门找鸣人，却发现秘密藏在其地板下，引发搞笑悬念。
+- [Comment “Meta” and I’ll send you access 👇](010-Comment-Meta-and-I-ll-send-you-access.md)（2026-12-17，@mavgpt）— 帖子引导评论“Meta”以获取访问权限，主题涉及AI、Meta与Muse等。
+- [Comment “Meta” and I’ll send you the full setup 👇](011-Comment-Meta-and-I-ll-send-you-the-full-setup.md)（2026-12-17，@mavgpt）— 引导评论“Meta”获取完整设置，主题为 Higgsfield 与 Muse 的 AI 视频。
+- [Comment “Meta” and I’ll send you the discount 👇](012-Comment-Meta-and-I-ll-send-you-the-discount.md)（2026-12-17，@mavgpt）— 引导评论“Meta”获取折扣，主题为 Meta 与 Higgsfield 的 AI 模型视频。
+- [Comment “Meta” and I’ll send you the link 👇](013-Comment-Meta-and-I-ll-send-you-the-link.md)（2026-12-17，@mavgpt）— 介绍 Meta 新发布的 Muse Video 2，称其为全球第一的 AI 视频模型，现已上线 Higgsfield。
+- [Comment “Money” and I’ll send you the full guide 👇](014-Comment-Money-and-I-ll-send-you-the-full-guide.md)（2026-12-17，@mavgpt）— 引导评论“Money”获取完整指南，主题为 AI 与 ChatGPT。
+- [《火影脑洞｜一袋米扛几楼》🍚](015-火影脑洞-一袋米扛几楼.md)（2026-12-17，@gskh00799）— 火影AI二创玩梗“一袋米扛几楼”，鸣人与佩恩上演谐音对话，勾起观众跟念回忆。
+- [《火影脑洞｜鸣人挑战木叶三忍》🔥](016-火影脑洞-鸣人挑战木叶三忍.md)（2026-12-16，@gskh00799）— 火影AI二创中，鸣人用影分身挑战木叶三忍，蛤蟆文太意外登场增添看点。
+- [《火影脑洞｜大蛇丸与雏田》💜](017-火影脑洞-大蛇丸与雏田.md)（2026-12-16，@gskh00799）— 火影AI二创抛出选择题：女版大蛇丸与雏田选谁，还调侃有人选一乐大娘。
+- [Comment “Human” and I’ll send you the full guide 👇](018-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 介绍让 ChatGPT 写作避开 AI 检测的方法，称可达 0% AI 生成，并引导评论领取完整指南。
+- [This is absolutely wild 😳](019-This-is-absolutely-wild.md)（2026-12-16，@mavgpt）— 文案仅以“太疯狂了”表达惊叹，主题涉及 AI 与 ChatGPT，未说明具体内容。
+- [謝謝 @openai 的肯定，skydive 🐮](020-謝謝-openai-的肯定-skydive.md)（2026-12-16，@nuva.now）— 感谢 @openai 的肯定，并提及 skydive，文案未说明具体事项。
+- [《火影脑洞｜我爱罗还是佐助》🧡](021-火影脑洞-我爱罗还是佐助.md)（2026-12-16，@gskh00799）— AI 二创《火影忍者》脑洞内容，设问我爱罗与佐助同时赴约时先走向谁。
+- [Comment “Truth” and I’ll send you the full prompt 👇](022-Comment-Truth-and-I-ll-send-you-the-full-prompt.md)（2026-12-16，@mavgpt）— 引导评论“Truth”领取完整 prompt，主题与 ChatGPT 的 truthmode 相关。
+- [Comment “Privacy” and I’ll send you the full guide 👇](023-Comment-Privacy-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 引导评论“Privacy”领取完整指南，主题涉及 AI、ChatGPT 与隐私。
+- [Comment “Effects” and I’ll send you 200 more 👇](024-Comment-Effects-and-I-ll-send-you-200-more.md)（2026-12-16，@mavgpt）— 引导评论“Effects”领取另外 200 个相关内容，主题涉及 Claude、视频剪辑与 secret codes。
+- [People are now using ChatGPT to put shredded documents back together 😳](025-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.md)（2026-12-16，@mavgpt）— 称人们正用 ChatGPT 拼回碎纸文件，并引导关注更多 ChatGPT 惊人用法。
+- [Craziest ChatGPT use case I’ve ever seen…😳](026-Craziest-ChatGPT-use-case-I-ve-ever-seen.md)（2026-12-16，@mavgpt）— 介绍用ChatGPT还原碎纸文件的案例，称GPT-6.3 Astra不到20分钟拼回多份敏感文件。
+- [Comment “Secrets” and I’ll send you the prompts 👇](027-Comment-Secrets-and-I-ll-send-you-the-prompts.md)（2026-12-16，@mavgpt）— 引导评论“Secrets”以获取提示词，文案未说明提示词的具体内容。
+- [Comment “Human” and I’ll send you the full guide 👇](028-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16，@mavgpt）— 引导评论“Human”以获取完整指南，主题与humanizer相关。
+- [《火影脑洞｜佐助变成女生后》😂](029-火影脑洞-佐助变成女生后.md)（2026-12-16，@gskh00799）— 火影AI二创脑洞：佐助变成女生后，鸣人未开口猪鹿蝶先截胡，邀观众选佐助或雏田。
+- [《火影真人版｜第七班全员集合》🍃](030-火影真人版-第七班全员集合.md)（2026-12-16，@gskh00799）— 火影真人版AI二创第七班全员集合，大战在即出发，调侃卡卡西是否还在路上。
+- [《我在木叶女大的留学生活14｜长门归来》🔥](031-我在木叶女大的留学生活14-长门归来.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第14集长门归来，抛出半藏反应及想让长门再见谁的问题。
+- [Valorant agents' daily life on vacation: What happens to the Valorant agents at the arcade](032-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.md)（2026-12-15，@vm_radiant7）— 展示Valorant特工度假日常，提问他们在游戏厅会发生什么。
+- [《我在木叶女大的留学生活13｜佩恩登场》🧡](033-我在木叶女大的留学生活13-佩恩登场.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第13集佩恩登场，以轮回眼为卖点邀观众选接招人选。
+- [《我在木叶女大的留学生活12｜君麻吕登场》🔥](034-我在木叶女大的留学生活12-君麻吕登场.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第12集君麻吕登场，小李和我爱罗遇上难题，属AI二创短剧。
+- [Comment “Wi-Fi” and I’ll send you the setup guide 👇](035-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.md)（2026-12-15，@mavgpt）— 教用Claude Code登录路由器排查Wi-Fi连接设备，并识别、封锁可疑设备以加固网络。
+- [《我在木叶女大的留学生活11｜雏田与蛇姨》💜](036-我在木叶女大的留学生活11-雏田与蛇姨.md)（2026-12-15，@gskh00799）— 《我在木叶女大的留学生活》第11集雏田与蛇姨同框，对比两人截然不同的气场。
+- [Comment “Skills” and I’ll send you 20 more 👇](037-Comment-Skills-and-I-ll-send-you-20-more.md)（2026-12-15，@mavgpt）— 帖子以Claude Skills为主题，邀请评论“Skills”领取另外20个相关内容。
+- [Comment “Viral” and I’ll send you the full guide 👇](038-Comment-Viral-and-I-ll-send-you-the-full-guide.md)（2026-12-15，@mavgpt）— 帖子围绕AI与ChatGPT的走红主题，邀请评论“Viral”领取完整指南。
+- [Comment “Resume” and I’ll send you the full guide 👇](039-Comment-Resume-and-I-ll-send-you-the-full-guide.md)（2026-12-15，@mavgpt）— 帖子以AI、ChatGPT与求职简历为主题，邀请评论“Resume”领取完整指南。
+- [Comment “Plugin” and I’ll send you the codes 👇](040-Comment-Plugin-and-I-ll-send-you-the-codes.md)（2026-12-15，@mavgpt）— 帖子以AI与ChatGPT插件为主题，邀请评论“Plugin”领取相关代码。
+- [《我在木叶女大的留学生活10｜辉夜降临》🌕](041-我在木叶女大的留学生活10-辉夜降临.md)（2026-12-14，@gskh00799）— 《我在木叶女大的留学生活》第10集辉夜降临，本想读完学期却迎来大筒木辉夜。
+- [KAY/O Laughing 😅](042-KAY-O-Laughing.md)（2026-12-14，@vm_radiant7）— Valorant主题帖子，标题为“KAY/O Laughing”，展示KAY/O大笑相关内容。
+- [《我在木叶女大的留学生活09｜凯皇登场》🔥](043-我在木叶女大的留学生活09-凯皇登场.md)（2026-12-14，@gskh00799）— AI短剧《我在木叶女大的留学生活》第09集，凯皇登场对上宇智波斑。
+- [《篮球有嘻哈06｜狼王 VS 石佛（下）》🏀](044-篮球有嘻哈06-狼王-VS-石佛-下.md)（2026-12-14，@gskh00799）— AI说唱《篮球有嘻哈》第06集下篇，加内特与邓肯最后一轮对决。
+- [《木叶万事屋·外勤篇01｜樱花河堤私奔特训》🌸](045-木叶万事屋-外勤篇01-樱花河堤私奔特训.md)（2026-12-14，@gskh00799）— AI短剧《木叶万事屋·外勤篇》第01集，鸣人与雏田樱花河堤私奔特训。
+- [《木叶万事屋05｜香磷上门算账》🧾](046-木叶万事屋05-香磷上门算账.md)（2026-12-14，@gskh00799）— AI短剧《木叶万事屋》第05集，香磷带着清算单上门找佐助算账。
+- [Agents! Next stop Sanya! Welcome to Sanya!](047-Agents-Next-stop-Sanya-Welcome-to-Sanya.md)（2026-12-13，@vm_radiant7）— Valorant主题帖子，宣布特工们下一站是三亚，并欢迎来到三亚。
+- [Today, the teacher will teach you a trick to make memories disappear.](048-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md)（2026-12-11，@vm_radiant7）— Valorant同人漫画帖子，老师将传授让记忆消失的技巧。
+- [第一次看還真的以為又有什麼 AI 應用了，真的嚇爛🥲](049-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md)（2026-12-11，@nuva.now）— 评论游戏《Judas》预告片，其以假AI新品发布开场，令人误以为真。
+- [歡迎留言拿十億 Token，一起當代幣富翁！](050-歡迎留言拿十億-Token-一起當代幣富翁.md)（2026-12-09，@nuva.now）— 邀请观众留言领取十亿 Token，一起成为代币富翁的互动帖。
+- [.... ](051-51.md)（2026-12-09，@vm_radiant7）— 文案仅有省略号与 #valorant 标签，未说明具体内容。
+- [DDU-DU DDU-DU [ BLACKPINK ]](052-DDU-DU-DDU-DU-BLACKPINK.md)（2026-12-08，@vm_radiant7）— 以 BLACKPINK 的《DDU-DU DDU-DU》为题，结合 VALORANT 与 K-pop 标签。
+- [Halloween🎃👻🍬 ](053-Halloween.md)（2026-12-06，@vm_radiant7）— 以 Halloween 为主题，搭配南瓜、幽灵、糖果表情与 #valorant 标签。
+- [When VALORANT Agents Take a Day Off #valorant](054-When-VALORANT-Agents-Take-a-Day-Off-valorant.md)（2026-12-05，@vm_radiant7）— 标题设想 VALORANT 特工休假一天的情景，属 VALORANT 主题帖。
+- [AI 剪片，踩到這幾個坑，小心燒光你的額度：](055-AI-剪片-踩到這幾個坑-小心燒光你的額度.md)（2026-11-29，@jeff.creatorflow）— 提醒 AI 剪片三大坑会烧光额度，并给出对应避坑做法与完整指南领取方式。
+- [ABT2027 EP1 徵夥伴！](056-ABT2027-EP1-徵夥伴.md)（2026-11-29，@nuva.now）— ABT2027 EP1 招募伙伴，邀请将作品集寄至指定邮箱报名。
+- [32歲，我的人生從0開始](057-32歲-我的人生從0開始.md)（2026-11-19，@jeff.creatorflow）— 作者分享32岁人生从零开始的感悟，鼓励低潮迷惘者不要放弃自己。
+- [🚨 男友們注意！女友睡爛計畫正式啟動！😴💗](058-男友們注意-女友睡爛計畫正式啟動.md)（2026-11-18，@lunaspa_tw）— Luna Spa 師傅小七傳授男友3招女友放鬆術，助睡不好的女友睡前放鬆，並提醒收藏或標記男友學習。
+- [\ 今年最後一場耶耶耶 /](059-今年最後一場耶耶耶.md)（2026-11-17，@nuva.now）— 文案宣布「今年最後一場」，並感嘆好久沒主辦活動，帶著興奮又想哭的心情。
+- [📣 老闆出來找人啦！！🤣🔥](060-老闆出來找人啦.md)（2026-11-15，@lunaspa_tw）— Luna Spa 主理人幾羹公開招募按摩師，歡迎有經驗或對按摩有熱情者透過官網私訊了解。
+- [(无文案)](061-无文案.md)（2026-11-13，@nuva.now）
+- [這集我用 Claude 做了三種動畫：](062-這集我用-Claude-做了三種動畫.md)（2026-11-10，@jeff.creatorflow）— 示範用 Claude 製作三種動畫的方法，並提供含做法、指令與練習素材的懶人包，留言「動畫」可索取。
+- [第一次按摩好緊張？😳](063-第一次按摩好緊張.md)（2026-11-09，@lunaspa_tw）— 針對第一次按摩的緊張與尷尬，介紹師傅迪伍如何以溝通與引導陪新手安心體驗放鬆。
+- [📣 男友們！這堂課真的要認真學起來！🤣](064-男友們-這堂課真的要認真學起來.md)（2026-11-07，@lunaspa_tw）— 師傅迪伍教男友幫女友放鬆肩頸的手法與力道技巧，讓男友能實際照顧喊痠的另一半。
+- [里程碑 get 🥺😭](065-里程碑-get.md)（2026-11-06，@nuva.now）— 分享達成一項里程碑，並感謝親子天下與 NTSRL 的肯定。
+- [用 Claude 拆解頂尖創作者的剪片流程！](066-用-Claude-拆解頂尖創作者的剪片流程.md)（2026-11-06，@jeff.creatorflow）— 介紹用 Claude 以4步拆解頂尖創作者剪片流程、剪出個人風格影片，留言「我要」可索取懶人包。
+- [第一次來按摩的客人，通常都有點小緊張吧？🤣](067-第一次來按摩的客人-通常都有點小緊張吧.md)（2026-11-05，@lunaspa_tw）— Luna Spa 師傅肖戰安撫首次按摩緊張害羞的新客人，強調會溝通引導、確認力道，讓客人安心放鬆。
+- [你也有被AI搞到崩潰的經驗嗎?](068-你也有被AI搞到崩潰的經驗嗎.md)（2026-11-04，@jeff.creatorflow）— 作者邀請觀眾分享被 AI 搞到崩潰的經驗，並附上配樂與素材來源署名。
+- [一小時的講座，不用看完](069-一小時的講座-不用看完.md)（2026-11-03，@jeff.creatorflow）— 介紹用 yt-dlp 加 faster-whisper，把一小時講座自動整理成一頁附時間標記的重點筆記。
+- [第一次來按摩很緊張？🥹](070-第一次來按摩很緊張.md)（2026-11-02，@lunaspa_tw）— Luna Spa 安撫首次按摩緊張的新手，強調交給師傅引導即可安心放鬆，不必預先做功課。
+- [這 AI 眼鏡真的要愛瘋 😭 ](071-這-AI-眼鏡真的要愛瘋.md)（2026-11-02，@nuva.now）— 作者表達對 Even Realities G2 AI 智慧眼鏡的喜愛與驚豔。
+- [不要再學剪輯軟體了](072-不要再學剪輯軟體了.md)（2026-11-01，@jeff.creatorflow）— 主張不用再學剪輯軟體，將毛片交給 AI 後用口述方式修改成片。
+- [你也有叫AI做事崩潰的經驗嗎?](073-你也有叫AI做事崩潰的經驗嗎.md)（2026-10-31，@jeff.creatorflow）— 作者邀請觀眾在留言區分享叫 AI 做事時崩潰的經驗。
+- [自動剪片系統，我直接免費送。](074-自動剪片系統-我直接免費送.md)（2026-10-29，@jeff.creatorflow）— 作者宣布免費送出自動剪片系統，呼籲想用的人先追蹤，詳情待下支影片。
+- [謝謝 @vos_hong 臨演殭屍😍](075-謝謝-vos_hong-臨演殭屍.md)（2026-10-21，@nuva.now）— 作者感谢 @vos_hong 客串扮演僵尸。
+- [下次來拍喪屍片好了😍](076-下次來拍喪屍片好了.md)（2026-10-19，@nuva.now）— 作者提议下次拍摄丧尸片，并标注 Higgsfield 相关账号与话题。
+- [歡迎留言拿我設計的這條 AI 生圖流程！！](077-歡迎留言拿我設計的這條-AI-生圖流程.md)（2026-10-16，@nuva.now）— 作者邀请留言领取自设计的 AI 生图流程，并推广华硕 ProArt P16 的购机与订阅优惠。
+- [最後四天，歡迎留言了解 🪖](078-最後四天-歡迎留言了解.md)（2026-10-15，@nuva.now）— 作者提醒只剩最后四天，并邀请读者留言了解详情。
+- [🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！](079-屁股緊到不行-你可能真的需要好好放鬆一下了.md)（2026-10-14，@lunaspa_tw）— Luna Spa 指出久坐、开车或运动后臀部易紧绷，提醒放松臀部深层肌肉，并引导搜寻了解技巧。
+- [女友腰痠怎麼辦？男友的加分時刻來了！💗](080-女友腰痠怎麼辦-男友的加分時刻來了.md)（2026-10-13，@lunaspa_tw）— 帖子建议男友在女友腰酸时以温柔按摩帮忙放松，以贴心行动提升幸福感，并引导搜寻 Luna Spa 学技巧。
+- [AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......](081-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md)（2026-09-24，@nuva.now）— 林上哲谈 AI 更新迅速时不必焦虑、够用就好，应善用其执行力与生产力累积脚印、连接与学习。
+- [巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道](082-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md)（2026-06-08，@nuva.now）— 作者分享巡演12天使用两个品牌产品，今年与之小合作走完台湾，并推荐觉醒呼吸精萃。
