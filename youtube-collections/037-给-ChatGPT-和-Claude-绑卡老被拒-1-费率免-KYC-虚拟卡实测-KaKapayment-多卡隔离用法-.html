@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给 ChatGPT 和 Claude 绑卡老被拒？1% 费率免 KYC 虚拟卡实测，KaKapayment 多卡隔离用法（附 5 张免费开卡券） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>给 ChatGPT 和 Claude 绑卡老被拒？1% 费率免 KYC 虚拟卡实测，KaKapayment 多卡隔离用法（附 5 张免费开卡券）</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-05</span><span>虚拟卡/支付</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RvctMg609X8" title="给 ChatGPT 和 Claude 绑卡老被拒？1% 费率免 KYC 虚拟卡实测，KaKapayment 多卡隔离用法（附 5 张免费开卡券）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RvctMg609X8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染针对给 ChatGPT、Claude 等海外 AI 订阅绑卡常被拒的问题，实测免 KYC 虚拟卡平台 KaKapayment，主张用美区卡 BIN 虚拟卡做一号一卡隔离，并完整演示充值、选卡 BIN、开卡和订阅 Google AI Pro/Gemini 成功的流程。看点是 1% 充值费率与 5 张免费开卡券，以及小额授权费、四条风控红线等容易扣失败费的避坑细节；作者定位它更适合固定时间、固定额度的多平台订阅，而非日常高频小额消费。</p>
+<p>频道：墨染（@moranweb3）</p>
+<p>收集日期：2026-12-15</p>
+<h2>要点</h2>
+<ul>
+<li>两个常见坑：国内银行卡基本绑不上、代充/拼车出风控时账单不在自己手里无申诉凭证；多账号全绑同一张海外主卡，某个号触发 Stripe 风控或扣款异常可能连带其他订阅，因此主张免 KYC 美区 BIN 虚拟卡一号一卡、用多少充多少。</li>
+<li>充值：KaKapayment 邮箱注册免 KYC，余额可提现；目前开放 USDT TRC20（ERC20 未开放），手续费 1%、最低转入 2 美元、约 1–3 分钟到账，充值前先领 2 笔 65K 能量抵扣波场转账手续费；首次开卡需充 10 USDT 作为卡内初始余额（非平台费用），后续续充最低 1 U。</li>
+<li>选卡 BIN：给 AI 付费优先两个美区万事达卡段 537872、529366，可付 Claude/ChatGPT；海外广告可选 436797 香港 Visa；拿不准时用右上角「协助选择」按商户名反查近 30 天成功支付记录。默认可开 5 张并打标签（如 ChatGPT/Claude/API 专用），正常开卡费 2 美元/张，作者邀请码注册送 5 张免费开卡券可抵至 0 美元。</li>
+<li>费用避坑：授权失败 0.2 美元/笔、授权金额低于 30 美元收 0.2 美元/笔、退款率超过 20% 收退款金额 4%（最低 0.5 美元）；ChatGPT Plus/Claude Pro 均为 20 美元/月，不要只充整 20 美元，建议充约 22 美元留缓冲，避免差小额授权费导致扣款失败并拉高失败率。</li>
+<li>四条风控红线：不要付 Telegram 月费会员、不要绑 Apple Pay（除非卡 BIN 明确允许）、不要在 Binance/OKX/Coinbase 等加密货币商户消费、不要产生过高支付失败率或退款率。演示中卡内存 30 美元，绑入 Google 付款中心后订阅 Google AI Pro 成功；Google 的结算币种与税费取决于账号底层归属。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4260 字</span></summary><div class="transcript"><p>[00:00] 哈喽大家好我是墨染前几天聊完支付宝买 ChatGPT礼品卡那期视频之后评论区有不少小伙伴们在问既然第三方的礼品卡现在库存不稳溢价又高的情况下平时给像 ChatGPT Claude 或者各种海外AI 订阅付钱的时候到底应该用什么样的卡比较稳才不会经常出现绑卡被拒的情况其实我个人看下来大家在给海外 AI 付款的时候踩得最多的坑有两个首先第一个就是卡段不对或者渠道太乱目前国内的银行卡基本上是绑不上的很多人图省事会去找代充或者是拼车一旦中间出了风控账单不在自己手里账号被封的话申诉的凭证是没有的</p><p>[00:48] 除了这个之外其实还有一个容易被忽略的问题就是多账号隔离因为现在很多重度用户手里不只一个 AI 账号可能同时在用像 ChatGPT Claude或者 Gemini 等各种工具也包括各种各样的 API如果这些账号全部绑定在同一张海外实体卡上哪天其中一个号触发了 Stripe 的风控或者是扣款异常是有一定概率连带影响到其他订阅的那这种情况下其实有一个比较稳妥的思路就是用免 KYC 支持美区卡 BIN的虚拟卡来做多卡隔离每一个主力的 AI 账号单独配一张卡用多少充多少就算某一张卡或者某一个号出了状况至少也不会波及到我们的主账号和其他账号</p><p>[01:37] 聊到这里市面上的虚拟卡这么多应该如何去挑选呢我个人看下来主要有三个点首先第一个就是充值费率不能太高因为市面上很多 U 卡的费率基本上都是在 2% 或者 3%这些都是有的第二个是需要有一个能过 AI 商户的美区卡 BIN第三个就是如果需要做多卡隔离的话开卡的成本也不能太贵本期视频就和各位小伙伴们聊一下 KaKapayment他们家是一站式的虚拟信用卡服务平台接下来我就切到后台来和各位小伙伴们把充值怎么去选 AI 的卡 BIN以及几个最容易扣失败费和触发风控的细节完整地和各位小伙伴们走一遍</p><p>[02:21] 首先我们先看一下后台的整体情况KaKapayment 是免 KYC 的大家用邮箱注册好之后进来看到的就是目前的这一个界面我们充值资金即可使用另外账户里的余额平时也是支持提现的我个人建议就是用多少充多少就可以了我们点击左侧的资金充值界面目前开放的是 USDT 的 TRC20 网络我们可以看到 ERC20也就是以太坊链这边目前暂时还没有开放右侧可以看到具体的充值信息充值手续费是 1%最低转入是 2 美元到账确认大概在 1 到 3 分钟左右</p><p>[03:05] 这里面其实有一个小细节各位小伙伴们如果在充钱之前不要漏掉在我们进入到首页这边可以看到这里有一个可领取能量65K 乘以 2 笔这个是什么意思呢熟悉链上转账的朋友都知道目前波场的 TRC20 转一笔的手续费其实是挺贵的一般可能能到 4 美元或者 6 美元都有可能如果只充个一二十美元光手续费就已经非常昂贵了在这个时候我们就需要先从右侧这边点击领取领取两笔能量就可以用来抵扣 TRC20也就是波场的转账手续费这样下来其实可以省下不少摩擦成本</p><p>[03:50] 另外一个再说一下充值的门槛首次开卡的时候是需要给卡里充值 10 USDT注意这 10 U 是充进卡里自己消费的初始余额并不是平台收走的费用等首次开完卡之后后续给卡续费最低充 1 U 就可以了随用随充卡里不需要放太多闲钱</p><p>[04:14] 在我们理清楚充值之后接下来和各位小伙伴们聊一下最关键的一步就是怎么选卡 BIN避免遇到像 ChatGPT 或者Claude 绑卡被拒的问题我们切到左侧的虚拟卡创建卡界面这里我们可以看到平台提供了非常多的地区很多类型的卡 BIN有美国卡也有香港卡涵盖了比如线上购物酒店预订 会员订阅 广告投放 海外SaaS 和 AI 订阅这些跨境支付场景如果各位小伙伴们不确定自己的平台应该要选哪一张卡我们也没必要去瞎猜可以直接点击右上角这有一个协助选择我们点开之后这里汇总了近 30 天内成功支付的卡 BIN 记录上面可以直接输入商户的名称去搜也可以在下面的卡 BIN 里去进行切换查看这个卡段最近 30 天成功付款的商户都有什么</p><p>[05:14] 我之前也和他们官方核对过也对照后台看了一下目前给 AI 付费的主要是两个美国的卡 BIN一个是 537872一个是 529366也就是目前这两个显示美国区域的万事达卡段这两个美区卡段都是可以用来支付 Claude ChatGPT 这类 AI 产品如果是做海外广告投放的话比如谷歌的广告也可以选旁边的这一个 436797 的香港 Visa 卡</p><p>[05:45] 我们选好卡片之后再看一下卡片的配置这里默认可以创建的数量是 5 张正好也对应了我前面所说的多卡隔离思路并且每一张卡片下面都可以写一个标签栏比如第一张标成 ChatGPT第二张标成 Claude或者第三张标成 API 专用这样的话后期查账单管理自己的订阅都是非常清楚的至于开卡费用我们可以再往下看一下正常情况下是 2 美元一张不过通过简介栏或者置顶评论里我的专属邀请码注册的小伙伴们账户里会直接送 5 张免费开卡券勾选这里的使用优惠券抵扣开卡费可以看到下面的开卡费就直接从 2 美元变成 0 美元了这样就相当于 5 张隔离卡全部都是 0 开卡费就全部拿齐了</p><p>[06:39] 在开卡之前还有两块非常关键的细则一定要提前和各位小伙伴们讲清楚这样可以避免后面平白无故踩坑首先第一个就是在页面最下面这个黄框里的手续费说明这里面有三条授权失败费用是 0.2 美元一笔授权金额如果低于 30 美元的话也是 0.2 美元一笔如果交易退款率超过 20% 的话将会收取退款金额 4% 的手续费最低是 0.5 美元所以这里给准备订阅 ChatGPT Plus或者 Claude Pro 的小伙伴们提个醒这两个会员都是 20 美元一个月刚好低于 30 美元所以扣款时会有一笔 0.2 美元的小额授权费用千万不要卡死只往卡里充 20 美元整这样余额可能会差那么一点点就会导致扣款失败不仅会被扣 0.2 美元的失败费还会拉高账户的授权失败率所以稳妥一点的话如果订 20 美元的会员往里面充一个 22 美元</p><p>[07:46] 左右的缓冲就可以了第二个就是点提交后弹出来的这个创建卡片的风控提示在我目前看到的这个位置上面明确了 4 种会触发系统风控导致账户受限的情况第一种就是不要用虚拟卡去支付Telegram 的月费会员也就是电报的会员是不允许支付的第二个就是不要绑定 Apple Pay除非是明确提示允许绑定 Apple Pay 的卡 BIN第三个就是不要在加密货币相关的商户里去做消费比如像 Binance OKX Coinbase 这些交易所第四个就是不要产生过高的支付失败率或者消费退款率也就是我刚刚提醒大家卡里要多留一点余额的原因所以这里也按照合规要求提醒一下各位小伙伴们平台仅支持合规合法的使用场景拒绝违规用途平时开卡或者绑卡的过程中如果拿不准哪一个卡 BIN 适配可以去网页的右下角问一下客服客服也是随时在线的他们的响应速度也还可以各位小伙伴们记得可以去问一下</p><p>[08:54] 下面我和各位小伙伴们演示一下当我现在已经开通了这个卡片之后我提前在这张卡片里面存入了 30 美元我演示一下一个完整的开通会员的方式流程是如何的我就拿现在我们比较火的 Gemini 先演示一下在我们开通 Gemini 之前我们需要先在我们的谷歌官方的付款中心里面把我们现在的这个卡号先输入进去如果不知道这个地方应该如何进的话我们可以从谷歌里搜索谷歌商店点开谷歌商店之后在这个界面的右上角我们也可以看到这有一个付款和订阅我们点击付款和订阅之后就可以进到这个地方了这个地方的话我们就可以添加支付方式就可以输入我们现在这边的这个卡号了这个卡号我们只需要把我们的卡的卡号 有效期以及安全码这个我们就不展示了我们输入进去就可以</p><p>[09:57] 当我们把这个输入好之后其实我们就已经可以来到我们自己的付款界面了也就是谷歌的付款界面这个付款界面有可能是新加坡元也有可能是港币也有可能是日元有可能是美元这个取决于你自己这个账号的底层位置在什么地方因为我之前曾经出过一期视频就是如何查看谷歌的底层归属如果你的底层归属在新加坡的话那么它就会把你的底层归属给划到新加坡这个时候其实我们只需要我们想要去的那个国家的 IP 以及对应那个国家的卡就可以把我们的这一个地址给修正过来了这个就根据各位小伙伴们自己真实的实际使用情况去使用就可以了我现在以这个谷歌 AI Pro 为例子我们点击订阅谷歌 AI Pro点击之后我们点击同意服务条款我们稍等片刻这个时候就可以看出来它马上就要弹出来一个我们要购物的对话框这边显示的就是我的万事达卡尾号是 3841就是我刚刚去订阅的这个卡片这个税的情况其实还是那句话取决于账号的底层归属如果账号的底层归属不在美区或者日区或者是土区这些比较便宜的地方的话那么它可能会有一定的问题当然这个仅仅限于 Gemini也就是谷歌这边的情况对于 ChatGPT 那边的话如果显示的是美元的话直接去付款订阅就可以了这个问题不大我们点击订阅我们稍等片刻我们就可以看到我这边显示已经订阅成功了这边显示欢迎使用 Gemini我们再回到我们的KaKapayment 这边就可以看到我们的这个付款订阅就已经成功了这就是一个完整的我们付款 AI 的流程</p><p>[11:54] 在视频的最后简单总结一下今天的要点第一个给 ChatGPT 和 Claude 续费的时候用免 KYC 虚拟卡做一个账号一张卡的隔离比找代充或者所有号全部绑定在同一张主卡里要稳妥很多第二个是 KaKapayment 这边的充值费率是 1%充 TRC20 前记得先领两笔 65K 能量省手续费用我的邀请码注册可以领取 5 张免费开卡券正好可以拿来做多卡隔离第三个就是选 AI 卡段的时候优先看美区的这两个卡段如果拿不准的话就点右上角协助选择反查一下近 30 天的记录订 20 美元档位的会员记得多留 2 美元防止小额授权费订 20 美元档位的会员的话记得多留 2 美元防止小额授权费扣款失败同时也避开刚才那四条风控红线这是我个人的一个实测梳理和小建议仅供参考我个人对于这个卡片的定位它并不是那么适合日常使用它更适合我们固定时间 固定额度的多卡段多平台使用在这种情况下其实这种卡片反而要比我们日常高频使用小额消费好很多当然这仅仅是我个人的体感仅供参考本期视频内容就这些谢谢大家</p></div></details>
+</article>
+<div class="pager"><a href="036-0-元购的快乐-今天教大家如何免费领取ChatGPT-Plus一个月试用-省下20美元.html">← 0 元购的快乐！ 今天教大家如何免费领取ChatGPT Pl</a><a href="038-再见-Heygen-Muse-数字人口播-完整上手教程.html">再见 Heygen！Muse 数字人口播，完整上手教程 →</a></div>
+<footer>更新时间：2026-12-18 08:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
