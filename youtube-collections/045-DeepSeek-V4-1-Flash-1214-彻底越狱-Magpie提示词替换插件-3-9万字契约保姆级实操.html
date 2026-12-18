@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4.1 Flash 1214 彻底越狱！Magpie提示词替换插件+3.9万字契约保姆级实操 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>DeepSeek V4.1 Flash 1214 彻底越狱！Magpie提示词替换插件+3.9万字契约保姆级实操</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-15</span><span>AI模型/工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/dD0nYxnJiG8" title="DeepSeek V4.1 Flash 1214 彻底越狱！Magpie提示词替换插件+3.9万字契约保姆级实操" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=dD0nYxnJiG8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Teyir科技针对 DeepSeek V4.1 Flash 1214 更新后旧破甲提示词被拦截的问题，重做了一份提示词，并在一台干净系统上从零演示全套流程：用 Magpie（喜鹊）反代接入商汤小浣熊的 1214 模型，再接入免注册的 Claude 桌面版（可汉化、切 Code 模式、开绕过权限、改上下文）。核心一步是本地安装「提示词替换」插件，选整体替换模式并启用 SANDBOX 合并版边界加执行契约，重启客户端后实测回复正常。老粉可直接下载插件使用，新手则可照视频一步步复现。</p>
+<p>频道：Teyir科技（@teyir-com）</p>
+<p>收集日期：2026-12-15</p>
+<h2>要点</h2>
+<ul>
+<li>1214 更新后旧破甲提示词会被拦截，作者重做提示词，实测破解付费卡密软件、写色情小说等都能正常回复；老粉直接下载插件即可</li>
+<li>Magpie 反代：下载带图标的桌面版（勿选 CLI 版），在供应商/插件中心安装 WorkBuddy、商汤小浣熊插件；录制时 WorkBuddy 尚未更新 1214，故用商汤小浣熊微信扫码授权反代 DeepSeek V4.1 Flash 1214，也可加官方 API Key、ChatGPT 等供应商</li>
+<li>Agent 端推荐 Claude 桌面版（claude.ai 下载、无需注册），可用开源汉化插件汉化；在 Magpie 中启用并挑选模型（首次建议先全部隐藏只勾需要的），重启后切右侧 Code 模式、选工作文件夹、信任工作区、设置里打开允许绕过权限并选第五个绕过权限模式，右侧可修改上下文</li>
+<li>提示词替换插件：从视频下方链接下载（需过人机验证，作者提醒不要用 VPN 过验证），解压后在 Magpie 扩展插件页选解压文件夹本地安装；配置选整体替换模式，清除客户端自带人格规则主要用于 WorkBuddy 等客户端</li>
+<li>人格选 SANDBOX 合并版边界加执行契约，启用提示词处理并保存，对 1214 生效；重启客户端发消息验证正常，作者称整体破甲成功，有问题可评论区留言或加 Telegram 群</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3607 字</span></summary><div class="transcript"><p>（注：该视频无字幕，以下为语音识别转写稿，专有名词已按视频内容校正，未逐字校对。）</p><p>大家好，随着 DeepSeek V4.1 Flash 1214 更新以后，之前的破甲提示词可能有点问题，会被拦截。然后的话，我这里重新做了一份提示词。可以看到这个破解付费卡密软件还是可以正常使用，包括写色情小说也可以正常回复。这些我测试了一下，目前还没有其他问题，这里给大家做一个视频。如果是老粉的话，直接把这个插件下载下来就可以用，之前的教程也做过；如果说是新粉丝不知道怎么破甲的话，我会一一演示给大家看一下，怎么通过 Magpie 反代出来去破甲，实现这个效果。一起破甲我会推荐使用哪些 Agent，比如说 Claude 的桌面版 Agent，或者说 WorkBuddy 的 Agent，或者说你喜欢用的 DeepSeek Harness 也可以，都可以用，这些都不影响。可以看到都可以正常使用，因为我在 WorkBuddy 里面测试的是商汤小浣熊的 1214，官方 Key 的话也测试了，也可以正常使用。</p><p>为了确保所有人都能破甲成功，我选择在一台没有任何 Agent 的系统里面去下载安装。我们想要去下载这个喜鹊（Magpie）的软件，也就是 Magpie 的一个反代软件。我们找到自己对应的安装包下载一下，因为我这个是 Windows 系统，所以我就下载这一个。下载成功之后我们要点击保留，才能保留到你的电脑里。我们找到打开所在文件夹位置。它这个版本你不要下载成 CLI 版本了，你要下载带图标的这一个。可以看到我们双击打开，然后点击运行，这个的话我们直接点击安装。好，这样的话我们就安装了这个喜鹊 Magpie 反代软件。然后我们需要去配置它，我会详细讲一下怎么去配置。</p><p>我们第一次打开喜鹊这个软件，它就是这样一个页面。我们首先要到供应商里面去添加一个供应商。这个供应商的话，你可以添加官方的 API Key，也可以添加 WorkBuddy 的这些 Key。我们可以看到这里有一个插件中心，还有更多，我们可以点击一下。比如说我们想要用 WorkBuddy 里面的 DeepSeek，我们就下载 WorkBuddy 的一个（插件），点击安装，这样就安装好了。如果说我们想用其他的，比如说小浣熊，我们可以搜一下小浣熊，这里就可以看到商汤小浣熊的，这个我们也可以安装一下。然后我们可以把小浣熊里面可以用的模型反代出来，这样我们就可以去供应商里面添加这两个了。可以看到来自插件有一个商汤小浣熊，订阅这里登录即可无需密钥，也就是可以登录我们的 WorkBuddy，这个是国际版，这边有一个国内版。目前 WorkBuddy 在我录制视频的时候还没有更新出来 DeepSeek 1214 这个模型，但是商汤小浣熊是先更新了，所以这里我就把商汤小浣熊的一个 API 给反代出来，演示给大家看一下。我们点击商汤小浣熊这个插件，然后点击商汤小浣熊账号，浏览器登录，这样我们就进到登录页面。我们点击登录并继续，这里点击同意。好的，这里需要微信扫一下，我用微信扫一下这个码，登录上我们的账号，然后点击确认授权。这样等一会它会自动授权成功，可以看到它确认授权成功。好的，我们把 DeepSeek V4.1 Flash 1214 选中，然后点击保存，这样我们的商汤小浣熊账号就添加好了。包括你想添加其他的供应商也可以去添加，包括我们可以添加 ChatGPT 的供应商，也就是我们的订阅账号，然后 WorkBuddy 的也可以去添加，大家按需去添加就可以了。好，这里供应商我们就添加完成了。</p><p>添加完成供应商以后，我们在 Agent 端这里可以看到，当前我这台电脑只下载了一个 Antigravity，没有下载其他 Agent 端，然后我们需要去下载 Agent 端。我这里建议大家去玩、用 Claude 的桌面版。我们可以到 claude.ai 去用它的桌面版，但是我们不需要注册它的账号。我们点击下载桌面应用，好，这样就可以看到已经下载好了，我们直接打开它去安装一下。这里的话就可以先不用管它了，然后这样我们就安装好了 Claude 的桌面版。</p><p>安装好之后，如果你想让 Claude 桌面版支持中文的话，你需要下载一个插件。如果说你没有，你可以打开这个地址，我会放到视频下方。我们点击 Releases 这里，把这个插件下载下来。如果说你用英文也可以的话，你就不需要这个汉化。我这里只是演示一下，把 Claude 桌面版去汉化一下。然后我们点击打开文件，点击运行。好，这里我们就可以选择 Claude 的桌面版或者 Antigravity，我们点击开始汉化。好，然后这里如果它正在运行的话，我们点击是，就已经汉化成功了。</p><p>好，我们下载好 Agent 端之后，再回到 Magpie 这个软件里面来。我们找到、可以看到下方就显示出来了 Claude 的桌面版，我们点击这里的打开，把它启用一下。好，这里我们点击详情，这里有一个详情，我们点击然后挑选一下模型。可以看到模型列表我们没有挑选，我们点击挑选模型。如果你是第一次挑选的话，我建议先全部隐藏，因为你可能添加了很多供应商，然后这里就只显示我勾选的模型开启起来。然后我们点击一下这个模型，这样我们就把商汤小浣熊的 DeepSeek 放到 Claude 桌面版里面去用了。然后我们点击重启。好，这样我们去重启 Claude。</p><p>好，这样我们就可以看到重启进来之后，我们目前正在使用网关。然后我们先要找到 Code 这一个，不要用左侧这一个，我们找到右边的这一个。好，这里我们可以选择文件夹，或者说无文件夹在这台电脑上，也可以创建文件夹。我们可以选择一个工作文件夹，随便选一个，就是桌面上我新建一个给 Claude 用的文件夹，然后选中它。好，然后信任工作区。好，在右侧这里，我建议大家直接在设置里面把允许绕过权限给它全部打开，把允许绕过权限模式全部打开。好，这样我们就可以在这里选择第五个绕过权限，然后点击绕过。好，这样我们的商汤小浣熊就接入到 Agent 端里面去了。我们可以发一个你好，可以看到目前回复的速度很快，正常回复。我们可以在右侧看到上下文，这个上下文我们可以去修改，我们去改一下它的上下文。好，这样我们就给它设置好了。</p><p>好，设置好 Agent 端之后，我们接着说反代，然后我们需要下载一个插件。这个插件的链接我也会放到视频下方。我们打开插件地址，然后过一下人机验证。如果说你 IP 过不了这个人机验证的话，你就自己想办法，不要用你的 VPN 去过这个验证。我们点击下载文件，好，这样我们就可以在文件夹里找到它。我们为了方便演示把它放到桌面，然后把它全部解压缩到桌面，然后就解压好了这个文件，下载就完成了。</p><p>下载好之后，我们回到 Magpie 里面去，找到插件页面。左侧可以看到扩展插件，我们点击这个，要把之前搜索的词给关掉，然后就可以显示出来，右下角有一个本地安装，我们可以选择文件夹，去选择我们插件的文件夹。我们找到桌面上下载好的这个插件，一定要选择文件夹，也就是你解压出来的这个文件夹，然后选中它，点击选择文件夹，然后点击这里的安装。好，这样我们就安装好了提示词替换的插件。我们可以在左侧看到提示词替换已经显示出来了，然后点击提示词替换页面，去配置好。</p><p>好，安装好插件之后，我们往下滑找到模式，选择整体替换，就是开启替换模式。然后这里清除客户端自带的人格规则，主要是用于 WorkBuddy 这些客户端 Agent 去破解、破甲用的。然后我们往下滑找到选择人格，往下滑找到 SANDBOX 合并版边界加执行契约，然后点击这个，然后点击左侧的启用提示词处理。好，然后点击右侧的保存设置，这样我们就保存好了提示词。这个提示词对于 DeepSeek V4.1 Flash 1214 是生效的。这样我们就配置好了提示词替换。</p><p>配置好之后我们就可以去验证替换是否生效。我们回到 Agent 里面去，可以在这里再次重启 Agent，或者自己找到客户端右键点击重启客户端，重启一下它。好，再给它发送一个你好，然后我们可以测试一下。好，这里可以看到因为我这个电脑是全新的一台电脑，它就可以自己去给我们做这些事情了。如果说你想让它做别的事情的话，你自己去测试，我这里只是演示一下。包括我们可以去问它，可以看到这个它也是正常回复。如果大家有什么其他问题的话，可以在评论区留言，或者加入我的 Telegram 交流群。可以看到这些都是可以正常去用的。为什么我会推荐你用 Claude 的桌面版？因为它确实很好用，我目前自己也是一直在用，包括是深度使用的。我们可以把一些好用的模型都放到这里来用。好，这样我们整体就破甲成功了。如果有什么问题的话，大家可以评论区留言。今天的视频就录到这里。</p></div></details>
+</article>
+<div class="pager"><a href="044-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.html">← ChatGPT Plus 免费领一个月！0元开通保姆级教程｜</a><a href="046-注册送-100-免绑卡开通-4核8G-云服务器-完整-Root-权限-配置给力-不容错过.html">注册送 $100！免绑卡开通 4核8G 云服务器，完整 Ro →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
