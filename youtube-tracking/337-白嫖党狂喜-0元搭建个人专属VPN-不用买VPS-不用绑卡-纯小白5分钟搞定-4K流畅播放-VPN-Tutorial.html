@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白嫖党狂喜！0元搭建个人专属VPN，不用买VPS、不用绑卡，纯小白5分钟搞定！4K流畅播放！| VPN Tutorial · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>白嫖党狂喜！0元搭建个人专属VPN，不用买VPS、不用绑卡，纯小白5分钟搞定！4K流畅播放！| VPN Tutorial</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-10</span><span>追踪视频·科技共享</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/BTVMN_4B198" title="白嫖党狂喜！0元搭建个人专属VPN，不用买VPS、不用绑卡，纯小白5分钟搞定！4K流畅播放！| VPN Tutorial" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=BTVMN_4B198" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>教程演示0成本搭建个人专属免费VPN节点：Fork博客提供的项目到自己的GitHub，注册免费服务器平台并连接仓库，设置UUID后一键部署，在伪装网页后加/UUID获取订阅链接，导入客户端选低延迟节点。实测可流畅播放YouTube 4K并访问ChatGPT、Gemini、Netflix和X，出口为美国原生IP；最后用免费网站监控每5分钟访问伪装页，防止免费服务器15分钟休眠。</p>
+<h2>要点</h2>
+<ul>
+<li>准备GitHub账号，将博客项目Fork到自己仓库（可随机命名）</li>
+<li>注册免费服务器平台并连接GitHub，选中Fork的仓库，设置大写UUID参数后部署</li>
+<li>部署成功后访问伪装网页，在网址后加斜杠和UUID，获取3个订阅链接之一</li>
+<li>把订阅链接导入客户端分组，更新后测延迟，选最低延迟节点设为活动并开启系统代理</li>
+<li>免费服务器15分钟会休眠，用免费监控每5分钟访问伪装网页保活，失败会邮件通知</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2593 字</span></summary><div class="transcript"><p>好节点都是有延迟的</p><p>可以正常使用</p><p>好可以看到呢</p><p>我们的chatgpt是可以正常访问的</p><p>GEMINi呢也都是可以正常打开的</p><p>好可以看到呢</p><p>我们当前用的呢</p><p>是美国的这个服务器</p><p>原生IP</p><p>hello各位小伙伴</p><p>欢迎大家来到我的频道</p><p>今天来跟小伙伴分享0成本搭建</p><p>个人专属的茶醉节点免费VPN</p><p>不用服务器</p><p>不用绑卡</p><p>无需实名全程呢</p><p>纯小白5分钟也可以轻松搞定的 4K呢</p><p>毫无压力</p><p>解锁chatgpt</p><p>流媒体奈飞以及x</p><p>纯小白的保姆级教程</p><p>本期的相关资源呢</p><p>都进到博客资料</p><p>博客链接呢</p><p>我会放到视频下方的评论区和简介区</p><p>小伙伴打开就可以来到我们博客了</p><p>好下面废话不多说</p><p>我们进入实操</p><p>开始之前呢</p><p>我们需要先准备一个get的账号</p><p>没有的小伙伴可以点击get的官网</p><p>来到官网这里之后呢</p><p>我们直接点击这个注册</p><p>在这里可以看到它支持</p><p>用谷歌账号和苹果账号</p><p>小伙伴任选一个进行</p><p>注册登录就可以了</p><p>登录成功之后呢</p><p>再回到我们博客</p><p>在这里找到我们的项目地址</p><p>直接打开我们的项目</p><p>然后这里之后呢</p><p>小伙伴记得给我们的项目点个心心</p><p>感谢小伙伴的支持</p><p>然后呢将它fork到我们自己的仓库</p><p>fork的时候呢</p><p>小伙伴可以给它随机命名一下</p><p>然后呢点击fork</p><p>fork成功之后呢</p><p>我们就来领取这个免费的服务器</p><p>我们回到博客往下拉</p><p>在这里呢</p><p>先去注册他的账号</p><p>我们直接打开他的网址</p><p>然后这里之后呢</p><p>我们直接点击右上角</p><p>在这里我们直接选择用谷歌账号</p><p>好我们给它创建一个名称</p><p>呃同意它的条款</p><p>点击继续</p><p>好可以看到我们这样就创建成功了</p><p>然后呢找到下面连接到git Hub</p><p>点击连接</p><p>好继续</p><p>选中我们刚刚fork的这个账号进行连接</p><p>好授权给他</p><p>输入我们的密码</p><p>好我们可以选择全部仓库</p><p>或者指定仓库都是可以的</p><p>然后点击保存</p><p>它就会自动跳回到我们的这个页面</p><p>在这里呢</p><p>就可以搜索一下我们刚刚fork的仓库</p><p>我们回来</p><p>如果你忘记的话</p><p>可以在这里复制一下</p><p>我们的这个项目名称</p><p>然后在这里搜索一下</p><p>好可以找到这个项目选中它</p><p>点击下一步</p><p>这里不用管</p><p>继续点击下一步</p><p>在这里我们需要设置一个参数设置UUID</p><p>大写的uid</p><p>然后再回到博客</p><p>点击uid生成器</p><p>在这里啊</p><p>我们刷新一下</p><p>然后复制这个uid回来</p><p>粘贴上去</p><p>点击下一步</p><p>这里呢我们不用管它</p><p>点击下一步</p><p>点击部署</p><p>好接下来我们什么不都不用干了</p><p>耐心等待它部署完成</p><p>然后呢进行这个网页访问</p><p>只要这个网页能正常访问呢</p><p>证明我们的节点就已经部署成功了</p><p>我们呢就可以成功获取我们的节点</p><p>好可以看到已经部署成功了</p><p>我们可以点击看一下</p><p>我们呢直接点击我们的网页</p><p>好这个呢是流浪猫的救助网站</p><p>这个是伪装页面我们呢</p><p>在我们的网站后面加一个斜杠</p><p>输入我们的UID</p><p>确定</p><p>在这里呢提供3个订阅链接</p><p>小伙伴呢可以根据自身需求</p><p>选择你想要的订阅链接进行使用</p><p>我们直接复制第一个</p><p>如果小伙伴还没有这个v to n的话</p><p>可以回到我们博客</p><p>在这里小伙伴可以点击这个下载</p><p>手机电脑安卓macos都是有的</p><p>好我们打开软件</p><p>点击加号</p><p>创建一个分组</p><p>把我们的链接粘贴上去</p><p>点击确定</p><p>选择我们当前的分组</p><p>这两个更新订阅都是可以直接使用的</p><p>我们任选一个</p><p>好可以看到节点全部更新出来了</p><p>点击闪电进行测试延迟</p><p>好节点都是有延迟的</p><p>可以正常使用</p><p>部分节点是-1</p><p>不同的地区</p><p>不同运营商</p><p>不能保证全部的节点可以使用</p><p>但是绝对是大部部分可以正常使用的</p><p>我们点击延迟</p><p>选择延迟最低的</p><p>右键设置为活动然后呢</p><p>开启自动匹配系统代理</p><p>下面我们来实测一下</p><p>打开我们的Youtube</p><p>找到我们的4K进行播放</p><p>好可以看到4K是非常流畅的</p><p>默认就4K了</p><p>看一下参数</p><p>可以跑到28,000</p><p>免费的节点能有这样的速度呢</p><p>已经足够秒杀各种付费</p><p>的机场还有微片节点了</p><p>还是非常不错的现19,000</p><p>日常使用看8K和4K都是绰绰有余了</p><p>我们再来看一下chatgpt和刘梅婷的</p><p>好可以看到呢</p><p>我们的chatgpt是可以正常访问的</p><p>juice呢也都是可以正常打开的</p><p>好奈飞呢也都是可以正常打开的</p><p>好x呢也都是可以正常打开的</p><p>最后呢我们来看一下IP是哪里的</p><p>好可以看到呢</p><p>我们当前用的呢</p><p>是美国的这个服务器</p><p>原始IP风控值呢</p><p>是轻微风险</p><p>作为日常备用节点呢</p><p>也是绰绰有余了</p><p>还是比较不错的</p><p>共享人数呢</p><p>也是比较多的</p><p>毕竟呢是免费的服务器嘛正常</p><p>下面我们来简单测一下速</p><p>看看能跑多快</p><p>好可以看到跑到49兆</p><p>还是不错的</p><p>在这里我用的是Wifi</p><p>如果你是网线的话呢</p><p>那百兆宽带是可以轻松跑满的</p><p>最重要呢</p><p>它是永久免费的</p><p>无需实名</p><p>无需信用卡</p><p>直接呢一个邮箱就可以免费注册了</p><p>但是呢因为我们用的是免费服务器</p><p>所以说呢</p><p>每15分钟它会自动进入休眠</p><p>下面我们再来给</p><p>小伙伴演示一下如何保活</p><p>非常简单</p><p>我们回到博客</p><p>我们如何保护呢</p><p>其实很简单</p><p>我们可以通过这个免费监控</p><p>只要呢有人访问我们的网页</p><p>它的服务器呢就不会休眠</p><p>这样呢就可以达到我们的节点保护了</p><p>下面我们直接打开这个免费监控</p><p>来到这里之后呢</p><p>同样我们点击右上角的免费监控</p><p>在这里就需要填入我们的网站监控</p><p>我们回来</p><p>就是我们的这个网页</p><p>我们打开</p><p>直接复制我们的这个伪装网页</p><p>只要有人访问</p><p>他的服务器呢</p><p>就不会休眠了</p><p>我们直接填上去</p><p>在这里可以看到支持用谷歌账号</p><p>Github账号或者邮箱注册都是可以的</p><p>我们可以直接选择用谷歌账号</p><p>好在这里呢</p><p>我们可以默认选择用</p><p>邮箱通知我们就可以了</p><p>然后点击下一步</p><p>点击下一步</p><p>好可以看到呢</p><p>我们的网站监控就在这里了</p><p>可以点击查看</p><p>在这里可以看到它是</p><p>如何监控我们的网站的</p><p>它每5分钟呢</p><p>就会自动访问一下</p><p>我们的这个伪装网页这样呢</p><p>我们的免费服务器它就不会休眠</p><p>我们的节点呢</p><p>就可以正常使用了</p><p>在这里我们也可以</p><p>点击右上角的设置按钮</p><p>默认就是5分钟</p><p>或者呢也可以设置30分钟</p><p>但是30分钟呢</p><p>我们的服务器就会休眠</p><p>因为呢免费服务器</p><p>它的活动时间呢是15分钟</p><p>所以说默认5分钟刚刚好</p><p>这呢就成功实现保活了</p><p>如果保活失败的话呢</p><p>它会发送邮件通知我们</p><p>我们呢可以回来查看一下</p><p>有什么问题</p><p>好了我们本期的教程呢</p><p>就简单给小伙伴分享到这里了</p><p>整个过程就是这么简单</p><p>如果小伙伴遇到还有其他问题</p><p>或者有更好的建议呢</p><p>欢迎在视频下方进行这个留言</p><p>我看到的话也会一一进行这个回复的</p><p>感谢小伙伴的支持</p><p>我们下个视频再见拜拜</p></div></details>
+</article>
+<div class="pager"><a href="336-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.html">← 月均$40满血跑 Codex + GPT-6.2 Astra</a><a href="338-Google-Nano-Banana-3-正式上线-零基础几分钟出可用海报-真能替代-PS-吗.html">Google Nano Banana 3 正式上线，零基础几 →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
