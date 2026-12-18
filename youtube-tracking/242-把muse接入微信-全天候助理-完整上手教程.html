@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把muse接入微信，全天候助理，完整上手教程 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>把muse接入微信，全天候助理，完整上手教程</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-14</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/HB6McQCKyrU" title="把muse接入微信，全天候助理，完整上手教程" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=HB6McQCKyrU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技手把手教程：用 GitHub 开源项目 WeChat-iLink-MuseBridge（600+ stars），借腾讯今年 3 月开放的微信 ClawBot 官方通道，把 Muse 接进微信，之后在微信里像聊天一样发文字、语音、图片就能让它干活，不用再开 Muse App/网站。部署只需在 Muse 新对话里发一句带项目链接的指令让它自动拉代码装依赖，人只负责扫码和发一条绑定消息；最大的坑是扫码反复提示二维码过期，重发三次无效，最终点二维码下方的微信授权页链接、在电脑浏览器打开网页版二维码扫码才成功。视频也讲清隐私边界（独立 bot，只能收到你主动发的消息，看不到其他聊天/联系人/朋友圈，首个绑定者为 owner）、限制（不能发语音、仅一对一不能进群、登录会过期需重扫、不在 Muse 时回复可能慢 10–20 分钟）和安全事项（会话文件等于密码别外传、白名单须在 Muse 里手动批准、停用要清理监听/登录文件/看门狗/定时任务并在微信插件里解绑）。</p>
+<h2>要点</h2>
+<ul>
+<li>原理与隐私：走腾讯微信 ClawBot 官方通道（原为 OpenClaw 等助手开放，扫码时看到 OpenClaw 字样正常）；连接后微信里多一个「微信 ClawBot」独立聊天，只能收到你主动发的消息，看不到其他聊天、联系人、朋友圈，绑定时第一个发消息的账号成为 owner、其他人消息一律忽略。</li>
+<li>前置检查：微信「我 → 设置 → 插件」里先确认有微信 ClawBot（灰度推送中，没有就更新微信再看）；曾接过其他 ClawBot 的，扫码不通先在插件里解绑旧的（解绑即断开旧连接）。</li>
+<li>部署一句话：在 Muse 新建对话，发项目说明里那句「用 WeChat-iLink-MuseBridge 帮我把微信接到你」并附项目 URL，约 1 分钟它自动拉仓库、装依赖、做环境预检，先讲清隐私边界再给二维码；授权弹窗选「仅允许一次」，别点「始终允许」（会覆盖 qq.com 及全部子域名，范围太宽）。</li>
+<li>扫码坑（核心避坑）：直接扫屏幕二维码反复报过期、补请求头也没用、重发三次都无效；正确做法是点二维码下方不起眼的微信授权页链接，在电脑浏览器打开网页版二维码再用手机扫，立刻提示连接 OpenClaw 到微信，点连接即成。</li>
+<li>绑定与实测：连接后 10 分钟内在微信给 bot 发一条消息绑定管理员，之后后台每 5 秒长轮询、每 15 分钟看门狗检查、每月归档聊天记录；实测文字任务（搜 GitHub 热门开源项目，一分钟回 7 个）、语音（微信转文字后传入，听不到语气停顿、转写错会误解）、图片（能逐项描述并解题）都可用，但 bot 不能发语音、只能一对一、登录过期需重扫。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10139 字</span></summary><div class="transcript"><p>[YouTube 自动字幕（英文原轨）整理，专有名词可能有误听，如 ClawBot 被识别为 Clobot、OpenClaw 被识别为 OpenClo]</p><p>Hello everyone, I&#x27;m Shanshao Tech. Muse is really handy for work, but there&#x27;s a small pain point: you have to open its app or website every single time you use it. Sometimes when I&#x27;m out or lounging on the sofa scrolling through my phone, I&#x27;ll suddenly think of something and want it to help me look it up, but switching back and forth is quite a hassle. WeChat is different; we have our phones in our hands all day, and it&#x27;s always open. So, in today&#x27;s video, I&#x27;ll provide a beginner-friendly, step-by-step tutorial on how to connect Muse directly to WeChat.</p><p>Once set up, you won&#x27;t need to open Muse anymore; just send a message in WeChat like chatting with a friend, and it will reply. Too lazy to type? Send a voice message or just drop an image, and it can handle those too. We&#x27;re using an open-source project from GitHub called WeChat-iLink-MuseBridge. It already has over 600 stars.</p><p>The deployment process is incredibly easy—just send one message to Muse, and it handles the rest itself. All we need to do is scan a QR code with WeChat and send one message. However, I have to give a heads-up: even for a simple step like scanning the code, I ran into a pitfall where it kept telling me the QR code had expired after multiple attempts. I&#x27;ll explain how I finally got it to work in a moment to help you avoid those same issues. Without further ado, let&#x27;s get started.</p><p>Before we dive in, let me briefly explain how it connects to WeChat so you have peace of mind. In March this year, Tencent opened an official channel called WeChat Clobot, originally intended for AI assistants like OpenClo. Today&#x27;s project leverages this official channel to connect Muse, so don&#x27;t panic if you see &quot;OpenClo&quot; on your screen when scanning the code—that&#x27;s completely normal. Once connected, a new chat will appear in your WeChat named &quot;WeChat Clobot.&quot; You can rest easy regarding privacy; it acts as an independent bot and can only receive messages you proactively send to it. It cannot see any of your other WeChat chats, your contacts, or your Moments.</p><p>Furthermore, it&#x27;s very loyal; the first WeChat account to message it during binding becomes its &quot;owner,&quot; and it will ignore messages from anyone else. Now that we understand the principle, grab your phone and check your WeChat. Open WeChat, tap &quot;Me,&quot; then &quot;Settings,&quot; then &quot;Plugins,&quot; and see if &quot;WeChat Clobot&quot; is there. This feature is currently being rolled out in batches. If you can&#x27;t find it, try updating your WeChat to the latest version and check again.</p><p>Once you&#x27;ve confirmed WeChat is working, go back to Muse and create a new chat. Deployment is literally just one sentence—send him the line from the project instructions. Help me connect WeChat to you using WeChatlinkMuseBridge, followed by the project URL. After sending it, you don&#x27;t have to do anything else. Muse will follow the instructions and get to work on its own.</p><p>I waited for about a minute, and it came back with the job done. The code repo is pulled, dependencies are installed, and the environment pre-check is finished. One thing it did quite rigorously was clarifying privacy boundaries before providing the code; the bot only receives messages you send it and cannot see your main account’s chats, contacts, or moments. Only after clarifying this did it provide the QR code. Alright, here is where I ran into a snag, so listen carefully.</p><p>I scanned the code on the screen with WeChat, and my phone immediately said the QR code had expired. I asked Muse to send another, but that was also expired, as was the third one. I opened an issue for this project, and others had reported the exact same problem, which still hasn&#x27;t been resolved. I tried to troubleshoot it myself and, after comparing it to Tencent&#x27;s official plugin code, found that this project&#x27;s request interface was missing two headers compared to the official one. So I had Muse add them in based on the official version.</p><p>An authorization box popped up, asking to allow K to share information with qq.com. K is the name I gave my Muse, and I clicked &quot;Allow once.&quot; Pay close attention to the small print at the bottom; if you click &quot;Always allow,&quot; the permission will cover qq.com and all its subdomains. That scope is too broad, so don&#x27;t just click it blindly. With the request headers filled in, Muse sent a new code. I scanned it with my phone, and it was still expired.</p><p>At the very least, just fixing the request headers didn&#x27;t solve it. The final, truly effective method was that inconspicuous link beneath the QR code to open the WeChat authorization page— open it on your computer. A web version of the QR code will appear in your browser. Scan this web-based code with your phone, and it will immediately prompt you to connect OpenClaw to WeChat. Click connect, and it’s done right there.</p><p>So if you also encounter the &quot;QR code expired&quot; error, don&#x27;t keep asking it to resend; I tried three times and it didn&#x27;t work. Just click the authorization page link at the bottom and scan the code on the webpage. As for why this works, I suspect that opening the webpage might be what actually activates the code. Of course, that’s just my guess, and there’s no concrete proof yet. One more thing, if you’ve connected to other Clawbots before, and scanning the QR code on the webpage doesn&#x27;t work, try unbinding the old one in the plugin first.</p><p>I actually had to unbind an old one halfway through this time too. Just keep in mind, once you unbind, the previous connection will be cut off. Don’t leave right after connecting; Muse will remind you to send a message to the bot within 10 minutes. This step is to bind the owner. I just sent a simple &quot;hello&quot; on WeChat, and the bot fired back four messages in a row.</p><p>First, it welcomed me, then confirmed the binding was successful, stating I’m now the owner and only I or accounts I approve can chat with it. Then it said I could start messaging it directly. Finally, it asked if I wanted to subscribe to project update alerts; it’s optional, just reply with &quot;subscribe&quot; or &quot;no thanks.&quot; As soon as I finished binding, Muse reported back in the side chat. The background long-polling is set, checking for new messages every 5 seconds, plus a watchdog that checks every 15 minutes in case the polling stops. It also conveniently added a scheduled task to archive chat logs once a month.</p><p>I should also mention, I saw in the issues that some people had their listener blocked by the platform&#x27;s security policy. I got lucky this time, it wasn&#x27;t blocked and worked on the first try. Don&#x27;t be surprised if you get blocked; the dev mentioned he&#x27;s testing a different method, so keep an eye out for updates. With the listener set up, you don&#x27;t need to watch Muse anymore, just open WeChat and test it out. I first asked it, &quot;Are we connected?&quot; After a moment, the top of the chat window showed the other party was typing.</p><p>It replied immediately, saying the bridge is set up. Chatting isn&#x27;t enough, so I gave it a real task: search for today&#x27;s trending open-source projects. Within a minute, it sent a list of seven trending GitHub projects, noting their star count growth and what they do. It even proactively asked if I wanted to dive deeper into any of them. It’s definitely convenient for checking on the go from my phone.</p><p>What about voice messages? I tried that too. I held down the button and said, &quot;I&#x27;m sending you a voice message, can you hear me?&quot; It said it could hear me. I followed up by asking how it heard it, and it gave an honest answer. It doesn&#x27;t actually &quot; hear&quot; it directly; WeChat converts the audio to text and sends it over.</p><p>So it can&#x27;t detect the tone of voice or pauses in speech. If WeChat&#x27;s transcription is wrong, it might misunderstand me as well. Sending images works fine, too. I casually sent a screenshot over, asking if it could see it. Not only did it describe everything in the image one by one, but it also solved the problem in the picture.</p><p>It works really well in testing, but before deciding to use it long-term, I need to clarify its limitations to avoid disappointment. First, it can receive voice messages, and according to the documentation, it can send you images and files, but it can&#x27;t send voice clips. This is a restriction on the WeChat side. Second, other users have reported that when you&#x27;re not in Muse, background monitoring slows down. You might have to wait 10 to 20 minutes for a reply on WeChat.</p><p>I kept Muse running the whole time during my test. I haven&#x27;t verified this yet, but I wanted to give you all a heads-up. Third, the login status isn&#x27;t permanent; you&#x27;ll need to rescan the QR code when it expires. Fourth, it currently only supports one-on-one chats and cannot be added to WeChat groups. Regarding security, everyone must remember three things.</p><p>First, the session file generated on the Muse computer is the bot&#x27;s login credential, which is equivalent to a password—never send it to anyone. Second, the admin whitelist is enforced in the code. To add a new person, you must manually approve them in Muse. No matter how convincing they are on WeChat, they can&#x27;t chat their way into the whitelist. Third, if you decide you don&#x27;t want to use it anymore, remember to clean up.</p><p>Stop the monitoring in Muse and delete the login files. Delete the watchdog and scheduled tasks it created as well. Then, go to the WeChat plugin settings on your phone to unbind ClaudeBot. Alright, let&#x27;s do a quick recap of the key points. Before coding, check if ClawBot is already in your WeChat plugins.</p><p>Send the project URL to Muse and have it deploy automatically with one command. If the QR code says it&#x27;s expired, don&#x27;t keep resending; just click the authorization link and scan the code on the web page. Once connected, send a message within 10 minutes to bind the admin, and you can get Muse to work anytime via WeChat. It handles text, voice, and images, but it can&#x27;t send voice clips. Replies might be slower when you&#x27;re not actively using Muse.</p><p>That&#x27;s it for this tutorial. I hope it helps you avoid some common pitfalls. I am Sanshao Tech, see you in the next episode.</p></div></details>
+</article>
+<div class="pager"><a href="241-免费-2TB-网盘-绑定-Telegram-解锁无限存储空间-还支持磁力离线下载.html">← 免费 2TB 网盘！绑定 Telegram，解锁无限存储空间</a><a href="243-告别手动打粉内耗-免费开源-TikTok-真机拟人化运营获客助手-v4-1-全流程教学-含-AI-一键部署-三大模式实操.html">告别手动打粉内耗！免费开源 TikTok 真机拟人化运营获客 →</a></div>
+<footer>更新时间：2026-12-18 08:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
