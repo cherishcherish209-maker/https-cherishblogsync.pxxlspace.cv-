@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 08:03 CST
+更新时间：2026-12-18 10:05 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -14,9 +14,9 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [中国短剧正在毁掉多少人？一场全民精神麻醉的狂欢。｜麓安说261106（重制版）](youtube-collections/004-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md)（2026-11-07）
 - [美区 Gemini Pro 到期别急着花钱！无需学生认证、不用转日区，亲测 0 元再续杯 1 年！](youtube-collections/005-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.md)（2026-12-17）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（369 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（370 条）
 
-追踪 69 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 70 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
 - [Sir Kyun（@sirkyunofficial）](youtube-tracking/001-Sir-Kyun-sirkyunofficial.md)（2026-12-17）
 - [白嫖云实验室 Free Cloud Lab（@freecloudlab）](youtube-tracking/002-白嫖云实验室-Free-Cloud-Lab-freecloudlab.md)（2026-12-17）
@@ -34,15 +34,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [Clouds Don't Float. They're Falling Right Now](daily-push/004-Clouds-Don-t-Float-They-re-Falling-Right-Now.md)（2026-12-17）
 - [Avrora – It's Christmas, Let the Lights Shine (Official Audio 2026)](daily-push/005-Avrora-It-s-Christmas-Let-the-Lights-Shine-Official-Audio-20.md)（2026-12-17）
 
-## [Instagram 追踪](instagram/index.md)（65 条）
+## [Instagram 追踪](instagram/index.md)（82 条）
 
-追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（58/65 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（75/82 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-- [Comment “Human” and I’ll send you the full guide 👇](instagram/001-Comment-Human-and-I-ll-send-you-the-full-guide.md)（2026-12-16）
-- [This is absolutely wild 😳](instagram/002-This-is-absolutely-wild.md)（2026-12-16）
-- [謝謝 @openai 的肯定，skydive 🐮](instagram/003-謝謝-openai-的肯定-skydive.md)（2026-12-16）
-- [《火影脑洞｜我爱罗还是佐助》🧡](instagram/004-火影脑洞-我爱罗还是佐助.md)（2026-12-16）
-- [Comment “Truth” and I’ll send you the full prompt 👇](instagram/005-Comment-Truth-and-I-ll-send-you-the-full-prompt.md)（2026-12-16）
+- [Comment “YouTube” and I’ll send you the full guide 👇](instagram/001-Comment-YouTube-and-I-ll-send-you-the-full-guide.md)（2026-12-17）
+- [Comment “YouTube” and I’ll send you the full setup 👇](instagram/002-Comment-YouTube-and-I-ll-send-you-the-full-setup.md)（2026-12-17）
+- [Comment “Invest” and I’ll send you the exact setup 👇](instagram/003-Comment-Invest-and-I-ll-send-you-the-exact-setup.md)（2026-12-17）
+- [Comment “Human” and I’ll send you the link 👇](instagram/004-Comment-Human-and-I-ll-send-you-the-link.md)（2026-12-17）
+- [Comment “Tricks” and I’ll send you the full guide 👇](instagram/005-Comment-Tricks-and-I-ll-send-you-the-full-guide.md)（2026-12-17）
 
 ## [抖音追踪](douyin/index.md)（17 条）
 
