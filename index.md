@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 10:59 CST
+更新时间：2026-12-18 12:50 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -44,15 +44,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [Comment “Human” and I’ll send you the link 👇](instagram/004-Comment-Human-and-I-ll-send-you-the-link.md)（2026-12-17）
 - [Comment “Tricks” and I’ll send you the full guide 👇](instagram/005-Comment-Tricks-and-I-ll-send-you-the-full-guide.md)（2026-12-17）
 
-## [抖音追踪](douyin/index.md)（17 条）
+## [抖音追踪](douyin/index.md)（18 条）
 
 关注博主十月Archive、写域等抖音视频，含概括、要点与全文转写稿。
 
-- [视频怎么加音效？AI配的太假，我给它装了3个Skill](douyin/001-视频怎么加音效-AI配的太假-我给它装了3个Skill.md)（2026-12-14）
-- [Workbuddy5.13指定子代理模型攻略](douyin/002-Workbuddy5-13指定子代理模型攻略.md)（2026-12-17）
-- [【可能很快会被下架】让女人下头的舔狗是怎么聊天的](douyin/003-可能很快会被下架-让女人下头的舔狗是怎么聊天的.md)（2026-12-17）
-- [网红美女一键复刻 案例展示【墨影717】](douyin/004-网红美女一键复刻-案例展示-墨影717.md)（2026-12-17）
-- [榜一又慢了，但这周有5个开始加速（GitHub AI开源周榜 第50周）](douyin/005-榜一又慢了-但这周有5个开始加速-GitHub-AI开源周榜-第50周.md)（2026-12-13）
+- [当技术无所不能， 我们该如何打动一个人？](douyin/001-当技术无所不能-我们该如何打动一个人.md)（2026-12-18）
+- [视频怎么加音效？AI配的太假，我给它装了3个Skill](douyin/002-视频怎么加音效-AI配的太假-我给它装了3个Skill.md)（2026-12-14）
+- [Workbuddy5.13指定子代理模型攻略](douyin/003-Workbuddy5-13指定子代理模型攻略.md)（2026-12-17）
+- [【可能很快会被下架】让女人下头的舔狗是怎么聊天的](douyin/004-可能很快会被下架-让女人下头的舔狗是怎么聊天的.md)（2026-12-17）
+- [网红美女一键复刻 案例展示【墨影717】](douyin/005-网红美女一键复刻-案例展示-墨影717.md)（2026-12-17）
 
 ## [Bilibili 追踪](bilibili/index.md)（1 条）
 
