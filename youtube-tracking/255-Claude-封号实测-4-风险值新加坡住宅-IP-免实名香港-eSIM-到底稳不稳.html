@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude 封号实测：4% 风险值新加坡住宅 IP + 免实名香港 eSIM 到底稳不稳？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Claude 封号实测：4% 风险值新加坡住宅 IP + 免实名香港 eSIM 到底稳不稳？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-13</span><span>追踪视频·ZAIHOUSE</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/EUTt0iGPTeY" title="Claude 封号实测：4% 风险值新加坡住宅 IP + 免实名香港 eSIM 到底稳不稳？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=EUTt0iGPTeY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>ZAIHOUSE 实测一个 eSIM 聚合平台 Kitesim：香港流量加号码、新加坡原生 IP 流量都可拉到 365 天、约每天 0.04 美金，且注册和电话卡免实名。实测中香港号码接码偏弱（只成功关联 Google，WhatsApp 和 TG 都没收到），但新加坡卡在 ping0.cc 显示家庭宽带 IP、风险值 4%、极度纯净的原生 IP，Claude 信用评分 97 分，作者认为配合时区和系统语言后封号概率较低。视频还横向对比了 MeSIM、Eskimo、CSL、CMLink 等新加坡与香港套餐的价格、有效期和适用场景。</p>
+<h2>要点</h2>
+<ul>
+<li>平台只需邮箱、验证码和密码注册，无需身份验证或手机号，电话卡免实名；香港 365 天 15G 带号码约 13.09 美金（约 0.04 美金/天），新加坡 365 天 15G 为 12.8 美金，加拿大虚拟号 1 美金/季度但能否接码看平台。</li>
+<li>香港卡实测（180 天 20G，经 Xesim 激活）：ISP 住宅 IP、纯净度较好，网速约 14 兆；但接码与预期有差距，目前只有 Google 账户关联成功，WhatsApp、TG 均未收到，据称 Wise 和 TikTok 可以但未实测，作者更推荐 CSL 40G 卡作为号码加流量之选。</li>
+<li>新加坡卡实测是核心看点：ping0.cc 显示家庭宽带 IP、风险值 4%、极度纯净、原生 IP，速度约 17–19，Claude 信用评分 97 分；作者估计改好语言时区后可直接上 Claude、被封概率较小（属作者判断，非保证）。</li>
+<li>新加坡套餐对比：MeSIM Singtel 30G/30 天 15 美金（0.5 美金/G，适合短期大流量）；Kitesim 90 天 100G 约 0.58 美金/G；Eskimo 中国 30 天每天 3G 约 0.63 美金/G 且用完无限；365 天档有 MeSIM CMLink 7.5 美金 10G 高速后无限（约 384K，AI 出口走新加坡）和 Kitesim 15G/12.8 美金、20G/15.8 美金。</li>
+<li>购买与使用细节：支持支付宝、代币和银行卡支付，卡可在 App 内续费；设备不支持 eSIM 可用 Xesim 转换卡，若无信号可关闭自动网络选择、手动选运营商（如中国联通）注册。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4721 字</span></summary><div class="transcript"><p>大家好我是zai主理。最近我发现了一个eSIM的聚合平台，它里面的香港流量加号码，365天一年的算到每天只要0.04美金，它有15G的流量而且还可以接码。包括这里面还有新加坡的原生IP流量，也是0.04美金每天，而且时间可以延长到365天。还有加拿大的电话号码只要一美金一季度。如果你对接码有要求的，很多地方其实都是可以用这张卡的。今天就给大家做一下实测。</p><p>首先大家可以打开邀请连接，上面会自动带出我的邀请码。用我的邀请码注册的朋友，我到时候会送一个新加坡的365天的流量，价值12.8美金的免费券，大家可以在平台里去做选购。这里只要注册邮箱验证码密码就能直接注册了，不用任何的身份验证，也不用手机号，而且里面的电话卡都是免实名的。我们就先来注册一下，我们就去收一下验证码，这个很简单，说完验证码就直接进来了。进来以后是这么一个界面，当然大家在手机上下载APP也是可以用的。第一个是号码，第二个是网络。号码这里它是有一个加拿大的号码，性价比是比较高的。我们随便点开一个，它是一个季度只要一美金，这个就适合大家去接码，只不过它这加拿大的号码是虚拟号，所以能不能接呢也是要看平台。</p><p>这里网络这里有这么多网络可以选。当然对我来说比较心水的肯定是新加坡的这个网络，因为毕竟像AI虚拟货币这些它都是畅通无阻的。时间期限最多可以拉到365天，我觉得这个在其他平台我是没有怎么看到过。因为新加坡的如果带号码的话，基本上是不会超过30天的，它这个流量有365天，时间还是比较久，算下来是0.04美金一天。所以如果你是有AI方面的需求，这个套餐就比较合适。网络到时候我也会实测一下，据说是住宅IP纯净度非常高，跟之前我带大家白嫖的Eskimo的网络应该是同一条。另外像美国的这个流量，这个就比较贵了，365天15G是17.8美金，当然对美国流量有需求的，大家也可以自行购买。包括台湾的网络，台湾的网络AI和虚拟货币支持也是比较好，像台湾也刚刚上了Muse Claude，所以台湾的网络也可以去选购，但整体的价格应该是不便宜的。英国的网络也可以注册英国公司，wise、iFast之类的都可以去选择。</p><p>这里有一个最特别的是什么是香港。香港是唯一一个又有流量又有号码，有这么一个套餐。它像这个365天15G，又带号码是0.04美金一天。大家看吧，我右边一直放了一个这样的窗口，这个窗口是跟大家之前介绍过的CSL 40G套餐的这么一个窗口。这个MeSIM也是一个不要任何实名认证的、可以在国内直接激活的这么一个平台。它这个跟这个非常像，它也是365天有数据有通话，还有能收到消息就是能接。它的数据支持，这里它是有4个国家，这个是有10个国家，10个国家和地区可选。它这里还有一个是什么，我们看一下，它的40G流量是，15G流量是在中国内地、澳门和台湾三区共享的。所以这样算下来，跟我们365天15G是基本上一模一样的这么一个套餐，只不过价格它是需要16.77，而我们的Kitesim是只要13.09。对于单论这个价格性价比上来说，你如果只是在国内使用，这个价格是更划算的。我也买了一张这个，到时候也去实测一下它的电话号码注册和IP这个到底是怎么样的。</p><p>当然这个网站有其他的更多的号码。如果你是要做一个日本电话号码加流量套餐的话，可以选择这个Rakuten的，它能收短信还有无限流量。或者像CMLink的这个，无限流量的也只要7.5美金，而且它是分流的，AI分流到新加坡，只不过限速以后它的速度是非常慢的，基本上是用不了。另外像这个英国号码，它这里也有，这个我之前都做过实测，大家也可以去看一下。另外是这张CSL 30G的这张卡，它是纯粹的一张保号卡，它是没有数据的，这个数据国内是用不了的，流量需要去香港使用，但是去香港使用就需要实名。所以这张卡现在应该涨价了，我那个时候评测的时候只要7.5美金，是可以用一年再续一年的，现在是8.75美金了。这个你只是纯粹的想一张保号卡的话，这个更合适。我们今天这里是又有电话号码又有流量，所以你也不会去折腾VPN，也不用去折腾VPN，这个就可以直接打开流量，就能无线上网了，随时随地，而且它支持10个国家。当然你有VPN的免费需求，我最近做了两期免费的白嫖VPN节点的这样的视频，大家有兴趣可以去看一下。</p><p>做一下实测，我们可以看一下它的购买方式。我看了一下，最便宜如果按流量最便宜算的话，这个180天20G的是最便宜的，那算下来就是0.5美金一个G，不过这时间是比较短。但是我问一下官方客服，它这个卡是可以续费的，在APP里面直接续费的。我想这个用这个20G的流量，我就先买一张这个试一下。然后我们可以看一下它的支付方式，它可以选择支付宝，然后可以选择代币，然后也能选择银行卡支付。银行卡支付，我最近测了接下来这么多卡，我觉得境外支付最方便的是新加坡的MPChat卡这张卡，包括eBay都能支付，ebay、AI我都是用这张卡支付的。这个我到时候再会单独出一期做一下比较。代币像虚拟货币，如果大家有也可以在这支付。支付宝支付，因为对我们来说是最方便的。另外还有一个香港支付宝，它也是免实名的，我也注册下来的，这个可以绑大家的U卡，或者是绑国内的Visa卡，都可以选择用这个支付。</p><p>我这张香港的电话号码180天20G的已经买下来了。大家可以直接在eSIM的手机上激活。如果没有eSIM，我是把这张卡放到了我的鸿蒙平板上，就去用这张卡了。如果你的设备不支持原先的eSIM也没有关系，可以用这个Xesim的转换卡。如果你们这里需要购买的话，输入我的优惠码zaihouse，是可以直接打九折。我就直接去用我的Xesim来做一下激活。那我就转到了我的平板上，我们就打开我平板上的Xesim，然后我们找到我们的卡，我先加一下我们刚刚买的这张卡。那扫到了就正在下载，稍等一下，我改下备注吧，然后可以保存。我们把之前的这张卡的流量先关掉，然后我们把这张刚加的Xesim的卡打开。那它直接打开了，我们去把流量打开，它现在有信号了，有网络的，我们就去测一下它目前的IP纯净度怎么样。我们再看一下，它是ISP的住宅IP，它的IP纯净度还是比较好的，只不过香港的IP你AI可能也搞不了，正常上网就是做一个普通的科学上网的工具去使用也不错，而且它带了个电话号码。我们顺便再来测一下它的网速大概是多少。测完了目前是14兆，这个网速那就是刚刚及格的高清的4K的网速。</p><p>我刚测一下这张卡注册很多APP还是收不到信息，目前只收到了Google的，WhatsApp和TG都没有收到。这样看这个香港号码跟我的预测还是有点差距的，毕竟它很多地方都不能注册成功，目前只有Google账户关联成功了。然后据说是wise和tiktok是可以的，我也不去实测了。如果大家想要一个又带电话号码又带流量的，我还是推荐大家买这个CSL的这一张。不过香港的流量纯净度还是比较高的，做一个日常的上网用还是比较合适的。</p><p>那当然接下来就是我这个最心水的新加坡的流量卡。所以我要去买了一张新加坡的流量卡，这个15G，365天15G的流量卡，剩下来大概是0.7-0.8吧每g。那我就测一下这个，传闻这张新加坡卡的IP纯净度非常高，是直接可以开AI的，我们就来试测一下。那同样我也转到我的手机上，用Xesim把这张卡加到我们平板上的测试。那同样也是用Xesim去扫，这个步骤我就跳过了，刚才已经做过了。如果大家的这个信号出不来，可以把自动网络选择关掉，自动网络选择关掉以后就可以选一个运营商，然后到上面去手动注册。比如说我刚刚选了，我选了中国联通，它马上就注册有信号了。那我们就去测一下它的IP。我用这个ping0.cc，这里信息更多一些，过一个人机验证，然后我们就可以看一下它的网络纯净度了。这个果然跟网传的一样，它的网络纯净度非常高，家庭宽带IP风险值4%，极度纯净，原生IP，然后跨境电商、AI什么的都适合。然后我们再去测一下速度，这个速度测出来也非常优秀，17、19。最后我们去测一下Claude的信用评分，97分非常高。只要我们把语言时区如果改一改的话，直接就能上Claude了，我估计被封的概率应该也会比较小。这个就是给大家带来的实际测试的这张卡的纯净度、IP和速度。</p><p>最后也给大家做一下总结。如果你就是想要一个纯净的新加坡原生IP的，推荐大家这几张卡。第一个是MeSIM的，有个Singtel 30G、30天的这么一张卡，15美金算下来价格是0.5美金每G，但是它时间有效期比较短，只有30天，短期需要大流量的可以选择这个。第二个就是我们Kitesim的新加坡，有个90天的100G的卡，这个是你流量需要用的比较多，而且是三个月之内用完，100G算下来价格是0.58美金每G，时间是90天。然后是Eskimo中国30天的卡，它是每天3GB无限量的，如果你都用完的话就是90G，每个月可以用90G，时效也是30天，折算的话是0.63每G，但是它用完以后是无限流量的。如果你需要短时间的流量比较多的，也可以选择这张卡。</p><p>接下来几张就是365天的了，时间又比较长，而且价格相对比较低。MeSIM的CMLink这张大陆和澳门两个地区版的，它是7.5美金，时效也是365天，它是10G的高速流量，用完以后是无限流量，无限流量的实测速度下来大概是384K左右，单流量价是0.75美金，但是它是无限流量的，而且官方是支持AI出口的，AI出口走的就是新加坡的流量，这个也是可以去做一个选择，但是它流量确实是比较少的，用完以后速度也比较慢，打开图片也不是很顺畅，就是正常的跟AI对话、聊天做任务这种还OK。最后就是Kitesim的两张新加坡的365天，一张15G一张20G。15G就是我买的12.8美金，15G的流量算下来是0.85。还有一张是365天20G流量的，算下来可能更划算，是15.8美金，则算下来是0.79美金每G。</p><p>如果你就想要一张香港流量卡带号码的，我还是推荐大家去买CSL的40G的这张卡。我们Kitesim的这张卡也可以用，但是它能注册的APP不算多，流量是比较纯净的。当然像谷歌、TikTok网传基本上都是可以注册的，大家也可以去做一些比较多的尝试。我接下来也会去做一些尝试，如果有新的可以注册的APP出来的话，我也会持续的在博客和评论区去做更新。</p><p>今天最重要还是给大家介绍了这个聚合平台。它是有美国号码和加拿大号码的，加拿大号码是虚拟号，但是它只要一美金一个季度，价格非常便宜，如果有加一的接码需求是非常适合的。其他的流量包括新加坡的流量是非常纯净的，而且算到每天只要0.04美金，这个价格也非常合适。如果是要做这些AI的纯净度要求很高的，比如说不想Claude被封的，配合一个时区，配合一个系统语言，基本上就可以做到防封了。另外像香港、美国、英国、马来西亚、台湾、日本、韩国、菲律宾、加拿大、印尼和德国，都可以去买他们的原生流量可以使用。香港还有电话号码，虽然他们注册的不多，但是也是一个香港号码。所以这个就是今天给大家带来的这么一个聚合网站和一些流量和保号卡的一些对比，希望对大家有所帮助。</p><p>那最后给大家放一个小福利，通过我的邀请链接注册的朋友，到时候我会给大家随机抽奖送一份流量套餐，基本上你任何国家都能选，但是应该是最便宜的套餐。比如说美国的大概是这个10块8的，如果是新加坡的应该能送到10块8的，具体我跟客服在沟通，会做一个这样额外的福利送给大家。那如果对你有帮助，也希望大家一键三连。那今天就先讲到这里，大家好我是zai主理，我们下次再见。</p></div></details>
+</article>
+<div class="pager"><a href="254-China-s-Most-Vibrant-Ancient-Market.html">← China’s Most Vibrant Ancient M</a><a href="256-古罗马老街-blender-建模-我的GPT-6-3-Astra-翻车了.html">古罗马老街 blender 建模，我的GPT-6.3 Ast →</a></div>
+<footer>更新时间：2026-12-18 10:59 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
