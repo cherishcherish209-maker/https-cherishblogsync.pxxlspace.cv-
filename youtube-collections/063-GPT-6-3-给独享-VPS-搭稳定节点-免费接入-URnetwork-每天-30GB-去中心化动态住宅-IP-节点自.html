@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPT-6.3 给独享 VPS 搭稳定节点：免费接入 URnetwork 每天 30GB 去中心化动态住宅 IP，节点自由切换 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>GPT-6.3 给独享 VPS 搭稳定节点：免费接入 URnetwork 每天 30GB 去中心化动态住宅 IP，节点自由切换</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-15</span><span>节点/代理/IP</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ks3ur3Kmzvc" title="GPT-6.3 给独享 VPS 搭稳定节点：免费接入 URnetwork 每天 30GB 去中心化动态住宅 IP，节点自由切换" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ks3ur3Kmzvc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者演示用 Codex（视频中称 GPT-6.3）按博客里的部署提示词，在一台 Vultr 日本 VPS 上自动搭好带域名与 HTTPS 的节点和管理后台，并把免费的 URnetwork 动态住宅 IP 作为后置代理出口接入，可在面板里按国家切换并同步到 Clash 订阅。实测也暴露了免费共享池的不稳定：选泰国节点却测出高风控的德国 IP，作者建议优先选节点较多的美国地区，不满意就重新切换。</p>
+<p>频道：AI 玩家 Kevin（@aiplayerkevin）</p>
+<p>收集日期：2026-12-15</p>
+<h2>要点</h2>
+<ul>
+<li>前置准备：演示在 Vultr 开 Shared CPU 日本机房 VPS，6 美元/月、按小时计费，系统选 Ubuntu，已有 VPS 可跳过；另需提前准备一个用 Cloudflare 托管的域名或子域名。</li>
+<li>部署方式：把博客部署提示词、VPS 公网 IP 与账密、域名一起交给 Codex，确认 Cloudflare 授权后自动部署，整套流程约 20 分钟；交付清单是加密 HTML，内含 Clash 订阅地址和三个管理后台入口，作者认为这比 Antigravity、Muse 直接在聊天框输出明文账密更保护隐私。</li>
+<li>三个后台分工：1Panel 是 VPS 可视化总控，通过反向代理加自动 HTTPS 证书访问各面板、不直接暴露端口和 VPS IP，应用商店可一键装 OpenClaw、Hermes Agent、WordPress、Ollama、n8n 等；3x-ui 管理自动生成的入站节点，可复制链接或扫码分享；第三个是作者整理的 URnetwork 接入面板，联动 3x-ui 与内置代理线路。</li>
+<li>URnetwork 接入步骤：在 URnetwork 官网账户设置里创建 API 密钥，填入面板的「管理凭证」验证，之后即可选择国家或地区并「切换并同步」，再把 Clash Verge 订阅导入，在 VPS 原生出口与 URnetwork 动态住宅 IP 节点之间切换。</li>
+<li>实测避坑：后台选泰国、ping0.cc 却测出德国 IP 且风控值很高，作者归因于免费社区共享节点池会混入其他国家的广播 IP 或中转 IP；建议优先选在线节点多、相对干净的美国地区，测出来不满意就回后台重新切一次。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3621 字</span></summary><div class="transcript"><p>[00:16] 这里我们先打开我的个人博客，先去准备一台海外的 VPS。当然你也可以用自己手头的 VPS，如果已经有 VPS 了，这一步直接跳过就行。这里我演示的是在 Vultr 上新开一台 VPS，点进来就能看到注册登录界面，我这里直接用谷歌账号一键登录。登录进来就是 Vultr 的控制台，在左侧 Compute 下面的 Instances 里，我们就能创建一台自己的 VPS。上面这台是我之前开好的澳大利亚 VPS，接着我们点右上角直接新建一台机器。机器类型选 Shared CPU，在下面挑一个适合自己的配置和机房。这里我再新开一台日本机房的机器，它的价格是一个月 6 美金，而且是按小时计费的，月付 6 美金，折合下来每小时 0.01 美金。选好后点进去配置，其他选项保持默认，系统选 Ubuntu 就行，接着点击 Deploy，等它自动把机器创建出来。</p><p>[01:33] 机器创建好之后，我们点进这台 VPS 的详情页，在这里就能看到它的 SSH 连接信息。把 IP 地址和账号密码复制下来，这些连接信息待会都要用到。再回到我的博客页面，把文章里的部署指令复制下来。接下来打开 Codex，这里我用 GPT-6.3 来帮我们部署。如果还没有 GPT 账号，想自己订阅的朋友，可以看看我上期视频，里面介绍了一张支持 USDT 充值的虚拟卡，目前我用的 GPT 账号就是用这张虚拟卡充值的。回到博客往下滑，把这一整段部署提示词复制下来，粘贴到 Codex 的输入框里。接着把刚才那台 VPS 的连接信息填进去，这里我们切回 Vultr 详情页复制一下，先粘贴 VPS 的公网 IP 地址，下面这一项填入它的用户名和登录密码。</p><p>[02:56] 域名这块，最好提前准备一个自己的域名，这里我们还是用 Cloudflare 来托管域名。回到博客，上面放了 Cloudflare 的入口，我直接点博客里的地址进入后台。这里就是我已经托管好的域名，如果还没有域名的朋友，可以点这里去免费申请一个。获取免费域名并托管到 Cloudflare 的详细教程，在我往期视频里有，我会把视频链接放到简介区，这里就先略过这一步演示。我直接把 Cloudflare 上的域名复制下来，粘贴到 Codex 里，顺便告诉 Codex，这里直接用这个子域名进行部署。补上这几句说明，让 Codex 帮我部署整个项目，它就会按照博客里的流程自动往下跑。可以看到 Codex 已经发起了 Cloudflare 登录授权，浏览器自动弹出了 Cloudflare 的授权页面，我们直接点击确认授权就行。授权完成后，回来告诉它已经确认好了。这里我的博客文章链接出了点小状况，我直接把文章截图发给了它，因为这篇文章目前还是私有状态，Codex 是读取不到的。</p><p>[04:30] 趁着部署的间隙，我先介绍一下 URnetwork。这个就是我自己整理开源的 URnetwork 接入 VPS 小项目，它可以把你的 URnetwork 账号数据接入到 VPS 里，放进 VPS 之后，统一做成后置代理出口，思路跟我往期视频里接入 VPNGate 类似。整套流程跑下来大概花了 20 分钟，现在 Codex 已经全部部署完成了。下面这份就是它生成的交付清单，我们直接点开这份交付清单看一下。输入解锁密码，把交付清单解密打开，打开就能看到完整的 Clash 订阅地址了，还有三个管理后台的入口和账号密码。Codex 的细节处理得确实很到位，像我之前用 Antigravity 部署的时候，它在隐私保护这块就没有这么细心，会直接在聊天框里把明文账号密码全部打出来，包括我之前用 Muse 做部署也是一样。而 Codex 专门生成了一个加密的 HTML 文件，专门用来隔离和保护你的账号隐私，这一点我觉得做得非常好。</p><p>[06:02] 接下来我们挨个打开后台看一看。填好 AI 给的账号密码，点击登录。这里提示安全入口出错，是因为浏览器带了旧缓存，我们重新复制一下刚才的完整入口链接再进，现在就登录成功了。大家看到的这个界面就是 1Panel 管理面板，点开网站列表，就能看到刚建好的这几个面板站点。它相当于是整台 VPS 的可视化总控后台，你部署的所有项目都会集中在这里展示。我们给 Codex 的提示词里，让它配好了反向代理，也就是通过 1Panel 来代理这些本地端口，同时还会自动帮你配置好 HTTPS 证书。这样平时访问后台会安全很多，而且全程都走域名访问，不会直接暴露你的真实端口和 VPS IP 地址，日常用起来也更放心。1Panel 的应用商店里还有不少实用工具，平时可以顺手装一下，比如这里的 OpenClaw，还有旁边的 Hermes Agent，包括搭个人博客的 WordPress，都能在这儿一键安装。像 Ollama 这些模型工具也都有，如果你想配 AI 中转站或者 n8n 工作流，同样可以直接在这里一键安装。有了 1Panel 面板，后续扩展各种服务都很方便。这里的 CLIProxyAPI 和 AList，我之前也出过教程，以前我是在自己本地电脑上安装的，现在如果你想装到你的 VPS 里，也是完全可以的。感兴趣的朋友可以自己翻一翻商店，看看哪些适合你。</p><p>[08:08] 接着我们来看第二个平台，也就是 3x-ui。同样先从交付单里复制账号和密码，填入账号密码后点击登录。进来后在入站列表这里，就能看到我们刚建好的节点，这几个节点都是按我们的提示词自动生成的，平时可以直接在这里管理它们。想分享或导入其他设备，直接复制链接或者扫码都没问题，点这里就能直接弹出二维码。这个面板还有不少进阶功能，感兴趣的话可以自己摸索一下，或者直接让 AI 帮你操作。它本身也是一个口碑很好的开源项目，我们打开它的 GitHub 主页看一眼，在 GitHub 上已经有 51.7k 的 Star 了，算是一个非常知名的开源项目，主要就是用来搭建和管理代理节点的。</p><p>[09:03] 第三个后台，就是我整理的这个开源项目，它的作用就是把 URnetwork 的代理接入到这台 VPS 里。下面我们打开 URnetwork 的官网，就是这个 URnetwork，我之前也专门介绍过。如果你想看它的详细注册和使用教程，可以直接回看我之前做的这一期视频，那期视频就是专门讲 URnetwork 使用方法的。另外我给这套 URnetwork 接入系统做了一次界面和链路优化，因为当时我的 Codex 额度刚好用完了，所以我把整份部署文档复制了下来，粘贴到 Antigravity 里，让它接着帮我优化和部署。我们直接来看看优化后的结果，复制面板链接，在浏览器里打开它，这个是之前的老版本，优化后的新版本是这个样子。这里我重新登录一下，因为第一版的配置稍微有点繁琐，优化后我直接沿用了之前部署好的登录密码。这里直接复制登录密码，回到优化后的新版面板登录，登录进来就是这个样子。它直接联动了 3x-ui 和内置的代理线路，右上角这里可以看到 URnetwork 的凭证状态。首次使用还没有凭证时，需要先在这里验证一下，因为我之前填过，优化时它默认帮我保留下来了。如果你是第一次配置，需要先去 URnetwork 官网复制密钥：登录官网后，先点进打开应用，再点左侧的账户设置，往下翻找到「API 密钥」这一项点进去，随便填个名称，创建一个新的 API 密钥。把生成的 API 密钥复制下来，粘贴到面板的「管理凭证」里。验证成功后，就能在下面自由切换想要的国家和地区了。比如这里我先选泰国，点击「切换并同步」，提示已经同步成功。接着我让 Antigravity 把最新的 Clash Verge 订阅地址发给我，复制链接，直接导入到 Clash Verge 里。选中刚导入的订阅，就能看到分好的出口分组了，右边这里就是 URnetwork 的动态住宅 IP 节点，想走住宅出口的时候直接点它。这里我们从原本的 VPS 原生出口，切到 URnetwork 节点上，切好后打开 ping0.cc，刷新测一下当前的 IP。</p><p>[11:56] 这里有个实测情况，得跟大家说明一下。刚才我在后台选的是泰国的节点，但实际测出来却是德国的 IP，而且这一条的风控值非常高。我直接让 AI 帮我排查了一下原因，主要是 URnetwork 本身属于免费社区共享节点池，某些地区的池子里会混入其他国家的广播 IP，或者是中转 IP。遇到这种情况，建议直接回后台重新切一次代理。这一次我们换着切一次美国的节点，美国的节点数量比较多，面板里可以看到，美国的在线节点比其他地区多得多。平时要用的话，还是优先选美国的节点会稳一些，整体测下来也会相对干净一些。虽然也可能会碰到广播 IP，不满意的话直接在后台再切一下就行。</p></div></details>
+</article>
+<div class="pager"><a href="062-注册就送100美元的美国免费主机smolmachines-4核CPU-8GB内存-20G磁盘带root权限-可绑定自定义.html">← 注册就送100美元的美国免费主机smolmachines：4</a><a href="064-VPS-3X-UI搭建自己的节点完整教程-购买-装面板-建节点-从电脑端到IOS端和Android端都能使用-操作简单-.html">VPS+3X-UI搭建自己的节点完整教程｜购买、装面板、建节 →</a></div>
+<footer>更新时间：2026-12-19 23:32 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
