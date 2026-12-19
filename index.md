@@ -1,28 +1,28 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-19 23:32 CST
+更新时间：2026-12-19 23:36 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（84 条）
+## [YouTube 收集](youtube-collections/index.md)（86 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [不用买服务器！这个开源网站统计工具太实用了，Cloudflare 免费搭建，数据自己掌控！](youtube-collections/001-不用买服务器-这个开源网站统计工具太实用了-Cloudflare-免费搭建-数据自己掌控.md)（2026-12-18）
-- [别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN](youtube-collections/002-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md)（2026-12-19）
-- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](youtube-collections/003-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19）
-- [Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token](youtube-collections/004-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md)（2026-12-19）
-- [一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2](youtube-collections/005-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md)（2026-12-19）
+- [7X24小时在线直播分享免费节点，高速稳定，只需扫一扫，永久免费FREE VPN，V2RAY，Shadowsocks，Clash，QR code scanning，24/7 Live stream](youtube-collections/001-7X24小时在线直播分享免费节点-高速稳定-只需扫一扫-永久免费FREE-VPN-V2RAY-Shadowsocks-C.md)（2026-01-09）
+- [【黑暗网络】最详细进入暗网方法大全，互联网中的罪恶都市，什么是暗网？暗网有多恐怖？Tor网络和黑暗网站的区别|dark web windows/mac/linux/ios/android进入洋葱网络](youtube-collections/002-黑暗网络-最详细进入暗网方法大全-互联网中的罪恶都市-什么是暗网-暗网有多恐怖-Tor网络和黑暗网站的区别-dark-w.md)（2025-06-08）
+- [不用买服务器！这个开源网站统计工具太实用了，Cloudflare 免费搭建，数据自己掌控！](youtube-collections/003-不用买服务器-这个开源网站统计工具太实用了-Cloudflare-免费搭建-数据自己掌控.md)（2026-12-18）
+- [别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN](youtube-collections/004-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md)（2026-12-19）
+- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](youtube-collections/005-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（377 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（378 条）
 
-追踪 77 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 78 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [三少科技（@san-shao）](youtube-tracking/001-三少科技-san-shao.md)（2026-12-19）
-- [婁哥教你學 AI | Lou Teaches AI（@louteachesai）](youtube-tracking/002-婁哥教你學-AI-Lou-Teaches-AI-louteachesai.md)（2026-12-19）
-- [八戒哥科技（@bajiegekeji）](youtube-tracking/003-八戒哥科技-bajiegekeji.md)（2026-12-19）
-- [路飞AI 每日免费额度与优惠（@lufeiai）](youtube-tracking/004-路飞AI-每日免费额度与优惠-lufeiai.md)（2026-12-19）
-- [影享者YingJoy（@yingxiangzhe-yingjoy）](youtube-tracking/005-影享者YingJoy-yingxiangzhe-yingjoy.md)（2026-12-19）
+- [Learn Muse（@learn_muse）](youtube-tracking/001-Learn-Muse-learn_muse.md)（2026-12-19）
+- [Sir Kyun（@sirkyun）](youtube-tracking/002-Sir-Kyun-sirkyun.md)（2026-12-19）
+- [小何爱分享（@xiaoheai）](youtube-tracking/003-小何爱分享-xiaoheai.md)（2026-12-19）
+- [深空AI实测局（@shenkongai_lab）](youtube-tracking/004-深空AI实测局-shenkongai_lab.md)（2026-12-19）
+- [八戒哥科技（@bajiegekeji）](youtube-tracking/005-八戒哥科技-bajiegekeji.md)（2026-12-19）
 
 ## [每日 YouTube 推送](daily-push/index.md)（319 条）
 
