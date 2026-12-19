@@ -1,21 +1,30 @@
 {
- "generatedAt": "2026-12-19 23:23 CST",
+ "generatedAt": "2026-12-19 23:27 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
   "youtube-collections": {
    "title": "YouTube 收集",
    "description": "cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。",
-   "count": 82,
+   "count": 83,
    "items": [
+    {
+     "title": "别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN",
+     "url": "https://www.youtube.com/watch?v=-IQlIj_xhYc",
+     "date": "2026-12-19",
+     "summary": "本期介绍一款名为“住宅守护（Residential Guardian）”的开源免费工具，称安卓手机即可一键切换日本、韩国、美国等地区的住宅宽带IP，无需购买住宅代理且不限流量。视频全程演示下载、安装与WARP配置，并实测IP类型、纯净度、风控值、共享人数、下载速度及ChatGPT、Gemini、Netflix、X等网站的访问情况。简介同时提醒，节点来自志愿者共享，数量、速度、稳定性和可用地区可能变化，实测速度不代表所有用户都能达到。",
+     "category": "节点/代理/IP",
+     "page": "youtube-collections/001-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.html",
+     "md": "youtube-collections/001-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md"
+    },
     {
      "title": "太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard",
      "url": "https://www.youtube.com/watch?v=aELbpqOEUNk",
      "date": "2026-12-19",
-     "summary": "本视频汇总24国公益免费WireGuard节点，涵盖台、港、日、美、英等地，并围绕原生IP用于AI、Telegram等场景进行实测介绍。内容对比Route64、GetIP、GhostTunnel、Karabro、HE五大免费平台，重点演示Route64的IPv6隧道申请与配置，以及MTU、DNS64等设置。适合想在v2rayN、Clash或小火箭中使用免费节点，并需要更换IP、切换国家或做多端配置的读者参考。",
+     "summary": "本期汇总博主近期测试的五款公益免费 IPv6 隧道/WireGuard 节点（标题称 24 国），重点演示台湾节点与英/波/美不限流量服务的注册、创建隧道和导入配置。核心难点是 IPv6 隧道访问 IPv4 站点需改用博客提供的 10 个 NAT64 DNS，并逐一打通电脑 V2RayN、WireGuard、Clash（离线转换 YAML）、Telegram 及手机 V2RayNG、Karing，实测 Google、X、YouTube、Gemini、ChatGPT、Grok、TikTok 可用，台湾 IPv6 纯净度 4%、另一节点 8%。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/001-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.html",
-     "md": "youtube-collections/001-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md"
+     "page": "youtube-collections/002-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.html",
+     "md": "youtube-collections/002-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md"
     },
     {
      "title": "Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token",
@@ -23,8 +32,8 @@
      "date": "2026-12-19",
      "summary": "演示经免费网页代理（节点选以色列）打开muse.ai，用自建域名邮箱收验证码注册Muse，全程无须人机校验和年龄认证，并称已支持生成30秒视频。随后教用DNSHE免费域名托管到Cloudflare、让AI工具通过CLI部署开源域名邮箱项目，再用新邮箱注册并填旧号邀请码，使新旧号各得10亿Token。",
      "category": "未分类",
-     "page": "youtube-collections/002-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.html",
-     "md": "youtube-collections/002-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md"
+     "page": "youtube-collections/003-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.html",
+     "md": "youtube-collections/003-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md"
     },
     {
      "title": "一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2",
@@ -32,8 +41,8 @@
      "date": "2026-12-19",
      "summary": "八戒哥演示开源项目「筋斗云 V2」：在一台 1 核 1G 的免费 VPS（如甲骨文）上部署，从 VPN Gate 志愿者节点池挑住宅节点，最多开出 8 个不同国家的住宅 IP 代理出口（本期实演 6 个，端口 7928–7933），解决指纹浏览器多窗口共用同一 IP、隔离失效的问题。视频完整走了一遍两种安装方式（交给 AI 或手动粘贴三行命令）、每个出口单独锁国家挑 IP、纯净度与共享风险的看法，以及 Scamalytics Key 的申请填写，最后把六个出口逐一填进指纹浏览器实现一窗一 IP。",
      "category": "未分类",
-     "page": "youtube-collections/003-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.html",
-     "md": "youtube-collections/003-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md"
+     "page": "youtube-collections/004-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.html",
+     "md": "youtube-collections/004-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md"
     },
     {
      "title": "codex + story-studio，短视频制作，完整实测教程",
@@ -41,8 +50,8 @@
      "date": "2026-12-19",
      "summary": "三少科技完整实测开源工具 StoryStudio 与 Codex 配合制作历史类短视频的全流程：从选题、钩子、800字脚本、MiniMax配音，到批量生成20张分镜图并导出带运镜的剪映草稿，做出一条3分55秒的苏轼故事视频。看点在于把赚钱案例、实际耗时与单条成本（远低于传言的15元）都算清楚，并提醒生图慢、配音需自备、开源协议禁商用转售等坑。",
      "category": "未分类",
-     "page": "youtube-collections/004-codex-story-studio-短视频制作-完整实测教程.html",
-     "md": "youtube-collections/004-codex-story-studio-短视频制作-完整实测教程.md"
+     "page": "youtube-collections/005-codex-story-studio-短视频制作-完整实测教程.html",
+     "md": "youtube-collections/005-codex-story-studio-短视频制作-完整实测教程.md"
     },
     {
      "title": "别再折腾学生认证了 | Google AI Pro 官方最低1折 $1.99 | 13元/月起，免学生认证 | 日区平替方案 | 含刷不出排查与避坑 | Gemini Neon / Carbon",
@@ -50,8 +59,8 @@
      "date": "2026-12-19",
      "summary": "Whyke 介绍一种免学生认证开通 Google AI Pro 的官方优惠方案：通过苹果设备在 Google One 里走内购，运气好可刷到 1 折 $1.99/月（约 13 元，多为优惠 1 个月），多数账号能拿到 2.5 折 $4.99/月、优惠 3 个月，原价为 $19.99/月。视频用 4 个账号实测不同优惠档位，并讲解刷不出优惠的排查方法与付款避坑，提醒该优惠有期限、到期需换号并取消自动续费。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/005-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.html",
-     "md": "youtube-collections/005-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md"
+     "page": "youtube-collections/006-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.html",
+     "md": "youtube-collections/006-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md"
     },
     {
      "title": "全球首创多功能Muse面板！337域名批量授权txt两招续集，别人没有就我们有",
@@ -59,8 +68,8 @@
      "date": "2026-12-17",
      "summary": "本期讲用一份含 337 个域名的 Allow-Sites.txt 清单为多 Muse 批量授权：同一指令下老二因是成员转述而退回、老五因触及授权边界而停放请示、老大亲自实测 5 个新域名全部打开且未弹授权卡。看点在于把「认令牌不认转述」的授权归属讲清，并给出主人令牌下令、成员按边界逐个执行、结果回传中枢汇总的三步流程。",
      "category": "未分类",
-     "page": "youtube-collections/006-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.html",
-     "md": "youtube-collections/006-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.md"
+     "page": "youtube-collections/007-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.html",
+     "md": "youtube-collections/007-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.md"
     },
     {
      "title": "白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连",
@@ -68,8 +77,8 @@
      "date": "2026-12-17",
      "summary": "八戒哥科技演示用 Kaggle 免费双 T4 GPU 部署 MiniMax H3 的小白全流程：先用谷歌账号注册 Kaggle 并完成手机号验证（不验证开不了双卡），再把项目复制到自己账号、选 GPU T4 x2 并开启网络后 Run All 部署。部署完成后通过 Cloudflare 链接进入生成页面，先用 384P 生成预览、确认后再 Upscale 到 720P，下载成品后停机省配额。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/007-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.html",
-     "md": "youtube-collections/007-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md"
+     "page": "youtube-collections/008-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.html",
+     "md": "youtube-collections/008-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md"
     },
     {
      "title": "Telegram搜索教程：资源那么多为什么你搜不到？3个Telegram搜索机器人推荐（极搜替代）｜Telegram怎么搜索群组｜谛都山Didushan",
@@ -77,8 +86,8 @@
      "date": "2026-12-14",
      "summary": "视频解释 Telegram 搜不到资源的原因在于自带搜索只适合按唯一用户名精准找人、找群，中文名称搜索适配差；只知道资源关键词时，需要用第三方搜索机器人检索其收录的公开群组和频道。作者以“快搜”为例演示了关键词搜索、群组导航和按视频/文件/图片筛选，并推荐极搜倒闭后可互补使用的 3 个免费中文搜索机器人（链接在博客和视频下方）。",
      "category": "未分类",
-     "page": "youtube-collections/008-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.html",
-     "md": "youtube-collections/008-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.md"
+     "page": "youtube-collections/009-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.html",
+     "md": "youtube-collections/009-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.md"
     },
     {
      "title": "Your Inbox Is Not A To Do List",
@@ -86,8 +95,8 @@
      "date": "2026-12-18",
      "summary": "这条 33 秒短视频点出收件箱的痛点：它冒充待办清单却做得很差，真正要做的两三件事被收据、简报、物流通知和伪装成闲聊的请求埋没。人们只能反复滚动、重读、把重要邮件开着标签页，到午饭时邮件堆更大，真正的行动仍藏在里面。",
      "category": "Muse/自动化",
-     "page": "youtube-collections/009-Your-Inbox-Is-Not-A-To-Do-List.html",
-     "md": "youtube-collections/009-Your-Inbox-Is-Not-A-To-Do-List.md"
+     "page": "youtube-collections/010-Your-Inbox-Is-Not-A-To-Do-List.html",
+     "md": "youtube-collections/010-Your-Inbox-Is-Not-A-To-Do-List.md"
     },
     {
      "title": "开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点",
@@ -95,8 +104,8 @@
      "date": "2026-12-18",
      "summary": "视频介绍基于 sing-box 内核的代理软件 Throne，它内置 Cloudflare WARP 免费节点，无需注册、部署 Pages 或优选 IP，一键生成 WireGuard 与 MASQUE 两种协议的节点即可使用。作者实操了下载安装、生成并逐个添加 WARP 节点、测速启动，再导入机场订阅，并用远程路由配置加 GeoSite 规则集做自定义分流，让 YouTube、Google、AI 等流量走不同节点。结论是免费节点适合刷视频、推特或作备用，AI、跨境等对 IP 要求高的场景仍应搭配机场或自建节点，且 Throne 的菜单与分流设置门槛较高。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/010-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.html",
-     "md": "youtube-collections/010-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.md"
+     "page": "youtube-collections/011-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.html",
+     "md": "youtube-collections/011-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.md"
     },
     {
      "title": "比官方 WARP 更强！Usque 手机端实测：永久免费、免折腾、直连原生住宅 IP！",
@@ -104,8 +113,8 @@
      "date": "2026-12-14",
      "summary": "应观众要求演示 Usque（Cloudflare WARP 的第三方客户端，GitHub 开源项目 USQUE-APP）在安卓手机上的用法：经 GitHub Releases 下载安装（安卓 8.0+，不懂架构选 universal 通用包），自动创建免费账号一键连接，出口自动落到哈萨克斯坦、可正常开 YouTube。视频重点讲链式代理：直连时国内 IP 纯净度差，需在 Proxy→Chain Proxy 里叠出口——可用免费 ProtonVPN（出口瑞士，非原生住宅 IP），或从 VPNGate 挑会话少、支持 UDP 的服务器下载带 IP 的 .ovpn 配置导入，出口切到日本原生住宅 IP，永久免费、慢了就多下几个配置换。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/011-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.html",
-     "md": "youtube-collections/011-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.md"
+     "page": "youtube-collections/012-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.html",
+     "md": "youtube-collections/012-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.md"
     },
     {
      "title": "德国公益组织全球免费VPN节点进阶教程｜高纯净 IP＋进阶玩法＋全平台支持（含苹果）",
@@ -113,8 +122,8 @@
      "date": "2026-12-17",
      "summary": "这是上一期 Route64 免费节点教程的进阶篇，重点解决国内用户连上 WireGuard 后谷歌、YouTube 打不开的问题，原因是默认 DNS 不适合大陆使用，需要在配置里手动添加作者提供的 DNS。视频还演示了安卓手机上用 WireGuard 扫码导入隧道的方法，并说明苹果手机同理。作者同时提醒该 IP 存在送中/重定向，不建议用于跨境养号运营。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/012-德国公益组织全球免费VPN节点进阶教程-高纯净-IP-进阶玩法-全平台支持-含苹果.html",
-     "md": "youtube-collections/012-德国公益组织全球免费VPN节点进阶教程-高纯净-IP-进阶玩法-全平台支持-含苹果.md"
+     "page": "youtube-collections/013-德国公益组织全球免费VPN节点进阶教程-高纯净-IP-进阶玩法-全平台支持-含苹果.html",
+     "md": "youtube-collections/013-德国公益组织全球免费VPN节点进阶教程-高纯净-IP-进阶玩法-全平台支持-含苹果.md"
     },
     {
      "title": "2026最新实操！甲骨文云(Oracle Cloud)注册+免费获取VPS+保姆级VPN节点搭建教程",
@@ -122,8 +131,8 @@
      "date": "2026-10-19",
      "summary": "频道「多伦多不多了」这期以全程录屏方式，手把手演示2026年注册甲骨文云（Oracle Cloud）、获取永久免费VPS并搭建专属VPN节点的完整流程。看点在于针对注册易被拒、端口不通等问题，分享卡种与IP环境等避坑经验，以及安全组、防火墙放行和一键脚本搭建方法。不过作者本次使用的是哈萨克斯坦本地移动数据与当地BCC银行借记学生卡，想照做的人需先评估自身注册条件是否匹配。",
      "category": "未分类",
-     "page": "youtube-collections/013-2026最新实操-甲骨文云-Oracle-Cloud-注册-免费获取VPS-保姆级VPN节点搭建教程.html",
-     "md": "youtube-collections/013-2026最新实操-甲骨文云-Oracle-Cloud-注册-免费获取VPS-保姆级VPN节点搭建教程.md"
+     "page": "youtube-collections/014-2026最新实操-甲骨文云-Oracle-Cloud-注册-免费获取VPS-保姆级VPN节点搭建教程.html",
+     "md": "youtube-collections/014-2026最新实操-甲骨文云-Oracle-Cloud-注册-免费获取VPS-保姆级VPN节点搭建教程.md"
     },
     {
      "title": "独立站4｜用AI一句话复刻任意同行独立站：买服务器、装Skill、Stripe收款全流程，一行代码不写，连上服务器27分钟网站上线",
@@ -131,8 +140,8 @@
      "date": "2026-12-16",
      "summary": "本期是「稳定使用Claude，搭建整套跨境出海系统」独立站第4期，演示把同行网站网址发给Claude，在自己的服务器上复刻出含首页、分类、商品页、购物车和后台的商城。视频从在Hostinger买VPS、领免费域名、装「独立站复刻」Skill走起，依次验收、换成自己的店名和商品、绑域名开HTTPS，并接Stripe用测试卡下单付款。作者称这次从连上服务器到网站能打开用了27分钟，全程一行代码没写，适合想零代码快速上线独立站的人参考。",
      "category": "未分类",
-     "page": "youtube-collections/014-独立站4-用AI一句话复刻任意同行独立站-买服务器-装Skill-Stripe收款全流程-一行代码不写-连上服务器27分.html",
-     "md": "youtube-collections/014-独立站4-用AI一句话复刻任意同行独立站-买服务器-装Skill-Stripe收款全流程-一行代码不写-连上服务器27分.md"
+     "page": "youtube-collections/015-独立站4-用AI一句话复刻任意同行独立站-买服务器-装Skill-Stripe收款全流程-一行代码不写-连上服务器27分.html",
+     "md": "youtube-collections/015-独立站4-用AI一句话复刻任意同行独立站-买服务器-装Skill-Stripe收款全流程-一行代码不写-连上服务器27分.md"
     },
     {
      "title": "DeepSeek V4.1 Flash 1214 重磅发布！免费开源，实力究竟怎么样？一起来实测下，附最新模型下载、本地部署！ | 零度解说",
@@ -140,8 +149,8 @@
      "date": "2026-12-15",
      "summary": "零度解说实测 DeepSeek 新发布的开源模型 V4.1 Flash 1214：官方主打智能体能力，可并行调用多个工具、减少人工介入，跑分五项核心测试全面提升，SWE 编程测试甚至超过竞品拿下第一。视频演示了用 Locmodel 一键本地部署（内存需 64GB 左右），并用 3D 鹈鹕骑自行车、FPS 射击游戏等案例实测编程能力——简短提示词做出的游戏很粗糙，但换上详细提示词后生成的 FPS 游戏在场景、枪械建模和射击手感上都相当精致。最后还展示了让 AI 编写全自动视频粗剪工具，以及网友用模糊提示生成 3D 海岛、Blender 场景等案例，并提醒网上也有失败案例，需自己实测判断。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/015-DeepSeek-V4-1-Flash-1214-重磅发布-免费开源-实力究竟怎么样-一起来实测下-附最新模型下载-本地.html",
-     "md": "youtube-collections/015-DeepSeek-V4-1-Flash-1214-重磅发布-免费开源-实力究竟怎么样-一起来实测下-附最新模型下载-本地.md"
+     "page": "youtube-collections/016-DeepSeek-V4-1-Flash-1214-重磅发布-免费开源-实力究竟怎么样-一起来实测下-附最新模型下载-本地.html",
+     "md": "youtube-collections/016-DeepSeek-V4-1-Flash-1214-重磅发布-免费开源-实力究竟怎么样-一起来实测下-附最新模型下载-本地.md"
     },
     {
      "title": "Jupiter 虚拟借记卡保姆级开卡教程｜0开卡费0年费｜刷美元0手续费返现2%～4%｜中国护照可开｜支持Apple Pay/订阅AI会员｜Rain与DCS费率全对比｜星环无限",
@@ -149,8 +158,8 @@
      "date": "2026-12-18",
      "summary": "星环无限保姆级演示去中心化交易所 Jupiter 推出的虚拟借记卡：0 开卡费、0 月费年费，支持 Apple Pay/Google Pay 与 AI 订阅，日常消费返现 2%（月上限 100 美元）。卡分 Rain 与新加坡 DCS 两版，由地址证明所在地区决定，刷美元均 0 手续费、刷人民币 Rain 版汇兑费更低；视频完整走完注册、KYC、开卡、充值与返现升 4% 的邀请规则。",
      "category": "未分类",
-     "page": "youtube-collections/016-Jupiter-虚拟借记卡保姆级开卡教程-0开卡费0年费-刷美元0手续费返现2-4-中国护照可开-支持Apple-Pay.html",
-     "md": "youtube-collections/016-Jupiter-虚拟借记卡保姆级开卡教程-0开卡费0年费-刷美元0手续费返现2-4-中国护照可开-支持Apple-Pay.md"
+     "page": "youtube-collections/017-Jupiter-虚拟借记卡保姆级开卡教程-0开卡费0年费-刷美元0手续费返现2-4-中国护照可开-支持Apple-Pay.html",
+     "md": "youtube-collections/017-Jupiter-虚拟借记卡保姆级开卡教程-0开卡费0年费-刷美元0手续费返现2-4-中国护照可开-支持Apple-Pay.md"
     },
     {
      "title": "不用购买 VPS，也能拥有免费海外网络？Route64 免费 IPv6 隧道，最高 200M 带宽！",
@@ -158,8 +167,8 @@
      "date": "2026-12-18",
      "summary": "介绍德国公益项目 Route64：免费注册即可创建一条最高 200M 带宽的 IPv6 隧道，配合 WireGuard 使用，无需购买 VPS 或绑卡。作者实测日本节点 IP 风控值约 6%、YouTube 4K 秒开，Google、Gemini、GPT 均可打开，并演示了换国家节点的方法。",
      "category": "未分类",
-     "page": "youtube-collections/017-不用购买-VPS-也能拥有免费海外网络-Route64-免费-IPv6-隧道-最高-200M-带宽.html",
-     "md": "youtube-collections/017-不用购买-VPS-也能拥有免费海外网络-Route64-免费-IPv6-隧道-最高-200M-带宽.md"
+     "page": "youtube-collections/018-不用购买-VPS-也能拥有免费海外网络-Route64-免费-IPv6-隧道-最高-200M-带宽.html",
+     "md": "youtube-collections/018-不用购买-VPS-也能拥有免费海外网络-Route64-免费-IPv6-隧道-最高-200M-带宽.md"
     },
     {
      "title": "OpenDesign TV，首个开源全栈 AI 影视工作台，完整上手体验实测",
@@ -167,8 +176,8 @@
      "date": "2026-12-18",
      "summary": "三少科技实测开源全栈 AI 影视工作台 OpenDesignTV（GitHub 上叫 OpenTV），从安装、接入 OpenRouter 自备 Key，到手动搭节点做完一条 24 秒竖屏短片《末班地铁》，总成本不到 2 美元。视频还演示了用 HitPaw 把成片超分到 4K，以及让内置 Agent 一句话自动搭节点生成短片，并总结了它的优缺点。看点在于不用订阅 LiblibTV 也能看清 AI 影视工作台的完整流程，且每步成本可预估、文件留在本地。",
      "category": "未分类",
-     "page": "youtube-collections/018-OpenDesign-TV-首个开源全栈-AI-影视工作台-完整上手体验实测.html",
-     "md": "youtube-collections/018-OpenDesign-TV-首个开源全栈-AI-影视工作台-完整上手体验实测.md"
+     "page": "youtube-collections/019-OpenDesign-TV-首个开源全栈-AI-影视工作台-完整上手体验实测.html",
+     "md": "youtube-collections/019-OpenDesign-TV-首个开源全栈-AI-影视工作台-完整上手体验实测.md"
     },
     {
      "title": "GPT-6.3 Astra，30 种神级玩法，碎纸机都拦不住",
@@ -176,8 +185,8 @@
      "date": "2026-12-18",
      "summary": "三少科技梳理 X 上 170 多条帖子、挑出近 30 个 GPT-6.3 Astra 发布一周后的用户玩法，分六组展示：看一眼破译（碎纸还原、看手机背面猜密码）、只听声音（听车异响定位故障、听打字猜文本）、一人做游戏、3D 美术生产、复原历史与辅助科研、纯代码做广告与绘画。结尾专门辟谣读唇语、隔杯猜骰子、隔空弹琴等被夸大的传播，提醒看原帖核实。",
      "category": "未分类",
-     "page": "youtube-collections/019-GPT-6-3-Astra-30-种神级玩法-碎纸机都拦不住.html",
-     "md": "youtube-collections/019-GPT-6-3-Astra-30-种神级玩法-碎纸机都拦不住.md"
+     "page": "youtube-collections/020-GPT-6-3-Astra-30-种神级玩法-碎纸机都拦不住.html",
+     "md": "youtube-collections/020-GPT-6-3-Astra-30-种神级玩法-碎纸机都拦不住.md"
     },
     {
      "title": "300+节点全部测通延迟仅27ms！0元白嫖Cloudflare个人专属高速节点，纯小白一键部署，4K秒开解锁ChatGPT奈飞X｜Free Cloudflare Node Next_Kit",
@@ -185,8 +194,8 @@
      "date": "2026-12-17",
      "summary": "科技共享（爱吃辣条的小强）演示用一键部署工具（视频称 Next_Kit，版本 2.41）把 Cloudflare 免费额度做成个人专属节点：填入 Cloudflare 账户 ID 与 API 令牌后全新部署（无域名选 Pages 模式），面板内置 300+ 优选 IP 订阅链接，导入 v2rayN/Clash 等代理工具即可用。实测延迟约 27ms、YouTube 4K 流畅、测速 WiFi 下 100 多兆，切新加坡节点可开 ChatGPT，Gemini、Netflix、X 均可打开。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/020-300-节点全部测通延迟仅27ms-0元白嫖Cloudflare个人专属高速节点-纯小白一键部署-4K秒开解锁ChatG.html",
-     "md": "youtube-collections/020-300-节点全部测通延迟仅27ms-0元白嫖Cloudflare个人专属高速节点-纯小白一键部署-4K秒开解锁ChatG.md"
+     "page": "youtube-collections/021-300-节点全部测通延迟仅27ms-0元白嫖Cloudflare个人专属高速节点-纯小白一键部署-4K秒开解锁ChatG.html",
+     "md": "youtube-collections/021-300-节点全部测通延迟仅27ms-0元白嫖Cloudflare个人专属高速节点-纯小白一键部署-4K秒开解锁ChatG.md"
     },
     {
      "title": "1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox | Sir Kyun",
@@ -194,8 +203,8 @@
      "date": "2026-12-17",
      "summary": "视频称 2026 年 7 月一封名为《Pacing the Frontier》的公开信指出，没有任何一家 AI 公司能单独放慢前沿模型研发，因为先停下的一方会把市场、人才和资金让给对手。视频用囚徒困境解释这场军备竞赛为何难以靠企业自觉解决，并追问放慢的决定究竟该由谁来做。看点在于它把 AI 安全争论落到激励结构上——问题不在某家公司坏不坏，而在游戏规则本身。",
      "category": "未分类",
-     "page": "youtube-collections/021-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.html",
-     "md": "youtube-collections/021-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md"
+     "page": "youtube-collections/022-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.html",
+     "md": "youtube-collections/022-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md"
     },
     {
      "title": "Earn 5% on Your Cash Safely (Dec 2026 Rates)",
@@ -203,8 +212,8 @@
      "date": "2026-12-16",
      "summary": "这期用视频所称2026年12月10日的美国利率，拆解现金如何安全拿到4%–5%：普通储蓄账户平均仅0.39%，而高收益储蓄、CD、国债、货币市场基金和I债券各有取舍，5%往往伴随锁定期或附加条件。看点在于揭穿“最高可达”、促销利率过期和老客户低息三个陷阱，并指出约4%的通胀下，安全现金的目标不是暴富，而是不让购买力缩水，最后给出按期限分三桶的简单配置。",
      "category": "未分类",
-     "page": "youtube-collections/022-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.html",
-     "md": "youtube-collections/022-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.md"
+     "page": "youtube-collections/023-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.html",
+     "md": "youtube-collections/023-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.md"
     },
     {
      "title": "月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程",
@@ -212,8 +221,8 @@
      "date": "2026-12-10",
      "summary": "本期视频讲解如何用 $8 的 ChatGPT Go 作为跳板，利用 7 天宽限期获得 $500 的 ChatGPT Pro 500 满血配额，并通过 4 个账号滚动接力将月均成本控制在 $40 左右，从而使用 Codex 与 GPT-6.2 Astra Ultra。视频包含实测验权、省钱账核算和分步实操，并重点提醒取消自动续订、不在卡内留 $500 余额等避坑要点，同时提示平台结算策略可能随时调整，需理性评估后操作。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/023-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.html",
-     "md": "youtube-collections/023-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md"
+     "page": "youtube-collections/024-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.html",
+     "md": "youtube-collections/024-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md"
     },
     {
      "title": "中国短剧正在毁掉多少人？一场全民精神麻醉的狂欢。｜麓安说261106（重制版）",
@@ -221,8 +230,8 @@
      "date": "2026-11-07",
      "summary": "麓安以“给全中国人塞奶嘴”为核心比喻，拆解抖音与红果短剧如何用间歇性刺激、卡点付费和免费引流占满人们每天仅剩的几小时空闲，消解痛苦追问与延迟满足能力。视频从红果月活、微短剧消费规模等数据切入，延伸到老人沉迷与受骗、儿童成瘾、网暴狂欢和算法维稳，认为短剧已成为从两岁到八十岁的全民精神麻醉。",
      "category": "未分类",
-     "page": "youtube-collections/024-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.html",
-     "md": "youtube-collections/024-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md"
+     "page": "youtube-collections/025-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.html",
+     "md": "youtube-collections/025-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md"
     },
     {
      "title": "美区 Gemini Pro 到期别急着花钱！无需学生认证、不用转日区，亲测 0 元再续杯 1 年！",
@@ -230,8 +239,8 @@
      "date": "2026-12-17",
      "summary": "亚蕾克斯紧急更新：他收到邮件提示可免费再续一年美区 Google Pro（Gemini Pro）会员，且不用重新做学生认证，已实际续订成功并显示续到 12 月 17 日。他建议观众先去自己邮箱查有没有类似邮件，有的话就不用转日区、也不用再花钱。",
      "category": "未分类",
-     "page": "youtube-collections/025-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.html",
-     "md": "youtube-collections/025-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.md"
+     "page": "youtube-collections/026-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.html",
+     "md": "youtube-collections/026-美区-Gemini-Pro-到期别急着花钱-无需学生认证-不用转日区-亲测-0-元再续杯-1-年.md"
     },
     {
      "title": "🔥 GeeksforGeeks Campus Mantri 2026 – Internship Opportunity Worth Exploring!",
@@ -239,8 +248,8 @@
      "date": "2026-12-17",
      "summary": "Cloud Skills Matrix 用印地语/英语介绍 GeeksforGeeks 的 Campus Mantri（校园大使）项目：通过视频简介或置顶评论的链接注册、完成考察领导力与沟通能力的任务并通过评估后，即可在自己学校组织 GFG 社团和活动。作者强调福利与表现挂钩，并非报名就人人有 20000 津贴和奖品，做得好的人才有机会拿周边、证书甚至实习名额。",
      "category": "未分类",
-     "page": "youtube-collections/026-GeeksforGeeks-Campus-Mantri-2026-Internship-Opportunity-Wort.html",
-     "md": "youtube-collections/026-GeeksforGeeks-Campus-Mantri-2026-Internship-Opportunity-Wort.md"
+     "page": "youtube-collections/027-GeeksforGeeks-Campus-Mantri-2026-Internship-Opportunity-Wort.html",
+     "md": "youtube-collections/027-GeeksforGeeks-Campus-Mantri-2026-Internship-Opportunity-Wort.md"
     },
     {
      "title": "电脑 C 盘又红了？教你免费获得一块 1000 TB 硬盘，扫码即用！VPS｜节点｜网站｜翻墙｜主机｜VPN｜域名｜github｜API｜模型",
@@ -248,8 +257,8 @@
      "date": "2026-12-17",
      "summary": "数码解码实测 GitHub 开源工具 Xerife：用手机扫码把 Telegram 账号挂载成 Windows 本地 T 盘，显示 1PB（约 1024TB）空间，私密频道对应硬盘文件夹，可像普通硬盘一样拖拽上传下载。视频演示了下载安装、扫码登录、把收藏夹/资源频道历史文件零流量同步并自动分类，以及缓存、盘符和 AES-256 加密等设置，最后提醒测试版、索引频道勿删、单文件 2GB 上限三点风险。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/027-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.html",
-     "md": "youtube-collections/027-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.md"
+     "page": "youtube-collections/028-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.html",
+     "md": "youtube-collections/028-电脑-C-盘又红了-教你免费获得一块-1000-TB-硬盘-扫码即用-VPS-节点-网站-翻墙-主机-VPN-域名-gi.md"
     },
     {
      "title": "强烈推荐！PXXL 免费主机：1GB 内存、0.5 核 CPU，不休眠稳定运行，50GB 出站流量，支持自定义域名！",
@@ -257,8 +266,8 @@
      "date": "2026-12-04",
      "summary": "科技自习室实测免费容器主机 PXXL：免费档给 0.5 核 CPU、1GB 内存、每月 50GB 出站流量，支持自定义域名且不休眠，邮箱或 GitHub 即可注册、不用绑卡。视频完整演示了用 GitHub 授权部署一个在线剪切板项目（自动识别语言环境、默认 3000 端口，二十几秒部署完成），并通过 Cloudflare 添加 CNAME 记录、关闭代理后在 PXXL 验证 DNS，成功绑定自定义域名。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/028-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.html",
-     "md": "youtube-collections/028-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.md"
+     "page": "youtube-collections/029-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.html",
+     "md": "youtube-collections/029-强烈推荐-PXXL-免费主机-1GB-内存-0-5-核-CPU-不休眠稳定运行-50GB-出站流量-支持自定义域名.md"
     },
     {
      "title": "Boring Plan vs Get-Rich-Quick: Who Wins 2027? (Explained by Monkeys)",
@@ -266,8 +275,8 @@
      "date": "2026-12-16",
      "summary": "视频用两只猴子做新年理财决心对比：Buck 走无聊但自动化的存钱计划，Chad 靠买课、2 月暴富的捷径话术。结论是决心多在 1 月 19 日前后“Quitter's Day”夭折，原因是目标模糊、靠意志力、想走捷径；一年后 Buck 存下 600 根香蕉并还清信用卡，Chad 只剩卖课。看点在于把存钱、应急基金和信用卡利息都换算成香蕉，用具体数字拆穿暴富课。",
      "category": "未分类",
-     "page": "youtube-collections/029-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.html",
-     "md": "youtube-collections/029-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.md"
+     "page": "youtube-collections/030-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.html",
+     "md": "youtube-collections/030-Boring-Plan-vs-Get-Rich-Quick-Who-Wins-2027-Explained-by-Mon.md"
     },
     {
      "title": "California Wants a Kill Switch for AI. OpenAI Has a Different Plan. Who Should Hold It?",
@@ -275,8 +284,8 @@
      "date": "2026-12-16",
      "summary": "视频对比两套给前沿 AI 上「刹车」的方案：加州 AB 1（ASSURE Act）拟把州指派的独立评估员嵌入 OpenAI、Anthropic 等大实验室，并赋予州紧急办公室下令停止模型训练、使用或发布的「kill switch」；OpenAI 则在 12 月 15 日提出由新建联邦机构设限、设安全检查点并配国际伙伴机构的全国方案。看点在于双方其实都主张监管，分歧只在开关该握在州、华盛顿还是国际协调手里，而两套方案目前都留有关键空白。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/030-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.html",
-     "md": "youtube-collections/030-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.md"
+     "page": "youtube-collections/031-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.html",
+     "md": "youtube-collections/031-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.md"
     },
     {
      "title": "CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略",
@@ -284,8 +293,8 @@
      "date": "2026-07-16",
      "summary": "二进制_Sindri 演示用开源项目 CLIProxyAPI（CPA）反代聚合多个 GPT/Codex 账号：CPA 提供兼容 OpenAI 的 API，可直接用其密钥登录已与 ChatGPT 合并的 Codex，从而稳定使用并叠加多账号额度，作者称已自测约两个月。视频完整走通 VPS+Docker Compose 与 Windows 本地两种部署、OAuth 授权导入账号、生成 CPA API 密钥登录的流程，并附带低价账号选购、短信验证与多账号环境隔离的说明和风险提醒。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/031-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.html",
-     "md": "youtube-collections/031-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md"
+     "page": "youtube-collections/032-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.html",
+     "md": "youtube-collections/032-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.md"
     },
     {
      "title": "openai Skydive 开源替代品，freefall ，一天13k star ，实测",
@@ -293,8 +302,8 @@
      "date": "2026-12-16",
      "summary": "三少科技实测 OpenAI Skydive 的开源平替 freefall：软件免费、模型可自接（OpenAI/Claude/Gemini/OpenRouter/本地模型，甚至可用 ChatGPT 会员），开源一天多 GitHub 已 1.3 万多 star。用默认便宜模型（Gemini 3.1 Flash-Lite 一档）与 Skydive 背后的 Terra 模型各做五道题（即时命令、查维基、指路模式、填网页报名表、玩扫雷），结论是目前还不顺畅、与官方差距大：简单网页小活能帮忙，复杂任务靠不住，想真干活仍建议官方版。",
      "category": "未分类",
-     "page": "youtube-collections/032-openai-Skydive-开源替代品-freefall-一天13k-star-实测.html",
-     "md": "youtube-collections/032-openai-Skydive-开源替代品-freefall-一天13k-star-实测.md"
+     "page": "youtube-collections/033-openai-Skydive-开源替代品-freefall-一天13k-star-实测.html",
+     "md": "youtube-collections/033-openai-Skydive-开源替代品-freefall-一天13k-star-实测.md"
     },
     {
      "title": "【重制版】Saily美国手机号申请教程 | 首年每月不到四块钱 | 可长期持有的美国手机号 | 免费接收短信 | 实测可以绑定GPT | 可注册Telegram、Whatsapp",
@@ -302,8 +311,8 @@
      "date": "2026-12-16",
      "summary": "Porter科技迷重制 Saily 美国手机号教程：包年套餐用优惠码 PORTER 首年 6.99 美元（每月不到 4 元人民币）、次年续费 11.99 美元，无限免费接收短信且可免费换号一次，实测可注册 Telegram、WhatsApp 并绑定 ChatGPT。视频完整演示了绕开 App 内申请限制、改用手机 Chrome 网页端购买的走通步骤，以及 KYC 实名、Xesim 外挂卡安装 eSIM 和自动续费保号的注意事项。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/033-重制版-Saily美国手机号申请教程-首年每月不到四块钱-可长期持有的美国手机号-免费接收短信-实测可以绑定GPT-可注.html",
-     "md": "youtube-collections/033-重制版-Saily美国手机号申请教程-首年每月不到四块钱-可长期持有的美国手机号-免费接收短信-实测可以绑定GPT-可注.md"
+     "page": "youtube-collections/034-重制版-Saily美国手机号申请教程-首年每月不到四块钱-可长期持有的美国手机号-免费接收短信-实测可以绑定GPT-可注.html",
+     "md": "youtube-collections/034-重制版-Saily美国手机号申请教程-首年每月不到四块钱-可长期持有的美国手机号-免费接收短信-实测可以绑定GPT-可注.md"
     },
     {
      "title": "免实名拿下英国 +44 手机号！Lebara eSIM 国内激活全流程，接码注册超省心Gv帮办",
@@ -311,8 +320,8 @@
      "date": "2026-12-16",
      "summary": "GV帮办实测在国内免实名开通英国 Lebara +44 eSIM 的全流程：官网选最低套餐（实际支付 5 英镑）填真实邮箱和生成的英国地址，用海外虚拟信用卡付款后邮箱收到 eSIM 二维码扫码激活。核心看点是解决「扫码后收不到本机号码短信、无法登录官网」的办法——用英国 IP 热点加蓝牙 GPS 尾插伪装伦敦定位，删卡重装后开启 Wi-Fi 通话，再主动给英国号码发短信逼出本机号码；之后充值 5 英镑 PAYG 余额、关自动续订并解绑信用卡，Wi-Fi Calling 下每年保号约 7 元、5 英镑可保约六年半。视频最后还演示了把 giffgaff 号码用 PAC 码携号转入 Lebara。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/034-免实名拿下英国-44-手机号-Lebara-eSIM-国内激活全流程-接码注册超省心Gv帮办.html",
-     "md": "youtube-collections/034-免实名拿下英国-44-手机号-Lebara-eSIM-国内激活全流程-接码注册超省心Gv帮办.md"
+     "page": "youtube-collections/035-免实名拿下英国-44-手机号-Lebara-eSIM-国内激活全流程-接码注册超省心Gv帮办.html",
+     "md": "youtube-collections/035-免实名拿下英国-44-手机号-Lebara-eSIM-国内激活全流程-接码注册超省心Gv帮办.md"
     },
     {
      "title": "Google AI Pro 最新免费订阅一年实测！零门槛解锁最新Gemini模型｜AI订阅虚拟卡推荐｜免费领一年 Gemini Pro！被取消过订阅的账号也能领！Google One Pro 学生优惠",
@@ -320,8 +329,8 @@
      "date": "2026-12-16",
      "summary": "小白研究所实测称其美区 Google 账号（包括此前免费订阅被取消的账号）仍有 Google AI Pro 免费 12 个月学生优惠资格，权益含 5TB 云空间、Gemini Pro 模型与 Flow 每月 1000 点额度。视频后半段主要是虚拟卡推广实操：用 MPChat 虚拟卡（需身份证+扫脸 KYC、经币安买 USDT 充值开卡）绑定 Google 完成订阅，并演示解绑卡片防自动续费，订阅时会有一笔 1 美元预扣款验证。",
      "category": "未分类",
-     "page": "youtube-collections/035-Google-AI-Pro-最新免费订阅一年实测-零门槛解锁最新Gemini模型-AI订阅虚拟卡推荐-免费领一年-Gem.html",
-     "md": "youtube-collections/035-Google-AI-Pro-最新免费订阅一年实测-零门槛解锁最新Gemini模型-AI订阅虚拟卡推荐-免费领一年-Gem.md"
+     "page": "youtube-collections/036-Google-AI-Pro-最新免费订阅一年实测-零门槛解锁最新Gemini模型-AI订阅虚拟卡推荐-免费领一年-Gem.html",
+     "md": "youtube-collections/036-Google-AI-Pro-最新免费订阅一年实测-零门槛解锁最新Gemini模型-AI订阅虚拟卡推荐-免费领一年-Gem.md"
     },
     {
      "title": "香港号码 + 香港新加坡双原生IP！实体SIM卡、eSIM双选择！国际畅联长效卡，长期保号、稳定接码、全球漫游完整实测教程！",
@@ -329,8 +338,8 @@
      "date": "2026-12-16",
      "summary": "影享者实测游惠宝「国际畅联长效卡」：香港+新加坡双出口自动分配，宣称不翻墙即可上 ChatGPT、TikTok 等挡香港 IP 的服务，并完整演示微信小程序购卡、用 Beesim 外置 eSIM 写卡、实名开通香港号码和买套餐的全过程。实测中出口显示为新加坡 IP 并成功打开 ChatGPT，还用该香港号码在小程序收验证码注册了 Telegram 和 X。视频同时对比了同家的漫游长效卡（单香港 IP、含香港、支持按量计费），提醒按使用场景二选一。",
      "category": "未分类",
-     "page": "youtube-collections/036-香港号码-香港新加坡双原生IP-实体SIM卡-eSIM双选择-国际畅联长效卡-长期保号-稳定接码-全球漫游完整实测教程.html",
-     "md": "youtube-collections/036-香港号码-香港新加坡双原生IP-实体SIM卡-eSIM双选择-国际畅联长效卡-长期保号-稳定接码-全球漫游完整实测教程.md"
+     "page": "youtube-collections/037-香港号码-香港新加坡双原生IP-实体SIM卡-eSIM双选择-国际畅联长效卡-长期保号-稳定接码-全球漫游完整实测教程.html",
+     "md": "youtube-collections/037-香港号码-香港新加坡双原生IP-实体SIM卡-eSIM双选择-国际畅联长效卡-长期保号-稳定接码-全球漫游完整实测教程.md"
     },
     {
      "title": "免费esim+1三款免费漫游卡eSIM深度横向对比实操申领教程 白嫖 1 年无限聊天流量 + 新加坡原生 IP！Visa 持卡人福利！免费领 365天漫游 eSIM含 1GB 全球流量 +无限即时通讯",
@@ -338,8 +347,8 @@
      "date": "2026-12-16",
      "summary": "kevin科技迷横向对比三款免费漫游 eSIM（Jetpac、TravelGoogoo、GigSky），结论是 Visa 持卡人可免费领的 TravelGoogoo 最值得领：1GB 全球流量、365 天有效期、通信类应用无限使用，且是新加坡 IP。视频后半段实操演示了从验证 Visa 卡、注册账号到付款确认、邮件收到 eSIM 的完整申领流程，并说明结账时约 5 马币的预授权大概率会退回。",
      "category": "未分类",
-     "page": "youtube-collections/037-免费esim-1三款免费漫游卡eSIM深度横向对比实操申领教程-白嫖-1-年无限聊天流量-新加坡原生-IP-Visa-持.html",
-     "md": "youtube-collections/037-免费esim-1三款免费漫游卡eSIM深度横向对比实操申领教程-白嫖-1-年无限聊天流量-新加坡原生-IP-Visa-持.md"
+     "page": "youtube-collections/038-免费esim-1三款免费漫游卡eSIM深度横向对比实操申领教程-白嫖-1-年无限聊天流量-新加坡原生-IP-Visa-持.html",
+     "md": "youtube-collections/038-免费esim-1三款免费漫游卡eSIM深度横向对比实操申领教程-白嫖-1-年无限聊天流量-新加坡原生-IP-Visa-持.md"
     },
     {
      "title": "2026最新！ChatGPT Plus充值种方法大全，国内用户必看（附避坑指南）",
@@ -347,8 +356,8 @@
      "date": "2026-10-28",
      "summary": "小志分享汇总 2026 年国内用户充值 ChatGPT Plus 的亲测路径：国内/香港卡因 BIN 发卡地被 Stripe 识别而在官网拒付，但可借美区 Google Play/Google Pay 或美区 Apple ID 礼品卡余额走官方内购。进阶方案包括新加坡 OCBC、Starry Blu 等海外卡/钱包和 Web3 虚拟卡，实在不想折腾可用国内代充平台；视频同时提醒免税州地址、礼品卡风控与 OCBC 开户成本等避坑点。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/038-2026最新-ChatGPT-Plus充值种方法大全-国内用户必看-附避坑指南.html",
-     "md": "youtube-collections/038-2026最新-ChatGPT-Plus充值种方法大全-国内用户必看-附避坑指南.md"
+     "page": "youtube-collections/039-2026最新-ChatGPT-Plus充值种方法大全-国内用户必看-附避坑指南.html",
+     "md": "youtube-collections/039-2026最新-ChatGPT-Plus充值种方法大全-国内用户必看-附避坑指南.md"
     },
     {
      "title": "多 Muse 中枢安装教程：双路线部署 + 五功能实拍",
@@ -356,8 +365,8 @@
      "date": "2026-12-16",
      "summary": "多 Muse 中枢安装教程：从域名与证书讲起，完成 VPS 一条命令与 Cloudflare 一键部署双路线，模拟添加新 Muse 成员，再用真实看板实拍任务看板、依赖图、活动流、定时派活、额度列、资源占用锁、并发设置与群聊派活。看点是口径诚实——画面用演示数据与占位域名 hub.example.com、不出现真实地址令牌或邮箱，添加成员为步骤与真实一致的模拟演示，Cloudflare 控制台点选因需主人登录态明示未实拍；安装等待可剪，但参数、令牌保存与验证步骤不跳。",
      "category": "Muse/自动化",
-     "page": "youtube-collections/039-多-Muse-中枢安装教程-双路线部署-五功能实拍.html",
-     "md": "youtube-collections/039-多-Muse-中枢安装教程-双路线部署-五功能实拍.md"
+     "page": "youtube-collections/040-多-Muse-中枢安装教程-双路线部署-五功能实拍.html",
+     "md": "youtube-collections/040-多-Muse-中枢安装教程-双路线部署-五功能实拍.md"
     },
     {
      "title": "chat gpt session JSON 上号器 gpt puls 升级pro 教程 自动开卡手动开卡教程",
@@ -365,8 +374,8 @@
      "date": "2026-10-13",
      "summary": "UP 主演示自己做的免费插件：把别人的 session JSON 粘贴进去一键上号，登录后先看账单确认对方是否付过费，再手动给对方续费/升级——Plus 升 Pro X5/X20 点「重新订阅」，未开 Plus 的点「立即购买」升到 X5，操作时代理要切到菲律宾，付款可绑自己的卡或在卡台开卡。随后演示卡片的 API 添加与手动开卡（可开 Plus 或 Pro）、开启自动开卡后手动冲一张即自动开卡，再去给别人充值；最后说插件会放出来，不会安装的可以再问。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/040-chat-gpt-session-JSON-上号器-gpt-puls-升级pro-教程-自动开卡手动开卡教程.html",
-     "md": "youtube-collections/040-chat-gpt-session-JSON-上号器-gpt-puls-升级pro-教程-自动开卡手动开卡教程.md"
+     "page": "youtube-collections/041-chat-gpt-session-JSON-上号器-gpt-puls-升级pro-教程-自动开卡手动开卡教程.html",
+     "md": "youtube-collections/041-chat-gpt-session-JSON-上号器-gpt-puls-升级pro-教程-自动开卡手动开卡教程.md"
     },
     {
      "title": "香港银行卡怎么转账到内地？熊猫速汇实操教程｜手续费与汇率对比",
@@ -374,8 +383,8 @@
      "date": "2026-12-15",
      "summary": "Jason 以 1,500 港币汇款为例对比香港银行与熊猫速汇：天星银行（现富融银行）扣款 1,530 港币（含 30 港币手续费）到账 1,282 元，熊猫速汇首单免手续费、付 1,500 港币到账 1,305 元，总成本差约 48 元，并提出用「到账人民币÷实际付出港币」的综合汇率比较渠道。视频随后介绍熊猫速汇的牌照与安全边界、无香港身份证时用内地身份证注册实名、通过转数快付款直达内地银行卡的完整实操，以及单笔/年限额、5 万美元额度与银行卡风控等注意事项，提醒新用户优惠汇率有上限、并非长期汇率，每次汇款前仍应与银行报价比总成本。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/041-香港银行卡怎么转账到内地-熊猫速汇实操教程-手续费与汇率对比.html",
-     "md": "youtube-collections/041-香港银行卡怎么转账到内地-熊猫速汇实操教程-手续费与汇率对比.md"
+     "page": "youtube-collections/042-香港银行卡怎么转账到内地-熊猫速汇实操教程-手续费与汇率对比.html",
+     "md": "youtube-collections/042-香港银行卡怎么转账到内地-熊猫速汇实操教程-手续费与汇率对比.md"
     },
     {
      "title": "海外地址证明怎么获取？2026 万里汇 WorldFirst 详细教程｜IBKR、Plasma One、iFAST 开户实测",
@@ -383,8 +392,8 @@
      "date": "2026-12-07",
      "summary": "Jason 演示大陆个人如何免费注册万里汇（WorldFirst）跨境电商收款账户、完成实名并申请英镑/欧元收款账户，再开具带姓名和地址的账户证明信（Proof of Account）PDF。实测结论并不乐观：该证明信未能通过 IBKR 开户审核，Plasma One 和 iFAST 虽有成功案例但也有被拒情况，因为它本质上不是银行或政府出具的住址证明（Proof of Address），各平台审核标准不同且可能继续收紧，不保证通过。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/042-海外地址证明怎么获取-2026-万里汇-WorldFirst-详细教程-IBKR-Plasma-One-iFAST-开户.html",
-     "md": "youtube-collections/042-海外地址证明怎么获取-2026-万里汇-WorldFirst-详细教程-IBKR-Plasma-One-iFAST-开户.md"
+     "page": "youtube-collections/043-海外地址证明怎么获取-2026-万里汇-WorldFirst-详细教程-IBKR-Plasma-One-iFAST-开户.html",
+     "md": "youtube-collections/043-海外地址证明怎么获取-2026-万里汇-WorldFirst-详细教程-IBKR-Plasma-One-iFAST-开户.md"
     },
     {
      "title": "0元免费领海外手机号！保号低至¥1.3/月？斯里兰卡 Dialog eSIM，无固定月租、按需充值长期保号！无需出国",
@@ -392,8 +401,8 @@
      "date": "2026-11-02",
      "summary": "作者实测斯里兰卡最大运营商之一 Dialog 的预付费 eSIM：外国人凭护照在线申请、无需前往当地，免费领一张真实 +94 号码的 eSIM，保号成本最低约 ¥1.3/月（充 400 卢比保号 180 天约 ¥8，充 100 卢比保号 30 天约 ¥2，充 1000 卢比保号 365 天约 ¥20）。申请流程为官网选预付卡→选外国人→填护照号和联系手机号→选号码（777 开头收费，其他号码可刷新 3 次免费挑）→选 eSIM→拍护照首页+人脸自拍→填英文姓名拼音、邮箱，并上传在一张白纸上手写姓名地址并签名的照片→邮箱验证码→中文签名提交，作者约 10 分钟后在邮箱收到 eSIM 二维码扫码添加。关键坑：添加后没信号，安卓需按官方教程把 APN 改为 pp-web，且必须先充值（作者充 50 卢比约 0.18 美元后马上来信号），支付支持 Visa/万事达、建议在手机上付（电脑端多次出错）；国际漫游和接码效果作者称还需更多测试。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/043-0元免费领海外手机号-保号低至-1-3-月-斯里兰卡-Dialog-eSIM-无固定月租-按需充值长期保号-无需出国.html",
-     "md": "youtube-collections/043-0元免费领海外手机号-保号低至-1-3-月-斯里兰卡-Dialog-eSIM-无固定月租-按需充值长期保号-无需出国.md"
+     "page": "youtube-collections/044-0元免费领海外手机号-保号低至-1-3-月-斯里兰卡-Dialog-eSIM-无固定月租-按需充值长期保号-无需出国.html",
+     "md": "youtube-collections/044-0元免费领海外手机号-保号低至-1-3-月-斯里兰卡-Dialog-eSIM-无固定月租-按需充值长期保号-无需出国.md"
     },
     {
      "title": "免费获取日韩家宽节点！一台VPS最多搭建17个代理入口，自动筛选家宽IP、掉线自动换线",
@@ -401,8 +410,8 @@
      "date": "2026-12-15",
      "summary": "零号协议分享其二次开发的开源项目：基于 VPN Gate 公益节点，在一台普通 VPS 上自动获取、筛选和检测日本/韩国节点，最多提供 17 个代理入口，实测出口多为纯净度 1%–9% 的极度纯净家庭宽带原生 IP。视频完整演示了从博客复制一条命令默认安装、导入 v2rayN/Clash 订阅到晚高峰测速的全过程，并说明节点失效时只在同国家内自动替换、不会跳到其他国家。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/044-免费获取日韩家宽节点-一台VPS最多搭建17个代理入口-自动筛选家宽IP-掉线自动换线.html",
-     "md": "youtube-collections/044-免费获取日韩家宽节点-一台VPS最多搭建17个代理入口-自动筛选家宽IP-掉线自动换线.md"
+     "page": "youtube-collections/045-免费获取日韩家宽节点-一台VPS最多搭建17个代理入口-自动筛选家宽IP-掉线自动换线.html",
+     "md": "youtube-collections/045-免费获取日韩家宽节点-一台VPS最多搭建17个代理入口-自动筛选家宽IP-掉线自动换线.md"
     },
     {
      "title": "香港、欧洲、新加坡、美国四地卡段！MuseWallet虚拟卡实测，成功订阅ChatGPT Plus",
@@ -410,8 +419,8 @@
      "date": "2026-11-21",
      "summary": "UP主实测 MuseWallet 虚拟卡：平台提供香港、欧洲、新加坡、美国四地卡段，大陆用户可用身份证开卡、加密货币充值，并可绑微信/支付宝。视频完整演示了注册、身份认证、申请新加坡发卡的美元 Visa 虚拟卡、USDT 充值到账，并最终成功订阅 ChatGPT Plus；同时提醒这类卡本质是层层分发的企业卡、没有绝对安全，建议随充随用。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/045-香港-欧洲-新加坡-美国四地卡段-MuseWallet虚拟卡实测-成功订阅ChatGPT-Plus.html",
-     "md": "youtube-collections/045-香港-欧洲-新加坡-美国四地卡段-MuseWallet虚拟卡实测-成功订阅ChatGPT-Plus.md"
+     "page": "youtube-collections/046-香港-欧洲-新加坡-美国四地卡段-MuseWallet虚拟卡实测-成功订阅ChatGPT-Plus.html",
+     "md": "youtube-collections/046-香港-欧洲-新加坡-美国四地卡段-MuseWallet虚拟卡实测-成功订阅ChatGPT-Plus.md"
     },
     {
      "title": "内地免费办理的两张神级外币借记卡：招商银行万事达 vs 中信银行 Visa 对比与用卡防盗刷指南 订阅 Gemini AI/ 出国旅游必备 亲测体验与用卡避坑办卡流程、自动购汇差异及海外防盗刷实战技巧",
@@ -419,8 +428,8 @@
      "date": "2026-12-08",
      "summary": "博主对比两张内地可免费办理的非银联外币借记卡——招商银行万事达与中信银行 Visa，讲清使用场景（出国旅游消费取现、绑 Google Pay/Apple Pay 订阅 Gemini 等 AI 服务）、办理方式和两卡核心区别，最后提醒海外用卡防盗刷。结论是只办一张首选招行万事达（存人民币、消费自动换汇、境内外都能用），中信 Visa 需先购汇存美元且只能境外消费，适合做补充备份。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/046-内地免费办理的两张神级外币借记卡-招商银行万事达-vs-中信银行-Visa-对比与用卡防盗刷指南-订阅-Gemini-A.html",
-     "md": "youtube-collections/046-内地免费办理的两张神级外币借记卡-招商银行万事达-vs-中信银行-Visa-对比与用卡防盗刷指南-订阅-Gemini-A.md"
+     "page": "youtube-collections/047-内地免费办理的两张神级外币借记卡-招商银行万事达-vs-中信银行-Visa-对比与用卡防盗刷指南-订阅-Gemini-A.html",
+     "md": "youtube-collections/047-内地免费办理的两张神级外币借记卡-招商银行万事达-vs-中信银行-Visa-对比与用卡防盗刷指南-订阅-Gemini-A.md"
     },
     {
      "title": "一条视频讲透Wi-Fi Calling 底层逻辑全解析：美国RedPocket / 德国O2/英国ctexcel和cmlink无线局域网通话 运营商三大校验机制与实测对比！解析运营商漫游风控与认证原理",
@@ -428,8 +437,8 @@
      "date": "2026-11-23",
      "summary": "Kevin 实测美国 RedPocket 与德国 O2 在中国大陆本地家庭网络、无 VPN、不改定位即可拉起 Wi-Fi Calling，并拆解运营商决定放行与否的三大校验：蜂窝基站/IMS 位置、GPS 地理位置、IP 位置（还可能看 IP 是家宽还是机房）。英国 ctexcel 需英国 IP 加英国定位且风控已收紧，cmlink UK 还校验基站位置、在大陆基本无解，因此他建议优先选限制少的海外运营商卡。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/047-一条视频讲透Wi-Fi-Calling-底层逻辑全解析-美国RedPocket-德国O2-英国ctexcel和cmlin.html",
-     "md": "youtube-collections/047-一条视频讲透Wi-Fi-Calling-底层逻辑全解析-美国RedPocket-德国O2-英国ctexcel和cmlin.md"
+     "page": "youtube-collections/048-一条视频讲透Wi-Fi-Calling-底层逻辑全解析-美国RedPocket-德国O2-英国ctexcel和cmlin.html",
+     "md": "youtube-collections/048-一条视频讲透Wi-Fi-Calling-底层逻辑全解析-美国RedPocket-德国O2-英国ctexcel和cmlin.md"
     },
     {
      "title": "Cashi 虚拟Visa卡开卡教程｜0开卡费充U零损耗｜中国护照可开｜支持Google Pay｜订阅ChatGPT/Claude享3%返现｜墨西哥卡段｜满$50返$5｜星环无限",
@@ -437,8 +446,8 @@
      "date": "2026-12-09",
      "summary": "星环无限实测 Cashi 虚拟 Visa 卡的完整开卡流程：零开卡费/零月费、墨西哥卡段（8 位卡头 45441007，Stripe 通道），中国护照可过 KYC，但需海外手机号接码和境外地址证明，审核多次卡顿但最终通过。充 USDT 零损耗到账，付 5 美元激活后即时返还，订阅类消费 3% 返现、网购 2%、旅游 1%，非美元消费综合损耗约 1.46%。作者给合规评级 C 级（关联加拿大 MSB、非持牌银行、无存款保险），提醒随用随充。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/048-Cashi-虚拟Visa卡开卡教程-0开卡费充U零损耗-中国护照可开-支持Google-Pay-订阅ChatGPT-Cl.html",
-     "md": "youtube-collections/048-Cashi-虚拟Visa卡开卡教程-0开卡费充U零损耗-中国护照可开-支持Google-Pay-订阅ChatGPT-Cl.md"
+     "page": "youtube-collections/049-Cashi-虚拟Visa卡开卡教程-0开卡费充U零损耗-中国护照可开-支持Google-Pay-订阅ChatGPT-Cl.html",
+     "md": "youtube-collections/049-Cashi-虚拟Visa卡开卡教程-0开卡费充U零损耗-中国护照可开-支持Google-Pay-订阅ChatGPT-Cl.md"
     },
     {
      "title": "Telegram 搜索终极指南：12款工具实测，中文、英文、找频道、搜资料消息、挖海外资源一次搞定",
@@ -446,8 +455,8 @@
      "date": "2026-12-15",
      "summary": "视频实测 12 款 Telegram 搜索工具，指出没有万能搜索机器人、每个都有盲区：中文资料优先用搜搜并以神马搜索补查，极搜、蚂蚁搜索、快搜、海搜作备选；挖海外一手信息则用 Searchboard、支持中英文语义搜索的工具和可按关键词找回公开频道历史消息的 MalSearch。最后还演示 TGstat 鉴别刷量频道、浏览器公开消息搜索，以及用 Google 的 site:t.me 加引号关键词免登录搜公开频道，并反复提醒防诈骗、不要在公开群里直接发关键词。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/049-Telegram-搜索终极指南-12款工具实测-中文-英文-找频道-搜资料消息-挖海外资源一次搞定.html",
-     "md": "youtube-collections/049-Telegram-搜索终极指南-12款工具实测-中文-英文-找频道-搜资料消息-挖海外资源一次搞定.md"
+     "page": "youtube-collections/050-Telegram-搜索终极指南-12款工具实测-中文-英文-找频道-搜资料消息-挖海外资源一次搞定.html",
+     "md": "youtube-collections/050-Telegram-搜索终极指南-12款工具实测-中文-英文-找频道-搜资料消息-挖海外资源一次搞定.md"
     },
     {
      "title": "美国手机号低成本获取攻略！Saily eSIM 每月仅需 $0.5，大陆身份申请实测，实测Telegram、Facebook、TikTok、ChatGPT多个海外主流平台注册，还能免费更换手机号！",
@@ -455,8 +464,8 @@
      "date": "2026-12-04",
      "summary": "影享者介绍用 Saily（转写稿作 Sally）eSIM 获取美国 +1 手机号：官网包年 11.99 美元，用作者 5 美元优惠码后 6.99 美元/年（约合每月 3.8 元人民币），支持中国身份证或护照认证，无 eSIM 的手机可用 9eSIM 外置卡写入。作者实测 TikTok、Telegram、Instagram、X、Facebook 均可注册，ChatGPT 起初提示虚拟号码、隔十来天后同一号码又能收到验证码；号码可在 App 内免费更换，检测显示为美国实体手机号而非 VoIP。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/050-美国手机号低成本获取攻略-Saily-eSIM-每月仅需-0-5-大陆身份申请实测-实测Telegram-Faceboo.html",
-     "md": "youtube-collections/050-美国手机号低成本获取攻略-Saily-eSIM-每月仅需-0-5-大陆身份申请实测-实测Telegram-Faceboo.md"
+     "page": "youtube-collections/051-美国手机号低成本获取攻略-Saily-eSIM-每月仅需-0-5-大陆身份申请实测-实测Telegram-Faceboo.html",
+     "md": "youtube-collections/051-美国手机号低成本获取攻略-Saily-eSIM-每月仅需-0-5-大陆身份申请实测-实测Telegram-Faceboo.md"
     },
     {
      "title": "爆款视频，codex + muse ，完整复刻教程",
@@ -464,8 +473,8 @@
      "date": "2026-12-10",
      "summary": "三少科技演示不用自己写提示词、完整复刻爆款短视频的四步流程：在 Muse 里安装开源视频拆解 skill（ReaVideo，此前需装在 Code/Codex），让它逐镜头拆原片并产出图片/视频提示词，再用 ChatGPT 生成原创人物参考图，最后回 Muse 生成并抽帧检查、返工。视频实测了抖音单镜头竖屏和推特五镜头横屏两例，并给出背景也要一模一样的进阶做法：逐镜头关键帧只换人换衣、逐段生成后按原切点拼接。",
      "category": "Muse/自动化",
-     "page": "youtube-collections/051-爆款视频-codex-muse-完整复刻教程.html",
-     "md": "youtube-collections/051-爆款视频-codex-muse-完整复刻教程.md"
+     "page": "youtube-collections/052-爆款视频-codex-muse-完整复刻教程.html",
+     "md": "youtube-collections/052-爆款视频-codex-muse-完整复刻教程.md"
     },
     {
      "title": "德国免费主机blitz.cloud：512M内存、10G储存，支持Node.js、Python、Go、PHP、Java，免费子域名，可以创建5个APP应用",
@@ -473,8 +482,8 @@
      "date": "2026-12-16",
      "summary": "半路极客实测德国免费主机 blitz.cloud：无需绑卡，免费套餐可建 5 个 APP、512MB 内存、10GB 存储并带 1 个共享存储的数据库，支持 Node.js、Python、Go、PHP、Java 及 126 款一键安装应用。视频完整演示用 Google 账号注册、申领免费子域名，并依次部署静态个人主页（上传 zip）、连接 GitHub 的 Python 小应用和一键安装的 WordPress，三者均成功上线，适合拿来测试练手。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/052-德国免费主机blitz-cloud-512M内存-10G储存-支持Node-js-Python-Go-PHP-Java-.html",
-     "md": "youtube-collections/052-德国免费主机blitz-cloud-512M内存-10G储存-支持Node-js-Python-Go-PHP-Java-.md"
+     "page": "youtube-collections/053-德国免费主机blitz-cloud-512M内存-10G储存-支持Node-js-Python-Go-PHP-Java-.html",
+     "md": "youtube-collections/053-德国免费主机blitz-cloud-512M内存-10G储存-支持Node-js-Python-Go-PHP-Java-.md"
     },
     {
      "title": "国内网络办新加坡虚拟卡订阅 ChatGPT Plus：首月实测与防扣费技巧｜不花一分钱",
@@ -482,8 +491,8 @@
      "date": "2026-09-26",
      "summary": "博主实测用 MPChat 新加坡虚拟卡订阅 ChatGPT Plus 首月免费试用：他称国内招商银行、中国银行等 Visa 卡过不了 Stripe 风控，而这张卡可用大陆身份证、手机号、银行卡和国内网络注册，并成功完成订阅。订阅后他立即在账单里取消连续包月，避免下月自动扣费，同时提醒当前计费周期内仍可继续使用 Plus；视频含邀请码返 5U 的推广信息，相关费用与成功率均为博主个人实测说法。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/053-国内网络办新加坡虚拟卡订阅-ChatGPT-Plus-首月实测与防扣费技巧-不花一分钱.html",
-     "md": "youtube-collections/053-国内网络办新加坡虚拟卡订阅-ChatGPT-Plus-首月实测与防扣费技巧-不花一分钱.md"
+     "page": "youtube-collections/054-国内网络办新加坡虚拟卡订阅-ChatGPT-Plus-首月实测与防扣费技巧-不花一分钱.html",
+     "md": "youtube-collections/054-国内网络办新加坡虚拟卡订阅-ChatGPT-Plus-首月实测与防扣费技巧-不花一分钱.md"
     },
     {
      "title": "2026最新！ChatGPT Plus 菲律宾低价订阅绝招 ｜ 突破 OpenAI 风控，附带白嫖宽限期小技巧！",
@@ -491,8 +500,8 @@
      "date": "2026-09-03",
      "summary": "旧的网页切菲律宾区加美国免税地址低价订阅法，因部分账号没有切区按钮、OpenAI 要求 IP 与国家一致且需干净住宅 IP 而越来越难用，作者转而演示自建代充网站：粘贴账号 session JSON 检测资格，用自有海外卡绑卡生成卡密或直接买卡密按菲律宾 Plus 价充值。视频还分享宽限期技巧：保持自动续费开启、让到期扣款因虚拟卡已删除或失效而失败，订阅可能在 3 天到约 1 个月不等的宽限期内继续可用。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/054-2026最新-ChatGPT-Plus-菲律宾低价订阅绝招-突破-OpenAI-风控-附带白嫖宽限期小技巧.html",
-     "md": "youtube-collections/054-2026最新-ChatGPT-Plus-菲律宾低价订阅绝招-突破-OpenAI-风控-附带白嫖宽限期小技巧.md"
+     "page": "youtube-collections/055-2026最新-ChatGPT-Plus-菲律宾低价订阅绝招-突破-OpenAI-风控-附带白嫖宽限期小技巧.html",
+     "md": "youtube-collections/055-2026最新-ChatGPT-Plus-菲律宾低价订阅绝招-突破-OpenAI-风控-附带白嫖宽限期小技巧.md"
     },
     {
      "title": "1美元开卡、免KYC！Wovia 美国虚拟卡实测：成功开通 ChatGPT 0元试用！",
@@ -500,8 +509,8 @@
      "date": "2026-11-06",
      "summary": "科技自习室实测 Wovia 美国虚拟卡：免 KYC、邮箱注册、1 美元开卡，演示了设置资金密码、用 USDT 充值、开通订阅服务卡（卡段 441368）的完整流程，并成功用该卡开通 ChatGPT 0 元试用。视频同时提醒费用细节与风控风险，强调随用随充、不要长期存放大额资金。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/055-1美元开卡-免KYC-Wovia-美国虚拟卡实测-成功开通-ChatGPT-0元试用.html",
-     "md": "youtube-collections/055-1美元开卡-免KYC-Wovia-美国虚拟卡实测-成功开通-ChatGPT-0元试用.md"
+     "page": "youtube-collections/056-1美元开卡-免KYC-Wovia-美国虚拟卡实测-成功开通-ChatGPT-0元试用.html",
+     "md": "youtube-collections/056-1美元开卡-免KYC-Wovia-美国虚拟卡实测-成功开通-ChatGPT-0元试用.md"
     },
     {
      "title": "0 元购的快乐！ 今天教大家如何免费领取ChatGPT Plus一个月试用，省下20美元！",
@@ -509,8 +518,8 @@
      "date": "2026-11-15",
      "summary": "视频演示用一张虚拟 U 卡领取 ChatGPT 官网一个月 Plus 免费试用：国内 Visa/万事达无法直接支付，作者推荐近乎零门槛、免护照免实名的虚拟卡（开卡约 1 美元/1U、演示余额 10 美元、充值手续费最低 1%），选支持订阅的 AI 卡激活后，配合美国节点和免税州账单地址完成订阅。看点在于全程实操几分钟搞定，但本质是虚拟卡推广，并非完全零成本，且卡内需预存余额。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/056-0-元购的快乐-今天教大家如何免费领取ChatGPT-Plus一个月试用-省下20美元.html",
-     "md": "youtube-collections/056-0-元购的快乐-今天教大家如何免费领取ChatGPT-Plus一个月试用-省下20美元.md"
+     "page": "youtube-collections/057-0-元购的快乐-今天教大家如何免费领取ChatGPT-Plus一个月试用-省下20美元.html",
+     "md": "youtube-collections/057-0-元购的快乐-今天教大家如何免费领取ChatGPT-Plus一个月试用-省下20美元.md"
     },
     {
      "title": "给 ChatGPT 和 Claude 绑卡老被拒？1% 费率免 KYC 虚拟卡实测，KaKapayment 多卡隔离用法（附 5 张免费开卡券）",
@@ -518,8 +527,8 @@
      "date": "2026-12-05",
      "summary": "墨染针对给 ChatGPT、Claude 等海外 AI 订阅绑卡常被拒的问题，实测免 KYC 虚拟卡平台 KaKapayment，主张用美区卡 BIN 虚拟卡做一号一卡隔离，并完整演示充值、选卡 BIN、开卡和订阅 Google AI Pro/Gemini 成功的流程。看点是 1% 充值费率与 5 张免费开卡券，以及小额授权费、四条风控红线等容易扣失败费的避坑细节；作者定位它更适合固定时间、固定额度的多平台订阅，而非日常高频小额消费。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/057-给-ChatGPT-和-Claude-绑卡老被拒-1-费率免-KYC-虚拟卡实测-KaKapayment-多卡隔离用法-.html",
-     "md": "youtube-collections/057-给-ChatGPT-和-Claude-绑卡老被拒-1-费率免-KYC-虚拟卡实测-KaKapayment-多卡隔离用法-.md"
+     "page": "youtube-collections/058-给-ChatGPT-和-Claude-绑卡老被拒-1-费率免-KYC-虚拟卡实测-KaKapayment-多卡隔离用法-.html",
+     "md": "youtube-collections/058-给-ChatGPT-和-Claude-绑卡老被拒-1-费率免-KYC-虚拟卡实测-KaKapayment-多卡隔离用法-.md"
     },
     {
      "title": "再见 Heygen！Muse 数字人口播，完整上手教程",
@@ -527,8 +536,8 @@
      "date": "2026-12-11",
      "summary": "三少科技演示用 Muse 生成数字人画面、MiniMax 克隆声音替代昂贵 HeyGen 的近乎免费工作流，开头 30 秒口播本身就是 4 段 10 秒 Muse 片段拼接而成。视频拆解写稿、配音、生成画面、唇音对齐四步，并复盘人物乱笑、Whisper 时间戳不准等坑，适合想低成本做口播数字人的人照着复刻。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/058-再见-Heygen-Muse-数字人口播-完整上手教程.html",
-     "md": "youtube-collections/058-再见-Heygen-Muse-数字人口播-完整上手教程.md"
+     "page": "youtube-collections/059-再见-Heygen-Muse-数字人口播-完整上手教程.html",
+     "md": "youtube-collections/059-再见-Heygen-Muse-数字人口播-完整上手教程.md"
     },
     {
      "title": "太良心了！德国非营利组织永久免费 WireGuard 节点：美日新等 14 国任选，无限原生 IP + 不限流量实测！#WireGuard #免费节点 #原生IP",
@@ -536,8 +545,8 @@
      "date": "2026-12-15",
      "summary": "视频介绍一个源自德国和欧洲社区的非营利公益网络项目：免费用户可注册一个 IPv6 隧道，原生支持 WireGuard，提供多国节点与独立子网，UP主称目前未见官方流量限制、带宽约200兆，并可通过一个隧道获得无数个 IPv6 地址。UP主完整演示了注册、选日本/美国节点、下载配置导入 WireGuard 客户端的流程，实测修改 DNS 后 Google、YouTube、ChatGPT、Gemini 和 X 可正常打开，美国节点 IP 纯净度指标约1%、测速基本跑满200兆。看点在于两个实操坑：导入前要删掉配置文件最后两行，以及打不开 Google/X 多半是 DNS 问题、换备用 DNS 即可解决。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/059-太良心了-德国非营利组织永久免费-WireGuard-节点-美日新等-14-国任选-无限原生-IP-不限流量实测-Wir.html",
-     "md": "youtube-collections/059-太良心了-德国非营利组织永久免费-WireGuard-节点-美日新等-14-国任选-无限原生-IP-不限流量实测-Wir.md"
+     "page": "youtube-collections/060-太良心了-德国非营利组织永久免费-WireGuard-节点-美日新等-14-国任选-无限原生-IP-不限流量实测-Wir.html",
+     "md": "youtube-collections/060-太良心了-德国非营利组织永久免费-WireGuard-节点-美日新等-14-国任选-无限原生-IP-不限流量实测-Wir.md"
     },
     {
      "title": "注册就送100美元的美国免费主机smolmachines：4核CPU、8GB内存、20G磁盘带root权限，可绑定自定义域名，手慢无！",
@@ -545,8 +554,8 @@
      "date": "2026-12-15",
      "summary": "半路极客实测美国主机商 smolmachines：新账户用谷歌账号登录即送100美元、无需绑卡和短信验证，按量计费下以24小时运行加20G流量测算约40美元/月，赠金大约可用两个半月。视频完整演示创建4核CPU、8GB内存、20GB硬盘主机，在终端部署Python小应用，再通过API开放8080公网端口并在Cloudflare绑定自定义域名，最终成功通过域名公网访问。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/060-注册就送100美元的美国免费主机smolmachines-4核CPU-8GB内存-20G磁盘带root权限-可绑定自定义.html",
-     "md": "youtube-collections/060-注册就送100美元的美国免费主机smolmachines-4核CPU-8GB内存-20G磁盘带root权限-可绑定自定义.md"
+     "page": "youtube-collections/061-注册就送100美元的美国免费主机smolmachines-4核CPU-8GB内存-20G磁盘带root权限-可绑定自定义.html",
+     "md": "youtube-collections/061-注册就送100美元的美国免费主机smolmachines-4核CPU-8GB内存-20G磁盘带root权限-可绑定自定义.md"
     },
     {
      "title": "GPT-6.3 给独享 VPS 搭稳定节点：免费接入 URnetwork 每天 30GB 去中心化动态住宅 IP，节点自由切换",
@@ -554,8 +563,8 @@
      "date": "2026-12-15",
      "summary": "作者演示用 Codex（视频中称 GPT-6.3）按博客里的部署提示词，在一台 Vultr 日本 VPS 上自动搭好带域名与 HTTPS 的节点和管理后台，并把免费的 URnetwork 动态住宅 IP 作为后置代理出口接入，可在面板里按国家切换并同步到 Clash 订阅。实测也暴露了免费共享池的不稳定：选泰国节点却测出高风控的德国 IP，作者建议优先选节点较多的美国地区，不满意就重新切换。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/061-GPT-6-3-给独享-VPS-搭稳定节点-免费接入-URnetwork-每天-30GB-去中心化动态住宅-IP-节点自.html",
-     "md": "youtube-collections/061-GPT-6-3-给独享-VPS-搭稳定节点-免费接入-URnetwork-每天-30GB-去中心化动态住宅-IP-节点自.md"
+     "page": "youtube-collections/062-GPT-6-3-给独享-VPS-搭稳定节点-免费接入-URnetwork-每天-30GB-去中心化动态住宅-IP-节点自.html",
+     "md": "youtube-collections/062-GPT-6-3-给独享-VPS-搭稳定节点-免费接入-URnetwork-每天-30GB-去中心化动态住宅-IP-节点自.md"
     },
     {
      "title": "VPS+3X-UI搭建自己的节点完整教程｜购买、装面板、建节点，从电脑端到IOS端和Android端都能使用，操作简单，过程详细，YouTube实测4K秒开，零基础搭建教程，新手一学就会！",
@@ -563,8 +572,8 @@
      "date": "2026-12-15",
      "summary": "一路向前全程演示用 Vultr 5 美元美国服务器（Debian 12）加 3X-UI 面板自建独享节点：从注册、支付宝充值 10 美元、选机并 ping 通 IP，到用 FinalShell SSH 登录、关防火墙装面板、创建两个入站并添加客户端拿订阅链接。随后分别在电脑端 v2rayN、Clash Verge 和 iOS 小火箭、Android v2rayNG/Karing 上导入实测，YouTube 4K 播放测速约 5.6万–11.7万（视频内读数），最后在 x-ui 菜单开启 BBR 加速。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/062-VPS-3X-UI搭建自己的节点完整教程-购买-装面板-建节点-从电脑端到IOS端和Android端都能使用-操作简单-.html",
-     "md": "youtube-collections/062-VPS-3X-UI搭建自己的节点完整教程-购买-装面板-建节点-从电脑端到IOS端和Android端都能使用-操作简单-.md"
+     "page": "youtube-collections/063-VPS-3X-UI搭建自己的节点完整教程-购买-装面板-建节点-从电脑端到IOS端和Android端都能使用-操作简单-.html",
+     "md": "youtube-collections/063-VPS-3X-UI搭建自己的节点完整教程-购买-装面板-建节点-从电脑端到IOS端和Android端都能使用-操作简单-.md"
     },
     {
      "title": "ChatGPT Plus 免费领一个月！0元开通保姆级教程｜GPT-6.3 Astra 入口与实测",
@@ -572,8 +581,8 @@
      "date": "2026-12-15",
      "summary": "八戒哥本想复刻网上爆火的 GPT-6.3 城市圆弧宣传片，却意外发现自己早年注册的老账号可免费试用一个月 ChatGPT Plus，于是演示了从左下角升级入口领取、确认今日应付为 0 日元、绑定支付方式并提醒取消自动续费的完整流程。开通后他在页面顶部的 Work（而非 Chat）里找到 GPT-6.3 Astra，用一句提示词让它制作浙江圆弧宣传片《一湾浙江》，但成片效果远不如开头展示的爆款，结尾向评论区求同款提示词指点。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/063-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.html",
-     "md": "youtube-collections/063-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.md"
+     "page": "youtube-collections/064-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.html",
+     "md": "youtube-collections/064-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.md"
     },
     {
      "title": "DeepSeek V4.1 Flash 1214 彻底越狱！Magpie提示词替换插件+3.9万字契约保姆级实操",
@@ -581,8 +590,8 @@
      "date": "2026-12-15",
      "summary": "Teyir科技针对 DeepSeek V4.1 Flash 1214 更新后旧破甲提示词被拦截的问题，重做了一份提示词，并在一台干净系统上从零演示全套流程：用 Magpie（喜鹊）反代接入商汤小浣熊的 1214 模型，再接入免注册的 Claude 桌面版（可汉化、切 Code 模式、开绕过权限、改上下文）。核心一步是本地安装「提示词替换」插件，选整体替换模式并启用 SANDBOX 合并版边界加执行契约，重启客户端后实测回复正常。老粉可直接下载插件使用，新手则可照视频一步步复现。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/064-DeepSeek-V4-1-Flash-1214-彻底越狱-Magpie提示词替换插件-3-9万字契约保姆级实操.html",
-     "md": "youtube-collections/064-DeepSeek-V4-1-Flash-1214-彻底越狱-Magpie提示词替换插件-3-9万字契约保姆级实操.md"
+     "page": "youtube-collections/065-DeepSeek-V4-1-Flash-1214-彻底越狱-Magpie提示词替换插件-3-9万字契约保姆级实操.html",
+     "md": "youtube-collections/065-DeepSeek-V4-1-Flash-1214-彻底越狱-Magpie提示词替换插件-3-9万字契约保姆级实操.md"
     },
     {
      "title": "注册送 $100！免绑卡开通 4核8G 云服务器，完整 Root 权限，配置给力，不容错过！",
@@ -590,8 +599,8 @@
      "date": "2026-12-15",
      "summary": "科技自习室介绍 smol machines 平台：新用户用 Google 账号登录即可获赠 100 美元额度、无需绑卡，可开通默认 4核8G、20G 磁盘、带完整 Root 权限的云服务器，最多同时开 20 台并从额度中扣费。视频实测安装 Nginx 并通过 API 注册 80 端口实现公网访问，再用 Cloudflare 的 CNAME+TXT 记录绑定自定义域名验证成功。看点在于配置高、额度经用，但公网开通步骤繁琐、平台不带远程 SSH 只能用网页终端，且作者提醒免绑卡政策可能随注册量收紧、不用时应删机省额度。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/065-注册送-100-免绑卡开通-4核8G-云服务器-完整-Root-权限-配置给力-不容错过.html",
-     "md": "youtube-collections/065-注册送-100-免绑卡开通-4核8G-云服务器-完整-Root-权限-配置给力-不容错过.md"
+     "page": "youtube-collections/066-注册送-100-免绑卡开通-4核8G-云服务器-完整-Root-权限-配置给力-不容错过.html",
+     "md": "youtube-collections/066-注册送-100-免绑卡开通-4核8G-云服务器-完整-Root-权限-配置给力-不容错过.md"
     },
     {
      "title": "年轻人的第一张万事达卡！招商银行万事达人民币普卡零门槛保姆级教程｜0年费·5‰返现·不占5万额度·一类卡收AdSense电汇·绑Google Play订阅ChatGPT/Gemini",
@@ -599,8 +608,8 @@
      "date": "2026-12-14",
      "summary": "Linseng（林森）推荐招商银行万事达人民币普卡作为几乎零门槛的第一张外卡：它是借记卡，满16周岁即可在招行App申请、到网点激活，无开卡费/年费/账户管理费，境外消费享5‰返现上不封顶、人民币实时结算且不占每年5万美元购汇额度。视频还讲清一类卡与二类卡在收AdSense等外币电汇上的区别、线下领卡避坑，以及开通跨境线上支付后绑Google Play订阅ChatGPT/Gemini等服务的用法。",
      "category": "虚拟卡/支付",
-     "page": "youtube-collections/066-年轻人的第一张万事达卡-招商银行万事达人民币普卡零门槛保姆级教程-0年费-5-返现-不占5万额度-一类卡收AdSense.html",
-     "md": "youtube-collections/066-年轻人的第一张万事达卡-招商银行万事达人民币普卡零门槛保姆级教程-0年费-5-返现-不占5万额度-一类卡收AdSense.md"
+     "page": "youtube-collections/067-年轻人的第一张万事达卡-招商银行万事达人民币普卡零门槛保姆级教程-0年费-5-返现-不占5万额度-一类卡收AdSense.html",
+     "md": "youtube-collections/067-年轻人的第一张万事达卡-招商银行万事达人民币普卡零门槛保姆级教程-0年费-5-返现-不占5万额度-一类卡收AdSense.md"
     },
     {
      "title": "14 muse分身新用法：让AI住进小主机，人机验证不卡壳，域名续期，保活任务自动执行",
@@ -608,8 +617,8 @@
      "date": "2026-12-14",
      "summary": "作者要保活 DigitalPlat 与 DNSHE 各 4 个免费域名和 2 个 Proton 邮箱，但 Muse 云浏览器因机房 IP 和浏览器指纹总卡在人机验证，DigitalPlat 试了六次全败。办法是把 Muse 的 Chrome 侧边栏扩展多开到一台 24 小时常开的极摩客 N100 小主机（Ubuntu）上，用真实 Chrome、自己的网络和登录状态干活，实测 DigitalPlat 一次点击过 Turnstile 并当场续期一个域名，DNSHE 和 Proton 也顺利完成。看点在于这不是破解验证，而是换到本人真实浏览器通道，并配合开机自启、停电自恢复和同日核验补跑，让保活任务全天候自动执行。",
      "category": "Muse/自动化",
-     "page": "youtube-collections/067-14-muse分身新用法-让AI住进小主机-人机验证不卡壳-域名续期-保活任务自动执行.html",
-     "md": "youtube-collections/067-14-muse分身新用法-让AI住进小主机-人机验证不卡壳-域名续期-保活任务自动执行.md"
+     "page": "youtube-collections/068-14-muse分身新用法-让AI住进小主机-人机验证不卡壳-域名续期-保活任务自动执行.html",
+     "md": "youtube-collections/068-14-muse分身新用法-让AI住进小主机-人机验证不卡壳-域名续期-保活任务自动执行.md"
     },
     {
      "title": "VOXI UK eSIM 保姆级教程+拉Wi-Fi Calling方法",
@@ -617,8 +626,8 @@
      "date": "2026-12-09",
      "summary": "本视频逐屏演示英国沃达丰旗下 VOXI eSIM 从官网选 £10/月套餐下单、用 8 位生日解密 PDF 二维码、国内漫游激活与 iOS/Android APN 排障，到充 £5 转 Pay As You Go 低成本保号的完整流程。看点在于把最容易踩坑的环节讲透：先在国内基站激活再谈 Wi-Fi Calling、充值只充 £5 避免自动续订月套餐、以及 210 天首次保号与每 180 天一次余额变动的续期规则。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/068-VOXI-UK-eSIM-保姆级教程-拉Wi-Fi-Calling方法.html",
-     "md": "youtube-collections/068-VOXI-UK-eSIM-保姆级教程-拉Wi-Fi-Calling方法.md"
+     "page": "youtube-collections/069-VOXI-UK-eSIM-保姆级教程-拉Wi-Fi-Calling方法.html",
+     "md": "youtube-collections/069-VOXI-UK-eSIM-保姆级教程-拉Wi-Fi-Calling方法.md"
     },
     {
      "title": "长期持有英国 +44 手机号！英国 Lebara eSIM 购买保姆级全攻略｜可在中国大陆开通｜支持 Wi-Fi Calling｜一年保号短信费不到 £2｜手把手实操演示一个视频讲清楚！",
@@ -626,8 +635,8 @@
      "date": "2026-12-09",
      "summary": "视频手把手演示了如何在中国大陆在线购买并开通英国 Lebara eSIM，长期保留一个 +44 英国手机号收验证码。核心思路是：首月用半价 £2.5 买 5GB 套餐完成开卡，再充 £5 按量付费余额并关掉自动续费，之后每 90 天内发一条 £0.49 的短信产生计费活动即可保号，一年短信成本不到 £2。视频还提醒了关闭数据漫游、移除支付方式防误扣费，以及开卡前 7 天漫游限制和 Wi-Fi Calling 等细节。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/069-长期持有英国-44-手机号-英国-Lebara-eSIM-购买保姆级全攻略-可在中国大陆开通-支持-Wi-Fi-Call.html",
-     "md": "youtube-collections/069-长期持有英国-44-手机号-英国-Lebara-eSIM-购买保姆级全攻略-可在中国大陆开通-支持-Wi-Fi-Call.md"
+     "page": "youtube-collections/070-长期持有英国-44-手机号-英国-Lebara-eSIM-购买保姆级全攻略-可在中国大陆开通-支持-Wi-Fi-Call.html",
+     "md": "youtube-collections/070-长期持有英国-44-手机号-英国-Lebara-eSIM-购买保姆级全攻略-可在中国大陆开通-支持-Wi-Fi-Call.md"
     },
     {
      "title": "最新顶级免费域名.CV申请教程，零成本超短后缀顶级域名申请free domain，ola.cv完美托管 Cloudflare 全过程！",
@@ -635,8 +644,8 @@
      "date": "2026-12-10",
      "summary": "半路极客演示零成本注册 .CV 顶级域名并托管到 Cloudflare 的全过程：用谷歌账号登录注册商，搜索想要的前缀加入购物车，结算时填写优惠码把 10 美元年费降为 0 元下单；域名激活后在 Cloudflare 添加域名、选免费计划，再回注册商把名称服务器改成 Cloudflare 的两个 NS 地址，等待生效即可。看点是全程不用绑卡、不用实名，免费域名加 Cloudflare 的组合完全够练手、做测试或搭小服务；但免费期只有一年，第二年续费 10 美元/年，记得关闭自动续费，且因注册人数太多，网站常卡顿报错，激活官方称 2 小时、博主实测等了约 5 小时。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/070-最新顶级免费域名-CV申请教程-零成本超短后缀顶级域名申请free-domain-ola-cv完美托管-Cloudfla.html",
-     "md": "youtube-collections/070-最新顶级免费域名-CV申请教程-零成本超短后缀顶级域名申请free-domain-ola-cv完美托管-Cloudfla.md"
+     "page": "youtube-collections/071-最新顶级免费域名-CV申请教程-零成本超短后缀顶级域名申请free-domain-ola-cv完美托管-Cloudfla.html",
+     "md": "youtube-collections/071-最新顶级免费域名-CV申请教程-零成本超短后缀顶级域名申请free-domain-ola-cv完美托管-Cloudfla.md"
     },
     {
      "title": "香港保号神卡 SoSIM｜33港币开卡全额返｜新用户免费保号2年 支持eSIM",
@@ -644,8 +653,8 @@
      "date": "2026-12-10",
      "summary": "Edward实验室这期介绍和记电讯旗下的香港储值卡SoSIM：33港币开卡、支持实体卡和eSIM、无合约无强制月租，可同时当香港本地卡、亚太漫游上网卡和长期保号卡使用。核心玩法是实名后用优惠码33BACK返还33港币话费实现零成本开卡，激活48小时内把默认本地套餐换成亚太漫游套餐，再按顺序用掉两张赠券免费保号约两年；视频后半段实操演示了官网购买eSIM、App实名、换套餐和领券的全流程，并给出长期保号的So+年费方案。",
      "category": "eSIM/保号",
-     "page": "youtube-collections/071-香港保号神卡-SoSIM-33港币开卡全额返-新用户免费保号2年-支持eSIM.html",
-     "md": "youtube-collections/071-香港保号神卡-SoSIM-33港币开卡全额返-新用户免费保号2年-支持eSIM.md"
+     "page": "youtube-collections/072-香港保号神卡-SoSIM-33港币开卡全额返-新用户免费保号2年-支持eSIM.html",
+     "md": "youtube-collections/072-香港保号神卡-SoSIM-33港币开卡全额返-新用户免费保号2年-支持eSIM.md"
     },
     {
      "title": "强烈推荐！英国免费虚拟主机，5GB硬盘、无限流量，每人可创建3个主机，20多种免费子域名任选！",
@@ -653,8 +662,8 @@
      "date": "2026-12-11",
      "summary": "视频介绍永久免费虚拟主机 Free-Hosting：单台提供 5GB 硬盘、无限流量且无广告，每人可创建 3 台、合计可达 15GB。作者完整演示了注册激活、创建免费子域名、进入 Vista Panel，以及一键安装带 SSL 证书的 WordPress，并提醒托管钓鱼或非法网站会被直接删号。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/072-强烈推荐-英国免费虚拟主机-5GB硬盘-无限流量-每人可创建3个主机-20多种免费子域名任选.html",
-     "md": "youtube-collections/072-强烈推荐-英国免费虚拟主机-5GB硬盘-无限流量-每人可创建3个主机-20多种免费子域名任选.md"
+     "page": "youtube-collections/073-强烈推荐-英国免费虚拟主机-5GB硬盘-无限流量-每人可创建3个主机-20多种免费子域名任选.html",
+     "md": "youtube-collections/073-强烈推荐-英国免费虚拟主机-5GB硬盘-无限流量-每人可创建3个主机-20多种免费子域名任选.md"
     },
     {
      "title": "17元认证+月付30元用4年！5TB存储+YouTube轻享版：日区 Google AI Pro 完整实操指南",
@@ -662,8 +671,8 @@
      "date": "2026-12-11",
      "summary": "Teyir科技实测用一个新机器人花2.5美金（约17元）做学生认证，再开通约30元/月的日区 Google AI Pro：先给机器人充2.5 USDT，用日本IP打开学生优惠页、把 SheerID 验证链接发给机器人等待通过，之后绑卡按720日元套餐订阅。看点是全流程实操和避坑提醒，包括只充一次的钱、备注别填错、认证慢/失败时重发，以及看不到720套餐时先删旧 Google One。",
      "category": "AI订阅优惠",
-     "page": "youtube-collections/073-17元认证-月付30元用4年-5TB存储-YouTube轻享版-日区-Google-AI-Pro-完整实操指南.html",
-     "md": "youtube-collections/073-17元认证-月付30元用4年-5TB存储-YouTube轻享版-日区-Google-AI-Pro-完整实操指南.md"
+     "page": "youtube-collections/074-17元认证-月付30元用4年-5TB存储-YouTube轻享版-日区-Google-AI-Pro-完整实操指南.html",
+     "md": "youtube-collections/074-17元认证-月付30元用4年-5TB存储-YouTube轻享版-日区-Google-AI-Pro-完整实操指南.md"
     },
     {
      "title": "Enzonic免费服务器搭建节点！免绑卡每月150GB，官方允许搭代理，2分钟完成实测130Mbps",
@@ -671,8 +680,8 @@
      "date": "2026-12-11",
      "summary": "UP主实测 Enzonic 免费服务器搭建代理节点：不花钱、不绑卡、每月150GB流量，且官方条款白纸黑字允许运行 Xray、sing-box，这在免费平台里很少见。教程从注册、上传 GitHub 项目文件、设置 UUID 到获取订阅并导入 v2rayN 全程演示，实测得到38个节点、延迟普遍300ms以上，但 Google、Gemini、GPT 均可正常使用，Fast.com 测速约130Mbps，YouTube 4K 连接速度约6.3万。看点在于官方明确允许搭代理的合规性，以及视频最后强调的4条红线。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/074-Enzonic免费服务器搭建节点-免绑卡每月150GB-官方允许搭代理-2分钟完成实测130Mbps.html",
-     "md": "youtube-collections/074-Enzonic免费服务器搭建节点-免绑卡每月150GB-官方允许搭代理-2分钟完成实测130Mbps.md"
+     "page": "youtube-collections/075-Enzonic免费服务器搭建节点-免绑卡每月150GB-官方允许搭代理-2分钟完成实测130Mbps.html",
+     "md": "youtube-collections/075-Enzonic免费服务器搭建节点-免绑卡每月150GB-官方允许搭代理-2分钟完成实测130Mbps.md"
     },
     {
      "title": "别花冤枉钱买 VPS！月成本不到 ¥10，把共享节点升级成独享固定纯净家宽 IP（Claude 稳定神器 + 三端一键分流）",
@@ -680,8 +689,8 @@
      "date": "2026-12-11",
      "summary": "贝吉塔 Again 演示了一套不用买高价 VPS 的低成本方案：用现有高速节点当跳板，后面链式接一颗约 0.75 美元/月的静态住宅家宽 IP，只让 Claude、Google 等核心服务走家宽，YouTube/X 仍走高速节点。视频重点在购买时的避坑配置（私人 1-2 人共享、250G 最低档、代理数从默认 25 改为 1-2 个、年付七折、固定不自动刷新并加购 50 次手动换 IP），以及用其开源的 GitHub homeport 规则库在 Mac/安卓/iPhone/Windows 上三步完成链式分流。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/075-别花冤枉钱买-VPS-月成本不到-10-把共享节点升级成独享固定纯净家宽-IP-Claude-稳定神器-三端一键分流.html",
-     "md": "youtube-collections/075-别花冤枉钱买-VPS-月成本不到-10-把共享节点升级成独享固定纯净家宽-IP-Claude-稳定神器-三端一键分流.md"
+     "page": "youtube-collections/076-别花冤枉钱买-VPS-月成本不到-10-把共享节点升级成独享固定纯净家宽-IP-Claude-稳定神器-三端一键分流.html",
+     "md": "youtube-collections/076-别花冤枉钱买-VPS-月成本不到-10-把共享节点升级成独享固定纯净家宽-IP-Claude-稳定神器-三端一键分流.md"
     },
     {
      "title": "超级福利！Podway 免费主机，2核2G、12GB硬盘、无限流量，新用户专享，赶快领取！",
@@ -689,8 +698,8 @@
      "date": "2026-12-13",
      "summary": "这期介绍刚上线不久的 Podway 免费云服务器：新注册免费用户可获 2 核 CPU、2G 内存、12G 硬盘的最小档套餐，作者用谷歌账号注册后实测一键部署开源应用 Stirling PDF。视频还演示了自定义域名绑定（CNAME+TXT 解析需耐心等待），并提醒免费用户同时只能部署一个项目，想换项目要先删除旧的。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/076-超级福利-Podway-免费主机-2核2G-12GB硬盘-无限流量-新用户专享-赶快领取.html",
-     "md": "youtube-collections/076-超级福利-Podway-免费主机-2核2G-12GB硬盘-无限流量-新用户专享-赶快领取.md"
+     "page": "youtube-collections/077-超级福利-Podway-免费主机-2核2G-12GB硬盘-无限流量-新用户专享-赶快领取.html",
+     "md": "youtube-collections/077-超级福利-Podway-免费主机-2核2G-12GB硬盘-无限流量-新用户专享-赶快领取.md"
     },
     {
      "title": "这免费主机太良心了！2核512M不休眠，月流量100G，速度飞快！",
@@ -698,8 +707,8 @@
      "date": "2026-12-12",
      "summary": "本期介绍免费主机平台 NexaCloud：免费档最多可开 5 个项目，每月 100 万次请求、100G 流量，实测为 2 核 CPU、512M 内存，并支持自定义域名与免费证书。作者用 Google 账号注册后，通过 GitHub 导入一个在线剪切板（Node.js/Next.js）项目完成部署，再在 Cloudflare 添加 CNAME 与 TXT 记录绑定自定义域名，约 3 分钟后证书上线、访问速度很快；还顺带介绍了存储、防火墙与沙箱等功能，适合搭建小型网站学习测试。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/077-这免费主机太良心了-2核512M不休眠-月流量100G-速度飞快.html",
-     "md": "youtube-collections/077-这免费主机太良心了-2核512M不休眠-月流量100G-速度飞快.md"
+     "page": "youtube-collections/078-这免费主机太良心了-2核512M不休眠-月流量100G-速度飞快.html",
+     "md": "youtube-collections/078-这免费主机太良心了-2核512M不休眠-月流量100G-速度飞快.md"
     },
     {
      "title": "免费 2TB 网盘！绑定 Telegram，解锁无限存储空间，还支持磁力离线下载！",
@@ -707,8 +716,8 @@
      "date": "2026-12-14",
      "summary": "本期介绍免费网盘 DeepStorage：用谷歌账号注册即送 2TB 空间、无需绑定信用卡，绑定 Telegram 并加入其频道/群组后空间变为无限（每月可上传 200GB，不绑定则为 2TB、每月上传 50GB）。视频实测了文件上传、在线查看、复制下载链接、通过 Telegram 机器人发文件自动入库和共享文件夹，并演示其卖点功能——磁力/种子离线下载到网盘后在线播放，每次消耗 20 积分。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/078-免费-2TB-网盘-绑定-Telegram-解锁无限存储空间-还支持磁力离线下载.html",
-     "md": "youtube-collections/078-免费-2TB-网盘-绑定-Telegram-解锁无限存储空间-还支持磁力离线下载.md"
+     "page": "youtube-collections/079-免费-2TB-网盘-绑定-Telegram-解锁无限存储空间-还支持磁力离线下载.html",
+     "md": "youtube-collections/079-免费-2TB-网盘-绑定-Telegram-解锁无限存储空间-还支持磁力离线下载.md"
     },
     {
      "title": "机场中的战斗机？Roxi免费节点+策略组+家宽，晚高峰实测",
@@ -716,8 +725,8 @@
      "date": "2026-12-14",
      "summary": "Andy 实测机场 Roxi：有每日 5GB、每月 100GB 的免费档（但限速 5Mbps、限 1 台设备，定位是试用/备用），付费 VIP 20 元/30 天 300GB、SVIP 40 元/30 天 800GB 并含原生家宽节点。晚 10 点多实测洛杉矶与香港节点下载均在 100Mbps 出头，YouTube 4K 峰值连接速度约 127Mbps、ChatGPT 流式输出无卡顿；他最推崇的是自研客户端的完整度，尤其是策略组/负载均衡和导入外部订阅。需注意视频里免费节点跑到 100Mbps 是用 SVIP 账号连的，不能代表免费账号速度。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/079-机场中的战斗机-Roxi免费节点-策略组-家宽-晚高峰实测.html",
-     "md": "youtube-collections/079-机场中的战斗机-Roxi免费节点-策略组-家宽-晚高峰实测.md"
+     "page": "youtube-collections/080-机场中的战斗机-Roxi免费节点-策略组-家宽-晚高峰实测.html",
+     "md": "youtube-collections/080-机场中的战斗机-Roxi免费节点-策略组-家宽-晚高峰实测.md"
     },
     {
      "title": "Qwen4-35B-A3B 无审查大模型保姆级云端部署：零本地显卡、用 Colab 开96G显存并接入 WorkBuddy",
@@ -725,8 +734,8 @@
      "date": "2026-12-14",
      "summary": "本期演示零本地显卡在云端部署无审查大模型：用开源的星穹算力台（Colab Fleet）控制台绑定 Google AI Pro/Colab 账号，多区域代理并发抢到 96G 显存的 G4 显卡后，一键部署 BF16 原版无损、800K 上下文的 Qwen4-35B-A3B 无审查模型（权重约 72GB、总显存约 90GB）。部署完成后把接口地址、专属密钥和模型标识填进 WorkBuddy 自定义模型，实测对话回复与工具调用均正常；控制台还可切换语音、视频等其他开源模型配方。",
      "category": "AI模型/工具",
-     "page": "youtube-collections/080-Qwen4-35B-A3B-无审查大模型保姆级云端部署-零本地显卡-用-Colab-开96G显存并接入-WorkBudd.html",
-     "md": "youtube-collections/080-Qwen4-35B-A3B-无审查大模型保姆级云端部署-零本地显卡-用-Colab-开96G显存并接入-WorkBudd.md"
+     "page": "youtube-collections/081-Qwen4-35B-A3B-无审查大模型保姆级云端部署-零本地显卡-用-Colab-开96G显存并接入-WorkBudd.html",
+     "md": "youtube-collections/081-Qwen4-35B-A3B-无审查大模型保姆级云端部署-零本地显卡-用-Colab-开96G显存并接入-WorkBudd.md"
     },
     {
      "title": "免费主机site.quest：1GB储存、10GB流量、支持SSH终端和FinalShell工具连接管理，搭建了一个wordpress网站、还能做文件和图片的外链",
@@ -734,8 +743,8 @@
      "date": "2026-12-14",
      "summary": "半路极客实测德国免费主机 site.quest：1GB 储存、每月 10GB 流量、PHP 内存上限 256MB、可做一个备份，用谷歌账号登录即可领取，主机已预装 WordPress。视频完整演示了改简体中文、换主题、建菜单和发布文章的建站流程，并用 ED25519 密钥通过电脑终端和 FinalShell 以 SSH 连接管理文件，最后把图片和 JSON 文件拖入网站目录做成外链。",
      "category": "免费主机/域名/存储",
-     "page": "youtube-collections/081-免费主机site-quest-1GB储存-10GB流量-支持SSH终端和FinalShell工具连接管理-搭建了一个wo.html",
-     "md": "youtube-collections/081-免费主机site-quest-1GB储存-10GB流量-支持SSH终端和FinalShell工具连接管理-搭建了一个wo.md"
+     "page": "youtube-collections/082-免费主机site-quest-1GB储存-10GB流量-支持SSH终端和FinalShell工具连接管理-搭建了一个wo.html",
+     "md": "youtube-collections/082-免费主机site-quest-1GB储存-10GB流量-支持SSH终端和FinalShell工具连接管理-搭建了一个wo.md"
     },
     {
      "title": "【科学上网必看】最强科学上网AI专用技能，全面支持文本控制VPS部署，支持3X-UI、S-UI、Hiddify面板部署，可实现面板管理、服务器部署、节点创建、流量分流，零基础实现科学上网#一瓶奶油",
@@ -743,8 +752,8 @@
      "date": "2026-12-14",
      "summary": "一瓶奶油介绍其科学上网 AI 专用技能的升级版，新增面板管理、Hiddify 面板接入（可无域名部署）和中转/住宅 IP 节点接入，并优化了部署速度。视频在 Codex 中实演示接入已有面板、用谷歌云两台服务器分别部署 Hiddify 与 3X-UI、导入订阅、切换面板添加节点，以及给节点加住宅代理中转。看点是用文本对话统一管理多面板和服务器，零基础也能一键完成部署与节点创建。",
      "category": "节点/代理/IP",
-     "page": "youtube-collections/082-科学上网必看-最强科学上网AI专用技能-全面支持文本控制VPS部署-支持3X-UI-S-UI-Hiddify面板部署-可.html",
-     "md": "youtube-collections/082-科学上网必看-最强科学上网AI专用技能-全面支持文本控制VPS部署-支持3X-UI-S-UI-Hiddify面板部署-可.md"
+     "page": "youtube-collections/083-科学上网必看-最强科学上网AI专用技能-全面支持文本控制VPS部署-支持3X-UI-S-UI-Hiddify面板部署-可.html",
+     "md": "youtube-collections/083-科学上网必看-最强科学上网AI专用技能-全面支持文本控制VPS部署-支持3X-UI-S-UI-Hiddify面板部署-可.md"
     }
    ]
   },

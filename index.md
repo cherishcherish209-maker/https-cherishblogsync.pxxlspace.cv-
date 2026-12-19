@@ -1,18 +1,18 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-19 23:23 CST
+更新时间：2026-12-19 23:27 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（82 条）
+## [YouTube 收集](youtube-collections/index.md)（83 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](youtube-collections/001-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19）
-- [Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token](youtube-collections/002-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md)（2026-12-19）
-- [一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2](youtube-collections/003-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md)（2026-12-19）
-- [codex + story-studio，短视频制作，完整实测教程](youtube-collections/004-codex-story-studio-短视频制作-完整实测教程.md)（2026-12-19）
-- [别再折腾学生认证了 | Google AI Pro 官方最低1折 $1.99 | 13元/月起，免学生认证 | 日区平替方案 | 含刷不出排查与避坑 | Gemini Neon / Carbon](youtube-collections/005-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md)（2026-12-19）
+- [别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN](youtube-collections/001-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md)（2026-12-19）
+- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](youtube-collections/002-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19）
+- [Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token](youtube-collections/003-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md)（2026-12-19）
+- [一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2](youtube-collections/004-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md)（2026-12-19）
+- [codex + story-studio，短视频制作，完整实测教程](youtube-collections/005-codex-story-studio-短视频制作-完整实测教程.md)（2026-12-19）
 
 ## [YouTuber 追踪](youtube-tracking/index.md)（376 条）
 
