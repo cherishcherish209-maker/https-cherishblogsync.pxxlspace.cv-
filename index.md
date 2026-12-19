@@ -1,48 +1,48 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-18 12:50 CST
+更新时间：2026-12-19 09:48 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（63 条）
+## [YouTube 收集](youtube-collections/index.md)（76 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [300+节点全部测通延迟仅27ms！0元白嫖Cloudflare个人专属高速节点，纯小白一键部署，4K秒开解锁ChatGPT奈飞X｜Free Cloudflare Node Next_Kit](youtube-collections/001-300-节点全部测通延迟仅27ms-0元白嫖Cloudflare个人专属高速节点-纯小白一键部署-4K秒开解锁ChatG.md)（2026-12-17）
-- [1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox | Sir Kyun](youtube-collections/002-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md)（2026-12-17）
-- [Earn 5% on Your Cash Safely (Dec 2026 Rates)](youtube-collections/003-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.md)（2026-12-16）
-- [月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程](youtube-collections/004-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md)（2026-12-10）
-- [中国短剧正在毁掉多少人？一场全民精神麻醉的狂欢。｜麓安说261106（重制版）](youtube-collections/005-中国短剧正在毁掉多少人-一场全民精神麻醉的狂欢-麓安说261106-重制版.md)（2026-11-07）
+- [白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连](youtube-collections/001-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md)（2026-12-17）
+- [Telegram搜索教程：资源那么多为什么你搜不到？3个Telegram搜索机器人推荐（极搜替代）｜Telegram怎么搜索群组｜谛都山Didushan](youtube-collections/002-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.md)（2026-12-14）
+- [Your Inbox Is Not A To Do List](youtube-collections/003-Your-Inbox-Is-Not-A-To-Do-List.md)（2026-12-18）
+- [开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点](youtube-collections/004-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.md)（2026-12-18）
+- [比官方 WARP 更强！Usque 手机端实测：永久免费、免折腾、直连原生住宅 IP！](youtube-collections/005-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.md)（2026-12-14）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（370 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（375 条）
 
-追踪 70 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 75 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [Sir Kyun（@sirkyunofficial）](youtube-tracking/001-Sir-Kyun-sirkyunofficial.md)（2026-12-17）
-- [白嫖云实验室 Free Cloud Lab（@freecloudlab）](youtube-tracking/002-白嫖云实验室-Free-Cloud-Lab-freecloudlab.md)（2026-12-17）
-- [麓安先生（@mr_luann）](youtube-tracking/003-麓安先生-mr_luann.md)（2026-12-17）
-- [AI 玩家 Kevin（@aiplayerkevin）](youtube-tracking/004-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-17）
-- [三少科技（@san-shao）](youtube-tracking/005-三少科技-san-shao.md)（2026-12-17）
+- [Sir Kyun（@sirkyunofficial）](youtube-tracking/001-Sir-Kyun-sirkyunofficial.md)（2026-12-18）
+- [Learn Muse（@learn_muse）](youtube-tracking/002-Learn-Muse-learn_muse.md)（2026-12-18）
+- [GV帮办（@gvbb66）](youtube-tracking/003-GV帮办-gvbb66.md)（2026-12-18）
+- [三少科技（@san-shao）](youtube-tracking/004-三少科技-san-shao.md)（2026-12-18）
+- [麓安先生（@mr_luann）](youtube-tracking/005-麓安先生-mr_luann.md)（2026-12-18）
 
-## [每日 YouTube 推送](daily-push/index.md)（259 条）
+## [每日 YouTube 推送](daily-push/index.md)（319 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [月均$40满血跑 Codex + GPT-6.2 Astra Ultra！ChatGPT Pro 500 四号接力保姆教程](daily-push/001-月均-40满血跑-Codex-GPT-6-2-Astra-Ultra-ChatGPT-Pro-500-四号接力保姆教程.md)（2026-12-18）
-- [Google Nano Banana 3 正式上线，零基础几分钟出可用海报，真能替代 PS 吗？](daily-push/002-Google-Nano-Banana-3-正式上线-零基础几分钟出可用海报-真能替代-PS-吗.md)（2026-12-18）
-- [真香！免费云电脑2核4G，完整root权限，不用绑卡，额度每月重置！](daily-push/003-真香-免费云电脑2核4G-完整root权限-不用绑卡-额度每月重置.md)（2026-12-18）
-- [Learn 20 Photo Composition Techniques in JUST 20 Minutes!](daily-push/004-Learn-20-Photo-Composition-Techniques-in-JUST-20-Minutes.md)（2026-12-18）
-- [Solara Véra – First Time Christmas Magic (Official Audio) | Christmas 2026](daily-push/005-Solara-Véra-First-Time-Christmas-Magic-Official-Audio-Christ.md)（2026-12-18）
+- [Google Nano Banana 3 实测：效果强到离谱！一键分离图层、主角团角色高度一致](daily-push/001-Google-Nano-Banana-3-实测-效果强到离谱-一键分离图层-主角团角色高度一致.md)（2026-12-19）
+- [白嫖百个原生家宽 IP！免费开源代理神器XEHN更新：WireGuard/AWG/OpenVPN 全协议测速与防泄露教程#家宽节点 #住宅IP #OpenVPN #WireGuard #开源工具](daily-push/002-白嫖百个原生家宽-IP-免费开源代理神器XEHN更新-WireGuard-AWG-OpenVPN-全协议测速与防泄露教程.md)（2026-12-19）
+- [【2026最新】嘉信理财国际版开户全流程｜全套大陆资料＋身份证直开＋0门槛＋手把手填完 W-8BEN 税务表！](daily-push/003-2026最新-嘉信理财国际版开户全流程-全套大陆资料-身份证直开-0门槛-手把手填完-W-8BEN-税务表.md)（2026-12-19）
+- [10 Beginner Gardening Mistakes Killing Your Plants (Fix These Fast!)](daily-push/004-10-Beginner-Gardening-Mistakes-Killing-Your-Plants-Fix-These.md)（2026-12-19）
+- [Daniele Bassani – Christmas Lights (Official Audio) | Original Christmas Song 2026](daily-push/005-Daniele-Bassani-Christmas-Lights-Official-Audio-Original-Chr.md)（2026-12-19）
 
-## [Instagram 追踪](instagram/index.md)（82 条）
+## [Instagram 追踪](instagram/index.md)（107 条）
 
-追踪 6 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（75/82 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 8 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（77/107 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-- [Comment “YouTube” and I’ll send you the full guide 👇](instagram/001-Comment-YouTube-and-I-ll-send-you-the-full-guide.md)（2026-12-17）
-- [Comment “YouTube” and I’ll send you the full setup 👇](instagram/002-Comment-YouTube-and-I-ll-send-you-the-full-setup.md)（2026-12-17）
-- [Comment “Invest” and I’ll send you the exact setup 👇](instagram/003-Comment-Invest-and-I-ll-send-you-the-exact-setup.md)（2026-12-17）
-- [Comment “Human” and I’ll send you the link 👇](instagram/004-Comment-Human-and-I-ll-send-you-the-link.md)（2026-12-17）
-- [Comment “Tricks” and I’ll send you the full guide 👇](instagram/005-Comment-Tricks-and-I-ll-send-you-the-full-guide.md)（2026-12-17）
+- [做筆記軟體的人，自己平常怎麼記筆記？](instagram/001-做筆記軟體的人-自己平常怎麼記筆記.md)（2026-12-18）
+- [他叫 AI 做一款打蟑螂的遊戲，場景就是他自己的房間](instagram/002-他叫-AI-做一款打蟑螂的遊戲-場景就是他自己的房間.md)（2026-12-18）
+- [他話還沒講完，AI 就直接插嘴，說他術語太多](instagram/003-他話還沒講完-AI-就直接插嘴-說他術語太多.md)（2026-12-18）
+- [成功路上必需要過的三個劫](instagram/004-成功路上必需要過的三個劫.md)（2026-12-18）
+- [留言「吊飾」，我把規格和價格整理傳給你。](instagram/005-留言-吊飾-我把規格和價格整理傳給你.md)（2026-12-18）
 
 ## [抖音追踪](douyin/index.md)（18 条）
 
