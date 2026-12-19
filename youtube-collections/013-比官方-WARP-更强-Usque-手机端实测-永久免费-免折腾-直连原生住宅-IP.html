@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比官方 WARP 更强！Usque 手机端实测：永久免费、免折腾、直连原生住宅 IP！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>比官方 WARP 更强！Usque 手机端实测：永久免费、免折腾、直连原生住宅 IP！</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-14</span><span>节点/代理/IP</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RpWB59ao5H8" title="比官方 WARP 更强！Usque 手机端实测：永久免费、免折腾、直连原生住宅 IP！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RpWB59ao5H8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>应观众要求演示 Usque（Cloudflare WARP 的第三方客户端，GitHub 开源项目 USQUE-APP）在安卓手机上的用法：经 GitHub Releases 下载安装（安卓 8.0+，不懂架构选 universal 通用包），自动创建免费账号一键连接，出口自动落到哈萨克斯坦、可正常开 YouTube。视频重点讲链式代理：直连时国内 IP 纯净度差，需在 Proxy→Chain Proxy 里叠出口——可用免费 ProtonVPN（出口瑞士，非原生住宅 IP），或从 VPNGate 挑会话少、支持 UDP 的服务器下载带 IP 的 .ovpn 配置导入，出口切到日本原生住宅 IP，永久免费、慢了就多下几个配置换。</p>
+<p>频道：多伦多不多了（@asarat007）</p>
+<p>收集日期：2026-12-18</p>
+<h2>要点</h2>
+<ul>
+<li>安装路径：手机先装 GitHub（国际版走 Play 商店，国内机型浏览器搜 APKPure 下 XAPK 并用其安装器），登录后搜 USQUE-APP，选用户 2333 的仓库，进 Releases 下最新版 v0.4.0 的安卓包（需安卓 8.0+，不懂架构选最底下 universal 通用包）。</li>
+<li>首次打开点 Continue→Authorize and Continue→允许→接受条款→create a free account 自动建免费账号，点 Connect 即连，演示出口自动为哈萨克斯坦，YouTube 可正常打开。</li>
+<li>直连的坑：软件在国内能直连，但 IP 仍显示中国大陆、多人共享纯净度不高，所以要断开后进底部 Proxy→Chain Proxy 开启链式代理叠出口节点（支持 OpenVPN/V2Ray/HTTP/Socks5 等）。</li>
+<li>免费出口一：选 ProtonVPN 游客模式过验证码自动建号，Apply Changes 后重连出口为瑞士，速度好、YouTube 广告地区随之变化，但这不是原生住宅 IP。</li>
+<li>原生住宅 IP 做法：浏览器搜 VPNGate→VPN Server List，挑会话数少、在线时间短、支持 L2TP 且有 IP、支持 UDP 的服务器，下 OpenVPN configuration file 里带 IP 地址的 .ovpn（UDP 1194，不要 DDNS 版），回 Usque 链式代理选 OpenVPN 导入保存应用，关掉旧 VPN 重连，演示出口切到日本；慢就多下几个配置轮换，永久免费。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10701 字</span></summary><div class="transcript"><p>Welcome to this video. Before we start, I want to share a special benefit with you all. If you haven&#x27;t subscribed to my YouTube channel or joined my Telegram channel yet, please do so now using the links below my video. The time to fulfill my promise is almost here; by the end of this month, I will purchase a server in Hong Kong and one in Japan to provide you with free, permanent access to the open internet. This offer is only valid until the end of this month, and the number of slots available will be determined by the number of subscribers . So, if you haven&#x27;t joined my Telegram channel or subscribed to my YouTube channel, please make sure to do it quickly. Alright, let&#x27;s get back to the main topic of this video. I previously released a video about this hidden Cloudflare VPN magic client. It offers permanently free internet access and unlocks clean, native residential IPs. Many of you have commented below, asking me to show how to use it on a mobile device.</p><p>Without further ado, let&#x27;s jump to our phone, install the software, and I&#x27;ll demonstrate it for you. Okay, before we start the download, we first need to have GitHub on our phone. If you are using a global version of the system or a phone from outside the country, you can open the Play Store to download GitHub. Of course, if you are using a locally manufactured phone, you can open your browser. To do this, your phone must be connected to a proxy, meaning you must be using a tool to access the open internet. Then, in Google or your preferred search engine, search for &quot;apkpure&quot; and click on it. Alright, after opening APKPure, look at the top right corner for the magnifying glass icon and tap it. If an ad pops up , simply click to close it. Inside the search bar, we will search for &quot;GitHub. &quot; Then, tap the magnifying glass to search . Alright, as you can see, it has been found. You will see that we need to download an XAPK file here.</p><p>While many apps have direct APK files, this GitHub version comes as an XAPK. So, how do we install this XAPK? You need an app installer on your phone, or you can simply install the APKPure app to handle the installation. You don&#x27;t need to worry at all; the APKPure app is free of viruses and bloatware, so you can use it with confidence. We have finished covering these two download methods, so now that we have downloaded GitHub, we need to open it. Of course, if you don&#x27;t have a GitHub account, you will be taken to this page. We can choose the first option here, or we can choose the second one. For our demonstration here, we will choose the first one to show you. We click to log in to github.com. And here , if you haven&#x27;t logged in before, a prompt will pop up for Google login, or login via email and password. You just need to enter your email or password to log in. If you don&#x27;t have an account, it also says &quot;Sign up&quot; at the bottom; just use translation software to register.</p><p>I have already logged in, so I will select my account and click &quot;continue,&quot; which means to proceed. Okay, we have successfully logged in. Once logged in, look at the magnifying glass at the top and click on it. Then we search for &quot;USQUE&quot;, then a hyphen, then &quot;APP&quot;, and press the magnifying glass. Okay, we won&#x27;t look at the code; we&#x27;ll scroll down. You can see the repositories below. We will choose the first one, QUSQUE-APP, with the user 2333, and click on it. Now you can see we have entered its open-source page on GitHub. You can see it supports English and Simplified Chinese, just as we mentioned in our previous video. We won&#x27;t elaborate further; let&#x27;s look directly at the top where it says &quot;Releases&quot;. In this &quot; Releases&quot; section, click on &quot;V 0.4.0&quot;. This is the latest version so far, so we click it. Then we scroll down, scroll down, and as before, you can see the downloads are still here. You can see it supports Windows, macOS, Linux, and Android.</p><p>For the Android version, your Android system needs to be 8.0 or higher. We can choose the simplest one to install, or we can scroll down, scroll down, scroll down, and select the specific version we need to install. What I recommend here is that you can install it from the top and select the one at the very bottom. The one at the bottom is the universal installer. If you don&#x27;t know your phone model or its architecture, you can choose this universal package at the bottom to download and install. My phone isn&#x27;t ARMv7; ARMv7 is an older model. I&#x27;ll select the first one here to check; let&#x27;s just pick the first one. Okay, you can see it has been installed successfully. We click &quot;Finish&quot; here and then return to the phone&#x27;s home screen. Now, if you have a Samsung phone, just swipe up. If it&#x27;s not a Samsung or an international version, an icon will simply pop up right here.</p><p>I&#x27;m using a Samsung, so I&#x27;ll swipe up and scroll to the far right, where you can see the software has been successfully installed . Then we tap it to open it. Just like on the desktop version, we click &quot; Continue&quot; here, and then click &quot; Authorize and Continue.&quot; Click &quot;Allow&quot; here, then &quot;I understand and accept these terms,&quot; and click &quot;Continue.&quot; For the demonstration, I&#x27;ll just choose the first option: create a free account. We&#x27;ll let it automatically create a free account for us. We click it, then finish the setup. Okay, you can see that we have successfully registered the account this way. And just like on the computer , we first click &quot;Connect&quot; here. Then click &quot;OK&quot; to see if it connects properly. Good, you can see it has now successfully connected. Let&#x27;s wait a moment, and you can see our IP is automatically set to Kazakhstan. Now we exit, open YouTube, and see if it loads properly. Great, as you can see, it opens normally .</p><p>Note that this software can also be used normally within our country. However, everyone must be aware that if you use it directly like this, your IP address will still show as being in mainland China, and your &quot;purity&quot; score won&#x27;t be very high, as it will look like many people are using it—like a shared public resource. So, what should we do? We disconnect it, then click on &quot;Proxy&quot; at the bottom. You can see it says &quot; Chain Proxy&quot; here; we click on that. Then we need to enable the chain proxy, so we turn it on. Now we have an export source here. If we click it, you can see it&#x27;s the same as on the PC. It supports OpenWrt, V2Ray, HTTP, and Socks5. Below, you can choose Porteus, which is free. The second option is Warp, and the third is V2Ray. We have VPNGate here; let&#x27;s select PortantVPN first to take a look. After selecting PortantVPN, we choose to continue as a guest here. Okay, it is now preparing PortantVPN. Right, we need to complete the CAPTCHA.</p><p>Great, you can see our account is set up, and it has saved it for us. We click on it, and as you can see, the &quot;Apply Changes&quot; option pops up below. After selecting it, we click &quot;Apply Changes.&quot; Okay, it shows saved. It’s like a manual connection; we click back, and then return to the home page. Okay, you can see at the top it displays &quot;VPN: PortantVPN.&quot; We click connect once more here. Great, you can see we have successfully connected. The IP below shows it automatically connected us to Switzerland. Let&#x27;s exit and open YouTube to see if it loads properly. Okay, you can see it opens normally. And you can see the ads displayed here are no longer ads from Kazakhstan. Ads from Kazakhstan are either in Russian or Kazakh. As you can see. The speed is top-notch; there are absolutely no issues. Okay, so we can use PortantVPN’s free proxy, but this is not a native residential IP. For a native residential one, we use the same method as on the PC.</p><p>We click &quot; Proxy,&quot; then &quot;Chain Proxy,&quot; then click the export source here, and select OpenVPN. Then we need to import a file, so where do we find that file? It’s the same as the website on our PC; we need to exit, but keep the proxy running. I can&#x27;t open that website from Kazakhstan, so I will turn on a proxy first. Okay, once the proxy is connected , we open the browser. Then we type &quot; VPN&quot; followed by a space and &quot;gate&quot; in the search bar, then click the magnifying glass or hit enter. Then we click the first result. Okay, you can see the display here is exactly the same as on our computer. Just like on the PC , we click the &quot;VPN Server List&quot; in the top left corner. Okay, you can see there are still many options here: Japan, South Korea, and Mexico. We&#x27;ll do as before: choose the one with the fewest sessions and the shortest time. As you can see, we&#x27;ll pick one from this list. Let&#x27;s take a look and find one.</p><p>Another thing: you must ensure it supports the L2TP protocol and has an IP address. If it’s not checked, there’s no IP, and we won’t be able to import it into the software to use it. We&#x27;ll scroll down here, find one we want , and choose one with the shortest session time. Let me look for one. Okay , I see one here with 18 hours and 32 sessions; I&#x27;ll click on that. It needs to support UDP. That’s another requirement—it must support UDP. Then, we click &quot;OpenVPN configuration file&quot; on the right. After clicking, you&#x27;ll see a section for .ovpn files that contain IP addresses. We must click that, not the DDNS one above. We click the second option, the one with the IP address. You can download the first one, or the second TCP one; I’ll choose the first, the UDP 1194 one. Okay, it&#x27;s downloaded. Once it&#x27;s finished, we&#x27;ll back out and open the software we were just using.</p><p>Then, click &quot;Proxy,&quot; then &quot;Chain Proxy.&quot; Under &quot; Exit Node,&quot; select &quot;OpenVPN&quot; and click &quot; Import File.&quot; Tap the three lines on the left and select &quot;Downloads.&quot; Find the configuration file we just downloaded and tap it. Great, it’s been recognized automatically. We’ll click &quot; Save and Use&quot; here. Okay, then click &quot;Apply Changes.&quot; It has been added successfully. Let’s go back, exit the app, and turn off our previous VPN. Now return to the app, go to the homepage, and click &quot;Connect.&quot; As you can see, it says &quot;Connected,&quot; and it has successfully switched to Japan. Now let&#x27;s exit and check if YouTube opens normally. It opens fine, though it might be a bit slow this time. We can just download a few more OpenVPN config files from the site, switch between them, and pick the one with the fastest speed. After all, it’s a native residential IP from a home broadband connection, which is very powerful. Plus, it’s permanently free. Alright.</p><p>What do you want to see in the next video? Let me know in the comments. If you haven&#x27;t subscribed to my YouTube channel or my Telegram channel yet, be sure to do so as soon as possible. I already stated this at the beginning, but I will reiterate it here once more. Alright, thank you for watching this video, and I&#x27;ll see you in the next one .</p></div></details>
+</article>
+<div class="pager"><a href="012-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.html">← 开箱即用的免费Cloudflare节点——翻墙神器Thron</a><a href="014-德国公益组织全球免费VPN节点进阶教程-高纯净-IP-进阶玩法-全平台支持-含苹果.html">德国公益组织全球免费VPN节点进阶教程｜高纯净 IP＋进阶玩 →</a></div>
+<footer>更新时间：2026-12-19 23:32 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
