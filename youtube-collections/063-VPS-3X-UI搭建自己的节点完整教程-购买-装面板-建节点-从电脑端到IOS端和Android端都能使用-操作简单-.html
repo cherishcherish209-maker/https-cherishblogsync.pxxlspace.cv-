@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VPS+3X-UI搭建自己的节点完整教程｜购买、装面板、建节点，从电脑端到IOS端和Android端都能使用，操作简单，过程详细，YouTube实测4K秒开，零基础搭建教程，新手一学就会！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>VPS+3X-UI搭建自己的节点完整教程｜购买、装面板、建节点，从电脑端到IOS端和Android端都能使用，操作简单，过程详细，YouTube实测4K秒开，零基础搭建教程，新手一学就会！</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-15</span><span>节点/代理/IP</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/4Lbktkuk8Rw" title="VPS+3X-UI搭建自己的节点完整教程｜购买、装面板、建节点，从电脑端到IOS端和Android端都能使用，操作简单，过程详细，YouTube实测4K秒开，零基础搭建教程，新手一学就会！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=4Lbktkuk8Rw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>一路向前全程演示用 Vultr 5 美元美国服务器（Debian 12）加 3X-UI 面板自建独享节点：从注册、支付宝充值 10 美元、选机并 ping 通 IP，到用 FinalShell SSH 登录、关防火墙装面板、创建两个入站并添加客户端拿订阅链接。随后分别在电脑端 v2rayN、Clash Verge 和 iOS 小火箭、Android v2rayNG/Karing 上导入实测，YouTube 4K 播放测速约 5.6万–11.7万（视频内读数），最后在 x-ui 菜单开启 BBR 加速。</p>
+<p>频道：一路向前（@一路向前-d1f）</p>
+<p>收集日期：2026-12-15</p>
+<h2>要点</h2>
+<ul>
+<li>选机：Vultr 充值 10 美元，选 5 美元档美国服务器、Debian 12、关闭备份；创建后先 ping IP，ping 不通就换实例重建</li>
+<li>装面板：FinalShell 以 SSH 登录，演示中直接关闭防火墙（也可放行端口），安装 3X-UI 时选随机端口、不使用域名、不用 IPv6、监听端口保持默认，保存好输出的面板 URL 与账号密码</li>
+<li>建节点：添加 VLESS 入站（端口 443 等常见端口，选低延迟目标并启用相关选项）再建第二个入站，添加客户端时关联全部入站、flow 选第二项，再复制订阅链接或扫二维码</li>
+<li>多端导入：电脑端 v2rayN 直接粘贴订阅更新，Clash Verge 需先在面板设置里打开 Clash/Mihomo 订阅再复制对应地址导入；iOS 小火箭粘贴配置下载，Android v2rayNG/Karing 从剪贴板导入</li>
+<li>实测与收尾：各端测延迟后打开 Google/YouTube 验证，YouTube 4K 拖动播放测速约 5.6万–11.7万；最后回 FinalShell 输入 x-ui，选第 26 项开启 BBR 加速</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3723 字</span></summary><div class="transcript"><p>[00:07] 大家好我是一路向前免费的节点教程我们做过不少但是免费的最大问题就是不稳定延迟高这期我花钱买服务器自己搭看看付费的到底好多少自己搭的好处就是节点独享不用跟别人抢宽带IP是自己的不怕被风控电脑手机都能够使用这期我用Vultr服务器加3XUI面板从购买到搭建过程全程录给你们看好我们一起来看一下首先我们要购买一个服务器本期的话我们就用vultr来进行搭建进入之后的话我们要先注册一个账号这边我们可以看到只需要一个邮箱就能够进行注册或者说使用下方的Git Hub或者Google</p><p>[00:58] 账号进行关联注册也是可以的注册成功之后我们会收到一封邮件打开邮件之后的话我们要验证我们的邮箱点击这个按钮进行验证进入之后的话我们点击上方这个按钮选择我的然后选择这个按钮进行充值行下面的话我们可以选择这边的支付宝按钮名称的话我们可以随便填选择支付宝支付然后国家的话我们可以选择一下选择中国地址的话我们可以随便输入比如说北京我会随便选择一个然后详细地址的话我们可以随便输入点击下方的确定按钮</p><p>[01:50] 接着我们选择10美金点击勾选然后点击这个按钮进行充值充值成功之后我们可以点击下方这个按钮点击一下然后选择第一个选项我我们来选择我们的服务器一般情况下我们选择第二个CPU这里我们可以看到有2.5美金和5美金的一般情况下的话我们搭建节点都采用第二个5美金就足够了然后下面有很多国家可以选择有美国欧洲等国家都可以选择根据你们自己的喜欢就可以了这边的话我选择一个美国的服务器选择一个美国的服务器然后我们点击按钮进入下一步这边的话需要我们选择我们的操作系统一般情况下像乌班图Debian都是可以的我选择Debian</p><p>[02:41] 系统的话我选择12的系统我们直接往下面拉这边的话有一个备份我们把它关闭掉然后点击yes点击关闭好我们可以看到就是5美金了我们点击这个按钮进行确定这里的话我们稍微等待一下变为绿色之后的话说明我们可以使用了然后我们点击左边的名称按钮进入之后的话我们可以看到这边有IP有账户有密码我们可以先复制这个IP上方我们可以看到一些基础按钮如删除重启关闭等接下来我们来看一下这个IP能否ping通Windows的话我们按着Windows的图标加r然后输入CMD回车</p><p>[03:31] 在这里我们输入ping空格然后捏贴刚才我们复制的IP地址选择回车好我们可以看到这个实例的话是有延迟的能够ping通的如果说你们创建的实例没有ping通的话建议你们重新选择一个就可以了接下来我们来搭接3X-UI面板我们打开FinalShell如果说没有软件的朋友们可以点击我的评论区下方或者说明栏处进行下载就可以了打开之后我们点击这个文件夹然后选择第一个加号选择SSH连接名称的话我们可以随便输入一个主机名我们回到这个网页这里</p><p>[04:21] 复制我们的IP地址啊粘贴一下用户名我们复制一下密码我们同样的复制一下点击确定然后我们选中这个右击连接连接成功之后的话首先我们要关闭防火墙或者说我们放行端口也是可以的这里的话 我为了方便演示所以说直接关闭防火墙我们直接输入这串代码相关代码的话我也会放在说明栏或者评论区下方的大家可以自行获取这段代码是关闭防火墙我们点击回车然后我们进行安装接着我们同样的复制这个代码进行安装啊这里的话我们选择一回车</p><p>[05:13] 啊这里询问我们端口是否自定义我们选择随机选择回车选择回车这里出现1234第一就是要域名第二的话就是不用域名我们选择2然后回车这里的话我们同样选择回车就可以了然后这里我们可以看到是否需要IPV6啊我们不需要直接选择回车这这里的话监听端口是80我们保持默认直接选择回车这里的话询问我们是否安装这个程序我们不用安装直接选择回车好当出现这个页面之后的话我们直接往上面看把这段文字全部选中然后复制过来我们缩最小化然后在桌面我们新建一个</p><p>[06:04] 文本文档打开打开然后我们进行粘贴一下接着我们复制这个URL地址复制过来打开浏览器我们黏贴一下啊好这样子的话就进入了3X-UI的登录页面用户名和密码我们同样的复制过来用户名密码点击登录登录之后我们可以看到下面的话有一些信息包括已发送已接收还有一些运营的时间面板的一些内存情况我们可以稍微了解一下接下来我们来看一下如何创建节点</p><p>[06:54] 左边这里有一个入站我们点击一下点击添加入站备注这里我们写个名字然后协议的话我们第一个就采用VLESS协议我们可以打开看一下端口这里我们输入443常见的端口如（443，2053，2083，2087，2096，8443）都可以然后我们点击上方的协议保持默认传输这里我们也保持默认安全那就这里的话我们可以选择这个无也可以选择这个按钮选中之后的话我们在下方有一个目标点击这里的查找目标这这里的话我们就随便选中一个目标</p><p>[07:44] 延迟稍微低的就可以了我们选择这个进行使用第一个然后我们选择上方的锈炭这里的话我们点击启用把这个x掉把井路由打开然后点击创建好第一个的话我们就创建好了接下来我们再来创建一个我们点击添加入栈这次的话我们把协议更改一下改为Femas备注的话我们同样的随便输入一下啊然后我们直接拉到最下面点击下方的创建按钮这样就可以了创建了两个节点之后我们来到左边有一个客户端点击一下点击这里的添加客户端</p><p>[08:36] 在这里我们可以看到流量上限的话也可以进行调整的如果说你自己使用的话可以不用设置我们直接往下面看有一个关联路站我们可以点击全选接着我们来到上方有个凭据点击一下这里的flow我们打开选择第二个然后点击下方的创建按钮创建好了之后的话我们可以点击这个二维码点开之后的话我们可以看到这里有订阅信息可以点击复制或者说手机或移动端可以扫描这个二维码当然也可以进行逐条进行添加比如说我们点击这个打开这边的话就是这一个链接的订阅地址然后也可以打打开下面这一个都是可以的或者说我们可以点击这个客户端信息按钮</p><p>[09:28] 打开它打开之后我们往下面看这里的话也有一个订阅地址可以点击复制也可以进行下载或者也可以打开二维码进行扫描都是可以的我们点击复制接下来我们打开常用的科学上网软件比如说v2ray我们点击上方的加号名称的话我们可以随便起一个地址这里我们粘贴一下点击确定选中这个分组我们再来更新一下好出现两条节点出出现两条节点我们同样的把它测试一下延迟好的都是有延迟的我们可以选中一个设为活动检查一下下面的系统代理是否打开</p><p>[10:20] 打开之后我们打开网页看一下看看能否是通的我们打开Google好没问题的接下来我们来看一下Youtube4K表现怎么样我们输入4K视频然后点击一个视频看一下把画质调整为4K我们可以看到在66,500左右我们往后面拉一下在59,000左右我们再往后面拉一下5万六左右116,792 还是非常快的啊很多朋友可能没有用V2rayN</p><p>[11:10] 我们来看一下Clash Verge如何使用我们回到这个面板上然后我们点击右边有一个面板设置打开这里有一个订阅设置我们打开这个按钮这里有一个clash和MIhomo订阅的我们把这个按钮打开然后点击上方的保存按钮接着我们重新来到客户端这里然后点击这个客户端信息我们往下面看我们可以看到下方的话有一个clash的订阅地址了我们可以直接复制这个地址打开clutch点击订阅在这里我们粘贴地址点击右边的导入按钮好我们可以看到已经导入了导入成功之后我们点击这个代理把这个打开</p><p>[12:00] 我们再刷新一下延迟好的我们可以看到是有一个是可以使用的然后打开系统代理接着我们打开网页看一下看看能否打开好我们可以看到也没问题说明Clash Verge也是可以使用的接着我们来看一下移动端像苹果设备的话如何进行使用我们先复制这个链接然后我们打开我们的小火箭打开之后的话我们点击这边的配置按钮点击上方的加号在这里的话我们再捏贴一下然后点击下载下载成功之后我们回到首页然后我们再</p><p>[12:50] 连通性测试一下好我们可以看到两个都是可以使用的我们选中其中一个然后打开连接返回之后我们打开常见的软件比如说Youtube我们打开看一下看看能否使用啊好好我们可以看到Youtube是可以使用的没问题接下来我们来看一下安卓手机如何使用我们打开手机上的V2rayNG或者karing都是可以的打开之后我们点击上方的加号然后从剪切板导入然后我们选择这个分组我们选择这个三个点然后我们测试一下延迟</p><p>[13:41] 好的我们可以看到两个都是有延迟的然后我们选中其中一个点击下方的启动服务按钮好的启动成功同样的我们返回打开Youtube看一下看看能否打开好的我们可以看到Youtube没问题是可以打开的接着我们重新回到finalshell这里然后我们点击这个快速连接我们在这里输入：x-ui然后回车在这里我们可以看到第26个选项是开启BBR加速的我们选择26然后回车</p><p>[14:32] 然后一是开启二是关闭我们选择一点击开启好这样子的话就开启成功了好的那这样子的话我们就完成了从VPS购买到搭建的过程本期视频到这里为止感谢你们的观看下次再见</p></div></details>
+</article>
+<div class="pager"><a href="062-GPT-6-3-给独享-VPS-搭稳定节点-免费接入-URnetwork-每天-30GB-去中心化动态住宅-IP-节点自.html">← GPT-6.3 给独享 VPS 搭稳定节点：免费接入 URn</a><a href="064-ChatGPT-Plus-免费领一个月-0元开通保姆级教程-GPT-6-3-Astra-入口与实测.html">ChatGPT Plus 免费领一个月！0元开通保姆级教程｜ →</a></div>
+<footer>更新时间：2026-12-19 23:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
