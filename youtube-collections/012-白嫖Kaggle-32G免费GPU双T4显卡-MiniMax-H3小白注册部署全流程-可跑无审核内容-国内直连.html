@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-17</span><span>免费主机/域名/存储</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/IRrODDszyDI" title="白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=IRrODDszyDI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>八戒哥科技演示用 Kaggle 免费双 T4 GPU 部署 MiniMax H3 的小白全流程：先用谷歌账号注册 Kaggle 并完成手机号验证（不验证开不了双卡），再把项目复制到自己账号、选 GPU T4 x2 并开启网络后 Run All 部署。部署完成后通过 Cloudflare 链接进入生成页面，先用 384P 生成预览、确认后再 Upscale 到 720P，下载成品后停机省配额。</p>
+<p>频道：八戒哥科技（@bajiegekeji）</p>
+<p>收集日期：2026-12-19</p>
+<h2>要点</h2>
+<ul>
+<li>注册：Kaggle 首页右上角注册，用谷歌账号登录并同意条款</li>
+<li>关键一步：头像→设置→电话验证，填手机号收四位短信验证码，否则双 T4 开不了</li>
+<li>部署：Edit My Copy 复制项目，右边选 GPU T4 x2、确认 Internet on，点 Run All 等几分钟</li>
+<li>生成：点 LIVE 下第一条 Cloudflare 链接（别点 without the UI），粘贴提示词，先 384P 预览约两分钟，再选 720P 点绿色 Upscale 放大</li>
+<li>收尾：成品先下载再回编辑器点 Stop 关会话不烧配额；每次进来都要重新部署</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">882 字</span></summary><div class="transcript"><p>第一步，先注册卡格尔账号。</p><p>打开卡格尔首页，看右上角，点这个注册按钮。</p><p>看页面中间，点带谷歌图标的这一行。</p><p>在这里填你的谷歌邮箱，点右下角的下一步。</p><p>出现验证框，先点它。</p><p>按图片提示，选对应的方格。</p><p>选好，点右下角下一步。</p><p>绿勾出现，验证通过。</p><p>输入谷歌账号密码，别输错。</p><p>填好，点右下角下一步。</p><p>核对一下账号，确认后点右下角的继续。</p><p>回到卡格尔，确认一下显示名称。</p><p>填好后，点右下角的下一步。</p><p>这里是使用条款，看完以后，如果同意，就点右下角的同意。</p><p>看到欢迎页，账号就注册好了。</p><p>账号有了，还差一步，手机号验证，不过双卡开不了。</p><p>先点右上角的头像，点设置。</p><p>找到电话验证，点这个按钮。</p><p>核对区号，右边填手机号。</p><p>再勾选，我不是机器人。</p><p>按上面的提示选图，选好点验证。</p><p>点开始验证。</p><p>再点下方的开始验证。</p><p>等短信验证码收到后，填入四位验证码。</p><p>填好点继续。</p><p>看到大绿勾，手机号就验证好了。</p><p>最后点下面的返回，手机号显示已验证。</p><p>验证过了，账号这关就算全过了，接下来正式部署生成。</p><p>这一段，我带你从零部署，生成一条东方巨龙。</p><p>第一次进来，先点 Edit My Copy，把项目复制到自己账号。</p><p>复制好了，先设显卡和网络。</p><p>右边选 GPU T4 x2。</p><p>确认这里是 Internet on，这里我已经开好了，就不重复点了。</p><p>设置对了，点 Run All 开始部署。</p><p>部署要等几分钟，我把等待剪掉了，接着看结果。</p><p>部署好了，看 LIVE 下面。</p><p>点第一条 Cloudflare 链接，最底行 without the UI 别点。</p><p>这就是生成页面，接下来填提示词。</p><p>把巨龙提示词粘贴进去。</p><p>先选三八四 P 预览档。</p><p>点 Generate，开始生成预览。</p><p>等约两分钟，预览生成完成，先看一下。</p><p>预览没问题，这里选七二零 P。</p><p>再点绿色 Upscale 按钮放大。</p><p>成品出来了，先下载再停机。</p><p>点下载图标，保存到自己电脑。</p><p>最后回编辑器点 Stop，关掉会话，不再烧配额。</p><p>记住，每次进来都要重新部署，用完先下载再停机。</p><p>看完觉得有用，请记得关注点赞，并在评论区留下你的看法。</p></div></details>
+</article>
+<div class="pager"><a href="011-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.html">← 全球首创多功能Muse面板！337域名批量授权txt两招续集</a><a href="013-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.html">Telegram搜索教程：资源那么多为什么你搜不到？3个Te →</a></div>
+<footer>更新时间：2026-12-19 23:42 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
