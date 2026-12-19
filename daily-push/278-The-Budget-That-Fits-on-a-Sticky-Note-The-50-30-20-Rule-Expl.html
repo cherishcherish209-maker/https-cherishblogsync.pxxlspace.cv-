@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Budget That Fits on a Sticky Note: The 50/30/20 Rule Explained · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>The Budget That Fits on a Sticky Note: The 50/30/20 Rule Explained</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-11-27</span><span>财经理财</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/KqKnKbpunYg" title="The Budget That Fits on a Sticky Note: The 50/30/20 Rule Explained" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=KqKnKbpunYg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>预算不用电子表格，一张便利贴就够：到手工资分三份，50% 必需、30% 想要、20% 存起来；到手 3000 美元就是 1500、900、600，每月存 600 一年 7200。关键是发工资当天先转走储蓄，别等月底剩多少再存；还讲了三个常见错误和今晚就能做的自查。提醒：只是科普，不是投资建议。</p>
+<p>推送日期：2026-11-27 第 3 条</p>
+<h2>要点</h2>
+<ul>
+<li>50/30/20：必需 50%、想要 30%、储蓄 20%</li>
+<li>发工资先存钱，别存剩下的；到手 3000 美元就是 1500、900、600</li>
+<li>三个错误：把想要当必需、月底再存、用一次就忘</li>
+<li>自查：必需超 60% 是固定成本问题，想要超 40% 是生活膨胀，储蓄不到 10% 是顺序问题</li>
+<li>每月存 600，一年 7200，三年 21600</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3765 字</span></summary><div class="transcript"><p>0:00 What if the perfect budget isn&#x27;t a spreadsheet? It&#x27;s a sticky note. [Music] One note, three numbers, zero guilt. That is the 50-30-20 rule. And once you see it, you can never unsee how simple budgeting can actually be.</p><p>0:19 So here&#x27;s the idea. Every dollar you earn gets sorted into one of three buckets. Needs, wants, savings, 50%, 30%, 20%.</p><p>0:29 So let&#x27;s start with needs, the 50%. These are things you can&#x27;t live without. Rent, groceries, utilities, transportation, insurance, minimum loan payments, medicine.</p><p>0:42 And here&#x27;s the truth. In some cities, rent alone is already pushing this over 50%. And that&#x27;s okay. That&#x27;s not failure. That&#x27;s data. We&#x27;ll get to how to fix that in a minute.</p><p>0:53 Then wants, the 30%. This is the fun bucket. Eating out, streaming, concerts, new clothes that you don&#x27;t actually need, travel, hobbies. And here is the radical part. This bucket is guilt-free. The rule says, you are allowed to spend 30% on joy.</p><p>1:10 If you love coffee shops, keep the coffee. The point isn&#x27;t to eliminate joy. It&#x27;s to cap it so it doesn&#x27;t eat your future.</p><p>1:18 And finally, savings, the 20%. This is your future self bucket. Emergency fund, extra debt payments, investing, retirement. And this is where most people get stuck. They wait until the end of the month to save what&#x27;s left. And what&#x27;s left is usually zero.</p><p>1:36 Instead, pay yourself first. Move that 20% on payday before life gets a chance to spend it.</p><p>1:42 Let&#x27;s do the math. Imagine you earn $3,000 a month after tax. Then 50% is $1,500 for needs. 30% is $900 for wants. 20% is $600 for savings.</p><p>1:55 It fits on one line. $1,500, $900, $600. And suddenly, a budget doesn&#x27;t feel like a prison. It feels like a plan.</p><p>2:03 But what if your needs are more than 50%? This is the real world test. Maybe your rent is 60%. Then don&#x27;t fake the numbers. Write down the real ones. Needs 60%, wants 20%, savings 20%. Or needs 65%, wants 15%, savings 20%.</p><p>2:20 The percentages are guidelines, not commandments. The goal is a ratio you can actually live with and a savings line you never skip.</p><p>2:29 Now the three mistakes that break this rule. Mistake number one, treating wants as needs. That daily delivery habit, that&#x27;s a want. The premium streaming bundle, want. That gym membership you never use, also a want. The test is simple. If you stopped paying, would your life fall apart? If not, it&#x27;s a want.</p><p>2:49 Mistake number two, saving what&#x27;s left. As we said, reverse it. Move savings first, spend the rest without guilt.</p><p>2:56 Mistake number three, using the rule once and forgetting it. Budgets are living systems. Recheck every three months. Your rent goes up, your income changes, your goals shift. Rebalance and keep going.</p><p>3:08 Now here&#x27;s a quick test you can do tonight. Open your bank app. Add up last month&#x27;s spending. Sort it into three buckets. If needs are over 60%, your problem isn&#x27;t willpower. It&#x27;s your fixed costs. That means you need a bigger lever. Negotiate rent, move, get a roommate, refinance, increase income.</p><p>3:27 If wants are over 40%, your problem isn&#x27;t money. It&#x27;s lifestyle creep. Cut one subscription, cook two extra meals a week, set a fun cap.</p><p>3:36 If savings are under 10%, your problem isn&#x27;t the budget. It&#x27;s the order. Automate savings on payday.</p><p>3:43 Now, let&#x27;s imagine your future self. One year from now, you&#x27;ve saved $600 a month. That&#x27;s $7,200. Three years, that&#x27;s $21,600. And invested, it&#x27;s more. All from one sticky note.</p><p>3:57 You don&#x27;t need a perfect budget. You need a budget you will actually use. One note, three numbers, zero guilt. 50 for needs, 30 for wants, 20 for your future. Stick it on your fridge. Stick it on your mirror. Stick it where you&#x27;ll see it every day.</p><p>4:13 That&#x27;s the rule. That&#x27;s the plan. Now go make it yours.</p><p>4:20 [Music]</p></div></details>
+</article>
+<div class="pager"><a href="277-How-Can-You-Learn-Things-Quickly.html">← How Can You Learn Things Quick</a><a href="279-10-Trending-Inventions-of-November-21-2026-That-Will-Change-.html">10 Trending Inventions of Nove →</a></div>
+<footer>更新时间：2026-12-19 09:48 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
