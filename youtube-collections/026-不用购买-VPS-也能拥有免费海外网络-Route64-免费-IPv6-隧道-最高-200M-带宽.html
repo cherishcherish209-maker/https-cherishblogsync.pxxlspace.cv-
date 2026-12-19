@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不用购买 VPS，也能拥有免费海外网络？Route64 免费 IPv6 隧道，最高 200M 带宽！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>不用购买 VPS，也能拥有免费海外网络？Route64 免费 IPv6 隧道，最高 200M 带宽！</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-18</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/YnkkQUb0LUY" title="不用购买 VPS，也能拥有免费海外网络？Route64 免费 IPv6 隧道，最高 200M 带宽！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=YnkkQUb0LUY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>介绍德国公益项目 Route64：免费注册即可创建一条最高 200M 带宽的 IPv6 隧道，配合 WireGuard 使用，无需购买 VPS 或绑卡。作者实测日本节点 IP 风控值约 6%、YouTube 4K 秒开，Google、Gemini、GPT 均可打开，并演示了换国家节点的方法。</p>
+<p>频道：一路向前（@一路向前-d1f）</p>
+<p>收集日期：2026-12-18</p>
+<h2>要点</h2>
+<ul>
+<li>Route64 免费账户默认给一条免费隧道配额，带宽高达 200M，官方未说明用量与使用期限</li>
+<li>注册需邮箱激活，登录用用户名而非邮箱；创建时选 IPv6 隧道、挑绿色（非限额）国家、协议选 WireGuard，其余保持默认</li>
+<li>下载的配置文件导入 WireGuard 报错时，需用记事本删掉后段文字并粘贴作者提供的 DNS 地址再保存导入</li>
+<li>实测日本东京节点风控值约 6%，YouTube 4K 速度约 19–21 万，Gemini、GPT 均可正常使用</li>
+<li>每人只能建一条隧道，换国家须先删除旧隧道再新建；作者随后成功切换到美国新泽西节点</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2573 字</span></summary><div class="transcript"><p>[00:00] 如果我告诉你不需要购买VPS不需要绑定银行卡甚至不需要花一分钱就能够申请一条海外网络隧道你会不会感兴趣今天介绍的是route64一个由德国公益组织运营的免费网络项目它支持全球多个国家和地区的网络接入点你可以根据自己的需求选择不同的地区创建属于自己的网络隧道更重要的是免费账户默认就提供一条免费隧道配额带宽高达200M我也测试了日本节点IP纯净度表现不错Youtube4K播放基本上可以秒开那么这个项目到底怎么注册如何申请免费隧道又该如何免费配置和使用呢</p><p>[00:48] 接下来我们一起来操作一下所首先我们打开这个网站这个的话就是route64相关地址的话我会放在说明栏下方大家可以自行复制就可以了打开之后的话我们可以翻译一下我们直接在这里点击创建免费账户或者说点击右上方的创建账户按钮进入之后的话我们点击下方的注册按钮选择一个邮箱进行注册输入你们的邮箱用户名密码下面的话它会显示已验证如果说你的IP纯净度不够的话它会无法进行通过全部输入好之后的话我们点击下方的注册按钮这里的话他会发一份邮件给我们进行激活我们打开我们的邮箱打开这个邮件</p><p>[01:34] 我们点击这个按钮进行激活激活成功之后点击这个按钮进行确认确认之后的话我们进行登录这边要注意一下他登录的是我们的用户名不是我们的邮箱地址输入用户名密码点击勾选然后点击下方的按钮进行登录进入之后的话我们要创建一个隧道这里我们可以看到点击这个按钮进行创建这边的话我们选择第二个I P V 6隧道然后下面的话我们就保持默认然后点击下一步按钮这里的话就选择我们的服务器所在地址我们可以看到有很多国家可以选择的</p><p>[02:21] 比如说这个法国像这个日本荷兰新加坡美国都可以选择的这里要特别注意一下像这些红色数字限额的话或者说带有这种限额图大家可以不用选择我们就只要选择这种绿色的就可以了比如说我这边选择一个日本的然后我们点击下一步这里的话我们就保持默认第一个就是选择wire guard然后点击下一步按钮到这里的话我们这个MTU的话保持默认然后下面的话我们可以看到有一个I P V4和一个I P V6我们都保持默认</p><p>[03:08] 直接点击下一步按钮然后我们再核对一下信息没问题的话我们点击右下角这个按钮进行创建这里的话我们稍微等待一下等待这个按钮变成绿色之后才能够进行使用按钮变成绿色之后的话说明是活跃状态我们可以看到右边右边的话有一个二维码我们可以点开或者说我们直接返回选择这个按钮进行打开打开之后的话我们选择这个按钮查看详细的信息在这里我们可以看到有相关的订阅信息这边的话我们可以把它复制过来选择这个按钮或者说选择旁边的按钮进行下载</p><p>[03:57] 下载成功之后接下来我们要打开另外一个网址这个的话就是wireguard的下载地址我们可以根据自己的系统要求进行下载比如说Windows的话可以选择这个按钮进行下载包括macos乌班图安卓iOS迪拜都是可以进行使用的所下载好之后的话我们直接打开安装成功之后我们点击下方的新建隧道按钮在这里的话我们打开我们刚才下载的文件选中它打开好的我们可以看到出现错误无法导入配置这边我们可以看到有一个配置错误没关系我们点击确认然后我们回到配置文件这个配置文件的话我们打开选择打开方式我们选择记事本打开确定</p><p>[04:45] 打开之后我们把后面这段文字全部进行删除删除之后的话我们把这个光标移动到这个64的后面接着我们点击回车我们再粘贴一下这个DNS地址当然了相关地址的话我会放在说明栏下方或者说评论区首条的大家可以自行复制就可以了捏贴好之后的话我们点住Ctrl加s进行保存或者说文件保存一下保存好之后的话我们重新打开wireguard打开之后我们在新建隧道选择文件点击打开接着我们点击连接一下好我们可以看到已经连接成功了下面的话有流量显示了我们检查一下我们的科学</p><p>[05:33] 上网软件是否已经关闭了这边我们可以看到我的v2rayn是关闭的连接成功之后的话我们打开网页看一下看看能否使用我们打开Google看一下好没问题是可以使用的我们输入一个字符看一下有没有反应好没问题是可以使用的接下来我们来看一下IP情况怎么样好我们可以看到这个IP的话是属于东京的风控值的话是6%左右是比较纯净的接下来我们打开Youtube看一下看看能否打开好youtube也是没问题接下来我们来看一下4K表现怎么样我们打开一个4K视频画质确认为4K</p><p>[06:26] 我们看下信息我们可以看到初始的话是在10万左右我们往后面拉21万左右我们再往后面看一下20万左右195,700 191,000左右速度还是非常不错的是可以打开的接下来我们来看一下一些常见的AI方面能不能打开比如说我们打开Gemini看一下好Gemini也是没问题的我们打开GPT看一下GPT方面也是没问题的我们输入字符看一下看看有没有回复啊好的是有的我们再来看一下吉米娜好也是有的没问题啊</p><p>[07:13] 接下来我们来看一下如何切换IP那切换IP的话我们可以看到这里的话有一个IPV6我们现在是一条了然后如果说要更换为其他国家的话我们必须要把这一条进行删除掉比如说我们现在用的是日本的我们要点击右边这个按钮点击一下然后点击确认删除只有在删除之后我们才能够去创建另外一个国家的节点删除成功之后我们点击这个按钮进行新建然后选择R P V 6在这里我们可以看到每个人的话只能够新建一条的所以说的话刚才那一条必须删除选择之后我们点击下一步然后这边的话</p><p>[07:59] 我们可以重新选择我们的国家比如说我们直接往下面看新加坡也有或者说我们直接选择这个美国的我们点击下一步按钮那保持默认我们点击下一步这里的话也保持默认我们点击下一步核对信息之后的话我们直接创建这样子的话我们就创建了一个美国的节点它这里速度的话是200M的但是官方的话也没有表明使用的期限也就是说可以无限使用的连接成功之后我们看一下IP好的我们可以看到这个是美国新泽西州的没问题啊是可以使用的啊这就是德国公益项目的好的这是由德国公益项目提供的一个免费的隧道那总体来说的话用来观看网页或者是</p><p>[08:45] 查询资料还是非常不错的毕竟官方的话也没有明确说明用量网速的话是200M也是足够使用的好的本期视频到这里为止感谢你的观看下次再见</p></div></details>
+</article>
+<div class="pager"><a href="025-Jupiter-虚拟借记卡保姆级开卡教程-0开卡费0年费-刷美元0手续费返现2-4-中国护照可开-支持Apple-Pay.html">← Jupiter 虚拟借记卡保姆级开卡教程｜0开卡费0年费｜刷</a><a href="027-OpenDesign-TV-首个开源全栈-AI-影视工作台-完整上手体验实测.html">OpenDesign TV，首个开源全栈 AI 影视工作台， →</a></div>
+<footer>更新时间：2026-12-19 23:53 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
