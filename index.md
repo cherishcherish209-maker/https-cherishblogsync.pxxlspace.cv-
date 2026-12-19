@@ -1,25 +1,25 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-19 23:42 CST
+更新时间：2026-12-19 23:46 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（87 条）
+## [YouTube 收集](youtube-collections/index.md)（90 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [不用买号！2026 最新谷歌邮箱 Gmail 免费注册保姆级教程：跳过扫码风控、国内 +86 手机号秒过，亲测纯净美区账号！｜扎克伯](youtube-collections/001-不用买号-2026-最新谷歌邮箱-Gmail-免费注册保姆级教程-跳过扫码风控-国内-86-手机号秒过-亲测纯净美区账号.md)（2026-12-04）
-- [7X24小时在线直播分享免费节点，高速稳定，只需扫一扫，永久免费FREE VPN，V2RAY，Shadowsocks，Clash，QR code scanning，24/7 Live stream](youtube-collections/002-7X24小时在线直播分享免费节点-高速稳定-只需扫一扫-永久免费FREE-VPN-V2RAY-Shadowsocks-C.md)（2026-01-09）
-- [【黑暗网络】最详细进入暗网方法大全，互联网中的罪恶都市，什么是暗网？暗网有多恐怖？Tor网络和黑暗网站的区别|dark web windows/mac/linux/ios/android进入洋葱网络](youtube-collections/003-黑暗网络-最详细进入暗网方法大全-互联网中的罪恶都市-什么是暗网-暗网有多恐怖-Tor网络和黑暗网站的区别-dark-w.md)（2025-06-08）
-- [不用买服务器！这个开源网站统计工具太实用了，Cloudflare 免费搭建，数据自己掌控！](youtube-collections/004-不用买服务器-这个开源网站统计工具太实用了-Cloudflare-免费搭建-数据自己掌控.md)（2026-12-18）
-- [别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN](youtube-collections/005-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md)（2026-12-19）
+- [【双十二全场五折】超大力度折扣ccs每月20TB大流量VPS黑色星期五年付VPS返场十二月黑色星期五大促销14美元包年特价VPS套餐限ccs特价美国大带宽年付VPS每月20TB高速G口流量双十二](youtube-collections/001-双十二全场五折-超大力度折扣ccs每月20TB大流量VPS黑色星期五年付VPS返场十二月黑色星期五大促销14美元包年特价.md)（2026-12-19）
+- [i9-14900K + DDR5 VPS from $24.88/yr? DediRock i9 Dream Review](youtube-collections/002-i9-14900K-DDR5-VPS-from-24-88-yr-DediRock-i9-Dream-Review.md)（2026-12-18）
+- [一分不花白嫖甲骨文永久免费节点2026保姆级避坑：AI一键搭建+防回收实测｜扎克伯](youtube-collections/003-一分不花白嫖甲骨文永久免费节点2026保姆级避坑-AI一键搭建-防回收实测-扎克伯.md)（2026-12-17）
+- [不用买号！2026 最新谷歌邮箱 Gmail 免费注册保姆级教程：跳过扫码风控、国内 +86 手机号秒过，亲测纯净美区账号！｜扎克伯](youtube-collections/004-不用买号-2026-最新谷歌邮箱-Gmail-免费注册保姆级教程-跳过扫码风控-国内-86-手机号秒过-亲测纯净美区账号.md)（2026-12-04）
+- [7X24小时在线直播分享免费节点，高速稳定，只需扫一扫，永久免费FREE VPN，V2RAY，Shadowsocks，Clash，QR code scanning，24/7 Live stream](youtube-collections/005-7X24小时在线直播分享免费节点-高速稳定-只需扫一扫-永久免费FREE-VPN-V2RAY-Shadowsocks-C.md)（2026-01-09）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（379 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（381 条）
 
-追踪 79 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 81 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [Learn Muse（@learn_muse）](youtube-tracking/001-Learn-Muse-learn_muse.md)（2026-12-19）
-- [Sir Kyun（@sirkyun）](youtube-tracking/002-Sir-Kyun-sirkyun.md)（2026-12-19）
+- [Sir Kyun（@sirkyun）](youtube-tracking/001-Sir-Kyun-sirkyun.md)（2026-12-19）
+- [Learn Muse（@learn_muse）](youtube-tracking/002-Learn-Muse-learn_muse.md)（2026-12-19）
 - [小何爱分享（@xiaoheai）](youtube-tracking/003-小何爱分享-xiaoheai.md)（2026-12-19）
 - [深空AI实测局（@shenkongai_lab）](youtube-tracking/004-深空AI实测局-shenkongai_lab.md)（2026-12-19）
 - [八戒哥科技（@bajiegekeji）](youtube-tracking/005-八戒哥科技-bajiegekeji.md)（2026-12-19）
