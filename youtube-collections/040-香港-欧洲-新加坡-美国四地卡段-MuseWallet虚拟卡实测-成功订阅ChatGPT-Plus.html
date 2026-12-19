@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>香港、欧洲、新加坡、美国四地卡段！MuseWallet虚拟卡实测，成功订阅ChatGPT Plus · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>香港、欧洲、新加坡、美国四地卡段！MuseWallet虚拟卡实测，成功订阅ChatGPT Plus</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-21</span><span>虚拟卡/支付</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/P8Lc51b3wXs" title="香港、欧洲、新加坡、美国四地卡段！MuseWallet虚拟卡实测，成功订阅ChatGPT Plus" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=P8Lc51b3wXs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>UP主实测 MuseWallet 虚拟卡：平台提供香港、欧洲、新加坡、美国四地卡段，大陆用户可用身份证开卡、加密货币充值，并可绑微信/支付宝。视频完整演示了注册、身份认证、申请新加坡发卡的美元 Visa 虚拟卡、USDT 充值到账，并最终成功订阅 ChatGPT Plus；同时提醒这类卡本质是层层分发的企业卡、没有绝对安全，建议随充随用。</p>
+<p>频道：零号协议（@linghaoxieyi）</p>
+<p>收集日期：2026-12-16</p>
+<h2>要点</h2>
+<ul>
+<li>MuseWallet 提供香港、欧洲、新加坡、美国卡段，支持加密货币扫码支付，也可绑定微信/支付宝日常消费；主推的新加坡美元 Visa 虚拟卡有效期 5 年，宣称支持 GPT、Claude 等 AI 订阅及 PayPal、Apple/Google Pay 等</li>
+<li>开卡成本：开卡费 10 美元，用 UP 主邀请链接减 5 美元、实付 5 美元，另有 1 美元扫码支付券和 10% 理财体验券（UP 主本人用了合作方大额券实付 0 美元）</li>
+<li>流程实测：邮箱注册（报“网络不可用”时切换或关闭节点）、App 登录领券、基础认证拍身份证正反面不到 1 分钟通过（24 小时限额 20 万美元，高级认证 100 万美元）、大陆手机号可收验证码，申请约 5 分钟后可激活</li>
+<li>费用与充值：交易拒绝费较低，低于 1 美元的小额交易每笔收 0.1、Apple/Google Pay 收 0.35（视频未明确单位）；USDT 充 15 美元扣费后到账 14.9，一两分钟到账，再划入卡内</li>
+<li>订阅实测成功：补足余额后填卡号/有效期/安全码，账单国家选新加坡并填新加坡地址与邮编，ChatGPT Plus（20 美元）支付成功；UP 主提醒企业卡层层分发、无绝对安全，随充随用风险更小</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3914 字</span></summary><div class="transcript"><p>（本视频无字幕，以下为本地语音识别转写，未逐字校对，专有名词已按语境修正。）</p><p>如果你平时经常订阅 GPT、Claude，或者有一些海外网站订阅支付需求的话，那么今天这张卡可以了解一下。今天要介绍的就是这个 MuseWallet，它除了提供虚拟卡之外，还提供了香港、欧洲、新加坡、美国这几个地区的卡段。同时这张卡的开卡门槛还是比较低的，大陆用户的话也可以直接用身份证进行开卡，整个开卡的流程还是比较顺畅的。并且现在是直接支持加密货币扫码支付的，这里是它目前支持的几个币种以及国家。这张卡除了能帮咱们去完成一些在线的 AI 订阅之外，还可以去绑定咱们的微信、支付宝，去完成一些日常的消费。而且这张卡覆盖的场景还是比较全的，基本上咱们常用的一些订阅或者支付需求，它这里基本上都有覆盖。</p><p>今天咱们重点去看一下它这张卡，Global Now 这张卡。这张卡的话是一张虚拟卡，然后发卡地区的话是新加坡，币种的话是美元，是一张 Visa 卡，有效期的话长达五年。这里是这张卡支持的平台，咱们可以看一下，咱们常用的一些 AI 订阅了，GPT、Claude 以及一些海外购物，包括一些常见的支付平台，PayPal、Apple Pay、Google Pay、Alipay 以及 WeChat Pay，这里都是支持的。下面来讲一下咱们怎么去获得这张卡。可以直接来到我这边博客，找到这个链接，这里使用我这个邀请链接的话，咱们可以获得 5U 的开卡优惠、1U 的扫码支付券、10% 的理财体验券。咱们去看一下，新客奖励金这个 5 美刀，然后扫码优惠满 10 减 1，以及这个理财资格券。咱们勾选一下，这里输入自己的邮箱，设置一个密码，然后点击注册。如果验证完以后出现这种“当前网络不可用”，咱们点击确认，去切换一下咱们的节点，或者去把节点关掉再试一下。我现在是把节点关掉以后，就没有报出上面的网络错误了。咱们去收一个验证码，咱们输入验证码完成注册，这里咱们就成功创建了自己的 MuseWallet 账户。</p><p>也可以去手机上面去安装一下 MuseWallet 的 App，安卓的话你就下载安卓版本，iOS 的话就下载 iOS 版本。我这里是安卓，直接点击安卓，这里就已经开始下载了，这里把它给关掉。这里咱们看一下这张卡有哪些优势，这张卡是无充值限额的，也就是说你充值多少都可以，并且它这个实体卡是支持 ATM 取现的。我这里是已经下载安装好了，这里就不演示具体的怎么安装下载了，也可以到 Google Play 里面去搜。这里直接打开，咱们直接点击下一步，然后点击登录，登录一下咱们刚刚设置的邮箱。咱们输入邮箱，点击下一步，然后输入一下密码，就咱们刚刚设置的密码。输入密码以后，咱们同样地需要完成这个安全验证，去邮箱里面接收一个验证码。咱们也可以去开启面部或者说 Touch ID，我这就不开启了，稍后再说。这里可以看到使用我这个邀请码的话，它这里是已经给了 5 美刀的折扣了，同时这里也给了 1 美刀的支付折扣券。咱们点击获得，这里可以看到已经是获得了 1 美刀的优惠券了，咱们在支付的时候直接折扣。这是点开优惠券咱们去看一下目前可以用的，咱们获得了这个 10% 的理财体验券，然后还有就是使用这个邀请码获得的新客奖励金 5 美刀，咱们等一下开卡的时候可以直接折扣，还有扫码注册奖励的 1 美刀的折扣，咱们在扫码支付的时候也可以直接去折扣掉。现在返回首页，下面给大家讲一下咱们怎么去开卡。这里看一下现在可以开的卡，这里可以看一下全部的卡，目前它这里的卡种类还是比较多的。这里也可以根据咱们自己的需要去选择一下支付场景，比如你要订阅 AI，你就勾选上 AI，看它最后给你推荐哪个卡。这里看一下，同时咱们也可以从这里点击“现在就申请”，在这里去看一下这个卡的特性：发行地区、币种，以及支持的哪些平台，以及支持的支付方式。这里可以看到 Global Now 这张卡是支持 GPT、Claude 以及一些其他的 AI 订阅的，并且卡的有效期是五年，支持绝大多数主流的支付方式，包括订阅互联网平台、Google Pay 以及 Alipay。有一些卡的交易拒绝费都是好几美刀，而这张卡的话交易拒绝费就比较少了。然后还有小额交易费，如果说交易金额低于一美刀的话，每笔收取 0.1；然后 Apple Pay、Google Pay 这里是 0.35。大陆用户也可以直接用身份证去开这张卡，咱们去看一下怎么去开。</p><p>这里返回一下“我的”，点击去认证。我这里此前已经是注册好了一个其他的账号，我现在给切换过去。好，我这里现在切换了一个账号，咱们直接点击去完成这个身份证认证，然后就可以开卡了。点击去认证，咱们这里点击去认证，它这里的认证有两个级别：基础的认证的话，个人信息、身份证明文件，然后 24 小时限额是 20 万美刀；高级的话，24 小时限额达到了 100 万美刀。咱们点击先去完成基础认证，点击去认证，然后在这里去拍摄咱们证件的正反面就可以了。点击继续，同意，继续。这里的签发国家咱们选择到中国，然后这里的证件类型，咱们大陆用户的话选择身份证就可以了。点击继续，去拍摄身份证正反面就可以了。咱们拍摄完以后，它现在正在审核，大概只需要几分钟就可以搞定，大概不到一分钟现在就已经完成了。如果需要更高的额度的话，可以去完成这个高级认证，完成那个人脸识别。它这个审核感觉还是蛮宽松的。咱们点击去返回，然后找到第二个选项“我的卡”，点击现在申请。这张卡的开卡费是十美刀，使用我的邀请码以后会有一个五美刀的开卡优惠，也就是说实际开卡的话只需要五美刀。咱们点击现在申请，正常申请的话这里咱们只需要支付五美刀就可以了。我这里是找这家合作的平台去要了一个大额的优惠券，所以我这里才是零美刀。正常申请的话，使用我这个邀请码的话，实际支付只需要是五美刀。现在点击现在去申请，这里需要填一个咱们的手机，我现在试一下大陆的号码能不能收到。这里经过测试，中国大陆的号码也是可以直接收到验证码的。这里勾选这里的我同意，点击继续。咱们需要设置一个交易密码，先去邮箱接收一个安全验证码，去完成验证，再去设置交易密码。咱们去设置一个交易密码，设置完交易密码以后点击继续，咱们输入一下交易密码。好，现在已经提交了咱们的申请，现在就返回一下，现在提示您的卡正在审核。</p><p>刚刚有一点没有补充，因为很多人开卡的话，除了五美刀的优惠以后，还需要支付五美刀的开卡费，咱们刚刚没有充值呢。正常来说咱们去点击首页的充值加密货币。当然还有不少朋友担心，我的钱放在里面到底安不安全。咱们现在所能申请到的这些卡，都是一些企业卡，银行只审批这家公司到底合不合规、有没有资格，然后这些卡再经过一层一层的分发到咱们手里面，所以没有绝对的安全。咱们也可以随充随用，这样风险就小很多。好，我这里等待了大概有五分钟左右，再来到这张卡片，已经可以看到有一个去激活的标志了。去点击一下，输入一下咱们的支付密码，好，现在就成功激活了，咱们去点击完成。如果咱们提交完信息一直没有激活的话，咱们也可以去找一下客服，去催催一下。可能开完卡以后会发现咱们的余额现在是零，并没有钱。如果你前面已经充值，可以点击这里的充值，然后把钱划拨到这张卡里面就行。我这里现在是没有充值的，现在就充值一下。直接点击充值加密货币，然后咱们选一个币种，它这里有多种币种供咱们选择，我这里选择 USDT。这里的网络我选择这个网络，咱们可以根据自己的需要去选择。然后这里输入一下这个钱包地址，来到其他的交易所去把币提过去，然后选择一个网络链，跟前面咱们选择的网络链路保持一致。我这里充值 15 个，然后咱们点击确认，可以再核对一下地址以及网络，过一下安全验证，点击确认。这里咱们去接收一下验证码以及谷歌验证码，这里咱们获得验证码以后，再去输入一下安全码，点击确认。这里返回来看一下有没有充值，也是很快，大概也就是一两分钟就充值到账了。然后咱们再次来到卡片，点击这里的充值，这里可以看到钱包里面我刚刚充值的 15 刀，去完手续费以后是 14.9，这里全部搞进去。然后我这有一张优惠券也勾选一下，点击充值，确定一下，输入一下支付密码，到现在也是提交成功了。这时候就可以看到咱们这张卡片的余额了。</p><p>最后我这里也实际地去测试一下 GPT Plus 到底能不能订阅。但显然 14.9 不够，它这个是 20 美刀，我再去充一点。好，现在我也成功往卡里面又充值了几美刀。现在咱们点击卡详情进去，这里可以看到这张卡号尾号是 8995。现在就用这张卡实际地去测试一下 GPT Plus 到底能不能用这张卡来完成订阅。咱们点击这里的小眼睛，去输入一下支付密码就可以看到咱们完整的卡信息了。然后在这里的账单信息，可以看到咱们开卡的名字。咱们依次去把卡号、有效期、安全码都输入以后，咱们这张卡的发行国家是新加坡，这里选择新加坡。然后这里的地址，咱们可以随便去找一个新加坡地址生成器，把这里的地址给复制过去，随便选择下面一个，然后咱们点击订阅。它这里其实需要咱们输入一个邮编，咱们去把邮编给找一下，给复制过来，或者一下邮编。现在咱们再次去点击订阅，看一下到底能不能用这张卡成功订阅 GPT Plus。好，这里已经在上面看到账户已经支付成功了，现在已经是成功订阅了。</p><p>最后，如果你平时也有订阅各种 AI，包括海外网站、日常消费支付需求的话，也可以去了解一下这张卡。有想体验一下的朋友，可以按我前面演示的方法，先注册申请体验。如果觉得本期内容对你有帮助，别忘了点个赞支持一下，关注我，下期更精彩。</p></div></details>
+</article>
+<div class="pager"><a href="039-免费获取日韩家宽节点-一台VPS最多搭建17个代理入口-自动筛选家宽IP-掉线自动换线.html">← 免费获取日韩家宽节点！一台VPS最多搭建17个代理入口，自动</a><a href="041-内地免费办理的两张神级外币借记卡-招商银行万事达-vs-中信银行-Visa-对比与用卡防盗刷指南-订阅-Gemini-A.html">内地免费办理的两张神级外币借记卡：招商银行万事达 vs 中信 →</a></div>
+<footer>更新时间：2026-12-19 10:38 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
