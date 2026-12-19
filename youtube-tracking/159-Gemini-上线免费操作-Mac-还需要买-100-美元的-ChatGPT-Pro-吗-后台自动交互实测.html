@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini 上线免费操作 Mac，还需要买 100 美元的 ChatGPT Pro 吗？后台自动交互实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Gemini 上线免费操作 Mac，还需要买 100 美元的 ChatGPT Pro 吗？后台自动交互实测</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·墨染</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/930sFpVqx-Q" title="Gemini 上线免费操作 Mac，还需要买 100 美元的 ChatGPT Pro 吗？后台自动交互实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=930sFpVqx-Q" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染实测 Mac 版 Gemini 向免费个人账号开放的 Computer use 后台虚拟屏：讲清入口刷出条件、与另外两个同期功能的地区区别、权限隔离与黑名单设置，并用模拟报销填表验证它不抢鼠标、能处理中文和过滤重复/退款记录。结论是只为电脑操作没必要开每月 100 美元起的 ChatGPT Pro，先用免费 Gemini 跑常用场景，涉及资金和重要表单提交前仍要人工核对。</p>
+<h2>要点</h2>
+<ul>
+<li>入口：Gemini 应用语言切 English，Settings 里打开 Computer use，再在对话底部选 Task + @Computer use；需 M 系列芯片、macOS 15+、个人账号，节点要在美/日/印/韩等开放地区</li>
+<li>12 月 14-15 日三个易混功能地区不同：Mac Computer use（美日印韩）、网页/手机主动 Agent（美加澳韩）、Mac 直连苹果原生应用（仅美国英文个人账号）</li>
+<li>隔离机制：虚拟屏启动空白、看不到主桌面窗口；新开浏览器会触发 macOS 系统授权弹窗，AI 无法绕过</li>
+<li>安全设置：把密码管理器、交易所/钱包、常用浏览器、终端加入 Blocked apps，打开 on-demand file backups，新软件只点 Allow once，防提示词注入</li>
+<li>与 ChatGPT Pro 的 Skydive 区别：Gemini 后台虚拟屏不打扰主屏（macOS 15+），Skydive 在当前屏幕实时协作可画框指导（macOS 26+，与 Work/Codex 共用额度池）；Plus 20 美元不含 Skydive</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3113 字</span></summary><div class="transcript"><p>[00:00] 哈喽大家好我是墨染谷歌这两天把 Mac 版 Gemini 的电脑操作功能向免费账号开放了而在 OpenAI 那边个人用户要用类似的 Skydive得开每月 100 美元起的 ChatGPT Pro所以今天就带各位小伙伴们实测一下谷歌这个独立的后台虚拟屏到底怎么开安不安全好不好用第一步先看一下如何把入口刷出来打开 Mac 版 Gemini 客户端如果还停在 Antigravity 界面先切回普通的 Gemini 对话界面用快捷键进入 Settings</p><p>[00:35] 把应用语言改成 English不用改整个 Mac 的系统语言点击左侧的 Computer use打开 Allow Gemini to work with your Mac回到对话页面底部，点击 Task选中 @Computer use 就可以了如果只能看到 Task选不到 @Computer use可能还没收到这项功能的推送如果切成英文还是找不到入口先按顺序核对下面这四个条件，第一Mac 必须用苹果 M 系列芯片不支持英特尔芯片</p><p>[01:10] 第二，系统要用 macOS 15 或更高版本第三要年满 18 岁，使用个人 Google 账号企业或学校的Workspace 账号用不了同时要确认账号的活动记录已经打开第四在菜单栏里检查客户端更新网络节点也要在开放地区不要用香港或新加坡的节点不然入口可能还是刷不出来除了这四个条件还有一点各位小伙伴们容易搞混12 月 14 日和 15 日这两天</p><p>[01:43] 谷歌推出了三个听起来很像开放地区却不同的功能第一个是今天实测的Mac 端 Computer use 12 月 15 日起向免费个人账号分批开放首批地区是美国、日本、印度和韩国第二个是网页和手机端的 Gemini 主动 Agent首批地区是美国、加拿大、澳大利亚和韩国日本不在首批名单里所以如果前两天没收到主动 Agent 的推送今天依然可以去看看 Mac 端的电脑操作第三个</p><p>[02:15] 是 Mac 端直连苹果原生的邮件备忘录、日历、提醒事项和信息这批目前只推给了美国区的英文个人账号搞清楚入口和地区之后接下来是各位小伙伴们最关心的问题让 AI 接管电脑把权限给出去到底安不安全开通前，在 macOS 上要给 Gemini 两项基础授权这两项授权按照系统提示就可以直接添加了平时用海外账号、钱包</p><p>[02:47] 或交易所的各位小伙伴们看到辅助功能和录屏权限肯定会有些犹豫我自己实测的时候正好碰到两种情况很能说明它的隔离机制第一，我一开始让它直接操作主屏幕上已经打开的网页但它停住了它明确提示虚拟屏启动时是空白的看不到主桌面上已经打开的窗口我必须明确告诉它用哪个浏览器打开哪个地址</p><p>[03:18] 它才会在自己的虚拟屏里开一个新窗口第二，当我在它的虚拟屏里新开一个 Google Chrome 窗口时macOS 立刻在主屏幕上弹出一个系统权限确认框Gemini 也自动暂停了等我手动点击允许它自己没法绕过 macOS 的系统授权有了这两层系统隔离我们回到 Settings 里的 Computer use还可以顺手做三个设置第一，打开 Blocked apps把密码管理器</p><p>[03:51] 平时登录的重要交易所或者钱包常用的浏览器还有终端这类比较敏感的软件全部加进黑名单第二打开 Use on-demand file backups这样它修改本地文件前会尝试自动留一份临时快照不过官方也说得很清楚备份取决于应用本身的权限不保证覆盖所有文件类型一般过了 24 小时或发出下一条提示时就会清理重要文件还是得自己做好备份第三</p><p>[04:23] 官方的安全文档也专门提到过陌生的网页或邮件里可能藏有跨应用的提示词注入所以当它首次请求操作一个新软件时点 Allow once 就可以了别把主力浏览器设为 Always allow权限和隔离都设置好之后我们直接看看它在后台干活的实际表现我在本地做了一个模拟报销的网页来测试一下左边是几条中文记录有重复订单，也有退款</p><p>[04:56] 右边是一张现成的空表我用英文发指令让它在虚拟屏里打开这个页面按规则把有效记录填进右边的表格填完之后就停手不需要点击提交这里重点看三件事第一件是谷歌这次主打的卖点它在虚拟屏里点开输入框开始填表之后主要看它抢不抢鼠标还有我在主屏幕切换中文输入法的时候两边会不会互相打断或者抢候选框</p><p>[05:27] 第二件看它处理中文内容和简单规则到底靠不靠谱比如往网页的格子里填中文项目名时会不会打出拼音或者乱码遇到重复项和已退款的记录能不能准确过滤掉或者中途需不需要人工反复纠正如果发现它点偏了或者卡住了我们可以随时点击聊天框里的 Stop task就能叫停第三件，看它适合做什么工作我个人觉得</p><p>[05:58] 像整理固定格式的本地资料或者反复填网页表格这类机械操作丢进独立的虚拟屏里后台跑确实很省心不会耽误我们在主屏幕上做正事但如果涉及真实登录或者财务付款或者要提交一份需要严格核对明细的表单目前还是得等它停手之后自己再核对一遍然后再提交才最稳妥看完产品实测最后和各位小伙伴们</p><p>[06:30] 聊聊消费选择谷歌把 Mac 电脑操作功能逐步免费开放之后还有必要为了 OpenAI 的 Skydive去买每月 100 美元起的 ChatGPT Pro 吗先把价格说清楚这 100 美元是ChatGPT 个人 Pro 套餐的起步月费上面还有 200 和 500 美元的档位每月 20 美元的 Plus 不含 Skydive因为 Skydive 只是 Pro整套会员里的一项权益所以不能直接说用免费的 Gemini</p><p>[07:02] 每个月就能省下 100 美元按照 OpenAI 目前的公开说明两家产品的思路有很明显的差别Gemini 用的是后台独立的虚拟屏主打让 AI 在后台慢慢跑一些机械的工作不打扰主屏幕上的工作系统要求是 macOS 15 或更高版本而 Skydive 在当前屏幕上通过实时音视频流协作而且能在屏幕上画框指导操作但因为它在当前屏幕上干活</p><p>[07:35] 自己输入的时候可能会让任务暂停系统要求是 macOS 26 或更高版本而且它和 ChatGPT Work以及 Codex 共用同一个额度池从普通人的日常需求来看如果只是想体验一下，让 AI 帮自己处理网页和本地文件里的一些小事我觉得完全没必要为了电脑操作专门去开每月 100 美元起的 ChatGPT Pro先用免费的 Mac 版 Gemini跑个自己常用的场景就行</p><p>[08:08] 顺带提醒一下用 Windows 的各位小伙伴们目前两家都是 Mac 先行OpenAI 也写明了Windows 版要等后续推出现阶段先观望就好尽量别为了尝鲜去装来路不明的第三方电脑接管脚本这样很容易把本地浏览器的Cookie 和账号安全也搭进去视频最后简单总结一下今天的要点第一Mac 用户找入口前，先在 Gemini 里单独把应用语言切换成英文核对苹果芯片和客户端更新</p><p>[08:41] 再看节点是否在美、日、韩、印等开放地区别和网页端的主动 Agent 搞混了第二授权之前记得先把密码管理器、钱包、常用浏览器和终端放进 Blocked apps打开临时文件备份测试软件只点 Allow once第三，后台虚拟屏适合跑机械重复的杂活涉及资金和重要表单，提交之前自己记得核对一下因为我觉得绝大多数人暂时没必要为了 Skydive 去充 100 美元的 Pro</p><p>[09:14] 这只是我的个人建议仅供参考本期内容就这些谢谢大家</p></div></details>
+</article>
+<div class="pager"><a href="158-币圈十大出入金方式-从拉到夯-U卡排第三-前两名是谁.html">← 币圈十大出入金方式，从拉到夯！U卡排第三，前两名是谁？</a><a href="160-Codex-桌面端登录提示验证海外手机号怎么办-1-分钟自助搞定接码-Shorts.html">Codex 桌面端登录提示验证海外手机号怎么办？1 分钟自助 →</a></div>
+<footer>更新时间：2026-12-19 10:01 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
