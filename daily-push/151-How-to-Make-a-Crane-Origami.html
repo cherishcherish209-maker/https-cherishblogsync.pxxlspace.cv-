@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Make a Crane | Origami · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>How to Make a Crane | Origami</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-09</span><span>折纸入门</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RsnEFQv3uCI" title="How to Make a Crane | Origami" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RsnEFQv3uCI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Howcast 教最经典的折纸鹤，一张正方形纸、7 分钟跟完：先两次对角折、两次对折折出十字和米字折痕，捏起四个角压成正方形底座（开口朝向自己）；再两次风筝折、折下顶角，翻面重复，正反各做一次花瓣折得到鹤的底座；把底部两边向中间收窄成脖子和尾巴，翻折两次后用内翻折立起脖子、再折出喙，最后把翅膀向下折 90 度，一只纸鹤就完成了。提醒：折痕要对齐压实，别图快。</p>
+<p>推送日期：2026-12-09 第 10 条</p>
+<h2>要点</h2>
+<ul>
+<li>一张正方形纸，先对角折两次、再对折两次，折出十字和米字折痕</li>
+<li>捏起四角压成正方形底座，开口朝向自己</li>
+<li>两次风筝折加折顶角，翻面重复；正反各一次花瓣折，得到鹤的底座</li>
+<li>底部两边向中间收窄，成脖子和尾巴；内翻折立脖子、折出喙</li>
+<li>翅膀向下折 90 度，纸鹤完成；折痕对齐压实，别图快</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6520 字</span></summary><div class="transcript"><p>[0:00] [Music] this is a video for the origami crane</p><p>[0:11] the first step for the traditional origami crane is a diagonal fold so</p><p>[0:15] we&#x27;re going to start with the color side up and then go ahead and fold bottom</p><p>[0:20] corner up to the top Corner make sure that it&#x27;s nice and lined up so it&#x27;s very</p><p>[0:24] precise we&#x27;re not trying to go super fast just try and get it exactly on that</p><p>[0:30] spot and then slide your finger down out to</p><p>[0:33] the corner and then out to the other Corner open it back up and then we&#x27;re</p><p>[0:38] going to do the other diagonal fold so again take the bottom bring it</p><p>[0:42] up everything nice and lined up just like that and open it back up you have a</p><p>[0:47] nice plus sign with your creases flip the paper</p><p>[0:51] over and now we&#x27;re going to do two book folds so we&#x27;re going to take the bottom</p><p>[0:56] Edge bring it up to the top Edge and again make sure that it&#x27;s not a skew off</p><p>[1:01] to the side at all try and get it nice and even across the top and once you do</p><p>[1:07] crease down just like that and then open it up and do the other book fold as</p><p>[1:15] well just like that now once you have that last one go</p><p>[1:21] ahead and leave that crease down and pick up the model a little bit what</p><p>[1:24] we&#x27;re going to do is if you pinch right here and right here near the top of the</p><p>[1:30] corners what we&#x27;re going to do is we&#x27;re going to rotate the model up just like</p><p>[1:35] this you see how we&#x27;re getting all four corners of the paper are going to come</p><p>[1:38] up and touch each other right at the top and then you see how we&#x27;ve got these</p><p>[1:43] extra flaps we can squash those flaps down and this doesn&#x27;t use any new</p><p>[1:47] creases we haven&#x27;t made anything new this is just using all of the folds that</p><p>[1:52] we already have to create what&#x27;s called a square base or a preliminary base and</p><p>[1:58] the important thing about the orientation of the base is to make sure</p><p>[2:01] that these flaps that we have open here they have to be towards you so get them</p><p>[2:06] and make sure that they&#x27;re not up at the top but that those extra flaps are</p><p>[2:09] pointed towards you not off to the side but right down at</p><p>[2:15] you next we&#x27;re going to do two kite folds we&#x27;re going to take these two</p><p>[2:19] bottom edges that lead down to the open Flap and we&#x27;re going to fold them into</p><p>[2:24] the middle of the paper just right on that middle line right all the way down</p><p>[2:29] do on the left hand side and also on the right hand</p><p>[2:33] side just like that and then once we&#x27;ve done both of those go ahead and fold</p><p>[2:41] down this top triangle right here it&#x27;s going to go all the way across this line</p><p>[2:47] that&#x27;s the crease line that we&#x27;re going to use we fold that triangle</p><p>[2:50] down just like that next flip the whole thing</p><p>[2:56] over with this make sure that this triangle flap is is on the bottom</p><p>[3:00] underneath and now we&#x27;re going to do those two kite folds we&#x27;re going to do</p><p>[3:03] those again on this</p><p>[3:08] side just like</p><p>[3:12] that now once you&#x27;ve done those two kite folds go ahead and open those back up</p><p>[3:17] those were what we call preliminary folds we&#x27;re going to use those creases</p><p>[3:21] to use another fold later so now what&#x27;s going to happen is</p><p>[3:26] we&#x27;re going to take one flap of paper just one there&#x27;s a couple there&#x27;s a a</p><p>[3:30] couple of different spots there but just open up one flap of paper and what we</p><p>[3:33] want to do is we want to flatten it out and pick it up as high as we can and</p><p>[3:39] when we pick it up pretty high what&#x27;s going to happen is these two outside</p><p>[3:42] flaps are going to want to work their way into the center and we&#x27;ve already</p><p>[3:47] made that kite fold when we folded this over we already sort of created that</p><p>[3:52] fold right in there so go ahead and let the paper do that we&#x27;re going to pick</p><p>[3:56] the paper up all the way up to the top and pull in</p><p>[4:00] these two edges this is called a petal</p><p>[4:05] fold just like</p><p>[4:11] this you see how that flattens out</p><p>[4:17] nicely next flip the paper over and we&#x27;re do the same thing</p><p>[4:21] here so open up that triangle open up these two flaps fold this guy back down</p><p>[4:27] we&#x27;re going to pick up this panel right here here and do another petal fold pick</p><p>[4:31] it all the way up to the top it should match the one behind</p><p>[4:39] it just like that and this is called the crane base now once we have the crane</p><p>[4:43] base make sure that you have these two slits right here at the bottom these are</p><p>[4:46] going to be our our tail and our head what we&#x27;re going to do is we&#x27;re going to</p><p>[4:50] do two kite folds we&#x27;re going to thin this</p><p>[4:53] again so go ahead and take these two edges and bring those into the</p><p>[4:57] middle and make sure that the edges are they&#x27;re pointing down down towards here</p><p>[5:01] so don&#x27;t don&#x27;t fold them where they go up like that they&#x27;re down towards the</p><p>[5:06] openings on the left side and the right side flip it over and do it one more</p><p>[5:16] time now we&#x27;ve got these two flaps what we&#x27;re going to do is we&#x27;re going to fold</p><p>[5:20] them both up as far as they&#x27;ll go and out to the</p><p>[5:26] side at whatever angle you want if you want the head to be a little bit far</p><p>[5:29] closer uh reaching a little bit forward or the tail to be a little bit farther</p><p>[5:32] back but whatever angle you want go ahead and fold them up and now fold them</p><p>[5:36] back down we&#x27;re going to use that crease that we made to do what&#x27;s called an</p><p>[5:39] inside reverse fold and the inside reverse fold is instead of taking this</p><p>[5:42] flap in front or even if we were to fold it behind we&#x27;re going to open this panel</p><p>[5:47] up right here there&#x27;s two panels right there open them up and we&#x27;re going to</p><p>[5:51] fold this in the middle of them we&#x27;re going to bring it up inside the middle</p><p>[5:55] and what happens is this this back spine of the paper right here is going to</p><p>[6:01] reverse its crease so now it&#x27;s switched around and you see how it&#x27;s gone in the</p><p>[6:08] middle of the paper it&#x27;s an inside reverse fold we&#x27;re going to do that on</p><p>[6:12] both sides and try to do it on the creases we just made when we folded this</p><p>[6:17] up try to use those</p><p>[6:21] creases and once we do that you can figure out which side you want to be the</p><p>[6:25] head which side you want to be the tail I want to use this guy for the head and</p><p>[6:29] what&#x27;s going to happen is I&#x27;m to make another inside reverse fold just sort of</p><p>[6:31] open it up and fold the beak down like</p><p>[6:38] that it&#x27;s again it&#x27;s been folded on the inside of the paper like that fold down</p><p>[6:44] each of the</p><p>[6:47] Wings and that is the origami crane [Music]</p></div></details>
+</article>
+<div class="pager"><a href="150-Microsoft-s-Shock-Warning-AI-Is-OUT-OF-CONTROL-Google-s-Nano.html">← Microsoft&#x27;s Shock Warning: AI </a><a href="152-EASIEST-CARD-TRICK-EVER-Learn-In-Less-Than-5-Minutes.html">EASIEST CARD TRICK EVER! Learn →</a></div>
+<footer>更新时间：2026-12-19 09:48 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
