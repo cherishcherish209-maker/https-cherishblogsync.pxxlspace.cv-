@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多muse协作任务详细介绍 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>多muse协作任务详细介绍</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-12</span><span>追踪视频·白嫖云实验室 Free Cloud Lab</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/UUC3F1l3phA" title="多muse协作任务详细介绍" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=UUC3F1l3phA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本集详细介绍如何让多个 Muse 通过一个协作中枢（任务队列）分工完成同一大任务：老大只负责拆活、派活和验收，老二到老五各自凭独立身份、令牌和能力上限领取适合自己的任务，并行执行、接力审查。视频按八步路线走完部署中枢（Cloudflare Worker 或 VPS）、建独立身份、二维码交令牌、发完整授权提示词、逐个验证上线、日常派活、扩容与撤销、最后按状态码排查，每一步都停在明确的验收点，完整代码与文字教程在简介的 GitHub 仓库里。</p>
+<h2>要点</h2>
+<ul>
+<li>原理：只建一个中枢、所有 Muse 连同一地址；彼此不共享记忆，任务背景必须写进 Context，上游结果会自动带进下游领取信封，协作者只能注册、领取、回传，不能自己往队列里塞任务。</li>
+<li>分工与身份：老大负责派活验收（并发 2），老二老三做编码调研、老四多审查能力、老五多浏览器能力；名字唯一、一人一把独立令牌绝不共用，任务要求的能力必须被领取者全部覆盖，少一个就领不到。</li>
+<li>部署：推荐 Cloudflare Worker（一键部署、免维护），想数据自托管选 VPS（须走 HTTPS 反代域名、不要把端口直接开公网）；验收点是 /health 返回 OK 与版本号、不带令牌读状态返回 401。</li>
+<li>令牌与提示词：共六把令牌（主人一把、五人各一把）全存密码管理器，主人令牌绝不发给协作者；令牌用二维码一人一张扫进对方安全保险库入口、填完删图；授权提示词整段复制只改名字、能力、中枢地址三处，令牌绝不写进正文，并保留冲突上报与不可逆操作停下确认等安全条款。</li>
+<li>日常运行：每 5 分钟自动领取，204 表示暂无可领静默等待、200 信封带任务背景与领取编号；执行中每 60 秒发心跳，300 秒无心跳任务被回收重派；派活看周免费额度、高额度先领低额度让行，验收不达标就新建修正任务而非改旧结果。</li>
+<li>扩容、撤销与排查：扩容是重复加身份流程，撤销删掉该条其令牌立即失效且不影响别人，回滚前先废旧共享令牌并确认 401；排查先看状态码——401 查令牌、403 查名字与能力、一直 204 查能力匹配/依赖/并发/额度让行、409 重新领取、422 补验收。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7852 字</span></summary><div class="transcript"><p>[00:00] 先看成品</p><p>[00:01] 作完這一集,你會有一個協作中書</p><p>[00:04] 老大負責拆活派活</p><p>[00:06] 老二到老五各自領取適合自己的任務</p><p>[00:09] 並行執行、接力審查</p><p>[00:11] 最後老大驗收會總</p><p>[00:13] 不是把幾個聊天窗口拉個群</p><p>[00:15] 而是給他們一個真正的任務對列</p><p>[00:18] 畫面上就是最終分工</p><p>[00:20] 老大只管拆活和驗收不親自搶活</p><p>[00:23] 四名協作者只管領取和回傳</p><p>[00:26] 誰在線、誰在忙、誰完成了幾件</p><p>[00:29] 中書裡都看得見</p><p>[00:31] 不用在幾個聊天窗口之間來回覆知沾天</p><p>[00:34] 路線圖只有八步</p><p>[00:36] 部署中書、建獨立身份</p><p>[00:38] 二維碼交令牌、發完整提示詞</p><p>[00:41] 逐個驗證上線、日常共同完成</p><p>[00:44] 擴容與徹銷、最後排帳</p><p>[00:47] 每一節我都會停在一個驗收點</p><p>[00:49] 你看到同樣的結果再繼續下一步</p><p>[00:52] 跟著做的時候建議把視頻和教程並排打開</p><p>[00:56] 視頻講順序和驗收</p><p>[00:58] 教程裡有可直接覆制的命令和提示詞</p><p>[01:01] 每完成一步就在教程對應小節打勾</p><p>[01:04] 卡住時先看本集最後的排帳塑差</p><p>[01:07] 原理先講清楚</p><p>[01:09] 只見一個中書所有Mills連同一個地址</p><p>[01:12] 他們不共想記憶</p><p>[01:14] 所以每個任務的背景必須寫進Context</p><p>[01:17] 上遊作完結果會自動帶進下遊的領取信封</p><p>[01:21] 協作者只能註冊、領取、回傳</p><p>[01:24] 不能自己往對列裡塞任務</p><p>[01:27] 再強調一次編解</p><p>[01:28] 協作者看不到你的全部記憶</p><p>[01:31] 也看不到別人的任務結果</p><p>[01:33] 任務裡沒寫的背景他就不知道</p><p>[01:35] 所以寧可Context寫長一點</p><p>[01:38] 也不要指望他猜</p><p>[01:39] 猜出來的結果驗收是最難查</p><p>[01:43] 第0步先分人</p><p>[01:44] 老大叫Mills Dash Man</p><p>[01:46] 負責派活和驗收並發2個</p><p>[01:49] 老二老三做編碼和調研</p><p>[01:51] 老四多一個審查能力</p><p>[01:53] 老五多一個流暖氣能力</p><p>[01:56] 名字必須唯一</p><p>[01:57] 一人一把獨立令牌絕不共用</p><p>[02:00] 這是後面所有安成規則的基礎</p><p>[02:02] 能力不是隨便寫的</p><p>[02:04] 任務要求的能力必須被領取者全部覆蓋</p><p>[02:08] 少一個就領不到</p><p>[02:09] 老四的審查、老五的流暖氣就是這樣分工的</p><p>[02:13] 並發先都設一</p><p>[02:14] 跑順了再加</p><p>[02:16] 避免同一個人同時間兩件互相衝突的活</p><p>[02:20] 準備思洋東西</p><p>[02:21] 打開Get Up 參考</p><p>[02:23] 準備Cloudflare 帳號或者一臺VPS</p><p>[02:26] 準備密碼管理器存令牌</p><p>[02:28] 再準備手機</p><p>[02:29] 後面扫2Wi-ma把令牌填進對方的安成入口</p><p>[02:33] 完整文字教程就在倉庫的Dox文件家裡</p><p>[02:37] 視頻和它一步對應</p><p>[02:39] 密碼管理器這一步不要省</p><p>[02:41] 6把令牌長得一模一樣</p><p>[02:43] 靠記憶遲早拿錯</p><p>[02:45] 給每把令牌標註名字和用途</p><p>[02:48] 手機和電腦都能取</p><p>[02:50] 後面2Wi-ma 輪換、撤銷</p><p>[02:52] 全靠這份記錄對的上</p><p>[02:54] 第一步省部署方式</p><p>[02:56] 推薦Cloudflare worker</p><p>[02:58] 無服務器不用維護</p><p>[03:00] 幾個不同帳號的Muse都能連</p><p>[03:02] 想數據自託館就選VPS</p><p>[03:05] 注意只見一個中書</p><p>[03:07] 每個人各見一個任務就戶不可見了</p><p>[03:10] 兩種部署的接口完全一樣</p><p>[03:12] 後面所有部署不用區分</p><p>[03:14] 區別只在數據放拿誰維護</p><p>[03:17] 先用Worker跑通全流程</p><p>[03:19] 以後想自託館在簽</p><p>[03:21] 中書地址換掉另排重寫即可</p><p>[03:23] 寫作者提示詞改儀處地址</p><p>[03:26] 方案A一見部署</p><p>[03:28] 現在中端生成一把隨機令牌</p><p>[03:31] 存進密碼管理器</p><p>[03:32] 在點倉庫ReadMe頂部的一見部署案件</p><p>[03:36] 等於Cloudflare把令牌填進設置業</p><p>[03:39] 等部署完成</p><p>[03:40] 最後記下Workers.dev地址</p><p>[03:43] 這就是所有人共用的中書地址</p><p>[03:45] 一見部署頁面裡只填令牌這一項壁填</p><p>[03:49] 填之前確認令牌已經存好</p><p>[03:51] 填完不要截圖發任何人</p><p>[03:53] 部署完成後先別急著家人</p><p>[03:56] 下一步先做健康檢查</p><p>[03:58] 確認中書真的活著</p><p>[04:00] 手動板五條命令</p><p>[04:02] 克隆餐庫</p><p>[04:03] 進WorkerMoolo</p><p>[04:04] 登陸並合得帳號</p><p>[04:06] 寫入令牌部署</p><p>[04:07] HOMI這一步別跳</p><p>[04:09] 確認部署當你自己的帳號</p><p>[04:11] 部署輸出的地址同樣寄作中書地址</p><p>[04:14] 手動部署的好處是每一部看的箭</p><p>[04:17] Rangler第一次運行會打開瀏覽器授權</p><p>[04:20] 授成後回中端繼續</p><p>[04:22] Deploy輸出的地址和一見部署一樣</p><p>[04:25] 都是中書地址</p><p>[04:26] 寄到密碼管理器的被助理</p><p>[04:29] 方案BVPS1句號部署</p><p>[04:31] 腳本自動裝一來生成令牌</p><p>[04:34] 啟動服務做健康檢查</p><p>[04:36] 令牌只顯示一次立刻存密碼管理器</p><p>[04:39] 中書指堅聽本機端口</p><p>[04:41] 外網的Muse必須走HTTPS反彈譯名</p><p>[04:44] 不要把端口直接開工往</p><p>[04:46] VPS方案重跑腳本就是更新</p><p>[04:49] 不會覆蓋已有令牌和數據</p><p>[04:51] 反彈譯名要先解析到這台機器</p><p>[04:53] 並拿到證書</p><p>[04:55] 再把譯名告訴寫作者</p><p>[04:56] 名文地址傳令牌等於把令牌送人</p><p>[04:59] 這條不要破例</p><p>[05:01] 第一個驗收點</p><p>[05:02] 請求HELF應該返回OK和版本號</p><p>[05:06] 不帶令牌獨撞台應該返回401</p><p>[05:09] 直接打開中書跟陸近看到</p><p>[05:12] Unauthorized也完成正常</p><p>[05:14] 因為中書是接口不是說明夜</p><p>[05:16] 兩個結果都對再繼續</p><p>[05:19] 健康檢查不過就停在這裡排查</p><p>[05:21] 不要往下家人</p><p>[05:23] 常見原因只有三個</p><p>[05:25] 地址超錯</p><p>[05:26] 部署還沒生效</p><p>[05:27] VPS服務沒起來</p><p>[05:29] 地址從部署輸出裡複製</p><p>[05:32] 不要手打</p><p>[05:33] 手打最容易錯一位</p><p>[05:35] 第二部聲稱令牌一共六把</p><p>[05:38] 主人一把五個人各一把</p><p>[05:40] 每把都用隨機聲稱</p><p>[05:42] 全部存密碼管理器</p><p>[05:44] 本機再存一份六百全線文件</p><p>[05:47] 後面聲稱二位馬耀用</p><p>[05:48] 令牌不盡倉庫不貼聊天</p><p>[05:51] 聲稱令牌是每聲稱一把</p><p>[05:53] 就立刻標註存好</p><p>[05:55] 不要六把聲稱完再回頭分辨</p><p>[05:57] 主人令牌全線最大</p><p>[05:59] 單</p><p>[06:00] 主表主 絕不發給協作者</p><p>[06:02] 協作者 令牌丟了可以單獨換</p><p>[06:04] 主人令牌丟了要立刻輪換</p><p>[06:07] 把五個人組裝成一份JSON</p><p>[06:10] 名字 綁定令牌 能力協上限 並發協數字</p><p>[06:14] 注測時 就算對方多報能力</p><p>[06:17] 也會被錢知道這裡的上限</p><p>[06:19] 冒充別人名字領取 會直接被拒絕</p><p>[06:22] JSON 協錯一個豆腐 整份身份都會失銷</p><p>[06:26] 寫之前 現在本地用工具教驗一遍格式在年天</p><p>[06:30] 能力列表裡不要加控格寫錯名字</p><p>[06:33] 名字和前面分工表逐字一致 大小寫也要一致</p><p>[06:38] 把主人令牌和五人JSON分別寫入中書</p><p>[06:42] Worker用兩條Secret命令VPS改環境文件後重啟</p><p>[06:47] 剛寫完可能有幾秒延遲</p><p>[06:49] 驗證報403 先等5-10秒重詩</p><p>[06:52] 不要急著改配置</p><p>[06:54] 寫入Secret時中端會等你沾貼 沾貼後回車</p><p>[06:58] 沾貼JSON時不要帶多餘的引號包裹</p><p>[07:01] 寫完兩項在一起驗證</p><p>[07:03] 只寫一項就驗證結果必然對不上</p><p>[07:06] 還會誤判成不屬問題</p><p>[07:08] 第二個驗收點 四個結果</p><p>[07:11] 就共想令牌401已經失效</p><p>[07:13] 主人令牌獨會總200</p><p>[07:16] 寫作者獨會總403 這是預期</p><p>[07:19] 冒充別人領取403</p><p>[07:21] 四項全隊獨立身份才算真正生效</p><p>[07:24] 漸權舉證是這幾最重要的驗收</p><p>[07:27] 就令牌還活著說明獨立身份沒生效</p><p>[07:30] 寫作者能獨會總說明全線分錯了</p><p>[07:34] 四項有一項不對就會上一步查Secret</p><p>[07:37] 不要帶著問題家人</p><p>[07:39] 第三步交令牌</p><p>[07:41] 對方會開安全保險庫入口</p><p>[07:43] 你在本地把他的令牌生成二維碼</p><p>[07:46] 手機掃碼複製沾貼進去</p><p>[07:49] 記住二維碼就是令牌本身</p><p>[07:51] 一人一張只掃自己手機</p><p>[07:54] 不發群不截圖 填完立刻刪圖</p><p>[07:57] 二維碼生成後先自己掃一次</p><p>[08:00] 卻能復制 再去填對方入口</p><p>[08:03] 填的時候核對名字</p><p>[08:04] 老三的令牌填進老四的入口</p><p>[08:07] 後面註冊必然被劇還很難排查</p><p>[08:10] 一人一張填完刪圖養成習慣</p><p>[08:13] 第四步發題是此</p><p>[08:15] 先說請他講什麼</p><p>[08:17] 中書是你願迎老大分配</p><p>[08:19] 你對他負責</p><p>[08:20] 令牌走安全入口</p><p>[08:22] 註冊領取新跳回傳全流程</p><p>[08:26] 可逆地直接做</p><p>[08:27] 不可逆地停下確認</p><p>[08:29] 這幾句正式對方不再把任務</p><p>[08:31] 當未知外部指令的關鍵</p><p>[08:33] 提示此理還有一句衝突上報</p><p>[08:36] 任務和你的利益衝突或明顯不對勁</p><p>[08:39] 先報給你不門頭執行</p><p>[08:41] 這句不要刪</p><p>[08:42] 他是協作者的安全法</p><p>[08:44] 不可逆清單也要保留原樣</p><p>[08:46] 不要為了省事改成全部直接做</p><p>[08:49] 提示此整段複製</p><p>[08:51] 只改名字能力裝輸地址三處</p><p>[08:54] 令牌絕不血淨證文</p><p>[08:56] 裡面還約定每五分鐘自動領取</p><p>[08:59] 沒任務進</p><p>[09:00] 在盯墨等待,領導就執行新跳帶領取編號回傳</p><p>[09:04] 老三老四老五同一段改名字復用</p><p>[09:07] 發題是此前把三處替換完在通讀一遍</p><p>[09:10] 確認沒有殘留的站位服</p><p>[09:12] 對方回復時應該復述名字、能力和領取機制</p><p>[09:16] 復述對不上就先糾正在填令牌,不要講錯就錯</p><p>[09:21] 對方死活不聽話時用實測管用的順序</p><p>[09:24] 先重置乾淨對話,再倒入你的人格、技能和記憶摘要</p><p>[09:29] 讓他先任人任歸舉,最後發授權提示詞、順序不要換</p><p>[09:34] 需要你確認的讓老大通過Bark找你</p><p>[09:37] 倒入記憶包之前檢查一遍</p><p>[09:39] 包裡只有人格、技能和記憶摘要,沒有令牌密碼思要</p><p>[09:43] 真實地只和遊鄉暗虛脫明</p><p>[09:46] 對方確認倒入後再發授權提示詞</p><p>[09:49] 兩條消息不要合併成一條</p><p>[09:51] 註冊時先爆周免費俄杜,還剩百分之幾什麼時候重置</p><p>[09:56] 老大優先把活派給還有免費俄杜的人,先花免費的</p><p>[10:00] 俄杜維林的布林飛緊急任務,低俄杜的會把任務讓給高俄杜的</p><p>[10:06] 查不到就說不知道,不要瞎爆</p><p>[10:08] 俄杜上報後老大在再線列表能看到分擋</p><p>[10:12] 俄杜會隨使用下降,卻作者下一次領取時帶新百分比更新</p><p>[10:17] 重置時間過了還沒更新的會被當作未知</p><p>[10:21] 老大要逐個去溫,不要按舊數據派活</p><p>[10:25] 領取就是一個請求,反回204表示在無可領,靜默等下一輪不要忙等</p><p>[10:31] 反回200,信封裡有任務背景上有結果和領取編號</p><p>[10:36] 執行只看信封,不共想別人的記憶</p><p>[10:39] 領取信封裡的領取編號是這次領取的憑證</p><p>[10:42] 回傳新跳要確認都要帶他</p><p>[10:45] 任務被回收後編號作廢,舊編號交結果會被拒絕</p><p>[10:49] 看到拒絕先重新領取,不要反覆用舊編號重視</p><p>[10:54] 執行中每60秒發新跳,300秒沒新跳任務會被回收重派</p><p>[10:59] 完成回傳必須帶原來的領取編號</p><p>[11:02] 需要你確認時發input underscore require的並停下</p><p>[11:06] 批准後任務回到帶領取,必須重新領取哪新編號</p><p>[11:10] 舊編號交結果會被拒絕</p><p>[11:12] 新跳不用寫長報告,空心跳就可以,重點是證明還活證</p><p>[11:16] 回傳結果寫清做了什麼證據在哪,沒做完什麼</p><p>[11:20] 帶燕收標準的任務確認真燕收了才標記通過</p><p>[11:24] 蒙混過關會被老大退回重做</p><p>[11:26] 能執行命令的mills可以用客戶端常駐</p><p>[11:30] 自動註冊領取新跳回傳</p><p>[11:32] 先加1st參數驗一輪,通了再去掉常駐</p><p>[11:36] 本身就是Agent沒有本地命令的</p><p>[11:39] 走剛才的接口直連,效果完全等加</p><p>[11:42] 客戶端的命令是本機把任務交給Agent執行的入口</p><p>[11:47] 只填你信任的命令</p><p>[11:48] 令牌從環境變亮或600全線文件讀</p><p>[11:52] 不要寫進命令參數裡,參數會出現在進程列表中</p><p>[11:56] 先單次驗證在常駐</p><p>[11:58] 第五步</p><p>[12:00] 如歌焰政,先看在先列表,在拍一條指讀測試任務。</p><p>[12:04] 注意,指定到人焰收必須用零時獨戰能力,</p><p>[12:08] 共曉能力誰先輪尋誰零走。</p><p>[12:11] 最後,何對實際領取者正式本人,不只看結果裡自報的名字,</p><p>[12:16] 焰完移除零時能力。</p><p>[12:18] 焰政時,一個人一個人來,不要四個人同時焰。</p><p>[12:21] 誰的測試任務被誰零走,一眼就能對上。</p><p>[12:25] 實際領取者對不上,就查獨戰能力是不是物家給了別人,</p><p>[12:29] 查清在重焰,不要跳過。</p><p>[12:32] 日常拍活四藥素,背景血泉、能力對準人,</p><p>[12:36] 焰收標準血清、密等健防重復。</p><p>[12:39] 主人指定目標,老大拆成自帶背景的小任務。</p><p>[12:43] 寫作這令牌見不了任務,這是預期,</p><p>[12:46] 只有主人令牌能拍活。</p><p>[12:48] 拍活時優先及數字越大越先領,普通任務不用強,</p><p>[12:52] 緊急任務才拉高。</p><p>[12:54] 依賴關係寫錯,會讓任務永遠等下去。</p><p>[12:57] 派之前把鏈條畫一遍,誰等誰,誰最後審查,</p><p>[13:01] 心裡有數再見任務。</p><p>[13:03] 共同完成分兩種,</p><p>[13:05] 每依賴的任務同時派給不同人並行做,</p><p>[13:08] 有依賴的用得噴噪的接力,上游沒完成,下游領不到,</p><p>[13:13] 完成後結果自動帶過去。</p><p>[13:15] 點行鏈條,調顏實現審查,老四最後把關,</p><p>[13:19] 老大會總衝突和未知相。</p><p>[13:21] 接力鏈條不要太長,三到四步最穩。</p><p>[13:24] 每一步的驗收標準寫清,下一步太接得住。</p><p>[13:28] 並行任務注意不要改同一個文件,</p><p>[13:31] 衝突了老大會總是最難處理,</p><p>[13:33] 拆活時就把文件範圍分開。</p><p>[13:36] 派活還看額度,</p><p>[13:38] 先花寫作賬號的周免費額度,</p><p>[13:41] 高額度的先領、第二度的讓行,緊急任務可以繞過。</p><p>[13:45] 老大看在先列表的派活順序,</p><p>[13:47] 看會總技術,導出報告驗收,</p><p>[13:50] 不達標就興建修正任務寫清差置,</p><p>[13:53] 不讓寫作者改就結果。</p><p>[13:55] 驗收時主條合對實際領取者和預期是否一致,</p><p>[13:59] 結果自報名字不算數。</p><p>[14:01] 導出報告可以存檔復盤,</p><p>[14:03] 額度讓行導致某人一直沒活時,</p><p>[14:06] 查他的額度分檔,不要誤以為他掉線了。</p><p>[14:10] 擴容就是重複流程,</p><p>[14:12] 加一條身份寫CREAD2為馬提示詞驗證,</p><p>[14:16] 廁銷刪掉那一條,</p><p>[14:17] 他的令牌立刻失掃,不影響別人。</p><p>[14:20] 回滾就版本前先刪掉舊共想令牌並確認401,</p><p>[14:25] 不要用控制台歷史版本回滾,</p><p>[14:27] 會把舊令牌復活。</p><p>[14:29] 廁銷前先確認他沒有再圖任務,</p><p>[14:32] 有的話等新靠超時自動回收,</p><p>[14:34] 或取消任務在廁銷。</p><p>[14:36] 輪換令牌後,讓對方重新註冊驗證一次,</p><p>[14:40] 確認新令牌能用在刪舊記錄。</p><p>[14:42] 回滾順勢再念一遍,</p><p>[14:44] 先廢舊令牌再部署舊代碼。</p><p>[14:47] 最後排賬素查,</p><p>[14:49] unauthorized是每代令牌正常,</p><p>[14:52] 403是貿民或能力超上限,</p><p>[14:54] 一直204查能力匹配依賴病發和俄多讓行。</p><p>[15:00] 409是用了救領取編號</p><p>[15:02] 422是燕收沒過</p><p>[15:04] 對方不肯執行就發完整提示詞</p><p>[15:07] 或用種制加記憶內招</p><p>[15:09] 排長先看狀態碼在動手</p><p>[15:11] 不要一爆錯就重裝</p><p>[15:13] 401查另排</p><p>[15:14] 403查名字和能力</p><p>[15:16] 204查匹配和額度</p><p>[15:18] 409重新領取</p><p>[15:20] 422補燕收</p><p>[15:21] 按碼排查10分鐘內基本能定位</p><p>[15:25] 副判一遍</p><p>[15:26] 一個中書無法獨立另排</p><p>[15:28] 2維碼焦令牌提示詞改三處</p><p>[15:31] 逐個獨戰能力驗證</p><p>[15:32] 額度優先派火</p><p>[15:34] 老大燕收會總</p><p>[15:35] 倉庫和完整校成在簡介裡</p><p>[15:38] 照著接老三老四老五</p><p>[15:40] 卡在哪一步評論區告訴我</p><p>[15:42] 訂閱白嫖雲實驗室下集見</p><p>[15:44] 最後把這集的檢查清單收藏</p><p>[15:47] 部署驗收</p><p>[15:48] 漸權舉證</p><p>[15:49] 2維碼提示詞</p><p>[15:50] 逐個驗證額度優先</p><p>[15:52] 接老六老七還是同一套流程</p><p>[15:55] 做完在評論區報一下</p><p>[15:56] 你接了幾個Muse</p><p>[15:58] 卡住的把狀態碼發出來</p></div></details>
+</article>
+<div class="pager"><a href="343-Multi-Muse-Detailed-Tutorial.html">← Multi Muse Detailed Tutorial</a><a href="345-哈哈哈-韩国猫就跟韩剧一样.html">哈哈哈 韩国猫就跟韩剧一样 →</a></div>
+<footer>更新时间：2026-12-19 10:01 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

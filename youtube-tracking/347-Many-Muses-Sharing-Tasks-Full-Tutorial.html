@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Many Muses Sharing Tasks Full Tutorial · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Many Muses Sharing Tasks Full Tutorial</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-12</span><span>追踪视频·白嫖云实验室 Free Cloud Lab</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/NHPdw0YbQfM" title="Many Muses Sharing Tasks Full Tutorial" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=NHPdw0YbQfM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这期教程从零演示如何把多个 Muse 接到同一个 Hub 上协作：只建一个任务队列兼结果存储的 Hub，给每个 Muse 发独立 token，逐个接入 muse-2、3、4、5，再由主 Muse 拆分派活、worker 认领执行、主 Muse 按验收标准审核。看点是整套安全边界讲得很细——owner 与 per-worker token 分权、token 经二维码进 Secure Vault 不走聊天、不可逆操作先停下等批准，以及 204/401/403/409/422 五种状态码的排查方法。</p>
+<h2>要点</h2>
+<ul>
+<li>只建一个 Hub（任务队列+结果存储，不是群聊，Muse 之间不共享记忆）；主 Muse 必须把全部上下文写进每个任务，上游结果会自动传给下游。</li>
+<li>部署三选一：Cloudflare 一键部署（推荐）、Wrangler 手动部署、VPS 自托管（只监听 localhost:9529，必须走 HTTPS 反代）；切勿每个 Muse 各建一个 Hub，也不要改 coordinator 绑定名。</li>
+<li>Token 分三类：owner token 只留在主 Muse 手里派活审核；per-worker token 一人一个、绑定名字与能力上限，只能注册/认领/心跳/汇报，冒充返回 403；旧共享 token 在配置 per-worker 身份后自动失效。Token 用 openssl rand -hex 32 生成，经本地二维码扫进对方 Secure Vault，绝不发聊天、截图或提交到仓库。</li>
+<li>接入流程：先验 /health、带 token 请求 /api/tasks、无 token 必须返回 401（fail closed）；再发完整提示词（每 5 分钟轮询、空闲安静、不可逆操作先问），worker 用 register/claim/heartbeat/report 四个调用协作，长任务每 60 秒心跳、300 秒无心跳任务被回收。</li>
+<li>派活要写全 title、prompt、context、required_capabilities、acceptance、expected_output、idempotency_key、priority；多步工作用 depends_on 串链并行分发，不达标就新建 fix-up 任务而非改旧结果；排查记五码：204 无活可领、401 token 问题、403 越权、409 claim_id 过期、422 结果被拒。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9817 字</span></summary><div class="transcript"><p>When one Muse is not enough, connect several Muses to one hub and let them work together. In this video, we start from zero. Install the hub, issue a separate token to each Muse, onboard muse-2, three, four, and five one by one. Then have the lead assign work, the workers claim and execute it, and the lead review the results. Follow along step by step. Tokens and domains on screen are placeholders. Substitute your own.</p><p>First, the model, so nothing later is confusing. Build exactly one hub. It is a task queue plus a result store, not a group chat, and the Muses do not share memory. So the lead must write all context into each task, and upstream results are passed downstream automatically. The lead splits work, creates tasks and reviews. Collaborators can only register, claim, heartbeat, and report with their own token. They cannot create tasks or read each other&#x27;s results. That is a deliberate security boundary.</p><p>You need four things: a GitHub account, a Cloudflare account or a VPS, a password manager for tokens, and the Muses you want to connect. Always generate tokens with openssl rand -hex 32, at least 32 random bytes. Never invent one, never reuse one across Muses. Save it in your password manager first, and never show a real token on screen.</p><p>Recommended option one: one-click deploy. Open the repo, click the big button at the top of the readme, sign in to Cloudflare. It forks the repo, provisions the durable object, and asks for COORDINATOR_TOKEN. Paste the token you saved, finish the deploy, and note your workers.dev address. That is the hub, H-U-B, that every Muse will connect to. Never deploy one hub per Muse. Their tasks would be invisible to each other.</p><p>Prefer manual? Clone the repo, enter cloudflare-worker, run wrangler login, then whoami to confirm the target account. Put the token with wrangler secret put COORDINATOR_TOKEN as hidden, then wrangler deploy. The name in wrangler.toml decides the address. Do not rename the coordinator binding or class, or you will point at a fresh data space and lose your tasks.</p><p>To self-host your data, use a VPS. One bootstrap script installs dependencies, generates a token, starts the systemd service and health-checks it; re-running updates in place without overwriting token or database. The hub listens on localhost port 9529 only. Outside Muses must come through an HTTPS reverse proxy. Never expose 9529 directly or send tokens over plain HTTP. Details are in docs/vps.md. This video continues with Workers.</p><p>Verify before onboarding anyone. One, curl /health on the hub. It should respond okay. Two, request /api/tasks with the token, JSON back. Three, request without a token, it must return 401. Rejecting unauthenticated requests by default is fail closed, the security floor. If it answers without a token, stop and fix the config. Never remove the token for convenience and never enable allow-no-auth in production.</p><p>There are three kinds of tokens. The owner token, COORDINATOR_OWNER_TOKEN, stays with the lead: create tasks, read summaries, approve and cancel. Never give it to collaborators. Per-worker tokens in COORDINATOR_WORKER_TOKENS, one per Muse, bound to its name and capability limits: register, claim and report only. Impersonation gets 403. The legacy shared token is a compatibility mode and stops working the moment per-worker identities are configured. Every token is unique. Revoking one worker touches nobody else.</p><p>Before onboarding, assign names and roles. muse-2, coding and research. muse-3, coding and testing. muse-4, review and security. muse-5, research and web. Concurrency one each to start. Names must be unique or workers kick each other off. Write all four entries into the COORDINATOR_WORKER_TOKENS secret, each with token, capabilities, and max_concurrency. On Workers, use wrangler secret put. On a VPS, edit the env file and restart.</p><p>How do you hand a token to another Muse? Never paste it in chat. They open a secure vault entry, the token goes into the vault, not through chat, and they never see the raw value. On your side, generate a QR code locally, scan it with your own phone, copy and paste into their secure entry. Warning: the QR code is the token. Scan only with your phone, never share or screenshot it, never commit it. Delete the image right after. If you suspect a leak, delete or rotate that entry. The old token immediately returns 401.</p><p>Then send the full prompt from the tutorial, not just &quot;join the hub&quot;. It must state five things: you operate the hub, the lead muse-main assigns work; they join API-direct without running repo code; the token goes through the secure entry, never chat; and the exact register, claim, heartbeat, and report calls plus boundaries. Add: poll every 5 minutes, stay quiet when idle, execute and report when claimed. Stop and ask before anything irreversible: deleting machines, sending externally, touching credentials, spending money, changing production config. The full text is in the description and docs/multi-muse.md. Copy it, change name and capabilities, reuse for muse-3, 4, and 5.</p><p>Once joined, they use four calls. Register: POST /api/workers with name and capabilities. Impersonation gets 403 and capabilities are clamped to what you assigned. Claim: POST /api/claim. 204 means nothing to claim, wait quietly. A 200 envelope carries the task, context, upstream_results, and claim_id. Long tasks heartbeat every 60 seconds. 300 seconds without one and the task is reclaimed and re-assigned. Report: POST /api/message with the result and the original claim_id. Mandatory. It prevents stale leases from corrupting new work.</p><p>If a Muse can run a persistent process, option A: clone the repo, set HUB, read the token into the environment without echo, and run worker_client.py with its worker name, caps, and local agent command. The client registers, claims, heartbeats, and reports automatically. Verify with --once first, then run it resident. Only run trusted commands. Task content is not a sandbox. A Muse that is itself an agent with no local command to invoke should use API-direct. It is equivalent.</p><p>Note, the lead assigns work using the owner token. Do not skimp on fields. Title in one line, prompt for what to do, context with full background because collaborators do not share your memory, required_capabilities matched to a worker or nobody can claim it, acceptance for the bar, expected_output for the deliverable shape, idempotency_key so resubmitting never duplicates, priority for ordering. Self-contained tasks mean less guessing and less rework.</p><p>Walk the full loop. The lead creates a test task requiring coding. muse-2 claims it on its 5-minute poll, heartbeats, executes, reports with claim_id. The lead checks /api/workers — muse-2 online, completed count up by one — and /api/summary plus /api/state for done status and the result. If it misses acceptance, do not edit the old result. Create a fix-up task describing the gap. Once this loop works, onboard muse-3, 4, and 5 the same way, and they can work in parallel.</p><p>Chain multi-step work with depends_on. Research to muse-5, implementation depending on it to muse-2, depending on that to muse-4. Downstream cannot be claimed until upstream is done, then its envelope automatically carries upstream_results, no manual forwarding. Independent tasks go in parallel to different workers. The lead merges conflicts and unknowns at the end. Dependencies reference task IDs, so save each returned ID for the next step.</p><p>On anything irreversible or out of bounds, the worker sends input_required and stops. Its claim is released. After the owner or lead approves, the task returns to pending and must be reclaimed for a fresh claim ID. Submitting under the old claim returns 409 and another capable worker may take it. That is by design. Approval is not a rubber stamp. Read the question and impact first. If not approving, cancel the chain.</p><p>Wrap up with four views: /api/workers for who is online, capabilities and completions; /api/state for the whole queue; /api/summary for counts in a markdown digest; /api/export.md to export the report. The dashboard shows the queue too, but it is as sensitive as the API. Never expose a tokenless instance or put tokens in URLs. When summarizing, the lead checks acceptance criteria and lists unknowns. Never treat a worker&#x27;s self-report as verification.</p><p>Five codes cover most trouble. 204: cannot claim — capabilities do not cover the task, dependencies unfinished or concurrency full. 401 unauthorized: wrong or revoked token, or still using the legacy shared token after per-worker identities. 403 forbidden: impersonation, or a worker token trying to create tasks or read summaries — expected. 409 conflict: stale claim_id, reclaim. 422: result rejected — acceptance task without acceptance_passed, oversized result or suspected secrets. Send artifact references instead. Repeated reassignment usually means missing heartbeats.</p><p>Finally, security and maintenance. No passwords, keys, or tokens in results. Large outputs as references. Rotate tokens, delete entries on leak. Test before updating, verify health after deploy. Rollback trap: before rolling back to a pre-identity version, delete or rotate the legacy shared token and confirm it returns 401, or old code will resurrect it and bypass per-worker identities. Revoking someone means deleting just their entry and redeploying. Everyone else keeps working.</p><p>Recap: one hub, per-worker tokens, QR into the secure vault, the full prompt, API-direct or the client, lead assigns and reviews. Once muse-2 works, muse-3, 4, and 5 are copy-paste: create identity, hand over token, send prompt, verify with a test task. Repo and full tutorial are in the description. Next video: VPS self-hosting and auto updates. Subscribe to Free Cloud Lab. See you next time.</p></div></details>
+</article>
+<div class="pager"><a href="346-4倍可用量-GPT-6-3-Astra-实机硬核测试-听情绪-做3D物理-全自动写2300行代码仅耗1-额度.html">← 4倍可用量！GPT-6.3 Astra 实机硬核测试：听情绪</a><a href="348-多个-Muse-共同分担任务详细长版.html">多个 Muse 共同分担任务详细长版 →</a></div>
+<footer>更新时间：2026-12-19 10:01 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
