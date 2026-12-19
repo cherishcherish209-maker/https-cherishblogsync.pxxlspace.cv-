@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你相册里的视频，为什么突然打不开、自己就没了？#shorts · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>你相册里的视频，为什么突然打不开、自己就没了？#shorts</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·麓安先生</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/NgPxtjPok4E" title="你相册里的视频，为什么突然打不开、自己就没了？#shorts" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=NgPxtjPok4E" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>麓安谈手机相册视频突然打不开、自己消失的现象：他称有代码能把你装了哪些APP、每个用了多久，连同手机串号、手机号一块打包上传，涉及小米、OPPO、vivo、一加、realme、三星等国产安卓手机；华为则被指有「主动删除」技术，并举白纸革命期间流传的录屏为例——相册里10月28号拍的视频缩略图变白、点开变黑提示不支持格式，最近删除里也是一排打不开的视频，网友称华为手机会主动扫描相册。（语音识别转写，未逐字校对）</p>
+<h2>要点</h2>
+<ul>
+<li>称有代码可打包上传已装APP及使用时长、手机串号和手机号</li>
+<li>涉及小米、OPPO、vivo、一加、realme、三星等国产安卓品牌</li>
+<li>举例白纸革命期间录屏：相册视频缩略图变白、点开提示不支持格式，最近删除中同样打不开</li>
+<li>网友说法是华为手机会主动扫描相册并处理这些视频</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">534 字</span></summary><div class="transcript"><p>[00:00] 你手机里装的哪些APP</p><p>[00:01] 每个用了多久</p><p>[00:02] 连同你的手机</p><p>[00:03] 车上编号还有手机号码</p><p>[00:05] 一块打包上转</p><p>[00:06] 无声无息</p><p>[00:07] 后来有人找出来了</p><p>[00:08] 这个小中区代码里面写着</p><p>[00:10] 它可以装进哪些品牌的手机</p><p>[00:12] 小米</p><p>[00:13] OPPO</p><p>[00:14] Vivo</p><p>[00:14] 一家</p><p>[00:15] realme</p><p>[00:15] 三星</p><p>[00:16] 等等等等的所有的</p><p>[00:17] 国王航安卓手机</p><p>[00:19] 那华为呢</p><p>[00:20] 有人说了</p><p>[00:21] 华为的主动删除技术就更有了</p><p>[00:23] 白纸革命那会</p><p>[00:25] 网上流传过这么一段路平</p><p>[00:27] 你看</p><p>[00:28] 手机上册里面10月28号拍的视频</p><p>[00:31] 缩列图是白的</p><p>[00:32] 一点开黑了</p><p>[00:33] 提示暂不支持这个格式</p><p>[00:35] 再翻到最近删除</p><p>[00:37] 一排一排同样打不开的视频就放在那</p><p>[00:39] 有网友的说法就是</p><p>[00:41] 华为手机主动扫卖上册</p><p>[00:42] 先把这些</p><p>（语音识别转写，未逐字校对）</p></div></details>
+</article>
+<div class="pager"><a href="243-2026最新实测-土耳其Apple-ID跳过绑卡None消失怎么破-免KYC用Kliq免费虚拟卡过绑卡-giffgaff.html">← 【2026最新实测】土耳其Apple ID跳过绑卡None消</a><a href="245-Apple-虚拟定位-第6期-Reloc-v1-0-9R48-增强稳定版-支持-iOS-16-27-2-1-长短距离定位.html">【Apple 虚拟定位 第6期】Reloc v1.0.9R4 →</a></div>
+<footer>更新时间：2026-12-19 10:01 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

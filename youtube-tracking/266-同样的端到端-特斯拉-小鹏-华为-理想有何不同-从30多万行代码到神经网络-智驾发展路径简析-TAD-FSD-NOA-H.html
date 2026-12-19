@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同样的端到端 特斯拉、小鹏、华为、理想有何不同？从30多万行代码到神经网络 智驾发展路径简析｜TAD｜FSD｜NOA｜HAD｜LCC｜聊点不同E103 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>同样的端到端 特斯拉、小鹏、华为、理想有何不同？从30多万行代码到神经网络 智驾发展路径简析｜TAD｜FSD｜NOA｜HAD｜LCC｜聊点不同E103</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-15</span><span>追踪视频·KK日常折腾</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/uVt5FGSalXE" title="同样的端到端 特斯拉、小鹏、华为、理想有何不同？从30多万行代码到神经网络 智驾发展路径简析｜TAD｜FSD｜NOA｜HAD｜LCC｜聊点不同E103" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=uVt5FGSalXE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期从特斯拉 FSD V11 的 30 多万行规则代码讲到 V12 转向端到端神经网络，系统拆解 AI 司机如何设计、用什么数据训练、如何闭环考试、蒸馏上车并通过 OTA 循环迭代。视频对比特斯拉纯视觉、小鹏去激光雷达与第二代 VLA、华为多传感器与 WA 世界行为模型、理想保留语言的 VLA、小米 XLA 等路线，指出各家脑子不同但都离不开数据—训练—仿真—蒸馏—上路的循环。看点在于把智驾竞争落到传感器与语言之争、中国数据与算力约束、老车芯片余量，以及 MPCI 和 Waymo 与特斯拉无人里程等衡量尺度上。</p>
+<h2>要点</h2>
+<ul>
+<li>端到端转折：FSD V11 规划控制靠 30 多万行 C++ 规则，2024 年初 V12 换成神经网络、用人驾驶视频训练，几个月便超过打磨数年的 V11；写规则有天花板，路况无穷、规则互相打架。</li>
+<li>看路与语言两大分歧：特斯拉纯视觉、小鹏新款 G6/G9 去激光雷达、小米新 SU7 全系标配激光雷达、华为坚持多传感器冗余；理想保留语言做 VLA 便于人车对话，华为 WA 与小鹏第二代 VLA 去语言，小米 XLA 在潜空间推理并可解码检查。</li>
+<li>教材与数据引擎：训练材料是摄像头画面加方向盘、油门、刹车动作，车队靠触发条件和影子模式捞取有价值片段；特斯拉 FSD 累计里程、华为乾崑、理想里程被用来说明数据规模，但不上传/不训练/不出境是不同承诺。</li>
+<li>中国本地化难题：通用基本功预训练后需用本地路标交规后训练，特斯拉中国数据出不去、先进训练芯片进不来，靠上海临港训练中心调优，早期实测基本功强但公交道、左转信号、收费站等仍易水土不服。</li>
+<li>考试、上车与无人尺度：闭环仿真从游戏引擎进化到神经世界模拟器并可做强化学习，云端大模型靠蒸馏装进车载芯片，老车受 HW3/AI4、Orin 等算力余量制约；MPCI 因定义与路段不同不可直接横比，Waymo 无人里程远超特斯拉 Robotaxi，数据量并非唯一变量，最终比谁的数据循环转得更快更稳。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10246 字</span></summary><div class="transcript"><p>Hello 大家好欢迎来到我的 YouTube 频道上一期我们讲的是特斯拉的 FSD进入全球不同市场的规矩同一套 FSD 在中国 在美国 在欧洲上岗分别要办哪些手续这一期我们来换一个角度来聊一聊这个 AI 司机本身它是怎么练出来的在节目的开始我们先聊一下说特斯拉 FSD 的 V11 版本它负责规划和控制的那一部分是工程师一行一行写出来的 C++ 代码一共有 30 多万行红灯怎么停前车加塞要怎么让无保护左转什么时候走每一条都是人写的规则马斯克也是在那个年代声称 HW3 的行车电脑完全能够满足 FSD 的运行需求而到了 2024 年初开始推送的 V12把这一大块的代码直接换成了一个神经网络工程师不再一条一条的写规则改成了大量的人类司机的驾驶视频来喂给它让它看着学按照特斯拉 AI 软件副总裁 Ashok Elluswami 的说法</p><p>V12 只训练了几个月表现就全面超过了打磨了好几年的 V11从这以后端到端这个词就变成了智驾行业最热的词了中国的车企也在 2024 年前后陆续的转了过去为什么特斯拉会在 2024 年后全面的放弃代码路径转向基于 Transformer 架构的神经网络引擎因为写规则的办法有一个天花板就是路上的情况是无穷无尽的每多一种情况就要多写一段代码代码越堆越多规则之间还会不断的打架而让神经网络直接学人怎么开遇到没有写过规则的情况它也能够参照学过的类似的场景去处理我们之前做过一期讲大模型训练的节目我们说一个大模型从预训练后训练到考试上线要走哪几步如果说我们要造一个 AI 司机走的也会是这样一条路只是每一站它都会换一个玩法路上的数据会传回云端通过训练考试和压缩再通过 OTA 回到车上下一轮的数据又从路上传回来</p><p>形成一个循环在中国回到车上之前它要多走一步备案这一期我们就顺着这一路一站一站的往下走先来看一看这个 AI 司机的脑子是怎么设计的再来看一看它的教材从哪里来然后是怎么练 怎么考怎么装进车里最后看它上了路离真正的无人驾驶还有多远我们先说设计同样是端到端各家的 AI 司机它的脑子长得其实是完全不一样的端到端在智驾领域形成共识之后各家主要就在两件事情上的争议是很大的分成了几派一件是用什么看路一件是脑子里面要不要有语言我们先说看路这件事情说特斯拉它是纯视觉的代表车上只有一圈摄像头马斯克的理由一直都是人开车靠的是一双眼睛加一个大脑 2021 年 4 月他还发过一条推文大意就是雷达和摄像头的判断对不上的时候你应该信哪一个摄像头会精确的更多不如就把宝全部压在视觉上不要去做传感器的融合那一年特斯拉在北美生产的</p><p>Model 3 和 Model Y就拿掉了毫米波雷达第二年又拿掉了超声波雷达当然我个人的理解纯粹是美国市场当时采购的这个毫米波雷达超声波雷达 激光雷达的价格已经足够在砍掉以后形成降本增效的这个效果而已其实谁都没有必要在这个地方去装什么科学家商人他是挣钱肯定是第一位的马斯克也一样中国的车企大多走了另一条路 2021 年的时候小鹏 P5把激光雷达装上了量产车之后理想问界这些品牌的高配车型也都装上了激光雷达早年间真的是眼睛激光雷达测距准 不怕黑夜摄像头的确是很便宜可是在遇到逆光的时候会被骗到到了端到端时代瓶颈就从眼睛被移到了大脑他们比的是模型和数据摄像头的数据更便宜 量更大格式更加统一几百万辆车拍出来的视频可以直接汇集到一起来训练而激光雷达的点云各家的型号 线数 安装位置都不一样很难汇聚成一个大的数据集</p><p>在这件事情上两家中国车企做了两个方向完全不同的选择当年第一批装上激光雷达的小鹏在 2025 年 3 月上市的新款 G6 和 G9 上面又把激光雷达给拿掉了它给的理由是激光雷达的数据很难被大模型吸收小米今年 3 月推出的新一款 SU7反过来又全系标配了激光雷达芯片也换成了 700 TOPS 的英伟达 Thor华为一直坚持多传感器路径理由是暴雨 浓雾这一些极端天气下面要多一套冗余哪一边更对目前也还没有定论我们再说语言在智驾里面是先有端到端后有大语言模型的 2024 年中国车企几乎都在忙着转到端到端语言也是后来才加进去的最早把语言加进来的是理想 2024 年理想推出的方案叫端到端加 VLM VLM 是视觉语言模型它其实是两套系统一起在跑端到端模型负责开车每秒做十几次决策不到 100 毫秒就重新再判断一次</p><p>而 VLM 是不一样的它有 22 亿参数每秒只做三四次平时是不插手的只在收费站选车道 施工 改道学校路段这一类复杂的场景里面给端到端模型来提建议这个设计的灵感来自心理学家卡尼曼的思考快与慢端到端是快思考 凭直觉反应 VLM 是慢思考 负责琢磨两套系统一起来跑就会有两个麻烦一个是没有办法放在一起来做训练两边的各学各的配合起来总是有缝另一个是 VLM 在车上面跑得太慢了每秒连 5 次都跑不满到了 2025 年的时候行业的通行做法是把两套合成一套叫 VLA视觉语言动作模型它大致分成三段视觉编码器负责看语言模型负责理解和推理动作模块负责画出车接下来的 4 到 8 秒要走的轨迹再往后各家就做了几条路一条路是留着语言代表的是理想语言是直接留在模型里面的它的好处是人可以直接跟它说话你说一句说开车太快了它就会把这个车速给它降下来</p><p>按照理想公布的数据到 2025 年底它的 VLA 司机大模型月使用率达到了 80% VLA 指令累计用了 1225 万次今年 3 月发布的 MindVLA-o1更是从一开始就把视觉语言动作放进同一个模型里面一起训练而另一条路是把语言拿掉华为的方案叫 WA 世界行为模型按照华为车业务负责人靳玉志的看法绕道语言是到不了真正的自动驾驶的小鹏的第二代 VLA也拿掉了中间翻译成语言这一步直接从视频到动作训练的时候也不需要人工再来做标注了还有一条路是想把两边都合起来小米今年 3 月份随新一代 SU7 推出的 XLA X 代表的是多模态的输入除了摄像头和激光雷达还有导航和车里的声音甚至小米机器人研发的时候攒下的物理交互数据也在里面它的推理放在模型内部的潜空间里面做用不着先翻译成人类语言所以可以做到很快需要检查的时候又可以把推理过程</p><p>解码成人类能够看得懂的话而特斯拉从来没有说过它是否用大语言模型来当骨干今年初的这个 V14.2.2.2 的版本 Ashok 的说法是已经提前加入了一部分的推理能力比如说在施工路段动态改道（口误）自己挑停车位车上跑着一个小的推理模型能够输出 3D 占用这一类人类看得懂的信息方便工程师检查模型是怎么想的这几条路吵到现在绕着的其实是同一个问题就是开车所需要的理解它一定要用语言表达出来吗拿掉语言的一方认为看懂路况是不需要说出来的只要能够开对必要的时候能够把模型内部的理解给它调出来检查就够了留着语言的那一方它更加看重的就是人能够跟车对话车的决策也更容易解释给人听脑子怎么设计各家其实是可以不一样的可是不管是哪一派都要拿到大量的教材来源一个开车的 AI它的教材是什么从哪里来车主的数据又会不会被拿去当作教材</p><p>今天开车的 AI它的教材就是视频更加确切地说是从车身上那一圈摄像头拍下来的画面加上同一个时刻方向盘转了多少度油门和刹车踩得多深模型要学的就是看这样一个画面人类司机是怎么操作的这种教材在特斯拉手里是有很多很多的按照特斯拉今年 2 季度的披露 FSD 累计行驶里程已经超过了 120 亿英里换算过来大约是 193 亿公里（口误）按照各家自己公布的数据差不多是同一时间华为的乾崑智驾累计的辅助驾驶里程是 128 亿公里特斯拉大约是它的一倍半理想到去年底是 60 亿公里马斯克说过要做到安全的无人监督驾驶大约需要 100 亿英里也就是 160 多亿公里的一个训练数据理由是现实路况稀奇古怪的事情太多了按照他的说法特斯拉已经过线了只是车主开 FSD 还是得自己盯着用 FSD 的车本身也在变多到今年 3 季度活跃的 FSD 订阅用户有 174 万</p><p>比一年前多了 67%北美交付的新车里面超过 75% 开通了 FSD特斯拉累计交付的车已经超过了 1000 万辆就算没买 FSD车上也装着同样的那一圈摄像头当然了车多也不等于所有的视频都会往回传几百万辆车每天拍下来的视频全部都传回去网络肯定是扛不住的服务器也存不下多少更重要的是里面绝大部分的画面是没有学习价值的比如说笔直的高速空荡荡的路口模型其实早就学会了所以车企的用法是触发工程师先设定好一些条件车在路上遇到符合条件的情况就把前后的那一小段视频给它存下来等连上网再传回去在这种模式下面条件是可以非常具体的比如说司机突然接管了车突然急刹了或者工程师正好想要补某一类的场景的视频比如说被树挡住的一半的停车标志施工改道路口穿出来的电动自行车模型在哪一类场景上开得不够好这些都可以往车队里面发一批对应的触发条件</p><p>从全世界的车上把这一类片段给它捞回来标注好再拿去做训练特斯拉管这一套叫数据引擎特斯拉拿掉毫米波雷达的那一次靠的其实就是这一套数据引擎 2021 年 6 月特斯拉当时的 AI 负责人卡帕西在计算机视觉与模式识别（口误）大会 CVPR 上面讲过一件事情就是拿掉雷达以后车只要靠摄像头判断前车有多远 开多快在加速还是在减速为了练这个本事他们在车队里面设置了 221 个触发条件专门捞系统容易判断错的片段最后收集了大约 100 万段 10 秒的视频加起来有 1.5PB标注了 60 亿个物体的位置 距离和速度这么大的量人工标肯定是标不出来的大部分他们用的都是神经网络加上车上原来的雷达的数据自动的标注再由人来复核卡帕西在会上放的那个视频里面前车扬起一大片的灰尘 卷起了雪雾纯视觉系统也能够一直把前车给它跟住按照他的说法</p><p>拿这一批数据训练出来的纯视觉系统已经比原来那个雷达加上摄像头的方案表现要更好了在自动驾驶训练这条道路上还有一个词叫做影子模式意思就是人在开车的时候系统在后台同时做判断只是不去控制车系统想的跟人做的它不一样比如说它判断应该刹车的时候人没有刹车这一段就值得专门传回去看一下这个说法是特斯拉带火的它具体是怎么运作的特斯拉到现在一直没有公开细节车主这边的数据哪些会被传回去按照特斯拉自己的隐私说明大致分为两类一类是跟安全相关的事件比如说发生了碰撞 气囊弹出相关的数据会自动收集另一类是车队学习用的片段也就是刚才我们讲的拿去训练 FSD 的那些视频车主要在车上打开数据共享才会上传车企说你的数据不会被拿去训练这句话应该怎么听今年 7 月份的时候有件事情主角当然不是车但是很能说明问题问题也是出在马斯克旗下的企业</p><p>马斯克的 AI 公司 xAI有一个给程序员用的命令行工具叫 Grok Build 7 月 12 号的时候有一位网络安全研究员发了一份抓包分析他让 Grok Build 只回复一个 OK还明确告诉它不要打开任何的文件结果这个工具还是把整个代码仓库连同全部的提交历史打包上传到了 xAI 的云存储里面用户在设置里面关掉了用我的数据改进模型上传是照样发生的数据曝光之后 xAI 在服务器端关掉了上传马斯克公开表态之前上传的数据都会删除我们当时还出过视频来聊过这个事情感兴趣的朋友可以点击右上角去了解安全新闻网站的 The Hacker News 的结论是抓包能够证明的是数据被传了 被存了证明不了被拿去训练了关掉训练选项管的只是拿不拿去训练不是说上不上传数据它也会管果然资本耍起流氓来其实在哪里都是一样的这个道理放到车上也一样</p><p>不用于训练和数据不出境做了匿名化处理每一条承诺管的都是不同的事情教材的来路我们弄清楚之后紧接着的问题就是特斯拉的 120 多亿英里（口误）绝大部分来自北美的路中国的路标和交规是一开始就训练到大模型的基座里面还是做预训练后后续再微调这两种技术路径会有效果差异吗如果用中国的数据做原生的训练会不会更符合中国司机宝宝的体质先学通用再学本地这是大模型训练里面非常常规的一个做法一个大模型在海量的通用语料上预训练学会语言本身想让它擅长中文 擅长法律然后再拿专门的数据做后训练开车也一样预训练阶段模型从全世界的驾驶视频里面学会开车的基本功比如说保持车道 跟车 并线跟别的车博弈到了一个具体的国家我们会再拿当地的数据去做后训练补上当地的路标 交规和开车的习惯这样分两步训练的原因其实也很好理解就是基本功其实在哪个国家都是通用的</p><p>没有必要每到一个地方就从头练一遍而当地特有的东西数量最少的单独拿出来练效率也会更高外国车企在中国也是这么做的奔驰的纯电 CLA在中国用的是 Momenta 的智驾方案本地适配也是由中国团队来做的而且我觉得真正的这个问题并不在中美的交规不同毕竟像英国 澳大利亚这样的左侧行驶的这个国家整个的行车逻辑都要倒过来这样的情况下特斯拉去年 9 月份照样在澳大利亚和新西兰上线了 FSD这样比起来中美交规的大方向是一样的都是靠右开差别主要是在一些细节上比如说中国的路口很常见的这个左转待转区在美国基本上见不到的这一些细节正是到了中国 FSD 要重新补的课而有意思的是特斯拉的基础模型只能在美国练练的时候用不上中国的数据中国的数据只能留在中国用可是中国又没有美国那么大的算力而这里面真正的问题是特斯拉在中国补课比别人多了一层难处</p><p>中国的数据是出不去的最先进的训练芯片又进不来特斯拉 2026 年 2 月在上海临港的 AI 训练中心投入使用根据特斯拉副总裁陶琳的说法这一部分中国的适配叫做调优基本功在美国练中国特有的一小部分到临港去补课调优够不够我们去看实际开起来的样子是最直观的 2025 年 2 月特斯拉第一次在中国推送城市道路的辅助驾驶当时的这个车主们实测结论也比较一致就是特斯拉 FSD 的这个基本功是很强的高速领航变道博弈看起来像是一个老司机可是一遇到中国特有的东西就容易水土不服有车主遇到过它开进限时的这个公交车专用道然后压着实线变道在早期的版本里面还出现过把左转的绿灯当成直行的信号直接闯红灯的这个情况上海一位车主对香港的这个南华早报说他的 Model 3 好几次读错了车道线和红绿灯还不如他之前买的那台小鹏 P7在这里我要说一句公道话</p><p>就是即使我在美国本身我是 FSD 的这个重度用户我也常常遇到 FSD 会压实线变道把左转的绿灯当成直行的信号直接闯红灯的情况都是有的在美国这边有两个原因是这样的第一个是在美国很少见到路面上的监控摄像头如果你闯过去了没有警察发现这个事情也就拉倒了因此在这种情况下特斯拉会做得不严谨一些第二点是因为我的特斯拉的车机是 HW3 的确实非常容易把左转的绿灯当成直行的信号鉴于我们上一期的说法特斯拉入华之后就像一个开车技术很好的外国老司机他第一次来中国车开得很稳然后跟别的车的博弈也很老练但是中国的路牌和交规他还没有认全而且他也不适应那么多的这个摄像头环绕着他这一次 12 月 4 号上线的官方版特斯拉在推送公告里面自己也提示了两点就是使用当中可能出现无法准确识别交通信号灯交通道路标识的情况而且目前还不支持通过高速公路的收费站</p><p>开到收费站附近需要提前人工接管尤其是中国这种 ETC还得减速过闸机的情景对于这个智驾的考验简直就是难于上青天我们上一期讲过像中国这样通过 OTA 的形式下发智驾的功能是要经过审批的监管部门在软件上车之前如何知道它会不会出事在这里监管部门和车企有两种考法特斯拉的 Ashok在 2025 年 10 月的国际计算机视觉大会 ICCV 上面专门讲过这个区别第一种叫做开环拿一段录好的视频给模型来看看它能不能够认出车道线 认出红绿灯标准答案就在录像里面对着答案直接打分就可以了感知这一块这么考其实是没有任何问题的而第二种叫做闭环开车不一样模型做出的每一个动作都会改变它接下来看到的世界录像里面人类司机是在这个路口刹的车模型要是早刹了两秒之后后面的车怎么反应 行人会不会改道录像里面都没有所以开车这件事情要放进一个</p><p>会跟着模型的动作变化的环境里面去考这个就是闭环第一代闭环考场就是游戏引擎 2021 年特斯拉的 AI Day 上面展示过一套仿真系统里面有 2000 英里的手工搭建的道路现实里面很难碰到的危险场景也能够在里面搭出来反复的考 2022 年电动车媒体 Electrek拿到了特斯拉仿真的截图特斯拉在用虚幻引擎复刻旧金山的街道游戏引擎的这个问题也很明显就是画面它再逼真跟真实摄像头拍出来的总是有差别的一个靠真实视频训练出来的模型在游戏世界里面开得好不代表在真实世界里面也能够开得足够好而且场景要一点一点的搭以前手工做一个旧金山市场街那样的一个路口美术人员要花上两个星期第二代考场就是神经世界模拟器特斯拉在 2025 年 10 月公开了这套东西它是拿车队传回来的海量的真实视频训练出来的学的就是一件事情就是定眼前的这个画面</p><p>再给一个动作想一想看一看世界接下来会变成什么样它跟这两年火起来的这个视频生成模型其实是同一个路子只是这一套东西它多了一个输入就是车的动作有了它以后考试就可以这么考了拿一段真实的录下来的场景让新版本的模型来开模型往哪里打一个方向踩多深的刹车模拟器就可以实时生成接下来的所有的摄像头会看到的画面这一路开下去现实里很难遇到的危险场景也就可以在真实的场景的基础上改出来反复的考特斯拉之所以要这样去生成一个画面是因为它的模型会直接观察摄像头的原始像素因此考这样的模型就得给它看画面如果只考规划这一段其实是不用看画面的把周围每一辆车的位置 速度这些抽象的信号直接给模型就够了那样也会便宜得更多理想今年 3 月发布的 MindVLA-o1走的就是中间这一条路叫做预测式隐世界模型不在像素层面上去生成未来的画面在模型内部一个压缩过的表示里面</p><p>推演接下来几秒会发生什么目的就是省掉生成图像的高昂的算力能够推演未来的模拟器有了之后下一步就非常自然了就是不光在里面考试 还能够在里面练这个就是强化学习模型在模拟世界里面开车开得好给奖励 出了事要扣分同一个危险场景可以在里面练成千上万遍不用担心真的撞车理想把闭环强化学习写进了 MindVLA-o1 的五项核心技术小米也说过会用世界模型的仿真能力让 XLA 的开法向人类司机的偏好看齐这些考过了之后就还剩最后一关这是云端训练出来的大模型如何装上车上那块芯片老车又能不能跟得上如果跟不上又要用什么样的手段保障老车主的体验云端训练用的模型可以做得非常非常大像小鹏公布过的它在云端的基座模型就有 720 亿参数按照小鹏自己的说法这是主流的 VLA 模型的 35 倍左右放在聊天用的大模型里面 720 亿倒是不算大</p><p>DeepSeek 今年开源的这个 V4 Pro总参数是 1.6 万亿差不多是小鹏这个模型的 22 倍可是车上的芯片它的算力和内存都是有限的模型还得每秒做上十几次的决策延迟如果稍微高一点车就已经开出去好几米了这么大的模型是没有办法原样塞进车里面的解决办法就是蒸馏这个词这两年在大模型圈子里面多半跟抄连在一起说的就是拿别家的大模型当老师放在智能驾驶上面车企就难以蒸馏其他家的模型了因此在智驾领域发起的蒸馏都是车企自己教自己云端大模型来当老师车上跑的小模型来当学生拿海量的这个驾驶场景让老师先开一遍学生照着老师的开法去学学生的参数量会少得多学不到老师的这个全部的本事但是能够把最常用的那一部分给它学到手确保在车上能够跑得动按照专门跟踪特斯拉软件的网站 Not a Tesla App 的报道特斯拉就是先训练一个更大的模型</p><p>再把它蒸馏到普通车上的这个 AI4 的芯片里面老款的 HW3 的车上之前上架过的 V14 Lite也就是这样蒸馏出来的理想今年 9 月份的时候把新一代的 VLA 司机大模型推给了近百万辆用英伟达 Orin 和 Thor 芯片的老车他们为了让老芯片能够跑得动前面做了好几个月的蒸馏和适配小鹏的节奏是最快的云端的一个 720 亿参数的基座模型从预训练到蒸馏 再装进车里面平均 5 天就能够跑完了针对车主最关心的问题比如说特斯拉车主现在问得最多的一个问题就是我现在车上用的这个 AI4到底未来还能不能够达成更高质量的智驾支持的一边理由有两条马斯克自己就说过奥斯汀那些跑 Robotaxi 的 Model Y跟卖给普通车主的这个车上在机械上是一样的上一个月他在 X 上面说下一代 AI5 芯片要给人形机器人 Optimus 用</p><p>车会继续用 AI4这个已经足够实现超越人类的驾驶了存疑的另一边理由也不少首先是马斯克这张大嘴的前车之鉴特斯拉当年也说过 HW3足够实现完全自动驾驶可是在今年 4 月的这个一季度财报电话会上马斯克自己就承认了说 HW3 根本就没有能力实现无监督的 FSD它的内存带宽只有 HW4 的八分之一特斯拉给买过 FSD 的 HW3 的车主的方案是折价换车让你的 FSD 可以转移到新车上面或者把电脑和摄像头一起换掉特斯拉就是这样老用户和狗不得善待现在 AI4 还剩下多少余量上个月美国开始推送 FSD 的 V15马斯克在回答网友提问的时候透露 V15 已经用掉了 AI4 绝大部分的算力了留给屏幕上那一个可视化界面的只剩下半个加速器的这个零头电动车媒体 Electrek 的评论标题干脆就叫 V15 是 AI4 的最后一搏</p><p>还有一个问题就是大环境的问题这两年因为 AI 行业炒高的这个周边成本马斯克上个月就说因为内存和存储的这个涨价 AI4 的成本已经翻了一倍了原计划把内存加到 32GB 的升级版 AI4.5也砍到了 24GB他的说法是内存太贵了而且受带宽的限制 32GB 本来也很难用得满因此两边的理由都可以摆在这里说 AI4 到底够不够用要看 V15 之后的版本看能不能够进一步的优化以塞进这一块芯片里面这个问题也不只有特斯拉有小米第一代 SU7标准版用的就是 84 TOPS 的 Orin N 芯片没有激光雷达 Pro 和 Max 用的是 508 TOPS 的带激光雷达今年 5 月份的时候第一代 SU7 推送的 OTA 1.16语音控车 收费站通行辅助这些功能后面都标着仅支持 SU7 Pro、Max 车型小米承诺会陆续升级</p><p>新的 XLA 大模型的老车就是第一代的 SU7 的 Pro、Max还有 SU7 Ultra 和 YU7名单里面是没有第一代的标准版的最后我们来做一个对比说小鹏的这个模型它每 5 天就能够迭代一轮而和特斯拉出现了一样的困境就是在中国每推一个新的版本都要重新走一遍备案这就出现了技术是按天迭代但是审批是按月结算的这样一个现象装上了车上了路这个 AI 司机离真正的无人驾驶还有多远行业里面最常用的一把尺子叫做 MPCI意思就是平均每两次严重接管之间车开了多少公里数字越大说明人越少需要出手不过这个数字它是有个缺陷的就是每一家企业它对严重接管的定义是不一样的测试的路段也不一样拿不同公司的 MPCI 直接来比它意义是不大的上一个月特斯拉推送 FSD V15发布说明里面说严重接管率改善了 25 倍可是它对比的是哪个版本 跑了多少里程</p><p>什么才算严重这个说明里面都没有写所以如果你只看一个数字这个是不够的还要看开得像不像人加减速顺不顺畅并线犹不犹豫坐在车里的人感觉别不别扭还要看能够开的范围有多广哪些路 什么天气 多少个城市都能够开最能够说明问题的是驾驶座上没有人的时候它能够跑多远这件事情上面跑在最前面的就是 Waymo Waymo 走的是激光雷达加上高精度地图的路线每一辆车都装满了传感器按照谷歌的母公司 Alphabet今年 10 月份的说法 Waymo 完全无人驾驶的里程已经超过了 3 亿英里在美国的 15 个大城市运营论数据总量它远远比不上特斯拉可是大规模的无人运营是它先做到的这至少说明数据的多少并不是唯一的变量在特斯拉这边今年 1 月 22 号的时候奥斯汀就开始出现车里面没有安全员的 Robotaxi起初只是在带安全员的车队里面混进去几辆</p><p>有网友拍到这些车后面还是跟着一辆特斯拉的安全员换到了后面那辆车上按照特斯拉 3 季度的数据到 9 月底它的 Robotaxi 累计无人监督里程接近 200 万英里一边是 3 亿英里一边是 200 万英里它的规模差了 100 多倍两家的起点也完全不同特斯拉先把车卖出去靠车队来攒数据再一步一步的把人从驾驶座上请下来 Waymo 是先把无人驾驶做成然后在一个城市一个城市的去扩张一个 AI 司机就是在这样一个循环里面一圈一圈地练出来的路上传回数据云端训练 模拟器里面考试蒸馏进车里然后再回到路上去看看路上的表现把这条路走完一遍我最大的感受就是这个行业它变化得太快了几年前特斯拉还在一行一行地写规则现在这一大块已经交给了神经网络前两年各家忙着往车里面加语言现在又有车企把语言给它拿掉各家的脑子长得也不一样可是谁也离不开这个循环</p><p>而比到最后比的是这一个圈谁能够转得更快更稳特斯拉在中国这一圈要转得慢一点数据出不去 最先进的芯片进不来每推一个版本还要备案数据跑得再快到了一个地方也得按照那里的规矩一步一步来我的规矩就是规矩下一期我们来聊一聊产业和舆论中国汽车的大脑是谁在造 谁在卖车企说的自研指的是哪一部分外界看到的谁强谁弱这个又是怎么来的好了以上就是本期节目的全部内容感谢你听到这里也欢迎你来到我的频道我们下期再见 拜拜</p></div></details>
+</article>
+<div class="pager"><a href="265-Antigravity-报错-Error-Loading-Models-超时打不开-3-步快速排查-Shorts.html">← Antigravity 报错 Error Loading M</a><a href="267-注册就送100美元的美国免费主机smolmachines-4核CPU-8GB内存-20G磁盘带root权限-可绑定自定义.html">注册就送100美元的美国免费主机smolmachines：4 →</a></div>
+<footer>更新时间：2026-12-19 10:01 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
