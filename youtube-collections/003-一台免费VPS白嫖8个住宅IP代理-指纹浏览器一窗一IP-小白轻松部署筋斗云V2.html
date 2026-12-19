@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-19</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/CJzVoSWwdX4" title="一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=CJzVoSWwdX4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>八戒哥演示开源项目「筋斗云 V2」：在一台 1 核 1G 的免费 VPS（如甲骨文）上部署，从 VPN Gate 志愿者节点池挑住宅节点，最多开出 8 个不同国家的住宅 IP 代理出口（本期实演 6 个，端口 7928–7933），解决指纹浏览器多窗口共用同一 IP、隔离失效的问题。视频完整走了一遍两种安装方式（交给 AI 或手动粘贴三行命令）、每个出口单独锁国家挑 IP、纯净度与共享风险的看法，以及 Scamalytics Key 的申请填写，最后把六个出口逐一填进指纹浏览器实现一窗一 IP。</p>
+<p>频道：八戒哥科技（@bajiegekeji）</p>
+<p>收集日期：2026-12-19</p>
+<h2>要点</h2>
+<ul>
+<li>筋斗云 V2 是 GitHub 开源项目，装在自己的 VPS 上，从 VPN Gate 志愿者池挑住宅节点开代理出口，HTTP 与 SOCKS5 同端口；新版最大升级是多出口（最多 8 个），老版一台只能开一个出口且只支持 TCP</li>
+<li>每个出口可单独锁国家、单独设账密，卡片直接标纯净度分数和共享风险，挂了会写明原因；挑 IP 时纯净度与共享风险要分开看，共享高了纯净度再高也不适合养号</li>
+<li>安装两种方式：把博客/简介里的提示词发给能连 VPS 的 AI 代装，或手动复制三行安装代码到 SSH（先 sudo -i 进 root）整段粘贴，约两分钟装完，保存打印的面板地址和账密</li>
+<li>1 核 1G 开 8 个出口负载仍稳定，每多开一个约增十几兆占用；但节点是志愿者池，出口够用就好、别硬开</li>
+<li>纯净度数据源要填免费申请的 Scamalytics Key（API 用户名、Key、接口域名三项），不填会落到备用源满屏 30 分误判，同一 IP 实测备用源 30 分 vs Scamalytics 97 分；另有节点池页和驱动 API，可让 AI 盯出口自动换 IP</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2776 字</span></summary><div class="transcript"><p>（说明：该视频暂无字幕，以下为本地语音识别转写，未逐字校对，专名已按标题与简介校正。）</p><p>[00:00] 兄弟们，你是不是也经常遇到这种情况：账号注册了一堆，TikTok 的、亚马逊的，想用指纹浏览器一个个隔离起来，可手上收费的住宅 IP 就一个。结果你看我这儿，六个窗口代理 IP 全是同一个日本地址，指纹是分开了，IP 还挤在一块儿开会，平台一查等于没隔离。</p><p>[00:30] 想要一号一 IP，收费代理按个买，账号越多越烧钱。那有没有办法，自己一台小服务器，就开出好几个住宅 IP 出口呢？</p><p>[00:45] 今天这一期我们给大家介绍 GitHub 上一款开源的项目，用一台 1 核 1G 的小 VPS 主机，就能最多开出八个不同国家的住宅 IP 地址。这就是它，GitHub 上的开源项目，叫筋斗云，代码全公开，免费装在自己的服务器上就能用。</p><p>[01:12] 它干的事很简单：从 VPN Gate 的志愿者节点池里挑住宅节点，给你开出一个个现成的代理出口，每个出口就是一个代理地址，HTTP 和 SOCKS5 同一个口。指纹浏览器每个窗口填一个，一号一 IP 就齐了。</p><p>[01:38] 我已经在我的甲骨文免费服务器上部署起来了，下面先给大家看看我服务器上的画面。这是老版本的筋斗云，好用是好用，但有个硬伤：一台服务器只能开一个代理出口。你看本地端口就一个 7928，刚才那六个窗口只能全挤这一个口。想换 IP，到节点列表里手动点切换，换完所有窗口一起换。还有，它只支持 TCP 节点，UDP 的进不来，池子就那么大，日本以外的住宅 IP 很难凑。接下来看看新版做了哪些升级。</p><p>[02:32] 第一，也是最大的一个：多出口。你看我这台开了六个出口，7928 到 7933，每个出口各自盯一个节点，一号一 IP，互不干扰。出口数量这里能调，最多开到八个。第二，每个出口能单独锁国家：出口一锁日本，出口二锁韩国，想换国家点一下就行，不用动其他口。第三，UDP 节点进来了，出口三走的就是 UDP 隧道，老版进不来的节点现在都能用，池子一下大了。第四，每个出口的质量摆在明面上：纯净度多少分、共享风险高不高，卡片上直接标。像出口二纯净度 100、共享低，这种就适合养号。</p><p>[03:32] 要是哪个口纯净度低、共享高，点同国换优，换一个更纯的。几个口里有一个挂了，他也不藏着，卡片上直接写明原因，照着处理就行。代理地址也不用手抄，点复制全部代理，粘到指纹浏览器里就能用。</p><p>[03:57] 安装有两种方式。第一种，交给 AI 帮你装，前提是你的 AI 能连上你的 VPS，安装用的提示词我放在博客和视频简介里，复制过去发给它就行。如果你用的是 Muse，可以看我第四期作品，里面讲过怎么让它连服务器。</p><p>[04:22] 第二种，自己手动装。打开博客，安装代码就在第一屏，点一键复制整段，三行一起复制走。切回 SSH，先输入 sudo -i，回车，进 root，把代码整段粘贴进来，回车，它就自己克隆、自己装。中间问要不要自定义配置，直接回车走默认。等它装完大概两分钟，最后打印面板地址和账号密码，存好。</p><p>[05:05] 填上刚才保存的账号和密码，点登录。进来了，这就是出口总览。进入后台后，我们可以按照自己的情况设置几个出口，我默认是四个，你也可以调整成八个。总览里面可以查看服务器负载情况，负载太高的话建议少开两个出口。目前我测试来看，1 核 1G 开八个出口，负载还是比较稳定的，多开一个出口就增加十几兆的资源占用。VPN Gate 毕竟是志愿者池，出口够用就好，别无上限硬开。</p><p>[05:59] 下面以出口一为例，教大家怎么挑选节点的国家和纯净度。先选国家，点击换国家，弹出选择国家，我们以日本为例。选好国家后，我们再选 IP，点击挑 IP。国家选择日本，如果有些 IP 没测过纯净度，先点一下测纯净度，再选择你看中的 IP，点击到这个出口就行了。</p><p>[06:32] 挑 IP 的时候，纯净度和共享风险要分开看。纯净度是这个 IP 干不干净，分越高越好；共享风险是这个 IP 有多少人在跟你一起用，共享的人越多，注册养号越容易被平台盯上。纯净度再高，共享高了也不适合养号。这次出口二已经是 100 分，地址没变。再点击账号，可以单独设置这个出口的账号和密码，不设置的话统一用设置里设置好的。其他出口的 IP 选择也是一样的操作，你可以设置一个出口一个国家，几个账号就开几个口，互不干扰。到这里 IP 的选择就完成了。</p><p>[07:28] 我们接下来讲一下筋斗云的设置。点击设置，进入筋斗云设置页。选线与探测这里我们不用改，默认就行。共用代理账号这里可以改成你最熟悉的账号密码，改过之后所有的出口都默认用这个账号密码。接着是面板账号，在这里改后台管理员的账号和密码。</p><p>[07:58] 下面这个 Scamalytics 纯净度数据源，这里填你纯净度检测的 Key。我们默认用 Scamalytics，实测下来它的分数最靠谱。申请是免费的，我演示给你看：先打开简介里的申请网址，名字填你自己的，邮箱填能收信的邮箱，公司网址填你的 GitHub 地址就行。这里是申请表，这个邮箱之前已经申请过，下面用已有邮件里的三项资料填。邮件里会给你 API 用户名、Key 和接口域名，回到设置页，把这三项一一对应填进来，点保存就行。</p><p>[09:00] 不填这个 Key，纯净度会落到备用数据源，满屏 30 分。我实测过，同一个 IP 备用源给 30 分，Scamalytics 给 97 分，那不是 IP 脏，是备用源误判。填上 Key，重新测就恢复正常了。</p><p>[09:23] 左边还有个节点池页：池子里现在有多少节点、活着的哪个国家多，这里一目了然。每行右侧的「切到出口」是手动切换入口。驱动 API 这个页是给脚本和 AI 助手用的，查出口、切节点、列节点池，都能用接口直接调。也就是说，你可以让你的 AI 帮你盯着出口，哪个 IP 不行了它自己就换了。这一块展开讲能讲一期，今天先知道有这个东西就行。</p><p>[10:07] 最后把出口填进指纹浏览器，一个窗口填一个出口。回到总览，六个出口都在这里。填指纹浏览器时一窗对一个出口：打开第一个窗口，选 SOCKS5，照着出口一的主机、端口、账号和密码填好，点确定保存。首窗保存好了，其余窗口照这个方法填。回到列表，这里显示六个不同的地址，韩国、泰国、日本都有。开头那六个窗口挤在一个 IP 上开会的问题，到这里就解决了，一号一 IP，互不干扰。</p><p>[10:56] 一台 1 核 1G 的小服务器，最多开八个住宅 IP 出口，代码全公开、免费。安装命令和提示词都在简介和博客里。看完觉得有用，请记得关注点赞，并在评论区留下你的看法。咱们下期见。</p></div></details>
+</article>
+<div class="pager"><a href="002-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.html">← Muse 注册大放水！无需年龄验证零门槛注册+ muse原生</a><a href="004-codex-story-studio-短视频制作-完整实测教程.html">codex + story-studio，短视频制作，完整实 →</a></div>
+<footer>更新时间：2026-12-19 23:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

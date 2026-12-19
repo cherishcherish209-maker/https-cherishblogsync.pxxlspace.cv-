@@ -1,18 +1,18 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-19 22:42 CST
+更新时间：2026-12-19 23:23 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（78 条）
+## [YouTube 收集](youtube-collections/index.md)（82 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [别再折腾学生认证了 | Google AI Pro 官方最低1折 $1.99 | 13元/月起，免学生认证 | 日区平替方案 | 含刷不出排查与避坑 | Gemini Neon / Carbon](youtube-collections/001-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md)（2026-12-19）
-- [全球首创多功能Muse面板！337域名批量授权txt两招续集，别人没有就我们有](youtube-collections/002-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.md)（2026-12-17）
-- [白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连](youtube-collections/003-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md)（2026-12-17）
-- [Telegram搜索教程：资源那么多为什么你搜不到？3个Telegram搜索机器人推荐（极搜替代）｜Telegram怎么搜索群组｜谛都山Didushan](youtube-collections/004-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.md)（2026-12-14）
-- [Your Inbox Is Not A To Do List](youtube-collections/005-Your-Inbox-Is-Not-A-To-Do-List.md)（2026-12-18）
+- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](youtube-collections/001-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19）
+- [Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token](youtube-collections/002-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md)（2026-12-19）
+- [一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2](youtube-collections/003-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md)（2026-12-19）
+- [codex + story-studio，短视频制作，完整实测教程](youtube-collections/004-codex-story-studio-短视频制作-完整实测教程.md)（2026-12-19）
+- [别再折腾学生认证了 | Google AI Pro 官方最低1折 $1.99 | 13元/月起，免学生认证 | 日区平替方案 | 含刷不出排查与避坑 | Gemini Neon / Carbon](youtube-collections/005-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md)（2026-12-19）
 
 ## [YouTuber 追踪](youtube-tracking/index.md)（376 条）
 
