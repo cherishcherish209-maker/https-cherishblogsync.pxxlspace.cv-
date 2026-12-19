@@ -1,18 +1,18 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-19 10:01 CST
+更新时间：2026-12-19 10:38 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（76 条）
+## [YouTube 收集](youtube-collections/index.md)（77 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连](youtube-collections/001-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md)（2026-12-17）
-- [Telegram搜索教程：资源那么多为什么你搜不到？3个Telegram搜索机器人推荐（极搜替代）｜Telegram怎么搜索群组｜谛都山Didushan](youtube-collections/002-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.md)（2026-12-14）
-- [Your Inbox Is Not A To Do List](youtube-collections/003-Your-Inbox-Is-Not-A-To-Do-List.md)（2026-12-18）
-- [开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点](youtube-collections/004-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.md)（2026-12-18）
-- [比官方 WARP 更强！Usque 手机端实测：永久免费、免折腾、直连原生住宅 IP！](youtube-collections/005-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.md)（2026-12-14）
+- [全球首创多功能Muse面板！337域名批量授权txt两招续集，别人没有就我们有](youtube-collections/001-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.md)（2026-12-17）
+- [白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连](youtube-collections/002-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md)（2026-12-17）
+- [Telegram搜索教程：资源那么多为什么你搜不到？3个Telegram搜索机器人推荐（极搜替代）｜Telegram怎么搜索群组｜谛都山Didushan](youtube-collections/003-Telegram搜索教程-资源那么多为什么你搜不到-3个Telegram搜索机器人推荐-极搜替代-Telegram怎么搜.md)（2026-12-14）
+- [Your Inbox Is Not A To Do List](youtube-collections/004-Your-Inbox-Is-Not-A-To-Do-List.md)（2026-12-18）
+- [开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点](youtube-collections/005-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.md)（2026-12-18）
 
 ## [YouTuber 追踪](youtube-tracking/index.md)（375 条）
 
