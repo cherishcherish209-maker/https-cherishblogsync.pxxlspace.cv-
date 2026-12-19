@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 5 Opening Principles for Beginners in Chess · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>The 5 Opening Principles for Beginners in Chess</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-07</span><span>国际象棋入门</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/5rpwRPsDgXw" title="The 5 Opening Principles for Beginners in Chess" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=5rpwRPsDgXw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Knox 国际象棋学校的第六课，讲开局 5 条原则：先出马和象、瞄准中心四格（e4、d4、e5、d5）、10 步以内王车易位、别太早出后、10 步以内同一棋子别走两次。接着用意大利开局一步步演示（e4、e5、马 f3、象 c4、王车易位），再复盘 1910 年维也纳 Réti 对 Tartakower 的实战：黑方过早出后、同一子连走两次、王一直留在中心，结果 10 步就被将死（王到 c7 是象 d8 将死，王到 e8 是车 d8 将死）。最后讲三条 FIDE 正式规则：摸子走子、摆正棋子先说“我调整一下”、可以认输。</p>
+<p>推送日期：2026-12-07 第 8 条</p>
+<h2>要点</h2>
+<ul>
+<li>开局 5 原则：先出马象、瞄准中心、早易位、后别早出、同一子 10 步内别走两次</li>
+<li>中心四格：e4、d4、e5、d5，子在中心能管全盘</li>
+<li>意大利开局演示：e4、e5、马 f3、象 c4、王车易位，局面均衡</li>
+<li>实战复盘：1910 年 Réti 对 Tartakower，黑方 10 步被将死</li>
+<li>反面教材：后过早出动、同一子连走两次、王留在中心</li>
+<li>Réti 弃后将杀：王到 c7 象 d8 将死，王到 e8 车 d8 将死</li>
+<li>三条 FIDE 规则：摸子走子、“我调整一下”、可以认输</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6823 字</span></summary><div class="transcript"><p>[0:00] Welcome to Knox&#x27;s Chess School, Lesson Six: the opening principles,</p><p>[0:05] or how to start a game well.</p><p>[0:07] You now know every rule.</p><p>[0:08] But knowing the rules doesn&#x27;t tell you what to do with your first moves.</p><p>[0:13] That&#x27;s exactly what these principles are for.</p><p>[0:17] First, develop your pieces.</p><p>[0:19] At the start, your knights and bishops are stuck at home.</p><p>[0:24] Bring them out early, before your rooks and your queen.</p><p>[0:28] Second, aim them at the center: the four squares e4, d4, e5 and d5.</p><p>[0:33] From the center, a piece can reach the whole board more easily.</p><p>[0:39] Third, castle early, ideally before move ten.</p><p>[0:42] Your king gets to safety, and a rook joins the game.</p><p>[0:46] Fourth, don&#x27;t bring your queen out too early: she&#x27;s your strongest piece,</p><p>[0:51] and out there, she can easily get into trouble.</p><p>[0:55] And fifth, try not to move the same piece twice before move ten.</p><p>[1:00] Let&#x27;s see them in action.</p><p>[1:02] And the evaluation bar from Lesson Four is back: the more white you see,</p><p>[1:08] the better White stands.</p><p>[1:10] White opens with pawn to e4.</p><p>[1:12] It takes a central square, and it opens a path for the queen and a bishop.</p><p>[1:18] Black answers the same way: pawn to e5.</p><p>[1:21] Knight to f3: a piece comes out, toward the center, and it attacks the pawn on e5.</p><p>[1:27] Black doesn&#x27;t let it go.</p><p>[1:29] Knight to c6 develops a piece, and defends the pawn at the same time.</p><p>[1:35] Bishop to c4.</p><p>[1:36] Why there?</p><p>[1:37] From c4, the bishop aims at f7, a square that only the black king protects.</p><p>[1:45] Black uses the same idea: bishop to c5, aiming at f2.</p><p>[1:51] White castles: the king goes to safety, and the rook comes to f1.</p><p>[1:55] Pawn to c3, or pawn to d3, were good moves too,</p><p>[1:59] but castling now follows the principle.</p><p>[2:02] Then Black brings out the other knight, to f6, and it attacks the pawn on e4.</p><p>[2:07] Pawns in the center, knights and bishops out,</p><p>[2:10] White&#x27;s king already safe: this opening is called the Italian Game.</p><p>[2:15] And the bar stays close to the middle: the game is balanced.</p><p>[2:21] Your first test.</p><p>[2:23] After pawn to e4, pawn to e5, White has three ideas: queen to h5, knight to f3,</p><p>[2:30] or pawn to a4.</p><p>[2:31] Which one follows the principles?</p><p>[2:38] Knight to f3.</p><p>[2:39] It develops a piece, toward the center, and it attacks the pawn on e5.</p><p>[2:45] Queen to h5 brings the queen out early, and pawn to a4 does nothing for the center.</p><p>[2:52] The engine agrees: of these three moves, knight to f3 is the best.</p><p>[2:58] Now, the principles in a real game.</p><p>[3:01] Vienna, 1910.</p><p>[3:02] With White, Richard Réti, who became one of the best players in the world.</p><p>[3:08] With Black, Savielly Tartakower, a future grandmaster.</p><p>[3:12] Watch who follows the principles, and who doesn&#x27;t.</p><p>[3:16] Pawn to e4.</p><p>[3:17] Tartakower answers pawn to c6.</p><p>[3:20] It looks modest, but it prepares to fight for the center with pawn to d5.</p><p>[3:26] This opening is called the Caro-Kann Defence.</p><p>[3:30] Réti takes more of the center: pawn to d4.</p><p>[3:34] And Black plays pawn to d5, attacking the pawn on e4.</p><p>[3:38] Réti protects it with a developing move: knight to c3.</p><p>[3:44] Black takes on e4, and White takes back with the knight,</p><p>[3:48] which stays active in the center.</p><p>[3:50] Then Black develops a knight to f6, and attacks it.</p><p>[3:54] The most common move here is bishop to f5, but knight to f6 is fine too.</p><p>[4:00] Now, Réti plays queen to d3.</p><p>[4:02] Yes, an early queen move.</p><p>[4:04] But it does two jobs: it protects the knight on e4, and it leaves d1,</p><p>[4:10] one step closer to castling on the queenside.</p><p>[4:14] Taking on f6 was a little stronger, according to the engine,</p><p>[4:18] but queen to d3 is a fine move.</p><p>[4:22] And here, Black makes a first small error: pawn to e5.</p><p>[4:26] It opens the center while Black&#x27;s king is still at home,</p><p>[4:30] and the bar moves toward White.</p><p>[4:32] The engine prefers a quieter move, like taking the knight on e4,</p><p>[4:36] or developing the other knight to d7.</p><p>[4:40] Réti takes the pawn, and his pawn on e5 now attacks the knight on f6.</p><p>[4:45] Black&#x27;s queen jumps out to a5, with check.</p><p>[4:48] It looks active, but for the engine, trading queens on d3 was at least as good.</p><p>[4:55] White blocks with the bishop on d2, and that develops a piece too.</p><p>[5:00] Now the bishop attacks the black queen.</p><p>[5:03] Her best move is to take the pawn on e5: she escapes,</p><p>[5:07] and the pawn that attacked the knight on f6 is gone.</p><p>[5:10] Look at the bar:</p><p>[5:11] White is now better.</p><p>[5:13] Black&#x27;s queen has moved twice, and his king is still in the center.</p><p>[5:19] Réti castles, on the queenside.</p><p>[5:21] His king is safe, his rook lands on d1, and it&#x27;s the engine&#x27;s top choice.</p><p>[5:28] Your second test.</p><p>[5:29] It&#x27;s Black&#x27;s turn.</p><p>[5:31] The knight on f6 can take White&#x27;s knight on e4.</p><p>[5:34] Good idea, or not?</p><p>[5:36] Think about the principles, and about Black&#x27;s king.</p><p>[5:43] Tartakower takes it: the same knight, moving for the second time,</p><p>[5:48] while his king still hasn&#x27;t castled.</p><p>[5:51] Black is now a piece up.</p><p>[5:53] But material isn&#x27;t everything: the bar jumps to M3.</p><p>[5:57] The safe move was bishop to e7: develop a piece, and get ready to castle.</p><p>[6:04] Because now comes a shock: queen to d8, check!</p><p>[6:07] Réti gives away his queen, and Black&#x27;s king has to take her.</p><p>[6:12] It&#x27;s the only move that forces checkmate.</p><p>[6:16] Bishop to g5.</p><p>[6:17] Double check: the bishop and the rook on d1 both attack the king.</p><p>[6:22] Remember Lesson Four: against a double check, only the king can move.</p><p>[6:28] Black has two squares left, c7 and e8.</p><p>[6:32] And in the reports from 1910, Black resigned right here.</p><p>[6:38] Your challenge: why did he resign?</p><p>[6:40] If the king goes to c7, White has a checkmate in one move.</p><p>[6:45] If it goes to e8, there&#x27;s another one.</p><p>[6:48] Find both.</p><p>[6:55] King to c7: bishop to d8 is checkmate.</p><p>[6:58] King to e8: rook to d8 is checkmate.</p><p>[7:01] Ten moves, and the player who broke the most principles had to resign.</p><p>[7:07] The first of these two finishes is now known as Réti&#x27;s mate.</p><p>[7:13] Before your first real game, three rules from the official FIDE laws.</p><p>[7:18] First, if you touch one of your own pieces on purpose, you must move it,</p><p>[7:23] if it can move.</p><p>[7:24] Second, to straighten a piece on its square without moving it, say &quot;I adjust&quot; first.</p><p>[7:30] And third, you can resign.</p><p>[7:32] It ends the game immediately.</p><p>[7:35] Let&#x27;s review.</p><p>[7:36] To start a game well: develop your knights and bishops toward the center,</p><p>[7:41] castle early, keep your queen back for now, and don&#x27;t move the same piece twice.</p><p>[7:47] And in Réti against Tartakower, you saw what happens to a player who forgets.</p><p>[7:53] In Lesson Seven, the last lesson of this course,</p><p>[7:55] you&#x27;ll learn to read and write chess moves, so you can keep your own games.</p><p>[8:00] Subscribe, and you won&#x27;t miss it.</p><p>[8:02] See you on the board.</p></div></details>
+</article>
+<div class="pager"><a href="172-What-is-Ikebana-Japanese-Art-of-Flower-Arrangement.html">← What is Ikebana? Japanese Art </a><a href="174-Webb-Found-Clues-to-What-a-Star-Did-Hours-Before-It-Exploded.html">Webb Found Clues to What a Sta →</a></div>
+<footer>更新时间：2026-12-19 09:48 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
