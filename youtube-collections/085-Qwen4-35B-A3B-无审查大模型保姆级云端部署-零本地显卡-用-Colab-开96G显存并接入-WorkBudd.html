@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen4-35B-A3B 无审查大模型保姆级云端部署：零本地显卡、用 Colab 开96G显存并接入 WorkBuddy · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Qwen4-35B-A3B 无审查大模型保姆级云端部署：零本地显卡、用 Colab 开96G显存并接入 WorkBuddy</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-14</span><span>AI模型/工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/8vySZCR_eo4" title="Qwen4-35B-A3B 无审查大模型保姆级云端部署：零本地显卡、用 Colab 开96G显存并接入 WorkBuddy" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=8vySZCR_eo4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期演示零本地显卡在云端部署无审查大模型：用开源的星穹算力台（Colab Fleet）控制台绑定 Google AI Pro/Colab 账号，多区域代理并发抢到 96G 显存的 G4 显卡后，一键部署 BF16 原版无损、800K 上下文的 Qwen4-35B-A3B 无审查模型（权重约 72GB、总显存约 90GB）。部署完成后把接口地址、专属密钥和模型标识填进 WorkBuddy 自定义模型，实测对话回复与工具调用均正常；控制台还可切换语音、视频等其他开源模型配方。</p>
+<p>频道：Teyir科技（@teyir-com）</p>
+<p>收集日期：2026-12-14</p>
+<h2>要点</h2>
+<ul>
+<li>成本与选卡：Google AI Pro 约 30 元/月送 200 计算点，可开 T4/L4/A100/G4；跑 Qwen4-35B-A3B 需 G4 96G 显存，语音/图片模型用 T4 更划算，工作台自动保活但 Colab 单卡 24 小时强制销卡。</li>
+<li>部署控制台：VPS 上复制项目命令一键安装中文面板（可选绑域名申请证书、开公网访问、设口令），Windows 本机则下载 Release 的 EXE 启动器，面板在 127.0.0.1 随机端口打开。</li>
+<li>绑定账号：控制台用原生命令行授权，复制 Google 官方授权链接到有算力的账号完成授权，再把授权码粘回控制台绑定，可查看剩余计算单元与可开卡时长。</li>
+<li>抢卡与部署：导入多国代理订阅后多区域并发抢卡，实测约 4 分钟在瑞典区抢到 G4；在模型配方里选无审查 Qwen4-35B-A3B、BF16 原版无损、上下文选 800K（不要选 1M），一键部署耗时约 16 分 18 秒。</li>
+<li>接入 WorkBuddy：把在线模型的接口地址、API Key（专属密钥）、模型标识填入自定义模型，勾选图片输入与三档思考模式，上下文填 70 万–76 万，保存后实测回复与工具调用正常。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4247 字</span></summary><div class="transcript"><p>【注：本视频无字幕，以下为语音识别整理的全文转写稿】</p><p>大家好，今天主要是做一期不需要显卡、不吃本机配置，去搭建一个开源的无审查大模型，比如说像 Qwen4-35B-A3B 的原版无审查的，包括精度是 BF16、上下文是 800K 的模型，用这个搭建这个工作台，然后到我们在自己想用的 Agent 里面去配置我们的 API，去调用我们自己搭建好的开源模型，整个的一个教程。然后包括我们可以看到这里的话可以显卡自动保活，然后我们不需要本地显卡，就需要云端的显卡，我推荐大家就是用谷歌的 Colab。然后我们 AI Pro 如果说是付费的话，30 块钱一个月，每个月会送 200 点的计算点，然后这 200 点的计算点的话，我们就可以用来开 T4，或者说 L4，或者说 A100，或者说 G4，然后 G4 的话是 96G 的显存，这个的话搭建模型用起来就非常的爽。然后如果说你是去开一些 L4 的话，这个显卡的话可能只能搭建一些比较不吃显存的模型，比如说语音模型，一般语音模型的话就是用 T4 就非常划算，然后包括图片模型用 T4 的话也可以跑起来。然后如果说想搭建这个 Qwen4-35B-A3B 的这一个的话，我们就需要开一张 G4 96G 的显卡。我们可以看到这一个显卡的话，就是无审查版本的消耗显存，显存的话是 72GB，然后如果说我们再加上 800K 的上下文的话，显存可能会跑到 90GB。然后可以看到当前我这里正在跑一张显卡，在跑这个 Qwen4-35B-A3B 的这个显卡，就是总共是显存占用的是 90GB，然后上下文就是 800K 的，然后我们可以自己去调整这些上下文。然后的话我会给大家介绍一下怎么去搭建这个控制台，然后怎么去使用这个控制台，我们添加第一个账号，添加我们的这个 AI Pro 账号，然后添加好订阅的节点，因为它这个如果说你添加的节点国家地区越多的话，它抢卡的速度越快。然后包括我会去真正去实际去抢一张卡，可以看到这里抢一张卡，抢卡的速度还是非常快的，然后包括会通过这个抢到的显卡，我们就可以看到我们显卡池里面就有我们抢到的显卡，然后抢到的显卡的话，这个工作台是自动保活的，也就是说 24 个小时之内都不会销卡，但是谷歌的这个 Colab 强制 24 小时之后就自动销卡了，也就是说我们只能用 24 个小时。然后我们抢到卡之后，在这个模型里面我们去搭建模型整个流程，包括我们去调用这个模型，整个的这个过程我都会一一演示给大家。</p><p>先说搭建这个控制台的话，项目地址我会放到视频下方，然后我们打开这个项目地址之后，如果说我们是在 VPS 上的话，我们复制一下这个命令，然后连接上我们的 VPS，我们直接粘贴这个命令，然后回车，然后这里的话我们就可以选择输入 1，首次使用的话我们输入 1 去安装一下面板。现在的话它是让我们是否现在绑定域名并自动申请证书，如果说你有域名的话就输入 1，如果说没有域名的话就输入 n，这里的话我演示就先输入 n。这里的话它就是让我们是否开启公网访问，这里我们输入 1 就可以了。这里的话让我们输入公网的 IPv4 地址，我们把我们服务器的这个 IP 地址复制一下，然后粘贴过来。这个地方的话，公网的这个端口的话，我们默认直接回车也行，或者说自己输入一个端口也可以，这里的话我们也直接回车。这里的话让我们安装这个 Colab CLI，我们直接输入 1 安装。这里的话可以看到这个首选端口被占用了，它就会自动去选择另外一个端口。初始化口令的话我们可以输入，我这里演示我就输入 12 个 8。我们等待它把这个 Colab CLI 装好，把这些都装好之后，我们就可以打开我们的这个公网 IP 加上端口的控制台了。这里可以看到面板访问地址，在这里我们直接复制这个地址，然后我们去打开这个地址。这里其实不安全的话，是因为我们没有绑定域名，没有申请到证书，所以说我们直接不用管它，因为我们自己的服务器我们继续就可以了。到这个页面的话就可以看到需要一个口令，就是我们刚才 12 个 8，然后点击这个进入控制台，这样的话我们就搭建好了一个控制台，整个搭建的流程就是这么简单。然后如果说我们是想要在这个本机，也就是我们 Windows 系统的话，我们直接点击 Release 这里去点击去下载，到这个页面的话，我们可以选择 EXE 文件，我们直接下载这个文件。这里下载好之后，我们要点击右键保留，然后这里的话也要点击仍然保留，这样你的文件才不会被删掉。这里的话我们直接打开下载好的文件，可以看到打开之后，如果说因为我的电脑已经安装过这些东西了，它就会直接启动面板，如果说你的电脑没有安装这些东西的话，它会自动给你安装，安装好之后它会给你打开这个控制面板，然后一般都是 127.0.0.1，然后加上一个随机的端口号，然后它打开之后就可以去在这里去控制，跟我们 VPS 上是一样的。然后这里的话我就以这个 VPS 上来演示为主。</p><p>搭建好之后我们到这个页面，我们点一下这个切换一下显示，然后我们在账号这个页面，我们去授权一个账号，然后我们点击这个原生命令行授权，然后点击一下，然后给账号一个别名，比如说 A1 或者说 A2，然后我们点击获取谷歌官方的授权链接。这个授权链接获取好之后，我们点击复制授权链接，然后到我们有算力的这个账号，我们给它授权一下，这里我们选好账号，这里点击继续。因为我这个账号已经授权过了，所以说它会提示这样的一个页面，如果说没授权过的话，你把这个所有的需要授权的都全选上，然后点击继续，它就会给你这样一个界面，我们把下边的这一个给它 copy 下来，然后回到我们的控制台页面，然后粘贴过来，然后提交授权码并完成绑定，这里它就会自己把我们这个账号给授权码绑定上。这样的话我们一个账号就已经添加好了，可以看到这个账号的话剩余的计算单元，然后包括它可以开这些显卡的时间时长，然后包括当前的这个状态健康可用，然后这样的话账号就添加好了。</p><p>我们添加好账号之后，在代理节点这个地方我们点击进来，然后我们在右上角的这里新增订阅，我们点一下新增订阅，这个订阅的话就是我们自己的节点的订阅链接，我们复制一下，导入进来，然后确认，这样的话我们把代理添加上去，抢卡的时候它会多个国家一起抢。然后我们点击多区域抢卡，这里的话我们选择抢卡，这里的话我只抢这个 G4 的显卡，96G 显存的这一个，然后我们把我们账号选一下，如果说你添加多个账号的话，你可以选择某一个账号去抢，这里的话我们都给它开起来，然后点击启动并发抢卡。这时候我们就可以在右侧看到它已经开始抢卡了，然后我们只需要等待它抢到卡之后就可以了，然后这个时间的话可能会有点长，然后我先暂停一下，抢到卡之后再继续录制。</p><p>好的，这里的话等待了大概 4 分钟，可以看到总耗时 4 分钟就抢到了一张 G4 的显卡，然后区域是瑞典抢到的卡，然后总共是花费了 4 分钟。然后这里这时候的话，我们就可以到模型配方这个地方，我们找到我们想要搭建的模型，比如说 Qwen4-35B-A3B 的无审查模型，我们点一下无审查模型，然后我们直接把显卡档位选择到 G4 96G 这个。好，这里的话我推荐大家安装这一个，如果说你用这个 G4 显卡的话，我推荐你安装这一个原版无损的这个 Qwen4，然后我们点击一键部署。好，这时候的话需要我们选择一张卡，然后我们选择我们刚才抢的这张卡，它是空闲状态的，然后我们把这个权重与缓存精度我们选一下，如果说是 G4 显卡的话，我们就选这个 BF16 原版无损的这个，然后上下文的话，大家最好是不要选择 1M 的上下文，我们最大可能可以选这个 800K 的，然后我们点击，因为 800K 可能会提示你超出，我们点击已知晓，然后点击确定确认一键部署。到这个地方的话，它就是已经开始部署了，然后这个地方部署的话我们就耐心等待，因为第一次部署的话时间比较长，这里的话我就先暂停一下，然后等待它部署完成，去测试它的接口是否正常。这里的话可以看到耗时 16 分 18 秒，然后是全部安装完成了，然后包括这些显存都已经加载成功了。这里的统一接口地址的话显示有一点小 bug，它这个地址不应该是这个，应该是我们这个访问的这个 IP 地址，然后我们待会会重新讲一下这个地方怎么去配置。好的。</p><p>接下来我们再说配置。我们在这个左侧的在线模型这里，就可以看到我们刚才搭建的这个模型，以及用的哪张显卡，然后这张显卡还剩余多长时间会自动销卡，然后这里都可以看到，包括我们剩余的计算点，预计可以使用多长时间，然后以及现在占用的这个显存和算力的负载，然后因为我们当前没有用这个模型，它当前的这个算力负载是 0%。然后我们通过这个接口地址，可以看到这里的接口地址，我就拿这个 WorkBuddy 来演示如何添加这个模型。我们点击模型这里，找到这个配置自定义模型，打开以后是这样一个页面，然后我们点一下这里，我们往下滑找到最下边的这个自定义，然后这里的话，第一个是输入接口地址，我们把这个接口地址复制一下，在这个地方的接口地址这里有复制，然后粘贴过来。这里 API Key 的话就是我们的这个专属密钥，在这个地方有我们的专属密钥，我们点击复制。这里模型名称就是我们的这个模型标识，然后我们也是在这个地方点击复制。好，下边的这个图片输入我们给它勾上，然后思考模式的话我们也可以给它选上，然后我们选三档思考模式。然后这里的输入的话我们就填一下，因为我们是 800K 的，我们就填 76 万也可以，70 万也可以，然后直接点击保存。好，这样我们模型就配置到了这个 WorkBuddy 里面，然后我们选择这个模型，这里的话一定要选择这一个，然后我们把思考强度的话可以选到高档，这里的话我们给它发一个“你好”来测试一下模型是否正常。可以看到这个模型的话也是正常地回复了，然后包括调用工具的这些它都是支持的，然后我们现在就可以正常去使用它了，包括我们可以看到我们自己设置的这个上下文，然后这个开源的这个无审查模型，我们就接入到我们的 Agent 里面去了。好，然后这样的话我们一整套流程就全部做完了，包括说我们想要搭建一个语音模型的话也可以，在这个地方语音模型也可以选择，然后视频模型也可以选择这些视频模型，然后我们可以自己去体验，总体很多功能的话大家自己去体验，然后也不复杂，大家可以自己去尝试，今天的话主要是给大家介绍演示一遍。</p></div></details>
+</article>
+<div class="pager"><a href="084-机场中的战斗机-Roxi免费节点-策略组-家宽-晚高峰实测.html">← 机场中的战斗机？Roxi免费节点+策略组+家宽，晚高峰实测</a><a href="086-免费主机site-quest-1GB储存-10GB流量-支持SSH终端和FinalShell工具连接管理-搭建了一个wo.html">免费主机site.quest：1GB储存、10GB流量、支持 →</a></div>
+<footer>更新时间：2026-12-19 23:42 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
