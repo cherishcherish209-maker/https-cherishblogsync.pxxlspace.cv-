@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Nano Banana 3 实测：效果强到离谱！一键分离图层、主角团角色高度一致 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Google Nano Banana 3 实测：效果强到离谱！一键分离图层、主角团角色高度一致</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-19</span><span>网络工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-E5324sIZNU" title="Google Nano Banana 3 实测：效果强到离谱！一键分离图层、主角团角色高度一致" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=-E5324sIZNU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Kevin 实测 Nano Banana 3 的图层化改图：一键拆成四五个透明图层、被遮挡部分自动补全，点选局部修改其余像素不变，还能导出文字可编辑的 SVG。短板是人像偏亮偏假、换画风稳定性不如 2.1；实用建议是连续改图先用 2K、定稿再放大到 8K，最后演示用整本小说生成主角团并存进 Google Flow 角色库。</p>
+<p>推送日期：2026-12-19 第 10 条</p>
+<h2>要点</h2>
+<ul>
+<li>图层化改图：一键拆四五个透明图层，被遮挡部分自动补全，可导入 PS 分别移动</li>
+<li>局部修改精准：点选区域只改该处，其余 99.9% 像素不变；可导出文字可编辑 SVG</li>
+<li>角色一致性强：整本小说生成男主，再补女主与反派，三人同框画风光影统一</li>
+<li>短板：画面偏亮、人像美颜过头；换画风换视角稳定性不如 2.1；8K 透明图藏灰背景</li>
+<li>技巧：连续改图先 2K 定稿再放大 8K；角色存 Google Flow 角色库可直接拍视频</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3942 字</span></summary><div class="transcript"><p>[00:01] Hello 大家好，欢迎来到 Kevin 的频道</p><p>[00:05] 谷歌刚推出了图像模型 Nano Banana 3</p><p>[00:10] 除了局部改图，它还能生成 3D 和分层网页</p><p>[00:16] 模型刚一上线就特别火，网上讨论的声音很多</p><p>[00:20] 有人说不用开 PS 了，也有人吐槽人脸比较偏假</p><p>[00:26] 打开 Gemini 网页，你就能看到这套新界面</p><p>[00:30] 这次的主要亮点，是能像调图层一样改图</p><p>[00:35] Nano Banana 系列累计已经生成了超过 500 亿张图片</p><p>[00:40] 第三代加上了透明背景、分离图层和 8K 放大的功能</p><p>[00:47] 下面先看几个实测，再去网页版亲自演示</p><p>[00:51] 先看这组案例，网友用一张图做了 3D 场景</p><p>[00:57] 他让模型从平面图里，先算出画面的景深</p><p>[01:02] 再导入三维软件，就能随便转视角、重新打光</p><p>[01:08] 比如这条雨夜小巷，原始素材就是一张图</p><p>[01:13] 放入 3D 网页后，灯光、颜色和位置都能调</p><p>[01:19] 地面上的水渍反光和影子，都能随时变化</p><p>[01:25] 有人把生成好的贴图，导进了三维软件 Blender</p><p>[01:30] 看着像凹凸屋顶瓦片，转到侧面其实是平的</p><p>[01:36] 以前做这种质感很费时间，现在一张图就搞定</p><p>[01:41] 除了做 3D 效果，拆出的图层，还能做网页</p><p>[01:45] 像这种滚动页面，远处的山、小桥和近景分开运动</p><p>[01:51] 能有这种层次感，全靠导出的透明图层拼出来</p><p>[01:57] 比如官网常见的，把文字藏在人物背后的效果</p><p>[02:03] 还有云朵和饮料瓶浮在半空的宣传页面</p><p>[02:09] 都能先由它拆出图层，再让 AI 编程工具进行生成</p><p>[02:14] 它能自动把一张图，拆成四五个独立图层</p><p>[02:19] 被人物挡住的天空和山体，AI 就能自动补全</p><p>[02:24] 这样平时做网页，就不用再自己慢慢抠图了</p><p>[02:29] 如果你常用 PS，这个拆图功能会非常好用</p><p>[02:36] 可以让模型把图片拆成五张透明的图片，导入 PS 叠成图层</p><p>[02:43] 人物和飞鸟就能分开移动</p><p>[02:44] 再看这罐饮料，SOAP 改成 SODA，水珠光影没有乱</p><p>[02:50] 用接口还能导出矢量 SVG，里面的文字可以随意修改</p><p>[02:57] 这枚玻璃棋子，背后的文字透过去还真像真的玻璃</p><p>[03:03] 还有开发者花两个小时，自己做了贴图小工具</p><p>[03:07] 不用学材质软件，就能直接生出物体表面的纹理</p><p>[03:13] 像石头表面的颜色和凹凸纹理，都能直接生成</p><p>[03:19] 再看这组测试，博主把红杯子换成了玻璃茶壶</p><p>[03:24] 对比周围 400 万像素，99.9% 都保持原样</p><p>[03:29] 再看桌面的反光和旁边的笔记本，一点都没有走样</p><p>[03:35] 菜单测试，黑板上的八道菜，原地翻成日文</p><p>[03:40] 菜名全部翻译过来，价格和原本的位置一点都没有乱</p><p>[03:45] 另外画图之前，这个模型还能先联网查最新的资料</p><p>[03:50] 比如让 Nano Banana 画自己的介绍海报</p><p>[03:54] 功能参数全都写对了</p><p>[03:57] 也有人拿它改音频，先把声音转成频谱图</p><p>[04:03] 他在提示词里写好，在原图里加一段鸟叫声</p><p>[04:08] 把图转回音频后</p><p>[04:11] 背景里真的能听到鸟叫声</p><p>[04:14] 清晰度上，第三代支持放大到 8K，细节很足</p><p>[04:19] 不过有网友拆开</p><p>[04:22] 检查了导出的 8K 透明图</p><p>[04:25] 发现 55 兆文件里，透明图层里还藏着一层灰背景</p><p>[04:30] 把多余的灰背景清理掉，文件一下子就小了 63%</p><p>[04:36] 如果平时做游戏开发，还能画整套地图素材</p><p>[04:41] 图里的森林、悬崖、水流和房子都很统一</p><p>[04:45] 当然，Nano Banana 3 在网上也有吐槽的声音</p><p>[04:50] 有网友用对比图举例，写一样的提示词，2.1 反而更真实</p><p>[04:55] 第三代虽然更亮，但皮肤看着像美颜过头有点假</p><p>[05:00] 五个模型放在一起对比，第三代的画面确实偏亮偏假</p><p>[05:05] 主要是谷歌为了盲测第一眼好看，调高了画面亮度</p><p>[05:10] 不想人像看着发假，可以传参考图让它带胶片感</p><p>[05:16] 官方自己的跑分也挺实在</p><p>[05:18] 拆图层和矢量图第一，但要换画风或换背面视角</p><p>[05:23] 稳定性反而不如 2.1</p><p>[05:26] 所以想要自然写实感，很多时候用 2.1 更好</p><p>[05:32] 所以平时连续改图先用 2K，定稿之后再放大</p><p>[05:37] 想改哪里，直接用鼠标点中就行</p><p>[05:41] 其他地方是不会变的，下面给大家演示一遍</p><p>[05:47] 这里我直接使用 Gemini 的网页版，用起来比较简单</p><p>[05:51] 先用我生成的香蕉图片，试试它的局部替换功能</p><p>[05:56] 进入到网页编辑器，点击左边的选取工具</p><p>[06:01] 它能自己认边界，画出 5 个独立区域</p><p>[06:05] 香蕉、花盆和木桌都能单独点选</p><p>[06:09] 这里我只用鼠标，点选窗台右边的盆栽</p><p>[06:13] 输入“把直立绿植改成仙人掌”，点击提交</p><p>[06:17] 它只会改我选中的区域，不管其他的地方</p><p>[06:22] 桌上的香蕉和盘子，从头到尾都没有变</p><p>[06:26] 右上角放大来看，绿植已经变成了仙人掌</p><p>[06:30] 对照右下角原图，香蕉和木桌保持原样</p><p>[06:35] 换张水手服的女生照片，测下表情微调</p><p>[06:39] 旧模型改表情，容易把脸和衣服带歪</p><p>[06:43] 这次我框选人物，只单独调一下面部</p><p>[06:48] 放大特写放在一起看，连改几次五官都没有走样</p><p>[06:52] 整体皮肤看着比较自然</p><p>[06:55] 手里的香蕉也没有变形</p><p>[06:57] 下面来看一个实用的玩法</p><p>[06:59] 传小说，画主角</p><p>[07:02] 我把整本小说放到 Gemini 上</p><p>[07:04] 让它画出男主的样子</p><p>[07:06] 雨夜气氛和神态，第一遍就画对了</p><p>[07:10] 觉得不够好，直接点编辑进行微调</p><p>[07:13] 接着再动手，把细节调得更细致一些</p><p>[07:17] 我先点中男主，把头发加长</p><p>[07:20] 再添点黑烟</p><p>[07:22] 生成后头发自然飘起</p><p>[07:25] 他的长相也没有跑偏</p><p>[07:27] 点开左侧的物体列表</p><p>[07:30] 背后的镰刀都能认出来</p><p>[07:33] 我单选后边的镰刀加特效，不会影响人物</p><p>[07:36] 放大特写看一眼</p><p>[07:38] 黑烟配镰刀，比刚才更立体</p><p>[07:41] 对比右下角的原图</p><p>[07:43] 主角的站姿和街景</p><p>[07:46] 觉得衣服的颜色不搭</p><p>[07:48] 也能像调图层一样单独修改</p><p>[07:50] 点中深色外套后，用顶部的色轮就能直接换色</p><p>[07:56] 或者是直接让 AI 给你改，也是没有问题的</p><p>[08:00] 让 AI 压暗周围的光影，看着更有电影氛围</p><p>[08:05] 看左边的识别栏</p><p>[08:07] 它把海报拆成了五块</p><p>[08:09] 人物、外套、白 T 恤、镰刀都能选</p><p>[08:13] 用它做短剧的定妆照</p><p>[08:15] 能省很多事情</p><p>[08:17] 留在同一个对话框里</p><p>[08:19] 它还记着整本小说的内容</p><p>[08:22] 我不用重贴人物设定</p><p>[08:25] 直接就能让它生成女主的图像</p><p>[08:30] 最后又按剧情</p><p>[08:32] 补了一个白发黑袍的反派角色</p><p>[08:36] 把三位主角放一起看</p><p>[08:38] 整体画风和光影都很统一</p><p>[08:43] 除了改静态照片</p><p>[08:45] 网页版还自带了不少动态的模板</p><p>[08:49] 我选好了万花筒的模板</p><p>[08:51] 把刚才的男主图片传进去</p><p>[08:54] 等几秒就弹出了完成的提示</p><p>[08:57] 就能存成循环的 GIF 动图</p><p>[09:00] 拿着它做动态头像</p><p>[09:01] 或者视频里的小转场都很方便</p><p>[09:05] 如果平时不会写提示词</p><p>[09:07] 可以去探索页找模板</p><p>[09:11] 打个 @</p><p>[09:12] 选好预设风格</p><p>[09:14] 直接就能套用</p><p>[09:16] 切回中文探索页面看</p><p>[09:18] 复古、拼贴和潮玩</p><p>[09:22] 新版支持一次多出几张图</p><p>[09:25] 方便放一起挑着看</p><p>[09:28] 以后做封面没灵感</p><p>[09:30] 拿现成卡片来改就很省心</p><p>[09:34] 最后聊一下，新版的 Google Flow 怎么配合使用</p><p>[09:39] Google Flow 里也接入了 Nano Banana 3</p><p>[09:43] 也同样能拆图层</p><p>[09:45] 最常用的玩法，是在 Gemini 里定好人物</p><p>[09:48] 再到 Google Flow 里做视频</p><p>[09:51] Google Flow 里一样能单独框选</p><p>[09:54] 来做微调</p><p>[09:56] 接着把男主和女主一起存进</p><p>[09:59] 角色库里，两个角色保存好后</p><p>[10:02] 后面拍什么镜头，都能直接把他们调用出来</p><p>[10:07] 想做动画，右键点击添加提示</p><p>[10:10] 就能接着做视频</p><p>[10:13] 前面先调好角色</p><p>[10:14] 后面直接按照小说流程</p><p>[10:16] 就可以生成对应的视频</p><p>[10:18] 好了，今天的介绍就到这里</p><p>[10:21] 我们下期再见</p><p>[10:23] 拜拜</p></div></details>
+</article>
+<div class="pager"><a href="010-How-to-Make-Money-With-AI-in-2027-Easiest-Side-Hustles-for-B.html">← How to Make Money With AI in 2</a><a href="012-白嫖百个原生家宽-IP-免费开源代理神器XEHN更新-WireGuard-AWG-OpenVPN-全协议测速与防泄露教程.html">白嫖百个原生家宽 IP！免费开源代理神器XEHN更新：Wir →</a></div>
+<footer>更新时间：2026-12-20 10:06 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
