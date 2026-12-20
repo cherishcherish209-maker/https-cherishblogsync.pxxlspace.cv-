@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teach Yourself Anything So Well It Feels Unfair · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Teach Yourself Anything So Well It Feels Unfair</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-11-28</span><span>学习成长</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/onNf_xBNMwg" title="Teach Yourself Anything So Well It Feels Unfair" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=onNf_xBNMwg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>学得慢不是智商问题，是系统错了：重读、划线、考前突击只制造“会了”的错觉。7 条原则：边做边学（理论 20%、练习 80%）、主动回忆（合上书从记忆里取）、间隔重复（1 天、3 天、1 周、1 月复习）、教给别人（费曼技巧）、一次只做一件事（番茄钟 25 分钟）、拥抱失败、建系统而不是定目标（每天 30 分钟比“学会西班牙语”管用）。再加 6 步落地计划：只选一项技能、找最好的资料、每天固定时间练、记学习日志、找个学习圈子、把学到的教出去。</p>
+<p>推送日期：2026-11-28 第 4 条</p>
+<h2>要点</h2>
+<ul>
+<li>7 条学习原则</li>
+<li>理论 20%、练习 80%</li>
+<li>主动回忆胜过重读</li>
+<li>间隔重复 1 天/3 天/1 周/1 月</li>
+<li>费曼技巧：讲不出来就是没学会</li>
+<li>番茄钟 25 分钟一段</li>
+<li>建系统而不是定目标</li>
+<li>6 步计划：选一项、找好资料、每天练、记日志、找圈子、教出去</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7365 字</span></summary><div class="transcript"><p>0:00 [Music]</p><p>0:07 [Music]</p><p>0:14 Most people don&#x27;t fail at learning because they&#x27;re not smart enough. They fail because they&#x27;re using the wrong system. In this video, I&#x27;m going to show you how to teach yourself anything so well it feels unfair.</p><p>0:28 I used to think that learning was about talent. Some people are just naturally good at math, or languages, or music. But then I discovered something that changed everything. Learning is a skill, and like any skill, it can be learned.</p><p>0:42 The problem is that most of us were never taught how to learn. We were taught what to learn, but not how to learn it. So we end up using inefficient methods like rereading notes, highlighting textbooks, and cramming before exams. These methods feel productive, but they don&#x27;t actually work.</p><p>0:57 [Music]</p><p>1:03 [Music]</p><p>1:09 Here&#x27;s the first principle: learn by doing, not by consuming. Most people spend 90% of their time watching videos, reading books, and taking notes. But they spend almost no time actually practicing. The problem is that passive consumption creates an illusion of competence. You feel like you understand something because you&#x27;ve seen it, but you can&#x27;t actually do it.</p><p>1:31 The solution is to flip the ratio. Spend 20% of your time learning the theory, and 80% of your time practicing. If you&#x27;re learning to code, write code. If you&#x27;re learning a language, speak it. If you&#x27;re learning to play an instrument, play it.</p><p>1:47 The second principle is to use active recall. Instead of rereading your notes, close the book and try to recall what you learned from memory. This forces your brain to work harder, and it creates stronger memories.</p><p>2:02 Research shows that active recall is one of the most effective learning techniques. It&#x27;s much more powerful than rereading or highlighting. So, after you learn something new, test yourself. Write down what you remember. Explain it to someone else. Or use flashcards.</p><p>2:18 The third principle is spaced repetition. Don&#x27;t try to learn everything at once. Instead, spread your learning over time. Review material at increasing intervals: after one day, after three days, after a week, after a month.</p><p>2:33 This technique takes advantage of the forgetting curve. Your brain forgets information over time, but each time you review it, the memory gets stronger and lasts longer. Spaced repetition is like going to the gym for your brain. It builds long-term memory.</p><p>2:48 The fourth principle is to teach what you learn. The best way to learn something is to teach it to someone else. When you teach, you have to organize your thoughts, identify gaps in your understanding, and explain concepts in simple terms.</p><p>3:03 This is called the Feynman technique, named after physicist Richard Feynman. He would learn a concept, then try to explain it as if he were teaching it to a child. If he couldn&#x27;t explain it simply, he knew he didn&#x27;t really understand it.</p><p>3:18 The fifth principle is to focus on one thing at a time. Multitasking is a myth. Your brain can&#x27;t actually do two things at once. It just switches back and forth quickly, and each switch costs you time and energy.</p><p>3:32 Instead, use deep work sessions. Set a timer for 25 minutes and focus on one task with no distractions. Then take a 5-minute break. Repeat this cycle. This is called the Pomodoro technique, and it&#x27;s incredibly effective for learning.</p><p>3:47 The sixth principle is to embrace failure. Most people are afraid to fail, so they avoid challenging tasks. But failure is actually the best teacher. When you make a mistake, your brain pays more attention and learns more deeply.</p><p>4:02 Instead of avoiding difficult problems, seek them out. Try to solve problems that are just beyond your current ability. This is called the zone of proximal development, and it&#x27;s where the most learning happens.</p><p>4:17 The seventh principle is to build a learning system, not just a goal. Most people set a goal like &quot;learn Spanish&quot; or &quot;learn to code.&quot; But goals are vague and overwhelming. Instead, build a system: &quot;I&#x27;ll study Spanish for 30 minutes every morning&quot; or &quot;I&#x27;ll write code for one hour every evening.&quot;</p><p>4:34 Systems are more powerful than goals because they focus on the process, not the outcome. When you follow your system every day, the results take care of themselves.</p><p>4:48 [Music]</p><p>4:54 [Music]</p><p>5:01 Now, let me show you how to put all of this together into a practical learning plan. Step one: choose one skill to learn. Don&#x27;t try to learn five things at once. Pick one thing and focus on it for at least 30 days.</p><p>5:16 Step two: find the best resources. Don&#x27;t waste time on mediocre materials. Find the best book, the best course, or the best teacher. Ask experts what they recommend. Quality matters more than quantity.</p><p>5:31 Step three: create a daily practice routine. Set aside a specific time each day for learning. Make it a habit, like brushing your teeth. Consistency is more important than intensity.</p><p>5:46 Step four: track your progress. Keep a journal of what you learned each day. Write down what worked and what didn&#x27;t. This will help you stay motivated and see how far you&#x27;ve come.</p><p>6:01 Step five: find a community. Learning alone is hard. Find people who are learning the same thing. Join a forum, a study group, or an online community. Learning with others is more fun and more effective.</p><p>6:15 Step six: teach what you learn. Start a blog, make a video, or explain concepts to a friend. Teaching will deepen your understanding and help you remember what you learned.</p><p>6:30 The most important thing is to start. Don&#x27;t wait until you have the perfect plan or the perfect resources. Start with what you have, where you are. The best time to start learning was yesterday. The second best time is today.</p><p>6:46 [Music]</p><p>6:52 [Music]</p><p>6:58 Remember, learning is not a talent. It&#x27;s a skill. And like any skill, it can be learned and improved with practice. The people who seem naturally smart are often just people who have learned how to learn.</p><p>7:13 The difference between someone who learns quickly and someone who struggles is not intelligence. It&#x27;s the system they use. When you use the right system, learning becomes easier, faster, and more enjoyable.</p><p>7:28 So, here&#x27;s my challenge to you. Pick one thing you&#x27;ve always wanted to learn. Apply the principles in this video for 30 days. And see what happens. I guarantee you&#x27;ll be surprised by how much you can learn.</p><p>7:44 The future belongs to those who learn. In a world that&#x27;s changing so fast, the ability to learn quickly is the most valuable skill you can have. It&#x27;s more important than any specific knowledge or degree.</p><p>7:59 Don&#x27;t let the fear of failure hold you back. Embrace it. Learn from it. And keep going. The only way to fail at learning is to stop trying.</p><p>8:14 Thanks for watching. If you found this video helpful, please like and subscribe. And let me know in the comments what you&#x27;re learning right now. I&#x27;d love to hear from you.</p><p>8:29 [Music]</p><p>8:44 [Music]</p><p>8:59 [Music]</p><p>9:14 [Music]</p><p>9:29 [Music]</p><p>9:44 [Music]</p><p>9:59 [Music]</p><p>10:14 [Music]</p><p>10:29 [Music]</p><p>10:44 [Music]</p><p>10:59 [Music]</p><p>11:13 [Music]</p><p>11:27 [Music]</p><p>11:41 [Music]</p><p>11:55 [Music]</p><p>12:09 [Music]</p><p>12:23 [Music]</p><p>12:37 [Music]</p><p>12:51 [Music]</p><p>13:05 [Music]</p><p>13:19 [Music]</p><p>13:33 [Music]</p><p>13:47 [Music]</p><p>14:01 [Music]</p><p>14:15 [Music]</p><p>14:29 [Music]</p><p>14:43 [Music]</p><p>14:57 [Music]</p><p>15:11 [Music]</p><p>15:25 [Music]</p><p>15:39 [Music]</p><p>15:54 [Music]</p><p>16:07 [Music]</p></div></details>
+</article>
+<div class="pager"><a href="276-15-Simple-Daily-Habits-for-a-Healthier-Happier-Life.html">← 15 Simple Daily Habits for a H</a><a href="278-Investing-for-Beginners-The-Right-Order-to-Invest-Your-Money.html">Investing for Beginners: The R →</a></div>
+<footer>更新时间：2026-12-20 10:06 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
