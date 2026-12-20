@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>他出車禍以後，脖子以下都不能動，現在用想的就能畫零件的設計圖 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>他出車禍以後，脖子以下都不能動，現在用想的就能畫零件的設計圖</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-19</span><span>@aiposthub</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhIcJFxgbPd/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>车祸后颈部以下不能动的Alex植入Neuralink装置，仅靠意念操作电脑画零件图，并控制音乐、温度等。</p>
+<p>账号：AI郵報（@aiposthub）</p>
+<p>点赞：28</p>
+<p>播放：2902</p>
+<h2>要点</h2>
+<ul>
+<li>装好绘图软件首晚便做出首个零件图</li>
+<li>家人按图纸操作机器切出零件</li>
+<li>曾操作机械臂和轮椅</li>
+<li>装置仍在研究阶段，美国尚未核准上市</li>
+</ul>
+<h2>文案全文</h2>
+<p>他出車禍以後，脖子以下都不能動，現在用想的就能畫零件的設計圖</p>
+<p>他叫 Alex，腦中裝了 Neuralink 的裝置，用想的就能操作電腦。</p>
+<p>1. 裝好繪圖軟體的第一個晚上，他就做出第一個零件的圖</p>
+<p>2. 他把圖畫好，再由兄弟姊妹操作機器，把零件切出來</p>
+<p>3. 平常也用它放音樂、控制房間溫度，還操作過機械手臂和輪椅</p>
+<p>他說：「它把我的一部分還給我了，這種感覺太棒了。」</p>
+<p>他本來就是靠雙手做東西的人，這個裝置，讓他可以繼續做自己拿手的事。</p>
+<p>不過這套裝置還在研究階段，美國也還沒核准上市，我覺得長期效果怎麼樣，要看之後的資料。</p>
+<p>想看完整影片，和他用的設計軟體，留言「零件」，我傳給你。</p>
+<p>#AI郵報 #AI #Neuralink #腦機介面 #科技新聞 #設計</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">368 字</span></summary><div class="transcript"><p>S1: 以前用雙手做東西，出車禍以前，我都用雙手做東西。現在，我用想的做東西。</p><p>S1: 他叫Alex，脖子以下不能動，2021年出了車禍。</p><p>S1: 現在他的腦中裝了Neuralink的裝置，用想的就能操作電腦，畫零件的設計圖。裝好繪圖軟體的第一個晚上，他就做出第一個零件的圖。</p><p>S1: 家人幫忙切出來。他把圖畫好，再由兄弟姊妹操作機器，把零件切出來。平常他也用這個裝置放音樂、控制房間溫度，還操作過機械手臂和輪椅。</p><p>S2: 它把我的一部分身份还给了我，感觉太棒了。</p><p>S1: 啟示。他本來就是靠雙手做東西的人，這個裝置，讓他可以繼續做自己拿手的事。</p><p>S1: AI怎麼看（觀點）。不過這套裝置還在研究階段，美國也還沒核准上市。我覺得長期效果怎麼樣，要看之後的資料。</p><p>S1: 留言零件，想看完整影片，和他用的設計軟體，留言「零件」，我傳給你。</p></div></details><details class="grp"><summary>原文转写稿<span class="cnt">408 字</span></summary><div class="transcript"><p>S1: 以前用雙手做東西，出車禍以前，我都用雙手做東西。現在，我用想的做東西。</p><p>S1: 他叫Alex，脖子以下不能動，2021年出了車禍。</p><p>S1: 現在他的腦中裝了Neuralink的裝置，用想的就能操作電腦，畫零件的設計圖。裝好繪圖軟體的第一個晚上，他就做出第一個零件的圖。</p><p>S1: 家人幫忙切出來。他把圖畫好，再由兄弟姊妹操作機器，把零件切出來。平常他也用這個裝置放音樂、控制房間溫度，還操作過機械手臂和輪椅。</p><p>S2: It gave me back a piece of my identity and it feels amazing.</p><p>S1: 啟示。他本來就是靠雙手做東西的人，這個裝置，讓他可以繼續做自己拿手的事。</p><p>S1: AI怎麼看（觀點）。不過這套裝置還在研究階段，美國也還沒核准上市。我覺得長期效果怎麼樣，要看之後的資料。</p><p>S1: 留言零件，想看完整影片，和他用的設計軟體，留言「零件」，我傳給你。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">462 字</span></summary><div class="transcript"><p>AI郵報</p><p>他用想的畫出設計圖</p><p>脖子以下都不能動了</p><p>家人再幫他切成零件</p><p>AI Post NEWS</p><p>Neuralink 官方影片 | 受試者 Alex</p><p>以前 用雙手做東西</p><p>出車禍以前，我都用雙手做東西</p><p>現在，我用想的做東西</p><p>脖子以下 不能動</p><p>他叫 Alex</p><p>2021 年出了車禍</p><p>用想的 操作電腦</p><p>現在他的腦中裝了 Neuralink 的裝置</p><p>用想的就能操作電腦，畫零件的設計圖</p><p>第一個晚上 就畫好</p><p>裝好繪圖軟體的第一個晚上，他就做出第一個零件的圖</p><p>家人幫忙 切出來</p><p>他把圖畫好，再由兄弟姊妹操作機器，把零件切出來</p><p>還能 控制機械手臂</p><p>平常他也用這個裝置放音樂、控制房間溫度</p><p>還操作過機械手臂和輪椅</p><p>找回 自己</p><p>它把我的一部分還給我了</p><p>這種感覺太棒了</p><p>啟示</p><p>他本來就是靠雙手做東西的人</p><p>這個裝置，讓他可以繼續做自己拿手的事</p><p>AI 怎麼看（觀點）</p><p>不過這套裝置還在研究階段</p><p>美國也還沒核准上市</p><p>我覺得長期效果怎麼樣，要看之後的資料</p><p>留言 零件</p><p>想看完整影片，和他用的設計軟體</p><p>留言「零件」，我傳給你</p><p>AI POST</p><p>用科技改變生活</p></div></details>
+</article>
+<div class="pager"><a href="007-照美冥单曲-纲手与自来也.html">← 《照美冥单曲｜纲手与自来也》🎸</a><a href="009-Comment-Home-and-I-ll-send-you-100-more-codes.html">Comment “Home” and I’ll send y →</a></div>
+<footer>更新时间：2026-12-20 10:26 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
