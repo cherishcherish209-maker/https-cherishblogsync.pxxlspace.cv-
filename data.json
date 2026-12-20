@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20 10:26 CST",
+ "generatedAt": "2026-12-20 10:30 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
@@ -7244,8 +7244,8 @@
   },
   "instagram": {
    "title": "Instagram 追踪",
-   "description": "追踪 9 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（126/171 条）、原文转写稿与画面文字，无语音/图片帖如实标注。",
-   "count": 171,
+   "description": "追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（138/195 条）、原文转写稿与画面文字，无语音/图片帖如实标注。",
+   "count": 195,
    "items": [
     {
      "title": "問 AI 馬斯克是誰，它說：做 Zip2 的那個人 😂",
@@ -8319,13 +8319,22 @@
      "md": "instagram/119-對方找你爆金幣-我們應該如何處理.md"
     },
     {
+     "title": "現在連吃披薩都能順便擴充鍵帽收藏了🍕",
+     "url": "https://www.instagram.com/reel/Dg6y74-J5Kj/",
+     "date": "2026-12-13",
+     "summary": "介绍达美乐与Keychron再次联名的披萨套餐，含指键陀螺盲盒与刮刮卡，数量有限。",
+     "category": "@bluee_wong",
+     "page": "instagram/120-現在連吃披薩都能順便擴充鍵帽收藏了.html",
+     "md": "instagram/120-現在連吃披薩都能順便擴充鍵帽收藏了.md"
+    },
+    {
      "title": "21天提升性張力的課程",
      "url": "https://www.instagram.com/reel/Dg5VR-buPel/",
      "date": "2026-12-13",
      "summary": "帖子介绍21天提升性张力的课程，含具体动作，适合关系推进常失败、总被当工具人者。",
      "category": "@jason_xie1",
-     "page": "instagram/120-21天提升性張力的課程.html",
-     "md": "instagram/120-21天提升性張力的課程.md"
+     "page": "instagram/121-21天提升性張力的課程.html",
+     "md": "instagram/121-21天提升性張力的課程.md"
     },
     {
      "title": "Agents! Next stop Sanya! Welcome to Sanya!",
@@ -8333,8 +8342,8 @@
      "date": "2026-12-13",
      "summary": "Valorant主题帖子，宣布特工们下一站是三亚，并欢迎来到三亚。",
      "category": "@vm_radiant7",
-     "page": "instagram/121-Agents-Next-stop-Sanya-Welcome-to-Sanya.html",
-     "md": "instagram/121-Agents-Next-stop-Sanya-Welcome-to-Sanya.md"
+     "page": "instagram/122-Agents-Next-stop-Sanya-Welcome-to-Sanya.html",
+     "md": "instagram/122-Agents-Next-stop-Sanya-Welcome-to-Sanya.md"
     },
     {
      "title": "在感情裡我們低姿態的討好，無底線的付出只是暴露自己的需求感。",
@@ -8342,8 +8351,8 @@
      "date": "2026-12-13",
      "summary": "指出感情中低姿态讨好、无底线付出只会暴露需求感，并附实战案例复盘，分享重塑框架的操作思路。",
      "category": "@jason_xie1",
-     "page": "instagram/122-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.html",
-     "md": "instagram/122-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.md"
+     "page": "instagram/123-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.html",
+     "md": "instagram/123-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.md"
     },
     {
      "title": "POV: You realize self-media is just being a loudspeaker... you can't even sing!",
@@ -8351,8 +8360,8 @@
      "date": "2026-12-12",
      "summary": "以POV视角调侃做自媒体就像当扩音器，甚至连唱歌都不行。",
      "category": "@boyaunshackled",
-     "page": "instagram/123-POV-You-realize-self-media-is-just-being-a-loudspeaker-you-c.html",
-     "md": "instagram/123-POV-You-realize-self-media-is-just-being-a-loudspeaker-you-c.md"
+     "page": "instagram/124-POV-You-realize-self-media-is-just-being-a-loudspeaker-you-c.html",
+     "md": "instagram/124-POV-You-realize-self-media-is-just-being-a-loudspeaker-you-c.md"
     },
     {
      "title": "Today, the teacher will teach you a trick to make memories disappear.",
@@ -8360,8 +8369,8 @@
      "date": "2026-12-11",
      "summary": "Valorant同人漫画帖子，老师将传授让记忆消失的技巧。",
      "category": "@vm_radiant7",
-     "page": "instagram/124-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.html",
-     "md": "instagram/124-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md"
+     "page": "instagram/125-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.html",
+     "md": "instagram/125-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md"
     },
     {
      "title": "關係受阻不要只會加碼投入，跳出原有模式，溫和的立住底線，拒絕模糊拉扯，這套方法不僅能用於情感領域，在社交職場一樣受用",
@@ -8369,8 +8378,8 @@
      "date": "2026-12-11",
      "summary": "关系受阻时不应只加码投入，应跳出原有模式、温和立住底线并拒绝模糊拉扯，方法也适用于社交职场。",
      "category": "@jason_xie1",
-     "page": "instagram/125-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.html",
-     "md": "instagram/125-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.md"
+     "page": "instagram/126-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.html",
+     "md": "instagram/126-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.md"
     },
     {
      "title": "第一次看還真的以為又有什麼 AI 應用了，真的嚇爛🥲",
@@ -8378,8 +8387,8 @@
      "date": "2026-12-11",
      "summary": "评论游戏《Judas》预告片，其以假AI新品发布开场，令人误以为真。",
      "category": "@nuva.now",
-     "page": "instagram/126-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.html",
-     "md": "instagram/126-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md"
+     "page": "instagram/127-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.html",
+     "md": "instagram/127-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md"
     },
     {
      "title": "用金融視角拆解頂美攻略第三彈",
@@ -8387,8 +8396,17 @@
      "date": "2026-12-11",
      "summary": "以金融视角拆解“顶美攻略”第三弹，主张感情如投资，需用系统性策略以确定性对抗不确定性。",
      "category": "@jason_xie1",
-     "page": "instagram/127-用金融視角拆解頂美攻略第三彈.html",
-     "md": "instagram/127-用金融視角拆解頂美攻略第三彈.md"
+     "page": "instagram/128-用金融視角拆解頂美攻略第三彈.html",
+     "md": "instagram/128-用金融視角拆解頂美攻略第三彈.md"
+    },
+    {
+     "title": "感謝我的父母 把我生在有GTA6能玩的時代",
+     "url": "https://www.instagram.com/reel/DgxOYeYhXIb/",
+     "date": "2026-12-10",
+     "summary": "感谢父母让自己生在能玩GTA6的时代，并感谢AcerGaming寄送摇杆和游戏。",
+     "category": "@bluee_wong",
+     "page": "instagram/129-感謝我的父母-把我生在有GTA6能玩的時代.html",
+     "md": "instagram/129-感謝我的父母-把我生在有GTA6能玩的時代.md"
     },
     {
      "title": "在感情裡要有反派sense",
@@ -8396,8 +8414,8 @@
      "date": "2026-12-10",
      "summary": "主张感情中要有“反派sense”，认为正确和主流的做法不一定有用，能拿到结果的才是好的。",
      "category": "@jason_xie1",
-     "page": "instagram/128-在感情裡要有反派sense.html",
-     "md": "instagram/128-在感情裡要有反派sense.md"
+     "page": "instagram/130-在感情裡要有反派sense.html",
+     "md": "instagram/130-在感情裡要有反派sense.md"
     },
     {
      "title": "自製機器人只需要一週？🤖",
@@ -8405,8 +8423,8 @@
      "date": "2026-12-10",
      "summary": "选手周竑宇一周做出扫描机器人scanpilot，在黑客松用NVIDIA Jetson AGX Thor实现本机推论。",
      "category": "@aiposthub",
-     "page": "instagram/129-自製機器人只需要一週.html",
-     "md": "instagram/129-自製機器人只需要一週.md"
+     "page": "instagram/131-自製機器人只需要一週.html",
+     "md": "instagram/131-自製機器人只需要一週.md"
     },
     {
      "title": "歡迎留言拿十億 Token，一起當代幣富翁！",
@@ -8414,8 +8432,8 @@
      "date": "2026-12-09",
      "summary": "邀请观众留言领取十亿 Token，一起成为代币富翁的互动帖。",
      "category": "@nuva.now",
-     "page": "instagram/130-歡迎留言拿十億-Token-一起當代幣富翁.html",
-     "md": "instagram/130-歡迎留言拿十億-Token-一起當代幣富翁.md"
+     "page": "instagram/132-歡迎留言拿十億-Token-一起當代幣富翁.html",
+     "md": "instagram/132-歡迎留言拿十億-Token-一起當代幣富翁.md"
     },
     {
      "title": ".... ",
@@ -8423,8 +8441,8 @@
      "date": "2026-12-09",
      "summary": "文案仅有省略号与 #valorant 标签，未说明具体内容。",
      "category": "@vm_radiant7",
-     "page": "instagram/131-131.html",
-     "md": "instagram/131-131.md"
+     "page": "instagram/133-133.html",
+     "md": "instagram/133-133.md"
     },
     {
      "title": "DDU-DU DDU-DU [ BLACKPINK ]",
@@ -8432,8 +8450,8 @@
      "date": "2026-12-08",
      "summary": "以 BLACKPINK 的《DDU-DU DDU-DU》为题，结合 VALORANT 与 K-pop 标签。",
      "category": "@vm_radiant7",
-     "page": "instagram/132-DDU-DU-DDU-DU-BLACKPINK.html",
-     "md": "instagram/132-DDU-DU-DDU-DU-BLACKPINK.md"
+     "page": "instagram/134-DDU-DU-DDU-DU-BLACKPINK.html",
+     "md": "instagram/134-DDU-DU-DDU-DU-BLACKPINK.md"
     },
     {
      "title": "Halloween🎃👻🍬 ",
@@ -8441,8 +8459,8 @@
      "date": "2026-12-06",
      "summary": "以 Halloween 为主题，搭配南瓜、幽灵、糖果表情与 #valorant 标签。",
      "category": "@vm_radiant7",
-     "page": "instagram/133-Halloween.html",
-     "md": "instagram/133-Halloween.md"
+     "page": "instagram/135-Halloween.html",
+     "md": "instagram/135-Halloween.md"
     },
     {
      "title": "謝謝每一位來到現場的《AI 郵報》讀者，也謝謝和我們一起籌備這一天的合作夥伴、社群夥伴。",
@@ -8450,8 +8468,8 @@
      "date": "2026-12-06",
      "summary": "回顾12月5日台北瓶盖工厂AI邮报年会Open Lab 2026，公布读者调查并分享现场活动与获奖作品。",
      "category": "@aiposthub",
-     "page": "instagram/134-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.html",
-     "md": "instagram/134-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.md"
+     "page": "instagram/136-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.html",
+     "md": "instagram/136-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.md"
     },
     {
      "title": "When VALORANT Agents Take a Day Off #valorant",
@@ -8459,8 +8477,8 @@
      "date": "2026-12-05",
      "summary": "标题设想 VALORANT 特工休假一天的情景，属 VALORANT 主题帖。",
      "category": "@vm_radiant7",
-     "page": "instagram/135-When-VALORANT-Agents-Take-a-Day-Off-valorant.html",
-     "md": "instagram/135-When-VALORANT-Agents-Take-a-Day-Off-valorant.md"
+     "page": "instagram/137-When-VALORANT-Agents-Take-a-Day-Off-valorant.html",
+     "md": "instagram/137-When-VALORANT-Agents-Take-a-Day-Off-valorant.md"
     },
     {
      "title": "Even if you’re on close terms with your boss, avoid saying these 10 things.",
@@ -8468,8 +8486,8 @@
      "date": "2026-12-05",
      "summary": "提醒职场人即便与老板关系亲近，也有10句话不能说。",
      "category": "@boyaunshackled",
-     "page": "instagram/136-Even-if-you-re-on-close-terms-with-your-boss-avoid-saying-th.html",
-     "md": "instagram/136-Even-if-you-re-on-close-terms-with-your-boss-avoid-saying-th.md"
+     "page": "instagram/138-Even-if-you-re-on-close-terms-with-your-boss-avoid-saying-th.html",
+     "md": "instagram/138-Even-if-you-re-on-close-terms-with-your-boss-avoid-saying-th.md"
     },
     {
      "title": "Listen Before Speaking",
@@ -8477,8 +8495,8 @@
      "date": "2026-12-04",
      "summary": "标题强调沟通时应先倾听、再开口说话。",
      "category": "@boyaunshackled",
-     "page": "instagram/137-Listen-Before-Speaking.html",
-     "md": "instagram/137-Listen-Before-Speaking.md"
+     "page": "instagram/139-Listen-Before-Speaking.html",
+     "md": "instagram/139-Listen-Before-Speaking.md"
     },
     {
      "title": "Turn These 8 Lines Around — My Relationships Got Smoother Overnight",
@@ -8486,8 +8504,8 @@
      "date": "2026-12-03",
      "summary": "分享把8句话换个说法后，人际关系一夜之间变得更顺畅。",
      "category": "@boyaunshackled",
-     "page": "instagram/138-Turn-These-8-Lines-Around-My-Relationships-Got-Smoother-Over.html",
-     "md": "instagram/138-Turn-These-8-Lines-Around-My-Relationships-Got-Smoother-Over.md"
+     "page": "instagram/140-Turn-These-8-Lines-Around-My-Relationships-Got-Smoother-Over.html",
+     "md": "instagram/140-Turn-These-8-Lines-Around-My-Relationships-Got-Smoother-Over.md"
     },
     {
      "title": "OPEN LAB 2026 決賽之夜｜Pitch Battle",
@@ -8495,8 +8513,8 @@
      "date": "2026-12-03",
      "summary": "介绍OPEN LAB 2026决赛之夜Pitch Battle的8组作品，12月5日晚现场Demo并由观众投票选冠军。",
      "category": "@aiposthub",
-     "page": "instagram/139-OPEN-LAB-2026-決賽之夜-Pitch-Battle.html",
-     "md": "instagram/139-OPEN-LAB-2026-決賽之夜-Pitch-Battle.md"
+     "page": "instagram/141-OPEN-LAB-2026-決賽之夜-Pitch-Battle.html",
+     "md": "instagram/141-OPEN-LAB-2026-決賽之夜-Pitch-Battle.md"
     },
     {
      "title": "【OPEN LAB 2026｜官方合作夥伴：蛋白盒子】",
@@ -8504,8 +8522,17 @@
      "date": "2026-12-02",
      "summary": "介绍OPEN LAB 2026官方合作伙伴蛋白盒子，主打健康、低脂、高蛋白餐盒及本季新品。",
      "category": "@aiposthub",
-     "page": "instagram/140-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.html",
-     "md": "instagram/140-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.md"
+     "page": "instagram/142-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.html",
+     "md": "instagram/142-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.md"
+    },
+    {
+     "title": "pokearena2d🔥🔥",
+     "url": "https://www.instagram.com/reel/DgcwSL3wvxd/",
+     "date": "2026-12-02",
+     "summary": "帖子仅以pokearena2d为题，标注网页游戏、对战与宝可梦相关话题。",
+     "category": "@bluee_wong",
+     "page": "instagram/143-pokearena2d.html",
+     "md": "instagram/143-pokearena2d.md"
     },
     {
      "title": "You envy my youth, and I admire your vision",
@@ -8513,8 +8540,8 @@
      "date": "2026-12-01",
      "summary": "一句互羡式表达：你羡慕我的青春，我钦佩你的眼光。",
      "category": "@boyaunshackled",
-     "page": "instagram/141-You-envy-my-youth-and-I-admire-your-vision.html",
-     "md": "instagram/141-You-envy-my-youth-and-I-admire-your-vision.md"
+     "page": "instagram/144-You-envy-my-youth-and-I-admire-your-vision.html",
+     "md": "instagram/144-You-envy-my-youth-and-I-admire-your-vision.md"
     },
     {
      "title": "幾個暗黑心理學技巧，幫你提升你的隱性主導力，有疑問和需要隨時留言。",
@@ -8522,8 +8549,26 @@
      "date": "2026-12-01",
      "summary": "介绍几个暗黑心理学技巧，帮助提升隐性主导力，并邀请留言提问。",
      "category": "@jason_xie1",
-     "page": "instagram/142-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.html",
-     "md": "instagram/142-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.md"
+     "page": "instagram/145-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.html",
+     "md": "instagram/145-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.md"
+    },
+    {
+     "title": "textmatchcut🔥🔥",
+     "url": "https://www.instagram.com/reel/DgaIaVYzgZl/",
+     "date": "2026-12-01",
+     "summary": "帖子仅以textmatchcut为题，标注文字效果与动画相关话题。",
+     "category": "@bluee_wong",
+     "page": "instagram/146-textmatchcut.html",
+     "md": "instagram/146-textmatchcut.md"
+    },
+    {
+     "title": "librecorsa👍",
+     "url": "https://www.instagram.com/reel/DgX3RdIhslQ/",
+     "date": "2026-11-30",
+     "summary": "帖子仅以librecorsa为题并表示推荐，标注网站与赛车模拟话题。",
+     "category": "@bluee_wong",
+     "page": "instagram/147-librecorsa.html",
+     "md": "instagram/147-librecorsa.md"
     },
     {
      "title": "AI 剪片，踩到這幾個坑，小心燒光你的額度：",
@@ -8531,8 +8576,17 @@
      "date": "2026-11-29",
      "summary": "提醒 AI 剪片三大坑会烧光额度，并给出对应避坑做法与完整指南领取方式。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/143-AI-剪片-踩到這幾個坑-小心燒光你的額度.html",
-     "md": "instagram/143-AI-剪片-踩到這幾個坑-小心燒光你的額度.md"
+     "page": "instagram/148-AI-剪片-踩到這幾個坑-小心燒光你的額度.html",
+     "md": "instagram/148-AI-剪片-踩到這幾個坑-小心燒光你的額度.md"
+    },
+    {
+     "title": "@splinklez.huhm.cc 支持一下這位有料的小朋友🙌",
+     "url": "https://www.instagram.com/reel/DgUolppB8PF/",
+     "date": "2026-11-29",
+     "summary": "推荐并支持@splinklez.huhm.cc，称其为有料的小朋友，涉及日报天气新闻网站。",
+     "category": "@bluee_wong",
+     "page": "instagram/149-splinklez-huhm-cc-支持一下這位有料的小朋友.html",
+     "md": "instagram/149-splinklez-huhm-cc-支持一下這位有料的小朋友.md"
     },
     {
      "title": "ABT2027 EP1 徵夥伴！",
@@ -8540,8 +8594,35 @@
      "date": "2026-11-29",
      "summary": "ABT2027 EP1 招募伙伴，邀请将作品集寄至指定邮箱报名。",
      "category": "@nuva.now",
-     "page": "instagram/144-ABT2027-EP1-徵夥伴.html",
-     "md": "instagram/144-ABT2027-EP1-徵夥伴.md"
+     "page": "instagram/150-ABT2027-EP1-徵夥伴.html",
+     "md": "instagram/150-ABT2027-EP1-徵夥伴.md"
+    },
+    {
+     "title": "在遊戲看到現實的街道跟建築 不管遊戲過了幾代都還是好興奮!🤩🤩",
+     "url": "https://www.instagram.com/reel/DgGFwg5FAjP/",
+     "date": "2026-11-23",
+     "summary": "博主分享在GTA6中看到现实街道与建筑被还原的兴奋感，称游戏历经多代仍令人激动。",
+     "category": "@bluee_wong",
+     "page": "instagram/151-在遊戲看到現實的街道跟建築-不管遊戲過了幾代都還是好興奮.html",
+     "md": "instagram/151-在遊戲看到現實的街道跟建築-不管遊戲過了幾代都還是好興奮.md"
+    },
+    {
+     "title": "破關後開始爆肝蒐集了!",
+     "url": "https://www.instagram.com/reel/DgFtDMQiZQ6/",
+     "date": "2026-11-23",
+     "summary": "博主表示通关GTA6后开始爆肝进行全收集，并提及游戏地图相关话题。",
+     "category": "@bluee_wong",
+     "page": "instagram/152-破關後開始爆肝蒐集了.html",
+     "md": "instagram/152-破關後開始爆肝蒐集了.md"
+    },
+    {
+     "title": "以前AI助理得一直付雲端費用",
+     "url": "https://www.instagram.com/reel/DgFYHrvgKxS/",
+     "date": "2026-11-23",
+     "summary": "介绍华硕ProArt GR1X RTX Spark迷你电脑，主打本地运行AI助理，面向研究生、创作者及AI重度用户。",
+     "category": "@bluee_wong",
+     "page": "instagram/153-以前AI助理得一直付雲端費用.html",
+     "md": "instagram/153-以前AI助理得一直付雲端費用.md"
     },
     {
      "title": "32歲，我的人生從0開始",
@@ -8549,8 +8630,26 @@
      "date": "2026-11-19",
      "summary": "作者分享32岁人生从零开始的感悟，鼓励低潮迷惘者不要放弃自己。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/145-32歲-我的人生從0開始.html",
-     "md": "instagram/145-32歲-我的人生從0開始.md"
+     "page": "instagram/154-32歲-我的人生從0開始.html",
+     "md": "instagram/154-32歲-我的人生從0開始.md"
+    },
+    {
+     "title": "感謝我大哥@megabit.kyo 借我主機😘 只能說不要臉的人先享受邁阿密去了喔齁齁~",
+     "url": "https://www.instagram.com/reel/Df67v-hk4UJ/",
+     "date": "2026-11-19",
+     "summary": "作者感谢@megabit.kyo借主机，调侃自己厚脸皮先享受迈阿密去了。",
+     "category": "@bluee_wong",
+     "page": "instagram/155-感謝我大哥-megabit-kyo-借我主機-只能說不要臉的人先享受邁阿密去了喔齁齁.html",
+     "md": "instagram/155-感謝我大哥-megabit-kyo-借我主機-只能說不要臉的人先享受邁阿密去了喔齁齁.md"
+    },
+    {
+     "title": "我才不會羨慕現在能玩到GTA6的人呢 盤子才會為了GTA6買一台鎖30幀主機 而我卻連盤子都當不了🫠🙃🤑🤡😵🤮😭",
+     "url": "https://www.instagram.com/reel/Df4yYyRDw0C/",
+     "date": "2026-11-18",
+     "summary": "作者自嘲羡慕能玩GTA6的人，称自己连为它买锁30帧主机的“盘子”都当不了。",
+     "category": "@bluee_wong",
+     "page": "instagram/156-我才不會羨慕現在能玩到GTA6的人呢-盤子才會為了GTA6買一台鎖30幀主機-而我卻連盤子都當不了.html",
+     "md": "instagram/156-我才不會羨慕現在能玩到GTA6的人呢-盤子才會為了GTA6買一台鎖30幀主機-而我卻連盤子都當不了.md"
     },
     {
      "title": "🚨 男友們注意！女友睡爛計畫正式啟動！😴💗",
@@ -8558,8 +8657,8 @@
      "date": "2026-11-18",
      "summary": "Luna Spa 師傅小七傳授男友3招女友放鬆術，助睡不好的女友睡前放鬆，並提醒收藏或標記男友學習。",
      "category": "@lunaspa_tw",
-     "page": "instagram/146-男友們注意-女友睡爛計畫正式啟動.html",
-     "md": "instagram/146-男友們注意-女友睡爛計畫正式啟動.md"
+     "page": "instagram/157-男友們注意-女友睡爛計畫正式啟動.html",
+     "md": "instagram/157-男友們注意-女友睡爛計畫正式啟動.md"
     },
     {
      "title": "\\ 今年最後一場耶耶耶 /",
@@ -8567,8 +8666,17 @@
      "date": "2026-11-17",
      "summary": "文案宣布「今年最後一場」，並感嘆好久沒主辦活動，帶著興奮又想哭的心情。",
      "category": "@nuva.now",
-     "page": "instagram/147-今年最後一場耶耶耶.html",
-     "md": "instagram/147-今年最後一場耶耶耶.md"
+     "page": "instagram/158-今年最後一場耶耶耶.html",
+     "md": "instagram/158-今年最後一場耶耶耶.md"
+    },
+    {
+     "title": "《決勝時刻：現代戰爭 4》× Logitech G 的聯名真的有夠好看！🔥",
+     "url": "https://www.instagram.com/reel/Df16hAQmuu7/",
+     "date": "2026-11-17",
+     "summary": "展示《決勝時刻：現代戰爭 4》×Logitech G联名电竞外设，称联名涂装好看且功能强劲。",
+     "category": "@bluee_wong",
+     "page": "instagram/159-決勝時刻-現代戰爭-4-Logitech-G-的聯名真的有夠好看.html",
+     "md": "instagram/159-決勝時刻-現代戰爭-4-Logitech-G-的聯名真的有夠好看.md"
     },
     {
      "title": "📣 老闆出來找人啦！！🤣🔥",
@@ -8576,8 +8684,8 @@
      "date": "2026-11-15",
      "summary": "Luna Spa 主理人幾羹公開招募按摩師，歡迎有經驗或對按摩有熱情者透過官網私訊了解。",
      "category": "@lunaspa_tw",
-     "page": "instagram/148-老闆出來找人啦.html",
-     "md": "instagram/148-老闆出來找人啦.md"
+     "page": "instagram/160-老闆出來找人啦.html",
+     "md": "instagram/160-老闆出來找人啦.md"
     },
     {
      "title": "(无文案)",
@@ -8585,8 +8693,8 @@
      "date": "2026-11-13",
      "summary": "",
      "category": "@nuva.now",
-     "page": "instagram/149-无文案.html",
-     "md": "instagram/149-无文案.md"
+     "page": "instagram/161-无文案.html",
+     "md": "instagram/161-无文案.md"
     },
     {
      "title": "這集我用 Claude 做了三種動畫：",
@@ -8594,8 +8702,8 @@
      "date": "2026-11-10",
      "summary": "示範用 Claude 製作三種動畫的方法，並提供含做法、指令與練習素材的懶人包，留言「動畫」可索取。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/150-這集我用-Claude-做了三種動畫.html",
-     "md": "instagram/150-這集我用-Claude-做了三種動畫.md"
+     "page": "instagram/162-這集我用-Claude-做了三種動畫.html",
+     "md": "instagram/162-這集我用-Claude-做了三種動畫.md"
     },
     {
      "title": "第一次按摩好緊張？😳",
@@ -8603,8 +8711,8 @@
      "date": "2026-11-09",
      "summary": "針對第一次按摩的緊張與尷尬，介紹師傅迪伍如何以溝通與引導陪新手安心體驗放鬆。",
      "category": "@lunaspa_tw",
-     "page": "instagram/151-第一次按摩好緊張.html",
-     "md": "instagram/151-第一次按摩好緊張.md"
+     "page": "instagram/163-第一次按摩好緊張.html",
+     "md": "instagram/163-第一次按摩好緊張.md"
     },
     {
      "title": "📣 男友們！這堂課真的要認真學起來！🤣",
@@ -8612,8 +8720,8 @@
      "date": "2026-11-07",
      "summary": "師傅迪伍教男友幫女友放鬆肩頸的手法與力道技巧，讓男友能實際照顧喊痠的另一半。",
      "category": "@lunaspa_tw",
-     "page": "instagram/152-男友們-這堂課真的要認真學起來.html",
-     "md": "instagram/152-男友們-這堂課真的要認真學起來.md"
+     "page": "instagram/164-男友們-這堂課真的要認真學起來.html",
+     "md": "instagram/164-男友們-這堂課真的要認真學起來.md"
     },
     {
      "title": "里程碑 get 🥺😭",
@@ -8621,8 +8729,8 @@
      "date": "2026-11-06",
      "summary": "分享達成一項里程碑，並感謝親子天下與 NTSRL 的肯定。",
      "category": "@nuva.now",
-     "page": "instagram/153-里程碑-get.html",
-     "md": "instagram/153-里程碑-get.md"
+     "page": "instagram/165-里程碑-get.html",
+     "md": "instagram/165-里程碑-get.md"
     },
     {
      "title": "用 Claude 拆解頂尖創作者的剪片流程！",
@@ -8630,8 +8738,8 @@
      "date": "2026-11-06",
      "summary": "介紹用 Claude 以4步拆解頂尖創作者剪片流程、剪出個人風格影片，留言「我要」可索取懶人包。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/154-用-Claude-拆解頂尖創作者的剪片流程.html",
-     "md": "instagram/154-用-Claude-拆解頂尖創作者的剪片流程.md"
+     "page": "instagram/166-用-Claude-拆解頂尖創作者的剪片流程.html",
+     "md": "instagram/166-用-Claude-拆解頂尖創作者的剪片流程.md"
     },
     {
      "title": "第一次來按摩的客人，通常都有點小緊張吧？🤣",
@@ -8639,8 +8747,8 @@
      "date": "2026-11-05",
      "summary": "Luna Spa 師傅肖戰安撫首次按摩緊張害羞的新客人，強調會溝通引導、確認力道，讓客人安心放鬆。",
      "category": "@lunaspa_tw",
-     "page": "instagram/155-第一次來按摩的客人-通常都有點小緊張吧.html",
-     "md": "instagram/155-第一次來按摩的客人-通常都有點小緊張吧.md"
+     "page": "instagram/167-第一次來按摩的客人-通常都有點小緊張吧.html",
+     "md": "instagram/167-第一次來按摩的客人-通常都有點小緊張吧.md"
     },
     {
      "title": "你也有被AI搞到崩潰的經驗嗎?",
@@ -8648,8 +8756,8 @@
      "date": "2026-11-04",
      "summary": "作者邀請觀眾分享被 AI 搞到崩潰的經驗，並附上配樂與素材來源署名。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/156-你也有被AI搞到崩潰的經驗嗎.html",
-     "md": "instagram/156-你也有被AI搞到崩潰的經驗嗎.md"
+     "page": "instagram/168-你也有被AI搞到崩潰的經驗嗎.html",
+     "md": "instagram/168-你也有被AI搞到崩潰的經驗嗎.md"
     },
     {
      "title": "一小時的講座，不用看完",
@@ -8657,8 +8765,8 @@
      "date": "2026-11-03",
      "summary": "介紹用 yt-dlp 加 faster-whisper，把一小時講座自動整理成一頁附時間標記的重點筆記。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/157-一小時的講座-不用看完.html",
-     "md": "instagram/157-一小時的講座-不用看完.md"
+     "page": "instagram/169-一小時的講座-不用看完.html",
+     "md": "instagram/169-一小時的講座-不用看完.md"
     },
     {
      "title": "第一次來按摩很緊張？🥹",
@@ -8666,8 +8774,8 @@
      "date": "2026-11-02",
      "summary": "Luna Spa 安撫首次按摩緊張的新手，強調交給師傅引導即可安心放鬆，不必預先做功課。",
      "category": "@lunaspa_tw",
-     "page": "instagram/158-第一次來按摩很緊張.html",
-     "md": "instagram/158-第一次來按摩很緊張.md"
+     "page": "instagram/170-第一次來按摩很緊張.html",
+     "md": "instagram/170-第一次來按摩很緊張.md"
     },
     {
      "title": "這 AI 眼鏡真的要愛瘋 😭 ",
@@ -8675,8 +8783,8 @@
      "date": "2026-11-02",
      "summary": "作者表達對 Even Realities G2 AI 智慧眼鏡的喜愛與驚豔。",
      "category": "@nuva.now",
-     "page": "instagram/159-這-AI-眼鏡真的要愛瘋.html",
-     "md": "instagram/159-這-AI-眼鏡真的要愛瘋.md"
+     "page": "instagram/171-這-AI-眼鏡真的要愛瘋.html",
+     "md": "instagram/171-這-AI-眼鏡真的要愛瘋.md"
     },
     {
      "title": "不要再學剪輯軟體了",
@@ -8684,8 +8792,8 @@
      "date": "2026-11-01",
      "summary": "主張不用再學剪輯軟體，將毛片交給 AI 後用口述方式修改成片。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/160-不要再學剪輯軟體了.html",
-     "md": "instagram/160-不要再學剪輯軟體了.md"
+     "page": "instagram/172-不要再學剪輯軟體了.html",
+     "md": "instagram/172-不要再學剪輯軟體了.md"
     },
     {
      "title": "你也有叫AI做事崩潰的經驗嗎?",
@@ -8693,8 +8801,8 @@
      "date": "2026-10-31",
      "summary": "作者邀請觀眾在留言區分享叫 AI 做事時崩潰的經驗。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/161-你也有叫AI做事崩潰的經驗嗎.html",
-     "md": "instagram/161-你也有叫AI做事崩潰的經驗嗎.md"
+     "page": "instagram/173-你也有叫AI做事崩潰的經驗嗎.html",
+     "md": "instagram/173-你也有叫AI做事崩潰的經驗嗎.md"
     },
     {
      "title": "自動剪片系統，我直接免費送。",
@@ -8702,8 +8810,8 @@
      "date": "2026-10-29",
      "summary": "作者宣布免費送出自動剪片系統，呼籲想用的人先追蹤，詳情待下支影片。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/162-自動剪片系統-我直接免費送.html",
-     "md": "instagram/162-自動剪片系統-我直接免費送.md"
+     "page": "instagram/174-自動剪片系統-我直接免費送.html",
+     "md": "instagram/174-自動剪片系統-我直接免費送.md"
     },
     {
      "title": "謝謝 @vos_hong 臨演殭屍😍",
@@ -8711,8 +8819,8 @@
      "date": "2026-10-21",
      "summary": "作者感谢 @vos_hong 客串扮演僵尸。",
      "category": "@nuva.now",
-     "page": "instagram/163-謝謝-vos_hong-臨演殭屍.html",
-     "md": "instagram/163-謝謝-vos_hong-臨演殭屍.md"
+     "page": "instagram/175-謝謝-vos_hong-臨演殭屍.html",
+     "md": "instagram/175-謝謝-vos_hong-臨演殭屍.md"
     },
     {
      "title": "下次來拍喪屍片好了😍",
@@ -8720,8 +8828,8 @@
      "date": "2026-10-19",
      "summary": "作者提议下次拍摄丧尸片，并标注 Higgsfield 相关账号与话题。",
      "category": "@nuva.now",
-     "page": "instagram/164-下次來拍喪屍片好了.html",
-     "md": "instagram/164-下次來拍喪屍片好了.md"
+     "page": "instagram/176-下次來拍喪屍片好了.html",
+     "md": "instagram/176-下次來拍喪屍片好了.md"
     },
     {
      "title": "歡迎留言拿我設計的這條 AI 生圖流程！！",
@@ -8729,8 +8837,8 @@
      "date": "2026-10-16",
      "summary": "作者邀请留言领取自设计的 AI 生图流程，并推广华硕 ProArt P16 的购机与订阅优惠。",
      "category": "@nuva.now",
-     "page": "instagram/165-歡迎留言拿我設計的這條-AI-生圖流程.html",
-     "md": "instagram/165-歡迎留言拿我設計的這條-AI-生圖流程.md"
+     "page": "instagram/177-歡迎留言拿我設計的這條-AI-生圖流程.html",
+     "md": "instagram/177-歡迎留言拿我設計的這條-AI-生圖流程.md"
     },
     {
      "title": "最後四天，歡迎留言了解 🪖",
@@ -8738,8 +8846,8 @@
      "date": "2026-10-15",
      "summary": "作者提醒只剩最后四天，并邀请读者留言了解详情。",
      "category": "@nuva.now",
-     "page": "instagram/166-最後四天-歡迎留言了解.html",
-     "md": "instagram/166-最後四天-歡迎留言了解.md"
+     "page": "instagram/178-最後四天-歡迎留言了解.html",
+     "md": "instagram/178-最後四天-歡迎留言了解.md"
     },
     {
      "title": "🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！",
@@ -8747,8 +8855,8 @@
      "date": "2026-10-14",
      "summary": "Luna Spa 指出久坐、开车或运动后臀部易紧绷，提醒放松臀部深层肌肉，并引导搜寻了解技巧。",
      "category": "@lunaspa_tw",
-     "page": "instagram/167-屁股緊到不行-你可能真的需要好好放鬆一下了.html",
-     "md": "instagram/167-屁股緊到不行-你可能真的需要好好放鬆一下了.md"
+     "page": "instagram/179-屁股緊到不行-你可能真的需要好好放鬆一下了.html",
+     "md": "instagram/179-屁股緊到不行-你可能真的需要好好放鬆一下了.md"
     },
     {
      "title": "女友腰痠怎麼辦？男友的加分時刻來了！💗",
@@ -8756,8 +8864,8 @@
      "date": "2026-10-13",
      "summary": "帖子建议男友在女友腰酸时以温柔按摩帮忙放松，以贴心行动提升幸福感，并引导搜寻 Luna Spa 学技巧。",
      "category": "@lunaspa_tw",
-     "page": "instagram/168-女友腰痠怎麼辦-男友的加分時刻來了.html",
-     "md": "instagram/168-女友腰痠怎麼辦-男友的加分時刻來了.md"
+     "page": "instagram/180-女友腰痠怎麼辦-男友的加分時刻來了.html",
+     "md": "instagram/180-女友腰痠怎麼辦-男友的加分時刻來了.md"
     },
     {
      "title": "AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......",
@@ -8765,8 +8873,8 @@
      "date": "2026-09-24",
      "summary": "林上哲谈 AI 更新迅速时不必焦虑、够用就好，应善用其执行力与生产力累积脚印、连接与学习。",
      "category": "@nuva.now",
-     "page": "instagram/169-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.html",
-     "md": "instagram/169-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md"
+     "page": "instagram/181-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.html",
+     "md": "instagram/181-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md"
     },
     {
      "title": "Don’t let gossip extinguish your ambition",
@@ -8774,8 +8882,8 @@
      "date": "2026-09-18",
      "summary": "帖子以一句话勉励读者，不要让流言蜚语熄灭自己的雄心壮志。",
      "category": "@boyaunshackled",
-     "page": "instagram/170-Don-t-let-gossip-extinguish-your-ambition.html",
-     "md": "instagram/170-Don-t-let-gossip-extinguish-your-ambition.md"
+     "page": "instagram/182-Don-t-let-gossip-extinguish-your-ambition.html",
+     "md": "instagram/182-Don-t-let-gossip-extinguish-your-ambition.md"
     },
     {
      "title": "巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道",
@@ -8783,8 +8891,116 @@
      "date": "2026-06-08",
      "summary": "作者分享巡演12天使用两个品牌产品，今年与之小合作走完台湾，并推荐觉醒呼吸精萃。",
      "category": "@nuva.now",
-     "page": "instagram/171-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.html",
-     "md": "instagram/171-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md"
+     "page": "instagram/183-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.html",
+     "md": "instagram/183-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md"
+    },
+    {
+     "title": "這次COMPUTEX最讓我印象深刻的絕對是機器人!🤖",
+     "url": "https://www.instagram.com/p/DZFtwc6AX7q/",
+     "date": "2026-06-02",
+     "summary": "分享COMPUTEX观展印象，重点介绍机器人应用与元太科技BMW变色概念车，感叹AI已走入生活。",
+     "category": "@bluee_wong",
+     "page": "instagram/184-這次COMPUTEX最讓我印象深刻的絕對是機器人.html",
+     "md": "instagram/184-這次COMPUTEX最讓我印象深刻的絕對是機器人.md"
+    },
+    {
+     "title": "這次受邀參加 Intel® 新品發布會，",
+     "url": "https://www.instagram.com/p/DWfjmyQgZTs/",
+     "date": "2026-03-29",
+     "summary": "受邀参加Intel新品发布会，体验近30款Core Ultra系列3设备，介绍桌面与笔电处理器的性能升级。",
+     "category": "@bluee_wong",
+     "page": "instagram/185-這次受邀參加-Intel-新品發布會.html",
+     "md": "instagram/185-這次受邀參加-Intel-新品發布會.md"
+    },
+    {
+     "title": "💾 存遊戲用 SSD 還是 HDD？ 🎮",
+     "url": "https://www.instagram.com/p/DH-34ifSOPF/",
+     "date": "2025-04-03",
+     "summary": "讨论游戏存SSD还是HDD，认为无绝对最好，并推荐以WD_BLACK P10扩充游戏库、重视备份。",
+     "category": "@bluee_wong",
+     "page": "instagram/186-存遊戲用-SSD-還是-HDD.html",
+     "md": "instagram/186-存遊戲用-SSD-還是-HDD.md"
+    },
+    {
+     "title": "🎮 實況+剪片，速度真的不能慢！🎬",
+     "url": "https://www.instagram.com/p/DHqPzgVhx1Q/",
+     "date": "2025-03-26",
+     "summary": "以实况主与创作者角度推荐Kingston XS1000外接SSD，强调高速传输、轻巧与跨平台支援。",
+     "category": "@bluee_wong",
+     "page": "instagram/187-實況-剪片-速度真的不能慢.html",
+     "md": "instagram/187-實況-剪片-速度真的不能慢.md"
+    },
+    {
+     "title": "🚀 全球玩家終極盛會！GeForce LAN 50！",
+     "url": "https://www.instagram.com/p/DERptYmSBhC/",
+     "date": "2025-01-01",
+     "summary": "宣传GeForce LAN 50线下活动，邀粉丝1月5至7日到台北流行音乐中心同玩并参加见面会。",
+     "category": "@bluee_wong",
+     "page": "instagram/188-全球玩家終極盛會-GeForce-LAN-50.html",
+     "md": "instagram/188-全球玩家終極盛會-GeForce-LAN-50.md"
+    },
+    {
+     "title": "新片看了嗎？ 點擊主頁連結🔗",
+     "url": "https://www.instagram.com/p/ChAz8aNhqXm/",
+     "date": "2022-08-08",
+     "summary": "宣传新片，分享如何以便宜价格提升房间质感，并提醒点击主页链接观看。",
+     "category": "@bluee_wong",
+     "page": "instagram/189-新片看了嗎-點擊主頁連結.html",
+     "md": "instagram/189-新片看了嗎-點擊主頁連結.md"
+    },
+    {
+     "title": "保持樂觀才能走的長遠🏃",
+     "url": "https://www.instagram.com/p/CUVPbjsvUMp/",
+     "date": "2021-09-27",
+     "summary": "一句简短感悟：保持乐观，才能走得长远。",
+     "category": "@bluee_wong",
+     "page": "instagram/190-保持樂觀才能走的長遠.html",
+     "md": "instagram/190-保持樂觀才能走的長遠.md"
+    },
+    {
+     "title": "本來只想試試追蹤效果 一個不小心就認真了",
+     "url": "https://www.instagram.com/p/CUBak0zlSHs/",
+     "date": "2021-09-19",
+     "summary": "分享一次追踪效果尝试，原本只是试试却认真投入，标签指向cyberpunk与未来城市主题。",
+     "category": "@bluee_wong",
+     "page": "instagram/191-本來只想試試追蹤效果-一個不小心就認真了.html",
+     "md": "instagram/191-本來只想試試追蹤效果-一個不小心就認真了.md"
+    },
+    {
+     "title": ".",
+     "url": "https://www.instagram.com/p/CTsZqcMB0Q_/",
+     "date": "2021-09-11",
+     "summary": "帖子以“能量体脂二选一”为题，关联能量饮料话题。",
+     "category": "@bluee_wong",
+     "page": "instagram/192-192.html",
+     "md": "instagram/192-192.md"
+    },
+    {
+     "title": "雖然沒太多技術 但算是近期個人比較喜歡的一支👍#攝影 #laptop",
+     "url": "https://www.instagram.com/p/CTNydVshl9K/",
+     "date": "2021-08-30",
+     "summary": "作者分享一支近期较喜欢的摄影作品，自称没太多技术。",
+     "category": "@bluee_wong",
+     "page": "instagram/193-雖然沒太多技術-但算是近期個人比較喜歡的一支-攝影-laptop.html",
+     "md": "instagram/193-雖然沒太多技術-但算是近期個人比較喜歡的一支-攝影-laptop.md"
+    },
+    {
+     "title": ".",
+     "url": "https://www.instagram.com/p/CTAANbRJagY/",
+     "date": "2021-08-25",
+     "summary": "这是一条摄影帖子，仅以话题标签标注台湾、色彩与瞬间捕捉等主题。",
+     "category": "@bluee_wong",
+     "page": "instagram/194-194.html",
+     "md": "instagram/194-194.md"
+    },
+    {
+     "title": "日落餘暉",
+     "url": "https://www.instagram.com/p/CS0M4YKp2h1/",
+     "date": "2021-08-20",
+     "summary": "帖子以“日落余晖”为题，是一条结合钓鱼元素的台湾摄影分享。",
+     "category": "@bluee_wong",
+     "page": "instagram/195-日落餘暉.html",
+     "md": "instagram/195-日落餘暉.md"
     }
    ]
   },
