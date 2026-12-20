@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windows 端 Clash Verge保姆级上手与5大排坑指南 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Windows 端 Clash Verge保姆级上手与5大排坑指南</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-14</span><span>追踪·Andy Cross Border 安迪跨境</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/tZke6FsnpdE" title="Windows 端 Clash Verge保姆级上手与5大排坑指南" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=tZke6FsnpdE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>安迪讲 Windows 端 Clash Verge 的完整上手流程：先辨版本——原版 2023 年停更（最后 1.3.8），要认准 GitHub 上 clash-verge-rev 仓库的 Latest 稳定版（录制时 2.5.10），下载 x64-setup 安装包；再演示导入订阅、选规则模式、开 TUN 与端口设置；最后逐个排查版本装错、订阅导不进来、端口填错、TUN 开法、更新丢配置这 5 个新手必卡点。</p>
+<p>推送日期：2026-12-14 第 9 条</p>
+<h2>要点</h2>
+<ul>
+<li>原版 Clash Verge 在 2023 年停更（最后版本 1.3.8），要认准 GitHub 上 clash-verge-rev 仓库的 Latest 稳定版（录制时为 2.5.10）；下载带 x64-setup 的安装包，ARM 芯片电脑才选 ARM64，SmartScreen 提示点「仍要运行」，首次打开允许通过防火墙。</li>
+<li>订阅页新建并粘贴链接后，必须点一下订阅文件让它变成选中状态，节点才会进来；默认更新间隔 1440 分钟（一天一次），导入失败先查链接是否复制完整、是否为 Clash 格式，再手动点更新或重启软件。</li>
+<li>日常用规则模式（国内直连、国外走代理），全局模式只在个别网站规则模式打不开时临时用，直连用于排查；代理页测速挑低延迟节点，延迟只是参考，稳不稳要打开网页实测。</li>
+<li>Verge 默认端口是 7897，不是老 Clash 的 7890，浏览器插件、命令行等用到代理的地方都要填 7897；curl 不读 Windows 系统代理，需在命令里单独加代理参数。</li>
+<li>TUN（虚拟网卡模式）在底层接管流量，适合命令行、游戏和不认系统代理的软件，需按提示安装系统服务；开了 TUN 就关掉系统代理，并注意与 Tailscale、Zerotier 等虚拟网卡软件冲突。</li>
+<li>更新前先备份订阅链接、扩展覆写配置、扩展脚本和设置；升级后验证内核在跑、端口在监听、节点能测速、网页能打开四项，翻车了用备份恢复并装回旧版本。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3433 字</span></summary><div class="transcript"><p>大家好，欢迎来到安迪跨境，本期视频跟大家分享Clash Verge在Windows 电脑上的安装与使用。规则分流的完整玩法，我上一期规则模式那期已经讲透了，这期不重复，讲到相关的地方，我会告诉你去哪看。最后还有 5 个新手容易卡住的地方，一个一个带你排查。Verge 只是一个客户端，它自己不带节点，没有订阅，光装软件是连不上网的。所以开始之前，先准备一个订阅链接，就是你用的服务给你的那个链接，里面是你所有节点的清单，如果没有订阅的话，可以用EqualVPN机场，他家有订阅可以使用，链接我会放到评论区。先看这张总表，全片就四件事：下载安装，别装错版本；导入订阅，让节点进来；选对代理模式；第四，5 个新手必卡点，逐个排查。这 5 个卡点是：版本装错、订阅导不进来、端口填错、TUN 开法、更新丢配置，待会儿一个一个过。开始之前先花 30 秒，把版本这件事说清楚，因为这是第一个卡点。Clash Verge 这个软件，原版在 2023 年就停更了，原版最后一个版本是 1.3.8，2023 年 10 月发布的，之后就没再更新过。后来社区接手继续做Clash Verge，你去下载的时候，认准 GitHub 上clash-verge-rev 这个仓库，点进 Releases，找标着 Latest 的最新稳定版。到我录这期的时候，最新版是 2.5.10，你看到这期的时候可能已经有新版了，没关系，认准 Latest 那个就行。下载很简单。Releases 里找到Windows 的安装包，文件名里带 x64-setup 的那个，下载下来，一路下一步。下载的时候注意看清楚，大多数 Windows电脑选 x64 的安装包，ARM 芯片的电脑才选 ARM64 的，选错了装不上。装的时候，Windows 可能会弹一个SmartScreen，说这个应用不常见，点更多信息，再点仍要运行，这是从 GitHub直接下载的安装包都会遇到的提示，不是软件有问题。装好之后，桌面上会出现一个紫色猫咪图标，点开就是 Verge 的主界面。第一次打开，它会问你要不要允许通过防火墙，点允许，不然它连不上网。装好后，接下来导订阅。点左边的订阅，进来之后点新建，把链接粘贴进去，保存。重点来了，导进来之后，你还要点一下这个订阅文件，让它变成选中状态，不点它，节点是不会进来的。很多人卡在这里，订阅明明导进去了，代理页一个节点都没有，就是因为没点这里。如果你有多个订阅，可以都导进来，点哪个订阅文件就用哪一份。订阅导入后点进编辑信息看一眼，多数订阅默认更新间隔就是 1440分钟，不用改；显示没有计划的，再手动填 1440，就是一天更新一次，节点变了也能自动跟上。最后再点一下更新，把节点拉下来，订阅卡片上会显示上次更新的时间，点更新之后时间变了，就说明拉下来了。如果导入这一步就报错，先别慌，三个地方逐个查。第一，链接有没有复制全，首尾多了空格或者少了几个字符，都会失败，重新复制一遍就行。第二，确认你拿到的确实是 Clash 格式的订阅链接，拿错格式，比如拿成别的客户端的链接，导进来也是空的。第三，点一下更新按钮，手动拉一次，有时候第一次导入没拉下来，手动更新一下就好了。这三查走完还不行，重启一次软件再试一次，不少导入失败就是重启解决的。节点进来了，接下来选模式。首页有模式选择：规则、全局、直连。去代理页，右上角还有个链式代理。规则模式是默认推荐的，国内网站直连，国外网站走代理，日常用这个。全局模式是所有流量都走代理，国内网站也要绕一圈，又慢又费流量，一般只在个别网站规则模式打不开的时候，临时切过去试一下。直连就是全部直连，等于代理没开，排查问题的时候用得上。链式代理，它的作用是让流量连续经过两个节点再出去——比如先连你的自建节点，再从另一个节点出口上网，最常见的用途是换出口。怎么配、配完怎么验证，这期不展开，后面单开一期讲。新手记住一句就行：日常用规则模式，别的两个是工具，不是日常。选好模式之后，去代理页点一下测速，挑个延迟低的节点，就能用了。测速的时候，延迟只是参考，真正稳不稳，得打开网页试一下。节点用着用着变慢了，不用重新导订阅，直接在代理页换一个就行。接下来是 TUN。先说它是什么：平时我们用的系统代理，只接管浏览器和认系统代理的软件，有些软件不认系统代理，命令行工具也不走它，这时候就要开 TUN。TUN 是在电脑里建一张虚拟网卡，把流量从更底层接管过去，基本上所有软件都会走代理。什么时候需要开呢？你在命令行里跑东西，或者玩游戏，或者某个软件开了代理还是直连，就可以试试 TUN。开的方法也简单，首页找到虚拟网卡模式，这里的虚拟网卡模式就是TUN，TUN模式需要系统服务，按照提示安装就好。注意两件事：第一，开了 TUN，就把系统代理关掉，两个不要同时开，同时开容易互相打架。第二，TUN 和电脑上别的虚拟网卡软件可能冲突，比如 Tailscale、Zerotier 这类，开了 TUN 之后如果断网，先看是不是它们在打架。TUN 不是日常必开的，浏览器够用就别开，需要的时候再开。下一个卡点是端口。Verge 有一个端口，默认是 7897。老 Clash 的默认端口是 7890，很多人照着老教程，在浏览器插件或者命令行里填了 7890，结果明明连上了，网页却打不开，就是端口填错了。你可以在设置里看到这个端口号，记住它，7897。你要用到代理的地方，端口都填这个。比如浏览器插件里填代理地址，地址填 127.0.0.1，端口填 7897，填成 7890 就会出现连上了打不开的情况。设置里这个端口是可以改的，如果 7897 被别的软件占了，改一个空闲端口就行，改完记得各处填的端口也要跟着改。举个我自己的例子：我有一次在命令行里用 curl 测一个网址，怎么测都是连不上，后来发现 curl 根本不读Windows 的系统代理设置，得在命令里加一个代理参数，告诉它走本地 7897 端口，再跑一次，马上就通了。命令行工具不认系统代理，端口要单独告诉它。再往下是覆写和脚本。订阅文件是你服务商给的，你自己想加规则，不能直接改订阅文件，因为下次更新订阅，你改的内容会被覆盖掉。正确的做法是把自己的规则写进扩展覆写配置或者扩展脚本里，更新订阅的时候它们不会被冲掉。这一段我只讲原则，具体的写法和一整套规则，分流那期已经讲得很细了，包括我自己踩过的一个坑：我这台电脑上，覆写层加了规则就是不生效，试了好几种办法，最后是靠全局扩展脚本解决的。这只是我这台电脑上遇到的问题，我也不知道别的版本、别的电脑有没有同样的问题，完整经过和脚本都在规则模式那期里，你去看那期就行。说一个规则的小例子，我之前遇到过，X 打不开，换节点也没用。后来发现，X 的几个域名，有时候会被判断成国内的 IP，规则一匹配就走了直连，直连当然打不开。解决办法是给这几个域名单独加一条强制走代理的规则，加完马上就能打开。这个例子的完整讲法也在规则模式那期，这期你只要记住这个思路：某个网站打不开，先看它走了哪条规则，别急着换节点。最后一个卡点，更新。很多人怕更新，怕一更新就翻车，论坛里也有不少人说不敢升，停在旧版本上用。我理解，但一直不更新也不是办法，正确的做法是更新之前先备份。备份什么呢？订阅链接、你写的扩展覆写配置和扩展脚本，还有设置里的手动备份。升级之后第一时间验证四件事：内核在跑、端口在监听、节点能测速、网页能打开。都正常，就可以放心用。万一翻车了，也不用慌，拿备份把配置导回去，再装回旧版本，几分钟就能恢复。旧版本安装包去哪找：同一个 Releases 页往下翻，找到对应版本下载就行。备份的习惯不只针对升级，换电脑、重装系统的时候也一样用得上。更新订阅不会清空你现有的节点，更新失败的时候，先别删配置，重启软件或者手动点一次更新，多数情况都能回来。最后，验证一下。打开连接页，看一眼请求列表，确认国外的走了代理，国内的走了直连；再打开 YouTube 和 ChatGPT，两个都能正常打开，这期要做的事情就全做完了。装软件、导订阅、选模式，再加上 5 个卡点的排查，照着做，Windows 上这套就能跑起来。博客里有这期的图文版和完整清单，遇到问题可以对着查，查不到的，评论区留言，我看到会回。规则分流的完整玩法，去看上一期规则模式那期。这期就到这里，我是安迪，我们下期见。</p></div></details>
+</article>
+<div class="pager"><a href="111-不要错过-Sitequest-德国免费主机-支持-SSH-连接-1GB-存储-每月-10GB-流量.html">← 不要错过！Sitequest 德国免费主机，支持 SSH 连</a><a href="113-最新免费域名kz-ci-pvf-cc-xyz-ci申请教程-freedns零成本短域名申请free-domain-完美托.html">最新免费域名kz.ci、pvf.cc、xyz.ci申请教程， →</a></div>
+<footer>更新时间：2026-12-20 10:06 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
