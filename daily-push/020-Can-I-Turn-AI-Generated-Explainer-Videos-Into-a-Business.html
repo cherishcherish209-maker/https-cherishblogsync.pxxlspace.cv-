@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can I Turn AI-Generated Explainer Videos Into a Business? · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Can I Turn AI-Generated Explainer Videos Into a Business?</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-19</span><span>AI副业赚钱</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/iIuf95RVYf8" title="Can I Turn AI-Generated Explainer Videos Into a Business?" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=iIuf95RVYf8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者 12 月 16 日开始记录一个真实实验：把自己用 AI 生成的解说视频拿去 Fiverr 上卖，看能不能赚到第一美元。这一集他先摸 Fiverr 上同类服务的竞争和定价，再用 ChatGPT 帮他规划开店步骤，并演示激活卖家账号；还没有收入，重点在从零起步的真实过程。不是收入保证。</p>
+<p>推送日期：2026-12-19 第 1 条</p>
+<h2>要点</h2>
+<ul>
+<li>实验起点：ChatGPT 建议把 AI 解说视频做成 Fiverr 服务，作者决定公开记录从 0 到第一美元的全过程</li>
+<li>先做市场调研：以新卖家身份看 Fiverr 上解说视频服务的竞争与定价</li>
+<li>用自己应用生成的解说视频去卖自己要做的服务，边做边记录</li>
+<li>本集演示激活 Fiverr 卖家账号，下一集做专业自由职业者主页与定位</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6827 字</span></summary><div class="transcript"><p>[00:01] This is Eric P. Martin here, and it is</p><p>[00:02] December the 16th, 2026. Welcome to my</p><p>[00:06] YouTube channel. This is my daily video</p><p>[00:08] blog. Um, yesterday&#x27;s video, I said I</p><p>[00:11] was Chat GPT suggested that I sell my</p><p>[00:17] explainer videos on Fiverr as as a</p><p>[00:20] walk-in to generate some income in AI.</p><p>[00:24] Now, I wanted to record Now, I already</p><p>[00:26] had a Fiverr account, but I used</p><p>[00:30] services. I&#x27;ve never sold any services.</p><p>[00:33] So if you are looking to sell services</p><p>[00:37] or looking to uh use Fiverr as a way to</p><p>[00:40] make money online, you come to the right</p><p>[00:43] place because I&#x27;m going to share with</p><p>[00:45] you what I&#x27;m feeling and walk through</p><p>[00:48] this. I&#x27;ve never done this before, so</p><p>[00:50] this is going to be a series in my daily</p><p>[00:54] videos until I bring in some income. So</p><p>[00:56] I&#x27;m going to record the process. So the</p><p>[00:58] first thing is how I&#x27;m feeling. When I</p><p>[01:01] come to this page, I&#x27;m overwhelmed</p><p>[01:03] because basically I don&#x27;t see where you</p><p>[01:06] even start off or how to use the</p><p>[01:08] platform.</p><p>[01:09] So that&#x27;s the first thing I want to do</p><p>[01:11] is learn how to use the platform. One of</p><p>[01:14] the interesting things that I&#x27;ve seen</p><p>[01:17] was um when I clicked on explainer</p><p>[01:19] videos, it said there was something I I</p><p>[01:22] clicked These are explainer videos. This</p><p>[01:25] is what what people are charging. And</p><p>[01:28] you know, I don&#x27;t know how I compete. I</p><p>[01:30] might take a look at what uh some of the</p><p>[01:33] competition is. But the first thing I</p><p>[01:35] want to do is I want to</p><p>[01:37] I want to understand this platform and</p><p>[01:40] how to use it. I don&#x27;t know where to</p><p>[01:42] even go for help to figure out how to</p><p>[01:44] use the platform. So that&#x27;s the first</p><p>[01:47] thing I&#x27;m going to do. So I&#x27;m going to</p><p>[01:50] go ahead and this is going to be my</p><p>[01:52] explainer video. That&#x27;s the point. So</p><p>[01:55] I&#x27;m going to go ahead and take a</p><p>[01:58] screenshot of</p><p>[02:00] and ask ChatGPT to explain to me how do</p><p>[02:04] I get started with this. That&#x27;s the</p><p>[02:05] first thing I&#x27;m going to do. So, um I&#x27;m</p><p>[02:08] going to pause this and then come back.</p><p>[02:11] All right, so I put this in the ChatGPT</p><p>[02:14] uh the screenshot and it says I was in</p><p>[02:17] the current buying buyer mode and I need</p><p>[02:20] to switch to active seller account. So</p><p>[02:23] I&#x27;m going to take these instructions and</p><p>[02:26] put it into a explainer video. So let me</p><p>[02:31] show you how I&#x27;m going to do that. So</p><p>[02:32] I&#x27;m going to say step one, I&#x27;m going to</p><p>[02:34] put it in there, write me a script</p><p>[02:39] for this, step one.</p><p>[02:43] And so I&#x27;m going to go ahead and pause</p><p>[02:46] this and I&#x27;m going to show you my</p><p>[02:48] explainer video uh application.</p><p>[02:51] Okay, so this is my explainer video</p><p>[02:54] application. So I&#x27;m going to go ahead</p><p>[02:57] and click explainer video. I&#x27;m going to</p><p>[03:00] clear this because I had made a video</p><p>[03:03] yesterday on DaVinci Resolve, which you</p><p>[03:06] can watch. It&#x27;s going to premiere um I</p><p>[03:09] believe 9:00 on the preferences. I&#x27;m</p><p>[03:12] going to go ahead and paste in this and</p><p>[03:15] I&#x27;m going to choose the style which um</p><p>[03:18] is the screen tutorial. Now I have Well,</p><p>[03:22] actually I shouldn&#x27;t choose this. I&#x27;m</p><p>[03:26] going to use the animated teacher and</p><p>[03:29] I&#x27;m going to use the same voice. I&#x27;m</p><p>[03:31] going to go ahead and click plan the</p><p>[03:33] graphics. That should take about a</p><p>[03:35] minute and then I will go ahead and make</p><p>[03:38] the voiceover and then the last thing</p><p>[03:40] I&#x27;m going to do is going to make the</p><p>[03:41] video. And it planned the graphics.</p><p>[03:44] I&#x27;m going to click make the voiceover</p><p>[03:47] and I&#x27;m using um So voiceover is ready</p><p>[03:51] and I&#x27;m going to go ahead and let&#x27;s</p><p>[03:55] &gt;&gt; Have you created a Fiverr account but</p><p>[03:57] can&#x27;t figure out</p><p>[03:58] &gt;&gt; So there there&#x27;s the video and it&#x27;s 2</p><p>[04:01] minutes long. So I&#x27;m going to uh oh, so</p><p>[04:05] this is the preview and I&#x27;m going to go</p><p>[04:07] ahead and click make my video and that</p><p>[04:09] should be ready.</p><p>[04:11] So this is the explainer video I&#x27;m going</p><p>[04:13] to to to make um how I&#x27;m going to use my</p><p>[04:18] services, use this application that I</p><p>[04:20] built.</p><p>[04:21] And that is going to be it for today. Be</p><p>[04:24] sure to subscribe. I&#x27;ll put this video</p><p>[04:26] up later on uh when it&#x27;s ready as as it</p><p>[04:30] and then you can take a look at it. Uh</p><p>[04:33] and I&#x27;m going to continue my journey. So</p><p>[04:35] be sure to subscribe, leave me a comment</p><p>[04:37] and we will see you tomorrow. Take care.</p><p>[04:39] &gt;&gt; Have you created a Fiverr account but</p><p>[04:41] can&#x27;t figure out how to start selling</p><p>[04:43] your services?</p><p>[04:45] If you&#x27;re seeing freelancers offering</p><p>[04:46] their services instead of options to</p><p>[04:48] sell your own, you&#x27;re probably in buyer</p><p>[04:50] mode. In this tutorial, I&#x27;ll show you</p><p>[04:53] how to activate your Fiverr seller</p><p>[04:55] account.</p><p>[04:57] Once you&#x27;ve logged into your Fiverr</p><p>[04:58] account, navigate to the upper right</p><p>[05:01] corner of your screen. You&#x27;ll see your</p><p>[05:03] profile picture immediately to the right</p><p>[05:04] of the orders button.</p><p>[05:06] Click on your profile picture to open</p><p>[05:08] the drop down menu.</p><p>[05:10] From the drop down menu, locate and</p><p>[05:12] click the option labeled become a</p><p>[05:14] seller.</p><p>[05:15] If you see switch to selling, you may</p><p>[05:17] have already activated your seller</p><p>[05:18] account.</p><p>[05:20] Fiverr will take you to a new page</p><p>[05:22] introducing you to the opportunity to</p><p>[05:23] sell your services.</p><p>[05:25] Click become a seller again to begin the</p><p>[05:27] onboarding process.</p><p>[05:29] Fiverr will introduce you to three short</p><p>[05:31] instructional videos explaining how the</p><p>[05:33] platform works, how to present your</p><p>[05:35] professional services, and how to get</p><p>[05:37] started as a freelancer.</p><p>[05:39] Watch the videos, review Fiverr&#x27;s</p><p>[05:41] recommendations and click continue.</p><p>[05:44] Next, Fiverr will ask you to provide</p><p>[05:46] information about yourself, your</p><p>[05:48] professional experience, and the skills</p><p>[05:50] you plan to offer.</p><p>[05:52] Complete all required fields marked with</p><p>[05:54] an asterisk. Make sure the information</p><p>[05:56] you provide is accurate and represents</p><p>[05:58] your abilities.</p><p>[06:01] Follow Fiverr&#x27;s instructions to verify</p><p>[06:02] your phone number.</p><p>[06:04] Enter the verification you receive and</p><p>[06:06] complete any additional verification</p><p>[06:08] requirements presented to you.</p><p>[06:10] Once you&#x27;ve completed the seller</p><p>[06:12] onboarding process, you&#x27;re ready to</p><p>[06:14] begin creating your first gig.</p><p>[06:16] A gig is the term Fiverr uses to</p><p>[06:18] describe a service you offer for sale.</p><p>[06:20] In the next tutorial, we&#x27;ll walk through</p><p>[06:22] setting up your professional freelancer</p><p>[06:24] profile and positioning yourself to</p><p>[06:26] attract potential customers.</p></div></details>
+</article>
+<div class="pager"><a href="019-Morning-Briefing-250---December-18-2026-Russia-Ukraine-World.html">← Morning Briefing #250 - Decemb</a><a href="021-道教-佛教有什麼不同.html">道教、佛教有什麼不同? →</a></div>
+<footer>更新时间：2026-12-20 10:06 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
