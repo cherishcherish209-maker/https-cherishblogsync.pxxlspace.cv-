@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>再见 Heygen！Muse 数字人口播，完整上手教程 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>再见 Heygen！Muse 数字人口播，完整上手教程</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-11</span><span>AI模型/工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/XGa55NOqF7E" title="再见 Heygen！Muse 数字人口播，完整上手教程" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=XGa55NOqF7E" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技演示用 Muse 生成数字人画面、MiniMax 克隆声音替代昂贵 HeyGen 的近乎免费工作流，开头 30 秒口播本身就是 4 段 10 秒 Muse 片段拼接而成。视频拆解写稿、配音、生成画面、唇音对齐四步，并复盘人物乱笑、Whisper 时间戳不准等坑，适合想低成本做口播数字人的人照着复刻。</p>
+<p>频道：三少科技（）</p>
+<p>收集日期：2026-12-15</p>
+<h2>要点</h2>
+<ul>
+<li>HeyGen 免费版每月仅 3 条、每条最长 1 分钟且带水印，Creator 套餐 $29/月用 Turbo 模式约 7 元/分钟，Pro 模式约 14 元/分钟；Muse 有免费额度，本期 8 条片段全用免费额度生成。</li>
+<li>Muse 单段约 10 秒、音色无法锁定、不接受上传音频对口型、起口时间不准，所以只用它做画面和口型，声音另用 MiniMax 固定克隆音色。</li>
+<li>稿子每段控制在 6–8 秒、约 25–35 字并以句号结尾；MiniMax 配音下载 WAV 格式，四段共花 245 点，约每字 2 点。</li>
+<li>Muse 四段共用同一参考帧以保持人物、服装、背景和机位一致，新开会话、提示词一次写全、要求逐字朗读且无音乐字幕；不要写 smile，参考帧选闭嘴平静表情，否则人物会笑甚至笑出声。</li>
+<li>对齐交给 Claude 用代码处理：用剪映语音转文字逐词比对 Muse 原音与配音时间，只移动整句调整停顿、不改变语速，误差多在 0.1 秒内；Whisper 时间戳误差大，不要用。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11761 字</span></summary><div class="transcript"><p>Hello everyone. Before we start, let me ask you a question. Do you think I&#x27;m a real person on your screen? Actually, I’m not. This face and these movements are generated by Muse, and this voice is cloned by MiniMax. Muse can only generate 10 seconds at a time. So, what you’re seeing now is four clips stitched together. How do you sync the lips? How do you change the voice? This video will teach you step-by-step from start to finish. Does that guy just now look like a real person talking? Actually, his face and movements were generated by Muse, and the voice was cloned by me using MiniMax. My own voice. Hello everyone, I’m Shanshao Tech. This episode teaches you how to make a digital presenter like this from scratch, for almost free. When it comes to digital humans, many people think of HeyGen first. We made a video about HeyGen before; the results are good, but it&#x27;s really expensive. The free version only offers three clips a month, max one minute each, with watermarks, and no commercial use. To remove the watermark, the cheapest is the Creator plan at $29 a month for 600 credits. Using the cheaper Turbo mode, it costs 20 credits per minute, so at best, you get 30 minutes of video a month. That works out to about 7 RMB per minute. If you want the better Pro mode, you need the $49/month Pro plan; at 40 credits per minute, that’s about 14 RMB per minute. Plus, if you aren&#x27;t happy with the result, regenerating costs you credits all over again. Muse is a great budget alternative. It currently offers a free quota. The eight Muse clips used in this video were all made using the free quota. However, HeyGen syncs lips directly with uploaded audio, but Muse doesn&#x27;t. Each clip is only 10 seconds, and you can&#x27;t lock the voice. This video will solve these problems one by one. So, how exactly do you do it? It takes four steps. Write the script, MiniMax for voice, Muse for visuals, and finally, sync the audio and lips. I even hit a snag where the character kept laughing, but I’ll explain how to fix that later. And for the tedious editing and alignment, I handed it all over to Claude.</p><p>First, a question: Muse-generated videos already talk, so why record a separate voice? I’ve tested Muse several times: first, it’s limited to about 10 seconds, and you can&#x27;t choose the length. Second, the voice changes every time; use the same script, and a new clip sounds like a different person. The timbre can’t be locked. &gt;&gt; Do you think I&#x27;m a real person on your screen? Actually, I’m not. This face and these movements are from Muse. &gt;&gt; Third, it doesn&#x27;t accept audio; you can&#x27;t upload a recording for it to lip-sync. Fourth, the timing is off; if I don&#x27;t want it to start until the third second, it starts at 2.46 seconds instead. I tried again, and it started at 1.22 seconds. Even if I break it into three parts, the whole thing still starts too early. Fifth, I tried making it open its mouth without sound, but that didn&#x27;t work; it still voiced the words. But it does one thing well: it reads exactly what’s written, follows the segmentation, and pauses correctly, so I found a workflow. Use Muse for the visuals so the lip-sync is right, use MiniMax for the audio with a fixed voice, remove Muse’s original audio, and align the new voice to the lip movements.</p><p>Step one: write the script, keeping three things in mind. First, keep each segment between six to eight seconds, roughly 25 to 35 characters. Each Muse clip is 10 seconds, so leave a little buffer at the beginning and end. Second, end every segment with a period so that when you stitch them, the cuts fall on natural pauses. Third, I wanted a 30-second digital human, so I split it into four parts: opening question, reveal, limitations, and final teaser. Step two: MiniMax voiceover. Open the MiniMax speech synthesis page; the functional menu is on the left, input in the center, and settings on the right. For the voice, I chose my previously cloned voice; to clone yours, click &quot;Voice Cloning&quot; on the left and upload a recording. Keep the speech rate, pitch, and volume at default settings. Paste the first part of the script and click generate. It takes about 10 seconds to finish, resulting in a six-second audio file. When downloading, choose WAV format; the sound quality isn&#x27;t compressed, making alignment much more accurate later. Repeat the same process for the remaining three segments. The four voice segments cost a total of 245 credits. Roughly speaking, it costs about two credits per Chinese character.</p><p>Step three: head back to Muse for the visuals. I covered more tips on using Muse in my last video, where I used Codex and Muse to recreate a viral video —go check it out. In this video, I’ll only cover what&#x27;s needed for digital human creation. I used a male character I previously generated: wearing glasses, a green T-shirt, with a bookshelf and ring light in the background. Open a new chat session to keep things organized and avoid interference from other contexts. In the prompt, clearly specify the character, which video to use, and which frame to use as a reference image. Use the same reference image for all four clips to ensure the same person, outfit, background, and camera angle. This way, the edit looks like a single take. Read the script verbatim, and specify how many seconds each segment should last. No background music, no subtitles. About two minutes after sending, all four clips were ready. Each is 10 seconds long, with the character and background perfectly aligned. Kai even ran a transcription check to tell me which segments started too early or had too many pauses. There are two minor pitfalls: one is that it usually runs longer than requested with too many pauses—one segment was over a second off. The second is that some words get garbled, like &quot;generation&quot; sounding like something else. Neither matters much since the audio will be replaced; as long as the lip-sync is roughly right, it’s fine. Adjust the timing in post-production. Also, generating videos consumes a lot of credits. Try to write the prompt fully in one go to avoid rework. Downloading is easy: hover over the video, click the three dots on the right, then select download. When downloading several files in a row, Chrome might ask if you want to allow multiple downloads; just click allow.</p><p>When I put the first version together, the problem was the character kept laughing—some clips even ended with an audible &quot;hahaha.&quot; &gt;&gt; Do you think the person on the screen is real? &gt;&gt; There are two reasons: one is my fault for including &quot;smile at the camera after reading&quot; in the prompt, so it actually smiled—and overdid it. The other is the reference image; the frame I captured already had the person smiling, so I changed the second version to keep a calm expression throughout, like a serious explanation, with no smiling, no grinning, and no laughter. Close your mouth after finishing, and look at the camera calmly. Change the reference frame to one where the mouth is closed and not smiling. Add one final instruction: check it yourself after it&#x27;s done—is any clip still smiling? Just redo that one. This time, Kai picked the line from the fourth second of the original video, sampled 20 frames per clip to check expressions, and re-transcribed to check for laughter; all four were perfect. So remember, don&#x27;t just casually add &quot;smile&quot; to your prompts, and pick a reference frame with a calm expression.</p><p>The final step is to sync the audio with the lips. If you edit this part yourself, it’s a huge hassle. You have to mute each video segment one by one, drag in the voiceover, shift it bit by bit to match the lips, and play it back repeatedly to check. If a word is off by 0.1 seconds, you can tell. Four segments are fine, but for a three-minute talk, that&#x27;s over a dozen clips—this work can be exhausting. Ultimately, I left all the final editing and alignment to code. I gave a few simple instructions: transcribe Muse&#x27;s original audio to map the timing of each word and see if it aligns with our dubbing. Don&#x27;t speed up or slow down the dubbing; it&#x27;s perfectly normal if some parts don&#x27;t align perfectly. The process involves running both Muse&#x27;s original audio and the dubbing through Jianying&#x27;s speech-to-text to get the start time for every word, then matching them word by word. For the same word, we note the timing in Muse&#x27;s original and the dubbing, then shift the dubbed sentences accordingly. The speech rate stays the same; we only adjust the pauses between sentences. We also trim any silence at the beginning of each segment and any trailing audio at the end. Finally, we mute the original video and replace the audio with our dubbing. Stitching the four segments together hit several snags; let me list them one by one. First, the recognition tool. It started with Whisper, which had timing errors of a few tenths of a second, and it even mistook Muse&#x27;s audio for a string of laughter. I suggested switching to Jianying&#x27;s recognition, and it became accurate immediately. Second, Muse&#x27;s original audio had background noise, so it couldn&#x27;t detect any pauses based on volume levels. It was fixed by first measuring the noise floor before setting the detection standard. Third, in one version, the entire track was shifted by 0.23 seconds. The reason was that the editing tool &quot;ate&quot; the initial blank space, which he discovered during his own review. Fourth, he once used an old recognition file by mistake, leading to inconsistent numbers, which turned out to be a caching issue. Fifth, to improve alignment, he tried locally speeding up or slowing down the audio, but I insisted on keeping the rate constant. He then shifted whole sentences instead, adjusting only the pauses. So, when you assign this task, ensure he reviews every step and shows you the data; he should re-run the recognition after stitching to double-check. Each word is now within a few dozen milliseconds of the lip sync, mostly under 0.1 seconds. Compare this: if you only align the start and ignore the rest, the lips and sound drift further apart over time. Hello everyone. Before we begin, let me ask you a question: do you think the person on screen is a real human? This is after alignment. Hello everyone. Before we begin, let me ask you a question: do you think the person on screen is a real human? Of course, it’s not 100% perfect. At the start of the fourth segment, Muse says &quot;lip sync&quot; very slowly, while the dubbing says it in one breath, resulting in a 0.3-second delay. Since the speed remains unchanged, I find this error acceptable.</p><p>To summarize, four steps: write the script, six to eight seconds per segment, end with a period; use MimicMax with a fixed voice, download as WAV; use the same reference image in Muse, have it read verbatim, then leave the editing and alignment to CloudCoder. A quick recap of the pitfalls: with Muse, timing the start is tricky—don&#x27;t count on prompts for post-production alignment. It can&#x27;t just move its lips without sound, the duration will run long, and some words will be slurred. Don&#x27;t prompt for a smile, and pick a calm reference image, otherwise it will smile and even laugh after finishing. Start a new project for the narration to save credits, and write the full prompt all at once. For downloads, Chrome will block multiple files; make sure to click &quot;allow.&quot; For editing, use Jianying for transcription; don&#x27;t waste time with Whisper. Don&#x27;t touch the playback speed, just rearrange the full sentences. Have CloudCoder review every step and show you the numbers. This process cost over 200 points for four voice segments. Muse generated eight clips in total, with one redo due to a mistake, all using free credits. That’s how a 30-second digital human clip is made. I am Sanshao Tech, see you next time.</p></div></details>
+</article>
+<div class="pager"><a href="066-给-ChatGPT-和-Claude-绑卡老被拒-1-费率免-KYC-虚拟卡实测-KaKapayment-多卡隔离用法-.html">← 给 ChatGPT 和 Claude 绑卡老被拒？1% 费率</a><a href="068-太良心了-德国非营利组织永久免费-WireGuard-节点-美日新等-14-国任选-无限原生-IP-不限流量实测-Wir.html">太良心了！德国非营利组织永久免费 WireGuard 节点： →</a></div>
+<footer>更新时间：2026-12-20 10:06 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

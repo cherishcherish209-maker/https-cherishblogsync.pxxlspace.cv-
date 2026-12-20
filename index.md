@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-19 23:53 CST
+更新时间：2026-12-20 10:06 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -24,15 +24,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [深空AI实测局（@shenkongai_lab）](youtube-tracking/004-深空AI实测局-shenkongai_lab.md)（2026-12-19）
 - [八戒哥科技（@bajiegekeji）](youtube-tracking/005-八戒哥科技-bajiegekeji.md)（2026-12-19）
 
-## [每日 YouTube 推送](daily-push/index.md)（319 条）
+## [每日 YouTube 推送](daily-push/index.md)（329 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [Google Nano Banana 3 实测：效果强到离谱！一键分离图层、主角团角色高度一致](daily-push/001-Google-Nano-Banana-3-实测-效果强到离谱-一键分离图层-主角团角色高度一致.md)（2026-12-19）
-- [白嫖百个原生家宽 IP！免费开源代理神器XEHN更新：WireGuard/AWG/OpenVPN 全协议测速与防泄露教程#家宽节点 #住宅IP #OpenVPN #WireGuard #开源工具](daily-push/002-白嫖百个原生家宽-IP-免费开源代理神器XEHN更新-WireGuard-AWG-OpenVPN-全协议测速与防泄露教程.md)（2026-12-19）
-- [【2026最新】嘉信理财国际版开户全流程｜全套大陆资料＋身份证直开＋0门槛＋手把手填完 W-8BEN 税务表！](daily-push/003-2026最新-嘉信理财国际版开户全流程-全套大陆资料-身份证直开-0门槛-手把手填完-W-8BEN-税务表.md)（2026-12-19）
-- [10 Beginner Gardening Mistakes Killing Your Plants (Fix These Fast!)](daily-push/004-10-Beginner-Gardening-Mistakes-Killing-Your-Plants-Fix-These.md)（2026-12-19）
-- [Daniele Bassani – Christmas Lights (Official Audio) | Original Christmas Song 2026](daily-push/005-Daniele-Bassani-Christmas-Lights-Official-Audio-Original-Chr.md)（2026-12-19）
+- [安卓端 Clash Meta 完整使用指南](daily-push/001-安卓端-Clash-Meta-完整使用指南.md)（2026-12-20）
+- [免费云电脑Replicas：2核CPU、8GB内存、98GB储存，完整root权限的免费主机，free vps测试练手神器](daily-push/002-免费云电脑Replicas-2核CPU-8GB内存-98GB储存-完整root权限的免费主机-free-vps测试练手神.md)（2026-12-20）
+- [最新Muse注册方法！解除等待区实操教程，小白也能一次注册成功，快速拿邀请码白得10亿词元](daily-push/003-最新Muse注册方法-解除等待区实操教程-小白也能一次注册成功-快速拿邀请码白得10亿词元.md)（2026-12-20）
+- [99% of RETIREES Don't Know These 35 Kitchen Hacks!](daily-push/004-99-of-RETIREES-Don-t-Know-These-35-Kitchen-Hacks.md)（2026-12-20）
+- [MT Jones – Have Yourself A Merry Little Christmas (Official Audio)](daily-push/005-MT-Jones-Have-Yourself-A-Merry-Little-Christmas-Official-Aud.md)（2026-12-20）
 
 ## [Instagram 追踪](instagram/index.md)（126 条）
 
