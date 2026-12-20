@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-20 10:06 CST
+更新时间：2026-12-20 10:13 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -34,15 +34,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [99% of RETIREES Don't Know These 35 Kitchen Hacks!](daily-push/004-99-of-RETIREES-Don-t-Know-These-35-Kitchen-Hacks.md)（2026-12-20）
 - [MT Jones – Have Yourself A Merry Little Christmas (Official Audio)](daily-push/005-MT-Jones-Have-Yourself-A-Merry-Little-Christmas-Official-Aud.md)（2026-12-20）
 
-## [Instagram 追踪](instagram/index.md)（126 条）
+## [Instagram 追踪](instagram/index.md)（158 条）
 
-追踪 8 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（84/126 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 8 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（114/158 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-- [這台機器人在一間從沒去過的公寓，自己做了一道菜，26 分鐘都沒有人遙控](instagram/001-這台機器人在一間從沒去過的公寓-自己做了一道菜-26-分鐘都沒有人遙控.md)（2026-12-18）
-- [《万妖城怪谈》第四话｜你看我像啥？🪙](instagram/002-万妖城怪谈-第四话-你看我像啥.md)（2026-12-18）
-- [《海贼王｜卡普 VS 赤犬》🔥](instagram/003-海贼王-卡普-VS-赤犬.md)（2026-12-18）
-- [Comment “Customer” and I’ll send you the free skill 👇](instagram/004-Comment-Customer-and-I-ll-send-you-the-free-skill.md)（2026-12-18）
-- [做筆記軟體的人，自己平常怎麼記筆記？](instagram/005-做筆記軟體的人-自己平常怎麼記筆記.md)（2026-12-18）
+- [問 AI 馬斯克是誰，它說：做 Zip2 的那個人 😂](instagram/001-問-AI-馬斯克是誰-它說-做-Zip2-的那個人.md)（2026-12-19）
+- [Comment “Clone” and I’ll send you the link 👇](instagram/002-Comment-Clone-and-I-ll-send-you-the-link.md)（2026-12-19）
+- [Comment “Home” and I’ll send you 100 more 👇](instagram/003-Comment-Home-and-I-ll-send-you-100-more.md)（2026-12-19）
+- [Comment “Christmas” and I’ll send you 100 more 👇](instagram/004-Comment-Christmas-and-I-ll-send-you-100-more.md)（2026-12-19）
+- [《照美冥单曲｜纲手与自来也》🎸](instagram/005-照美冥单曲-纲手与自来也.md)（2026-12-19）
 
 ## [抖音追踪](douyin/index.md)（18 条）
 

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20 10:06 CST",
+ "generatedAt": "2026-12-20 10:13 CST",
  "site": "cherish 追踪空间同步博客",
  "note": "本站为 cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取；源数据在 Muse 空间内。含全文转写稿，待补的如实标注。每条 items 含 page（HTML 文章页）与 md（Markdown）相对路径。",
  "sections": {
@@ -7244,17 +7244,305 @@
   },
   "instagram": {
    "title": "Instagram 追踪",
-   "description": "追踪 8 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（84/126 条）、原文转写稿与画面文字，无语音/图片帖如实标注。",
-   "count": 126,
+   "description": "追踪 8 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（114/158 条）、原文转写稿与画面文字，无语音/图片帖如实标注。",
+   "count": 158,
    "items": [
+    {
+     "title": "問 AI 馬斯克是誰，它說：做 Zip2 的那個人 😂",
+     "url": "https://www.instagram.com/reel/DhJkPuAGZ9Q/",
+     "date": "2026-12-19",
+     "summary": "介绍知识截止1999年底的ChatY2K模型，问马斯克、显卡都给出当年答案，用于无未来数据污染地测试AI预测。",
+     "category": "@aiposthub",
+     "page": "instagram/001-問-AI-馬斯克是誰-它說-做-Zip2-的那個人.html",
+     "md": "instagram/001-問-AI-馬斯克是誰-它說-做-Zip2-的那個人.md"
+    },
+    {
+     "title": "Comment “Clone” and I’ll send you the link 👇",
+     "url": "https://www.instagram.com/reel/DhJYgOpyZck/",
+     "date": "2026-12-19",
+     "summary": "介绍用ElevenLabs在Claude中克隆声音生成配音，无需再录音，还可做90+语言配音营销。",
+     "category": "@mavgpt",
+     "page": "instagram/002-Comment-Clone-and-I-ll-send-you-the-link.html",
+     "md": "instagram/002-Comment-Clone-and-I-ll-send-you-the-link.md"
+    },
+    {
+     "title": "Comment “Home” and I’ll send you 100 more 👇",
+     "url": "https://www.instagram.com/reel/DhIcg1zhuUR/",
+     "date": "2026-12-19",
+     "summary": "邀请评论“Home”获取100条更多内容，主题涉及AI、ChatGPT、房地产与Airbnb。",
+     "category": "@mavgpt",
+     "page": "instagram/003-Comment-Home-and-I-ll-send-you-100-more.html",
+     "md": "instagram/003-Comment-Home-and-I-ll-send-you-100-more.md"
+    },
+    {
+     "title": "Comment “Christmas” and I’ll send you 100 more 👇",
+     "url": "https://www.instagram.com/reel/DhIcMwKhCft/",
+     "date": "2026-12-19",
+     "summary": "邀请评论“Christmas”获取100条更多内容，主题为AI、ChatGPT与圣诞秘密代码。",
+     "category": "@mavgpt",
+     "page": "instagram/004-Comment-Christmas-and-I-ll-send-you-100-more.html",
+     "md": "instagram/004-Comment-Christmas-and-I-ll-send-you-100-more.md"
+    },
+    {
+     "title": "《照美冥单曲｜纲手与自来也》🎸",
+     "url": "https://www.instagram.com/reel/DhIcJxEhHmF/",
+     "date": "2026-12-19",
+     "summary": "AI二创歌曲《照美冥单曲｜纲手与自来也》，以纲手最希望输掉的那次赌约为切入，追忆她与自来也的故事。",
+     "category": "@gskh00799",
+     "page": "instagram/005-照美冥单曲-纲手与自来也.html",
+     "md": "instagram/005-照美冥单曲-纲手与自来也.md"
+    },
+    {
+     "title": "他出車禍以後，脖子以下都不能動，現在用想的就能畫零件的設計圖",
+     "url": "https://www.instagram.com/reel/DhIcJFxgbPd/",
+     "date": "2026-12-19",
+     "summary": "车祸后颈部以下不能动的Alex植入Neuralink装置，仅靠意念操作电脑画零件图，并控制音乐、温度等。",
+     "category": "@aiposthub",
+     "page": "instagram/006-他出車禍以後-脖子以下都不能動-現在用想的就能畫零件的設計圖.html",
+     "md": "instagram/006-他出車禍以後-脖子以下都不能動-現在用想的就能畫零件的設計圖.md"
+    },
+    {
+     "title": "Comment “Home” and I’ll send you 100 more codes 👇",
+     "url": "https://www.instagram.com/reel/DhIa6plBfBb/",
+     "date": "2026-12-19",
+     "summary": "分享5个ChatGPT房屋照片代码，可做重设计、家具布置、门面优化、黄昏图与圣诞装饰。",
+     "category": "@mavgpt",
+     "page": "instagram/007-Comment-Home-and-I-ll-send-you-100-more-codes.html",
+     "md": "instagram/007-Comment-Home-and-I-ll-send-you-100-more-codes.md"
+    },
+    {
+     "title": "Comment “Christmas” and I’ll send you 200 more codes 👇",
+     "url": "https://www.instagram.com/reel/DhIavmwBrMl/",
+     "date": "2026-12-19",
+     "summary": "邀请评论“Christmas”获取200个更多代码，主题为AI、ChatGPT与圣诞老人秘密代码。",
+     "category": "@mavgpt",
+     "page": "instagram/008-Comment-Christmas-and-I-ll-send-you-200-more-codes.html",
+     "md": "instagram/008-Comment-Christmas-and-I-ll-send-you-200-more-codes.md"
+    },
+    {
+     "title": "Comment “Book” and I’ll send you the full guide 👇",
+     "url": "https://www.instagram.com/reel/DhIaPw3hVAR/",
+     "date": "2026-12-19",
+     "summary": "邀请评论“Book”获取完整指南，主题涉及Claude、AI与漫画、儿童图书。",
+     "category": "@mavgpt",
+     "page": "instagram/009-Comment-Book-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/009-Comment-Book-and-I-ll-send-you-the-full-guide.md"
+    },
+    {
+     "title": "Comment “Profile” and I’ll send you the guide 👇",
+     "url": "https://www.instagram.com/reel/DhIYokXhN09/",
+     "date": "2026-12-19",
+     "summary": "邀请评论“Profile”获取指南，主题为AI与ChatGPT，文案未说明具体内容。",
+     "category": "@mavgpt",
+     "page": "instagram/010-Comment-Profile-and-I-ll-send-you-the-guide.html",
+     "md": "instagram/010-Comment-Profile-and-I-ll-send-you-the-guide.md"
+    },
+    {
+     "title": "Comment “Tricks” and I’ll send you 200 more 👇",
+     "url": "https://www.instagram.com/reel/DhIYu-fhoas/",
+     "date": "2026-12-19",
+     "summary": "邀请评论“Tricks”获取200条更多技巧内容，主题为AI与ChatGPT。",
+     "category": "@mavgpt",
+     "page": "instagram/011-Comment-Tricks-and-I-ll-send-you-200-more.html",
+     "md": "instagram/011-Comment-Tricks-and-I-ll-send-you-200-more.md"
+    },
+    {
+     "title": "跟 AI 說「程式能快十倍」，AI 回：對不起，我只做到快六倍 😅",
+     "url": "https://www.instagram.com/reel/DhIOa_jjhMs/",
+     "date": "2026-12-19",
+     "summary": "Shopify执行长Tobi Lütke分享提示词：假称朋友认为代码可快十倍，AI最终优化至六倍，启示目标别太保守。",
+     "category": "@aiposthub",
+     "page": "instagram/012-跟-AI-說-程式能快十倍-AI-回-對不起-我只做到快六倍.html",
+     "md": "instagram/012-跟-AI-說-程式能快十倍-AI-回-對不起-我只做到快六倍.md"
+    },
+    {
+     "title": "《ONE PIECE有嘻哈｜大女主帮唱》🎤",
+     "url": "https://www.instagram.com/reel/DhIEHnSwAkt/",
+     "date": "2026-12-19",
+     "summary": "AI说唱二创《ONE PIECE有嘻哈｜大女主帮唱》，呈现乔巴双人合作赛的帮唱段落，并询问观众是否投票支持。",
+     "category": "@gskh00799",
+     "page": "instagram/013-ONE-PIECE有嘻哈-大女主帮唱.html",
+     "md": "instagram/013-ONE-PIECE有嘻哈-大女主帮唱.md"
+    },
+    {
+     "title": "89% 的企業主管說：過去三年，AI 沒讓生產力變高 📉",
+     "url": "https://www.instagram.com/reel/DhIEHBCgq9j/",
+     "date": "2026-12-19",
+     "summary": "NBER近6000名高管调查显示，89%认为过去三年AI未提升生产力，关键在于是否把AI融入日常工作流程。",
+     "category": "@aiposthub",
+     "page": "instagram/014-89-的企業主管說-過去三年-AI-沒讓生產力變高.html",
+     "md": "instagram/014-89-的企業主管說-過去三年-AI-沒讓生產力變高.md"
+    },
+    {
+     "title": "男人只有告別奴相才能征服世界和女人",
+     "url": "https://www.instagram.com/reel/DhH_h9OP319/",
+     "date": "2026-12-19",
+     "summary": "帖子提出男人只有告别奴相，才能征服世界和女人，围绕认知、强者思维与情感关系展开。",
+     "category": "@jason_xie1",
+     "page": "instagram/015-男人只有告別奴相才能征服世界和女人.html",
+     "md": "instagram/015-男人只有告別奴相才能征服世界和女人.md"
+    },
+    {
+     "title": "媽媽和兒子講電話，說要生雙胞胎了，兩個人的聲音都是 AI",
+     "url": "https://www.instagram.com/reel/DhH5yA2CTZp/",
+     "date": "2026-12-19",
+     "summary": "介绍免费开源可商用的AI配音模型Caramel-2，可在苹果芯片MacBook离线运行，模拟自然停顿与笑声。",
+     "category": "@aiposthub",
+     "page": "instagram/016-媽媽和兒子講電話-說要生雙胞胎了-兩個人的聲音都是-AI.html",
+     "md": "instagram/016-媽媽和兒子講電話-說要生雙胞胎了-兩個人的聲音都是-AI.md"
+    },
+    {
+     "title": "《万妖城怪谈》第三话｜我家闹人了👻",
+     "url": "https://www.instagram.com/reel/DhH2a6KPADz/",
+     "date": "2026-12-19",
+     "summary": "AI国风动画《万妖城怪谈》第三话“我家闹人了”，讲张大宝六岁称床底有鬼，二十六年后那只鬼竟去报案。",
+     "category": "@gskh00799",
+     "page": "instagram/017-万妖城怪谈-第三话-我家闹人了.html",
+     "md": "instagram/017-万妖城怪谈-第三话-我家闹人了.md"
+    },
+    {
+     "title": "Comment “Tricks” and I’ll send you 200 codes 👇",
+     "url": "https://www.instagram.com/reel/DhH1u5YBUDZ/",
+     "date": "2026-12-18",
+     "summary": "帖子以 AI 与 ChatGPT 为主题，邀请用户评论领取 200 个 codes。",
+     "category": "@mavgpt",
+     "page": "instagram/018-Comment-Tricks-and-I-ll-send-you-200-codes.html",
+     "md": "instagram/018-Comment-Tricks-and-I-ll-send-you-200-codes.md"
+    },
+    {
+     "title": "《木叶夜行｜师徒篇》🍃",
+     "url": "https://www.instagram.com/reel/DhHortVIN2u/",
+     "date": "2026-12-18",
+     "summary": "AI二创《木叶夜行｜师徒篇》围绕师徒选择展开，询问观众想跟自来也修行还是加入卡卡西的第七班。",
+     "category": "@gskh00799",
+     "page": "instagram/019-木叶夜行-师徒篇.html",
+     "md": "instagram/019-木叶夜行-师徒篇.md"
+    },
+    {
+     "title": "開視訊會議分享螢幕，畫面上的護照號碼自動變黑，別人完全看不到",
+     "url": "https://www.instagram.com/reel/DhHon0MjNi6/",
+     "date": "2026-12-18",
+     "summary": "17岁作者开发的Blink模型能在屏幕分享时即时遮蔽密码、地址等敏感信息，且只在本地电脑运行。",
+     "category": "@aiposthub",
+     "page": "instagram/020-開視訊會議分享螢幕-畫面上的護照號碼自動變黑-別人完全看不到.html",
+     "md": "instagram/020-開視訊會議分享螢幕-畫面上的護照號碼自動變黑-別人完全看不到.md"
+    },
+    {
+     "title": "Comment “Sell” and I’ll send you all the prompts 👇",
+     "url": "https://www.instagram.com/reel/DhHhU65B7-c/",
+     "date": "2026-12-18",
+     "summary": "帖子以用 AI 赚钱和在 Facebook Marketplace 清理闲置为主题，邀请评论领取 prompts。",
+     "category": "@mavgpt",
+     "page": "instagram/021-Comment-Sell-and-I-ll-send-you-all-the-prompts.html",
+     "md": "instagram/021-Comment-Sell-and-I-ll-send-you-all-the-prompts.md"
+    },
+    {
+     "title": "Comment “Tools” and I’ll send you my full list 👇",
+     "url": "https://www.instagram.com/reel/DhHhPTyh-hP/",
+     "date": "2026-12-18",
+     "summary": "帖子分享 AI 工具清单，涉及 ChatGPT、Claude 与效率提升，邀请评论领取完整列表。",
+     "category": "@mavgpt",
+     "page": "instagram/022-Comment-Tools-and-I-ll-send-you-my-full-list.html",
+     "md": "instagram/022-Comment-Tools-and-I-ll-send-you-my-full-list.md"
+    },
+    {
+     "title": "Comment “Messages” and I’ll send you the setup guide 👇",
+     "url": "https://www.instagram.com/reel/DhHhcgKh2YD/",
+     "date": "2026-12-18",
+     "summary": "帖子介绍与 ChatGPT、Apple Messages 相关的 AI 工具设置，邀请评论领取设置指南。",
+     "category": "@mavgpt",
+     "page": "instagram/023-Comment-Messages-and-I-ll-send-you-the-setup-guide.html",
+     "md": "instagram/023-Comment-Messages-and-I-ll-send-you-the-setup-guide.md"
+    },
+    {
+     "title": "Comment “Gift” and I’ll send you all the prompts 👇",
+     "url": "https://www.instagram.com/reel/DhHhGy-hjYx/",
+     "date": "2026-12-18",
+     "summary": "@mavgpt 邀请用户评论“Gift”，承诺发送全部 prompts，主题涉及 AI、ChatGPT 与礼物创意。",
+     "category": "@mavgpt",
+     "page": "instagram/024-Comment-Gift-and-I-ll-send-you-all-the-prompts.html",
+     "md": "instagram/024-Comment-Gift-and-I-ll-send-you-all-the-prompts.md"
+    },
+    {
+     "title": "Comment “Update” and I’ll send you 10 more 👇",
+     "url": "https://www.instagram.com/reel/DhHbw7Iyv7s/",
+     "date": "2026-12-18",
+     "summary": "@mavgpt 邀请用户评论“Update”，承诺再发送 10 个相关内容，主题为 AI 与 Claude。",
+     "category": "@mavgpt",
+     "page": "instagram/025-Comment-Update-and-I-ll-send-you-10-more.html",
+     "md": "instagram/025-Comment-Update-and-I-ll-send-you-10-more.md"
+    },
+    {
+     "title": "Comment “Tricks” and I’ll send you 200 more codes 👇",
+     "url": "https://www.instagram.com/reel/DhHbowQSMQi/",
+     "date": "2026-12-18",
+     "summary": "@mavgpt 邀请用户评论“Tricks”，承诺发送 200 个更多 codes，主题为 AI 与 ChatGPT 技巧。",
+     "category": "@mavgpt",
+     "page": "instagram/026-Comment-Tricks-and-I-ll-send-you-200-more-codes.html",
+     "md": "instagram/026-Comment-Tricks-and-I-ll-send-you-200-more-codes.md"
+    },
+    {
+     "title": "Comment “Install” and I’ll send you the full setup 👇",
+     "url": "https://www.instagram.com/reel/DhHatEHhinf/",
+     "date": "2026-12-18",
+     "summary": "@mavgpt 邀请用户评论“Install”，承诺发送完整 setup，主题为 AI 与 ChatGPT 插件。",
+     "category": "@mavgpt",
+     "page": "instagram/027-Comment-Install-and-I-ll-send-you-the-full-setup.html",
+     "md": "instagram/027-Comment-Install-and-I-ll-send-you-the-full-setup.md"
+    },
+    {
+     "title": "Comment “Edit” and I’ll send you the full guide 👇",
+     "url": "https://www.instagram.com/reel/DhHaxupB4qX/",
+     "date": "2026-12-18",
+     "summary": "@mavgpt 邀请用户评论“Edit”，承诺发送完整 guide，主题为 AI 与 Claude。",
+     "category": "@mavgpt",
+     "page": "instagram/028-Comment-Edit-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/028-Comment-Edit-and-I-ll-send-you-the-full-guide.md"
+    },
+    {
+     "title": "這不是掌機，是 Obsidian 手機版的新「遊戲手把」。",
+     "url": "https://www.instagram.com/reel/DhHa-9XjLOV/",
+     "date": "2026-12-18",
+     "summary": "Obsidian 1.16抢先版手机版改为原生界面，新增Markdown游戏手把，并支持手写、扫描存入同一笔记。",
+     "category": "@aiposthub",
+     "page": "instagram/029-這不是掌機-是-Obsidian-手機版的新-遊戲手把.html",
+     "md": "instagram/029-這不是掌機-是-Obsidian-手機版的新-遊戲手把.md"
+    },
+    {
+     "title": "TO ME MY AGENTS",
+     "url": "https://www.instagram.com/reel/DhHWFbYot4R/",
+     "date": "2026-12-18",
+     "summary": "这条帖子以 Valorant 的特工为主题，文案写道“TO ME MY AGENTS”，并标注了 #valorant 话题标签。",
+     "category": "@vm_radiant7",
+     "page": "instagram/030-TO-ME-MY-AGENTS.html",
+     "md": "instagram/030-TO-ME-MY-AGENTS.md"
+    },
+    {
+     "title": "《木叶夜行｜挚友篇》🤝",
+     "url": "https://www.instagram.com/reel/DhHNNXPh5Lu/",
+     "date": "2026-12-18",
+     "summary": "AI二创《木叶夜行｜挚友篇》讲述鸣人与我爱罗从对手成为挚友的历程，并询问观众最喜欢哪一对挚友。",
+     "category": "@gskh00799",
+     "page": "instagram/031-木叶夜行-挚友篇.html",
+     "md": "instagram/031-木叶夜行-挚友篇.md"
+    },
+    {
+     "title": "這台熱水器裡面，裝了兩張 RTX 4090 顯示卡",
+     "url": "https://www.instagram.com/reel/DhHNJlBDuv1/",
+     "date": "2026-12-18",
+     "summary": "Superheat试作热水器I2C内置两张RTX 4090，用运行AI产生的热烧洗澡水，也可出租算力。",
+     "category": "@aiposthub",
+     "page": "instagram/032-這台熱水器裡面-裝了兩張-RTX-4090-顯示卡.html",
+     "md": "instagram/032-這台熱水器裡面-裝了兩張-RTX-4090-顯示卡.md"
+    },
     {
      "title": "這台機器人在一間從沒去過的公寓，自己做了一道菜，26 分鐘都沒有人遙控",
      "url": "https://www.instagram.com/reel/DhG_dwMmegm/",
      "date": "2026-12-18",
      "summary": "Physical Intelligence新模型π₁让机器人在陌生公寓无人遥控26分钟独立做菜，并能执行多种任务。",
      "category": "@aiposthub",
-     "page": "instagram/001-這台機器人在一間從沒去過的公寓-自己做了一道菜-26-分鐘都沒有人遙控.html",
-     "md": "instagram/001-這台機器人在一間從沒去過的公寓-自己做了一道菜-26-分鐘都沒有人遙控.md"
+     "page": "instagram/033-這台機器人在一間從沒去過的公寓-自己做了一道菜-26-分鐘都沒有人遙控.html",
+     "md": "instagram/033-這台機器人在一間從沒去過的公寓-自己做了一道菜-26-分鐘都沒有人遙控.md"
     },
     {
      "title": "《万妖城怪谈》第四话｜你看我像啥？🪙",
@@ -7262,8 +7550,8 @@
      "date": "2026-12-18",
      "summary": "《万妖城怪谈》第四话讲黄鼠狼讨封，张大宝随口封其为财神，三天后雷公多了四百个同行。",
      "category": "@gskh00799",
-     "page": "instagram/002-万妖城怪谈-第四话-你看我像啥.html",
-     "md": "instagram/002-万妖城怪谈-第四话-你看我像啥.md"
+     "page": "instagram/034-万妖城怪谈-第四话-你看我像啥.html",
+     "md": "instagram/034-万妖城怪谈-第四话-你看我像啥.md"
     },
     {
      "title": "《海贼王｜卡普 VS 赤犬》🔥",
@@ -7271,8 +7559,8 @@
      "date": "2026-12-18",
      "summary": "《海贼王｜卡普 VS 赤犬》AI二创，设想战国未拦住卡普时的对决，呈现粉丝多年脑补之战。",
      "category": "@gskh00799",
-     "page": "instagram/003-海贼王-卡普-VS-赤犬.html",
-     "md": "instagram/003-海贼王-卡普-VS-赤犬.md"
+     "page": "instagram/035-海贼王-卡普-VS-赤犬.html",
+     "md": "instagram/035-海贼王-卡普-VS-赤犬.md"
     },
     {
      "title": "Comment “Customer” and I’ll send you the free skill 👇",
@@ -7280,8 +7568,8 @@
      "date": "2026-12-18",
      "summary": "介绍用Claude免费技能Lead Finder刷社交媒体找客户，并自动生成私信话术的方法。",
      "category": "@mavgpt",
-     "page": "instagram/004-Comment-Customer-and-I-ll-send-you-the-free-skill.html",
-     "md": "instagram/004-Comment-Customer-and-I-ll-send-you-the-free-skill.md"
+     "page": "instagram/036-Comment-Customer-and-I-ll-send-you-the-free-skill.html",
+     "md": "instagram/036-Comment-Customer-and-I-ll-send-you-the-free-skill.md"
     },
     {
      "title": "做筆記軟體的人，自己平常怎麼記筆記？",
@@ -7289,8 +7577,8 @@
      "date": "2026-12-18",
      "summary": "介绍Obsidian执行长kepano的笔记库模板，并推广结合Claude归档的Skill Shot 31课程。",
      "category": "@aiposthub",
-     "page": "instagram/005-做筆記軟體的人-自己平常怎麼記筆記.html",
-     "md": "instagram/005-做筆記軟體的人-自己平常怎麼記筆記.md"
+     "page": "instagram/037-做筆記軟體的人-自己平常怎麼記筆記.html",
+     "md": "instagram/037-做筆記軟體的人-自己平常怎麼記筆記.md"
     },
     {
      "title": "《木叶夜行｜父子篇》🧡",
@@ -7298,8 +7586,8 @@
      "date": "2026-12-18",
      "summary": "《木叶夜行｜父子篇》AI二创，感慨长大后走路的样子越来越像父亲，并询问哪对父子最像。",
      "category": "@gskh00799",
-     "page": "instagram/006-木叶夜行-父子篇.html",
-     "md": "instagram/006-木叶夜行-父子篇.md"
+     "page": "instagram/038-木叶夜行-父子篇.html",
+     "md": "instagram/038-木叶夜行-父子篇.md"
     },
     {
      "title": "他叫 AI 做一款打蟑螂的遊戲，場景就是他自己的房間",
@@ -7307,8 +7595,8 @@
      "date": "2026-12-18",
      "summary": "实况主Asmongold用Codex做出以自己房间为场景的打蟑螂游戏《Roach Raid》。",
      "category": "@aiposthub",
-     "page": "instagram/007-他叫-AI-做一款打蟑螂的遊戲-場景就是他自己的房間.html",
-     "md": "instagram/007-他叫-AI-做一款打蟑螂的遊戲-場景就是他自己的房間.md"
+     "page": "instagram/039-他叫-AI-做一款打蟑螂的遊戲-場景就是他自己的房間.html",
+     "md": "instagram/039-他叫-AI-做一款打蟑螂的遊戲-場景就是他自己的房間.md"
     },
     {
      "title": "《海贼王｜路飞 VS 路奇》😂",
@@ -7316,8 +7604,8 @@
      "date": "2026-12-18",
      "summary": "《海贼王｜路飞 VS 路奇》AI二创，对比上次路飞拼到站不起来与这次笑着开五档的重逢。",
      "category": "@gskh00799",
-     "page": "instagram/008-海贼王-路飞-VS-路奇.html",
-     "md": "instagram/008-海贼王-路飞-VS-路奇.md"
+     "page": "instagram/040-海贼王-路飞-VS-路奇.html",
+     "md": "instagram/040-海贼王-路飞-VS-路奇.md"
     },
     {
      "title": "他話還沒講完，AI 就直接插嘴，說他術語太多",
@@ -7325,8 +7613,8 @@
      "date": "2026-12-18",
      "summary": "介绍Google的Gemini Live Duplex 1，可边看边听边讲，甚至主动插嘴纠错。",
      "category": "@aiposthub",
-     "page": "instagram/009-他話還沒講完-AI-就直接插嘴-說他術語太多.html",
-     "md": "instagram/009-他話還沒講完-AI-就直接插嘴-說他術語太多.md"
+     "page": "instagram/041-他話還沒講完-AI-就直接插嘴-說他術語太多.html",
+     "md": "instagram/041-他話還沒講完-AI-就直接插嘴-說他術語太多.md"
     },
     {
      "title": "成功路上必需要過的三個劫",
@@ -7334,8 +7622,8 @@
      "date": "2026-12-18",
      "summary": "帖子以“成功路上必须要过的三个劫”为题，属认知提升与强者思维类内容。",
      "category": "@jason_xie1",
-     "page": "instagram/010-成功路上必需要過的三個劫.html",
-     "md": "instagram/010-成功路上必需要過的三個劫.md"
+     "page": "instagram/042-成功路上必需要過的三個劫.html",
+     "md": "instagram/042-成功路上必需要過的三個劫.md"
     },
     {
      "title": "《木叶夜行｜战争序幕04》🌙",
@@ -7343,8 +7631,8 @@
      "date": "2026-12-18",
      "summary": "《木叶夜行｜战争序幕04》AI二创，让自来也和大蛇丸再度同框，设想重选一次结局是否改变。",
      "category": "@gskh00799",
-     "page": "instagram/011-木叶夜行-战争序幕04.html",
-     "md": "instagram/011-木叶夜行-战争序幕04.md"
+     "page": "instagram/043-木叶夜行-战争序幕04.html",
+     "md": "instagram/043-木叶夜行-战争序幕04.md"
     },
     {
      "title": "《睡前怪谈｜今晚，影子值夜班》🌙",
@@ -7352,8 +7640,8 @@
      "date": "2026-12-18",
      "summary": "《睡前怪谈｜今晚，影子值夜班》讲小孩熟睡时墙上影子坐起，并提示留意床头娃娃的反转细节。",
      "category": "@gskh00799",
-     "page": "instagram/012-睡前怪谈-今晚-影子值夜班.html",
-     "md": "instagram/012-睡前怪谈-今晚-影子值夜班.md"
+     "page": "instagram/044-睡前怪谈-今晚-影子值夜班.html",
+     "md": "instagram/044-睡前怪谈-今晚-影子值夜班.md"
     },
     {
      "title": "留言「吊飾」，我把規格和價格整理傳給你。",
@@ -7361,8 +7649,8 @@
      "date": "2026-12-18",
      "summary": "介绍宏达电随身AI吊饰VIVEE的规格、售价与实测表现，并对比Meta同类装置。",
      "category": "@aiposthub",
-     "page": "instagram/013-留言-吊飾-我把規格和價格整理傳給你.html",
-     "md": "instagram/013-留言-吊飾-我把規格和價格整理傳給你.md"
+     "page": "instagram/045-留言-吊飾-我把規格和價格整理傳給你.html",
+     "md": "instagram/045-留言-吊飾-我把規格和價格整理傳給你.md"
     },
     {
      "title": "《海贼王｜白胡子 VS 赤犬》🔥",
@@ -7370,8 +7658,8 @@
      "date": "2026-12-18",
      "summary": "《海贼王｜白胡子 VS 赤犬》AI二创，称这一拳是老爹替艾斯打的，并问全盛时期谁能站到最后。",
      "category": "@gskh00799",
-     "page": "instagram/014-海贼王-白胡子-VS-赤犬.html",
-     "md": "instagram/014-海贼王-白胡子-VS-赤犬.md"
+     "page": "instagram/046-海贼王-白胡子-VS-赤犬.html",
+     "md": "instagram/046-海贼王-白胡子-VS-赤犬.md"
     },
     {
      "title": "攝影機要自動跟著人拍，原廠授權一台 800 美元，他乾脆自己做一套",
@@ -7379,8 +7667,8 @@
      "date": "2026-12-17",
      "summary": "Jake Gosselin用Claude Code低成本自制摄影机自动追踪及教会影音工具，并免费开源。",
      "category": "@aiposthub",
-     "page": "instagram/015-攝影機要自動跟著人拍-原廠授權一台-800-美元-他乾脆自己做一套.html",
-     "md": "instagram/015-攝影機要自動跟著人拍-原廠授權一台-800-美元-他乾脆自己做一套.md"
+     "page": "instagram/047-攝影機要自動跟著人拍-原廠授權一台-800-美元-他乾脆自己做一套.html",
+     "md": "instagram/047-攝影機要自動跟著人拍-原廠授權一台-800-美元-他乾脆自己做一套.md"
     },
     {
      "title": "《木叶夜行｜战争序幕03》🔥",
@@ -7388,8 +7676,8 @@
      "date": "2026-12-17",
      "summary": "《木叶夜行｜战争序幕03》AI二创，以志乃出场勾起回忆，询问谁记得他第一次登场的样子。",
      "category": "@gskh00799",
-     "page": "instagram/016-木叶夜行-战争序幕03.html",
-     "md": "instagram/016-木叶夜行-战争序幕03.md"
+     "page": "instagram/048-木叶夜行-战争序幕03.html",
+     "md": "instagram/048-木叶夜行-战争序幕03.md"
     },
     {
      "title": "《宝可梦｜甲贺忍蛙 VS 喷火龙》💧🔥",
@@ -7397,8 +7685,8 @@
      "date": "2026-12-17",
      "summary": "非官方二创的宝可梦对决短片，甲贺忍蛙对阵喷火龙，并质疑只看水克火属性判断胜负。",
      "category": "@gskh00799",
-     "page": "instagram/017-宝可梦-甲贺忍蛙-VS-喷火龙.html",
-     "md": "instagram/017-宝可梦-甲贺忍蛙-VS-喷火龙.md"
+     "page": "instagram/049-宝可梦-甲贺忍蛙-VS-喷火龙.html",
+     "md": "instagram/049-宝可梦-甲贺忍蛙-VS-喷火龙.md"
     },
     {
      "title": "《AI打戏｜一棍劈开漫天火光》🔥",
@@ -7406,8 +7694,8 @@
      "date": "2026-12-17",
      "summary": "Kling 4.5制作的AI国风打戏，突出长棍劈开漫天火光的瞬间与压迫感。",
      "category": "@gskh00799",
-     "page": "instagram/018-AI打戏-一棍劈开漫天火光.html",
-     "md": "instagram/018-AI打戏-一棍劈开漫天火光.md"
+     "page": "instagram/050-AI打戏-一棍劈开漫天火光.html",
+     "md": "instagram/050-AI打戏-一棍劈开漫天火光.md"
     },
     {
      "title": "《AI打戏｜这一拳，画风都变了》👊",
@@ -7415,8 +7703,8 @@
      "date": "2026-12-17",
      "summary": "Kling 4.5制作的45秒AI打戏短片，两人对打中连画风都发生变化。",
      "category": "@gskh00799",
-     "page": "instagram/019-AI打戏-这一拳-画风都变了.html",
-     "md": "instagram/019-AI打戏-这一拳-画风都变了.md"
+     "page": "instagram/051-AI打戏-这一拳-画风都变了.html",
+     "md": "instagram/051-AI打戏-这一拳-画风都变了.md"
     },
     {
      "title": "全公司只有一個人會修 Wi-Fi，經理把他開除了。",
@@ -7424,8 +7712,8 @@
      "date": "2026-12-17",
      "summary": "用Manus Creative Studio只重做AI短剧最后一镜，生成机甲、金龙、保镖三种结局。",
      "category": "@aiposthub",
-     "page": "instagram/020-全公司只有一個人會修-Wi-Fi-經理把他開除了.html",
-     "md": "instagram/020-全公司只有一個人會修-Wi-Fi-經理把他開除了.md"
+     "page": "instagram/052-全公司只有一個人會修-Wi-Fi-經理把他開除了.html",
+     "md": "instagram/052-全公司只有一個人會修-Wi-Fi-經理把他開除了.md"
     },
     {
      "title": "《火影忍者｜小李 VS 我爱罗》🔥",
@@ -7433,8 +7721,8 @@
      "date": "2026-12-17",
      "summary": "非官方AI二创重现《火影忍者》中忍考试小李对战我爱罗，唤起摘下负重的经典记忆。",
      "category": "@gskh00799",
-     "page": "instagram/021-火影忍者-小李-VS-我爱罗.html",
-     "md": "instagram/021-火影忍者-小李-VS-我爱罗.md"
+     "page": "instagram/053-火影忍者-小李-VS-我爱罗.html",
+     "md": "instagram/053-火影忍者-小李-VS-我爱罗.md"
     },
     {
      "title": "這雙機器手會自己彈鋼琴，它學的是一段人彈琴的影片",
@@ -7442,8 +7730,8 @@
      "date": "2026-12-17",
      "summary": "Persim Labs机器手通过观看人类影片学习弹钢琴等动作，示范影片获大量观看。",
      "category": "@aiposthub",
-     "page": "instagram/022-這雙機器手會自己彈鋼琴-它學的是一段人彈琴的影片.html",
-     "md": "instagram/022-這雙機器手會自己彈鋼琴-它學的是一段人彈琴的影片.md"
+     "page": "instagram/054-這雙機器手會自己彈鋼琴-它學的是一段人彈琴的影片.html",
+     "md": "instagram/054-這雙機器手會自己彈鋼琴-它學的是一段人彈琴的影片.md"
     },
     {
      "title": "Comment “YouTube” and I’ll send you the full guide 👇",
@@ -7451,8 +7739,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“YouTube”获取完整指南，主题为用Claude技能做YouTube。",
      "category": "@mavgpt",
-     "page": "instagram/023-Comment-YouTube-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/023-Comment-YouTube-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/055-Comment-YouTube-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/055-Comment-YouTube-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "Comment “YouTube” and I’ll send you the full setup 👇",
@@ -7460,8 +7748,8 @@
      "date": "2026-12-17",
      "summary": "介绍可连接Claude到YouTube频道的免费YouTube agent技能组，共11项，可规划并撰写频道内容。",
      "category": "@mavgpt",
-     "page": "instagram/024-Comment-YouTube-and-I-ll-send-you-the-full-setup.html",
-     "md": "instagram/024-Comment-YouTube-and-I-ll-send-you-the-full-setup.md"
+     "page": "instagram/056-Comment-YouTube-and-I-ll-send-you-the-full-setup.html",
+     "md": "instagram/056-Comment-YouTube-and-I-ll-send-you-the-full-setup.md"
     },
     {
      "title": "Comment “Invest” and I’ll send you the exact setup 👇",
@@ -7469,8 +7757,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“Invest”获取具体设置，主题为用Claude进行投资。",
      "category": "@mavgpt",
-     "page": "instagram/025-Comment-Invest-and-I-ll-send-you-the-exact-setup.html",
-     "md": "instagram/025-Comment-Invest-and-I-ll-send-you-the-exact-setup.md"
+     "page": "instagram/057-Comment-Invest-and-I-ll-send-you-the-exact-setup.html",
+     "md": "instagram/057-Comment-Invest-and-I-ll-send-you-the-exact-setup.md"
     },
     {
      "title": "Comment “Human” and I’ll send you the link 👇",
@@ -7478,8 +7766,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“Human”获取链接，主题涉及AI、Claude与humanize。",
      "category": "@mavgpt",
-     "page": "instagram/026-Comment-Human-and-I-ll-send-you-the-link.html",
-     "md": "instagram/026-Comment-Human-and-I-ll-send-you-the-link.md"
+     "page": "instagram/058-Comment-Human-and-I-ll-send-you-the-link.html",
+     "md": "instagram/058-Comment-Human-and-I-ll-send-you-the-link.md"
     },
     {
      "title": "Comment “Tricks” and I’ll send you the full guide 👇",
@@ -7487,8 +7775,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“Tricks”以获取完整指南，主题涉及AI、ChatGPT与secret codes。",
      "category": "@mavgpt",
-     "page": "instagram/027-Comment-Tricks-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/027-Comment-Tricks-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/059-Comment-Tricks-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/059-Comment-Tricks-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "Comment “Upgrade” and I’ll send you the link 👇",
@@ -7496,8 +7784,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“Upgrade”以获取链接，主题涉及AI与Claude。",
      "category": "@mavgpt",
-     "page": "instagram/028-Comment-Upgrade-and-I-ll-send-you-the-link.html",
-     "md": "instagram/028-Comment-Upgrade-and-I-ll-send-you-the-link.md"
+     "page": "instagram/060-Comment-Upgrade-and-I-ll-send-you-the-link.html",
+     "md": "instagram/060-Comment-Upgrade-and-I-ll-send-you-the-link.md"
     },
     {
      "title": "Comment “Codes” and I’ll send you 200 more 👇",
@@ -7505,8 +7793,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“Codes”以再获取200个，主题涉及AI、Claude与secret codes。",
      "category": "@mavgpt",
-     "page": "instagram/029-Comment-Codes-and-I-ll-send-you-200-more.html",
-     "md": "instagram/029-Comment-Codes-and-I-ll-send-you-200-more.md"
+     "page": "instagram/061-Comment-Codes-and-I-ll-send-you-200-more.html",
+     "md": "instagram/061-Comment-Codes-and-I-ll-send-you-200-more.md"
     },
     {
      "title": "這隻毛絨角色從街上走進水裡，再一路走到月球，整段都是 AI 做的",
@@ -7514,8 +7802,8 @@
      "date": "2026-12-17",
      "summary": "Meta发布Muse Video 2，展示毛绒角色从街道入水至月球的AI生成示范片。",
      "category": "@aiposthub",
-     "page": "instagram/030-這隻毛絨角色從街上走進水裡-再一路走到月球-整段都是-AI-做的.html",
-     "md": "instagram/030-這隻毛絨角色從街上走進水裡-再一路走到月球-整段都是-AI-做的.md"
+     "page": "instagram/062-這隻毛絨角色從街上走進水裡-再一路走到月球-整段都是-AI-做的.html",
+     "md": "instagram/062-這隻毛絨角色從街上走進水裡-再一路走到月球-整段都是-AI-做的.md"
     },
     {
      "title": "\\ 溫馨提醒 /",
@@ -7523,8 +7811,8 @@
      "date": "2026-12-17",
      "summary": "提醒处理机敏资料时不要使用 Codex 的 Skydive，因为它会持续录制屏幕。",
      "category": "@nuva.now",
-     "page": "instagram/031-溫馨提醒.html",
-     "md": "instagram/031-溫馨提醒.md"
+     "page": "instagram/063-溫馨提醒.html",
+     "md": "instagram/063-溫馨提醒.md"
     },
     {
      "title": "6 個 AI 花 4.5 小時，畫完一棟 8 層辦公大樓的水電空調圖",
@@ -7532,8 +7820,8 @@
      "date": "2026-12-17",
      "summary": "介绍Solvaix用6个Claude Opus 5.5分工4.5小时绘出8层办公楼水电空调图，并以专职AI挑错、迭代清零问题，建议人工最终确认。",
      "category": "@aiposthub",
-     "page": "instagram/032-6-個-AI-花-4-5-小時-畫完一棟-8-層辦公大樓的水電空調圖.html",
-     "md": "instagram/032-6-個-AI-花-4-5-小時-畫完一棟-8-層辦公大樓的水電空調圖.md"
+     "page": "instagram/064-6-個-AI-花-4-5-小時-畫完一棟-8-層辦公大樓的水電空調圖.html",
+     "md": "instagram/064-6-個-AI-花-4-5-小時-畫完一棟-8-層辦公大樓的水電空調圖.md"
     },
     {
      "title": "《火影脑洞｜鸣人地板下的秘密》👀",
@@ -7541,8 +7829,8 @@
      "date": "2026-12-17",
      "summary": "火影AI二创短片：纲手上门找鸣人，却发现秘密藏在其地板下，引发搞笑悬念。",
      "category": "@gskh00799",
-     "page": "instagram/033-火影脑洞-鸣人地板下的秘密.html",
-     "md": "instagram/033-火影脑洞-鸣人地板下的秘密.md"
+     "page": "instagram/065-火影脑洞-鸣人地板下的秘密.html",
+     "md": "instagram/065-火影脑洞-鸣人地板下的秘密.md"
     },
     {
      "title": "Comment “Meta” and I’ll send you access 👇",
@@ -7550,8 +7838,8 @@
      "date": "2026-12-17",
      "summary": "帖子引导评论“Meta”以获取访问权限，主题涉及AI、Meta与Muse等。",
      "category": "@mavgpt",
-     "page": "instagram/034-Comment-Meta-and-I-ll-send-you-access.html",
-     "md": "instagram/034-Comment-Meta-and-I-ll-send-you-access.md"
+     "page": "instagram/066-Comment-Meta-and-I-ll-send-you-access.html",
+     "md": "instagram/066-Comment-Meta-and-I-ll-send-you-access.md"
     },
     {
      "title": "Comment “Meta” and I’ll send you the full setup 👇",
@@ -7559,8 +7847,8 @@
      "date": "2026-12-17",
      "summary": "引导评论“Meta”获取完整设置，主题为 Higgsfield 与 Muse 的 AI 视频。",
      "category": "@mavgpt",
-     "page": "instagram/035-Comment-Meta-and-I-ll-send-you-the-full-setup.html",
-     "md": "instagram/035-Comment-Meta-and-I-ll-send-you-the-full-setup.md"
+     "page": "instagram/067-Comment-Meta-and-I-ll-send-you-the-full-setup.html",
+     "md": "instagram/067-Comment-Meta-and-I-ll-send-you-the-full-setup.md"
     },
     {
      "title": "Comment “Meta” and I’ll send you the discount 👇",
@@ -7568,8 +7856,8 @@
      "date": "2026-12-17",
      "summary": "引导评论“Meta”获取折扣，主题为 Meta 与 Higgsfield 的 AI 模型视频。",
      "category": "@mavgpt",
-     "page": "instagram/036-Comment-Meta-and-I-ll-send-you-the-discount.html",
-     "md": "instagram/036-Comment-Meta-and-I-ll-send-you-the-discount.md"
+     "page": "instagram/068-Comment-Meta-and-I-ll-send-you-the-discount.html",
+     "md": "instagram/068-Comment-Meta-and-I-ll-send-you-the-discount.md"
     },
     {
      "title": "Comment “Meta” and I’ll send you the link 👇",
@@ -7577,8 +7865,8 @@
      "date": "2026-12-17",
      "summary": "介绍 Meta 新发布的 Muse Video 2，称其为全球第一的 AI 视频模型，现已上线 Higgsfield。",
      "category": "@mavgpt",
-     "page": "instagram/037-Comment-Meta-and-I-ll-send-you-the-link.html",
-     "md": "instagram/037-Comment-Meta-and-I-ll-send-you-the-link.md"
+     "page": "instagram/069-Comment-Meta-and-I-ll-send-you-the-link.html",
+     "md": "instagram/069-Comment-Meta-and-I-ll-send-you-the-link.md"
     },
     {
      "title": "Comment “Money” and I’ll send you the full guide 👇",
@@ -7586,8 +7874,8 @@
      "date": "2026-12-17",
      "summary": "引导评论“Money”获取完整指南，主题为 AI 与 ChatGPT。",
      "category": "@mavgpt",
-     "page": "instagram/038-Comment-Money-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/038-Comment-Money-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/070-Comment-Money-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/070-Comment-Money-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "《火影脑洞｜一袋米扛几楼》🍚",
@@ -7595,8 +7883,8 @@
      "date": "2026-12-17",
      "summary": "火影AI二创玩梗“一袋米扛几楼”，鸣人与佩恩上演谐音对话，勾起观众跟念回忆。",
      "category": "@gskh00799",
-     "page": "instagram/039-火影脑洞-一袋米扛几楼.html",
-     "md": "instagram/039-火影脑洞-一袋米扛几楼.md"
+     "page": "instagram/071-火影脑洞-一袋米扛几楼.html",
+     "md": "instagram/071-火影脑洞-一袋米扛几楼.md"
     },
     {
      "title": "遠離低層次高姿態的女性",
@@ -7604,8 +7892,8 @@
      "date": "2026-12-17",
      "summary": "帖子提出要远离“低层次高姿态的女性”，属情感与强者思维类观点分享。",
      "category": "@jason_xie1",
-     "page": "instagram/040-遠離低層次高姿態的女性.html",
-     "md": "instagram/040-遠離低層次高姿態的女性.md"
+     "page": "instagram/072-遠離低層次高姿態的女性.html",
+     "md": "instagram/072-遠離低層次高姿態的女性.md"
     },
     {
      "title": "這首歌是 AI 做的，還能只改其中一段",
@@ -7613,8 +7901,8 @@
      "date": "2026-12-16",
      "summary": "介绍Google音乐AI Lyria 4，可续写、换曲风与语言并局部修改歌曲，无需整首重做，付费、地区与商用授权需留意。",
      "category": "@aiposthub",
-     "page": "instagram/041-這首歌是-AI-做的-還能只改其中一段.html",
-     "md": "instagram/041-這首歌是-AI-做的-還能只改其中一段.md"
+     "page": "instagram/073-這首歌是-AI-做的-還能只改其中一段.html",
+     "md": "instagram/073-這首歌是-AI-做的-還能只改其中一段.md"
     },
     {
      "title": "《火影脑洞｜鸣人挑战木叶三忍》🔥",
@@ -7622,8 +7910,8 @@
      "date": "2026-12-16",
      "summary": "火影AI二创中，鸣人用影分身挑战木叶三忍，蛤蟆文太意外登场增添看点。",
      "category": "@gskh00799",
-     "page": "instagram/042-火影脑洞-鸣人挑战木叶三忍.html",
-     "md": "instagram/042-火影脑洞-鸣人挑战木叶三忍.md"
+     "page": "instagram/074-火影脑洞-鸣人挑战木叶三忍.html",
+     "md": "instagram/074-火影脑洞-鸣人挑战木叶三忍.md"
     },
     {
      "title": "通勤走路想到點子，不用解鎖，講一句就記下來。",
@@ -7631,8 +7919,8 @@
      "date": "2026-12-16",
      "summary": "介绍Obsidian锁屏语音速记与Claude整理待办灵感，并宣传Skill Shot 31课程，12月31日上线、早鸟至12月24日中午。",
      "category": "@aiposthub",
-     "page": "instagram/043-通勤走路想到點子-不用解鎖-講一句就記下來.html",
-     "md": "instagram/043-通勤走路想到點子-不用解鎖-講一句就記下來.md"
+     "page": "instagram/075-通勤走路想到點子-不用解鎖-講一句就記下來.html",
+     "md": "instagram/075-通勤走路想到點子-不用解鎖-講一句就記下來.md"
     },
     {
      "title": "你以為文件碎掉就安全了？AI 20 分鐘就拼回來",
@@ -7640,8 +7928,8 @@
      "date": "2026-12-16",
      "summary": "介绍thijs用GPT-6.3 Astra在20分钟拼回四份P-4碎纸文件，提醒重要文件应提高碎纸等级、分批处理并尽量不打印。",
      "category": "@aiposthub",
-     "page": "instagram/044-你以為文件碎掉就安全了-AI-20-分鐘就拼回來.html",
-     "md": "instagram/044-你以為文件碎掉就安全了-AI-20-分鐘就拼回來.md"
+     "page": "instagram/076-你以為文件碎掉就安全了-AI-20-分鐘就拼回來.html",
+     "md": "instagram/076-你以為文件碎掉就安全了-AI-20-分鐘就拼回來.md"
     },
     {
      "title": "《火影脑洞｜大蛇丸与雏田》💜",
@@ -7649,8 +7937,8 @@
      "date": "2026-12-16",
      "summary": "火影AI二创抛出选择题：女版大蛇丸与雏田选谁，还调侃有人选一乐大娘。",
      "category": "@gskh00799",
-     "page": "instagram/045-火影脑洞-大蛇丸与雏田.html",
-     "md": "instagram/045-火影脑洞-大蛇丸与雏田.md"
+     "page": "instagram/077-火影脑洞-大蛇丸与雏田.html",
+     "md": "instagram/077-火影脑洞-大蛇丸与雏田.md"
     },
     {
      "title": "Comment “Human” and I’ll send you the full guide 👇",
@@ -7658,8 +7946,8 @@
      "date": "2026-12-16",
      "summary": "介绍让 ChatGPT 写作避开 AI 检测的方法，称可达 0% AI 生成，并引导评论领取完整指南。",
      "category": "@mavgpt",
-     "page": "instagram/046-Comment-Human-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/046-Comment-Human-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/078-Comment-Human-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/078-Comment-Human-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "This is absolutely wild 😳",
@@ -7667,8 +7955,8 @@
      "date": "2026-12-16",
      "summary": "文案仅以“太疯狂了”表达惊叹，主题涉及 AI 与 ChatGPT，未说明具体内容。",
      "category": "@mavgpt",
-     "page": "instagram/047-This-is-absolutely-wild.html",
-     "md": "instagram/047-This-is-absolutely-wild.md"
+     "page": "instagram/079-This-is-absolutely-wild.html",
+     "md": "instagram/079-This-is-absolutely-wild.md"
     },
     {
      "title": "謝謝 @openai 的肯定，skydive 🐮",
@@ -7676,8 +7964,8 @@
      "date": "2026-12-16",
      "summary": "感谢 @openai 的肯定，并提及 skydive，文案未说明具体事项。",
      "category": "@nuva.now",
-     "page": "instagram/048-謝謝-openai-的肯定-skydive.html",
-     "md": "instagram/048-謝謝-openai-的肯定-skydive.md"
+     "page": "instagram/080-謝謝-openai-的肯定-skydive.html",
+     "md": "instagram/080-謝謝-openai-的肯定-skydive.md"
     },
     {
      "title": "《火影脑洞｜我爱罗还是佐助》🧡",
@@ -7685,8 +7973,8 @@
      "date": "2026-12-16",
      "summary": "AI 二创《火影忍者》脑洞内容，设问我爱罗与佐助同时赴约时先走向谁。",
      "category": "@gskh00799",
-     "page": "instagram/049-火影脑洞-我爱罗还是佐助.html",
-     "md": "instagram/049-火影脑洞-我爱罗还是佐助.md"
+     "page": "instagram/081-火影脑洞-我爱罗还是佐助.html",
+     "md": "instagram/081-火影脑洞-我爱罗还是佐助.md"
     },
     {
      "title": "Comment “Truth” and I’ll send you the full prompt 👇",
@@ -7694,8 +7982,8 @@
      "date": "2026-12-16",
      "summary": "引导评论“Truth”领取完整 prompt，主题与 ChatGPT 的 truthmode 相关。",
      "category": "@mavgpt",
-     "page": "instagram/050-Comment-Truth-and-I-ll-send-you-the-full-prompt.html",
-     "md": "instagram/050-Comment-Truth-and-I-ll-send-you-the-full-prompt.md"
+     "page": "instagram/082-Comment-Truth-and-I-ll-send-you-the-full-prompt.html",
+     "md": "instagram/082-Comment-Truth-and-I-ll-send-you-the-full-prompt.md"
     },
     {
      "title": "Comment “Privacy” and I’ll send you the full guide 👇",
@@ -7703,8 +7991,8 @@
      "date": "2026-12-16",
      "summary": "引导评论“Privacy”领取完整指南，主题涉及 AI、ChatGPT 与隐私。",
      "category": "@mavgpt",
-     "page": "instagram/051-Comment-Privacy-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/051-Comment-Privacy-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/083-Comment-Privacy-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/083-Comment-Privacy-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "Comment “Effects” and I’ll send you 200 more 👇",
@@ -7712,8 +8000,8 @@
      "date": "2026-12-16",
      "summary": "引导评论“Effects”领取另外 200 个相关内容，主题涉及 Claude、视频剪辑与 secret codes。",
      "category": "@mavgpt",
-     "page": "instagram/052-Comment-Effects-and-I-ll-send-you-200-more.html",
-     "md": "instagram/052-Comment-Effects-and-I-ll-send-you-200-more.md"
+     "page": "instagram/084-Comment-Effects-and-I-ll-send-you-200-more.html",
+     "md": "instagram/084-Comment-Effects-and-I-ll-send-you-200-more.md"
     },
     {
      "title": "People are now using ChatGPT to put shredded documents back together 😳",
@@ -7721,8 +8009,8 @@
      "date": "2026-12-16",
      "summary": "称人们正用 ChatGPT 拼回碎纸文件，并引导关注更多 ChatGPT 惊人用法。",
      "category": "@mavgpt",
-     "page": "instagram/053-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.html",
-     "md": "instagram/053-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.md"
+     "page": "instagram/085-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.html",
+     "md": "instagram/085-People-are-now-using-ChatGPT-to-put-shredded-documents-back-.md"
     },
     {
      "title": "Craziest ChatGPT use case I’ve ever seen…😳",
@@ -7730,8 +8018,8 @@
      "date": "2026-12-16",
      "summary": "介绍用ChatGPT还原碎纸文件的案例，称GPT-6.3 Astra不到20分钟拼回多份敏感文件。",
      "category": "@mavgpt",
-     "page": "instagram/054-Craziest-ChatGPT-use-case-I-ve-ever-seen.html",
-     "md": "instagram/054-Craziest-ChatGPT-use-case-I-ve-ever-seen.md"
+     "page": "instagram/086-Craziest-ChatGPT-use-case-I-ve-ever-seen.html",
+     "md": "instagram/086-Craziest-ChatGPT-use-case-I-ve-ever-seen.md"
     },
     {
      "title": "Comment “Secrets” and I’ll send you the prompts 👇",
@@ -7739,8 +8027,8 @@
      "date": "2026-12-16",
      "summary": "引导评论“Secrets”以获取提示词，文案未说明提示词的具体内容。",
      "category": "@mavgpt",
-     "page": "instagram/055-Comment-Secrets-and-I-ll-send-you-the-prompts.html",
-     "md": "instagram/055-Comment-Secrets-and-I-ll-send-you-the-prompts.md"
+     "page": "instagram/087-Comment-Secrets-and-I-ll-send-you-the-prompts.html",
+     "md": "instagram/087-Comment-Secrets-and-I-ll-send-you-the-prompts.md"
     },
     {
      "title": "Comment “Human” and I’ll send you the full guide 👇",
@@ -7748,8 +8036,8 @@
      "date": "2026-12-16",
      "summary": "引导评论“Human”以获取完整指南，主题与humanizer相关。",
      "category": "@mavgpt",
-     "page": "instagram/056-Comment-Human-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/056-Comment-Human-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/088-Comment-Human-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/088-Comment-Human-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "《火影脑洞｜佐助变成女生后》😂",
@@ -7757,8 +8045,8 @@
      "date": "2026-12-16",
      "summary": "火影AI二创脑洞：佐助变成女生后，鸣人未开口猪鹿蝶先截胡，邀观众选佐助或雏田。",
      "category": "@gskh00799",
-     "page": "instagram/057-火影脑洞-佐助变成女生后.html",
-     "md": "instagram/057-火影脑洞-佐助变成女生后.md"
+     "page": "instagram/089-火影脑洞-佐助变成女生后.html",
+     "md": "instagram/089-火影脑洞-佐助变成女生后.md"
     },
     {
      "title": "《火影真人版｜第七班全员集合》🍃",
@@ -7766,8 +8054,8 @@
      "date": "2026-12-16",
      "summary": "火影真人版AI二创第七班全员集合，大战在即出发，调侃卡卡西是否还在路上。",
      "category": "@gskh00799",
-     "page": "instagram/058-火影真人版-第七班全员集合.html",
-     "md": "instagram/058-火影真人版-第七班全员集合.md"
+     "page": "instagram/090-火影真人版-第七班全员集合.html",
+     "md": "instagram/090-火影真人版-第七班全员集合.md"
     },
     {
      "title": "13條阿爾法強者心境拆解",
@@ -7775,8 +8063,8 @@
      "date": "2026-12-15",
      "summary": "帖子拆解13条阿尔法强者心境，称其为提升内核必看内容。",
      "category": "@jason_xie1",
-     "page": "instagram/059-13條阿爾法強者心境拆解.html",
-     "md": "instagram/059-13條阿爾法強者心境拆解.md"
+     "page": "instagram/091-13條阿爾法強者心境拆解.html",
+     "md": "instagram/091-13條阿爾法強者心境拆解.md"
     },
     {
      "title": "《我在木叶女大的留学生活14｜长门归来》🔥",
@@ -7784,8 +8072,8 @@
      "date": "2026-12-15",
      "summary": "《我在木叶女大的留学生活》第14集长门归来，抛出半藏反应及想让长门再见谁的问题。",
      "category": "@gskh00799",
-     "page": "instagram/060-我在木叶女大的留学生活14-长门归来.html",
-     "md": "instagram/060-我在木叶女大的留学生活14-长门归来.md"
+     "page": "instagram/092-我在木叶女大的留学生活14-长门归来.html",
+     "md": "instagram/092-我在木叶女大的留学生活14-长门归来.md"
     },
     {
      "title": "Valorant agents' daily life on vacation: What happens to the Valorant agents at the arcade",
@@ -7793,8 +8081,8 @@
      "date": "2026-12-15",
      "summary": "展示Valorant特工度假日常，提问他们在游戏厅会发生什么。",
      "category": "@vm_radiant7",
-     "page": "instagram/061-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.html",
-     "md": "instagram/061-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.md"
+     "page": "instagram/093-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.html",
+     "md": "instagram/093-Valorant-agents-daily-life-on-vacation-What-happens-to-the-V.md"
     },
     {
      "title": "《我在木叶女大的留学生活13｜佩恩登场》🧡",
@@ -7802,8 +8090,8 @@
      "date": "2026-12-15",
      "summary": "《我在木叶女大的留学生活》第13集佩恩登场，以轮回眼为卖点邀观众选接招人选。",
      "category": "@gskh00799",
-     "page": "instagram/062-我在木叶女大的留学生活13-佩恩登场.html",
-     "md": "instagram/062-我在木叶女大的留学生活13-佩恩登场.md"
+     "page": "instagram/094-我在木叶女大的留学生活13-佩恩登场.html",
+     "md": "instagram/094-我在木叶女大的留学生活13-佩恩登场.md"
     },
     {
      "title": "賢者為妻 媚者為妾 蠢惡者為路人",
@@ -7811,8 +8099,8 @@
      "date": "2026-12-15",
      "summary": "帖子以“贤者为妻、媚者为妾、蠢恶者为路人”为题，从古人择偶原则谈男女关系本质。",
      "category": "@jason_xie1",
-     "page": "instagram/063-賢者為妻-媚者為妾-蠢惡者為路人.html",
-     "md": "instagram/063-賢者為妻-媚者為妾-蠢惡者為路人.md"
+     "page": "instagram/095-賢者為妻-媚者為妾-蠢惡者為路人.html",
+     "md": "instagram/095-賢者為妻-媚者為妾-蠢惡者為路人.md"
     },
     {
      "title": "《我在木叶女大的留学生活12｜君麻吕登场》🔥",
@@ -7820,8 +8108,8 @@
      "date": "2026-12-15",
      "summary": "《我在木叶女大的留学生活》第12集君麻吕登场，小李和我爱罗遇上难题，属AI二创短剧。",
      "category": "@gskh00799",
-     "page": "instagram/064-我在木叶女大的留学生活12-君麻吕登场.html",
-     "md": "instagram/064-我在木叶女大的留学生活12-君麻吕登场.md"
+     "page": "instagram/096-我在木叶女大的留学生活12-君麻吕登场.html",
+     "md": "instagram/096-我在木叶女大的留学生活12-君麻吕登场.md"
     },
     {
      "title": "能拿捏頂美的男人一定可以賺到大錢",
@@ -7829,8 +8117,8 @@
      "date": "2026-12-15",
      "summary": "帖子认为能拿捏顶美的男人一定可以赚到大钱，因为两者的心法很多时候互通。",
      "category": "@jason_xie1",
-     "page": "instagram/065-能拿捏頂美的男人一定可以賺到大錢.html",
-     "md": "instagram/065-能拿捏頂美的男人一定可以賺到大錢.md"
+     "page": "instagram/097-能拿捏頂美的男人一定可以賺到大錢.html",
+     "md": "instagram/097-能拿捏頂美的男人一定可以賺到大錢.md"
     },
     {
      "title": "Comment “Wi-Fi” and I’ll send you the setup guide 👇",
@@ -7838,8 +8126,8 @@
      "date": "2026-12-15",
      "summary": "教用Claude Code登录路由器排查Wi-Fi连接设备，并识别、封锁可疑设备以加固网络。",
      "category": "@mavgpt",
-     "page": "instagram/066-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.html",
-     "md": "instagram/066-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.md"
+     "page": "instagram/098-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.html",
+     "md": "instagram/098-Comment-Wi-Fi-and-I-ll-send-you-the-setup-guide.md"
     },
     {
      "title": "《我在木叶女大的留学生活11｜雏田与蛇姨》💜",
@@ -7847,8 +8135,8 @@
      "date": "2026-12-15",
      "summary": "《我在木叶女大的留学生活》第11集雏田与蛇姨同框，对比两人截然不同的气场。",
      "category": "@gskh00799",
-     "page": "instagram/067-我在木叶女大的留学生活11-雏田与蛇姨.html",
-     "md": "instagram/067-我在木叶女大的留学生活11-雏田与蛇姨.md"
+     "page": "instagram/099-我在木叶女大的留学生活11-雏田与蛇姨.html",
+     "md": "instagram/099-我在木叶女大的留学生活11-雏田与蛇姨.md"
     },
     {
      "title": "Comment “Skills” and I’ll send you 20 more 👇",
@@ -7856,8 +8144,8 @@
      "date": "2026-12-15",
      "summary": "帖子以Claude Skills为主题，邀请评论“Skills”领取另外20个相关内容。",
      "category": "@mavgpt",
-     "page": "instagram/068-Comment-Skills-and-I-ll-send-you-20-more.html",
-     "md": "instagram/068-Comment-Skills-and-I-ll-send-you-20-more.md"
+     "page": "instagram/100-Comment-Skills-and-I-ll-send-you-20-more.html",
+     "md": "instagram/100-Comment-Skills-and-I-ll-send-you-20-more.md"
     },
     {
      "title": "Comment “Viral” and I’ll send you the full guide 👇",
@@ -7865,8 +8153,8 @@
      "date": "2026-12-15",
      "summary": "帖子围绕AI与ChatGPT的走红主题，邀请评论“Viral”领取完整指南。",
      "category": "@mavgpt",
-     "page": "instagram/069-Comment-Viral-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/069-Comment-Viral-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/101-Comment-Viral-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/101-Comment-Viral-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "Comment “Resume” and I’ll send you the full guide 👇",
@@ -7874,8 +8162,8 @@
      "date": "2026-12-15",
      "summary": "帖子以AI、ChatGPT与求职简历为主题，邀请评论“Resume”领取完整指南。",
      "category": "@mavgpt",
-     "page": "instagram/070-Comment-Resume-and-I-ll-send-you-the-full-guide.html",
-     "md": "instagram/070-Comment-Resume-and-I-ll-send-you-the-full-guide.md"
+     "page": "instagram/102-Comment-Resume-and-I-ll-send-you-the-full-guide.html",
+     "md": "instagram/102-Comment-Resume-and-I-ll-send-you-the-full-guide.md"
     },
     {
      "title": "Comment “Plugin” and I’ll send you the codes 👇",
@@ -7883,8 +8171,8 @@
      "date": "2026-12-15",
      "summary": "帖子以AI与ChatGPT插件为主题，邀请评论“Plugin”领取相关代码。",
      "category": "@mavgpt",
-     "page": "instagram/071-Comment-Plugin-and-I-ll-send-you-the-codes.html",
-     "md": "instagram/071-Comment-Plugin-and-I-ll-send-you-the-codes.md"
+     "page": "instagram/103-Comment-Plugin-and-I-ll-send-you-the-codes.html",
+     "md": "instagram/103-Comment-Plugin-and-I-ll-send-you-the-codes.md"
     },
     {
      "title": "《我在木叶女大的留学生活10｜辉夜降临》🌕",
@@ -7892,8 +8180,8 @@
      "date": "2026-12-14",
      "summary": "《我在木叶女大的留学生活》第10集辉夜降临，本想读完学期却迎来大筒木辉夜。",
      "category": "@gskh00799",
-     "page": "instagram/072-我在木叶女大的留学生活10-辉夜降临.html",
-     "md": "instagram/072-我在木叶女大的留学生活10-辉夜降临.md"
+     "page": "instagram/104-我在木叶女大的留学生活10-辉夜降临.html",
+     "md": "instagram/104-我在木叶女大的留学生活10-辉夜降临.md"
     },
     {
      "title": "KAY/O Laughing 😅",
@@ -7901,8 +8189,8 @@
      "date": "2026-12-14",
      "summary": "Valorant主题帖子，标题为“KAY/O Laughing”，展示KAY/O大笑相关内容。",
      "category": "@vm_radiant7",
-     "page": "instagram/073-KAY-O-Laughing.html",
-     "md": "instagram/073-KAY-O-Laughing.md"
+     "page": "instagram/105-KAY-O-Laughing.html",
+     "md": "instagram/105-KAY-O-Laughing.md"
     },
     {
      "title": "《我在木叶女大的留学生活09｜凯皇登场》🔥",
@@ -7910,8 +8198,8 @@
      "date": "2026-12-14",
      "summary": "AI短剧《我在木叶女大的留学生活》第09集，凯皇登场对上宇智波斑。",
      "category": "@gskh00799",
-     "page": "instagram/074-我在木叶女大的留学生活09-凯皇登场.html",
-     "md": "instagram/074-我在木叶女大的留学生活09-凯皇登场.md"
+     "page": "instagram/106-我在木叶女大的留学生活09-凯皇登场.html",
+     "md": "instagram/106-我在木叶女大的留学生活09-凯皇登场.md"
     },
     {
      "title": "30+男性如何擺脫性壓抑",
@@ -7919,8 +8207,8 @@
      "date": "2026-12-14",
      "summary": "帖子面向30+男性，讲如何摆脱性压抑，称一条视频讲清并含实际操作与案例分享。",
      "category": "@jason_xie1",
-     "page": "instagram/075-30-男性如何擺脫性壓抑.html",
-     "md": "instagram/075-30-男性如何擺脫性壓抑.md"
+     "page": "instagram/107-30-男性如何擺脫性壓抑.html",
+     "md": "instagram/107-30-男性如何擺脫性壓抑.md"
     },
     {
      "title": "《篮球有嘻哈06｜狼王 VS 石佛（下）》🏀",
@@ -7928,8 +8216,8 @@
      "date": "2026-12-14",
      "summary": "AI说唱《篮球有嘻哈》第06集下篇，加内特与邓肯最后一轮对决。",
      "category": "@gskh00799",
-     "page": "instagram/076-篮球有嘻哈06-狼王-VS-石佛-下.html",
-     "md": "instagram/076-篮球有嘻哈06-狼王-VS-石佛-下.md"
+     "page": "instagram/108-篮球有嘻哈06-狼王-VS-石佛-下.html",
+     "md": "instagram/108-篮球有嘻哈06-狼王-VS-石佛-下.md"
     },
     {
      "title": "《木叶万事屋·外勤篇01｜樱花河堤私奔特训》🌸",
@@ -7937,8 +8225,8 @@
      "date": "2026-12-14",
      "summary": "AI短剧《木叶万事屋·外勤篇》第01集，鸣人与雏田樱花河堤私奔特训。",
      "category": "@gskh00799",
-     "page": "instagram/077-木叶万事屋-外勤篇01-樱花河堤私奔特训.html",
-     "md": "instagram/077-木叶万事屋-外勤篇01-樱花河堤私奔特训.md"
+     "page": "instagram/109-木叶万事屋-外勤篇01-樱花河堤私奔特训.html",
+     "md": "instagram/109-木叶万事屋-外勤篇01-樱花河堤私奔特训.md"
     },
     {
      "title": "《木叶万事屋05｜香磷上门算账》🧾",
@@ -7946,8 +8234,8 @@
      "date": "2026-12-14",
      "summary": "AI短剧《木叶万事屋》第05集，香磷带着清算单上门找佐助算账。",
      "category": "@gskh00799",
-     "page": "instagram/078-木叶万事屋05-香磷上门算账.html",
-     "md": "instagram/078-木叶万事屋05-香磷上门算账.md"
+     "page": "instagram/110-木叶万事屋05-香磷上门算账.html",
+     "md": "instagram/110-木叶万事屋05-香磷上门算账.md"
     },
     {
      "title": "把 AI 的想像，放進你的工作室。",
@@ -7955,8 +8243,8 @@
      "date": "2026-12-14",
      "summary": "介绍OPEN LAB官方合作伙伴GIGABYTE技嘉，展示四款面向地端AI、电竞与创作的工作室产品。",
      "category": "@aiposthub",
-     "page": "instagram/079-把-AI-的想像-放進你的工作室.html",
-     "md": "instagram/079-把-AI-的想像-放進你的工作室.md"
+     "page": "instagram/111-把-AI-的想像-放進你的工作室.html",
+     "md": "instagram/111-把-AI-的想像-放進你的工作室.md"
     },
     {
      "title": "對方找你爆金幣，我們應該如何處理？",
@@ -7964,8 +8252,8 @@
      "date": "2026-12-14",
      "summary": "帖子讨论对方找你“爆金币”时应如何处理，并附案例分析和操作思路。",
      "category": "@jason_xie1",
-     "page": "instagram/080-對方找你爆金幣-我們應該如何處理.html",
-     "md": "instagram/080-對方找你爆金幣-我們應該如何處理.md"
+     "page": "instagram/112-對方找你爆金幣-我們應該如何處理.html",
+     "md": "instagram/112-對方找你爆金幣-我們應該如何處理.md"
     },
     {
      "title": "21天提升性張力的課程",
@@ -7973,8 +8261,8 @@
      "date": "2026-12-13",
      "summary": "帖子介绍21天提升性张力的课程，含具体动作，适合关系推进常失败、总被当工具人者。",
      "category": "@jason_xie1",
-     "page": "instagram/081-21天提升性張力的課程.html",
-     "md": "instagram/081-21天提升性張力的課程.md"
+     "page": "instagram/113-21天提升性張力的課程.html",
+     "md": "instagram/113-21天提升性張力的課程.md"
     },
     {
      "title": "Agents! Next stop Sanya! Welcome to Sanya!",
@@ -7982,8 +8270,8 @@
      "date": "2026-12-13",
      "summary": "Valorant主题帖子，宣布特工们下一站是三亚，并欢迎来到三亚。",
      "category": "@vm_radiant7",
-     "page": "instagram/082-Agents-Next-stop-Sanya-Welcome-to-Sanya.html",
-     "md": "instagram/082-Agents-Next-stop-Sanya-Welcome-to-Sanya.md"
+     "page": "instagram/114-Agents-Next-stop-Sanya-Welcome-to-Sanya.html",
+     "md": "instagram/114-Agents-Next-stop-Sanya-Welcome-to-Sanya.md"
     },
     {
      "title": "在感情裡我們低姿態的討好，無底線的付出只是暴露自己的需求感。",
@@ -7991,8 +8279,8 @@
      "date": "2026-12-13",
      "summary": "指出感情中低姿态讨好、无底线付出只会暴露需求感，并附实战案例复盘，分享重塑框架的操作思路。",
      "category": "@jason_xie1",
-     "page": "instagram/083-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.html",
-     "md": "instagram/083-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.md"
+     "page": "instagram/115-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.html",
+     "md": "instagram/115-在感情裡我們低姿態的討好-無底線的付出只是暴露自己的需求感.md"
     },
     {
      "title": "Today, the teacher will teach you a trick to make memories disappear.",
@@ -8000,8 +8288,8 @@
      "date": "2026-12-11",
      "summary": "Valorant同人漫画帖子，老师将传授让记忆消失的技巧。",
      "category": "@vm_radiant7",
-     "page": "instagram/084-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.html",
-     "md": "instagram/084-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md"
+     "page": "instagram/116-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.html",
+     "md": "instagram/116-Today-the-teacher-will-teach-you-a-trick-to-make-memories-di.md"
     },
     {
      "title": "關係受阻不要只會加碼投入，跳出原有模式，溫和的立住底線，拒絕模糊拉扯，這套方法不僅能用於情感領域，在社交職場一樣受用",
@@ -8009,8 +8297,8 @@
      "date": "2026-12-11",
      "summary": "关系受阻时不应只加码投入，应跳出原有模式、温和立住底线并拒绝模糊拉扯，方法也适用于社交职场。",
      "category": "@jason_xie1",
-     "page": "instagram/085-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.html",
-     "md": "instagram/085-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.md"
+     "page": "instagram/117-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.html",
+     "md": "instagram/117-關係受阻不要只會加碼投入-跳出原有模式-溫和的立住底線-拒絕模糊拉扯-這套方法不僅能用於情感領域-在社交職場一樣受用.md"
     },
     {
      "title": "第一次看還真的以為又有什麼 AI 應用了，真的嚇爛🥲",
@@ -8018,8 +8306,8 @@
      "date": "2026-12-11",
      "summary": "评论游戏《Judas》预告片，其以假AI新品发布开场，令人误以为真。",
      "category": "@nuva.now",
-     "page": "instagram/086-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.html",
-     "md": "instagram/086-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md"
+     "page": "instagram/118-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.html",
+     "md": "instagram/118-第一次看還真的以為又有什麼-AI-應用了-真的嚇爛.md"
     },
     {
      "title": "用金融視角拆解頂美攻略第三彈",
@@ -8027,8 +8315,8 @@
      "date": "2026-12-11",
      "summary": "以金融视角拆解“顶美攻略”第三弹，主张感情如投资，需用系统性策略以确定性对抗不确定性。",
      "category": "@jason_xie1",
-     "page": "instagram/087-用金融視角拆解頂美攻略第三彈.html",
-     "md": "instagram/087-用金融視角拆解頂美攻略第三彈.md"
+     "page": "instagram/119-用金融視角拆解頂美攻略第三彈.html",
+     "md": "instagram/119-用金融視角拆解頂美攻略第三彈.md"
     },
     {
      "title": "在感情裡要有反派sense",
@@ -8036,8 +8324,8 @@
      "date": "2026-12-10",
      "summary": "主张感情中要有“反派sense”，认为正确和主流的做法不一定有用，能拿到结果的才是好的。",
      "category": "@jason_xie1",
-     "page": "instagram/088-在感情裡要有反派sense.html",
-     "md": "instagram/088-在感情裡要有反派sense.md"
+     "page": "instagram/120-在感情裡要有反派sense.html",
+     "md": "instagram/120-在感情裡要有反派sense.md"
     },
     {
      "title": "自製機器人只需要一週？🤖",
@@ -8045,8 +8333,8 @@
      "date": "2026-12-10",
      "summary": "选手周竑宇一周做出扫描机器人scanpilot，在黑客松用NVIDIA Jetson AGX Thor实现本机推论。",
      "category": "@aiposthub",
-     "page": "instagram/089-自製機器人只需要一週.html",
-     "md": "instagram/089-自製機器人只需要一週.md"
+     "page": "instagram/121-自製機器人只需要一週.html",
+     "md": "instagram/121-自製機器人只需要一週.md"
     },
     {
      "title": "歡迎留言拿十億 Token，一起當代幣富翁！",
@@ -8054,8 +8342,8 @@
      "date": "2026-12-09",
      "summary": "邀请观众留言领取十亿 Token，一起成为代币富翁的互动帖。",
      "category": "@nuva.now",
-     "page": "instagram/090-歡迎留言拿十億-Token-一起當代幣富翁.html",
-     "md": "instagram/090-歡迎留言拿十億-Token-一起當代幣富翁.md"
+     "page": "instagram/122-歡迎留言拿十億-Token-一起當代幣富翁.html",
+     "md": "instagram/122-歡迎留言拿十億-Token-一起當代幣富翁.md"
     },
     {
      "title": ".... ",
@@ -8063,8 +8351,8 @@
      "date": "2026-12-09",
      "summary": "文案仅有省略号与 #valorant 标签，未说明具体内容。",
      "category": "@vm_radiant7",
-     "page": "instagram/091-91.html",
-     "md": "instagram/091-91.md"
+     "page": "instagram/123-123.html",
+     "md": "instagram/123-123.md"
     },
     {
      "title": "DDU-DU DDU-DU [ BLACKPINK ]",
@@ -8072,8 +8360,8 @@
      "date": "2026-12-08",
      "summary": "以 BLACKPINK 的《DDU-DU DDU-DU》为题，结合 VALORANT 与 K-pop 标签。",
      "category": "@vm_radiant7",
-     "page": "instagram/092-DDU-DU-DDU-DU-BLACKPINK.html",
-     "md": "instagram/092-DDU-DU-DDU-DU-BLACKPINK.md"
+     "page": "instagram/124-DDU-DU-DDU-DU-BLACKPINK.html",
+     "md": "instagram/124-DDU-DU-DDU-DU-BLACKPINK.md"
     },
     {
      "title": "Halloween🎃👻🍬 ",
@@ -8081,8 +8369,8 @@
      "date": "2026-12-06",
      "summary": "以 Halloween 为主题，搭配南瓜、幽灵、糖果表情与 #valorant 标签。",
      "category": "@vm_radiant7",
-     "page": "instagram/093-Halloween.html",
-     "md": "instagram/093-Halloween.md"
+     "page": "instagram/125-Halloween.html",
+     "md": "instagram/125-Halloween.md"
     },
     {
      "title": "謝謝每一位來到現場的《AI 郵報》讀者，也謝謝和我們一起籌備這一天的合作夥伴、社群夥伴。",
@@ -8090,8 +8378,8 @@
      "date": "2026-12-06",
      "summary": "回顾12月5日台北瓶盖工厂AI邮报年会Open Lab 2026，公布读者调查并分享现场活动与获奖作品。",
      "category": "@aiposthub",
-     "page": "instagram/094-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.html",
-     "md": "instagram/094-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.md"
+     "page": "instagram/126-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.html",
+     "md": "instagram/126-謝謝每一位來到現場的-AI-郵報-讀者-也謝謝和我們一起籌備這一天的合作夥伴-社群夥伴.md"
     },
     {
      "title": "When VALORANT Agents Take a Day Off #valorant",
@@ -8099,8 +8387,8 @@
      "date": "2026-12-05",
      "summary": "标题设想 VALORANT 特工休假一天的情景，属 VALORANT 主题帖。",
      "category": "@vm_radiant7",
-     "page": "instagram/095-When-VALORANT-Agents-Take-a-Day-Off-valorant.html",
-     "md": "instagram/095-When-VALORANT-Agents-Take-a-Day-Off-valorant.md"
+     "page": "instagram/127-When-VALORANT-Agents-Take-a-Day-Off-valorant.html",
+     "md": "instagram/127-When-VALORANT-Agents-Take-a-Day-Off-valorant.md"
     },
     {
      "title": "OPEN LAB 2026 決賽之夜｜Pitch Battle",
@@ -8108,8 +8396,8 @@
      "date": "2026-12-03",
      "summary": "介绍OPEN LAB 2026决赛之夜Pitch Battle的8组作品，12月5日晚现场Demo并由观众投票选冠军。",
      "category": "@aiposthub",
-     "page": "instagram/096-OPEN-LAB-2026-決賽之夜-Pitch-Battle.html",
-     "md": "instagram/096-OPEN-LAB-2026-決賽之夜-Pitch-Battle.md"
+     "page": "instagram/128-OPEN-LAB-2026-決賽之夜-Pitch-Battle.html",
+     "md": "instagram/128-OPEN-LAB-2026-決賽之夜-Pitch-Battle.md"
     },
     {
      "title": "【OPEN LAB 2026｜官方合作夥伴：蛋白盒子】",
@@ -8117,8 +8405,8 @@
      "date": "2026-12-02",
      "summary": "介绍OPEN LAB 2026官方合作伙伴蛋白盒子，主打健康、低脂、高蛋白餐盒及本季新品。",
      "category": "@aiposthub",
-     "page": "instagram/097-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.html",
-     "md": "instagram/097-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.md"
+     "page": "instagram/129-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.html",
+     "md": "instagram/129-OPEN-LAB-2026-官方合作夥伴-蛋白盒子.md"
     },
     {
      "title": "幾個暗黑心理學技巧，幫你提升你的隱性主導力，有疑問和需要隨時留言。",
@@ -8126,8 +8414,8 @@
      "date": "2026-12-01",
      "summary": "介绍几个暗黑心理学技巧，帮助提升隐性主导力，并邀请留言提问。",
      "category": "@jason_xie1",
-     "page": "instagram/098-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.html",
-     "md": "instagram/098-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.md"
+     "page": "instagram/130-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.html",
+     "md": "instagram/130-幾個暗黑心理學技巧-幫你提升你的隱性主導力-有疑問和需要隨時留言.md"
     },
     {
      "title": "AI 剪片，踩到這幾個坑，小心燒光你的額度：",
@@ -8135,8 +8423,8 @@
      "date": "2026-11-29",
      "summary": "提醒 AI 剪片三大坑会烧光额度，并给出对应避坑做法与完整指南领取方式。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/099-AI-剪片-踩到這幾個坑-小心燒光你的額度.html",
-     "md": "instagram/099-AI-剪片-踩到這幾個坑-小心燒光你的額度.md"
+     "page": "instagram/131-AI-剪片-踩到這幾個坑-小心燒光你的額度.html",
+     "md": "instagram/131-AI-剪片-踩到這幾個坑-小心燒光你的額度.md"
     },
     {
      "title": "ABT2027 EP1 徵夥伴！",
@@ -8144,8 +8432,8 @@
      "date": "2026-11-29",
      "summary": "ABT2027 EP1 招募伙伴，邀请将作品集寄至指定邮箱报名。",
      "category": "@nuva.now",
-     "page": "instagram/100-ABT2027-EP1-徵夥伴.html",
-     "md": "instagram/100-ABT2027-EP1-徵夥伴.md"
+     "page": "instagram/132-ABT2027-EP1-徵夥伴.html",
+     "md": "instagram/132-ABT2027-EP1-徵夥伴.md"
     },
     {
      "title": "32歲，我的人生從0開始",
@@ -8153,8 +8441,8 @@
      "date": "2026-11-19",
      "summary": "作者分享32岁人生从零开始的感悟，鼓励低潮迷惘者不要放弃自己。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/101-32歲-我的人生從0開始.html",
-     "md": "instagram/101-32歲-我的人生從0開始.md"
+     "page": "instagram/133-32歲-我的人生從0開始.html",
+     "md": "instagram/133-32歲-我的人生從0開始.md"
     },
     {
      "title": "🚨 男友們注意！女友睡爛計畫正式啟動！😴💗",
@@ -8162,8 +8450,8 @@
      "date": "2026-11-18",
      "summary": "Luna Spa 師傅小七傳授男友3招女友放鬆術，助睡不好的女友睡前放鬆，並提醒收藏或標記男友學習。",
      "category": "@lunaspa_tw",
-     "page": "instagram/102-男友們注意-女友睡爛計畫正式啟動.html",
-     "md": "instagram/102-男友們注意-女友睡爛計畫正式啟動.md"
+     "page": "instagram/134-男友們注意-女友睡爛計畫正式啟動.html",
+     "md": "instagram/134-男友們注意-女友睡爛計畫正式啟動.md"
     },
     {
      "title": "\\ 今年最後一場耶耶耶 /",
@@ -8171,8 +8459,8 @@
      "date": "2026-11-17",
      "summary": "文案宣布「今年最後一場」，並感嘆好久沒主辦活動，帶著興奮又想哭的心情。",
      "category": "@nuva.now",
-     "page": "instagram/103-今年最後一場耶耶耶.html",
-     "md": "instagram/103-今年最後一場耶耶耶.md"
+     "page": "instagram/135-今年最後一場耶耶耶.html",
+     "md": "instagram/135-今年最後一場耶耶耶.md"
     },
     {
      "title": "📣 老闆出來找人啦！！🤣🔥",
@@ -8180,8 +8468,8 @@
      "date": "2026-11-15",
      "summary": "Luna Spa 主理人幾羹公開招募按摩師，歡迎有經驗或對按摩有熱情者透過官網私訊了解。",
      "category": "@lunaspa_tw",
-     "page": "instagram/104-老闆出來找人啦.html",
-     "md": "instagram/104-老闆出來找人啦.md"
+     "page": "instagram/136-老闆出來找人啦.html",
+     "md": "instagram/136-老闆出來找人啦.md"
     },
     {
      "title": "(无文案)",
@@ -8189,8 +8477,8 @@
      "date": "2026-11-13",
      "summary": "",
      "category": "@nuva.now",
-     "page": "instagram/105-无文案.html",
-     "md": "instagram/105-无文案.md"
+     "page": "instagram/137-无文案.html",
+     "md": "instagram/137-无文案.md"
     },
     {
      "title": "這集我用 Claude 做了三種動畫：",
@@ -8198,8 +8486,8 @@
      "date": "2026-11-10",
      "summary": "示範用 Claude 製作三種動畫的方法，並提供含做法、指令與練習素材的懶人包，留言「動畫」可索取。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/106-這集我用-Claude-做了三種動畫.html",
-     "md": "instagram/106-這集我用-Claude-做了三種動畫.md"
+     "page": "instagram/138-這集我用-Claude-做了三種動畫.html",
+     "md": "instagram/138-這集我用-Claude-做了三種動畫.md"
     },
     {
      "title": "第一次按摩好緊張？😳",
@@ -8207,8 +8495,8 @@
      "date": "2026-11-09",
      "summary": "針對第一次按摩的緊張與尷尬，介紹師傅迪伍如何以溝通與引導陪新手安心體驗放鬆。",
      "category": "@lunaspa_tw",
-     "page": "instagram/107-第一次按摩好緊張.html",
-     "md": "instagram/107-第一次按摩好緊張.md"
+     "page": "instagram/139-第一次按摩好緊張.html",
+     "md": "instagram/139-第一次按摩好緊張.md"
     },
     {
      "title": "📣 男友們！這堂課真的要認真學起來！🤣",
@@ -8216,8 +8504,8 @@
      "date": "2026-11-07",
      "summary": "師傅迪伍教男友幫女友放鬆肩頸的手法與力道技巧，讓男友能實際照顧喊痠的另一半。",
      "category": "@lunaspa_tw",
-     "page": "instagram/108-男友們-這堂課真的要認真學起來.html",
-     "md": "instagram/108-男友們-這堂課真的要認真學起來.md"
+     "page": "instagram/140-男友們-這堂課真的要認真學起來.html",
+     "md": "instagram/140-男友們-這堂課真的要認真學起來.md"
     },
     {
      "title": "里程碑 get 🥺😭",
@@ -8225,8 +8513,8 @@
      "date": "2026-11-06",
      "summary": "分享達成一項里程碑，並感謝親子天下與 NTSRL 的肯定。",
      "category": "@nuva.now",
-     "page": "instagram/109-里程碑-get.html",
-     "md": "instagram/109-里程碑-get.md"
+     "page": "instagram/141-里程碑-get.html",
+     "md": "instagram/141-里程碑-get.md"
     },
     {
      "title": "用 Claude 拆解頂尖創作者的剪片流程！",
@@ -8234,8 +8522,8 @@
      "date": "2026-11-06",
      "summary": "介紹用 Claude 以4步拆解頂尖創作者剪片流程、剪出個人風格影片，留言「我要」可索取懶人包。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/110-用-Claude-拆解頂尖創作者的剪片流程.html",
-     "md": "instagram/110-用-Claude-拆解頂尖創作者的剪片流程.md"
+     "page": "instagram/142-用-Claude-拆解頂尖創作者的剪片流程.html",
+     "md": "instagram/142-用-Claude-拆解頂尖創作者的剪片流程.md"
     },
     {
      "title": "第一次來按摩的客人，通常都有點小緊張吧？🤣",
@@ -8243,8 +8531,8 @@
      "date": "2026-11-05",
      "summary": "Luna Spa 師傅肖戰安撫首次按摩緊張害羞的新客人，強調會溝通引導、確認力道，讓客人安心放鬆。",
      "category": "@lunaspa_tw",
-     "page": "instagram/111-第一次來按摩的客人-通常都有點小緊張吧.html",
-     "md": "instagram/111-第一次來按摩的客人-通常都有點小緊張吧.md"
+     "page": "instagram/143-第一次來按摩的客人-通常都有點小緊張吧.html",
+     "md": "instagram/143-第一次來按摩的客人-通常都有點小緊張吧.md"
     },
     {
      "title": "你也有被AI搞到崩潰的經驗嗎?",
@@ -8252,8 +8540,8 @@
      "date": "2026-11-04",
      "summary": "作者邀請觀眾分享被 AI 搞到崩潰的經驗，並附上配樂與素材來源署名。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/112-你也有被AI搞到崩潰的經驗嗎.html",
-     "md": "instagram/112-你也有被AI搞到崩潰的經驗嗎.md"
+     "page": "instagram/144-你也有被AI搞到崩潰的經驗嗎.html",
+     "md": "instagram/144-你也有被AI搞到崩潰的經驗嗎.md"
     },
     {
      "title": "一小時的講座，不用看完",
@@ -8261,8 +8549,8 @@
      "date": "2026-11-03",
      "summary": "介紹用 yt-dlp 加 faster-whisper，把一小時講座自動整理成一頁附時間標記的重點筆記。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/113-一小時的講座-不用看完.html",
-     "md": "instagram/113-一小時的講座-不用看完.md"
+     "page": "instagram/145-一小時的講座-不用看完.html",
+     "md": "instagram/145-一小時的講座-不用看完.md"
     },
     {
      "title": "第一次來按摩很緊張？🥹",
@@ -8270,8 +8558,8 @@
      "date": "2026-11-02",
      "summary": "Luna Spa 安撫首次按摩緊張的新手，強調交給師傅引導即可安心放鬆，不必預先做功課。",
      "category": "@lunaspa_tw",
-     "page": "instagram/114-第一次來按摩很緊張.html",
-     "md": "instagram/114-第一次來按摩很緊張.md"
+     "page": "instagram/146-第一次來按摩很緊張.html",
+     "md": "instagram/146-第一次來按摩很緊張.md"
     },
     {
      "title": "這 AI 眼鏡真的要愛瘋 😭 ",
@@ -8279,8 +8567,8 @@
      "date": "2026-11-02",
      "summary": "作者表達對 Even Realities G2 AI 智慧眼鏡的喜愛與驚豔。",
      "category": "@nuva.now",
-     "page": "instagram/115-這-AI-眼鏡真的要愛瘋.html",
-     "md": "instagram/115-這-AI-眼鏡真的要愛瘋.md"
+     "page": "instagram/147-這-AI-眼鏡真的要愛瘋.html",
+     "md": "instagram/147-這-AI-眼鏡真的要愛瘋.md"
     },
     {
      "title": "不要再學剪輯軟體了",
@@ -8288,8 +8576,8 @@
      "date": "2026-11-01",
      "summary": "主張不用再學剪輯軟體，將毛片交給 AI 後用口述方式修改成片。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/116-不要再學剪輯軟體了.html",
-     "md": "instagram/116-不要再學剪輯軟體了.md"
+     "page": "instagram/148-不要再學剪輯軟體了.html",
+     "md": "instagram/148-不要再學剪輯軟體了.md"
     },
     {
      "title": "你也有叫AI做事崩潰的經驗嗎?",
@@ -8297,8 +8585,8 @@
      "date": "2026-10-31",
      "summary": "作者邀請觀眾在留言區分享叫 AI 做事時崩潰的經驗。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/117-你也有叫AI做事崩潰的經驗嗎.html",
-     "md": "instagram/117-你也有叫AI做事崩潰的經驗嗎.md"
+     "page": "instagram/149-你也有叫AI做事崩潰的經驗嗎.html",
+     "md": "instagram/149-你也有叫AI做事崩潰的經驗嗎.md"
     },
     {
      "title": "自動剪片系統，我直接免費送。",
@@ -8306,8 +8594,8 @@
      "date": "2026-10-29",
      "summary": "作者宣布免費送出自動剪片系統，呼籲想用的人先追蹤，詳情待下支影片。",
      "category": "@jeff.creatorflow",
-     "page": "instagram/118-自動剪片系統-我直接免費送.html",
-     "md": "instagram/118-自動剪片系統-我直接免費送.md"
+     "page": "instagram/150-自動剪片系統-我直接免費送.html",
+     "md": "instagram/150-自動剪片系統-我直接免費送.md"
     },
     {
      "title": "謝謝 @vos_hong 臨演殭屍😍",
@@ -8315,8 +8603,8 @@
      "date": "2026-10-21",
      "summary": "作者感谢 @vos_hong 客串扮演僵尸。",
      "category": "@nuva.now",
-     "page": "instagram/119-謝謝-vos_hong-臨演殭屍.html",
-     "md": "instagram/119-謝謝-vos_hong-臨演殭屍.md"
+     "page": "instagram/151-謝謝-vos_hong-臨演殭屍.html",
+     "md": "instagram/151-謝謝-vos_hong-臨演殭屍.md"
     },
     {
      "title": "下次來拍喪屍片好了😍",
@@ -8324,8 +8612,8 @@
      "date": "2026-10-19",
      "summary": "作者提议下次拍摄丧尸片，并标注 Higgsfield 相关账号与话题。",
      "category": "@nuva.now",
-     "page": "instagram/120-下次來拍喪屍片好了.html",
-     "md": "instagram/120-下次來拍喪屍片好了.md"
+     "page": "instagram/152-下次來拍喪屍片好了.html",
+     "md": "instagram/152-下次來拍喪屍片好了.md"
     },
     {
      "title": "歡迎留言拿我設計的這條 AI 生圖流程！！",
@@ -8333,8 +8621,8 @@
      "date": "2026-10-16",
      "summary": "作者邀请留言领取自设计的 AI 生图流程，并推广华硕 ProArt P16 的购机与订阅优惠。",
      "category": "@nuva.now",
-     "page": "instagram/121-歡迎留言拿我設計的這條-AI-生圖流程.html",
-     "md": "instagram/121-歡迎留言拿我設計的這條-AI-生圖流程.md"
+     "page": "instagram/153-歡迎留言拿我設計的這條-AI-生圖流程.html",
+     "md": "instagram/153-歡迎留言拿我設計的這條-AI-生圖流程.md"
     },
     {
      "title": "最後四天，歡迎留言了解 🪖",
@@ -8342,8 +8630,8 @@
      "date": "2026-10-15",
      "summary": "作者提醒只剩最后四天，并邀请读者留言了解详情。",
      "category": "@nuva.now",
-     "page": "instagram/122-最後四天-歡迎留言了解.html",
-     "md": "instagram/122-最後四天-歡迎留言了解.md"
+     "page": "instagram/154-最後四天-歡迎留言了解.html",
+     "md": "instagram/154-最後四天-歡迎留言了解.md"
     },
     {
      "title": "🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！",
@@ -8351,8 +8639,8 @@
      "date": "2026-10-14",
      "summary": "Luna Spa 指出久坐、开车或运动后臀部易紧绷，提醒放松臀部深层肌肉，并引导搜寻了解技巧。",
      "category": "@lunaspa_tw",
-     "page": "instagram/123-屁股緊到不行-你可能真的需要好好放鬆一下了.html",
-     "md": "instagram/123-屁股緊到不行-你可能真的需要好好放鬆一下了.md"
+     "page": "instagram/155-屁股緊到不行-你可能真的需要好好放鬆一下了.html",
+     "md": "instagram/155-屁股緊到不行-你可能真的需要好好放鬆一下了.md"
     },
     {
      "title": "女友腰痠怎麼辦？男友的加分時刻來了！💗",
@@ -8360,8 +8648,8 @@
      "date": "2026-10-13",
      "summary": "帖子建议男友在女友腰酸时以温柔按摩帮忙放松，以贴心行动提升幸福感，并引导搜寻 Luna Spa 学技巧。",
      "category": "@lunaspa_tw",
-     "page": "instagram/124-女友腰痠怎麼辦-男友的加分時刻來了.html",
-     "md": "instagram/124-女友腰痠怎麼辦-男友的加分時刻來了.md"
+     "page": "instagram/156-女友腰痠怎麼辦-男友的加分時刻來了.html",
+     "md": "instagram/156-女友腰痠怎麼辦-男友的加分時刻來了.md"
     },
     {
      "title": "AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......",
@@ -8369,8 +8657,8 @@
      "date": "2026-09-24",
      "summary": "林上哲谈 AI 更新迅速时不必焦虑、够用就好，应善用其执行力与生产力累积脚印、连接与学习。",
      "category": "@nuva.now",
-     "page": "instagram/125-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.html",
-     "md": "instagram/125-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md"
+     "page": "instagram/157-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.html",
+     "md": "instagram/157-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.md"
     },
     {
      "title": "巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道",
@@ -8378,8 +8666,8 @@
      "date": "2026-06-08",
      "summary": "作者分享巡演12天使用两个品牌产品，今年与之小合作走完台湾，并推荐觉醒呼吸精萃。",
      "category": "@nuva.now",
-     "page": "instagram/126-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.html",
-     "md": "instagram/126-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md"
+     "page": "instagram/158-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.html",
+     "md": "instagram/158-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.md"
     }
    ]
   },
