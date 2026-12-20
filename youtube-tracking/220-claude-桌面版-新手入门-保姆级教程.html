@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>claude 桌面版，新手入门，保姆级教程！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>claude 桌面版，新手入门，保姆级教程！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/D-E9KCuhvDo" title="claude 桌面版，新手入门，保姆级教程！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=D-E9KCuhvDo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技用 Windows 版 Claude 桌面应用、繁体中文界面做 14 章保姆级新手教程，贯穿案例是帮一家 40 人公司筹备年会。前六章讲聊天/代码两种模式、套餐（新手 Pro 足够）、侧边栏与输入框、隐身模式、模型与思考层级、联网搜索与研究模式和设置；中间演示做带真实公式的 Excel 预算表、六页邀请函演示文稿和可玩的猜词小游戏，并用项目功能并行拆任务、直接整理本地文件夹文件。最后五章讲技能（安装官方内部沟通技能并自建通知技能）、计划任务、代码模式做抽奖网页、上下文窗口与用量，以及权限和隐私安全设置。</p>
+<h2>要点</h2>
+<ul>
+<li>界面与套餐：左上切换聊天/代码模式，自动模式为默认、遇风险才停下询问；新手 Pro 足够，频繁撞每日限额再考虑 Max；Ctrl+/ 看快捷键，Ctrl+Alt+空格全局召唤</li>
+<li>基础操作：编辑已发提示词可重写答案，上传场地报价 PDF 做三方对比表；右上小幽灵是隐身模式，不留记录也不用于训练；对话可搜索、重命名、置顶、归档，删除不可恢复</li>
+<li>模型与研究：Opus 默认、Sonnet 更快省额度、Haiku 最快，思考层级越高越慢越耗额度、日常中等够用；问题里写“在线搜索”带来源标签，大问题用研究模式（示例 5分21秒查 264 个来源分三档预算）</li>
+<li>实做产出：Excel 预算表带 SUM 等真实公式可下载，演示文稿可全屏播放并导出 PDF/PPT/图片，猜词游戏含 99 个词、60 秒倒计时和红蓝队计分可直接年会用</li>
+<li>项目与文件：项目上传背景文件、写项目说明，协调员并行开线程做日程/采购/公告并列待确认项；添加本地文件夹后合并 Excel/CSV/报名表去重（48 条去 7 条重复得 49 人），原文件不改，但文件会上传 Anthropic 服务器处理</li>
+<li>高级与安全：扩展里装/自建技能（斜杠菜单调用）、代码模式里设每日计划任务（避开整点如 8:55、云端运行关机也跑）、代码模式先计划后批准做抽奖页并可用 Claude.md 写长期规则；/context 看上下文、/compact 压缩会丢细节，用量有 5 小时周期与每周限额，绕过权限开关新手绝对别开，隐私里可关协助改进模型</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9060 字</span></summary><div class="transcript"><p>大家好，我是Shanshao Tech。在本集中，我们将提供一个适合初学者的全面教程，帮助您从零开始掌握 Claude 桌面应用程序。我使用的是最新版的Windows桌面系统，界面语言设置为繁体中文。该视频共有 14 个章节，内容从基础到高级不等。前六章介绍了界面和基本操作——按钮在哪里以及它们的功能。中间三章将向您展示如何完成实际工作：创建电子表格、演示文稿、小游戏和整理文件。最后五章涵盖了高级主题：技能、计划任务、代码模式、上下文、使用限制和安全设置。我们将通过一个案例研究把所有内容联系起来：帮助一家 40 人的公司筹备年度会议。每个功能都会在屏幕上弹出一张卡片。点击的地方会出现黄色涟漪；鼓励初学者跟随练习。如果您已经熟悉这些内容，只需使用进度条上的章节标记即可跳到下一章节。打开 Claude 桌面应用程序后，界面如下所示。左上角的两个图标代表两种不同的模式。左侧的对话框用于聊天——提问、写作和创建文档。这是你最常用到的东西。右侧的括号图标表示代码模式。点击它，即可让 Claude 直接在您计算机的文件夹中编写代码或构建网页。我们将在第12章详细介绍。现在让我们回到聊天界面。打开新版本时，会出现提示：自动模式现在是默认模式。这意味着它可以自行决定如何工作，只有当遇到潜在的风险操作时才会停下来询问你。暂时点击“我明白”；我们将在后面的章节中讲解权限问题。现在，我们来看看计划。点击左下角的账户，然后选择“升级套餐”。个人套餐主要分为两大类：一类是专业版，另一类是顶级/超级版，后者提供更高的限额，但价格也更高。向下滚动查看每个级别包含的附加功能。我的建议是，对于初学者来说，Pro 版本就足够了。本系列文章中介绍的研究、项目、代码和计划任务都可以在 Pro 版本中找到。只有当您发现自己达到每日使用限额时，才考虑升级到 Max 版本。完成后，点击右上角关闭窗口。我们来看一下左侧边栏：“新建”按钮用于发起新的聊天，“搜索”按钮用于查找过去的对话。“项目”指的是规模更大、更复杂的任务。我们将在第 8 章介绍“你的图书馆”；这里存储着它为你创建的文件和已完成的作品。“探索”是测试版功能的新入口。“扩展”涵盖插件、连接器和技能。我们将在第十章讨论这个问题。下面的“克劳德二重奏”也是新作品，所以我们不会在本系列文章中介绍它。继续向下滚动，您将看到您最近的对话。点击“查看全部”即可查看您的完整聊天记录。左上角的按钮可以折叠侧边栏；再次点击即可放大。旁边是前面提到的聊天模式和代码模式之间的切换按钮。右上角的小幽灵图标代表隐身模式。我们将在第三章详细介绍。中间是输入框；周围的按钮都非常实用。加号用于上传文件、添加文件夹、记录技能和进行研究。这款麦克风用于语音输入，可将您的语音直接转换为文本。旁边的图标是语音模式，可以让你直接与它对话。下面的“项目或文件夹”部分允许您使其在特定上下文中运行。Opus 3.5，用于切换模型和推理水平；第五章对此进行了详细介绍。“自动”是指自主模式，控制程序在执行操作前是否请求许可。左下角显示您的帐户和订阅计划。右侧的按钮可以让你下载移动应用和浏览器扩展程序。最后一个小提示：按 Control + 斜杠键可打开所有键盘快捷键。搜索、新建聊天和侧边栏切换都有快捷键；学习一些技巧可以提高效率。用完后请关掉它。好了，我们正式开始使用它吧。我们的案例研究是筹划公司年会。点击输入框，让它帮你集思广益，想出一个会议名称。我具体说明一下：1月22日，大约40人，气氛喜庆但不落俗套。按回车键发送。它迅速提供五个名称，每个名称都附有简要理由。例如：“拥抱新年”、“永恒之光”和“携手共创未来”。我喜欢第三幅，所以我会再要求画三幅同样风格的。它会记住上下文，所以无需重复指令。这次它推荐了《温暖与希望》、《春日美景》和《永恒之星》，并推荐了第一首。要修改初始提示，请将鼠标悬停在消息上，然后单击铅笔图标进行编辑。全选并更改风格，使其更适合轻松有趣的派对氛围。按回车键重新发送。它将根据新的请求重写并替换之前的答案。这个版本生动多了：“年中派对”、“没有KPI”、“好心情正在酝酿”。我们再试一次：让它编写一个 3000 字的完整主机脚本。发送后，如果偏离轨道或您不想等待，请点击方形按钮立即停止。底部会显示“您已停止克劳德的回应”。要开始新的聊天，请点击加号并选择上传或添加文件。在弹出的窗口中，选择场地报价文件（PDF 格式）。文件已附加到输入框中。然后询问这三个场地中哪一个最适合举办40人参加、总预算低于5万美元的年度会议。请解释原因。发送。它制作了一个三个场馆的对比表，涵盖成本、容量、可用性和交通。建议选择云旗酒店，午餐桌总数达13400 张。向下滚动，它会指出另外两个问题，并提醒您约 4,020 的押金必须在 1 月 1 日之前支付。有时候有些事情你不想留下记录，比如给同事准备的惊喜大奖。返回首页，点击右上角的小幽灵图标进入隐身模式。整个窗口变成黑色边框，侧边栏被隐藏。就正常地问：“预算在 500 以内，准备一个惊喜大奖，给我三个想法。”这些想法很有趣：“老板的一天”体验券、俄罗斯套娃盲盒和“交换或惩罚”游戏。输入框下方写着：不会保留记录，也不会用它来训练 Claude。完成后，点击右上角的 X 退出隐身模式。本次对话不会出现在您的聊天记录中。当聊天记录过多时，请依靠搜索功能查找它们。输入“场地”，按回车键，即可直接打开场地比较聊天窗口。将鼠标悬停在侧边栏的每个聊天窗口上，即可看到三个点。选择重命名，将“公司年会”更改为具体的活动名称，选中它，然后按回车键。你还可以置顶常用对话。它会固定在侧边栏顶部，不会被新的聊天信息挤到下面去。这三个点还可以提供归档和删除功能；删除前请三思，因为删除后无法恢复。点击输入框下方的“Opus 3.5”打开模型菜单。最上面的是《克劳德 3.5 十四行诗》，这是最震撼人心的一首。但专业版用户需要额外积分才能使用。“Opus 3.5”是默认设置，既适用于复杂的工作，也适用于日常任务。“Sonnet 3.5”速度更快，信用效率更高。“Haiku 3.5”速度最快，适合简单、快速的问答。下面就是“思考层级”，它决定了它在回答问题前思考的时间。低、中、高、超高和最高。层数越高，思考越深入，速度越慢，消耗的积分也越多；“max”占用的空间是原来的四倍。“中等”通常足以满足日常使用需求。要让它进行在线搜索，只需在你的问题中包含“在线搜索”即可。我让它找出公司年会上最受欢迎的五款互动游戏，并分别提供游戏来源。它会先在网络上搜索。答案中的每个要点都有一个来源标签；点击即可查看原文。摇晃手机、红包雨、问答游戏、“谁是卧底”和“七通”。这些在如今的年会上都很常见。如果问题很大，需要大量研究，请使用“研究”模式。点击加号并选择“研究”。我要求它研究40人年度会议中最受欢迎的抽奖方式和互动活动，每种方式需要准备什么，以及预计成本。它会生成一张研究卡，并在搜索过程中收集资料。这项研究需要几分钟时间，所以不需要盯着它看；去做点别的事吧。完成，5分21秒内检查了264个来源。左侧为简要结论。它分为三个预算等级：低端约 4,500，中端约13,000，高端 30,000 至 40,000。右侧是完整报告，包括结论、要点和引文。您可以将其复制到右上角，或将其发布为公共页面。发布后，任何拥有链接的人都可以查看。如果涉及公司信息，请不要随意点击。打开设置，点击左下角的帐户，然后选择设置。快捷键是 Control 加逗号。您可以在“外观”中更改主题，例如，更改为深色模式。我会把它改回按照系统运行。这里也都有字体、聊天宽度和缩放设置。最有用的部分是你在 Claude 中的说明。所有回复都将遵循此处列出的要求。例如，我会这样写：请用简体中文回复，先陈述结论，再陈述理由。下面这部分是内存，它有两个开关。一个功能可以参考之前的聊天记录，另一个功能可以记住你在对话中的偏好。我通常把这些功能关掉，但如果你想让它随着时间推移学习你的偏好，可以打开它们。您可以在“管理”中查看、修改或删除它记住的内容。在“功能”中，您可以切换工件的创建和编辑，以及语音语言。在“隐私”选项下，有“协助改进我们的人工智能模型”；如果开启此功能，您的聊天记录将帮助训练模型，如果您不希望这样，请将其关闭。您也可以从下方导出所有数据。在桌面应用程序中，您可以选择更新通道并将其设置为在启动时启动。还有一个非常方便的快捷输入法：Ctrl + Alt + 空格。无论你使用什么软件，按下按钮即可召唤克劳德并向他提问。下面这个功能可以防止你的电脑在 Claude 运行时进入睡眠状态。设置就这些了，关掉它吧。现在让我们让它为我们做些工作。开始新的聊天。我将要求它生成一份 Excel 格式的年度会议预算表。总预算 50,000，40 人，在云旗酒店预订 5 张桌子，奖品分为三个等级，并预留 10% 作为应急基金。我需要能够自动计算总计的公式，最后一行应该显示剩余余额。它会先编写代码，然后再检查自己的代码。完成了；年度会议预算表已在右侧打开。总支出为 31,400，剩余 18,600，每人 785。点击右上角放大。点击总支出单元格，上方的公式栏将显示 SUM 函数。剩余金额为总预算减去支出。这些都是真实的公式；如果更改单价或数量，总价将自动重新计算。您可以在右上角将其下载为 Excel 文件。点击“显示聊天记录”返回对话。现在，我们来制作一份年度会议邀请函演示文稿。请说明约六页内容，包括时间、地点、议程、奖项、注册以及节日氛围。它停下来思考：是需要一个文件，还是应该直接在这里创建？最后，它使用 Claude 的原生演示工具创建了它，采用红色和金色。总共有六页。第二页和第五页有括号，就像注册链接那样，需要您填写。我们放大看看。第四页展示了抽奖奖品。返回首页，点击此三角形即可全屏播放。使用方向键翻页。地点、议程、奖项和注册信息均逐页列出。按 Esc 键退出幻灯片放映。如果要导出，请点击选项卡上的三个点，然后选择导出。底部区域用于分享，允许其他人复制公开链接。不要随意泄露公司敏感数据。您可以将其下载为 PDF、PowerPoint 或图像，或者发送到 Google 幻灯片。关闭它。回到对话中。面板上的加号允许添加新类型：文档、演示文稿、设计、电子表格、数据和白板。这是一个内置浏览器。我们来尝试一些有趣的事情——进行一场生动的对话。请它为年会设计一个类似“你画我猜”的游戏。点击“下一步”可获得一个随机单词、60 秒倒计时，以及为红队和蓝队添加分数的选项。这些可玩的小应用程序是 Claude 中的现成产品。年度会议的猜词游戏共有 99 个单词；让我们放大来看。点击“下一步”，弹出“发放红包”的选项。点击开始，倒计时开始。红队猜对了；加一分。下一轮：“出差”；蓝队也得一分。遮住提示牌可以隐藏文字，方便主持人走动。游戏玩法、计分方式和计时器一应俱全；你实际上可以在会议上使用它。年会有很多事情要做，所以请使用“项目”功能。新的“项目”功能允许您将大型任务分解，并同时运行多个讨论主题。点击“新建项目”，将其命名为“年会筹备”，并描述目标。1月22日晚，40人，预算50000。您可以在背景信息中添加上下文——点击加号上传文件。我选择了全部三份文件：去年的回顾、场地报价和年会的基本信息。他们都在这里。点击“创建项目”。项目的主要聊天室名为“协调员”。它会先读取背景信息，然后向你问好，接着问几个问题。场地预订好了吗？更像是一场晚宴还是一场以游戏为主的活动？最紧迫的任务是什么？首先，点击右上角的齿轮图标打开项目设置。项目说明写在这里；项目中的所有对话都将围绕它们展开。我写道：“请用简体中文回复，并在完成每项任务后，列出所有仍需我确认的项目。”保存更改。下面，您可以分别选择协调器和线程的模型。此开关确保如果配额重置，线程将自动从上次中断的地方继续运行。关闭设置。右侧的背景信息包含刚刚上传的三个文件。线程部分将列出它创建的每个任务。我将同时赋予它三项任务：制定当晚的活动安排表、编制物资采购清单以及撰写小组公告。发送。协调员亲自撰写了小组公告。它为其他任务打开了两个线程；你可以看到它们在右边同时运行。它们都已完成，输出部分已添加两个文件。最后，列出了八项需要您确认的项目。我之前编写的项目指令已经生效。右上角显示的是最终文件。下方“等待您的操作”显示的是需要您回复的帖子。点击“年度会议日程”主题帖。它还列出了一些问题供您确认。点击下方文件即可打开日程表。文档在左边，讨论串在右边。从下午 6:00 的签到到晚上 9:30 的结束，每个人的职责都明确规定。再往下是员工时间表。如果你想进行更改，只需在右下角的指导帖中说明即可。例如：“家庭成员也可以参加抽奖活动，请将此项添加到日程安排中。”它做出了改变；现在办理入住手续的队伍中，工作人员和家属也加入了抽奖名单。关闭窗口并返回项目。Claude 还可以直接处理您文件夹中的文件。点击“项目”或“文件夹”，然后选择“添加文件夹”。选择我们的“年度会议准备”文件夹。它会首先询问：“允许 Claude 修改此文件夹中的文件吗？”选项包括：取消、全部允许和允许。我选择“允许”。文件夹已链接；您可以在下拉菜单中看到它。为了让每个步骤都清晰明了，我将流程改为手动操作。它会在采取任何行动之前询问。分配任务。注册文件夹中有三个列表：Excel、CSV 和团体报名表——它们的格式各不相同。请帮我将这些记录合并成一个登记摘要，删除重复条目，并计算包括家庭成员在内的人数。请勿修改任何原始文件。发送。此时，Windows 会弹出一个确认窗口，询问您是否允许 Claude 访问此文件夹。由于数据是在云端处理的，因此文件将被上传到 Anthropic 的服务器。如果确认一切正常，请点击允许。在手动模式下，聊天窗口中还会出现一个权限卡，询问要使用哪个文件夹以及原因。您可以拒绝，也可以允许在本工作会话中使用。它开始读取这三个列表，逐项比较，并删除重复项。完成了。三个名单共有 48 条记录，删除了 7 条重复记录，剩下 41 名员工和 8 名家庭成员，共计 49 人。它列出了重复项的人员名单以及他们被计为重复项的原因。下面还列出了饮食限制的细则。新的电子表格分为三个工作表：详细信息、统计数据和已删除重复项。我之后又仔细核对了一遍，结果与正确答案完全一致。三个原始文件完全没有被修改。左侧的“扩展”是插件、连接器和技能的中心。顶部显示已安装的内容，底部包含提示示例和热门提示。连接器可以连接到 Gmail、日历和其他帐户，但它们需要登录，因此本集节目中我不会介绍它们。我们来看“技能”。搜索“内部”，然后选择“内部组件”。这是 Anthropic 官方发布的一款软件，旨在帮助您撰写各种公司内部沟通材料、通知、周报和简报。点击“添加”，即可安装。点击“在聊天中使用”，新的聊天输入框将自动包含此技能。请写一封年度会议通知邮件：1月22日在云旗酒店举行，欢迎家属参加，请于1月10日前报名。它首先读取了该技能中的写作指南，然后提供了两个版本：正式通知和随意、生动的通知。您还可以创建自己的技能，同样可以在“扩展”下找到。点击“添加”、“上传”、“创建连接器”或“构建扩展”。最简单的方法是用 Claude 来构建它。输入框中预先填入了一个英文句子；全部选中并替换为我们的要求。创建“新通知”技能：对于未来的公司通知，使用“新通知”作为标题，将引言和正文控制在三个段落以内，并以“行政部门，肖琳”署名。发送。它创建了一张名为“新通知”的技能卡。注意：必须先点击查看内容才能保存。里面是我们刚才指定的格式规则。点击“保存”，即可保存。开始新的聊天，然后输入斜杠。斜杠菜单包含文件创建类型和您已安装的所有技能。输入“新通知”，然后按回车键选中。请提醒大家报名将于本周五截止，并记得注明饮食限制。通知的格式与预期完全一致，新闻和通知，正文的前三段，由行政部门的小林签名。他还提醒我，这个日期只是他的估计，所以你应该再核实一下。您可以为计划任务（本质上是重复性工作）设置每日提醒。入口点处于代码模式；点击“更多”，然后选择“计划任务”。这将列出所有设置为定期运行的任务。点击“添加新项”，然后选择“手动设置”。名称为“年度会议准备每日提醒”。说明：请按截止日期整理这些待办事项，告诉我今天最紧急的一项是什么，还剩多少天。触发器选择“计划”，然后选择“每日”。我将准时于9点00分开始。这表明，整点执行的任务可能会晚几分钟开始，所以最好选择非整点时间；我们把它改成 8:55。它在云端运行，所以即使你的电脑关机也能运行。点击“创建”。下一次执行时间为明天上午 8:55。我们点击“立即运行”来测试一下。打开测试结果，按截止日期排序：场地报价截止日期为 12 月 31 日，还剩 18 天，绝对是优先事项。接下来是酒店订金、报名截止日期和背景板订单；它会计算出每个活动还剩多少天，并将结果推送到您的手机上。返回任务页面，如果您不想让它每天运行，只需关闭“启用”开关，任务就会暂停。最后一个主要功能：代码模式。它允许您直接在计算机的文件夹中编写代码来创建网页。首先，点击“选择文件夹”，打开文件夹，然后选择我们的彩票网页文件夹。如果是第一次使用，它会询问您是否信任此工作区。你必须信任它，这样它才能读取、写入和执行其中的文件。在此处选择权限时，请选择“计划”；它会先拟定一份计划供您审核，只有在您批准后才会采取行动。分配任务：创建一个包含 41 个条目的年度会议抽奖页面；获奖名单：三等奖六名，二等奖三名，一等奖一名。姓名应滚动显示，获奖者不能再次获奖，保持喜庆风格，并且只使用 index.html。发送。它首先扫描文件夹，然后在右侧生成实施计划。该计划概述了页面布局、节日风格、抽奖逻辑以及测试方法。如果您对某些内容不满意，可以选中文字并留言。底部有三个按钮：拒绝、修改、接受并以自动模式继续。方案看起来不错，点击“接受”。它开始编写 index.html 文件，完成后，它会在内置浏览器中进行测试。它一次性抽出全部十个奖项，以验证逻辑是否正确。最后，以下是使用方法：空格键开始和停止，刷新键重新开始。右侧是内置浏览器；点击刷新按钮重新开始。点击放大以全屏查看效果。点击开始，名字就会开始滚动。再次点击停止；这是我们第一个三等奖获得者。再抽一张——那就是第三位获胜者。右侧的获奖者名单会自动填充。点击“返回项目”返回上一页。我们来做个小小的修改：把主标题改成“Galaxy Tech 2027年度幸运抽奖”。已更新。它甚至还会检查标题在不同屏幕尺寸下是否换行。每次更改都会生成一张卡片，显示新增的三行和删除的三行。如果不满意，请点击卡片上的“恢复”按钮。它会发送一条英文命令来撤销该操作，所以回复是英文的——不用担心。刷新页面后，标题恢复为原标题“2027 年度幸运抽奖”。在项目模式下，您还可以为文件夹编写长期规则。新建一个项目，点击“添加说明”，创建一个名为“Claude.md”的文件。每次您在此文件夹中启动项目时，它都会读取此处编写的任何内容。我制定了三条规则：只使用 index.html，不使用外部库，用户界面使用简体中文，更改后在 1920x1080 分辨率下进行验证。保存时，会在文件夹中创建一个名为“Claude.md”的文件。如果你不知道该写些什么，可以点击“帮我起草”。旁边的“个人说明”适用于所有文件夹。节省。对话时间越长，需要记住的信息就越多。它的容量是有限的；这叫做上下文窗口。在项目模式下，输入斜杠“context”并按回车键。目前已使用 114,000 个代币，占比29%。展开查看详情：大部分是聊天消息，其次是系统工具、MCP 工具和系统提示。将鼠标悬停在输入框下方的小圆圈上，即可查看本周 6% 的使用情况。当它快要填满时，输入斜杠“compact”。它会将之前的对话压缩成一个摘要；原先的 117,000 条内容现在只剩下了一小段了。关闭评分栏并再次检查“上下文”；它从 29% 下降到 19%。但是，压缩会丢失一些细节，所以切换话题时最好另开一个新聊天窗口。在哪里查看使用情况？点击左下角的账户，然后选择“使用情况”。当前项目的周期限制为 5 小时。每周限额就是您的总配额；使用后，必须等待其重置。下面的“使用限制”开关允许您在达到配额后继续使用，但您将被收取额外费用。默认情况下是关闭的，我不建议初学者开启它。按ESC键关闭。最后一章介绍了一些与安全相关的设置。首先，我们来看一下聊天权限模式。手动：在新站点启用新工具之前会询问您。自动模式：只有在认为不安全时才会停下来询问。我为了演示把它切换到了手动模式；现在我把它切换回自动模式。在第 3 章中，我们讨论了隐身模式：聊天记录不会保存到历史记录中，也不会用于训练模型。点击右上角的 X 退出。您可以随时关闭未使用的连接器。帐户、插件和连接器——每个连接器都有自己的切换开关。代码模式权限更加精细，总共有四个选项。自动：低风险任务直接运行；其他人则被耽搁了。手动：通常会在编辑文件或执行命令之前询问。接受编辑：未经询问即修改文件。规划：先制定计划，等待批准后再开始。底部有绕过权限；设置中明确指出，它会跳过所有检查，这可能会导致数据丢失、系统损坏或被恶意内容篡改。新用户绝对不能打开这个开关。隐私权：您可以关闭位置数据，也可以选择不帮助我们改进人工智能模型。如果您不希望您的对话被用于培训，请关闭此功能。再往下看，您可以导出数据和管理共享对话。好了，回到聊天主屏幕，我们再来熟悉一下界面。新增聊天和搜索、项目、数据库工件、插件和技能。置顶常用对话和代码模式。最后，让我们回顾一下本系列的14章内容。首先了解两种模式和套餐，然后熟悉界面、聊天、历史记录管理、模型和设置。然后，让它创建表格、演示文稿和小游戏。使用项目功能将大型任务分解，并整理计算机上的文件。高级部分涵盖技能、计划任务、代码模式、Web开发，以及上下文、用法和安全设置。</p></div></details>
+</article>
+<div class="pager"><a href="219-学校不让收补课费-老师的钱从哪来-从孩子饭钱里抠-shorts.html">← 学校不让收补课费，老师的钱从哪来？从孩子饭钱里抠 #shor</a><a href="221-The-Month-GTA-6-Broke-The-Internet-Sir-Kyun-gta6-explainer-h.html">The Month GTA 6 Broke The Inte →</a></div>
+<footer>更新时间：2026-12-20 10:06 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
