@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse 接入 Toonflow 本地无限画布：免费高质量 AI 视频 + Muse 原生对口型技巧 + Voicebox 本地免费配音与声音克隆 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Muse 接入 Toonflow 本地无限画布：免费高质量 AI 视频 + Muse 原生对口型技巧 + Voicebox 本地免费配音与声音克隆</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·AI 玩家 Kevin</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Q7unTHRWMws" title="Muse 接入 Toonflow 本地无限画布：免费高质量 AI 视频 + Muse 原生对口型技巧 + Voicebox 本地免费配音与声音克隆" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Q7unTHRWMws" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI 玩家 Kevin 演示把 Muse 接入 Toonflow 本地无限画布做免费 AI 视频：用 muse2api 把 Muse 网页端反代成本地标准接口，在画布里用参考图+配音音频生成对口型视频，配音则由本地开源 Voicebox 离线生成和克隆。核心技巧是提示词里写清语言、用双引号括住台词、单条控制在约 10 秒，口型错位时给音频开头补 0.4 秒留白；部署全程可把三个开源项目链接丢给 AI 助手代装，最后提醒 Muse 视频工具有近 7 天调用上限、批量生成要多号轮询。</p>
+<h2>要点</h2>
+<ul>
+<li>三件套：muse2api（Muse 网页端反代成本地接口，约 2.3k Star）+ Toonflow 无限画布（约 24.7k Star）+ Voicebox 本地免费配音/声音克隆，链接丢给 DeepSeek/Antigravity/Codex 让 AI 本地部署</li>
+<li>对口型技巧：提示词写清说哪种语言，台词用双引号原原本本括起来，再把自备音频连进视频节点；不写语言会直接说英文</li>
+<li>口型慢半拍的修复：未命中 1080P 高清通道降级生成会错位，给音频开头补 0.4 秒留白再生成即可对齐</li>
+<li>时长控制：单条约 10 秒最稳，15 秒后半段易自由发挥、人脸和口型出问题，5 秒短镜头更精准</li>
+<li>账号导入与额度：装 muse2api 浏览器扩展（开发者模式加载已解压扩展），把本地服务地址和 API 密钥填入插件读取并导入 Muse Cookie；每号视频工具近 7 天有调用上限，批量生成建议多账号进账号池轮询</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3452 字</span></summary><div class="transcript"><p>哈喽大家好</p><p>欢迎来到 Kevin 的频道</p><p>这里专注分享好用的 AI 工具和自动化实战</p><p>带你把效率提上来</p><p>我们马上开始</p><p>这里我们先来看一下</p><p>Muse 接入无限画布之后的实际生成效果</p><p>收到塔台</p><p>引擎全开</p><p>抓紧扶手</p><p>3、2、1</p><p>我们冲破云海啦</p><p>这个效果还是挺不错的</p><p>包括人物的口型也都完全对得上</p><p>我们来看一下</p><p>这里是我提前准备好的配音音频</p><p>加上旁边的参考图，一起交给 Muse 来生成这段视频</p><p>效果很自然</p><p>A01 航站楼塔台收到</p><p>风速稳定</p><p>护盾已开启绿色通道</p><p>6 号机准许起飞</p><p>祝你一路顺风</p><p>我们再来对比一下原音频</p><p>A01 航站楼塔台收到</p><p>风速稳定</p><p>护盾已开启绿色通道</p><p>6 号机准许起飞</p><p>祝你一路顺风</p><p>A01 航站楼塔台收到</p><p>风速稳定</p><p>护盾已开启绿色通道</p><p>6 号机准许起飞</p><p>祝你一路顺风</p><p>A01 航站楼塔台收到</p><p>听下来你会发现，口型和音色的贴合度确实都很不错</p><p>只要你在提示词里</p><p>把台词用双引号括起来</p><p>明确写清楚</p><p>要说的话</p><p>它就能按照你给的台词</p><p>把画面里人物的口型准确对上</p><p>A01 航站楼塔台收到</p><p>风速稳定</p><p>护盾已开启绿色通道</p><p>6 号机准许起飞，快看</p><p>这就是云层之上的世界</p><p>只要敢起飞</p><p>整片天空都是我们的</p><p>里面的提示词我做了几点调整</p><p>重点给大家看一下</p><p>第一要在提示词里写清楚</p><p>说哪种语言，并且用双引号把台词括起来</p><p>也就是说</p><p>把人物要说的话原原本本写进去</p><p>这样它生成出来的对口型基本都很稳定</p><p>不会乱念</p><p>同时我在前面也接入了自己生成的音频</p><p>直接连进视频节点里面</p><p>快看</p><p>这就是云层之上的世界</p><p>只要敢起飞</p><p>整片天空都是我们的</p><p>完全没问题</p><p>这段视频的成片效果就很好</p><p>而且这套流程通过 Muse 来做视频生成</p><p>本身是完全免费的</p><p>我们再看一下下面这一段竖屏测试</p><p>这是一个简短的升空镜头</p><p>时长比较短</p><p>旁边这些是我提前准备好的角色定妆照和参考图</p><p>这些图是我从 RunningHub 上的开源</p><p>画布项目里把定妆照和素材导出来的</p><p>视频部分全部交给 Muse 来生成</p><p>下面再看另一组对比</p><p>这是之前生成的一段对口型视频</p><p>旁边有对应的原声音频</p><p>我们先听一下它的原始声音</p><p>喂，别发呆啦</p><p>A01 航站楼的引擎都已经预热好了</p><p>今天这片云海，我带你飞出去看看</p><p>第一版合成的时候出了点小问题</p><p>它没有命中 1080P 的高清通道</p><p>降级生成之后，口型和声音就出现了一点错位</p><p>大家看一下这一段</p><p>喂，别发呆啦</p><p>A01 航站楼的引擎都已经预热好了</p><p>今天这片云海，我带你飞出去看看</p><p>能明显看出来嘴型慢了半拍</p><p>后面我让 AI 帮我排查优化了一下</p><p>给音频开头补了 0.4 秒的留白</p><p>再重新生成，口型就自己对齐了</p><p>喂，别发呆啦</p><p>A01 航站楼的引擎都已经预热好了</p><p>今天这片云海，我带你飞出去看看</p><p>再看修复后的成片</p><p>喂，别发呆啦</p><p>A01 航站楼的引擎都已经预热好了</p><p>今天这片云海，我带你飞出去看看</p><p>这一版就很准了</p><p>下面这一段则是第一次生成后就直接对上了口型</p><p>抓稳了</p><p>等会儿冲进云层的时候可别眨眼</p><p>准备好，我们这就出发，去遇见更好的自己</p><p>整体效果很稳</p><p>每个分镜都可以针对参考图、角色音色和提示词单独微调</p><p>再看一下这些角色配音是怎么来的</p><p>它们全是通过我本机的 Voicebox</p><p>离线生成的</p><p>刚才听到的几段中文音频，包括塔台指挥官的男声以及这位元气少女</p><p>的中文配音，都是用 Voicebox 生成出来的</p><p>它也是一个完全免费的开源项目</p><p>待会儿讲怎么装</p><p>旁边这个同样是用这套流程生成的测试视频</p><p>这里我也单独配了一段中文音色</p><p>对应的音频节点就在这里，点开听一下</p><p>这里我们看一下 muse2api 的对接原理</p><p>它是通过本地的反代项目</p><p>把 Muse 的能力封装成标准的视频生成接口</p><p>再把这组接口配置添加到 Toonflow 无限画布的视频生成选项里</p><p>配置好后</p><p>画布里就会多出一个 Muse 视频生成选项</p><p>它跑的就是本地的 API</p><p>在后台你可以直接绑定自己的 Muse 账号</p><p>每次你在画布上提交生成任务</p><p>它就会自动去 Muse 网页端</p><p>新开一个会话来跑这个任务</p><p>这个就是通过 Muse 生成的一个会话记录</p><p>包括这些都是 Muse 生成的</p><p>太犯规了吧</p><p>别光顾着拍了</p><p>跟紧点</p><p>带你去栈道尽头吹吹海风</p><p>喝口冰椰子</p><p>夏天就该这么松弛</p><p>趁着落日还没沉下去</p><p>今天这一趟才算没白来</p><p>不过实测下来，单条视频生成最好把时长控制在 10 秒左右</p><p>我发现一旦时长拉太长，比如设成 15 秒</p><p>模型后半段容易自由发挥</p><p>后面多出来的 5 秒，人物的人脸就容易出现变化</p><p>没有 10 秒钟掐得那么稳</p><p>画面和口型都容易出问题</p><p>像旁边这段 5 秒的视频反而更稳</p><p>短镜头越容易精准控制</p><p>另外再看一下下面这里</p><p>Hey, how&#x27;s it going?</p><p>这一条提示词里没有指定说中文</p><p>结果她直接开口说了英文</p><p>所以提示词里写清楚语言，并用双引号括住台词是很重要的</p><p>下面来看一下完整的本地部署方法</p><p>总共只需要用到三个开源项目</p><p>第一个是 muse2api</p><p>我们用它把 Muse 网页端反代成本地的标准接口</p><p>这样下游的 Toonflow 就能直接调用它来生图和生视频</p><p>操作时直接把仓库链接复制下来就行</p><p>第二个是 Toonflow</p><p>也就是刚才演示的开源无限画布项目</p><p>目前 GitHub 上已经有 24.7k 的 Star</p><p>muse2api 这边也有 2.3k 的 Star</p><p>第三个是 Voicebox</p><p>负责在本地免费生成和克隆角色配音</p><p>你只需要把这三个项目的链接统一复制下来</p><p>发给你的 AI 助手，不管是 DeepSeek、Antigravity</p><p>还是 Codex 都可以</p><p>直接告诉它，帮我把这三个项目在本地部署起来</p><p>安装成功后，它会给你几个 127.0.0.1 开头的本地访问地址</p><p>你在浏览器里面打开它就可以了</p><p>现在看到的就是部署成功后的 muse2api 界面</p><p>要用的话点击「获取 Cookie」，在这里下载配套的浏览器扩展程序</p><p>按页面提示打开浏览器的扩展程序管理页面</p><p>进入扩展管理页之后，把右上角的「开发者模式」打开</p><p>再点击「加载已解压的扩展程序」</p><p>把刚才下载解压好的 muse2api 扩展文件夹选进来</p><p>点击选择，浏览器里就会多出和我一样的插件图标</p><p>扩展装好后再来看第二个项目</p><p>接下来启动 Toonflow 无限画布</p><p>同样让 AI 帮你拉取代码并启动项目，打开浏览器就会自动进入这个界面</p><p>在这里新建一个项目点进去，就能看到刚刚那个无限画布工作区</p><p>后面连建节点、写提示词都可以直接让 AI 通过 MCP 操控，全程不用手点</p><p>你在什么地方部署的，就在什么地方告诉 AI 帮你创建无限画布上的节点</p><p>第三个 Voicebox 也可以直接让 AI 帮你下载安装</p><p>安装成功之后</p><p>它自带一个图形界面和本地 API 端口</p><p>AI 能自动识别这个接口</p><p>你可以直接让 AI 把 Voicebox 的音频生成接口写入插件里</p><p>自动配置到你的 Toonflow 无限画布中</p><p>看这个音频生成节点，配置好之后列表就会多出本机的 Voicebox 选项</p><p>你可以直接用它离线配音，也可以按同样的方式接入硅基流动</p><p>或者其他平台的语音、视频生成模型，扩展起来是很方便的</p><p>整套流程全程交给 AI 跑，其实没有什么门槛</p><p>DeepSeek、Antigravity</p><p>Codex 都可以</p><p>碰到哪一步报错或者看不懂</p><p>直接把报错贴给 AI 就行</p><p>让它帮你查原因、修环境，本地部署完全能搞定</p><p>缺什么依赖它也会自己补装</p><p>靠这三个项目就能把整套工作流搭起来</p><p>最后看怎么导入 Muse 账号</p><p>登录 muse.ai 后，点开右上角的扩展程序</p><p>回到 muse2api 后台的接入说明页面</p><p>把这里的本地服务地址和 API 密钥复制下来</p><p>粘贴到浏览器的插件里，点击「读取并导入」</p><p>插件就会自动把当前登录的 Muse 账号 Cookie</p><p>同步到后台</p><p>这里 muse2api 的账号池就会显示对应的账号</p><p>可以看到我现在账号池里就挂着三个账号</p><p>另外一定要提醒大家，Muse 的视频生成是有额度限制的</p><p>不管你手里是 300 亿 Token 的账号，还是 10 亿 Token 的账号</p><p>每个 Muse 账号的视频工具都有近 7 天的调用上限</p><p>如果你平时要批量生成很多视频，建议多准备几个 Muse 账号</p><p>放进账号池轮询调用</p><p>把多个账号放进账号池轮询调用</p><p>不然单号很快就会撞上限</p><p>我刚才录这期视频的时候，就把单号的 7 天额度跑满了</p><p>今天的分享就到这里啦</p><p>如果对你有帮助</p><p>别忘了点赞订阅我的频道</p><p>我们下期再见</p><p>拜拜</p></div></details>
+</article>
+<div class="pager"><a href="270-AI-Cannot-Be-Switched-Off-The-Model-Is-a-File-Sir-Kyun.html">← AI Cannot Be Switched Off: The</a><a href="272-VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需-12-88大带宽1Gbps带宽超高性价比.html">VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二 →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Cloud Outage, 287 Flights Cancelled: The Single Point of Failure | Sir Kyun · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>One Cloud Outage, 287 Flights Cancelled: The Single Point of Failure | Sir Kyun</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·Sir Kyun</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/CbELWiqdi7o" title="One Cloud Outage, 287 Flights Cancelled: The Single Point of Failure | Sir Kyun" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=CbELWiqdi7o" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频以 2026 年 12 月 14 日印度 IndiGo 航班大面积取消为例，称微软 Azure 云故障导致其预订与值机系统中断、287 个航班被取消，并追问为何一家公司的服务器故障会让另一家公司的航班停飞。视频借此讲解云计算的集中风险：核心系统都放在同一朵云上，省钱提速的同时也制造了单点故障。落点是问题不在云安不安全，而在你把多少关键系统押在同一处。</p>
+<h2>要点</h2>
+<ul>
+<li>视频称当天 IndiGo 约 287 个航班取消、约占当日计划的 12%，德里和孟买机场受影响最重；备份值机系统只能减轻损失，取消还会连锁打乱机组与飞机轮转</li>
+<li>订票、值机、登机、机组排班、行李追踪等系统互联并共用同一网络与登录体系，云端一处故障会让柜台、登机口、机组三处同时瘫痪</li>
+<li>视频引微软初步事后审查称，Azure 存储服务缺陷由其内部授权安全扫描触发、未发现恶意活动，数据未丢失但访问中断约 11 小时</li>
+<li>视频以 AWS、Google Cloud 过往区域级故障为例，称三大云都出现过一个区域出问题、数十项服务连锁受影响，认为这是集中式架构的必然结果</li>
+<li>企业仍上云是出于成本、扩容速度和数据迁移难度的计算；多云能分散风险但成本高昂，备份能减损但不能免损</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9515 字</span></summary><div class="transcript"><p>14 दिसंबर 2026 एक सुबह में एक एयरलाइन की 287 फ्लाइट्स कैंसिल हो गई और वजह एयरलाइन के हाथ में नहीं थी क्योंकि Microsoft का क्लाउड डाउन था। सवाल यह है एक कंपनी का सर्वर गिरता है तो दूसरी कंपनी की फ्लाइट्स क्यों रुकती हैं? यह कहानी 14 दिसंबर की है। मंडे की सुबह इंडिगो इंडिया की सबसे बड़ी एयरलाइन। उस दिन उसके 253 फ्लाइट्स शेड्यूल पर थे। रात को एयरलाइन ने टेक्निकल प्रॉब्लम रिपोर्ट की। उसका रिजर्वेशन सिस्टम काम नहीं कर रहा था। चेक इन सिस्टम भी बंद था। वजह एक ग्लोबल Microsoft Azure आउटच थी। Azure Microsoft का क्लाउड प्लेटफार्म है। दुनिया भर की कंपनीज़ उस पर अपना डाटा रखती हैं।</p><p>एयरलाइन ने 12:30 बजे रात तक अपना बैकअप चेक इन सिस्टम चालू कर दिया। सुबह 6:00 बजे तक सिस्टम्स वापस आ गए। 6:30 बजे तक वो स्टेबल हो गए। लेकिन दिन खराब हो चुका था। पीआईबी के ऑफिशियल रिलीज के मुताबिक उस दिन 458 फ्लाइट्स ऑलरेडी उड़ चुकी थी। और एयरलाइन के अपने अपडेट के मुताबिक 287 कैंसिल हो गई। यह उस दिन के शेड्यूल का तकरीबन 12% था। पैसेंजर्स अफेक्टेड हुए। उनमें से 3134 को दूसरी फ्लाइट्स पर बुक किया गया। 3497 ने रिफंड लिया। दिल्ली और मुंबई के एयरपोर्ट सबसे ज्यादा अफेक्टेड थे। यह साल के सबसे बिजी ट्रैवल सीजन में हुआ। एलआई ने कहा उसके सिस्टम्स रिस्टोर हो गए हैं।</p><p>लेकिन एक दिन का शेड्यूल एक दिन में वापस नहीं आता। एक फ्लाइट कैंसिल होने का मतलब सिर्फ एक फ्लाइट नहीं होता। उसका क्रू दूसरी फ्लाइट पर नहीं पहुंचता। उसका एयरक्राफ्ट अगले दिन के रोटेशन से हट जाता है और वह पैसेंजर्स अगले दिन की फ्लाइट्स में जगह ढूंढते हैं। यह एक चेन है। एक लिंक टूटी पूरी चेन हिल गई। लेकिन असली सवाल यह नहीं कि उस दिन क्या हुआ? असली सवाल यह है कि एक एयरलाइन अपना रिजर्वेशन सिस्टम किसी दूसरी कंपनी के सर्वर पर क्यों रखती है? एक एयरलाइन को उड़ने के लिए क्या चाहिए? फ्यूल, क्रू, एयरक्राफ्ट और परमिशन। लेकिन इन सबसे पहले एक चीज चाहिए इंफॉर्मेशन।</p><p>कौन सा एयरक्राफ्ट, कौन सी फ्लाइट, कौन सा सीट, कौन सा पैसेंजर? एक नैरो बॉडी एयरक्राफ्ट में तकरीबन 180 सीट्स होती हैं। एक दिन में 2253 फ्लाइट्स का मतलब है लाखों पैसेंजर रिकॉर्ड्स। यह रिकॉर्ड्स एक जगह रहते हैं। यह एक डेटाबेस है। डेटाबेस अकेला काम नहीं करता। उसके आगे एक एप्लीकेशन होती है जो चेक इनकाउंटर चलाती है। उसके आगे एक और एप्लीकेशन होती है जो बोर्डिंग गेट चलाती है। उसके आगे क्रू रोस्टरिंग होती है। उसके आगे बैगेज ट्रैकिंग होती है। उसके आगे फेयर और बुकिंग एंजिशन होती है। यह सब एक दूसरे से जुड़े होते हैं। एक ही नेटवर्क, एक ही लॉग इन सिस्टम, एक ही क्लाउड पर।</p><p>इसलिए जब एक हिस्सा गिरता है सिर्फ वह हिस्सा नहीं गिरता। काउंटर पर एजेंट आपका नाम नहीं ढूंढ पाता। गेट पर स्कैनर आपका बोर्डिंग पास नहीं पढ़ पाता। क्रू को पता नहीं चलता कि उसकी अगली फ्लाइट कौन सी है। यह तीनों एक ही वक्त पर होता है। और तब एयरलाइन के पास एक ही रास्ता बचता है। फ्लाइट्स कैंसिल करना। यह डिसीजन किसी ने आराम से नहीं लिया होगा। लेकिन यह डिसीजन लेना पड़ा। अब सवाल यह है वो क्लाउड क्या चीज है जो इतनी बड़ी एयरलाइन को रोक देती है? क्लाउड कोई जादू नहीं है। क्लाउड दूसरे के डाटा सेंटर में रखा हुआ कंप्यूटर है। वो कंप्यूटर आपके ऑफिस में नहीं है। वो किसी दूसरे शहर या दूसरे देश में है।</p><p>आप इंटरनेट से उससे बात करते हैं और वो आपका काम करता है। इसका मतलब यह है कि आपका सॉफ्टवेयर आपके बिल्डिंग में नहीं रहता। वह किसी और के बिल्डिंग में रहता है। Microsoft एज योर दुनिया के सबसे बड़े क्लाउड प्लेटफॉर्म्स में से एक है। Amazon का AWS और Google क्लाउड भी उसी लिस्ट में है। इन तीनों का मॉडल एक ही है। आप कंप्यूटर खरीदते नहीं। आप उस कंप्यूटर का वक्त किराए पर लेते हैं। इसलिए कॉस्ट कम लगती है। आपको मशीन खरीदने की जरूरत नहीं। आपको उस मशीन को चलाने की जरूरत नहीं। आपको सिर्फ अपना सॉफ्टवेयर लिखना होता है। लेकिन इसके दूसरे तरफ एक चीज होती है। आपकी मशीन अब आपके कंट्रोल में नहीं है।</p><p>आप उसे छू नहीं सकते। आप उसे बंद नहीं कर सकते। आप सिर्फ इंतजार कर सकते हैं। और यही उस सुबह हुआ। एयरलाइन के पास अपना सॉफ्टवेयर था। उसके पास अपने इंजीनियर्स थे। लेकिन उसके पास वो मशीन नहीं थी। इसलिए जब मशीन रुकी एयरलाइन रुकी। अब वो हिस्सा जो असल में फेल हुआ। Microsoft ने अपनी प्रीलिमिनरी पोस्ट इंसिडेंट रिव्यू में खुद लिखा है कि क्या हुआ। उसका ट्रैकिंग आईडी है वाई जी6 एसk8। उसमें Microsoft ने खुद लिखा है कि क्या हुआ? इंसिडेंट 1720 यूटीसी पर शुरू हुआ 13 दिसंबर को वो 4:30 यूटीसी तक चला 14 दिसंबर को यानी तकरीबन 11 घंटे 10 मिनट प्रॉब्लम a स्टोरेज में थी। एजुअल स्टोरेज वो जगह है जहां डाटा रखा जाता है।</p><p>कई रीजंस में स्टोरेज सर्वर्स फेल हुए। अब असली वजह माइक्रोसॉफ्ट के मुताबिक एक सर्विस में डिफेक्ट था। वो डिफेक्ट कुछ सर्वर्स पर सर्विस को अचानक बंद कर देता था और प्लेटफार्म का डिजाइन ही ऐसा है। अगर सर्विस अचानक बंद हो तो सर्वर को ऑफलाइन कर दिया जाता है। यह सेफ्टी के लिए है ताकि कस्टमर का डाटा सेफ रहे। इसलिए वह सर्व स्टोरेज रिक्वेस्ट्स लेना बंद कर देते हैं जब तक उन्हें ठीक करके वापस ना लाया जाए। अब वो चीज जो सबसे अहम है उस डिफेक्ट को ट्रिगर क्या ने किया माइक्रोसॉफ्ट के अपने इंटरनल सिक्योरिटी स्कैन ने। वो स्कैन उनका अपना ऑथराइज्ड स्कैन था। कोई बाहर का अटैक नहीं था।</p><p>Microsoft ने लिखा है कि उन्हें कोई मलेशियस एक्टिविटी नहीं मिली। वो स्कैन 18:25 यूटीसी पर खत्म हो गया। उसके बाद का टाइम सिर्फ रिकवरी का था। रिकवरी कैसे हुई? हर अफेक्टेड सर्वर को रिसेट करना पड़ा। उन्होंने पहले कुछ सर्वर्स पर प्रोसीजर टेस्ट किया। फिर धीरे-धीरे बैचेस में सर्वर्स रिकवर किए। 4:30 यूटीसी तक 99.9% से ज्यादा डाटा एक्सेस वापस आ गया। बाकी 1155 यूटीसी तक रिकवर हुए। Microsoft ने यह भी लिखा कि कस्टमर डाटा ड्यूरेबिलिटी खतरे में नहीं थी। डाटा सेफ था। सिर्फ एक्सेस बंद था। और एक चीज जो अक्सर मिस हो जाती है। Microsoft ने इंसिडेंट के दौरान दुनिया भर में डिप्लॉयमेंट्स रोक दिए।</p><p>यानी एक डिफेक्ट ने उनका अपना रोल आउट भी रोक दिया। यह वह डिटेल है जो कोई हेडलाइन नहीं बनाती। लेकिन यह बताती है कि प्रॉब्लम कितनी गहरी थी। अब वापस उस सुबह पर एक एयरलाइन के पास अपने बैकअप सिस्टम्स थे। उन्होंने 12:30 बजे रात तक बैकअप चेक इन चालू कर दिया। लेकिन बैकअप चेक इन का मतलब यह नहीं कि सब कुछ चल पड़ा। बैकअप सिस्टम एक छोटा रास्ता है। वो पूरी एयरलाइन नहीं चला सकता। इसीलिए 287 फ्लाइट्स कैंसिल करनी पड़ी। अब एक नंबर और देखिए। 253 फ्लाइट स्ेड्यूल पर थे। इंडिगो के अपने आंकड़े में 287 कैंसिल हुए। यानी तकरीबन 87% फ्लाइट्स उस दिन कैंसिल नहीं हुई। यह इंपॉर्टेंट है।</p><p>क्लाउड गिरने का मतलब यह नहीं कि एयरलाइन पूरी रुक गई। मतलब यह है कि एयरलाइन को अपना शेड्यूल तोड़ना पड़ा। यह एक छोटा फर्क लगता है। लेकिन रिकवरी के लिए यह बड़ा फर्क है। और एक नंबर जो असली खतरा दिखाता है। 51264 पैसेंजर्स एक सुबह में एक कंपनी के एक सर्विस के गिरने से अब सोचिए अगर उस दिन सिर्फ इंडिगो नहीं दूसरी एयरलाइंस भी उसी क्लाउड पर होती। अगर बैंक्स उसी क्लाउड पर हो अगर हॉस्पिटल्स उसी क्लाउड पर हो तब यह 287 फ्लाइट्स की कहानी नहीं होती। तब यह एक देश की कहानी होती और यह सिर्फ Microsoft के साथ नहीं हुआ। यह पैटर्न तीनों बड़े क्लाउड्स में दिखता है। एडब्ल्यूएस की अपनी पोस्ट इवेंट समरी है।</p><p>19 अक्टूबर 2025 नॉर्दन वजीनिया यूएस ईस्ट मन रीजन वो एडब्ल्यूएस का सबसे बड़ा रीजन है। इवेंट 19 अक्टूबर की रात आधा पौ:45 बजे शुरू हुआ। 20 अक्टूबर की दोपहर 2:20 खत्म हुआ। उसमें तीन अलग-अलग पीरियड्स थे। पहले डायनेमो डीबी में एपीआई एरर रेट्स बढ़ गए। फिर नेटवर्क लोड बैलेंसर में कनेक्शन एरर्स आए। फिर नए ईसी2 इंस्टेंसेस लॉन्च होने बंद हो गए। तीन अलग सर्विज तीन अलग प्रॉब्लम्स। एक ही रीजन में एक ही इवेंट के अंदर। अब Google क्लाउड 19 अक्टूबर 2026 यूरोप वेस्ट टू रीजन यानी लंदन एक डाटा सेंटर में बिजली की प्रॉब्लम आई। वो डाटा सेंटर यूरोप वेस्ट टू बी ज़ोन चलाता था। ज़ोन एक रीजन का एक हिस्सा होता है।</p><p>बिजली जाते ही उस ज़ोन के वर्क लोड्स दूसरी जगह भेजे गए। यह फेलोओवर कहलाता है। लेकिन फेलोवर ने खुद एक नई प्रॉब्लम बना दी। पूरे रीजन में लेटेंसी बढ़ गई। एरर रेट्स बढ़ गए। मेन इंपैक्ट खत्म करने में 6 घंटे 8 मिनट लगे। और एक इंसिडेंट में कितनी सर्विज अफेक्टेड हुई? Google की अपनी लिस्ट में 38 सर्विज हैं। बिग क्वरी, क्लाउड रन, क्लाउड सीक्वल, क्लाउड स्टोरेज, कंप्यूटर इंजन और भी। एक ज़ोन की बिजली 38 सर्विसेस। यह कोइंसिडेंस नहीं है। यह आर्किटेक्चर है। अब वो सवाल जो हर कंपनी के बोर्ड मीटिंग में आता है। अगर क्लाउड इतना खतरनाक है तो लोग उसे जाते क्यों नहीं? इसके तीन जवाब हैं। पहला पैसा।</p><p>अपना डाटा सेंटर बनाना महंगा है। मशीन, बिल्डिंग, बिजली, कूलिंग, स्टाफ यह खर्चे तब भी लगते हैं जब सिस्टम आइडल हो। क्लाउड में आप सिर्फ उतना देते हैं जितना यूज करते हैं। दूसरा स्पीड। क्लाउड पर एक नया सर्वर मिनटों में मिलता है। अपना सर्वर मंगवाने में हफ्ते लगते हैं। और अगर आपको आज रात ज्यादा कैपेसिटी चाहिए, क्लाउड दे सकता है। तीसरा डाटा ग्रेविटी जितना डाटा क्लाउड में जाता है वहां से निकालना उतना मुश्किल होता है। पेटाबाइट्स डाटा तो मूव करना महीना लगता है और उस दौरान सिस्टम चलते रहना चाहिए। इसलिए कंपनीज़ क्लाउड पर रहती हैं। यह बेवकूफी नहीं है। यह कैलकुलेशन है। लेकिन इस कैलकुलेशन में एक चीज छूट जाती है।</p><p>वह चीज है कंसंट्रेशन। यानी सब लोग एक ही जगह पर। अब असली स्यूशन क्या है? मल्टी क्लाउड। मतलब एक ही सिस्टम दो या तीन क्लाउड्स पर चलाना। सुनने में सिंपल लगता है लेकिन यह सस्ता नहीं है। आपको हर क्लाउड के लिए अलग टीम चाहिए। अलग सिक्योरिटी, अलग बिलिंग, अलग मॉनिटरिंग और सबसे बड़ी प्रॉब्लम। आपका डाटा दो जगह पर होगा। उस डाटा को सिंक रखना एक नया काम बन जाता है। इसलिए ज्यादातर कंपनीज़ मल्टी क्लाउड नहीं करती। वो एक क्लाउड चुनती हैं और उस एक क्लाउड पर अपना पूरा भरोसा रखती हैं। अब एक चीज जो इस कहानी में सबसे अहम है। डीजीसीए ने 10 दिसंबर को सभी एयरलाइंस को एक एडवाइज़री भेजी थी।</p><p>उसमें कहा गया था कि आईटी आउटेज के लिए अल्टरनेट सिस्टम्स रखें। यह 14 दिसंबर से 4 दिन पहले की बात है। यानी रेगुलेटर को पता था कि यह खतरा है। इंडिगो ने भी अपना बैकअप सिस्टम चालू किया। उसका बैकअप काम किया। लेकिन बैकअप का मतलब यह नहीं कि कुछ नहीं हुआ। बैकअप ने नुकसान कम किया। उसने नुकसान खत्म नहीं किया। तो अब वापस उस पहले सवाल पर। एक कंपनी का सर्वर गिरता है तो दूसरी कंपनी की फ्लाइट्स क्यों रुकती हैं? क्योंकि वह दूसरी कंपनी उसी सर्वर पर थी। यह क्लाउड की गलती नहीं है। यह कंसंट्रेशन की कीमत है। क्लाउड ने कंप्यूटिंग को सस्ता किया। उसने कंप्यूटिंग को एक जगह पर भी कर दिया।</p><p>और जब चीजें एक जगह होती हैं तो उनका फेल होना भी एक साथ होता है। इसलिए असली सवाल यह नहीं कि क्लाउड सेफ है या नहीं। असली सवाल यह है आपकी कंपनी की कितनी चीजें एक ही जगह पर हैं। और उस सवाल का जवाब किसी डॉक्यूमेंट में नहीं लिखा होता। वह आपके अपने आर्किटेक्चर में लिखा होता है।</p></div></details>
+</article>
+<div class="pager"><a href="265-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.html">← 全球首创多功能Muse面板！337域名批量授权txt两招续集</a><a href="267-一分不花白嫖甲骨文永久免费节点2026保姆级避坑-AI一键搭建-防回收实测-扎克伯.html">一分不花白嫖甲骨文永久免费节点2026保姆级避坑：AI一键搭 →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
