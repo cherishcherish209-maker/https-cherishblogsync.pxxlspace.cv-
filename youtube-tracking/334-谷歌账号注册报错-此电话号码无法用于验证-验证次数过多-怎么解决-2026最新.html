@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谷歌账号注册报错：“此电话号码无法用于验证”/“验证次数过多”怎么解决？（2026最新） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>谷歌账号注册报错：“此电话号码无法用于验证”/“验证次数过多”怎么解决？（2026最新）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-16</span><span>追踪视频·极客指南</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/chZmZT0Z67o" title="谷歌账号注册报错：“此电话号码无法用于验证”/“验证次数过多”怎么解决？（2026最新）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=chZmZT0Z67o" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频针对注册谷歌账号时“此电话号码无法用于验证/验证次数过多”报错，解释这是谷歌防滥用的号码次数限制，国内号码并非不能用。作者按顺序给出三条路线：先确认是否已有账号，再换家人朋友或另一运营商的号码、用现有邮箱（如 QQ 邮箱）注册、或在手机 Gmail 应用内尝试注册，并提醒注册后绑定辅助邮箱与辅助电话。</p>
+<h2>要点</h2>
+<ul>
+<li>报错源于谷歌限制单个号码可创建账号数和验证次数，同一号码反复重试无用；曾登录 Gmail、地图或 YouTube 说明可能已有账号</li>
+<li>方法一（官方方案）：换家人朋友的号码或换一家运营商（如移动换联通/电信），区号选中国后填 11 位手机号；短信延迟可等几分钟或改接语音验证码</li>
+<li>不建议用接码平台号码：多人用过易触发次数上限，且日后再次验证收不到短信</li>
+<li>方法二：用现有邮箱（如 QQ 邮箱）选“使用现有邮箱”注册谷歌账号，可用 YouTube、云端硬盘等服务，只是没有 Gmail；仍可能被要求手机验证</li>
+<li>方法三：在手机 Gmail 应用内添加账号创建，有时不要求手机号但非官方保证；不要短时间连试多次，不行隔一两天再试；注册后绑定辅助邮箱和长期在用的辅助电话（不要用 Google Voice）</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1230 字</span></summary><div class="transcript"><p>注册谷歌账号，填完手机号弹出这一句“此电话号码无法用于进行验证”，换个时间再试，又变成了“此电话号码用于验证的次数过多”。是不是国内的号码就不能用？谷歌官方可没有这么说。这期就按先后顺序，把官方的办法和大家实测的经验一次讲清楚。</p><p>先说原因。谷歌为了防止滥用，会限制每个手机号码能创建多少个账号，也会限制一个号码能用来验证多少次，所以看到这两句提示，拿同一个号码反复点是没有用的。动手之前，先想一想你是不是早就有谷歌账号了。官方说明里写了，以前登录过 Gmail、谷歌地图或者 YouTube，就说明你已经有账号，直接登录就行。</p><p>第一个办法：换一个号码。这也是官方给的办法，可以用家人或者朋友的手机号，也可以换一家运营商的号码。比如你用的是移动的号，就借一个联通或者电信的来试试。填的时候看清楚区号，国内的号码选中国，后面直接填 11 位手机号。短信一直不来，先别急着重来，官方说短信可能会延迟，等几分钟；页面上有“接听电话”这个选项的，也可以改成接电话听验证码。不建议去接码平台上随便找一个号，那种号码很多人都用过，很容易碰上“次数过多”；就算注册成功了，以后谷歌再让你验证，你也收不到短信。</p><p>第二个办法：不申请新的 Gmail，用你现在的邮箱来注册。很多人不知道，没有 Gmail 也能创建谷歌账号，用平时的 QQ 邮箱就可以。打开谷歌账号的登录页，点“创建账号”，选“个人用途”，填好姓名、生日这些基本信息；到了选邮箱的那一页，不要选它推荐的 Gmail，点“使用现有邮箱”，把自己的邮箱填进去，谷歌会往这个邮箱发一个验证码，填回来再设好密码就可以了。在官方写的步骤里，添加手机号这一步是可选的，不过实际注册的时候，它还是有可能要你验证，碰上了就回到第一个办法。这样注册的账号能登录 YouTube、谷歌云端硬盘这些服务，只是没有 Gmail 邮箱。</p><p>第三个办法：换到手机上的 Gmail 应用里注册。打开 Gmail，点右上角的头像，添加其他账号，选谷歌，再点“创建账号”。有不少人实测，从这里注册有时候不会要求填手机号，但这不是官方的说法，也不是每次都行，要看当时的网络和设备。还有一点，不要短时间里连着试很多次，今天不行，就过一两天再来。</p><p>注册成功以后，马上做一件事：打开账号的“安全性与登录”，把辅助邮箱和辅助电话都加上，以后忘了密码才能找得回来。辅助电话要填自己长期在用的号码，官方特别提醒，不要填 Google Voice 的号码。</p><p>最后用一句话总结一下：第一，先看看自己是不是已经有账号了；第二，换一个号码，用家人朋友的，或者别家运营商的；第三，用现有的邮箱注册，不用新开 Gmail；第四，到手机的 Gmail 应用里试一次，不行就过一两天再来。实在不想折腾的，可以看看桃子出海有现成的谷歌账号，一人一号，不过要先说清楚，成品号第一次登录谷歌也可能会让你验证，还是要自己完成。图文教程和网址都放在简介里。觉得有用点个赞，下期见。</p></div></details>
+</article>
+<div class="pager"><a href="333-The-Subscription-Audit-Muse-Use-Cases-Lesson-21.html">← The Subscription Audit | Muse </a><a href="335-Earn-5-on-Your-Cash-Safely-Dec-2026-Rates.html">Earn 5% on Your Cash Safely (D →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
