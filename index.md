@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-21 20:20 CST
+更新时间：2026-12-21 20:42 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -14,15 +14,15 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [【2026最新】NAS从零搭建你的本地AI知识库AnythingLLM，构建你的AI第二大脑，从openclaw、codex、claude code随时调用、保存，成长型大脑，越用越聪明#一瓶奶油](youtube-collections/004-2026最新-NAS从零搭建你的本地AI知识库AnythingLLM-构建你的AI第二大脑-从openclaw-code.md)（2026-12-20）
 - [【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付9美元低价VPS](youtube-collections/005-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.md)（2026-12-20）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（383 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（384 条）
 
-追踪 83 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 84 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [路飞AI 每日免费额度与优惠（@lufeiai）](youtube-tracking/001-路飞AI-每日免费额度与优惠-lufeiai.md)（2026-12-20）
-- [Sir Kyun（@sirkyun）](youtube-tracking/002-Sir-Kyun-sirkyun.md)（2026-12-20）
-- [我爱研究.ILovestudy（@ilovestudycn）](youtube-tracking/003-我爱研究-ILovestudy-ilovestudycn.md)（2026-12-20）
-- [AI 玩家 Kevin（@aiplayerkevin）](youtube-tracking/004-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-20）
-- [三少科技（@san-shao）](youtube-tracking/005-三少科技-san-shao.md)（2026-12-20）
+- [Julian Goldie SEO（@JulianGoldieSEO）](youtube-tracking/001-Julian-Goldie-SEO-JulianGoldieSEO.md)（2026-12-21）
+- [路飞AI 每日免费额度与优惠（@lufeiai）](youtube-tracking/002-路飞AI-每日免费额度与优惠-lufeiai.md)（2026-12-20）
+- [Sir Kyun（@sirkyun）](youtube-tracking/003-Sir-Kyun-sirkyun.md)（2026-12-20）
+- [我爱研究.ILovestudy（@ilovestudycn）](youtube-tracking/004-我爱研究-ILovestudy-ilovestudycn.md)（2026-12-20）
+- [AI 玩家 Kevin（@aiplayerkevin）](youtube-tracking/005-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-20）
 
 ## [每日 YouTube 推送](daily-push/index.md)（339 条）
 
