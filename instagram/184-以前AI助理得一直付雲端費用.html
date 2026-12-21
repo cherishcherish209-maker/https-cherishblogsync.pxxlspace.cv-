@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>以前AI助理得一直付雲端費用 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>以前AI助理得一直付雲端費用</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-11-23</span><span>@bluee_wong</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DgFYHrvgKxS/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>介绍华硕ProArt GR1X RTX Spark迷你电脑，主打本地运行AI助理，面向研究生、创作者及AI重度用户。</p>
+<p>账号：Blue王（@bluee_wong）</p>
+<p>点赞：976</p>
+<p>播放：48698</p>
+<h2>要点</h2>
+<ul>
+<li>支持地端AI部署，机密资料自主掌控</li>
+<li>减少云端API Token费用，优化TCO</li>
+<li>支持Agentic AI自动化，加速影像与影音创作</li>
+<li>Windows开机即用，上手零门槛</li>
+</ul>
+<h2>文案全文</h2>
+<p>以前AI助理得一直付雲端費用</p>
+<p>現在居然能在這麼小的電腦裡運行🤯</p>
+<p>如果你是研究生、創作者或經常使用 AI 的朋友</p>
+<p>這台全新架構的 RTX Spark 迷你電腦</p>
+<p>也是華碩近期主推的Agent Computer系列</p>
+<p>絕對能讓你有更高效的體驗!</p>
+<p>・ProArt GR1X 支援地端 AI 部署</p>
+<p>・機密資料自主掌控，降低外洩風險</p>
+<p>・減少雲端 API Token 費用</p>
+<p>・最佳化整體持有成本（TCO）</p>
+<p>・支援 Agentic AI 自動化工作流程</p>
+<p>・加速影像生成、影音編輯與內容創作</p>
+<p>・Windows 作業系統開機即用，上手零門檻</p>
+<p>連結這裡👉https://reurl.cc/OQd6pg</p>
+<p>#ASUS #ProArtGR1X #NVIDIA #AgenticAI #AI創作</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">747 字</span></summary><div class="transcript"><p>S1: 我完全想不到這台不到一本筆記本大小的電腦，不只可以在本機運行，甚至AI大模型</p><p>S1: 機身完成，這次參加RTX Spark Launch Party</p><p>S1: 這台ASUS ProArt GR1X搭載NVIDIA RTX Spark，結合20核CPU以及最高128GB的記憶體頻寬</p><p>S1: 而且CPU與GPU能夠直接在本地運行，讓華碩主推的Agent Computer簡單來說華碩主推的Agent Computer系列產品就是把AI助理部署在自己的電腦上</p><p>S1: 以前需要雲端運算，現在居然能濃縮在這麼小的一台電腦裡，真的太神奇了</p><p>S1: 想了解更多資訊的朋友，可以在底下留言CUDA拿連結</p><p>S2: 我完全想不到 這台不到一本筆記本大小的電腦 不只可以在本機運行 AI Agent 甚至可以做3D建模 還能玩遊戲 本機運算AI應用 這次創作3D建模以及本機運算的應用 都可以在這台小小的機器上完成 這次參加RTX Spark Launch Party 現場展示了各種AI創作 遊戲以及本機運算的應用 最讓我驚艷的是 這台ASUS ProArt GR1X 搭載NVIDIA RTX Spark 結合20核心CPU 以及最高128GB的 統一記憶體 而且CPU與GPU 能夠共享記憶體資源 簡單來說華碩主推的 Agent Computer 就是把AI助理部署在自己的電腦上 不管是讀取大量研究資料 整理文件、分析內容 甚至執行你的工作流程 或是直接在本機生成 敏感資料也能留在地端 減少對雲端的依賴 對需要大量使用 AI的朋友來說 也能省下不少Token的費用 以前不是不可能 現在居然能濃縮在 這麼小的一台電腦裡 真的太神奇了!! 想了解更多資訊的朋友 可以在底下留言&quot;CUDA&quot; 拿連結~</p></div></details><details class="grp"><summary>画面文字<span class="cnt">390 字</span></summary><div class="transcript"><p>我完全想不到</p><p>筆記本大小的電腦</p><p>不只可以在本機運行</p><p>甚至AI大模型</p><p>都能在本機運行</p><p>機身完成</p><p>RTX Spark Launch Party Taipei</p><p>現場展示了各種AI創作</p><p>遊戲以及本機運算的應用</p><p>這台ASUS ProArt GR1X</p><p>搭載NVIDIA RTX Spark</p><p>結合20核CPU</p><p>以及最高128GB的</p><p>記憶體頻寬</p><p>而且CPU與GPU</p><p>能夠直接在本地運行</p><p>讓華碩主推的</p><p>Agent Computer</p><p>簡單來說</p><p>部署在自己的電腦上</p><p>不管是讀取大量研究資料</p><p>整理文件、分析內容</p><p>甚至執行你的工作流程</p><p>或是影像生成等</p><p>也能直接在本地運行</p><p>敏感資料也能留在地端</p><p>減少對雲端的依賴</p><p>對需要大量使用</p><p>AI的朋友來說</p><p>也能省下不少Token的費用</p><p>以前需要雲端運算</p><p>現在居然能濃縮在</p><p>這麼小的一台電腦裡</p><p>真的太神奇了!!</p><p>想了解更多資訊的朋友</p><p>可以在底下留言&quot;CUDA&quot;</p><p>拿連結~</p></div></details>
+</article>
+<div class="pager"><a href="183-破關後開始爆肝蒐集了.html">← 破關後開始爆肝蒐集了!</a><a href="185-32歲-我的人生從0開始.html">32歲，我的人生從0開始 →</a></div>
+<footer>更新时间：2026-12-21 10:00 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
