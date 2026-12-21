@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>claude 最新，十大实用功能，一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>claude 最新，十大实用功能，一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-20</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ALGjawpwqpY" title="claude 最新，十大实用功能，一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ALGjawpwqpY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技盘点 Claude 12 月 9–18 日十天内推出的十余项新功能，挑出十大实用功能加一个隐藏彩蛋，逐个讲清适用套餐、开关位置、亮点与坑：QuickWrite 全局听写改写、直播模式自动打码、Claude Code 边干活边聊天、语音通话、Explore 小应用广场、个人主页、手机小组件、实时翻译、主动干活的 Claude Duet、新版 Projects 多线程并行。整体方向是 Claude 跳出聊天框，进入电脑输入框、手机主屏、邮箱和日历；作者提醒它拿到的权限也越来越多，如直播模式能挡 API key 却漏信用卡号，分享屏幕前仍须自查。</p>
+<h2>要点</h2>
+<ul>
+<li>QuickWrite（12 月 17 日）：桌面设置开启 Dictate Anywhere（默认关），按住右 Ctrl/右 Command 说话即在任意输入框上字并自动顺句纠错；选中文本按右 Ctrl+右 Shift 说「更礼貌/更短」原地改写，右 Alt 可打字下指令；Free/Pro/Max/Ultra 可用（Team/Enterprise 暂无），听写支持 60 种语言含普通话/粤语（非英语为 beta），只在按键时听、不截图不存音频，终端/密码框自动停用</li>
+<li>直播模式 beta（12 月 15 日）：自动打码邮箱、IP、账单、登录记录、API key，实测粘贴即变灰条；但信用卡号、姓名、电话、地址、Organization ID 不挡，姓名/历史对话/城市/记忆也可能暴露，不能当万能马赛克</li>
+<li>Claude Code 桌面版可边干活边插话：中途问进度、追加需求（如把蛇改橙色）不打断任务，还能自己开浏览器自测修 bug；语音通话 beta（12 月 15 日，Pro 起）可口头派活、语音汇报，普通聊天语音模式也能边聊边在后台做文档/幻灯片/表格，支持 50 种语言</li>
+<li>Explore（12 月 9 日测试）：侧边栏小应用广场，Build your version 可把别人的作品复制到自己账号再口头改（实测把生日贺卡改成中文新年贺卡约十余分钟）；官方称 Team/Enterprise 先行但 Pro 已能用，EU/UK 不可用。个人主页 claude.ai/u/用户名（原 Ultra、12 月 15 日起 Max，Pro 也能进 beta），默认私密，用户名 7 天改一次、不可转让，公开作品可被他人复制改</li>
+<li>手机小组件 beta（12 月 14 日，Pro 起，iOS 16.4+/Android 12+）：一句话生成主屏看板（如距下场会议多久），关 App 也会轮询 Claude 且每次查询扣额度；实时翻译 beta（12 月 17 日，Pro 起）：双人各说母语、Claude 双向翻译朗读，50 种语言，官方提醒告知对方并核对重要信息</li>
+<li>Claude Duet（12 月 10 日结束 research preview 正式开放，Pro/Max/Ultra/Team，EEA/UK/瑞士不可用）：连接邮箱日历后主动扫描提醒、自己接任务，发邮件/购物等大事会先问，但预先排定的任务可能不每次确认；适合邮件会议多的人，纯写作/编码帮助有限</li>
+<li>新版 Projects beta：从文件夹升级为项目经理，说总目标自动拆多线程并行（实测台北五日游行程+预算表+清单约 3 分钟交付，还主动挂起确认旅行证件），但多线程耗额度更快；彩蛋：Claude Code 输入 /buddy 孵虚拟宠物，Pro/Max/Ultra 限时到 1 月 3 日</li>
+</ul>
+<blockquote>转写稿待补（空间内尚未补齐）。</blockquote>
+</article>
+<div class="pager"><a href="091-闺蜜High-出来约要守规矩-闺蜜YP经验分享来了.html">← 【闺蜜High】出来约要守规矩🤫闺蜜YP经验分享来了</a><a href="093-1-99-mo-Unmetered-KVM-Revisit-The-Free-Month-Deal-Is-Gone---.html">$1.99/mo Unmetered KVM Revisit →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

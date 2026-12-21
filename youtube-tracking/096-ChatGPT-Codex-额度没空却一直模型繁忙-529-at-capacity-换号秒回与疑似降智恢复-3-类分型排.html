@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT / Codex 额度没空却一直模型繁忙（529 / at capacity）？换号秒回与疑似降智恢复 3 类分型排障（2026-12） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>ChatGPT / Codex 额度没空却一直模型繁忙（529 / at capacity）？换号秒回与疑似降智恢复 3 类分型排障（2026-12）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-20</span><span>追踪视频·深空AI实测局</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/SBlKD634Gt4" title="ChatGPT / Codex 额度没空却一直模型繁忙（529 / at capacity）？换号秒回与疑似降智恢复 3 类分型排障（2026-12）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=SBlKD634Gt4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>深空AI实测局把 ChatGPT/Codex「额度没空却一直模型繁忙（529 / at capacity）」分成 3 类排障：假繁忙（社区观察约 25%，网页端正常、本地 Codex 重连 5 次才弹繁忙或旧长对话卡死）可当场秒解；真小黑屋（正价独享号轻中度打标，约 40%，换号秒回但本号新会话仍 529、疑似被悄悄降智）可用免费隔离冷却 4 步法恢复，社区反馈约 65% 能救回；重度黑屋多见于几元日抛号/廉价拼车 Team 号，基本没救、建议弃号止损。视频明确劝退花 288 元买所谓「解封秘籍」，并提醒买 Codex 额度包解不了已打标账号的繁忙限流。</p>
+<h2>要点</h2>
+<ul>
+<li>假繁忙解法：config.toml 加 [features] respect_system_proxy = true（旧版 0.163.0 该开关默认关、首选通道不读系统网络配置），彻底关托盘/后台进程再重开</li>
+<li>报错时别在旧长对话狂点重试（会刷新后端 5–6 分钟冷却倒计时）；先 /fast 关极速模式、新开空白对话，或 /model 换同代不挤的模型；正价 Pro 号被误卡可带 Feedback ID 提工单请客服刷新通道</li>
+<li>真小黑屋隔离冷却 4 步：解绑第三方中转面板/多号切换器 → 网页「退出所有设备」+ 本地 codex logout → 零登录静置 48–72 小时（中途登录冷却归零）→ 稳定独享网络单设备登录、首日只开 1 个窗口</li>
+<li>新坑提醒：退出所有设备前先确认绑定邮箱能收验证码，近期成品号退出重登大概率强弹邮箱验证，收不到码的老成品号别乱退</li>
+<li>防进小黑屋习惯：同时对话不超过 2–3 个、不挂多人中转池、不用切号器同机横跳、新号/刚重置头 2 小时别猛开极速模式；日抛/拼车号重度黑屋直接弃号</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1531 字</span></summary><div class="transcript"><p>不管你是付费聊网页版 ChatGPT还是写代码的 Codex 开发者最近肯定都撞见过这事儿额度还剩 7 成多，却一直弹模型繁忙或者 Selected model is at capacity看这份 GitHub #68181 截图剩 77% 额度，照样直接报 HTTP 529不过先说清，这是开发者端报的错而且刚遇过官方故障恢复网页版也常见类似的繁忙提示更诡异的是，同一台电脑换个号秒回挺无奈的，好多人以为号废了甚至想花 288 块买解封秘籍说实话别花这冤枉钱遇到 ChatGPT 服务器繁忙或者 Codex 模型繁忙，其实就 3 种情况假繁忙当场秒解真小黑屋的正价号能免费冷却几块钱的日抛拼车号才基本没救先说假繁忙，社区观察占 25% 左右网页端好好的唯独本地 Codex 反复重连 5 次才弹繁忙或者旧长对话卡死、新开空白对话秒回我们在旧版 0.163.0 查到个开发中开关respect_system_proxy 默认竟然关着</p><p>备选开关却开着按社区分析，它首选通道不读电脑设好的网络配置硬撞 5 次超时才肯切换，撑 5 分钟又卡救回来其实特简单第 1 步打开 config.toml加上 [features] 这组配置再写 respect_system_proxy = true保存后把右下角托盘和后台进程彻底关掉再重开第 2 步，报错时别在旧长对话里狂点重试那会不断刷新后端 5 到 6 分钟的冷却倒计时先敲 /fast 关掉极速模式新开空白对话试试或敲 /model 临时换个同代不那么挤的模型第 3 步，没违规的正价 $200 或 $500 Pro 号如果被后台误卡住了复制报错里的 Feedback ID 提官方工单注明同设备换别的号正常，请客服刷新通道再说真小黑屋，正价独享号轻中度打标社区观察大概占 40%换干净号秒回但这个号新开空白会话还弹繁忙或 529网页端也明显变笨变慢社区常观察到它被悄悄切到 5.6-Luna</p><p>这类低阶模型当然这算社区经验，官方没明文公开好多人问 ChatGPT 降智怎么恢复网上卖 288 块的教程扒开看就是一套免费的隔离冷却 4 步法社区反馈大概 65% 的轻中度正价号能救回来第 1 步立刻停手挂在第三方中转面板或多号切换器里的，赶紧解绑移除第 2 步，进网页设置的安全与登录点“退出所有设备”本地再跑一遍 codex logout官方说其他设备最长半小时退干净这里有个新坑得大声提醒按近期好多反馈点之前一定确认绑定邮箱能收验证码！近期成品号退出重登大概率强弹邮箱验证收不到码的老成品号别乱退第 3 步零登录静置 48 到 72 小时千万别手痒登上去测一登冷却期当场归零等满两三天走第 4 步固定在稳定常用的个人独享网络环境下单设备登录，头一天只开 1 个窗口慢慢用对了，平时想少进小黑屋记这几个社区总结的习惯别同时跑超过 2 到 3 个对话绝不挂多人中转池别用切号器在同一台电脑来回横跳</p><p>新号或刚重置头 2 小时别猛开极速模式第 3 种重度黑屋常见于几块钱日抛号或廉价拼车 Team 号同一批出来的号本身就不干净或者同车人并发太猛连坐了静置 2 天往往救不活刚用 10 分钟又进去甚至直接 401直接弃号止损最省时间顺嘴提一句号已经进小黑屋被打标了光买 Codex 充值额度包解不了繁忙限流得先把号冷却养白或换干净独享订阅说到底两条路有正规号就照上面排一遍想看 400、401、429 和免费比价器去简介区找深空博客养号手册也能在站内搜到反过来缺外币卡或想省心也可以去博客里的 24h 自助工作台看看按自己节奏对照着选就行你最近遇繁忙是改配置重启秒好，还是换个号才行？评论区聊聊你的情况我帮你判一下是哪种</p></div></details>
+</article>
+<div class="pager"><a href="095-Tax-UPI-Se-Bharne-Par-Limit-5-Lakh-Kya-Badla.html">← Tax UPI Se Bharne Par Limit ₹5</a><a href="097-无审查大模型有多猛-我让它和-GPT-同题写小说-再让它自己写爬虫-TMS-本地部署教程.html">无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己 →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
