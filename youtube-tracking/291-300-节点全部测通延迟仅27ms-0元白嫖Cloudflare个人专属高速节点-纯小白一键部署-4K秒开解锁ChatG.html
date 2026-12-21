@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>300+节点全部测通延迟仅27ms！0元白嫖Cloudflare个人专属高速节点，纯小白一键部署，4K秒开解锁ChatGPT奈飞X｜Free Cloudflare Node Next_Kit · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>300+节点全部测通延迟仅27ms！0元白嫖Cloudflare个人专属高速节点，纯小白一键部署，4K秒开解锁ChatGPT奈飞X｜Free Cloudflare Node Next_Kit</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·科技共享</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Cgfb22TL21I" title="300+节点全部测通延迟仅27ms！0元白嫖Cloudflare个人专属高速节点，纯小白一键部署，4K秒开解锁ChatGPT奈飞X｜Free Cloudflare Node Next_Kit" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Cgfb22TL21I" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>科技共享（爱吃辣条的小强）演示用一键部署工具（视频称 Next_Kit，版本 2.41）把 Cloudflare 免费额度做成个人专属节点：填入 Cloudflare 账户 ID 与 API 令牌后全新部署（无域名选 Pages 模式），面板内置 300+ 优选 IP 订阅链接，导入 v2rayN/Clash 等代理工具即可用。实测延迟约 27ms、YouTube 4K 流畅、测速 WiFi 下 100 多兆，切新加坡节点可开 ChatGPT，Gemini、Netflix、X 均可打开。</p>
+<h2>要点</h2>
+<ul>
+<li>准备：代理工具（v2rayN 等）+ 部署软件（按系统选版本，演示 Windows X64，安卓也支持），资源在博主博客/简介区</li>
+<li>凭据：Cloudflare 后台创建账户 API 令牌，令牌与账户 ID 填入软件校验保存；令牌切勿泄露，演示时设了 7 天有效期，可添加多个 CF 账号</li>
+<li>部署：首次选全新部署，Workers/Pages 两模式、无域名选 Pages，面板密码默认 123/1234 建议自设，一键部署后进面板设管理密码</li>
+<li>使用：面板三种模式小白选 box/work 模式，内置 300 条优选 IP，复制订阅链接导入代理工具更新测延迟</li>
+<li>实测：延迟仅 27ms、4K 播放参数跑到 9 万多、测速 100 多兆（网线称可四五百兆）；香港节点开不了 ChatGPT，切新加坡可开；优选源可按运营商/地区再加节点，面板可看每日用量与日志</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3098 字</span></summary><div class="transcript"><p>[00:00] 可以看到实测结果出来节点全部都是有延迟的延迟非常低啊仅27下面我们进行节点实测一下看到现在呢是跑到9万多左右毕竟是免费的节点能有这样的速度呢已经足够秒杀各种付费的机场还有VPN节点了呃居民呢也都是可以正常打开进行这个访问的我们看一下奈飞好Nike呢也都是可以正常打开hello各位小伙伴</p><p>[00:35] 欢迎大家来到我的频道我是爱吃辣条的小强今天来跟小伙伴分享最新永久免费无限流量的Cloudflare免费节点的搭建教程纯小白一键呢就可以部署个人专属的高速节点还自动优选IP手机电脑全都能使用本期的相关资源呢都进到我博客去了博客链接呢我要放到视频下方的评论区和简介区只要把它打开就可以来到我们博客了哪怕你是新手只要跟着我们的教程一步步来百分百可以成功的科学上网</p><p>[01:06] 永不失联开始之前呢我们要准备一个代理工具小伙伴可以选择v to V n或者呢其他代理工具都是可以的然后呢我们直接点击项目地址到项目的位置去然后这个项目这里之后呢我们直接点击右边的例例好目前呢已经到了这个2.41的这个版本了我们往下拉根据你的系统选择你想要的软件版本像我们的安卓手机也都是支持的</p><p>[01:39] 本期呢我们就以Windows作为这演示如果小伙伴有手机方面的需求话呢可以到视频下方进行这留言我呢也会出相关的视频教程下面我们找到我们的Windows第一个呢是arm架构的下面一个呢就是X64的我们选择这个版本好点击下载保存成功之后呢我们就可以打开它双击打开点击更多信息点击仍要运行</p><p>[02:11] 好这个呢就是我们的自动部署页面了在这里我们可以看到分的非常详细有部署页面优爽页面还有上报的页面以及订阅凭据日记还有赞助在这里呢我们直接先选择凭据我们呢首先要先添加我们的Cloudflare的账号点击这里输入我们的账户的名称这个呢小伙伴可以根据自身需求去选择然后呢在下面我们就要来获取我们的ID以及相关TOKEN</p><p>[02:46] 我们先登录我们Cloudflare的账号没有的话呢可以小伙伴来到我们博客在这里点击Cloudflare的官网进行注册就可以了非常简单它支持用谷歌账号苹果账号以及Git账号的登录登录之后呢我们直接找到左下角的设置按钮找到这个管理找到账户API令牌好我们直接点击创建令牌然后选择这个选项好往下拉</p><p>[03:21] 在这里你也可以更改你想要的名称然后呢选择你的令牌到期时间默认的话呢是无过期的也就说呢你这个令牌是永久有效的在这里小伙伴注意你这个令牌呢千万不要泄露泄露的话呢任何人都可以直接白嫖你的Cloudflare账号这一点一定要注意了在这里为了演示方便我就直接选择有效期7天7天后呢这个令牌就会失效了然后呢我们直接选择审核令牌把它拉到最下面点击创建令牌</p><p>[03:53] 好可以看到呢我们的密钥以及呢我们的ID就在这里了我们呢可以直接点击复制打开我们的软件依次填上我们的令牌回来复制我们的ID填上我们的ID然后呢我们就点击校验并保存好在这里呢显示是有效的已经授权了证明呢是可以正常使用了在这里你也可以添加</p><p>[04:24] 多个califile的账号可以直接开启同时多个账号确保呢我们的授权有效之后呢我们就直接点击部署我们是第一次部署话直接选择全新部署如果你之前是有使用过可以直接选择自动选择全新之后呢下面提供两种部署模式一种是works一种呢是Pages如果你没有域名的话呢直接选择Pages就可以了选择好我们的模式之后呢</p><p>[04:56] 下面还有一个面板登录在这里留空的话呢会默认使用123密码呢默认是1234小伙伴可以根据自身需求去设置你的密码在这里我们为了演示方便就不设置了下面的话如果你是老司机的话可以根据自身需求去填写如果是小白的话不要管它直接点击一键部署确认部署好在下面呢我们就会看到整个部署进程好在这里显示已经部署成功</p><p>[05:29] 服务已经上线我们呢就可以直接点击打开面板然后这里之后呢我们要设置我们的管理密码至少四位数然后呢点击设置并进入面板好我们呢就成功进入到这个面板页面了它会提供三种的运行模式如果你是小白的话我们直接选择box的模式如果你是老司机的话可以选择mask或者加宽模式</p><p>[06:02] 当然你可以直接在面板这里设置也可以直接在软件这里设置都是可以的我们呢只需要点击订阅在这里呢你就可以切换你想要的模式这个面板和我们软件这里的操作都是一模一样的所以说建议小伙伴可以直接在面板这里操作就可以了我们呢选择work模式之后呢面板会内置300条优选的IP节点呢由我们的Cloudflare进行转发开箱呢即用像我们的vtwo VN呐clash呀都是能直接导入的</p><p>[06:33] 这个呢就是给我们新手小白使用的我们呢可以直接复制我们想要的店链接打开我们的代理工具然后呢点击加号随便创建一个名称把我们的店链接粘贴上去点击确定好我们选中当前的分组在这里我们任选一个更新就可以了好更新成功我们可以点击这个闪电进行测试一下延迟好我们可以看到实测结果出来了节点全部都是有延迟的</p><p>[07:04] 延迟非常低啊仅27下面我们进行节点实测一下右键设置活动然后呢点击自动匹配系统代理下面我们来实测一下我们打开我们的Youtube找到我们的4K视频可以看到是可以流畅播放的我们看一下默认就是4K了看一下参数2万多KBS我们稍微等待它缓冲之后来看一下实际上是多少</p><p>[07:38] 好稍微稳定之后呢我们可以看到现在呢是跑到9万多左右毕竟是免费的节点能有这样的速度呢已经足够秒杀各种付费的机场还有VPN节点了再来看一下我们日常使用的AI JL能否正常访问好香港节点呢无法正常访问我们呢只需要切换为其他节点就可以了比如说我们切换成新加坡的我们再来刷新一下可以看到呢</p><p>[08:08] 我们的chatgpt就可以正常访问了好我们的Gminer呢也都是可以正常打开进行这个访问的我们看一下奈飞好奈飞呢也都是可以正常打开的最后呢来看x好也都是可以正常打开的最后呢我们再来测一下速看看这个速度最快能跑多快好可以看到呢</p><p>[08:43] 实测结果跑到100多兆在这里呢由于我连的是Wifi如果你是网线直连的话呢那四五百兆轻轻松松没问题的在这里呢也有一些基础的设置教程小伙伴如果觉得300多个内置节点还不够的话可以直接点击优选可以根据你自身的需求选择运营商优选IP或者随机地区或者运营商随机或者微促网官方优选网络本地优选都是可以直接加上的</p><p>[09:17] 加上之后呢你就可以获得不一样的节点了每次呢都可以在这里进行扫描和测试以及重新上报都是可以的选择不同的优选源你的节点质量数量都是不一样的在这里呢小白就直接使用它的默认就可以了在右边这里我们可以看到我们每天的使用量以及实时的日志比如说我们用了多少的流量10万次请求用了多少在这里都可以看到在下面你也可以导出你相关的文件在这里可以进行我们的</p><p>[09:49] 优选结果10次都是可以的小白的话呢就不建议过多的去设置了直接选择workx模式默认模式去使用300多个节点是足够使用了以后呢如果小伙伴有兴趣的话我们会提供进阶教程教小伙伴如何使用masking模式以及加框模式好了我们本期的教程呢就简单的给小伙伴实测和分享到这里了另外呢我们频道呢也给小伙伴准备了很多资源像一些海外网站啊以及各种免费VPN啊还有各种的开源神器</p><p>[10:21] 都有进行这个分享小伙伴都可以根据自身需求到我们频道呢搜索你想要的教程进行查看如果小伙伴遇到还有其他问题或者有更好的建议呢欢迎在视频下方进行这个留言我看到的话也会一一进行这个回复了感谢小伙伴支持我们下个视频再见拜拜</p></div></details>
+</article>
+<div class="pager"><a href="290-手里有U-Steam冬促结账卡关了-Shorts.html">← 手里有U，Steam冬促结账卡关了？ #Shorts</a><a href="292-Steam冬季特卖怎么付款-手里有U-开张VISA虚拟卡结账.html">Steam冬季特卖怎么付款？手里有U，开张VISA虚拟卡结账 →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把 Codex 和 Antigravity 拉进群！免费开源神器 Orca：AI 自动写码+互审返工 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>把 Codex 和 Antigravity 拉进群！免费开源神器 Orca：AI 自动写码+互审返工</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·Hank学长</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/zYmCQJtJM9Q" title="把 Codex 和 Antigravity 拉进群！免费开源神器 Orca：AI 自动写码+互审返工" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=zYmCQJtJM9Q" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Hank学长介绍免费开源（MIT）多智能体总控 Orca（orca.dev，称 GitHub 18 万星）：不卖模型不抽成，接管本机 Codex、Antigravity、Hermes 等 45+ 智能体与原生账号，核心是独立工作树物理隔离并行、内置浏览器指哪改哪、跨厂商零锁定。实战一弹弓游戏双工作区并行（Codex 修抛物线/蓄力、Antigravity 改 UI）零冲突合并；实战二拉群由 Codex 总监派活审源码、Antigravity 组员写码返工做出 3D 发光地球大屏。另讲定时自动化、飞书/Telegram 汇报、手机扫码审批与防硬盘爆/防额度烧穿等四条细节。（无字幕，语音识别转写未逐字校对；因单次保存长度限制，转写为保留全部要点的压缩整理版）</p>
+<h2>要点</h2>
+<ul>
+<li>设置：工作区改非系统盘，MCP 一键复制原配置，账号自动切换，装编排+计算机控制技能</li>
+<li>Antigravity 命令行一键安装，验版本报错是环境变量未刷新</li>
+<li>并行实战：独立工作树隔离，指哪改哪免截图，合并零冲突</li>
+<li>拉群互审：总监抓 4 个隐藏问题打回返工，复验通过才汇报</li>
+<li>定时自动化+连接器汇报，手机扫码看进度审批</li>
+<li>四条细节：自动清理已合并工作区、按难度分层派活防烧额度、C盘改动请求批准、按场景选 Codex/Hermes/Orca</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2532 字</span></summary><div class="transcript"><p>买了一堆顶级AI,最累的反而是你:电脑开一排黑框,Codex、Claude Code、Antigravity来回切换,代码互相覆盖,改页面还要自己截图贴报错,你以为在指挥AI,其实全在打下手.今天这个免费开源神器Orca采用MIT协议,GitHub已18万星,不卖模型不抽成,无缝接管本机所有顶级AI,让你升级成指挥整支战队的舰长.我是Hank学长,四步带你玩透Orca:把Codex和Antigravity放进同一项目并行干活,拉进群自动审源码,揪出单模型看不见的隐藏硬伤;后面配置定时自动化、连接手机,电脑到点自己跑任务,出门也能看进度做审批.提醒:并行越爽,硬盘和额度消耗越猛,最后四条细节一定要看到底.</p><p>为什么还要装Orca?三点核心代差:一,独立工作树物理隔离,同一项目并发三五个AI绝不冲突;二,内置浏览器指哪改哪,像技术主管一样批改验收;三,跨厂商零锁定,哪家最强派哪家.</p><p>第一步安装设置.官网Orca.dev,支持Windows、Mac、Linux,自带简体中文引导.第一页选聊天界面,代码对比和文件预览都能直接看,随时可切回命令行;第二页自动扫描已装智能体,如Codex和Hermes,旁边还有45个主流智能体可按需接入.进软件先点左下角设置:通用里工作区文件夹改到非系统盘并按项目分文件夹,因为并行时每个任务拉独立工作树,放C盘很快占满.智能体和MCP服务器页可给每个工具切换聊天/命令行模式,MCP会自动扫出原本配在Codex和Antigravity里的外部工具,点一下复制到Orca,不用重新配置.AI提供商账户:Orca不卖额度不抽成,直接对接本机官方原生账户,Codex能看每周用量,点加号挂多个备用号,打开自动切换账户,单号限流就自动切号.再装两个外挂:编排技能解锁多智能体协同派活,计算机控制技能让智能体后台操作桌面软件.Bots和高级设置预留飞书、Telegram远程入口,网络代理可填HTTP代理.</p><p>账户列表里Antigravity提示命令行工具没装,顺手装好:设置智能体列表可安装区找到Antigravity点安装,跳官方文档,Windows切PowerShell标签,复制一键命令粘贴回车,几十秒出现绿色成功提示即装好.新手插曲:当前窗口敲版本验证大概率红字报错,因为环境变量要新开终端才刷新;不用折腾,切回Orca创建工作区,智能体下拉里Antigravity已自动识别,Gemini全系和Claude顶级模型可点选,右侧按难度切换推理强度.</p><p>第二步并行开发实战,拿弹弓小游戏跑通全流程.导入本地项目建主工作树;Git不用敲命令,切Antigravity发大白话,几秒建私有仓库推上GitHub,没账号会推送注册地址.主工作区发指令启动本地服务,在内置浏览器打开原版游戏:画风物理不错,但顶部按钮和左下角弹珠卡是灰扑扑直角方框,拉弹弓没有瞄准抛物线和蓄力百分比.并行:建第一个工作树交Codex补抛物线虚线和蓄力百分比;不等它写完,建第二个交Antigravity把按钮和弹珠卡改成圆角发光游戏风,底部灰色提示条先留着演示指哪改哪.两模型在独立工作树同时开工,目录物理隔离绝不覆盖.Codex先交卷:分屏浏览器实测,拉弹弓动态抛物线和发光蓄力环出现,分裂弹三叉轨迹、闪击弹直线轨迹都算清,一发过关,四周按钮仍灰方框,证明互不干扰.Antigravity工作区:灰方框变宝石蓝圆角胶囊,火冰雷弹珠卡带立体渐变发光.内置浏览器指哪改哪:底部提示条仍灰框,以前要截图描述位置,现在开设计标注模式点中灰框,打字改成亮金色圆角胶囊文字加粗,选Antigravity发送,Orca自动精准定位打包,几秒改完.验收后大白话让他们推GitHub建合并请求,点蓝字链接跳转.两分支合并不崩,因为任务天然解耦,一边改样式一边改瞄准物理,不改同一文件,第二份合并前已同步主线并跑通验证,都零冲突;强耦合复杂模块合并后记得主线再跑联合测试.</p><p>第三步拉AI项目群.建两个角色:Antigravity组员和Codex技术总监,各填极简人设、绑定底层、关联同一空白项目,再建群组3D全息地球项目组勾上两人.群里只发两句:让总监在本地做3D发光地球大屏,支持转地球、看飞线、点城市、开流量风暴,开发派给组员,写完亲自审核没问题再汇报.总监立刻拆方案派活,组员秒回开工,交出第一版WebGL三维地球和自测报告请求验收.总监逐行审源码,还截屏模拟极端异常,首轮未通过,抓出渲染异常、交互误触、数据截断等四个隐藏问题打回返工,全程没碰键盘.组员逐条改完自测通过再提交复验,总监独立离线复测,连切52次流量风暴、两次模拟渲染中断都零报错,验收记录存好截图,才标完成汇报.点开网页:纯本地星球全球算力全息大屏,无外网三维库,硬件加速WebGL发光地球,拖拽360度旋转跟手,点悉尼、上海、法兰克福右侧算力画像刷新,入站出站吞吐完整零截断,点跨大西洋走廊镜头飞跃聚焦航线.只发目标验收成品,派活编码挑刺返工全在群里自动跑通.</p><p>第四步定时自动化、手机远程和四条细节.左侧自动化新建,起名选项目,设每天早上9点执行,填定时干的活,创建后可立即运行测试,结果存运行历史;配合外部连接器直连飞书、Telegram、GitHub、谷歌邮箱,有动态唤醒干完汇报.设置移动端生成二维码手机扫码连接,干完或需拍板手机实时提醒,看进度直接放行.</p><p>四条细节:一防硬盘爆红,每开独立工作树多一份目录,别堆合并完不删的旧分支,打开工作区清理勾选删除已合并工作区自动回收.二防额度烧穿,多开消耗成倍涨,左下角有Codex和Antigravity实时剩余百分比,点开看每周和五小时进度,统计里看token消耗、预估成本、缓存命中率;按难度分层派活,核心高推理常规低推理,打开自动切换账户.三权限档位按项目设置,C盘改动建议请求批准.四工具选型别焦虑:单独立小任务单开Codex够轻快;长期记住习惯24小时挂聊天软件的随身管家用Hermes;多任务同时推进、拉群分工互审加定时巡检,上Orca当总控指挥台.你最想把哪两个模型拉进同一项目组?评论区聊聊.我是Hank学长,点赞收藏订阅,我们下期见.</p></div></details>
+</article>
+<div class="pager"><a href="292-Steam冬季特卖怎么付款-手里有U-开张VISA虚拟卡结账.html">← Steam冬季特卖怎么付款？手里有U，开张VISA虚拟卡结账</a><a href="294-币圈十大出入金方式-从拉到夯-U卡排第三-前两名是谁.html">币圈十大出入金方式，从拉到夯！U卡排第三，前两名是谁？ →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>孔雀东南飞 · 焦仲卿与刘兰芝 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>孔雀东南飞 · 焦仲卿与刘兰芝</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·贝吉塔Again™</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/7FAWVnmvI5g" title="孔雀东南飞 · 焦仲卿与刘兰芝" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=7FAWVnmvI5g" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>贝吉塔Again 的古装短剧《孔雀东南飞 · 焦仲卿与刘兰芝》：以《关雎》相识开篇，焦仲卿与刘兰芝成亲后，焦母嫌兰芝、逼她从早到晚织布，兰芝砸碗被遣回娘家；仲卿发誓接她回来却迟迟无力，兰芝兄长与母亲嫌焦家贫、逼她应下太守府君五郎的亲事，聘礼下定后两人诀别，仲卿回家与母亲决裂，兰芝赴死、仲卿随之而去。台词多化用原诗（磐石蒲苇、府君五郎等）。（无字幕，转写为语音识别：全片对白稀疏、多音乐与空镜，识别有大量误听且可能漏句，未逐字校对）</p>
+<h2>要点</h2>
+<ul>
+<li>开篇：兰芝族妹落水被仲卿所救，两人以《关雎》调笑，焦母托人提亲成婚</li>
+<li>婚后：郡府征人、焦父当年死于黄巾，焦母把持家计，逼兰芝日夜织布卖钱，不许与小姑玩耍</li>
+<li>遣归：兰芝砸碗被斥无礼节，焦母执意遣她回娘家另娶，仲卿发誓一定接回</li>
+<li>逼嫁：兰芝兄长嫌焦家、太守府君为五郎提亲下聘，母兄逼兰芝应允，她托仲卿趁早来接终未等到</li>
+<li>结局：聘礼既下无法辞退，两人诀别互怨被逼，兰芝赴死、仲卿称只要刘兰芝并随之而去</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2301 字</span></summary><div class="transcript"><p>[00:07] 主管居旧,在河之州,遥调淑女,君子好。</p><p>[00:54] 晚上让阿母做鱼。行,今晚吃不了鱼了。</p><p>[01:47] 还好没掉进深处。谢谢你啊。没事,这是你孩子啊。这是我族妹,她爹娘没了,我娘把她接来的。下次走路记得看路,别动仗希望了。君子好球,那个字念球。我回家啦。教教阿母,托我后着脸皮来问问,想跟您家结个亲。</p><p>[02:53] 到了人家,别给咱家丢脸。阿母,就在隔壁村,不远。多谢刘兄。</p><p>[03:30] 观观居旧,在河之州。遥调淑女,君子好球。求,君子好球。遥调淑女,雾妹求之,求之不得。</p><p>[04:01] 你这不是求到了吗,还求呀。诺,诺,不求了,不求了。重庆从小没爹,是我一手拉扯大的。</p><p>[04:39] 你往后多上心,别让他受委屈。兰芝,记下了,往后家里的事听阿母吩咐。小心,小心。</p><p>[05:12] 阿重,怎么了?娘,没事,办了一下,您歇着吧。</p><p>[06:11] 阿重回来了。阿母。屋里报,有小姑娘。阿重,过来帮我一下。</p><p>[07:25] 黄金来了,郡府征人。不需要被治罪的。我早些回来。我要是回不来了,这个家就交给你了。让阿重好好读书,别向他爹。该吃饭了。</p><p>[08:39] 听见没有?往后你别带小姑玩了,小姑我来带。阿母,重庆不在,我一个人闷得慌,我俩就玩玩促居。</p><p>[09:15] 支部去,你支的部我叫人拿去卖,别闲着。我每天都有支的。那就从早知道晚,咱家不是什么大户,靠的就是勤快,这个家才能撑住。子子要支部了。</p><p>[09:57] 蓝芝,蓝芝多久没沐浴了,手怎么回事?</p><p>[10:48] 支部磨的。今天回来这么早啊?阿母,我和阿母说一声,让你少干点,一会儿我再多打些热水,帮你沐浴。</p><p>[11:23] 那咱俩得生意小点,重庆,早些回来。睡着了,这两天支的少了,成色也不好,卖不上价。</p><p>[12:16] 你还是再多干点吧,上点心。阿母,我每天从早到晚都在支,真的很累。不知道我哪里让您不喜欢了,您为什么这样去世我?做我家媳妇,就得听我的。这个家是我一个人撑起来的。我不为什么,你就得听。我,一会儿把碗都刷了,这是没有礼节,不听话,这女子要不得。</p><p>[13:05] 阿母,蓝芝就是砸了个碗,您为何非要请她回家呢?我对她早就不满了,让她走,娘再给你说一门。阿母,为什么非要这样?你知道这是什么吗?</p><p>[13:40] 这是你爹当年打黄金的时候,手里的家伙。一把柴刀能打什么,可他就得去死,他问过为什么吗?我撑这个家的时候,谁问过什么,我问过吗?你先回去,我想办法劝劝阿母,再接你回来。阿母是真的不喜欢我。</p><p>[14:14] 蓝芝,我一定接你回来。女儿做得不好,没有好的教养,那天冲撞了阿母,犯了礼法。</p><p>[15:35] 阿母若是不留,今天就回家了。娘。阿母,您保重。小姑好好照顾阿母,出气下酒的时候,别忘了姐姐我呀。摇跳淑女,雾媚求之,求之不得。</p><p>[16:30] 雾媚私服。蓝芝,你先暂时回娘家,给我些时间,我会想办法来接你,我对天发誓。</p><p>[17:03] 你要是真的愿意来接我,那我就等你。只是我有兄长,有母亲,他们不会按我的性子来,你要来接我,要趁早。你要是盘时,我是朴伟,该多好,任他风吹日晒,都在一起。</p><p>[17:35] 好了,你回吧,答应我的,别忘了。我做盘时,他交加一个百弹小利,也配挑三减四。咱家主上可是在朝里做官的,现在的田地房产哪样比他家差?</p><p>[18:08] 交加母居然前你回家,不识台语,维兄和阿母给你再找几个更好的。要不你出来看看,我女儿刚被遣回家,连府里家都没待住,哪配得上宪令郎君,实在对不起。</p><p>[18:49] 跪着也没用,她刘家怎么骂我们的,你也听到了,蓝芝这事,除非我死了?我们那儿有个刘家女,虽是被修回家,但提亲说没的人特别多。前些日子我也遣没人替我儿子去提亲,他家竟不肯,也不知道什么样人家能说动他。倒是稀罕,说起来,我家武郎也到了要娶亲的年纪了。</p><p>[19:56] 太守府君家武郎,想与刘家结为姻亲,派我来附上提亲。府君好意,我们感激不尽,但是他性子降,我怕我劝不动他。太守府君的礼物,我就放院子里了,您再考虑考虑,不着急回话。这门亲是别人家求都求不来的,太守人和小小的福利能比吗?</p><p>[20:30] 相差游如天地,足以让你和咱家融化富贵了。这么好的郎君不嫁,你想怎么办?那个姓娇的,他娘只要还在,他就不敢接你回去,你不明白吗?但听阿兄安排吧。禀府君,刘家印了,还得是府君的面子大呀。</p><p>[21:11] 恭喜府君为武郎取新妇。你继续帮我置办婚事吧,把聘礼准备好了,选个吉日,把事办了。诺,府君这是要取新妇了。</p><p>[21:58] 是啊,就是你们那儿的,听说被先夫前三回家发誓不见,谁去说没都不行,最后还是太守面子大。和公餐说一声,我请假吉日。我们道个别。</p><p>[23:27] 重亲,我等你太久了,凡是能辞的,我都辞了,这是府君家下的聘礼,我们家是没法辞的。你让我又能如何呢?盘石方且后,可以足千年,扑位一时任,便做诞西剑。恭喜刘家高签改变门地,交加围剑,确实不配让你等。</p><p>[24:01] 你怎么能说这样的话,我们都是被逼的,你有母亲,我也有。今日一别,你我及勇别,再见了。</p><p>[24:44] 你个不要脸的穷酸,杀手,听见没有。你也不要怨任何人,就当我从没来过这世间,当我闹黄金那年被人杀了。</p><p>[25:22] 你醒醒,你是大家子,夫妻之情本来就单薄,不要为一个女人想不开。娘再给你说一门,我只要刘兰芝。晚了,那是府君家定下的亲,谁敢去辞,咱母子俩就是想,也要不回刘兰芝了,你明白吗?兰芝真好命啊,人也没,好试试。</p><p>[26:35] 重亲,这次别再让我等了。来人了,谁敢做我儿子,我看死他,我看他全家。</p></div></details>
+</article>
+<div class="pager"><a href="286-Gemini-Live-Duplex-1-全双工-会插嘴的AI-一期看懂.html">← Gemini Live Duplex 1，全双工 会插嘴的A</a><a href="288-同一个机场节点-换个客户端速度竟然差近11倍-为什么你的节点越来越不稳定-通用客户端-vs-官方客户端全面实测解析.html">同一个机场节点，换个客户端速度竟然差近11倍！为什么你的节点 →</a></div>
+<footer>更新时间：2026-12-21 15:10 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
