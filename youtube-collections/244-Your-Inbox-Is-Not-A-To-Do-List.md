@@ -22,4 +22,4 @@
 
 ## 全文转写稿
 
-Your inbox is not a to-do list, but it acts like one, and it is bad at the job. Somewhere in this morning's pile, there are two or three things you actually [clears throat] have to do, buried under receipts, newsletters, shipping notices, and one very friendly message that is secretly a request wearing a costume. So, you do what everyone does. You scroll, you reread, you keep the important ones open in tabs. And by lunch, the pile has grown and the two real actions are still hiding in it.
+Your inbox is not a to-do list, but it acts like one, and it is bad at the job. Somewhere in this morning's pile, there are two or three things you actually [clears throat] have to do, buried under receipts, newsletters, shipping notices, and one very friendly message that is secretly a request wearing a costume. So, you do what everyone does. You scroll, you reread, you keep the important ones open in tabs. And by lunch, the pile has grown, and the two real actions are still hiding in it.
