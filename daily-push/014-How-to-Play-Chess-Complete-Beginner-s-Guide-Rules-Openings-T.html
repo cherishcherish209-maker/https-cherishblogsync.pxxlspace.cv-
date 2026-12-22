@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Play Chess: Complete Beginner&#x27;s Guide (Rules, Openings, Tactics &amp; Endgames) · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>How to Play Chess: Complete Beginner&#x27;s Guide (Rules, Openings, Tactics &amp; Endgames)</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-21</span><span>国际象棋入门</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/7DmgiGFPcQ4" title="How to Play Chess: Complete Beginner&#x27;s Guide (Rules, Openings, Tactics &amp; Endgames)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=7DmgiGFPcQ4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>11 分钟从零学国际象棋：棋盘与每个棋子的走法、棋子价值、王车易位/吃过路兵/升变三条特殊规则、将军与将杀、棋谱记法、适合新手的开局与开局三原则、四种赢棋战术（捉双、牵制、串击、闪击）、残局基础、等级分说明，最后给一份每天 30 分钟的训练计划。破圈新领域：国际象棋入门。</p>
+<p>推送日期：2026-12-21 第 7 条</p>
+<h2>要点</h2>
+<ul>
+<li>走法与价值：王后车象马兵、特殊规则、将军/将杀/逼和</li>
+<li>开局三原则与意大利开局，防学者将杀</li>
+<li>四战术：捉双、牵制、串击、闪击</li>
+<li>残局：王后杀王、通路兵、对王</li>
+<li>每天 30 分钟训练计划与等级分说明</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9148 字</span></summary><div class="transcript"><p>[00:00] In 2013, a seven-year-old boy in Chennai touched a chess board for the first time. At twelve, he became one of the youngest Grandmasters in history. And at eighteen, he beat Ding Liren to become the youngest World Champion ever. His secret? Not some magic opening. He learned the right things, in the right order. Hey friends, welcome to AI Chess Coach! New to chess, or just started? Don&#x27;t skip this one. In this one video: how the pieces move, what they&#x27;re worth, the special rules, notation, openings, tactics, positional play, endgames, and the best books and websites. All in plain language, so you don&#x27;t waste months practising the wrong things.</p><p>[00:44] Quick one first: drop your rating in the comments. Never played? Just type &quot;new&quot;. First, the basics. The board has sixty-four squares, and it always goes with a light square in the bottom-right corner. Rooks go in the corners, then knights, then bishops. The queen goes on her own colour, and the king takes the last square. Eight pawns stand in front of them. And White always moves first. The rook moves in straight lines, as far as it likes. The bishop moves diagonally. The queen does both. The king can move the same ways, but only one square at a time. The knight jumps in an L: two squares one way, then one to the side. It&#x27;s the only piece that can jump over others. Pawns move straight forward, one square, or two on their first move. But they capture diagonally.</p><p>[01:36] To capture, move onto an enemy piece&#x27;s square. If you could capture it, you&#x27;re attacking it. If one of your pieces protects another, it&#x27;s defending it. Take it, and I take back. Attack the king, and that&#x27;s check. The king must escape: move away, block, or capture the attacker. If there&#x27;s no escape, that&#x27;s checkmate, and the game is over. Now, the thing most beginners skip: piece values. Pawn, one. Knight, three. Bishop, three. Rook, five. Queen, nine. And the king has no value, because when he&#x27;s checkmated, the game is over. Use this before every trade. Give a rook for a knight, and you&#x27;ve paid five to get three. Bad deal.</p><p>[02:19] But it&#x27;s a guide, not a law. On an open board, the bishop is stronger. In a locked position, the knight wins, because it can jump. Next, three special rules. Castling. The king slides two squares, and the rook jumps over him. Only if neither has moved, nothing stands between them, and you&#x27;re not in check. En passant. When an enemy pawn jumps two squares and lands right beside yours, you can take it diagonally, but only on your very next move. Promotion. Get a pawn to the last rank, and it becomes a queen. And the one that breaks hearts: stalemate.</p><p>[02:58] Your opponent has no legal move, but isn&#x27;t in check. That&#x27;s a draw, even if you&#x27;re a whole queen up. So when you&#x27;re winning, always leave them a move. Now, notation: the language chess is written in. Every book, coach and game review uses it, and it takes one minute to learn. In real tournaments, players write down every move by hand, on a scoresheet like this one. Columns are files, A to H. Rows are ranks, one to eight. So every square has a name, like e4. Pieces get letters: K for king, Q queen, R rook, B bishop, and N for knight, because K is taken. Pawns get no letter. So &quot;Nf3&quot; means knight to f3, and just &quot;e4&quot; means a pawn to e4.</p><p>[03:46] &quot;x&quot; means captures. A plus sign means check. A hash sign means checkmate. And &quot;O-O&quot; means castling. Now look at that scoresheet again. You can read it. Quick test: what does this move mean? Comment before I move on. And one tip: turn on board coordinates in your app. Now the opening, and the biggest beginner mistake: memorising openings for hours. Below 1200, games aren&#x27;t decided on move ten. They&#x27;re decided by a piece left hanging on move twenty. Instead, follow the three golden rules of the opening. One, control the centre with e4 or d4. Two, develop your knights and bishops. Three, castle early, to keep your king safe.</p><p>[04:36] And two bonus habits: don&#x27;t move the same piece twice, and keep your queen at home early on. With White, play the Italian Game. And look, you can read this now: e4, e5. Knight f3, knight c6. Bishop c4. Then castle. Done. With Black, answer e4 with e5, and d4 with d5. One trap you&#x27;ll meet in week one: Scholar&#x27;s Mate. Queen h5, bishop c4, checkmate on f7. The fix is easy. Knight c6 guards the pawn, g6 kicks the queen, then knight f6. Now their queen is misplaced, and you&#x27;re ahead. If this is helping, subscribe to AI Chess Coach and hit the bell. Now, the part that actually wins games.</p><p>[05:23] Here&#x27;s the truth. Beginner games aren&#x27;t won by brilliant moves. They&#x27;re lost by free pieces. So before every move, check three things: checks, captures, threats. First for your opponent, then for you. And remember: a loose piece is a lost piece. Anything undefended will fall sooner or later. Then learn four patterns. They win most of the material in chess. The fork: one piece attacks two at once. Knights love this. The pin: a piece can&#x27;t move, because something more valuable stands behind it. The skewer: the reverse. The valuable piece is in front, and when it moves, you take what&#x27;s behind. The discovered attack: one piece steps aside and unleashes the piece behind it.</p><p>[06:08] How do you get good at these? Puzzles, every single day. Patterns come from repetition. Fork or pin: which one gets you more? Tell me in the comments. But what if there&#x27;s no tactic? That&#x27;s when beginners push a random pawn. Instead, slowly improve your position, with four ideas. One, improve your worst piece. Find the one doing the least, and give it a better square. Two: put your rooks on the open files. Those are the columns with no pawns. Three, respect your pawns. They can&#x27;t move backward, so every push leaves a weak square, especially in front of your castled king. Four, find outposts: squares in enemy territory that no enemy pawn can attack. Put a knight there, and it becomes a monster.</p><p>[06:55] Remember: tactics win games, but good positions create the tactics. Most beginners skip the endgame, then lose games they were winning. World champion Capablanca said to study endgames first. One, the king becomes a fighter. Once the queens are off, march him to the centre. Two, learn two checkmates by heart: king and queen, and king and rook. Shrink the box, push him to the edge, bring your king close. Three, the passed pawn: no enemy pawns ahead of it, on its file or the files beside it. Push it, with your rook behind it, not in front. Four, opposition. When the kings face off with one square between them, the side that doesn&#x27;t have to move wins the standoff. And one rule ties it together: ahead, trade pieces. Behind, trade pawns. So what should you study, and when?</p><p>[07:51] Zero to 800: stop giving pieces away. Mate-in-one puzzles and the three golden rules. 800 to 1200: tactics, tactics, tactics. Fifteen puzzles a day, slowly, no guessing. 1200 to 1600: endgames, positional ideas, and reviewing your losses. Out of every ten hours: five on tactics, two on endgames, two on playing and reviewing, one on openings. And avoid three mistakes. Playing only bullet: it&#x27;s fun, but it doesn&#x27;t teach you to think. Never reviewing your games. Find your mistake first, then check the engine. Gukesh&#x27;s coach kept him off engines until he reached 2550. And playing angry. Lost two in a row? Stop for the day. Your strength is a number called your Elo rating.</p><p>[08:45] Official ratings come from FIDE, the International Chess Federation. You earn one by playing FIDE-rated tournaments, over the board. Chess.com and Lichess give you their own online ratings, but those are separate from your FIDE rating. As a rough guide: under 1000 is a beginner. 1000 to 1400, intermediate. 1400 to 1800, club player. Above 2200, master level. FIDE also awards titles, and the highest is Grandmaster, which needs a rating of at least 2500. Two names to know. Magnus Carlsen: world number one since 2011, with the highest rating ever, 2882. And Viswanathan Anand: India&#x27;s first Grandmaster, and a five-time world champion. Where to play? Chess.com, the biggest platform, with lessons and game review. Or Lichess: completely free, with unlimited puzzles and analysis.</p><p>[09:46] And three books, in this order. Bobby Fischer Teaches Chess, for absolute beginners. Logical Chess: Move by Move, where every move is explained. And Silman&#x27;s Complete Endgame Course, which grows with you. Finish one before buying the next. And yes, you can read them now, because you know notation. So here&#x27;s your plan: thirty minutes a day. Ten minutes of puzzles. One fifteen-minute rapid game, not bullet. Five minutes reviewing it: where did I drop a piece? And write down one lesson. Do that for thirty days, and watch your rating climb. Remember, every Grandmaster started out losing games, Gukesh included. The ones who made it just sat back down the next day. Last question: will your first move be e4 or d4? And tell me what&#x27;s next: tactics, endgames or openings?</p><p>[10:40] If this helped, like, subscribe to AI Chess Coach, and share it with one friend who&#x27;s just starting. See you in the next one. Until then, keep your king safe!</p></div></details>
+</article>
+<div class="pager"><a href="013-汉字不乱码还能单页改错字-几分钟把枯燥白皮书变成多页漫画-NotebookLM-搭配最新-Nano-Banana-3-实.html">← 汉字不乱码还能单页改错字，几分钟把枯燥白皮书变成多页漫画，N</a><a href="015-Luis-Landrini---The-True-Gift-of-Christmas-Official-Audio.html">Luis Landrini - The True Gift  →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
