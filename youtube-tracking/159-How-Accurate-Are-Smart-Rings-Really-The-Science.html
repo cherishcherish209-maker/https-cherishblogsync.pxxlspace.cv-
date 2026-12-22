@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Accurate Are Smart Rings Really? The Science · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>How Accurate Are Smart Rings Really? The Science</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Sir Kyun</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/PReb7kHkoyQ" title="How Accurate Are Smart Rings Really? The Science" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=PReb7kHkoyQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>印地语长视频深挖智能戒指到底多准：以印度售价 39,900 卢比起、月费 599 的 Oura 为主线，追溯 NFC 戒指到健康戒指的历史，解释 PPG 测心率/HRV 的原理与“测不到大脑、睡眠分期只是受过教育的猜测”的根本局限。引用系统综述与 Oura 自家研究指出睡/醒判断约 80–92% 准、分期常错三分之一，并拆解订阅商业模式、wellness 监管灰区、名人光环营销与电池不可换等代价，结论是看 2–4 周趋势而非单夜分数。</p>
+<h2>要点</h2>
+<ul>
+<li>睡眠医生称不能用戒指做临床诊断；视频提及 2026 年 8 月旧金山针对 Oura 的拟议集体诉讼，指睡眠分期不比抛硬币可靠，Oura 否认</li>
+<li>历史：2011–2015 年戒指先是 NFC 解锁/通知/支付的身份代币，健康路线源于 2013 年芬兰奥卢成立的 Oura（创始人来自 Polar/Nokia），首代 2015 年 3 月发布、更像概念验证</li>
+<li>原理：PPG 光学传感器以绿/红外 LED 测心率与 HRV、红/红外测血氧，手指信号比手腕干净；但睡眠分期由脑电定义需 EEG，戒指只能看心率、动作、温度，分期图是“smart guess”</li>
+<li>证据：2026 年系统综述（11 设备 28 研究）睡/醒 80.7% 准，浅睡 65%、深睡 81%、REM 74%；Oura 自家 96 人研究睡/醒 91.7%、浅睡 75.5%、REM 90.6%，且由 Oura 资助；整夜深睡总量一致性很低</li>
+<li>商业：Oura 460 万付费会员、订阅是业务引擎；印度 Ring 5 售价 39,900–50,900、会员 599/月；Ultrahuman Ring Air 17,900 但部分功能以 PowerPlugs 另收费；三星 Galaxy Ring 2024 年 399 美元无订阅</li>
+<li>监管：FDA general wellness 政策下不能宣称诊断疾病，Oura/Ultrahuman 均有“非医疗设备”声明，却在 App 里卖 readiness/stress/recovery 分数；2025 年 7 月 FDA 警告 Whoop 血压功能属医疗设备</li>
+<li>缺点：不同戒指准确度可差五倍、orthosomnia 焦虑（研究中 3–14%）、持续月费、数据归公司（Oura 320 亿小时生理数据）、电池不可换成电子垃圾、FDA 2024 年 2 月称智能戒指测不了血糖</li>
+<li>优点与结论：入睡时长、静息心率/HRV 长期趋势、皮温变化与作息一致性可用，形态适合整夜佩戴；看 2–4 周趋势，追踪器是向导不是法官，有呼吸/睡眠大问题应看医生</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9964 字</span></summary><div class="transcript"><p>यह एक छोटी सी रिंग है। इंडिया में इसकी कीमत 39,900 से शुरू होती है। फिर हर महीने 599 फिर भी हर दूसरे पॉडकास्ट में कोई फाउंडर या एथलीट इसे पहने दिखता है। लोग सोचते हैं जो सफल हैं वो इसे पहनते हैं तो इसमें कुछ बात होगी। लेकिन एक स्लीप डॉक्टर का जवाब उल्टा है। डॉक्टर डियोन मॉर्गन बैपटिस्ट हेल्थ मियामी में स्लीप फिजिशियन कहती हैं, इसे क्लिनिकल डायग्नोसिस नहीं किया जा सकता और अगस्त 2026 में औररा पर सैन फ्रांसिस्को में प्रपोज्ड क्लास एक्शन दाखिल हुई। आरोप यह है कि स्लीप स्टेज एस्टिमेट्स सिक्के उछालने से ज्यादा भरोसेमंद नहीं। औररा ने इसे गलत बताया है। इसका जवाब समझने के लिए हिस्ट्री देखनी होगी क्योंकि स्मार्ट रिंग नई चीज नहीं है। 2011 में जॉन मैक्लियर ने एक एनएफसी रिंग का कांसेप्ट बनाया जो दरवाजा और फोन अनलॉक करती थी। 2013 में वही रिंग किक स्टार्टर पर आई। 2.4 लाख पाउंड से ज्यादा जमा हुए। 7000 से ज्यादा बैकर्स 2014 में रिंगली और मोटा आई जो नोटिफिकेशंस और फिटनेस ट्रैक करती थी। 2015 में कर्व और टोकन कांटेक्टलेस पेमेंट के लिए यानी रिंग का पहला आईडिया हेल्थ नहीं था। वो एक टोकन था पहचान और पेमेंट का। हेल्थ वाला आईडिया फिनलैंड से आया। 2013 में ओलू में औररा की नींव पड़ी। तीन फाउंडर्स पेटरी लाथेला कारी किवेला और मार्को कोस्केला जो पोलार और नोकिया से आए थे। उनका मानना था कि नींद और रिकवरी हेल्थ का बेस है और इन्हें नापने का कोई आसान तरीका नहीं है। पहली ओरा रिंग मार्च 2015 में लॉन्च हुई और कंपनी को शुरू में सैलरी तक लेट होती थी। और सबसे दिलचस्प बात पहली ओरा रिंग प्रोडक्ट नहीं प्रूफ ऑफ कांसेप्ट थी। उसका काम था डेटा जमा करना, साइंस वैलिडेट करना और एल्गोरिदम्स तेज़ करना। उसी रिंग का किक स्टार्टर 100 हज़ार डॉलर का टारगेट 15 घंटे में पूरा कर गया। क्योंकि रिंग वहां बैठती है जहां वॉच नहीं बैठ सकती, उंगली पर, रात भर, बिना स्क्रीन। अब असली साइंस। रिंग के अंदर एक छोटा ऑप्टिकल सेंसर है, पीपीजी यानी फोटोप्लेथिस्मोग्राफी। एलईडी लाइट्स उंगली की स्किन में रोशनी डालती हैं और हीमोग्लोबिन उस रोशनी को सोखता है। हर धड़कन पर खून बदलता है और वापस आने वाली रोशनी कम या ज्यादा होती है। ओरा हार्ट रेट और एचआरवी के लिए ग्रीन और इंफ्रारेड एलईडी यूज करती है। ऑक्सीजन के लिए रेड और इंफ्रारेड। उंगली पर सिग्नल रिस्ट से साफ मिलता है क्योंकि स्किन पतली है और नदियां करीब हैं। ग्रीन लाइट खून में सबसे ज्यादा एब्जॉर्ब होती है, इसलिए सिग्नल साफ है लेकिन गहराई कम। इन्फ्रारेड थोड़ी गहराई तक जाती है। अब एचआरवी। दो धड़कनों के बीच का गैप हर बार थोड़ा बदलता है और उसी से स्ट्रेस और रिकवरी का अंदाजा बनता है। लेकिन यहां एक लिमिट है। रिंग धड़कन देख सकती है, दिमाग को नहीं। स्लीप स्टेजेस, लाइट, डीप और रेम दिमाग की एक्टिविटी से डिफाइन होते हैं और उसके लिए ईईजी चाहिए। स्लीप लैब में सर पर इलेक्ट्रोड्स लगते हैं। साथ में आंखों की मूवमेंट, मसल्स और धड़कन रिकॉर्ड होती है। पूरी रात 30 सेकंड के ब्लॉक्स में बंटती है और ट्रेन टेक्नीशियन हर ब्लॉक को स्टेज देता है। यानी लैब दिमाग देख रहा है, रिंग, धड़कन, मूवमेंट और टेंपरेचर देख रही है। फर्क समझने के लिए एक एनालॉजी। थिएटर के बाहर खड़ा आदमी सिर्फ गिन रहा है कि लॉबी से कितने लोग निकल रहे हैं। उस गिनती से वो अंदाजा लगाता है कि अंदर एक्शन फिल्म है या रोमांटिक। कभी सही लेकिन उसने फिल्म देखी नहीं। इसी वजह से स्टेज ग्राफ एक एजुकेटेड गेस होता है। साफ शब्दों में एक स्मार्ट गेस। Oura Ring 5 में 10.5 mAh की बैटरी है। टाइटेनियम और इपॉक्सी के अंदर। सेंसर स्टैक तीन हिस्सों का है। पीपीजी, एक्सेलेरोमीटर, टेंपरेचर और इन्हें स्टेज में बदलने वाला एल्गोरिदम ही असली प्रोडक्ट है। अब बनती कैसे है? बाहर टाइटेनियम शेल, अंदर बोर्ड, बैटरी और चार्जिंग कॉइल। Oura Ring 5 में दोनों तरफ टाइटेनियम है और दोनों इपॉक्सी से चिपके हुए हैं। iFixit ने जब इसे खोला तो शेल काटना पड़ा। रिंग खोली नहीं जा सकती, सिर्फ तोड़ी जा सकती है। इसी वजह से स्मार्ट रिंग्स आज डिस्पोजेबल हैं। बैटरी खत्म, रिंग खत्म। Galaxy Ring पर भी यही बात लागू हुई। Oura रीसाइक्लिंग देता है लेकिन रिफंड या ट्रेड इन नहीं। अब पैसा। Oura ने सितंबर 2026 में यूएस लिस्टिंग के लिए फाइल की। फाइलिंग में कंपनी खुद लिखती है, हार्डवेयर से कस्टमर लाने का खर्चा पहले दिन निकल आता है, फिर मेंबर सब्सक्रिप्शन में जाता है। 4.6 मिलियन पेड मेंबर्स, पिछले साल 3.6 मिलियन रिंग्स और 80% मेंबर्स साल बाद भी जुड़े। इसीलिए सब्सक्रिप्शन फीचर नहीं, बिज़नेस का इंजन है। इंडिया में रिंग 5, 39900 से 50900 तक और मेंबरशिप 599 महीना। अल्ट्रा ह्यूमन, जो खुद को &#x27;रा&#x27; के बाद दूसरे नंबर पर बताती है, उल्टा पिच करती है नो सब्सक्रिप्शन फॉर कोर फीचर्स। रिंग एयर 17900 में मिलती है (लिस्ट प्राइस )28499, लेकिन कुछ फीचर्स &#x27;पावर प्लग्स&#x27; के नाम से अलग बिकते हैं, 4781 से 2499 साल के। यानी सब्सक्रिप्शन गया नहीं, उसका नाम बदल गया। Samsung की Galaxy रिंग 2024 में आई 399 डॉलर और बिना सब्सक्रिप्शन। उसी साल कैटेगरी बदल गई क्योंकि अब एक हार्डवेयर बड़ी कंपनी भी रिंग बेच रही थी। ज़ीरोधा के निखिल कामत ने 2022 में अल्ट्रा ह्यूमन में इन्वेस्ट किया, ज़ोमैटो की दीपेंद्र गोयल ने 2024 में। जो लोग रिंग पहनते हैं और जो उनमें पैसा लगाते हैं, दोनों एक ही सर्कल में हैं। इसी वजह से ब्रांड्स को ऐड्स की जरूरत कम पड़ती है। फाउंडर का हाथ, उसमें एक रिंग वो ही सबसे बड़ा ऐड है। इसको &#x27;हेलो इफेक्ट&#x27; कहते हैं और यही इस मार्केट का असली मार्केटिंग चैनल है। अब पेपर्स खोलते हैं, 2026 में एक सिस्टमैटिक रिव्यू छपा &#x27;जर्नल ऑफ ट्रांसलेशनल मेडिसिन&#x27; में 11 डिवाइसेस, 28 स्टडीज, लोग; सब पॉलिसम्नोग्राफी से कंपेयर हुए। स्लीप या वेक में ये डिवाइसेस 80.7% सही थे। लेकिन डिवाइसेस के बीच फर्क बड़ा है। जाग रहे हैं या नहीं ये पकड़ने की स्पेसिफिसिटी 0.35 से 0.98 तक जाती है और स्टेजेस पर? लाइट 65% डीप 81 रेम 74 मतलब तीन में से एक बार या उससे ज्यादा स्टेज गलत। डीप स्लीप में सेंसिटिविटी 0.17 से 0.98 तक यानी एक रिंग ऑलमोस्ट कभी मिस नहीं करती। दूसरी आधी से ज्यादा। अबरा का अपना सबसे बड़ा स्टडी 96 लोग 421 हज इपोक्स स्लीप या वेक में एक्यूरेसी 91.7% लेकिन स्टेज एक्यूरेसी लाइट में 75.5 रेम में 90.6 और जब रिंग कहती है आप जाग रहे हैं तो वो सिर्फ दो तिहाई बार सही होती है। एक बात जो हेडलाइन में नहीं आती ये स्टडी ओरा ने फंड की थी। पहली जनरेशन की ओरा डीप स्लीप में सिर्फ 51% सही थी। सिक्का उछालने के करीब दूसरी इंडिपेंडेंस स्टडी बॉस्टन के ब्रिघम एंड वमस हॉस्पिटल की में 35 लोग थे। वहां स्लीप वेक एग्रीमेंट 92% और चार स्टेज एग्रीमेंट 76.3 और असली बात रात भर की डीप स्लीप टोटल का एग्रीमेंट सिर्फ 0. रेम का 0.27 मतलब ग्रुप की एवरेज रिंग लैब के करीब है लेकिन आपकी एक रात का नंबर दूर हो सकता है। हार्ट रेट और HRV में रिंग अच्छी है। 2022 की स्टडी ने इसे चेस्ट ईसीजी से कंपेयर किया। 75 लोग घर पर रात भर के एवरेज में हार्ट रेट और RMSSD का कोरिलेशन 0.69 से ज्यादा था लेकिन 5 मिनट के छोटे विंडोज में फ्रीक्वेंसी डोमेन HRV काफी कमजोर था। अब अल्ट्रा ह्यूमन उनकी अपनी साइंस पेज पर रिंग एयर का फोर स्टेज एग्रीमेंट होम ईईजी के साथ 62% 23 रातों का डेटा और उन्होंने खुद लिखा है पीयर रिव्यूड नहीं है और एक नंबर जो सबसे ऑनेस्ट है 2500 ट्रेंड स्कोर्स का आपस में एग्रीमेंट 80.3% है। इंसान भी परफेक्ट नहीं है फिर भी 62 और 80.3 में फर्क है और यह सब एक लॉ सूट की परछाई में अगस्त 2026 में प्रपोज्ड क्लास एक्शन दाखिल हुई। कंप्लेंट का आरोप है कि एस्टीमेट सिक्के उछालने जितने भरोसेमंद है औररा ने इसे गलत बताया है और बचाव करेगा। हम आरोप को फैक्ट नहीं मान रहे। सवाल पब्लिक रिकॉर्ड पर है। अब वो हिस्सा जो सबसे ज्यादा काम का है यह कंपनीज वेलनेस शब्द क्यों इतना यूज करती हैं? क्योंकि मेडिकल डिवाइस होने का मतलब है क्लीनिकल एविडेंस क्लीयरेंस और रेगुलेटर की निगरानी अमेरिका में एफडीए की जनरल वेलनेस पॉलिसी है जो जनवरी 2026 में अपडेट हुई। नए रूल्स कहते हैं नॉन इनवेसिव वेरिएबल्स वेलनेस में रह सकते हैं लेकिन बीमारी का नाम क्लिनिकल थ्रेशोल्ड नहीं। क्लिनिकल ग्रेड का दावा नहीं। ओरा की वेबसाइट पर एक फुट्नोट है। और ध्यान दो, यह लाइन पूरे प्रोडक्ट पर नहीं, एक नेम्ड फीचर पर लगी है। हेल्थ रेडार फीचर्स जनरल वेलनेस के लिए हैं। किसी बीमारी को डायग्नोस, ट्रीट, क्योर या प्रिवेंट करने के लिए नहीं। और अल्ट्राहुमन के मैनुअल में, द रिंग इज नॉट अ मेडिकल डिवाइस। अब इन्हीं लाइन्स को मार्केटिंग के साथ रखो। ऐप पर रेडीनेस स्कोर, स्ट्रेस, रेजिलिएंस, रिकवरी स्कोर। एक ही डिवाइस, दो ज़ुबान। और कंपनीज खुद मानती हैं कि यह लाइन टंग है। ओरा के सीईओ टॉम हेल ने वॉल स्ट्रीट जर्नल में लिखा, वियरेबल रेगुलेटरी ग्रे एरिया में हैं। उन्होंने एक नया कैटेगरी मांगा, डिजिटल हेल्थ स्क्रीनर्स। और यह लाइन हमेशा वहां नहीं रहती। जुलाई 2025 में, एफडीए ने वूप को वार्निंग लेटर भेजा क्योंकि ब्लड प्रेशर फीचर मेडिकल डिवाइस था। डिस्क्लेमर्स लिखने से बचाव नहीं हुआ। इंडिया में मेडिकल डिवाइसेस रूल्स 2017 हैं। और प्रोडक्ट मेडिकल डिवाइस है या नहीं, यह इंटेंडेड यूज पर डिपेंड करता है। सीडीएससीओ की सॉफ्टवेयर गाइडेंस कहती है, जनरल वेलनेस और फिटनेस एप्स जिनमें मेडिकल पर्पस नहीं, वो इसके बाहर हैं। इसीलिए इनसाइट, रेडीनेस, वेलनेस, ये शब्द चुनाव हैं, इत्तेफाक नहीं। अब वो लोग, फाउंडर्स, क्रिकेटर्स, एक्टर्स, पॉडकास्ट होस्ट्स। विराट कोहली नॉइज़ के ब्रांड एंबेसडर हैं और लूना रिंग उनके नाम से लॉन्च हुई। आलिया भट्ट ओरा रिंग पहनती हैं। गैबिट, एक इंडियन स्मार्ट रिंग ब्रांड, रणबीर कपूर के साथ ऐड में सीधा यह लिखता है रणबीर डजंट गेस हिज हेल्थ नाइदर शुड यू। इसीलिए कौन क्या पहनता है यह हमेशा सोर्स से लिखो वरना पहले घंटे में कमेंट में पकड़ा जाओगे। और एक फाउंडर इन्वेस्टर ने खुद लिखा मैं अभी तक समझ नहीं पाया कि यह फायदा कर रहा है या नुकसान? तो अच्छाई क्या है? यह स्कैम नहीं है। नींद का टाइम कब सोए और कितना सोए? यहां एक्यूरेसी 80 से 92% तक है। रेस्टिंग हार्ट रेट और एचआरवी का लॉन्ग टर्म ट्रेंड स्किन टेंपरेचर के बदलाव जो बीमारी या साइकिल के शुरुआती इशारे दे सकते हैं। और कंसिस्टेंसी क्या आप रोज एक ही समय सोते हैं? सबसे बड़ी बात फॉर्म फैक्टर रिंग रात भर पहनी रह सकती है और लोग इसे उतारते नहीं। अब नुकसान और यह बीट ज्यादातर वीडियोस छोड़ देते हैं। पहला एक्यूरेसी का फर्क दो रिंग्स दोनों वैलिडेटेड हो सकती हैं और पांच गुना अलग हो सकती हैं। दूसरा एंजाइटी का लूप ट्रैकर देख देखकर लोग अपनी नींद खराब कर लेते हैं। इसका नाम ऑर्थोसोम्निया है। एक स्टडी में ट्रैकर यूजर्स में ऑर्थोसोम्निया की दर 3 से 14% के बीच मिली। तीसरा पैसा एक बार का खर्च नहीं हर महीने का बिल। चौथा डेटा ओरा के पास 32 अरब घंटे का फिजियोलॉजिकल डेटा है जो उसके एआई मॉडल्स को ट्रेन करता है और वह डेटा कंपनी का एसेट है, आपका नहीं। पांचवा कचरा बैटरी रिप्लेस नहीं होती तो रिंग एक दिन कचरे में है। छठा रेगुलेटर ने खुद लिमिट बताई है। एफडीए ने फरवरी 2024 में कहा स्मार्ट रिंग्स खून की शक्कर नाप नहीं सकतीं। जो कंपनी नॉन इनवेसिव ग्लूकोज का दावा करे वो आपके लिए खतरा है। डायबिटिक लोग ऐसी रिंग पर भरोसा ना करें। ये सात नुकसान किसी एक कंपनी के नहीं कैटेगरी की फितरत हैं। तो फाइनल वर्डिक्ट रिंग आपको डेटा देती है। समझ आपको खुद बनाना होता है। एक रात का स्कोर फैसला नहीं। दो से चार हफ्ते का ट्रेंड देखो और अपने शरीर को भी सुनो। ट्रैकर गाइड है, जज नहीं। सांस या नींद की बड़ी प्रॉब्लम हो तो रिंग काफी नहीं। डॉक्टर से मिलो और ऐसे वीडियोस के लिए</p></div></details>
+</article>
+<div class="pager"><a href="158-OpenAI-s-New-Codex-Update-Is-INSANE.html">← OpenAI&#x27;s New Codex Update Is I</a><a href="160-This-NEW-Perplexity-Computer-Update-is-CRAZY.html">This NEW Perplexity Computer U →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

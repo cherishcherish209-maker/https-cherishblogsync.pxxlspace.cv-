@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#DeClaude 退订潮与 Claude 封号红线：刚充 2 小时被封拒退怎么办？OAuth、on hold 与 4 个稳号习惯（2026-12） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>#DeClaude 退订潮与 Claude 封号红线：刚充 2 小时被封拒退怎么办？OAuth、on hold 与 4 个稳号习惯（2026-12）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·深空AI实测局</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/gafZ4CCcE0U" title="#DeClaude 退订潮与 Claude 封号红线：刚充 2 小时被封拒退怎么办？OAuth、on hold 与 4 个稳号习惯（2026-12）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=gafZ4CCcE0U" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频借 #DeClaude 退订潮切入，梳理 Anthropic 新规争议，并重点讲普通付费开发者刚充值就被封号、拒退的原因与自救路径。核心是两条红线（支持地区政策、订阅 OAuth 凭据只能用于官方客户端）、封号后先导出数据再申诉、及时取消续费，以及 4 个稳号习惯。</p>
+<h2>要点</h2>
+<ul>
+<li>争议源于 Anthropic 宣布下一代 Opus 起限制外部用户用于大模型预训练研究，社区反弹；dumpclaude.com 只是社区统计、非官方数据</li>
+<li>两条封号红线：不在支持地区名单内绕行使用；把 Claude Code 订阅 OAuth 凭据塞进未授权第三方套壳工具，合规替代是官方 API Key 或支持的云平台</li>
+<li>被封先登录 claude.ai/restricted 看状态：个人号被禁提交申诉表，组织 on hold 点 Request a review；先导出重要数据再谈删号，申诉只交 1 次、别同浏览器同卡马上开新号</li>
+<li>退款与续费：违规封号通常不退剩余周期款，申请退款不会自动停续费；能在扣费前至少 24 小时在 Settings→Billing 取消，商店订阅去对应商店停</li>
+<li>4 个稳号习惯：固定个人独享网络少切区换设备、只用官方客户端、付款时核对账单地址与 3DS/银行国际周期扣款、被封冷静导数据单次申诉</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1321 字</span></summary><div class="transcript"><p>这两天外网 #DeClaude 退订刷屏评论区还有兄弟刚充完 Pro 2 小时就被封两边都拒退一边是官方新规争议，一边是写代码真离不开不到 4 分钟，讲透 Claude 到底在封什么以及怎么把损失压到最低先看这次为什么炸锅 12 月 18 号，Anthropic 联合创始人 Sam McCandlish 发了篇新规公告说从下一代 Opus 起会拦住外部用户拿它做大模型预训练研究但自家内部研究不受限社区立刻反弹只屏蔽 Anthropic 的 MITNC-1.0 协议也在 GitHub 火了同天 Anthropic 自家仓库里甚至冒出一个叫 No Thanks 的 PR 一口气删掉 1300 多万行顺着这波情绪冲上 GitHub 反应数第 1 网上还有人看 dumpclaude.com 统计退订先说清，那是社区自发统计站点不是官方财报数据争议归争议，对普通付费开发者来说真让你刚充就封的还是官方早写死的两条红线第 1 条是支持地区政策同时看你的物理位置、公司总部还有背后有没有不受支持地区的一方控股不在名单里，绕过去就违规第 2 条专坑 Claude Code 用户官方文档写得很死订阅登录拿到的 OAuth 凭据只能用在官方应用和官方客户端里塞进没授权的第三方套壳工具很容易直接封号想在第三方接合规路是走官方 API Key 或支持云平台真撞上封号别慌着删号先用受限号登录 claude.ai/restricted 看状态整个个人号被禁，就在这提交申诉表等复核只是组织标成 on hold 旁边有 Request a review 按钮点它申请重审就行哪怕因为违规被禁，登录后通常还能自助导出数据，具体范围看违规类型重要记录一定先导出来再谈删号按社区经验，非本轮实测刚封别在同浏览器同张卡马上重开新号容易连坐，申诉只交 1 次说清事实就够了至于封号后还自动续费能进设置就赶紧打开 Settings 在 Billing 里点 Cancel 必须在扣费前至少 24 小时取消苹果或谷歌商店订阅得去对应商店里停官方客服没法代取消申请退款也不会自动停续费违规封号通常不退剩余周期款顺嘴提醒一句除欧洲经济区和英国 14 天等法定情形官网原则上不退网页也明确不支持 PayPal 和 Venmo 要是进不去后台怕续扣联系银行拦后续周期扣款申诉排队时先别急着提历史账单争议拒付免得把工单卡死写代码真离不开的话，给你 4 个稳号习惯来自社区经验，非本轮实测第 1，固定在稳定常用的个人独享网络环境付款后别频繁切区换设备第 2，只用官方网页、桌面端和原生 Claude Code 不把订阅凭据喂给第三方工具第 3，网页拒付时核对账单地址一字不差关掉拦 3DS 弹窗的广告插件问清银行放没放行国际周期扣款老报错就开无痕重填避开旧缓存第 4，真被封就冷静先导数据只交 1 次申诉，别连开新号说到底两条路想免费算各区官方月费、按清单自查去简介或主页看深空博客的比价器和手册就行没外币卡不想折腾拒付博客里的 24h 服务台也有正规月卡和独享起步号实时价格和库存以页面为准你是被新规劝退准备换备用工具了还是正在被封号拒付折磨？ 评论区聊聊，大家一起把损失压到最低</p></div></details>
+</article>
+<div class="pager"><a href="126-Gemini学生认证表单出不来-提示无法享受此优惠-别换号-30秒强行解锁-Shorts.html">← Gemini学生认证表单出不来/提示无法享受此优惠？别换号！</a><a href="128-obsidian-AI-打造你的第二大脑-新手保姆级教程.html">obsidian+AI，打造你的第二大脑，新手保姆级教程 →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
