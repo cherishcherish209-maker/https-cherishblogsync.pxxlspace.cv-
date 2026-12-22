@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>14 muse分身新用法：让AI住进小主机，人机验证不卡壳，域名续期，保活任务自动执行 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>14 muse分身新用法：让AI住进小主机，人机验证不卡壳，域名续期，保活任务自动执行</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-14</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/hyF3VRk9Fak" title="14 muse分身新用法：让AI住进小主机，人机验证不卡壳，域名续期，保活任务自动执行" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=hyF3VRk9Fak" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者要保活 DigitalPlat 与 DNSHE 各 4 个免费域名和 2 个 Proton 邮箱，但 Muse 云浏览器因机房 IP 和浏览器指纹总卡在人机验证，DigitalPlat 试了六次全败。办法是把 Muse 的 Chrome 侧边栏扩展多开到一台 24 小时常开的极摩客 N100 小主机（Ubuntu）上，用真实 Chrome、自己的网络和登录状态干活，实测 DigitalPlat 一次点击过 Turnstile 并当场续期一个域名，DNSHE 和 Proton 也顺利完成。看点在于这不是破解验证，而是换到本人真实浏览器通道，并配合开机自启、停电自恢复和同日核验补跑，让保活任务全天候自动执行。</p>
+<p>频道：HAIRU 网络教室（@hairuroom）</p>
+<p>收集日期：2026-12-15</p>
+<h2>要点</h2>
+<ul>
+<li>云浏览器走机房 IP、指纹易被识别，人机验证常卡死；自己 Chrome 里的侧边栏能过验证，但要求电脑常开</li>
+<li>侧边栏可多开：办公电脑与小主机各一个分身，Muse 能区分通道，派任务时指明走哪台机器</li>
+<li>实测 DigitalPlat 云浏览器六次全败、小主机一次过验证并免费续期一年；DNSHE 四个域名一次查清，Proton 两账号轮流登录发信保活</li>
+<li>设备门槛低：能常开的迷你主机或旧笔记本即可，低功耗优先；装 Chrome 与 Muse 官方扩展并登录，开启开机自动登录和 Chrome 自启以应对停电恢复</li>
+<li>提醒：小主机须常开、重启后侧边栏偶尔需手动点开；登录提交等关键点击建议自己确认；定时任务可能派错通道，需同日核验、失败改派侧边栏补跑</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1563 字</span></summary><div class="transcript"><p>你有没有遇到过这种情况：让 Muse 帮你保活免费域名、保活邮箱，任务派出去，最后卡死在一个人机验证上，那个小方框转啊转，就是不让你过。我手里要保活的东西还不少：DigitalPlat 上有四个免费域名，DNSHE 上也有四个，每个月都要登录进去检查状态，到期前免费续期，漏一次域名就可能被回收；还有两个 Proton 的免费邮箱，长期不登录会被注销，得定期登录发封信保活。这些活以前全卡在人机验证上。</p><p>这里先说清楚一个前提：Muse 替你操作浏览器只有两条路。第一条是默认的，用它自己的云浏览器，机器在云端，你什么都不用管，任务派出去它自己干。但云浏览器的 IP 是机房的，浏览器指纹也是假的，网站一眼就认出这是机器人，一碰到人机验证就卡死。第二条是在你自己电脑的 Chrome 里装一个侧边栏插件，让 Muse 操作你自己的浏览器。这一条验证能过，但有个前提：你的电脑得开着，Chrome 得开着。保活这种活要的是全天候，矛盾就在这。</p><p>我一开始碰到这事也是头疼。侧边栏我其实有，就装在我办公电脑的 Chrome 里，但办公电脑不能一直开着让它替我做保活：一是干扰正常工作，二是下班就关机，根本保证不了 24 小时。后来我突发奇想：我手边不就有一台小主机吗？极摩客的，装的 Ubuntu 系统，平时拿来做些测试，24 小时开着不关机，把侧边栏装到它上面不就行了？说干就干，装上就测，结果发现两个好事：第一，侧边栏能多开，办公电脑上一个、小主机上一个，两个分身各干各的，互不耽误；第二，Muse 能分清每个分身到底是谁，哪个是 Ubuntu 小主机的侧边栏，哪个是公司 Windows 电脑的侧边栏，派任务的时候说清楚走哪个，它就去哪台机器上干活，不会跑错。测试一路顺利，这个头疼的问题就这么解决了。</p><p>效果有多明显？就拿 DigitalPlat 来说，它的登录页带 Cloudflare 的 Turnstile 验证，走云浏览器试了六次，六次全败，连门都进不去；换到小主机侧边栏，一次点击就过，四个域名当场查完，其中一个正好到了续期窗口，当场免费续了一年。DNSHE 那边更顺，登录直通，连验证都不弹，四个域名一次查清。Proton 邮箱也一样，我就是用小主机的侧边栏登录进去发信保活的，两个账号轮着来。</p><p>为什么差别这么大？因为小主机上跑的是真实的 Chrome、我办公室的 IP、我登录好的账号，真实的浏览器环境，网站看到的就是我本人坐在电脑前操作。不是破解验证，是换了个身份进场，验证自然就过了。顺带说一句，能过验证的隐身云浏览器也有，但收费；保活这种小事儿，每个月掏钱买隐身浏览器根本不划算。自己的小主机是现成的，门槛也不高，一台能常开的机器就行，迷你主机、旧笔记本都可以，功耗低的最好。我这台极摩客是 N100 的，功耗很低，24 小时开着也不心疼电费。家里有空闲电脑还能再加一个分身：装上 Chrome，装上 Muse 的官方扩展，登录你的账号，侧边栏就有了；再把开机自动登录、Chrome 开机自启打开，停电恢复之后它自己能爬起来。这一步我踩过坑：周末停电，小主机没送电，保活全断，后来就是靠自恢复解决的。</p><p>两个小提醒：第一，小主机得常开，它就是分身的身体，关机就没法干活；重启之后侧边栏面板偶尔要手动点开一次。第二，登录提交这类关键点击，我还是习惯自己点，Muse 负责跑流程和汇报，稳妥。还有，定时任务偶尔会派错通道，跑去云浏览器撞验证，我的做法是加一个同日核验，失败了立刻改派侧边栏补跑。</p><p>保活这种事儿，拼的不是模型多强，是通道对不对。云浏览器过不去的关，你自己的浏览器轻松过。侧边栏大家都有，但把它多开到一台常开的小主机上，等于在你办公室里放了个分身，24 小时替你值班，这一步很多人还没想到。</p></div></details>
+</article>
+<div class="pager"><a href="302-年轻人的第一张万事达卡-招商银行万事达人民币普卡零门槛保姆级教程-0年费-5-返现-不占5万额度-一类卡收AdSense.html">← 年轻人的第一张万事达卡！招商银行万事达人民币普卡零门槛保姆级</a><a href="304-VOXI-UK-eSIM-保姆级教程-拉Wi-Fi-Calling方法.html">VOXI UK eSIM 保姆级教程+拉Wi-Fi Call →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
