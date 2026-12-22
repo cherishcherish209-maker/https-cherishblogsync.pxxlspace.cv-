@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hermes Agent + Kimi K3.1 Is WILD! 🤯 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Hermes Agent + Kimi K3.1 Is WILD! 🤯</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/56SEgp7dTAo" title="Hermes Agent + Kimi K3.1 Is WILD! 🤯" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=56SEgp7dTAo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie 在 Agent OS 里演示 Hermes Agent + Kimi K3.1 的三个技能：一句话生成完整动画广告、做一个永不「变脸」的品牌吉祥物、每天早上自动产出一条竖屏 reel 填满内容日历。看点是 Hermes 会自己抽帧检查成片，甚至在没被要求的情况下改写自己的技能规则，下次运行更聪明。</p>
+<h2>要点</h2>
+<ul>
+<li>Hermes Agent 是开源 AI agent，跑在自己电脑上、可接多种模型，核心卖点是「学技能」：教一次就会做，还能在使用中改进自己的技能，并自带定时调度器</li>
+<li>系统一 Cartoon Studio：一句提示词（如给 AI SEO 机构 Rank Rocket 做30秒广告）→ 7场脚本→以代码逐场绘图→本地开源语音模型配音→自动字幕与音乐→抽取首/中/尾帧自查修正，约13分钟出成片</li>
+<li>模型选择很关键：第一个模型只画得出文本框，换成经 Ollama 调用 Kimi K3.1 Pro 后画面才完整；注意该模型在 Ollama 上是云端运行、不在本机。Kimi K3.1 Pro 为月之暗面10月发布的开放权重模型</li>
+<li>系统二 Mascot Maker：角色只以代码画一次并存为单个文件、每场复用同一文件，解决 AI 动画一致性问题；演示中狐狸 Rocky 在8个场景中长相不变，事后 Hermes 自行给技能新增两条规则（标签避开吉祥物、永不为新场景重画角色）</li>
+<li>系统三 Daily Reel Robot：给品牌文件+选题清单，用内置 cron 设每天7:00自动取下一选题生成竖屏 reel、排期入队并重建内容日历；连跑7次得到7天7条</li>
+<li>上手四步：终端一行安装 Hermes 并 setup→选模型→把三个技能文件夹放入 skills 目录跑安装脚本（装语音与录制）→直接用自然语言要第一条卡通；小技巧：改一行字只需改对应文件重渲染、先做吉祥物再开每日机器人</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7865 字</span></summary><div class="transcript"><p>Hermes agent plus Kimi K 3.1 is wild. Still jumping between five apps to make one cartoon? What if one sentence did the whole thing? Script, drawings, voice, music, plus a fox that never changes his face. Most people have no idea this works yet. Today, I&#x27;m showing you three Hermes skills, and I&#x27;m running all of them inside Agent OS. One makes a full cartoon from one line. One builds a mascot that never drifts, and one fills a content calendar every morning on its own. Stick around, because at one point, Hermes rewrote its own skill without being asked. Here&#x27;s what happened. I typed one line and walked away. Hermes wrote the script, drew every scene, added a voice, captions, and music, and handed me a finished animated ad. So what is Hermes agent? It&#x27;s an open source AI agent from New Research. It runs on your own computer. It works with lots of different models. And here&#x27;s the big part. It learns skills. Give Hermes a skill once, and it knows how to do that job from then on. It can even improve its own skills while it uses them. It also has a built-in scheduler, so it can run jobs on a timer. We&#x27;re using Hermes inside Agent OS for this whole video. So if you&#x27;ve got Agent OS, you can run all of this right there too. Why cartoons? Animated videos are huge on YouTube and social right now. Cartoon shorts, animated explainers, mascot reels. Most people make them by stitching five apps together. Hermes does it all in one place. System one, Cartoon Studio. The prompt is one sentence. Make a 30-second ad for an AI SEO agency called Rank Rocket. First, the script. Seven scenes, one short line each. A hook, the problem, the agency is the hero, and a call to action. Then it draws every scene as code. A sad magnifying glass over search pages, a robot hunting keywords, a chart climbing to number one, a rocket with confetti. The voice comes from Cocoro, an open voice model that runs right on your Mac. Captions go on automatically and music goes underneath. Then Hermes grabbed frames from the start, the middle, and the end, looked at them, and fixed what it didn&#x27;t like. 13 minutes from one sentence to a finished 30-second ad. Now, here&#x27;s a tip that saves you a lot of pain. The model matters. The first model I tried ran every step, but it only drew text boxes, no characters at all. So I switched Hermes to Kimmy K 3.1 Pro through Ollama, and the drawings went from empty to full scenes. It was one flag on the command plus the model name. Quick facts on Kimmy K 3.1 Pro. It&#x27;s from Moonshot AI and it came out in October. It&#x27;s an open weight model, which means the model files are public. One thing to know, on Ollama, Kimmy K 3.1 Pro runs as a cloud model, so it runs on Ollama&#x27;s servers, not on your laptop. Quick pause before I show you the next part. If you want to learn tools like this step by step, inside the AI Profit Boardroom, we have a 30-day roadmap that walks you through learning new AI tools so you&#x27;re never guessing what to do next. There are four coaching calls every week, so if you get stuck on a tool like this one, you can bring your questions and get unstuck fast. And the thinking you just heard, splitting your work into writing jobs and deciding jobs, is exactly the kind of idea we help you turn into better workflows. Link in the description or go to aiprofitboardroom.com. You also don&#x27;t need to write any code to steer it. You talk to it in plain English. Ask for a vertical reel instead of a wide video, and it switches to 9 by 16. Ask for a female American voice, and it picks one of the Cocoro voices. Describe the music, like bouncy ukulele and claps, and that&#x27;s the track you get. System two, Mascot Maker. The biggest problem with AI animation is consistency. You make a character, and in the next video, it has a different face, different colors, sometimes a different number of ears. A mascot only works if it looks the same every single time. When a character gets drawn fresh for each video, small details drift. When it&#x27;s saved as one file, nothing changes unless you change it. That&#x27;s the whole idea behind Mascot Maker. Draw the character once as code and reuse that same file in every scene. Here&#x27;s how it went. My prompt was, make a mascot for Rank Rocket, a clever fox called Rocky. Then make his eight-scene showcase. Hermes designed the fox once. Body, head, ears, eyes, tail, and a scarf in the brand color. It gave him poses, wave, cheer, point, think, and run. It wrote a little brand sheet with his personality and colors. Then it handed Rocky to Cartoon Studio for eight scenes. A beach, an office, a rocket launch, a city rooftop, a coffee shop, a mountaintop, the night sky, and a stage with a spotlight. Same fox, same eyes, same scarf, same tail every time. Then Hermes did something I didn&#x27;t ask for. After the run, it opened the Mascot Maker skill and added two new rules. Keep labels clear of the mascot and never redraw the character for a new scene. So the next run starts smarter. That&#x27;s the learning loop Hermes is built around. And for a business, that&#x27;s big. Your mascot becomes part of your brand. It shows up in your ads, your reels, your emails, and people start to recognize it. System three, the daily reel robot. This one makes content while you work on something else. You give it two files, a brand file with your business, your mascot, and your call to action, and a topic list with one reel idea per line. Every time it runs, it takes the next topic, makes a vertical animated reel with your mascot, gives it a posting date, and drops it into a queue. Then it rebuilds the content calendar. To make it run on its own, you use that built-in scheduler I It&#x27;s one command. Homie&#x27;s cron create, then a schedule for 7:00 every morning, then the prompt, make today&#x27;s reel with the two skills attached. Now, Homies makes one new reel every morning at 7:00. I didn&#x27;t want to wait a week to show you, so I ran it seven times in a row. Seven days, seven reels, each with Rocky the Fox, each with a different tip, each with a date. Here&#x27;s how to set it up. Step one, install Hermies. It&#x27;s one line in your terminal from the Hermies agent site. Then type homies and run the setup. Step two, pick your model. I use Olama with Kimmy K 3.1 Pro. Any strong model works, and the stronger the model, the better the drawings. Step three, drop the three skill folders into your Homies skills folder and run the setup script. It installs the Cocoro voice and the recorder. Step four, ask for your first cartoon. Just say, make a 30-second ad for my business and say what your business does. Hermies writes it, draws it, voices it, checks it, and hands you the video. And if you&#x27;re already running Agent OS, you can do every one of these steps right inside Agent OS. Two quick tips before we wrap up. Tip one, don&#x27;t rerun everything to fix one line. The script, the scene file, and the video all sit in one folder. So change the line you don&#x27;t like and render again. Tip two, make your mascot before you switch on the real robot. That way, every reel uses the same character from day one and your brand looks the same across all of them. So that&#x27;s it. Cartoon Studio turns one sentence into a finished cartoon. Mascot Maker gives you a character that never drifts. And the daily reel robot keeps your calendar full. Right now, there&#x27;s a window where most business owners haven&#x27;t figured this out yet, and that window won&#x27;t stay open forever. The sooner you get ahead on learning them, the easier everything gets. Inside the AI Profit boardroom, you get daily tutorials so you&#x27;re always learning the newest tools. You get four coaching calls every week where you can bring your questions. You get a prompt library so you&#x27;re never starting from a blank page, and you get the member map so you can find other members. Link in the description or go to aiprofitboardroom.com and come join us.</p></div></details>
+</article>
+<div class="pager"><a href="087-不良林-bulianglin.html">← 不良林（@bulianglin）</a><a href="089-NEW-Grok-Bot-AI-SEO-Agents-Are-INSANE.html">NEW Grok Bot AI SEO Agents Are →</a></div>
+<footer>更新时间：2026-12-22 20:39 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
