@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek + OpenCode = FREE Claude Code! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>DeepSeek + OpenCode = FREE Claude Code!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/F4-kqQqHW2A" title="DeepSeek + OpenCode = FREE Claude Code!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=F4-kqQqHW2A" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频演示用免费开源终端编程智能体 OpenCode 搭配免费的 DeepSeek V4.1 Flash 模型，无需账号和密钥即可用自然语言建网站、修 bug，效果类似 Claude Code。作者实测约 7 分钟做出一个带预约表单的清洁公司单页网站，并重点介绍为零基础用户自制的 BuildBuddy 智能体，用通俗比喻解释并修复错误。</p>
+<h2>要点</h2>
+<ul>
+<li>安装只需三步：从 opencode.ai 复制 curl 安装命令到终端、进入项目文件夹运行 opencode、用 /models 选择 DeepSeek V4.1 Flash free；也可用 NPM/Homebrew，或在 Agent OS 里运行。</li>
+<li>OpenCode 有 Build（直接改文件）和 Plan（先规划）两个内置智能体，用 Tab 切换；/init 生成 agents.md 记录项目说明，@文件名可引用文件，! 前缀可直接运行终端命令。</li>
+<li>实测建 Brightside Cleaning 单文件网站：含动画标题、服务、周历、预约表单、评价和问答，它自行在测试浏览器里试预约、查手机尺寸并修复页面过宽问题，约 7 分钟完成。</li>
+<li>OpenCode 能读取 Claude Code 同一 skills 文件夹里的技能，也能用一个文本文件自制智能体；BuildBuddy 放在 .opencode/agents/buddy.md，要求找全所有错误、用日常比喻通俗解释、修复并写报告。</li>
+<li>测试中 BuildBuddy 找出了预埋的 5 个错误，还额外发现姓名框特殊符号可能破坏页面甚至注入代码的第 6 个问题；免费模型有合理使用限制，上下文窗口为 200,000 tokens。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9520 字</span></summary><div class="transcript"><p>DeepSeek plus OpenCode equal free Claude code. What if the coding agent you keep putting off was free this whole time? No account, no key to paste, just one line in your terminal, and it found a bug in my project I didn&#x27;t even know was there. Stick around because the way it explained that bug is wild. Today, I&#x27;m showing you OpenCode running a free DeepSeek model. And here&#x27;s the thing, OpenCode is available inside Agent OS, and that&#x27;s exactly how I&#x27;m using it in this video. So you&#x27;ll see how to set it up on its own and how to run it inside Agent OS too. And later, I&#x27;ll show you the one setup I do first if you&#x27;ve never written a line of code. Let&#x27;s get into it. So what is OpenCode? It&#x27;s a free open source coding agent. It lives in your terminal. The terminal is just the plain text window on your computer where you type commands. You tell OpenCode what you want in plain English. It reads your files, it writes the code, and it runs it for you. Now, let me be straight with you. OpenCode is not Claude code. It&#x27;s a separate tool from a separate team, but it works the same way. Same kind of screen, same plain English messages, same idea of an agent that does the work while you watch. So where does the free part come from? Inside OpenCode, there&#x27;s a list of models you can pick from. Some of them are marked free. One of them is DeepSeek V4.1 Flash free. DeepSeek is an AI lab known for strong coding models, and Flash is their fast model. It came out in September 2026, and it can read text and images. When I tested it, I didn&#x27;t need an account or a key to start. It answered my very first message in about 13 seconds. Now, the setup. Three steps. Step one, install OpenCode. Open your terminal app, go to opencode.ai, and copy the install line. It starts with curl and ends with opencode.ai/install. Paste it in and press enter. Step two, make a folder for your project. In the terminal, type CD and the folder name to step inside it. Then type open code and press enter. Step three, pick your model. Type slash models. Scroll down to deepseek V 4.1 flash free. Press enter. That&#x27;s it. Quick extra on installing. You can also install open code with NPM or Homebrew if you already use those. And if you already run agent OS, you can use open code right inside it. Agent OS is a dashboard that runs on your own computer and brings your coding agents together in one place. So open code sits right next to the rest of your agents and you&#x27;re not jumping between windows. One honest note before we build. Free models come with fair use limits. So this is for building your own pages and tools. It&#x27;s not for running something nonstop all day and all night. For learning and building, that&#x27;s plenty. Quick pause before I show you the next part. If you want to go deeper with open code and agent OS, we&#x27;ve built a complete 30-day roadmap inside the AI profit boardroom for building with free AI coding agents. It takes you from your very first page to your first real tool, one step at a time. You also get the full agent OS zip file ready to install so you can run open code right alongside your other agents. And there are four coaching calls every week. Bring the exact thing you&#x27;re building, share your screen, and we&#x27;ll get it working together. Link in the description or go to AIprofitboardroom.com. Okay, back to it. Once open code is open, there are a few things worth knowing. First, open code has two built-in agents and you switch between them with the tab key. Build is the default. It actually writes and changes your files. Plan is the careful one. It thinks through the job with you before anything gets touched. So if you&#x27;re nervous, start in plan, read what it wants to do, then press tab and let build do it. Second, there&#x27;s a command called slash init. Type it inside your project and open code creates a file called agents.md. That file is like a note on the fridge. It tells the agent what your project is and how you like things done, so you don&#x27;t have to repeat yourself every time. Third, two small tricks. Type the at sign and a file name, and OpenCode pulls that exact file into the chat so it knows what you&#x27;re talking about. And type an exclamation mark before a command, and it runs that command straight in your terminal. Now, let me show you what it can actually do. Here&#x27;s the first thing I asked it. I told it to build a single file website for Brightside Cleaning, a home cleaning business, with an animated headline, a services section, a week calendar, a booking form, three reviews, and a questions section in teal and white. It wrote the whole file, then opened the page in its own test browser, made a test booking, and checked it again at phone size. It caught that the page was a little wider than a phone screen, fixed the two lines causing it, and was done in about 7 minutes. And if you don&#x27;t like something, you just tell it. Make the headline bigger. Change the teal to navy. Add a section about the team. It edits the same file, you refresh the page, and you see the change. That&#x27;s the free engine. One install line, one model pick. And you&#x27;ve got a builder sitting on your computer. But here&#x27;s where it gets really useful. OpenCode can use skills. A skill is just a folder with instructions in it that teaches the agent how to do one job well. And OpenCode can read skills from the same skills folder Claude code uses. So if you&#x27;ve already built up skills over there, you can bring them straight over. You don&#x27;t start from zero. Think of it like hiring a new helper and handing them the same training binder your last helper used. And there&#x27;s something even better. You can make your own agent. An agent in OpenCode is one small text file. It tells the agent who it is and how to behave. That&#x27;s it. No code. Here&#x27;s the one I&#x27;d set up first if you&#x27;ve never coded before. I call it Build Buddy. Here&#x27;s why it matters. When you build with AI, at At point, something breaks. A does nothing, a list stays empty, and the error messages look like a foreign language. That&#x27;s the moment most people give up. So here&#x27;s how you set it up. Inside your project, make a folder called.opencode. Inside that, make a folder called agents, and in there, make a file called buddy.md. That keeps BuildBuddy inside this one project. If you want it in every project, the same file can go in your global OpenCode config folder instead. Then, write what you want it to do. Mine says this. You are BuildBuddy, a patient helper for people who have never coded. Read every file and find every error, not just the first one. Explain each error in one short sentence a 10-year-old would get with an everyday comparison. Fix it in the code. Write a report with what broke, what it means in plain English, and what you changed. And end with one line telling the user how to check it works. Then, whenever something breaks, you just ask OpenCode to use the BuildBuddy agent and describe what&#x27;s going wrong. To test it, I made a small lead tracker page and broke it on purpose with five mistakes. Then I told BuildBuddy that when I add a lead, nothing happens and the list stays empty. It read every file, found all five, and then found a sixth one I didn&#x27;t plant. Odd symbols typed into the name box could break the page or even sneak code onto it. It explained each one with an everyday comparison, like you let a guest write on your wall with permanent marker, and fix them all. That&#x27;s the power of this one. You don&#x27;t need to understand the code. You need to understand what broke. And over time, you actually start learning because every fix comes with an explanation. Now, you might have a few doubts. Let me answer them. Doubt one. Is a free model good enough? For pages, small tools, and fixes, it handled everything I threw at it. The free version of DeepSeek V4.1 Flash is also listed with a context window of 200,000 tokens. In plain English, that means it can keep a big chunk of your project in its head at once, so it doesn&#x27;t lose track halfway through a job. And for bigger, harder jobs, you&#x27;re not stuck. You can switch to a different model inside OpenCode anytime with the same slash models list. OpenCode works with lots of different model providers, and it can even run local models on your own machine. Doubt two. I can&#x27;t code, so is this really for me? Yes, that&#x27;s exactly why BuildBuddy exists. You never have to read the code. You type what you want, you open the result, and when something breaks, you get the reason in plain English. The only skill you need is copying one line into your terminal. Doubt three. Will this work for my kind of business? If you need a website, a booking page, a sign up page, a lead tracker, or a simple tool, then yes. A cleaner, a yoga studio, a coach, a local shop. These are the kinds of everyday builds it&#x27;s made for. There&#x27;s a window right now where most business owners haven&#x27;t figured this out yet, and that window won&#x27;t stay open forever. If you want to get ahead on learning OpenCode and AgentOS, the AI Profit boardroom is where we do it. You get the full AgentOS zip file ready to install, plus the complete 30-day roadmap that goes with it. You get daily tutorials so you can keep up as tools like OpenCode keep changing. You get four coaching calls every week where you bring what you&#x27;re stuck on and work through it live. You get the prompt library so you never start from a blank box. And you get the member map so you can find and connect with other members. Link in the description or go to aiprofitboardroom.com. - &gt;&gt; [music]</p></div></details>
+</article>
+<div class="pager"><a href="098-Your-Muse-Just-Got-a-Social-Life-Muse-Network-Is-Live-Learn-.html">← Your Muse Just Got a Social Li</a><a href="100-DediRock-i9-Dream-Revisited-NY-i9-14900K-VPS-from-24-88-yr-I.html">DediRock i9 Dream Revisited: N →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
