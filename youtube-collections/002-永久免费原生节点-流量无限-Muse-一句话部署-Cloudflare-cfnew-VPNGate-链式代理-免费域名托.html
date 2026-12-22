@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>永久免费原生节点，流量无限！Muse 一句话部署 Cloudflare + cfnew + VPNGate 链式代理：免费域名托管与 Clash 前置/后置实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>永久免费原生节点，流量无限！Muse 一句话部署 Cloudflare + cfnew + VPNGate 链式代理：免费域名托管与 Clash 前置/后置实测</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-20</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/tM2aiu1Z50E" title="永久免费原生节点，流量无限！Muse 一句话部署 Cloudflare + cfnew + VPNGate 链式代理：免费域名托管与 Clash 前置/后置实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=tM2aiu1Z50E" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Kevin 演示用一句话提示词让 Muse 自动部署 cfnew + VPNGate 两个开源项目到 Cloudflare：先在 DNSHE 申请免费域名（如 .cc.cd）并托管到 Cloudflare，再把博客里的一键部署提示词改成自己的域名发给 Muse，依次审批核心 Worker、面板、VPNGate 订阅 Worker 三张卡即可完成。部署后在面板开启「家宽」开关，得到自带家宽订阅和 VPNGate 链式订阅两条 Clash 订阅，并实测了日本/韩国出口的风控值与纯净度、以及 CF 前置节点的 4K 播放速度。结论是免费公共家宽节点并非百分百纯净（IPinfo 仍标记为住宅代理出口池），日常看视频、查资料够用，但注册风控严格的账号仍不稳。</p>
+<p>频道：AI 玩家 Kevin（@aiplayerkevin）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>前置准备：免费 Cloudflare 账号 + DNSHE 免费域名（免费用户可注册 3 个，第二个起需做任务），把域名 NS 改为 Cloudflare 给的两个地址，约等 10 分钟托管生效</li>
+<li>部署方式：复制博客里的一键部署提示词、替换为自己的域名后发给 Muse，Muse 分三步部署核心 Worker、面板、VPNGate 订阅 Worker，每步点审批卡确认；卡住可把报错发给 Muse 排查</li>
+<li>面板里开启「家宽」开关后多出家宽标签，得到自带家宽订阅与 VPNGate 链式订阅（后置出口走 VPNGate 公共住宅节点）两条 Clash 订阅</li>
+<li>实测：日本大阪 SoftBank 出口 ping0.cc 风控值 1%，韩国节点相对更干净；但 IPinfo 显示仍被标记为住宅代理出口池，不是百分百原生纯家宽，池里混有被标记节点需交叉查</li>
+<li>CF 前置高速节点看 YouTube 4K 流畅，连接速度约 28000 Kbps；适合日常流媒体/浏览/GitHub，不适合注册风控严格的账号</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2590 字</span></summary><div class="transcript"><p>Hello 大家好 欢迎来到Kevin的频道这里专注分享好用的AI工具和自动化实战带你提升效率，我们马上开始首先我们来到博客这里已经把本期必备的工具和入口都整理好了今天要部署的就是这两个开源项目一个是 cfnew，另一个是 VPNGate开始前我们先做一个前置准备你需要先准备一个Cloudflare账号还没有的话可以直接点这里注册Cloudflare是免费注册的 就是这个官网页面接着我们还需要准备一个免费域名 回到博客里这里放了免费域名的申请入口 直接点进去就行去申请一个免费域名就这个DNSHE网站有账号可以直接登录 没有的话就注册一个这里可以直接用谷歌和 GitHub 一键登录我这边已经有账号了 直接用谷歌账号登录点击下面的使用谷歌登录选择自己的谷歌账号点击继续登进来以后点左侧的免费域名来到免费域名管理界面点注册新域名免费用户可以注册三个域名这里有几个后缀可选，我选的是 .cc.cd输入 aiplayerkevin，点击注册</p><p>好 这里就注册成功了如果想注册第二个，也可以再选一个后缀试试比如这里我选一下其他后缀这里注册第二个域名就需要先完成任务了想要多个域名的朋友可以点进去看官方给的任务做完任务就能再领其他免费域名咱们今天只需要一个域名先用刚刚注册好的就行回到域名管理界面点管理域名接着点DNS服务器这里需要把默认的DNS改成自定义的DNS服务器这里我们需要替换一下DNS服务器切到 Cloudflare 点添加域名再点连接域名这里输入自己的域名先回到刚才的域名页面把它复制下来回到Cloudflare粘贴进去点击继续套餐这里直接选Free免费计划就行接着点击继续前往激活点击确认把Cloudflare给的这两个地址复制下来填进刚才的DNS列表里点一下保存设置我们回到Cloudflare点我已更新名称服务器再点立即检查这里需要稍等一会大概等10分钟左右看到提示您的域名已经受Cloudflare保护就说明托管成功了回到这个</p><p>域名管理页面就能看到现在咱们已经拥有了自己的免费域名注册并把域名托管到Cloudflare之后我们再回到博客页面往下找到发给 Muse 的一键部署提示词直接把它完整复制下来粘贴进对话框之前把里面的域名改成你自己的比如我这里直接用这个托管好的域名把它复制过来替换掉这就是我们等会用来部署节点和面板的域名检查一下内容没问题就可以准备让AI开始干活了接下来直接让Muse帮我把整套项目部署起来整段提示词发给Muse之后它就会自动按步骤往下执行这里我提前在浏览器里装好了Muse的扩展程序这边也已经连接上了如果你那边还没连上Muse会主动提醒你去绑定Cloudflare你跟着它给的步骤一步步点授权点允许就行如果在这一步卡住了直接把报错发给 Muse让它帮你排查就行它一共会分三步部署核心 Worker、面板和 VPNGate每一步都会弹出审批卡让你确认第一张是核心Worker这里我们点确认继续第二张是面板部署</p><p>继续点允许最后一张是 VPNGate订阅 Worker，同样点允许好了，经过 Muse 的一顿折腾三个 Worker 现在已经全部部署成功了屏幕上给出的这个地址就是部署完成后的管理控制台我们复制链接打开它进到这个面板页面后往下滑找到这里的配置项把开启家宽的这个开关点开再点保存全部刷新成功以后 回到页面顶部你会发现这里多出来一个家宽的标签就是它我们先来测一下这个自带的家宽订阅效果怎么样复制这里的订阅链接打开 Clash Verge，粘贴进去把它导入进来切换到刚导入的订阅这里就是自动匹配出来的家宽节点列表了先选一个优选域点一下测速 给这些节点排个序可以看到里面拉出了很多可选的节点它会自动识别里面的家宽地址我们先随便选一个打开IP检测网站实际测一下这个出口的质量打开 ping0.cc 看一下这个是日本大阪 SoftBank 的家宽原生 IP风控值显示 1%，看着挺干净不过注意一下这个家宽池里其实混着不少标记过的节点</p><p>表面风控分虽然不高但实际是不是完全纯净还得再交叉查一下我们再换一个节点试试切到这个日本的出口看看在列表里点一下切换换一个新的日本节点回到检测页面 重新刷新一下这里切到了一个韩国的节点看起来相对干净一点接着我们回到Muse把另一条 VPNGate 的链式订阅也测一下就是下面这条链式订阅链接我们直接复制下来再回到 Clash Verge 的订阅界面导入 VPNGate 的这条家宽节点订阅切到这条新订阅上先看一眼它的节点结构区别在于后置出口全部走的是 VPNGate 的公共住宅节点现在连的是一个日本节点我们同样打开检测网站看看它的纯净度和风险值这个节点的风险就偏高一些了我们再换其他地区的看看切回列表里再挑一个别的地区的节点这里选一个韩国节点切换过来再测一次这个韩国节点的风险表现确实好不少接着我们再打开 IPinfo 看看更详细的出口标记信息为了看得更准我把这三个测试节点的截图都丢给了 Antigravity</p><p>让它帮我一起交叉检验了一下，这里一共对比了三个 IP包括日本 SoftBank、日本 Commufa说实话这类免费共享的公共节点其实都已经不算完全纯净了只是在单平台评分里看着好一点到了 IPinfo 里就能看得很清楚它还是被标记成住宅代理出口池并不是那种百分百原生的纯家宽不过话又说回来毕竟是全免费的方案咱们也不能要求太高要什么自行车啊比起那种万人共用的普通机房节点它确实还是要干净一些大家觉得这个纯净度平时够用吗最后我们再切回高速节点测一下速这次不挂家宽后置直接走CF前置节点看看日常看视频的速度怎么样稍等它加载一下我们切一个延迟最低的节点看看表现就选这个最快的吧打开YouTube放一段4K视频看能不能流畅跑起来可以看到画面加载非常顺完全没有问题看4K视频很轻松连接速度能跑到 28000 Kbps 左右如果你平时主要是用来看流媒体或者做日常的节点网页浏览这套免费节点完全够用了但如果你要去注册一些</p><p>风控比较严格的账号光靠免费公共节点还是不太稳的所以它更适合日常看视频查资料比如刷刷YouTube基本没什么压力或者平时访问GitHub和各类海外技术网站也很顺手你们平时更常用日本还是韩国的出口可以在评论区聊聊今天的分享就到这里啦如果对你有帮助别忘了点赞订阅我的频道我们下期再见拜拜</p></div></details>
+</article>
+<div class="pager"><a href="001-免费VPN推荐-每月100GB免费流量-非限时试用-最高50Mbps-欧美节点-晚高峰4K实测不卡顿.html">← 免费VPN推荐！每月100GB免费流量，非限时试用！最高50</a><a href="003-Muse-最新免年龄验证零门槛注册-Muse-一句话部署永久免费节点-CFNext-含家宽模式.html">Muse 最新免年龄验证零门槛注册！Muse 一句话部署永久 →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>零成本搭建超强密码管理器！免服务器、多端同步、mTLS证书保护！Cloudflare + NodeWarden自建私人密码库！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>零成本搭建超强密码管理器！免服务器、多端同步、mTLS证书保护！Cloudflare + NodeWarden自建私人密码库！</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-22</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/oS8gbG7to8M" title="零成本搭建超强密码管理器！免服务器、多端同步、mTLS证书保护！Cloudflare + NodeWarden自建私人密码库！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=oS8gbG7to8M" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>半路极客手把手演示零成本自建密码管理器 NodeWarden：它跑在 Cloudflare Workers 上、兼容 Bitwarden 官方客户端，密码上传前以 AES-256 加密，Cloudflare 只拿到密文。视频从 Fork 仓库部署、绑自定义域名、装浏览器插件自动填充，一路讲到用 Tigris 做异地密文备份，再加 mTLS 客户端证书把无证书请求挡在登录页之外。</p>
+<p>频道：半路极客（@halfgeek）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>NodeWarden 是跑在 Cloudflare 上的 Bitwarden 兼容服务端：数据存 D1、附件存 KV 或 R2，无需服务器、零月租</li>
+<li>兼容 Bitwarden 官方手机 App、浏览器插件与桌面端，支持自动填充、多端实时同步，还能管 API Key、SSH 密钥、TOTP 与 Passkey</li>
+<li>部署要点：Fork GitHub 仓库后在 Cloudflare Workers/Pages 从 Git 部署；R2 需绑信用卡（单附件100MB、免费10GB），不想绑卡可在部署命令后加 :KV 改用 KV（单附件25MB、免费1GB）</li>
+<li>绑自定义域名后需在 Cloudflare 变量里添加 JWT_secret，主密码建议至少12位；插件登录时选「自托管」填自己的 NodeWarden 地址</li>
+<li>云端备份选 Tigris（S3 兼容），务必勾选「包含附件」并给密钥开管理员权限，默认每24小时备份一次，备份包为密文</li>
+<li>mTLS 加固：在 Cloudflare 创建客户端证书（默认10年有效、只显示一次），用安全规则拦截「访问该域名且未通过证书验证」的请求，再把证书与私钥打包成 P12 导入本机；证书即钥匙，切勿分享</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4896 字</span></summary><div class="transcript"><p>这就是我刚刚在Cloudflare上面搭建好的最强的密码管理器NodeWarden 所有的密码在上传之前就用AES-256加密好了 Cloudflare它拿到的只是密文密码它不会明文泄露然后我们登录各种网站然后我们点击一下那个插件然后点击填充OK 账号密码就填充完了然后我们点击登录非常丝滑不需要去记账号密码了然后我又怕数据会丢失我又给它加了一个异地备份大家可以看一下我用的是Tigris 它的前身是Uber储存团队做的而且刚刚被Dropbox3.5亿美元收购背景够硬备份包又是密文大家可以放心使用部署好之后我发现它在公网可以进行访问那么它就有被扫描被恶意访问所以我给它加了一个 mTLS的客户端证书验证没有证书的请求在打开NodeWarden之前 Cloudflare就会直接拦下连登录页面都看不到大家看一下目前就已经打不开了如果你也想要一套这样子的密码管理系统这一期我就手把手带你搭建一套一模一样的视频录制不易动动你发财的小手点个关注点个赞大家好欢迎来到半路极客的Youtube频道今天给大家分享的是AI 时代最强的密码保险箱就是这个NodeWarden 啊大家想想自己手里的秘密就是起码是有几十上百个网站的账号再加上各种的API key 还有服务器的SSH密钥要么就是全用同一个密码要么就是记在备忘录里面费神又费脑买1password的话就是每年要交订阅费如果自己在家里本地部署 BitWarden 要一台常开的设备怕断电怕坏硬盘怕家里的网络出问题那租VPS自建呢每个月多一笔租金不说还要操心续费 SSL证书和系统维护那NodeWarden它是什么 NodeWarden的话它是一个跑在Cloudflare上面的bitwarden兼容的服务端 NodeWarden它是把密码库搬到了Cloudflare上面数据存在D1 然后附件存在KV或者R2里面它是不需要任何服务器的那它香在哪里呢有四个点第一个的话它是真的零成本就是跑在Cloudflare上面省下了服务器的钱和运维的精力第二个的话就是全生态兼容它可以直接用BITWARDEN的官方客户端手机APP浏览器插件和桌面端都支持自动填充然后多端实时同步体验拉满第三个的话它是除了管理密码以外还支持apikey SSH密钥自带TOTP二次验证和passkey的登录然后第四个的话安全感拉满数据完全是掌握在我们自己手里它支持Webdav/s3的定时云端备份还能隐藏网页的后端减少被扫描的入口后面我再教开mTLS客户端证书没有证书的请求直接被挡在门外好了NodeWarden的介绍就讲完了接下来的话我们就开始部署首先我们打开它的git Hub页面这里的话大家需要自己有个git Hub的账号然后的话我们fork一下就是把它克隆到我们自己的仓库然后我们点击创建fork OK 现在就已经克隆到我们自己的仓库了接下来的话我们就来到Cloudflare的后台这里的话我们点击计算然后workers和Pages 我们点击创建应用程序我们选择来自Git仓库选择使用Git Hub继续这里的话它会加载我们刚刚fork克隆到仓库的项目这里的话我们就选择NodeWarden 然后我们点下一步这里的话大家要注意一下正常的话它直接默认的话是安装在R2的对象存储里面开通R2对象存储的话它是需要绑定信用卡的如果说你不想绑定信用卡的话可以参考我右上角的一期wovia 的虚拟信用卡绑定虚拟信用卡也是可以的我这里就是通过绑定虚拟信用卡啊开通的R2对象存储如果你连虚拟信用卡也不想开通的话那么你在这个后面加一个冒号然后输入 KV 这样子的话它就会部署到KV空间里面去就不到这个R2的对象存储里面了它们有什么区别呢 R2的对象存储的话它单个附件的话可以达到100兆而且免费的额度有10个GB KV的话它是单个附件是25兆然后免费额度是1G 这样子大家可以自己选择一下我这里默认的话就安装到R2对象存储我们就把这个KV给删除掉好了我们就直接点击部署OK 现在就在构建中大家稍等一下OK 我们通过42秒的等待现在就已经部署完成了部署完成之后 Cloudflare会默认给我们分配一个域名我们看一下我们点域这里的话就是默认给我们分配的一个域名这个域名在国内是被墙的而且太长也不好记我建议大家添加一个自定义的域名如果大家没有域名的话可以看我右上角这里我有很多期分享免费域名的视频大家可以看一下然后的话我们点击添加域名然后这里的话我们选择一个我们的顶级域名前面的话我们加一个safe OK 我们点击添加域名好了我们的域名就已经绑定好了我们打开一下目前的话它没有检测到JWT_secret 我们需要在Cloudflare后台添加一个这样子的变量然后我们先复制一下它的名称来到Cloudflare后台我们点击设置然后变量这里我们点击添加变量然后密钥我们写入JWT_secret 然后值的话我们再来到NodeWarden 复制一下然后我们再来到Cloudflare后台我们粘贴一下值然后我们点击添加一个变量并部署好了我们Cloudflare后台就已经添加好了变量然后我们再来到NodeWarden 然后我们刷新一下 OK现在就进来了然后我们首先创建一个账户这里的话大家根据自己的需求进行创建大家要注意一下这个主密码要达到12位增强我们的强度避免被破解然后我们点击创建账户 OK现在我们就登录 OK我们现在就来到了NodeWarden后台了然后我们添加一个账号密码试一下我们就在密码库这里然后点击添加它这里有很多项目包括网址登录啊包括银行卡呀包括银行账户啊身份啊驾照护照笔记SSH密钥我们就开始测试一下网址登录吧我们点击登录这里的话名称我们就写cloudmail 然后的话登录账号的话我们之前是root root 然后我们输入一下密码然后我们输入一下网址然后我们点击确认OK 我们的Cloudmail的账号密码就已经全部输入完了接下来的话我们需要给它安装一个浏览器的插件我们来到浏览器的插件管理扩展程序然后在谷歌浏览器的应用商店里面去一下然后我们搜索bitwarden 就是这个bitwarden的密码管理工具然后我们点击然后我们添加到浏览器我们添加到扩展程序好了我们这个浏览器的插件就已经安装完成了然后我们来到我们的NodeWarden 然后复制一下它的地址然后再来到这个浏览器的插件大家要注意一下我们在这最下面点击一下选择自托管我们就输入我们NodeWarden的地址然后点击保存然后电子邮箱的话我们就输入我们先设置的管理员的邮箱然后我们点击继续然后输入我们12位的主密码然后我们点击登录OK 我们现在就已经登录了然后我们测试一下我们登录我们自己搭建的Cloudmail 我们打开我们的cloudmail的地址 OK我们就已经打开了然后我们选择这个插件然后我们点击填充 OK它就自己填充完了然后我们点击登录好了我们就直接登录到我们的cloudmail后台了然后我们再来到NodeWarden的后台这里还有很多功能大家可以自己看一下接下来的话我给大家介绍一下云端备份我们点击云端备份这里的话我选择Tigris 它是前Uber储存团队做的而且刚刚被Dropbox3.5亿美元收购它的背景够硬而且备份包又是密文的可以放心用然后我们点击前往注册这里的话我们直接谷歌账号进行登录然后我们点击继续好了现在我们就来到了Tigris后台然后这里的话我们点击创建储存桶名称的话我们就随便写然后我们点击创建OK 我们这个就已经创建了然后我们再来到密钥的页面这里的话我们创建一个密钥然后名称也随便写然后我们点击创建密钥OK 我们的密钥信息就已经出来了然后我们先复制一下链接来到我们的NodeWarden后台然后我们点击新增地点这里的话我们选择S3 S3端点URL我们填写一下好了相关的信息我们就已经填写过来了我们填写了URL的地址然后访问的ID以及key的密钥然后的话我们要注意一下我们这里一定要把包含附件给勾上不然的话我们的附件是勾不来的我们把我们的名称写一下然后我们点击保存设置这里的话输入一下我们的主密码然后点击继续OK 我们就设置完了然后再来到Tigers的后台然后我们点击管理密钥的权限然后我们把管理员的权限给打开一下 OK我们管理员的权限就打开了不然不打开的话它是没法写入的我们的密码管理器的备份就做好了我们可以看一下我们是每隔24小时备份一次好了我们搭建好了我们的密码管理器而且给它做了云端备份这样子的话数据不会丢但是我们部署好之后发现它是可以在公网进行访问的那么它就有被扫描被恶意访问的风险解决办法叫mTLS客户端证书验证 Cloudflare会先检查你的设备里面有没有mTLS证书如果没有证书的请求在到达 NodeWarden之前就会被直接阻止连登录页面都看不到好了接下来我们就开始操作首先我们来到Cloudflare后台然后我们来到域名概览找到我们绑定的这个域名然后我们选择左侧的SSL TLS 然后选择客户端证书我们这里点击创建证书这里的话我们可以保持默认就是这个证书有效期的话是10年然后我们点击继续这里的话它只会显示一次我们把它复制一下然后我们来到一个文件夹然后我们创建一个文件然后我们粘贴一下然后我们保存然后我们给它重新命名一下OK 下面的私钥我们复制一下然后我们来到文件夹也创建一个文件然后我们粘贴保存然后关掉然后我们也重新给它命名一下好了这个证书和私钥我们就已经保存好了然后我们点击继续然后我们关联到主机名就是关联到我们的域名上面去然后我们点击添加 OK这里就已经添加完了然后我们点击保存然后我们再来到左侧安全性我们选择安全规则然后我们点击创建规则自定义规则规则的名称的话我们就随便写我们就写NodeWarden 然后字段的话我们选择主机名运行符我们选择等于然后值的话就写入我们的域名 OK下面我们编辑一下表达式相关的表达式这个的意思就是这条规则只拦截一种请求就是访问我们的NodeWarden域名并且没有通过客户端证书验证的两个条件同时满足才阻止带了正确的证书的请求是不受影响的正常放行然后采取措施我们选择操作是阻止这样子的话它就会阻止没有证书的访问然后我们点击部署 OK我们点击部署好了我们现在再刷新一下 OK我们现在就访问不了了然后我们复制域名然后我们创建新的无痕窗口然后我们打开一下我们的域名OK 现在就已经打不开了好了接下来的话我们来到我们的文件夹我们在文件夹里面点击右键然后在终端中打开然后我们输入这一串命令就是把我们的证书跟密钥打包成P12的文件然后我们点击回车这里要我们输入一下密码我们输入一个我们自己能记得住的密码我们再输入一遍OK 命令已经完成我们看一下这里的话就有一个P12的打包文件了然后我们双击一下把这个文件导入到我们的电脑 OK我们双击P12这个打包的证书这里大家要注意一下就选择当前用户不要选择本地计算机然后我们点击下一步再下一步这里的话要输入我们之前设置的密码然后我们勾上标志此密钥为可导出的密钥然后我们点击下一步然后再下一步然后点击完成显示已经导入成功我们点击确定 OK我们重新打开一下这里的话它就会让我们选择终端里面的证书我们点击确定 OK现在的话我们就能访问我们的密码管理器后台了然后我们输入一下账号输入一下主密码好了我们的NodeWarden密码管理器的mTLS 证书加固就已经设置完了证书本身就是钥匙丢了等于把门禁卡送人千万不要分享 OK这里的话我们还有个小技巧可以调整一下这里的话它不会自动加载我们点击这个插件然后我们点击设置然后我们选择自动填充在这里的话我们往下拉这里的话把页面加载时自动填充我们给勾上然后它这里选择的话我们就选择页面加载时自动填充这样子的话它就会我们刷新一下在加载的时候它就自动填充完了好了我们最后总结一下想要一个0月租不用养VPS 全端同步数据还握在自己手里的密码管理器还能免费异地备份进阶的再把mTLS门禁打开 AI时代最强的密码管理器NodeWarden还是值得一试喜欢我视频的朋友可以点赞关注我们下期再见</p></div></details>
+</article>
+<div class="pager"><a href="004-VishwaKit-JEE-Main-2027-Rank-Se-College-Tak-Bina-Sign-Up.html">← VishwaKit: JEE Main 2027 Rank </a><a href="006-Your-Muse-Just-Got-a-Social-Life-Muse-Network-Is-Live-Learn-.html">Your Muse Just Got a Social Li →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
