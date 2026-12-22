@@ -7,7 +7,7 @@
 
 ## 概括
 
-这条一分钟以内的短视频讲清 Muse Mail 的隐私界线：你的 Muse 得到的是它自己的邮箱，而不是进入你邮箱的钥匙。它只会在你同意后发送邮件。
+短视频澄清 Muse Mail 的边界：开通它不会让 Muse 访问你的 Gmail、Outlook 或任何自有邮箱，它是 Muse 自己的独立邮箱，用自己的地址收发、发信需你批准、内容在邮件标签页里可逐字查看。两个邮箱之间没有管道，只有你本人搬运选定的邮件。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,9 +15,13 @@
 
 ## 要点
 
-- Muse 拥有自己的邮箱
-- 这不等于获得你邮箱的钥匙
-- 发送邮件需要你的同意
-- 从申领到清单的完整讲解见第 35 集
+- Muse Mail 不授予对你 Gmail/Outlook 等自有邮箱的任何访问
+- 它以自己的地址收发，不能冒充你发信，发信需经你批准
+- 邮箱内容都在 mail 标签页里，你可读到每一封
+- 跨邮箱传递靠你手动搬运选定邮件，没有自动通道
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Setting up Musemail gives your Muse no access to your Gmail, your Outlook, or any other inbox you own. Your Muse's mailbox is its own. It receives at its own address. It sends from its own address with your approval, and its contents live in the mail tab where you can read every word of it. Between those two mailboxes, there is no pipe.
+
+There is a person, you, carrying chosen messages across and an approval tab on everything that leaves. Can it send as me? No, it sends as itself with your yes. Musemail is not a door into anything of yours. It is an address of your Muse's own.

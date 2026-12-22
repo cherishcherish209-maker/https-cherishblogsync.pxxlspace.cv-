@@ -7,7 +7,7 @@
 
 ## 概括
 
-短片示范如何平静处理一封艰难邮件：主管把截止日期提前一周时，既不要勉强答应，也不要显得拒绝努力。有效草稿把约束陈述为工作事实、给出两个选项，并把选择权交回主管。
+短片摘自用 Muse 写难邮件的一课：上司周五晚把截止日期提前一周，硬答应注定失败、直接拒绝又像不愿尝试。好的回信把约束写成工作事实、给出两个方案，并把选择权交回上司。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,11 @@
 
 ## 要点
 
-- 勉强答应可能注定失败，直接拒绝则像是不愿尝试
-- 把约束说成关于工作的事实，而非对决定的抱怨
-- 提供两个选项，而不是一次拒绝
-- 把选择权交给主管，并强调朴实胜过修饰
-- 出自 Lesson 1，完整课包含四部分简报和语气检查
+- 约束要写成关于工作的事实，而不是对决定的抱怨
+- 给出两个可选方案，代替单一的拒绝
+- 把最终选择交给上司，责任归属清楚
+- 真正要紧时，朴实直白胜过辞藻 polished
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Your supervisor is moved a deadline up by a week by email late on a Friday. The work cannot be done well in the new window, and everybody who has done the job knows it. The two bad drafts write themselves, the yes that quietly guarantees a failure and the no that sounds like a refusal to try. Look at what that draft does because it is three things a tired man at 9 p.m. rarely does on his own. It states the constraint as a fact about the work, not a complaint about the decision. It offers two options instead of one refusal, and it puts the choice with the supervisor where the choice belongs. Plain beats polished when something real is on the line.

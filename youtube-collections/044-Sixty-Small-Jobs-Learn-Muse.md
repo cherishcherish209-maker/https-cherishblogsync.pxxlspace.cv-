@@ -21,4 +21,6 @@
 - 使用一个侧边聊天和一个文件区，长期事实只写一次
 - 总清单只保留一份，每项任务都有负责人和状态
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+A move, a renovation, or family event is not one big job. It is 60 small jobs wearing a trench coat. The work is not doing the 60 jobs all at once. The work is giving them a home, an order, and a next action. Give the project a home in one sitting, a goal stated as an outcome, one side chat, one file area in the library, and the lasting fact stated once for memory. Run one master list and only one with an owner and a state on every job fed by two-minute captures and corrected in a weekly sweep. Run a big project that way, and it stops being a weight you carry for six weeks. It becomes a list that lives somewhere else, a rhythm that holds

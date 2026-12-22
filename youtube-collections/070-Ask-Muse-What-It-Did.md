@@ -7,7 +7,7 @@
 
 ## 概括
 
-短片介绍如何直接向 Muse 追问它做过什么，因为它的操作记录可以通过对话查询。Meta 帮助页给出了两个可原样使用的英文提问，分别查看过去一周访问的 URL 和已接受的 cookies，无需在设置里翻找。
+短片讲 Muse 浏览器审计提示：Meta 文档给出两个可直接问的原句，查它过去一周访问的 URL 和接受的 Cookie。看点是智能体的「收据」是对话式的，不必去设置迷宫里翻。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,10 @@
 
 ## 要点
 
-- 可问：“Show all URLs you have visited in the last week”
-- 可问：“Show me the cookies you've accepted.”
-- 在下达指令的同一对话中让 Muse 交代其行为
-- 无需在复杂的设置菜单中寻找记录
-- 相关完整视频还讲审计提问、Secure Credentials Store 和审批默认设置
+- 可直接问：Show all URLs you have visited in the last week.
+- 可直接问：Show me the cookies you've accepted.
+- 在下达指令的同一对话里让智能体交代自己做过什么
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+First, the audit prompts, meta documents that you can ask Muse in chat for information about what it has done in your browser. And it gives two example questions word for word. Show all URLs you have visited in the last week. And show me the cookies you've accepted. Sit with what that means. The agent keeps receipts and the receipts are conversational. You do not dig through a settings maze. You ask the agent to account for itself in the same chat where you gave the orders.

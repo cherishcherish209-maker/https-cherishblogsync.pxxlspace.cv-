@@ -19,4 +19,6 @@
 - 简介未提供具体方法、案例或结论
 - 适合对整项任务委托这一主题感兴趣的读者
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Muse did not just get a new window. It moved into the browser where your digital life already runs, and it works there under your supervision with your hand one click from the wheel. Muse opens tabs in your Chrome on your laptop in the accounts you're already signed into, and it does the comparing right there on your screen while you watch. Hand Muse a whole job and it sees it through. The research, the comparisons, the back and forth, the bookings, a question gets you an answer, a job gets you the finished errand. Your controls from Meta's help page. To pause Muse's activity or take over the browser, click on the page, press Esc, or move the tab out of the Muse group of tabs. Pause

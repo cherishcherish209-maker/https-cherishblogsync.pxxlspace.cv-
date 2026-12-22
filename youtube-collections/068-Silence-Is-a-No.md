@@ -7,7 +7,7 @@
 
 ## 概括
 
-短片讲 Walmart Agent Profile 的审批默认规则：Muse 在你的 Walmart 账户中有独立档案，消费限额按每笔订单计算。超限订单需你批准且批准仅对该单有效，若在时限内沉默不答，订单会自动过期。
+短片讲 Walmart 的 Muse 智能体档案：像给信用卡加授权用户，有独立档案、消费限额和记录。限额按单笔算，超额审批只对该单有效；不回复审批请求，订单直接过期——沉默即拒绝。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,11 @@
 
 ## 要点
 
-- Muse 在你的 Walmart 账户中拥有独立的 Agent Profile
-- 消费限额按每笔订单计算，而非按天或按月
-- 超过限额需要你的批准，批准只覆盖一笔订单
-- 时限内不回复即视为不批准，订单自动过期
-- 出自 Ep. 38，完整视频包含五步设置和首笔谨慎订单
+- 智能体档案像信用卡授权用户：独立档案、独立限额、独立记录
+- 限额是每单上限，不是每日或每月上限，应设为一篮子日常购物的大小
+- 超额审批只覆盖该订单，不会抬高限额本身
+- 审批请求可能另行以邮件或推送发出，窗口内不回复订单即过期
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+An agent profile works like adding an authorized user to a credit card. The agent gets its own profile inside your account, its own spending limit, and its own paper trail. The limit deserves a closer look because it is per order, not per day and not per month. Set it at the size of a normal basket you would approve without thinking, and anything bigger has to come back to you. If an order goes over your limit, your approval applies to that order only. It does not raise the limit. Walmart may also send the approval request separately by email or push notification. And if you do not answer inside the stated window, the order simply expires. Silence is a no. That is the correct default for an agent holding your card, and it is worth saying out loud that Walmart built it that way.

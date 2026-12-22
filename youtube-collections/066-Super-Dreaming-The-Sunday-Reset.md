@@ -7,7 +7,7 @@
 
 ## 概括
 
-Super Dreaming 是基于 Muse 的 Dreaming 功能建立的每周定时任务，在周日晚上复查记忆和项目文件。它旨在让周一从更干净的工作区、更清晰的重点开始，并使整周的 token 使用更精简。
+短片介绍作者自创的 Super Dreaming：把 Muse 内置的 Dreaming（后台思考目标页、主动给建议）扩展成每周日晚自动运行的定时任务，做周日重置，让周一从干净工作区和清晰优先级开始。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,9 +15,12 @@ Super Dreaming 是基于 Muse 的 Dreaming 功能建立的每周定时任务，�
 
 ## 要点
 
-- 每周日晚上运行，修剪过时内容并标记陈旧之处
-- 复查 Goals 标签页，以 sharpen 周一的首要事项
-- 记忆修正会以确切补丁形式返回供审核，不会未经检查直接更改
-- 课后作业：设置一次周日 Super Dreaming 运行，周一反馈它发现了什么
+- Dreaming 让 Muse 在后台思考目标页并主动提出建议
+- Super Dreaming 是每周日晚自动运行的定时任务
+- 它复查记忆与项目文件、修剪过期内容、标记陈旧之处
+- 复查目标页、 sharpen 周一的最高优先级
+- 记忆修改以精确补丁形式带回供审阅，不会未经检查直接改动
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Now let us talk about dreaming, one of the smartest built-in ideas inside Meta Muse today. Dreaming lets Muse think about your goals tab in the background and bring you proactive, helpful suggestions. I took that native dreaming concept and added my own weekly flare called super dreaming. Super dreaming is a scheduled task I created that runs automatically every Sunday evening for me. First, it reviews my memory and project files, trims what is outdated, and flags stale spots. Second, it keeps my vision focused by reviewing my goals tab and sharpening Monday's top priorities. Third, it brings memory fixes back as exact patches for review, so nothing changes unchecked. Every Monday morning starts with a clean workspace, sharp focus, and leaner token usage all week.

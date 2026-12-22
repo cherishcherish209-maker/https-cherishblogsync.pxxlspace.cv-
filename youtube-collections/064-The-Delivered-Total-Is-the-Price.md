@@ -7,7 +7,7 @@
 
 ## 概括
 
-视频强调购物篮总价只是宣传，真正应看的是含全部费用的到手总价。在批准代理为你组建的购物篮前，应完成四项检查。
+短片提出判断智能体购物篮的框架：篮子总价是广告，到手总价才是价格。到手总价含商品价、税、配送费、服务费等全部附加项，减去真实适用的折扣；审批时出现解释不了的收费行就应停下。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,9 +15,11 @@
 
 ## 要点
 
-- 检查每一件商品
-- 检查每一项替代商品
-- 确认实际收款的商家
-- 确认到手总价，包括商品、税费、费用和配送
+- 篮子总价是广告，到手总价（delivered total）才是真实价格
+- 到手总价 = 商品价 + 税 + 配送费 + 服务费等零售商列出的全部收费 − 真实折扣
+- 审批时按顺序做四项检查（本短片未展开四项内容）
+- 有解释不了的收费行就是停下信号，不是耸耸肩放行
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Here's the better way to judge any agent basket, and it is a reframe worth keeping. The basket total is advertising. The delivered total is the price. The delivered total is the item prices plus everything the order adds on its way to you. Tax, a delivery fee if there is one, a service fee if there is one, and any other charge the retailer lists, minus any discount that genuinely applies. When the approval moment arrives, slow down for exactly four checks in this order. If a line is there that you cannot explain, that is a stop, not a shrug. Do those things and the approval step becomes what it was designed to be. The moment a fast agent waits for a careful human.
