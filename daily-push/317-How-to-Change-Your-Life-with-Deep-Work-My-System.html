@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Change Your Life with Deep Work (My System) · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>How to Change Your Life with Deep Work (My System)</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-11-26</span><span>学习成长</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/sYaSJpIGzu8" title="How to Change Your Life with Deep Work (My System)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=sYaSJpIGzu8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>深度工作就是不受打扰地做一件烧脑的事，和邮件、会议这类浅层工作相反。Ali Abdaal 的系统：排进日历、固定仪式、提前清掉干扰、90 分钟一块、真休息；每天深度工作上限约 4 小时，多数人 2–3 小时；并给了 30 天挑战。做副业每周只有几小时，专注力不同结果差很多。</p>
+<p>推送日期：2026-11-26 第 4 条</p>
+<h2>要点</h2>
+<ul>
+<li>每天 2–3 小时深度工作，就能超过 90% 总在分心的人</li>
+<li>先排进日历：像约自己开会一样，早上 8–11 点做深度工作</li>
+<li>固定仪式：咖啡、耳机、手机放别的房间、纸上写清本节目标</li>
+<li>90 分钟一块，目标要具体：不是“写书”，而是“写完第三章 1000 字”</li>
+<li>真休息：散步、拉伸、发呆，别在休息时刷手机</li>
+<li>常见错误：想全天深度工作、多任务、没有关机仪式、等有动力再开始</li>
+<li>分心后平均要 23 分钟才能重新专注；30 天挑战从每天 1 个 60 分钟块加到 2 个 90 分钟块</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11003 字</span></summary><div class="transcript"><p>0:00 do you ever sit down to work 0:02 and then suddenly it&#x27;s three hours later 0:06 and you&#x27;ve done nothing 0:08 you check your phone 0:10 you check email 0:12 you check social media 0:14 and the day is gone 0:17 if so 0:19 you&#x27;re not lazy 0:21 you&#x27;re distracted 0:23 and deep work is the solution 0:26 in this video I&#x27;m going to share 0:29 my exact system for deep work 0:32 the system that helped me 0:35 write books 0:36 build a business 0:38 and change my life 0:41 first 0:43 what is deep work 0:45 deep work is focused 0:47 undistracted work 0:49 on a cognitively demanding task 0:52 it&#x27;s the opposite of shallow work 0:55 which is emails 0:57 meetings 0:58 admin 1:00 shallow work feels productive 1:03 but it doesn&#x27;t move the needle 1:06 deep work is where the real value 1:09 is created 1:11 and in today&#x27;s economy 1:14 the ability to do deep work 1:17 is becoming rare 1:19 and therefore valuable 1:22 if you can focus deeply 1:25 for 2 to 3 hours a day 1:28 you will outperform 90% of people 1:31 who are constantly distracted 1:34 so how do you actually do it 1:37 step one 1:39 schedule it 1:41 don&#x27;t hope you&#x27;ll find time 1:44 for deep work 1:46 block it in your calendar 1:49 like a meeting with yourself 1:52 I do my deep work 1:54 from 8 to 11 in the morning 1:57 before the world wakes up 2:00 and starts demanding my attention 2:03 step two 2:05 create a ritual 2:07 same time 2:09 same place 2:10 same drink 2:12 same music 2:14 your brain loves rituals 2:17 because they signal 2:19 it&#x27;s time to focus 2:22 my ritual is 2:24 coffee 2:25 headphones 2:26 phone in another room 2:29 and a clear goal for the session 2:32 written on a piece of paper 2:35 step three 2:37 remove distractions 2:40 before you start 2:42 close all tabs 2:44 turn off notifications 2:46 put your phone on airplane mode 2:49 and in another room 2:52 willpower is not enough 2:55 you need to design your environment 2:58 so distraction is hard 3:01 and focus is easy 3:04 step four 3:06 work in 90-minute blocks 3:09 with a clear outcome 3:12 not just work on the book 3:15 but write 1000 words of chapter 3 3:19 or finish the first draft of the proposal 3:22 a clear goal gives your brain 3:25 something to aim for 3:28 and makes it easier to stay focused 3:31 step five 3:34 take real breaks 3:36 after 90 minutes 3:38 walk 3:40 stretch 3:41 eat 3:42 don&#x27;t check your phone 3:45 during the break 3:47 because that just refills 3:50 your distraction tank 3:53 a real break 3:55 is a walk in nature 3:58 or a conversation 4:00 or just staring out the window 4:03 let your mind wander 4:06 that&#x27;s when ideas come 4:09 now let me share 4:11 my daily system 4:13 in detail 4:15 I wake up at 7 4:18 I don&#x27;t check my phone 4:21 for the first hour 4:23 I make coffee 4:25 I journal for 10 minutes 4:28 I review my top 3 priorities 4:31 for the day 4:33 then I do 2 deep work blocks 4:36 from 8 to 9:30 4:39 and 10 to 11:30 4:42 with a 30-minute break 4:45 in between 4:47 after that 4:49 I do shallow work 4:51 emails 4:52 meetings 4:53 admin 4:55 in the afternoon 4:57 when my energy is lower 4:59 this system works 5:02 because it respects 5:04 my energy levels 5:06 deep work in the morning 5:09 when I&#x27;m fresh 5:11 shallow work in the afternoon 5:14 when I&#x27;m tired 5:16 and it works 5:18 because it&#x27;s simple 5:20 and repeatable 5:23 you don&#x27;t need a perfect system 5:26 you need a system you actually follow 5:30 every day 5:32 for months 5:34 and years 5:37 that&#x27;s how you change your life 5:40 not with a single heroic effort 5:43 but with consistent deep work 5:46 day after day 5:49 now 5:51 let&#x27;s talk about the common mistakes 5:54 mistake one 5:56 trying to do deep work all day 5:59 you can&#x27;t 6:01 your brain has a limit 6:04 of about 4 hours of deep work 6:07 per day 6:09 for most people 6:11 it&#x27;s 2 to 3 hours 6:14 respect that limit 6:16 and don&#x27;t burn out 6:19 mistake two 6:21 multitasking 6:23 switching between tasks 6:26 costs you 20 to 40% of your productivity 6:30 and it makes you feel busy 6:33 but not productive 6:36 do one thing at a time 6:39 and do it well 6:42 mistake three 6:44 not having a shutdown ritual 6:47 at the end of the day 6:50 write down what you did 6:53 what you&#x27;ll do tomorrow 6:56 and then shut down 6:58 completely 7:00 no work email after 7pm 7:03 no checking Slack at dinner 7:06 your brain needs rest 7:09 to do deep work tomorrow 7:12 mistake four 7:15 waiting for motivation 7:18 motivation follows action 7:21 not the other way around 7:24 start with just 5 minutes 7:27 of deep work 7:29 and you&#x27;ll often find 7:32 you want to continue 7:35 for 90 minutes 7:37 action creates motivation 7:40 motivation doesn&#x27;t create action 7:43 now 7:45 let&#x27;s talk about tools 7:48 I use a simple timer 7:51 a notebook 7:53 and a website blocker 7:56 that&#x27;s it 7:58 you don&#x27;t need fancy apps 8:00 you need discipline 8:03 and a clear system 8:06 the tools are not the system 8:09 you are the system 8:12 your habits 8:14 your environment 8:16 your decisions 8:19 that&#x27;s what matters 8:22 let me give you a 30-day challenge 8:25 to start deep work 8:28 week one 8:30 do one 60-minute deep work block 8:34 per day 8:36 week two 8:38 do two 60-minute blocks 8:42 week three 8:44 do one 90-minute block 8:48 and one 60-minute block 8:51 week four 8:53 do two 90-minute blocks 8:57 by the end of 30 days 9:00 you&#x27;ll have built a habit 9:03 and you&#x27;ll see results 9:06 in your work 9:08 and your life 9:11 because deep work compounds 9:14 just like money 9:16 one focused hour today 9:19 leads to better work tomorrow 9:22 which leads to more opportunities 9:25 next month 9:27 which leads to a different life 9:30 next year 9:33 that&#x27;s the power of focus 9:36 in a distracted world 9:39 [Music] 9:47 here&#x27;s a deeper truth about deep work 9:51 it&#x27;s not just about productivity 9:54 it&#x27;s about meaning 9:57 when you do deep work 10:00 you feel proud of what you create 10:03 you feel connected to your craft 10:06 you feel like your work matters 10:09 shallow work never gives you that 10:12 it just gives you busyness 10:15 and anxiety 10:18 so if you want a life 10:21 that feels meaningful 10:24 do more deep work 10:27 and less shallow work 10:30 it&#x27;s that simple 10:33 and that hard 10:36 because the world will always 10:39 try to distract you 10:42 with notifications 10:44 emails 10:46 and urgent but unimportant tasks 10:50 your job is to protect your focus 10:53 like it&#x27;s your most valuable asset 10:56 because it is 10:59 [Music] 11:07 let me share some advanced tips 11:10 for when you&#x27;ve mastered the basics 11:13 tip one 11:15 batch your shallow work 11:18 check email twice a day 11:21 not 20 times 11:24 at 11am and 4pm 11:27 that&#x27;s it 11:29 your inbox will survive 11:32 tip two 11:34 use the 2-minute rule 11:37 in reverse 11:39 if a distraction takes less than 2 minutes 11:42 write it down 11:44 and do it later 11:46 don&#x27;t do it now 11:49 because it will break your focus 11:52 tip three 11:55 have a deep work location 11:58 a specific place 12:01 where you only do deep work 12:04 your brain will associate 12:07 that place with focus 12:10 and it will be easier to get into flow 12:13 tip four 12:16 track your deep work hours 12:19 like you track your money 12:22 what gets measured 12:25 gets managed 12:27 aim for 10 to 15 hours 12:30 of deep work per week 12:33 and watch your output 12:36 explode 12:39 tip five 12:42 learn to say no 12:45 to meetings 12:47 to projects 12:49 to opportunities 12:51 that don&#x27;t align with your goals 12:54 every yes 12:56 is a no to deep work 12:59 protect your time 13:02 fiercely 13:05 [Music] 13:13 now 13:15 let&#x27;s talk about the science 13:18 behind deep work 13:21 research shows 13:23 that it takes 23 minutes 13:26 to refocus after a distraction 13:29 so if you check your phone 13:32 10 times a day 13:35 that&#x27;s almost 4 hours 13:38 of lost focus 13:41 that&#x27;s why deep work is so powerful 13:44 it eliminates the switching cost 13:47 and lets your brain go deep 13:50 into a problem 13:53 and that&#x27;s where breakthroughs happen 13:56 not in the shallow 13:59 in the deep 14:02 so protect your attention 14:05 like you protect your money 14:08 because in the attention economy 14:11 attention is the currency 14:14 and deep work is how you invest it 14:17 wisely 14:20 [Music] 14:28 I want to leave you with a challenge 14:31 for this week 14:33 pick one important project 14:36 that you&#x27;ve been putting off 14:39 and do 3 deep work sessions 14:42 on it this week 14:45 90 minutes each 14:48 no phone 14:50 no distractions 14:52 just you and the work 14:55 and see what happens 14:58 I guarantee 15:00 you&#x27;ll be surprised 15:03 at how much you can do 15:06 in just 4.5 hours 15:09 of focused work 15:12 compared to 20 hours 15:15 of distracted work 15:18 that&#x27;s the difference 15:21 deep work makes 15:24 [Music] 15:32 remember 15:34 your life is the sum 15:37 of your focused hours 15:40 not your busy hours 15:43 so choose focus 15:46 choose depth 15:48 choose meaning 15:51 over busyness 15:54 [Music] 16:02 if this video helped you 16:05 subscribe 16:07 and check out my book 16:10 Deep Work 16:12 by Cal Newport 16:14 it&#x27;s the book that started it all 16:17 for me 16:19 [Music] 16:27 and if you want my full system 16:30 with templates and checklists 16:33 check the link in the description 16:36 [Music] 16:44 thanks for watching 16:47 and I&#x27;ll see you in the next video 16:50 where we&#x27;ll talk about 16:53 how to build a business 16:56 around deep work 16:59 [Music] 17:07 remember 17:09 focus is a superpower 17:12 in a distracted world 17:15 [Music] 17:23 use it wisely 17:26 [Music] 17:31 use it daily 17:34 [Music] 17:39 and your life will change 17:42 [Music] 17:47 one focused hour at a time 17:50 [Music] 17:58 deep work is not a hack 18:01 it&#x27;s a lifestyle 18:04 [Music] 18:12 a lifestyle of intention 18:15 focus 18:17 and meaning 18:20 [Music] 18:28 so start today 18:31 [Music] 18:39 pick one task 18:42 [Music] 18:50 do it deeply 18:53 [Music] 19:01 for 90 minutes 19:04 [Music] 19:12 and see how it feels 19:15 [Music] 19:23 you&#x27;ll never go back 19:26 to shallow work 19:29 [Music] 19:37 again 19:40 [Music] 19:48 thank you 19:51 [Music] 19:59 for watching 20:02 [Music] 20:10 this video 20:13 [Music] 20:21 subscribe 20:24 [Music] 20:32 for more 20:35 [Music] 20:43 videos like this 20:46 [Music] 20:54 about focus 20:57 [Music] 21:05 productivity 21:08 [Music] 21:16 and living a meaningful life 21:19 [Music] 21:27 see you next time 21:30 [Music] 21:38 bye 21:41 [Music] 21:49 [Music] 21:57 [Music] 22:05 [Music] 22:13 [Music] 22:21 [Music] 22:29 [Music] 22:37 [Music] 22:45 [Music] 22:53 [Music] 23:01 [Music] 23:09 [Music] 23:17 [Music] 23:25 [Music] 23:33 [Music] 23:41 [Music] 23:49 [Music] 23:57 [Music] 24:05 [Music] 24:13 [Music] 24:21 [Music] 24:29 [Music] 24:37 [Music] 24:45 [Music] 24:53 [Music] 25:01 [Music] 25:09 [Music] 25:17 [Music] 25:25 [Music] 25:33 [Music] 25:41 [Music] 25:49 [Music] 25:57 [Music] 26:05 [Music] 26:13 [Music] 26:21 [Music] 26:29 [Music] 26:37 [Music]</p></div></details>
+</article>
+<div class="pager"><a href="316-5-Minute-Stretch-in-Bed-An-Everyday-Full-Body-Feel-Good-Rout.html">← 5 Minute Stretch in Bed: An Ev</a><a href="318-Why-Everything-Changes-After-Your-First-10-000.html">Why Everything Changes After Y →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
