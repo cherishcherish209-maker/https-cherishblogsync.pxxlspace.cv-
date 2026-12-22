@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 做的東西，將近一半的人每週要花 3 小時以上重新修改 🛠️ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>AI 做的東西，將近一半的人每週要花 3 小時以上重新修改 🛠️</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-20</span><span>@aiposthub</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhK2mfOjCqm/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>调查显示近半员工每周花3小时以上修改AI产出，效率认同也下降，帖子主张把验收写进工作流程。</p>
+<p>账号：AI郵報（@aiposthub）</p>
+<p>点赞：58</p>
+<p>播放：6169</p>
+<h2>要点</h2>
+<ul>
+<li>修AI超3小时者58%→48%，效率认同92%→83%</li>
+<li>68%遇过AI出错后果，常见为资安或隐私事件</li>
+<li>78.9%读者一个月内遇过AI不如自己做</li>
+<li>留言「验收」获取12/30免费线上讲座报名链接</li>
+</ul>
+<h2>文案全文</h2>
+<p>AI 做的東西，將近一半的人每週要花 3 小時以上重新修改 🛠️</p>
+<p>Zapier 12 月調查美國 50 人以上公司、有在用 AI 的員工：</p>
+<p>・每週花 3 小時以上修 AI 產出的人，從 58% 降到 48%</p>
+<p>・但覺得 AI 有提升效率的人，也從 92% 掉到 83%</p>
+<p>・68% 遇過 AI 產出出錯帶來的後果，最常見的是資安或隱私事件</p>
+<p>AI 郵報讀者調查也一樣：</p>
+<p>・78.9% 一個月內至少遇過一次「還不如自己做」</p>
+<p>・有跟同事合作的人裡，76.5% 收過同事用 AI 做、最後得自己重新修改的東西</p>
+<p>💡 啟示</p>
+<p>AI 沒做好的部分不會消失，只是換人處理。</p>
+<p>🤖 AI 怎麼看（觀點）</p>
+<p>與其叫大家小心用，不如把驗收寫進流程：誰檢查、檢查什麼，先講好。</p>
+<p>📅 12/30（三）14:00–16:00 AI 郵報免費線上講座（Zoom）</p>
+<p>「AI 時代的不公平優勢｜員工更有效率了，為什麼公司沒有拉開差距？」</p>
+<p>報名需主辦單位審核。</p>
+<p>報名連結 👉 https://luma.com/5cujwjqd</p>
+<p>想報名，留言「驗收」，我把報名連結傳給你 👇</p>
+<p>#AI郵報 #AI #Zapier #企業AI #工作流程</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">781 字</span></summary><div class="transcript"><p>S1: AI 產出的東西，將近一半的人每週要花三小時以上重新修改。這是 Zapier 十二月的調查，問的是美國五十人以上的公司裡有在用 AI 的員工。</p><p>S1: 好消息是比去年少了，從百分之五十八降到百分之四十八。可是覺得 AI 有提升效率的人，也從百分之九十二掉到百分之八十三。還有百分之六十八的人遇過 AI 產出出錯帶來的後果，最常見的是資安或隱私事件。</p><p>S1: 我們調查 AI 郵報讀者，七成八點九一個月內至少遇過一次覺得還不如自己做。有跟同事合作的人裡面，百分之七十六點五收過同事用 AI 做的東西，最後還得自己重新修改。</p><p>S1: 啟示：AI 沒做好的部分不會消失，只是換人處理。我覺得與其叫大家小心用，不如把驗收寫進流程，誰檢查、檢查什麼，先講好。</p><p>S1: 十二月三十號下午兩點，AI 郵報的免費線上講座，會講怎麼把驗收寫進公司的流程。想報名留言「驗收」，我把報名連結傳給你。</p><p>S2: AI 產出的東西，將近一半的人每週要花三小時以上重新修改。這是 Zapier 十二月的調查，問的是美國五十人以上的公司裡，有在用 AI 的員工。每週花三小時以上重做 AI 產出的人，從百分之五十八降到百分之四十八。好消息是比去年少了，可是覺得 AI 有提升效率的人，也從百分之九十二掉到百分之八十三。還有百分之六十八的人遇過 AI 產出出錯帶來的後果，最常見的是資安或隱私事件。我們調查 AI 郵報讀者，一個月內至少遇過一次覺得還不如自己做。有跟同事合作的人裡面，百分之七十六點五收過同事用 AI 做的東西，最後還得自己重新修改。啟示：AI 沒做好的部分不會消失，只是換人處理。我覺得與其叫大家小心用，不如把驗收寫進流程，誰檢查、檢查什麼，先講好。十二月三十號下午兩點，AI 郵報的免費線上講座，會講怎麼把驗收寫進公司的流程。想報名，留言「驗收」，我把報名連結傳給你。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">619 字</span></summary><div class="transcript"><p>將近一半 每週修 AI 3 小時+</p><p>AIPost NEWS</p><p>AI 做的東西，將近一半的人每週要花 3 小時以上重新修改</p><p>將近一半 每週修 AI 3 小時+</p><p>AI 產出的東西，有將近一半的人</p><p>資料來源：Zapier - AI職場趨勢調查</p><p>每週要花三小時以上重新修改</p><p>Zapier 調查 美國企業員工</p><p>這是 Zapier 十二月的調查</p><p>問的是美國五十人以上的公司裡</p><p>有在用 AI 的員工</p><p>比去年少 58% → 48%</p><p>好消息是比去年少了，</p><p>從百分之五十八降到百分之四十八</p><p>覺得有效率 92% → 83%</p><p>也從百分之九十二掉到百分之八十三</p><p>還有百分之六十八的人</p><p>68%遇過 AI 出錯的後果</p><p>遇過 AI 產出出錯帶來的後果</p><p>最常見的是資安或隱私事件</p><p>78.9%覺得還不如自己做</p><p>我們調查 AI 郵報讀者</p><p>一個月內至少遇過一次</p><p>覺得還不如自己做</p><p>76.5%收過要自己改的 AI 產出</p><p>百分之七十六點五收過</p><p>同事用 AI 做的東西</p><p>最後還得自己重新修改</p><p>啟示</p><p>AI 沒做好的部分不會消失，</p><p>只是換人處理</p><p>AI 怎麼看（觀點）</p><p>我覺得與其叫大家小心用</p><p>不如把驗收寫進流程</p><p>誰檢查、檢查什麼，先講好</p><p>12/30 14:00 免費線上講座</p><p>AI 時代的不公平優勢｜員工更有效率了，為什麼公司沒有拉開差距？</p><p>十二月三十號下午兩點</p><p>AI 郵報的免費線上講座</p><p>會講怎麼把驗收寫進公司的流程</p><p>留言 驗收</p><p>想報名，留言「驗收」，</p><p>我把報名連結傳給你</p><p>AI POST</p></div></details>
+</article>
+<div class="pager"><a href="043-万妖城怪谈-第一话-一文钱.html">← 《万妖城怪谈》第一话｜一文钱🪙</a><a href="045-攻略女人的心理弱點.html">攻略女人的心理弱點 →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
