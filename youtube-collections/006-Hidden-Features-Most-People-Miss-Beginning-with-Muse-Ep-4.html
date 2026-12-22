@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hidden Features Most People Miss | Beginning with Muse Ep. 4 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Hidden Features Most People Miss | Beginning with Muse Ep. 4</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-14</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/IQ10muuqJyQ" title="Hidden Features Most People Miss | Beginning with Muse Ep. 4" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=IQ10muuqJyQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本集深入 Muse 日常提问、排程和委派之下的那一层，介绍五个容易被忽略的隐藏功能，以及一个能让它们效果叠加的习惯。这些并非破解技巧或秘密菜单，视频还会把每个功能可直接照说的原话完整打在屏幕上，方便截图套用。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>共介绍五个隐藏功能，外加一个让它们相互叠加的习惯</li>
+<li>Side Chats：用侧边房间处理支线话题，保持主对话整洁</li>
+<li>Scheduled Tasks：让整项工作在你睡觉时自动运行</li>
+<li>Goals, With Memory：把目标做成带记忆的持续推进计划，而不只是一条待办</li>
+<li>Artifacts：让工作成果有固定存放之处；每个功能的确切说法都会全屏展示供截图</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4736 字</span></summary><div class="transcript"><p>Last episode, you put Muse on watch duty. 10 jobs it can own for you, from price watches to the Sunday reset. This episode, we go under the hood. Everything so far has been the front door of Muse. Ask, schedule, delegate. But some of the most useful parts of this app are sitting one layer down in places most people never open. No hacks, no secret menus, just features that were there the whole time. Five of them today, plus one habit that ties them together. For each one, I&#x27;ll tell you exactly what to say or tap, because a feature you can&#x27;t find twice isn&#x27;t a feature, it&#x27;s trivia. Hidden feature one, side chats. Your main chat with Muse is the kitchen table. Everything lands there. Side chats are the side rooms, separate conversations, each with their own topic, that don&#x27;t pollute the main thread or each other. Say you&#x27;re planning a birthday in the main chat, and halfway through you need to thrash out a work email. Don&#x27;t derail the party planning. Open a side chat, handle the email, close it. The main thread never saw it. Say, &quot;Open a side chat for this.&quot; Then give the topic. When you&#x27;re done, anything worth keeping can be brought back in one line. &quot;Summarize what we decided in there and add it here.&quot; Rule of thumb, if a topic deserves its own folder, it deserves its own side chat. Hidden feature two, scheduled tasks that run while you sleep. You met scheduled tasks in episode two with the morning briefing, and again in the Sunday reset. Here&#x27;s the part people miss. A scheduled task isn&#x27;t just a reminder that pings you. It can be a whole job that runs on its own and reports back. Say, &quot;Every weekday at 7:00 a.m., check my inbox for anything from my top five contacts, draft replies to the routine ones, and send me one summary of what needs my eyes.&quot; The recipe is always the same three ingredients: when it runs, what it does, and what it brings back to you. Nail those three and you&#x27;ve built a machine that works the night shift. Hidden feature three, goals with memory attached. A to-do is a moment. A goal is a campaign. Muse can hold a goal for you, the target, where you are now, what&#x27;s already happened, and keep that state across weeks of conversations. Say, create a goal. Save $3,000 for a family trip by June. Check in with me every Friday on progress. Then just report life as it happens. Put another $200 toward the trip. Muse updates the running total, remembers the setbacks as well as the wins, and when you ask, &quot;How&#x27;s the trip fund doing?&quot; you get the real number with the history behind it, not a guess. Hidden feature four, artifacts. Work that lives somewhere chats scroll away. Artifacts stay. When Muse builds you something real, a plan, a document, a tracker, a page you can open, that&#x27;s an artifact, a thing with its own home, not a paragraph buried in a thread. Say, &quot;Turn this itinerary into an artifact I can open.&quot; Or, &quot;Build that comparison as a document I can come back to.&quot; The shift sounds small and changes everything. Stop asking Muse for answers and start asking it for finished things you can revisit, share, and build on next week. Hidden feature five, voice, both directions. Most people type everything. Two upgrades here. First, talk instead of typing. The brain dump from last episode for anything messy, long, or while your hands are busy. Second, the direction nobody tries. Make Muse talk back. Say, &quot;Read me today&#x27;s briefing out loud.&quot; Or have a recurring briefing delivered as audio. A summary you listen to on a walk beats a wall of text you were never going to read at your desk. The habit that ties them together, correct Muse in plain words. Every feature above gets better the same way. When Muse gets something wrong, say so, plainly, once. That&#x27;s not right. My seminar is Thursday, not Wednesday. Muse doesn&#x27;t just fix the answer. It remembers the correction, so the same mistake doesn&#x27;t come back next month. That&#x27;s the real hidden feature of this whole app. It compounds. The people getting the most out of Muse aren&#x27;t the ones with the cleverest prompts. They&#x27;re the ones who&#x27;ve been quietly training theirs for a few weeks. Your 5-minute homework, pick one feature from this episode, just one, and use it today. Open a side chat for the topic cluttering your main thread. Put one recurring job on a schedule. State one goal out loud. An episode from now, this is the stuff that separates I have Muse from Muse runs my week. Next episode, Muse for small business. Inbox triage, customer follow-up, and content for owners who are the entire staff. If you haven&#x27;t tried Muse yet, the link is in the description, and the invitation code 7b3yau gets us both bonus tokens. More tasks, more automation, more time back. See you next time. Go open a side room.</p></div></details>
+</article>
+<div class="pager"><a href="005-10-Use-Cases-You-Haven-t-Thought-Of-Beginning-with-Muse-Ep-3.html">← 10 Use Cases You Haven&#x27;t Thoug</a><a href="007-Build-Your-Own-Muse-Avatar-Beginning-with-Muse-Ep-5.html">Build Your Own Muse Avatar | B →</a></div>
+<footer>更新时间：2026-12-22 20:25 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
