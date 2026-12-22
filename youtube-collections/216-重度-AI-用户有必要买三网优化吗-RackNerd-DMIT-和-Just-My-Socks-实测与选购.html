@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>重度 AI 用户有必要买三网优化吗？RackNerd、DMIT 和 Just My Socks 实测与选购 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>重度 AI 用户有必要买三网优化吗？RackNerd、DMIT 和 Just My Socks 实测与选购</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-21</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/JGDDP6xN1rI" title="重度 AI 用户有必要买三网优化吗？RackNerd、DMIT 和 Just My Socks 实测与选购" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=JGDDP6xN1rI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>2026 年 12 月 20 日晚用中国联通宽带实测六条线路（DMIT 洛杉矶三网优化、两台 RackNerd 黑五机、Just My Socks 订阅），以重复打开同一小网页的首字节时间（TTFB）为指标，回答重度 AI 用户是否值得买三网优化。结论：廉价 VPS 加 CDN 优选 IP 能减少失败但速度仍远逊 DMIT（RackNerd 最快 2.22 秒 vs DMIT 最慢 0.72 秒）；不想维护服务器可先月付试 Just My Socks LA500（5.88 美元/月），主用 Gemini 的要先实测、别急着年付。</p>
+<p>频道：赛博情报站（@cyberdogge-edison）</p>
+<p>收集日期：2026-12-21</p>
+<h2>要点</h2>
+<ul>
+<li>方法：同一电脑联通宽带 5GHz Wi-Fi（隔一堵墙），每条线路重连 15 次测 TTFB；AI 编码响应时间不固定故不用真聊天测；连接复用可省约半秒（DMIT 复用中位数 164ms vs 新连接 694ms）</li>
+<li>RackNerd 2025 黑五双核 2.5GB 直连：15 次中 3 次超 5 秒、3 次完全失败；加 Cloudflare CDN 优选入口 B 后 15/15 成功、1MB 下载 3/3 成功，但 TTFB 中位数仅 2.62→2.26 秒，出口 IP 不变</li>
+<li>对比 DMIT：RackNerd 优选后最快仍 2.22 秒，DMIT 最慢仅 0.72 秒；DMIT 两次均打开 ChatGPT 与 Gemini，RackNerd B 入口 Gemini 成功 2 次、ChatGPT 1 次；Cloudflare 本轮各线路均遇验证/超时，只能测公开页</li>
+<li>回程路由：RackNerd 回移动疑经波士顿绕伦敦；DMIT 九条路径可见电信 CN2 优化、部分路段普通网络；两台 RackNerd ping 120 包各丢约 61/63（可能限速，勿推算断连率），四核不更稳，云端 AI 算力在平台、加核无用</li>
+<li>Just My Socks LA500 5.88 美元/月、500GB、5 设备，可在同一订阅切 S4 大阪/S5 荷兰节点；大阪 TTFB 中位数 668ms 比 DMIT 快 26ms，但打开 Gemini 两次超时、美国节点也加载不全，ChatGPT 公开页两次均可；S801 标 10 倍乘数适合非紧急大文件</li>
+<li>RackNerd 选购：2025 黑五双核 2.5GB/45GB 18.66 美元/年已售罄；常规特价 2vCPU/2GB/35GB 35.99 美元/年；2026 黑五四核 4GB/10TB 月流量 47.98 美元/年已售罄，优惠页四核 59.99 美元/年（实为 3 核、7TB）；下单 72 小时内首次换 IP 免费、之后 3 美元/次，换 IP 不保证 AI 可用</li>
+<li>DMIT 选购：旧 AN5 PremiumTiny 88.88 美元/年长期缺货；AS3 PremiumTiny 11.90 美元/月含 1000GB，EyeballTiny 同价多 500GB 但回国路由保证较少；激活分配到被封 IP 可工单免费换，单个 AI 站打不开不在保证内；两款均缺货可设补货提醒</li>
+<li>组合建议：自管服务器+夜间频繁用 AI 等 DMIT Premium 补货并先试一个月；廉价建站选 RackNerd 35.99 美元/年两款；免维护先试 LA500 月付，合适再年付 58.88 美元（省 11.68），流量/设备不够看 LA1000 9.88 美元/月 1TB 无设备限制；1GB RackNerd 入门 21.99 美元/年+LA500 合计 80.87 美元；描述含推广链接、频道可能获佣金</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4421 字</span></summary><div class="transcript"><p>164 毫秒，这是五轮 V2RayN 测试的中位数。使用同一个 DMIT 服务器，如果我每次都重新打开页面，中位数就会跃升至 694 毫秒。这两个测试的目标不同。为了了解建立新连接需要多长时间，我们进行了一项单独的对照测试，连续三次打开同一个网页。第一次耗时 709 毫秒，其中仅请求和建立加密连接就花费了 539 毫秒。接下来的两次尝试重新使用该连接分别耗时 169 毫秒和 168 毫秒。从这个版本的 V2RayN 来看，它会访问测试页面两次，并取速度较快的有效结果。第二次尝试有机会重用之前的连接。人工智能聊天也是如此；如果能重复利用现有连接进行后续提问，或许可以节省那半秒钟。如果您每天都依赖 AI 进行编码和文档编写，那么通过设置配备 CDN 和优质 IP 的廉价 VPS，是否可以节省昂贵的优化网络线路费用？我们正好有三台VPS服务器，外加一个现有的代理订阅。其中一家是 DMIT，他们使用洛杉矶三网络优化路由。这是我们通常用于人工智能编码任务的工具。另外两件商品来自 RackNerd，都是在他们的黑色星期五促销活动中购买的。其中一款是 2025 年的双核机型，另一款是 2026 年的四核机型，我们目前的博客就是用这款机型运行的。我们还提供 JustMySocks 订阅服务（人们通常称之为 BandwagonHost 机场），每月收费 5.88 美元，节点已经为您设置好了。2026 年 12 月 20 日晚上，我们使用中国联通宽带，通过 5GHz Wi-Fi 连接，在同一台计算机上测试了六条线路，中间隔着一堵墙。直接让人工智能编写代码会导致响应时间不固定，因为思考时间永远不会相同。所以，我们首先打开同一个小网页，每行重新连接 15 次。我们测量了从初始请求到接收到第一个数据位的时间，称为首字节时间。我们首先来看 2025 年黑色星期五的机型，它有两个 CPU 核心和 2.5 GB 的内存。本轮我们尝试了三种连接方式。第一次直接连接到网页用了将近 6 秒钟，但到第四次只用了 1 秒多一点。第六次尝试未能完全加载页面，15 次尝试中有 3 次耗时超过 5 秒。还有三次尝试完全失败了。如果你已经拥有一台价格低廉的VPS，那么遇到这种情况时，还有另一种方法值得一试。我们在这款双核设备上添加了 CDN，让我们的计算机首先连接到 Cloudflare，然后 Cloudflare 将请求转发到 RackNerd 服务器。我找到了同一个域名的两个入口点。分别测试五次，A 成功三次，而 B 成功五次。选择表现更好的 B，就能得到人们常说的“首选 IP”。接下来，我锁定了这两个入口点，然后尝试再次打开同一个网页。使用 A 有点别扭；直接连接成功了 12 次，而 A 只成功了 5 次。切换到 B 的过程顺利得多，15 次尝试全部成功。下载一个 1 兆字节的文件：直接连接三次都失败了，但 B 连接三次都成功了。然而，到达第一个字节的中位时间仅从 2.62 秒下降到 2.26 秒，只节省了 0.36 秒。最大的改进是避免了三次故障，但由于 CDN 的引入，传输方式发生了变化，所以我们不能把所有功劳都归功于入口点。此外，即使有了新的入口点，网站看到的出口 IP 地址也保持不变。B 成功打开了 Gemini 两次，但 ChatGPT 只打开了一次。在选出性能最佳的入门级产品后，让我们将这款双核黑色星期五机型与老款 DMIT 机型进行比较。回到中国联通宽带测试，双方均完成了全部 15 次尝试。即使为 RackNerd 选择了一个入口点，最快的尝试仍然需要 2.22 秒。在较旧的 DMIT 设备上，最慢的尝试也只用了 0.72 秒。这台DMIT设备两次尝试都成功打开了 ChatGPT和Gemini。至于 Cloudflare，本轮测试所有路由都遇到了验证或超时问题，因此测试只能访问公共页面，而无法登录进行长时间聊天。服务器将内容发送回服务器所采用的路径称为返回路由。从这三台服务器出发，我们为中国电信、联通和移动分别选择了三个目的地。从 RackNerd 返回中国移动的路径来看，根据节点名称判断，可能有两条路径先到达波士顿，然后再绕道伦敦。在较早的 DMIT 的九条路径中，我们可以看到中国电信优化的 CN2 网络，其中一些路段也使用了标准网络。如果只是在夜间连接速度慢，我们先来比较一下黑色星期五推出的两代机型。这台四核处理器仍在运行博客，没有参与之前的网络测试。这次，我将使用 ping 命令来比较两台机器：PC 发送一个小数据包，如果在一秒钟内没有收到回复，则计为丢包。向每台设备发送 120 个数据包后，从 PC 到无线网关的链路得到了完整的回复。双核单元有 61 次掉落，而四核单元有 63 次掉落。这种探测方式可能存在速率限制，因此不要使用此比率来计算 AI 断开连接率。由于两者位于同一服务器机房，因此这一轮测试并未显示 4 核单元更稳定。云端 AI 编码利用的是平台的计算能力，所以增加更多核心并不会有帮助。如果您只想使用人工智能，可以先查看一下每月订阅费用。当晚，我们测试了两个节点：一个在美国，另一个在日本大阪。我们分别对美国节点和大阪节点进行了 15 次测试，两个节点均成功加载了完整的网页。将“首次字节时间”从最短到最长排序并取中位数，大阪节点为 668 毫秒，比 Dmit 快 26 毫秒。但如果您每天都使用 Gemini，则在选择节点时需要多一个步骤。之前表现良好的大阪节点在两个不同的客户端上打开 Gemini 时两次超时。切换到美国节点后，页面仍然无法完整加载。打开 ChatGPT 的公共页面时，这两个节点两次都成功了。主要使用 ChatGPT 且不想维护服务器的朋友可以试用一个月。如果你主要使用 Gemini，请先测试你常用的任务；不要急于一次性付清一整年的费用。在 JustMySocks 网站上，此套餐称为 LA500，每月提供 500GB 流量，最多可供 5 台设备使用。看到“LA”可能会让你以为它只适用于洛杉矶，但你可以在同一订阅中选择 S4（大阪）或 S5（荷兰）。例如，如果美国线路夜间速度较慢，只需在客户端切换到大阪线路即可；无需购买东京旅游套餐。这只是在您的订阅中切换节点；升级页面仍然只显示洛杉矶地区的等级。对于大文件，请查看 S801；它标有 10 倍乘数，因此 20GB 的文件只会消耗大约 2GB 的流量。倍率可能会改变，而且这条线路并不总是稳定的，所以最适合非紧急下载。如果你计划托管博客或运行自己的小型工具，像 RackNerd 这样的廉价 VPS 选项就非常方便了。以 2-vCPU 型号为例：2025 年黑色星期五版本售价为每年 18.66 美元，配备 2.5 GB 内存和 45GB 磁盘，但现在已经售罄。对于想要购买新品的用户，请查看常规特价商品中的 2GB 型号，该型号还提供 2 个虚拟 CPU。它附带一个 35GB 的硬盘，每年收费 35.99 美元。与现成的订阅服务相比，租用VPS可以让您安装自己的操作系统和软件。您还可以选择数据中心；共有五个测试地点可供选择，每个地点都提供了一个测试地址。例如，如果您在洛杉矶和西雅图之间犹豫不决，请尝试在晚上最繁忙的时段测试哪个连接更稳定。还有一点需要注意：收到新机器后，请立即检查 IP 地址。根据官方规定，下单后 72 小时内的首次 IP 地址变更请求是免费的，但之后每次变更需支付 3 美元。更改地址并不能保证人工智能服务能够正常运行。即使两台黑色星期五推出的机型位于同一个洛杉矶 DC03 数据中心，打开 Gemini 时也可能显示不同的区域。如果您计划将博客和数据库托管在同一台机器上，并且想要运行定期备份，请查看 4 核套餐。我们用于博客的机器是 2026 年黑色星期五推出的型号，配备 4 个核心、4GB 内存，每月流量可达 10TB，价格为每年 47.98 美元；查询时已售罄。优惠页面上提供的 4 核选项也配备了 60GB 磁盘，每年收费 59.99 美元，但它只有 3 个核心，每月流量为 7TB。购买前请检查您的内存使用情况；如果 2GB 内存经常不够用，那么额外花 24 美元升级到 4GB 内存是一个明智的选择。如果您想管理自己的服务器并关心夜间连接，请考虑使用 DMIT 在洛杉矶的优化路由。开头提到的是旧版 AN5 PremiumTiny，售价为 88.88 美元/年；这款产品已经缺货很久了，我查看的时候仍然没有货。如果您正在等待补货，请关注 AS3 PremiumTiny，其价格为每月 11.90 美元，包含 1000GB 流量。旁边的 EyeballTiny 价格相同，但额外赠送 500GB 流量。如果您经常传输大文件，并且每月接近 1000GB，请优先考虑 Eyeball 套餐。它还优化了飞往中国大陆的路线，但路线保证比高级套餐少。如果您主要使用 AI 编辑文档或编写代码，并且每月 1000GB 的流量足够，请优先考虑高级套餐。这两个级别的共同好处是，如果您在激活时被分配了一个被屏蔽的 IP 地址，您可以提交工单申请免费更换。请注意，单个人工智能网站无法访问不在本保证范围内。两个追踪器都显示这两款机型缺货；如果可以等待，请设置补货提醒。在晚上最繁忙的时段测试连接时，让 AI 帮助您使用不包含任何私人信息的屏幕截图来调试代码。首先，检查图片是否上传顺利，然后等待上传完成，并要求其修改某个功能，看看是否需要在过程中重新连接。如果您想管理自己的服务器并在夜间频繁使用 AI，请等待 DMIT Premium 补货，并试用一个月后再做决定。如果你需要一台价格低廉的网站服务器，可以看看 RackNerd 提供的两款方案，价格均为每年 35.99 美元。如果您想使用 AI 而无需承担维护的麻烦，可以先试试售价 5.88 美元的 LA500。如果这对您来说合适，可以考虑 58.88 美元的年度计划，与按月支付一年相比，可以节省 11.68 美元。如果您的设备限制太低或您经常超出每月数据流量限制，请查看每月 9.88 美元的 LA1000，它提供 1TB 的每月数据流量，并且没有设备限制。对于那些也想托管小型博客的人来说，如果 1GB 内存足够，你可以以每年 21.99 美元的价格获得入门级的 RackNerd 计划，与 LA500 结合使用时，总费用为 80.87 美元。这三项服务的链接都在描述中。如果你想试用一个月，请点击 JustMySocks 并选择 LA500 的月付选项。通过这些推荐链接进行的购买，频道可能会获得佣金。当您使用人工智能进行工作时，哪个步骤耗时最长？欢迎在评论区分享您的想法。我是网络情报站，我们下个视频再见。</p></div></details>
+</article>
+<div class="pager"><a href="215-The-Christmas-Giveaway-Isn-t-Drawn-Yet-But-This-VPS-Is-Alrea.html">← The Christmas Giveaway Isn&#x27;t D</a><a href="217-UPI-Lite-1-000-Tak-Bina-PIN-Wallet-Limit-5-000.html">UPI Lite: ₹1,000 Tak Bina PIN, →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
