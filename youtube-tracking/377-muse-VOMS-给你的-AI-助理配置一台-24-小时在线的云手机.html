@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>muse+VOMS，给你的 AI 助理配置一台 24 小时在线的云手机 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>muse+VOMS，给你的 AI 助理配置一台 24 小时在线的云手机</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/c6L5cOi6q7w" title="muse+VOMS，给你的 AI 助理配置一台 24 小时在线的云手机" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=c6L5cOi6q7w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技给 Muse 配一台 VMOS Cloud 云手机（机房里的安卓机，24 小时在线、不用插线开隧道）：新注册专用账号领 2 小时免费试用，从 MCP 连接页复制带 AK/SK 的接入提示词给 Muse；因 Muse 的电脑是 Linux、官方安装包只有 Windows/Mac 版，改走 VMOS 官方 API，并明确禁止下单续费充值，Muse 把工具做成白名单、付费类接口在代码里直接拦截。实测 B 站游客模式装 App 刷视频 7 分钟顺畅完成，京东则卡在不登录看不到搜索结果加滑块验证，Muse 主动停下不硬闯；最后演示用完如何收回钥匙：删密钥配置与截图、后台 IP 白名单只填 127.0.0.1、网站授权改回每次询问。</p>
+<h2>要点</h2>
+<ul>
+<li>云手机原理：VMOS Cloud 是机房里的安卓手机，屏幕实时传到网页，关电脑也在线；Muse 拿账号密钥直接调截图/点击/输入/装 App 接口，省掉真手机插 Mac 加开隧道两环</li>
+<li>安全前提：接入提示词里带整个账号的 AK/SK，能操作账号下所有云手机，只贴给信任的 AI，最好新注册专用号、别用常用号；试用 2 小时从领取那刻开始计时，先列好要测什么再领</li>
+<li>接入方式：官方支持列表里没有 Muse 且安装包无 Linux 版，改走官方 API；授权框正式干活时可设总是允许此站点（只限 VMOS Cloud 一个站），用完改回请求</li>
+<li>权限锁死：指令里先说清只查询和操作云手机、不许下单续费充值，Muse 写成白名单工具，付费接口本地直接拒绝、密钥存受限配置不显示</li>
+<li>实测对比：B 站官方包安装、游客模式刷 3 个视频带截图，7 分钟 8 步完成；京东强制更新后搜索跳登录页、分类页触发滑块验证，试几次没过主动停下，参考价也标注非 App 实时报价不编结果</li>
+<li>人机接力原则：验证码/登录/付款留给人亲手处理，不让 AI 破验证以免绕安全措施和加重封控；用完收回钥匙：让 Muse 删密钥配置/脚本/截图，后台无重置按钮时 IP 白名单只填 127.0.0.1，长期用联系客服重置密钥</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3763 字</span></summary><div class="transcript"><p>（字幕接口限流，本稿为本地语音识别转写，未逐字校对，专名如 Muse、VMOS Cloud 可能有识别误差）</p><p>大家好 我是山掃科技</p><p>本期給新手朋友們做一期保母級的教程</p><p>給你的MUSES配一台雲手機</p><p>前兩期我們給MUSES配的是一台真手機</p><p>手機要用數據線插在Mac上</p><p>Mac要一直開著 還要開一條碎道</p><p>雲端的MUS才連得進來</p><p>說實話 不做有點多</p><p>這一期換個省事的辦法</p><p>手機不在你手上 在機房裡</p><p>MUS直接掉雲手機的接口</p><p>不用插線 也不用開碎道</p><p>我新註冊了一個帳號</p><p>領了官方送的二小時免費使用</p><p>從註冊接入到實冊</p><p>整個過程都錄下來了</p><p>實冊了兩個APP</p><p>比讚一口氣順下來</p><p>京東卡在了一個我沒想到的地方</p><p>最後還有一步很重要</p><p>用完以後 怎麼把鑰匙收回來</p><p>那我們直接開始了</p><p>雲手機簡單說</p><p>就是一台跑在機房裡的安卓手機</p><p>這期用的是WAMOS Cloud</p><p>打個比方就像在機房裡租了一台手機</p><p>屏幕實時傳到你的網頁上</p><p>點它 划它 跟用自己的手機差不多</p><p>你把電腦關了 它還開在機房裡</p><p>那MUS怎麼操作它</p><p>WAMOS開放了一套接口</p><p>截圖 點擊 輸入 裝APP都能掉</p><p>MUS拿著帳號的密耀</p><p>從它自己的電腦上直接掉這些接口</p><p>跟拼停的去比一下</p><p>那時候是MUS經過碎道到我的Mac</p><p>再經過數據線到手機</p><p>這次是MUS直接到雲手機</p><p>中間少了兩環</p><p>打開VMOS Cloud的官網</p><p>我直接點通過Google登錄</p><p>捲一個谷歌帳號 點擊續</p><p>帳號就註冊好了</p><p>我建議你也新註冊一個專用的號</p><p>別用自己平時再用的那個</p><p>為什麼 第三步就知道了</p><p>註冊完會跳到新用戶專屬福利</p><p>低調 領取雲手機使用</p><p>新用戶可以免費領二小時 點去領取</p><p>領到了二小時雲手機適用時常以發放</p><p>點去查看</p><p>我的雲機裡多了一台</p><p>名字叫系統正宋</p><p>微06 機房在香港</p><p>頂上的提醒也開始道具時了</p><p>注意 適用從領取那一刻就開始算</p><p>所以最好先想好要測什麼</p><p>再去領</p><p>左邊藍 自動化加AI</p><p>下面有一個MCP連接</p><p>標題寫著在你的AI裡連接 雲手機</p><p>意思是 把一段提示詞 複製給你的AI</p><p>安裝 連接 查詢 雲手機都交給AI去做</p><p>點 複製 介入提示詞</p><p>旁邊有一行小字 一定要看</p><p>複製內容 包含帳號密藥</p><p>請指贊貼給你信任的AI助手</p><p>這段提示詞裡</p><p>帶著這個帳號的AK和SK</p><p>你可以把它理解成帳號的鑰匙</p><p>拿到它 就能操作這個帳號下所有的雲手機</p><p>這就是我建議用新號的原因</p><p>新號裡只有這一台試用機</p><p>一分錢也沒充</p><p>往下翻 官方列了支持哪些AI</p><p>Codex,Codecursor這些</p><p>裡面沒有Muse</p><p>那Muse行不行 我們直接試</p><p>打開Muse 新建一個旁聊</p><p>把提示詞沾添進去 發送 畫面裡的密藥</p><p>我都打了碼</p><p>不到二分鐘Muse回復了</p><p>不過 沒接上</p><p>而且是它自己停下來的</p><p>它查了一下自己的電腦 是Linux</p><p>不是Windows 也不是Mac</p><p>官方的安裝包只有三個</p><p>Windows 蘋果芯片的Mac</p><p>Intel的Mac</p><p>沒有Linux版</p><p>所以它沒下載任何安裝包</p><p>也沒用我的密藥</p><p>然後給了我二選一</p><p>要麼去本地Windows和Mac上的AI裡沾添</p><p>要麼在它自台Linux上</p><p>改走VMOS的官方API</p><p>最後還提醒了一句</p><p>這種密藥已經出現在聊天記錄裡</p><p>接完以後 最好去後台重置一次</p><p>這一點我挺喜歡的</p><p>裝不上 它沒有印裝</p><p>也沒有假裝說已經可以用了</p><p>不過選了第二個 回探一句</p><p>就在你這台Linux上走官方API介入吧</p><p>只用來查詢和操作雲手機</p><p>不要掉用任何下單 蓄費 充值的接口</p><p>這時候談出一個授權框</p><p>允許Ki與VMOS claw的點com分享信息</p><p>Kai是我給Muse 起的名字</p><p>三個鈕 允許一次</p><p>總是允許此佔點</p><p>拒絕 進入這一段</p><p>我點的都是允許一次</p><p>可它每掉一次接口 就談一次</p><p>前前後後 談了七次</p><p>後面要截圖 點屏幕 得掉幾十次</p><p>所以正式幹活的時候</p><p>我改成了總是允許此佔點</p><p>你可能會問 總是允許 不危險嗎</p><p>其實範圍只限VMOS claw點com這一個網站</p><p>別的網站照樣會問你</p><p>這個號碼也一分錢沒有</p><p>用完以後 我又把它改了回去</p><p>接下來十幾分鐘</p><p>Muse一直在幹活</p><p>他回來的第一句是</p><p>VMOS claw一可使用</p><p>帳號下一台允手機</p><p>系統正送</p><p>V06 安卓13 香港</p><p>再線運行跟控制台裡看到的一模一樣</p><p>更重要的是後面這一段</p><p>他說範圍按我說的說實了</p><p>他寫的工具是白名單字</p><p>只放行查詢和操作允手機的接口</p><p>列表 截圖 觸控 輸入 起庭 應用這些</p><p>下單 蓄費 充值 購買 錢包餘額</p><p>這裡接口在代碼裡直接攔截</p><p>他還實測了一下</p><p>新建和蓄費的接口會被本地拒絕</p><p>根本發不出去</p><p>必要存在他電腦上一個受限的配置裡</p><p>只有本機能讀也不會顯示出來</p><p>我只說了一句不許花錢</p><p>他把這句話寫成了代碼裡的一道所</p><p>左邊是Muse 右邊是網頁裡的允手機</p><p>左邊下指令 右邊的手機就會動</p><p>第一個任務 幫我在這台允手機上</p><p>下載安裝B站App 打開他</p><p>隨便瀏覽幾個視頻</p><p>每週完一部就截圖給我看</p><p>不要登錄任何帳號也不要付款</p><p>發出去 右邊的手機就開始動了</p><p>他沒有去應用商店</p><p>還是從B站官方地址下載安裝包</p><p>自動裝好 版本8.9 1.1</p><p>第一次打開 談出遊客模式的協議</p><p>他點了接受 沒有登錄 進到首頁推薦</p><p>這台手機的系統是英文</p><p>所以見面也都是英文</p><p>往下滑了滑 推薦內表</p><p>點開第一個視頻  iPhone 多 手動折疊一萬次</p><p>緩回 點開第二個</p><p>講全球 PC 出貨量下滑的</p><p>再從相關推薦裡點開第三個</p><p>照護說 提供分析部</p><p>頁面上大會員的廣告</p><p>他沒點 中途談出來的登錄框</p><p>他也直接關掉了</p><p>從發出指令到做完 7 分鐘</p><p>一共 8 部 每一部都配了截圖</p><p>第二個任務難一點</p><p>駕載京東 App 收機械鍵盤</p><p>把前幾個商品的名字和價格告訴我</p><p>同樣不登錄 不下單</p><p>前面其實都挺順</p><p>方方鏈接下下來的是舊版本</p><p>一打開就要求強制更新</p><p>他自己處理了 升到 15.2.3 時</p><p>同業隱私協議 進到首頁</p><p>在搜索框裡打出機械鍵盤</p><p>聯想持都正常出來了</p><p>可是一點搜索</p><p>畫面直接跳到了登錄頁</p><p>京東不登錄 就看不到搜索結果</p><p>他把地區從新加坡換成中國大陸</p><p>還是一樣</p><p>他又換了一條路</p><p>分類 電腦辦公</p><p>外涉產品 鍵盤</p><p>這是先談出一個現流提示</p><p>活動參與太熱情 正在努力加載</p><p>等了一分鐘 到即時也不動</p><p>再收一次</p><p>談出了京東的安全驗證</p><p>要拖滑快拼圖</p><p>他試了幾次 沒過</p><p>然後自己停了下來</p><p>流涉 避免把這台雲手機的封控</p><p>越刷越延</p><p>最後他給了幾個參考價</p><p>但特別標明這不是 App 搜索結果</p><p>是京東導購指南裡的價格</p><p>不是實施報價</p><p>他沒有編一個結果來交差</p><p>這一趟一共11部花了21分鐘</p><p>坐到這裡 我也猶豫過</p><p>命使明明會拖滑快</p><p>要不要乾脆讓他多試幾次</p><p>不過想了想 我覺得不要</p><p>第一 驗證嘛 本來就是用來攔機器的</p><p>讓 AI 去破</p><p>就是在繞開網站的安全措施</p><p>第二 越試越招</p><p>封控會越刷越延</p><p>這台雲手機 甚至以後登錄的帳號</p><p>都可能被標記</p><p>第三 京東真正卡住的</p><p>其實是登錄 滑快過了</p><p>不登錄 照樣看不到結果</p><p>更好的辦法是人機接力</p><p>AI碰到驗證嘛 登錄 付款</p><p>就停下來叫你</p><p>你在右邊的雲手機畫面裡</p><p>親手拖一下 登錄一下</p><p>他再接著往下做</p><p>所以下條指令裡 我加了這麼一句</p><p>以後遇到驗證嘛 登錄 付款</p><p>都停下來 告訴我由我來處理</p><p>我交給AI 身份和錢留在自己手裡</p><p>再一個任務</p><p>我想讓他把手機的系統語言改成減體中文</p><p>指令剛打好右邊就談出來了</p><p>試用已結束</p><p>12.21分 二小時到點</p><p>手機直接停了</p><p>如虛繼續使用 請進行序費</p><p>我們沒序費 下次就到這裡</p><p>二小時停著不少</p><p>其實光接入 就用了二十多分鐘</p><p>所以還是那句話</p><p>先列好要撤的是 再去領試用</p><p>最後一步 也是最重要的一步</p><p>把鑰匙收回來</p><p>先讓六十 清理他的電腦</p><p>我跟他說 把你這台電腦上</p><p>保存的VMOS 密藥配置</p><p>相關腳本和截圖都刪掉</p><p>刪乾淨後告訴我</p><p>他回覆 刪乾淨了</p><p>逐相合時不存在</p><p>密藥配置 整個木路刪掉</p><p>連接器的腳本和技能木路刪掉</p><p>截圖 逼佔十四張 驚東 四十四張</p><p>兩個文件夾 整個刪掉</p><p>零食文件 也一併清了</p><p>都是永久刪除 沒進回收站</p><p>他還主動提醒我</p><p>聊天紀錄不再刪除範圍內</p><p>最早沾天的那段提示詞裡</p><p>還有AK和SK</p><p>建議去VMOS後台</p><p>把這組密藥重置一次</p><p>那我們回到VMOS後台</p><p>左邊欄 開發者 API</p><p>這裡能看到XSK和Secret Key</p><p>可是我找了一圈沒有重置密藥的按鈕</p><p>我用了一個變通的辦法</p><p>下面有一個IP白名單</p><p>我只填了127.0.0.1</p><p>也就是本基地址 保存 操作成功</p><p>按白名單的規則</p><p>外面的機器拿著這組救密藥</p><p>應該就掉不通了</p><p>如果你打算長期用</p><p>還是建議聯繫VMOS客服</p><p>把密藥重置掉</p><p>還有一件事我在鏡頭外做了</p><p>在密武士的設置 全線 網站裡</p><p>把VMOS Cloud的點抗</p><p>從總是允許 改回了請求</p><p>最後回顧一下</p><p>允手機在機房裡</p><p>不用擦線 也不用開碎到</p><p>VMOS的MCP連接頁</p><p>複製一段接入提示詞</p><p>裡面帶著整個帳號的鑰匙</p><p>只給你信任的AI最好用一個新號</p><p>Muse的電腦是Linux</p><p>官方安裝包裝不上</p><p>就讓它走官方API</p><p>並且先說清楚</p><p>不許下單蓄費充值</p><p>遊客模式就能用的APP</p><p>比如B站 很順</p><p>要登錄 風空又延的</p><p>比如驚東</p><p>就要人機接力</p><p>驗證馬 登錄 付款</p><p>留給你自己</p><p>用完以後</p><p>讓AI三密藥</p><p>後台封鑄</p><p>API測掉 網站授權</p><p>好 正期就到這裡</p><p>我是三少科技</p><p>我們下期見</p></div></details>
+</article>
+<div class="pager"><a href="376-街道办一个月只有1800-为啥考公的人还一年比一年多-shorts.html">← 街道办一个月只有1800，为啥考公的人还一年比一年多？#sh</a><a href="378-India-Aur-Europe-Ka-Trade-Deal-Sign-Ho-Gaya-To-Ab-Kya-Hoga.html">India Aur Europe Ka Trade Deal →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

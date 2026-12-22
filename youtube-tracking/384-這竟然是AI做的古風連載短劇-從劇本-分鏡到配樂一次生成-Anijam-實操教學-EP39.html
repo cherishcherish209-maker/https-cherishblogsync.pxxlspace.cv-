@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>這竟然是AI做的古風連載短劇？從劇本、分鏡到配樂一次生成｜Anijam 實操教學 EP39 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>這竟然是AI做的古風連載短劇？從劇本、分鏡到配樂一次生成｜Anijam 實操教學 EP39</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·婁哥教你學 AI | Lou Teaches AI</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fpYa_r299qI" title="這竟然是AI做的古風連載短劇？從劇本、分鏡到配樂一次生成｜Anijam 實操教學 EP39" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=fpYa_r299qI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>婁哥教你學 AI 用 AI 短剧 agent 工具 Anijam 一人做出古风穿越爱情连载短剧《玉佩千环》（两集，每集约 90 秒）：像聊天一样贴入剧本，先与 AI 共创几轮对话打磨故事（不消耗积分），再生成大纲、选风格、批量生成人物/道具/场景概念图（可对话改衣服颜色等并替换原图）、选音色、生成分镜视频并逐段审核角色一致性和台词，最后按场景自动生成背景音乐加入时间轴合成输出，第二集可沿用第一集设定续做。设置上短剧选奥斯卡电影模式、模型默认 Wan 2.??（转写称万三，画质成本最平衡，另一模型电影感更强但更耗积分）、9:16、对白繁体中文、时长 1.5 分钟；新账号有免费积分。结尾推销其爆款短剧手册（评论回复提示词免费领）。（无字幕，转写为语音识别，Anijam 等专名多有误听、个别段落有重复，未逐字校对）</p>
+<h2>要点</h2>
+<ul>
+<li>定位：不是单纯 AI 生视频工具，而是把想法变电影感短剧的 agent，PC/手机版、Google 账号登录、新用户送 50 积分（识别数）</li>
+<li>共创环节不耗积分：生成前先把剧本、角色、台词用几轮对话核对清楚，减少后面返工；它会追问转世/夺权还是玉佩之争、情绪钩子等</li>
+<li>概念设计：人物、道具（玉佩）、场景一键全生成，可对话修改（如男主改白衣与刺客区分、女主改粉色）并替换原图，历史步骤可回退调整</li>
+<li>分镜审核三件事：角色长相/古装发型穿着是否一致、台词有无漏字错字、动作画面是否合逻辑；有问题点编辑视频重做</li>
+<li>配乐：为每个场景各生成一段 BGM 自动加入时间轴，避免侵权；合成后输出下载</li>
+<li>连载：第二集贴剧本、沿用第一集选择即可续做，角色画风稳定；90 秒一集用默认模型加几次修正，积分比拆开用多个工具划算</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3391 字</span></summary><div class="transcript"><p>[00:04] 刚才真的九十一百的古风奇幻穿越爱情短句《玉佩千环》从剧本角色分禁到最终成片,全部都是我用 energy这款AR短句 agent 一个人做出来的。整个过程就跟在卡的GPD聊天一样。只要提出需求,他就能帮你把一整部连在短句从最终成片。</p><p>[00:43] 今天这支视频我带你完整走一遍十大流程。我们来到energy 的主页面。它既有 PC 版也可以掃码,下载手机版。在这里点击捞个音,可以非常简便的用谷歌帐号登录。登录之后我们发现已经有免费的五十几分。energy 默认的界面是英文,当然你也可以点击右键,用谷歌把它翻译成中文。energy 的口号就是像卡的GPT一样创建你的视频。它不是一个单纯的视频,它是一个单纯的视频。他不是一个单纯的AR升视频工具,他是利用人工智能,把你的任何想法变成视频特别适合做电影般的短句。今天我们的剧本很简单,一共两集第一季的鍍糊剧本,一共两集第一季的一款学锁,一共两集一部画。</p><p>[01:11] 他不是一个单纯的AR升时评工具他是利用人工智能把你的任何想法变成视频特别适合做电影般的短剧今天我们的剧本很简单一共两集第一集叫《玉佩千魂》第二集叫《旧物遗云》我们现在只把第一集给它复制一下然后输入到这个对话框中这里选择代理点击提交做短剧末日都是选奥斯卡电影模式这里我们选择超级下面是选模型末日是万三它的画质和成本最平衡</p><p>[01:41] 性价比最高这个般为版3.0就是谷歌页面翻译把WAN翻译后的结果C-32.5电影感更强画面更细腻单消耗级分也更多确认观众选择所有年龄段平台选哨词就是9比16翻译前应该是SHORTS音讯模式选对话框对白语言选繁体中文时长我们选1.5分钟然后点击确认这里有两个选项一个是与我共创用幽岛霸轮对话一起来修改故事细节第二个选项是由人工之能决定</p><p>[02:12] 末日我们选第一个非常有意思的是跟安德绝对话是不消耗任何级分的所以我建议大家在生成生病之前先把剧本角色台词等等全部和对清楚尽量减少后面的改正它的第一个问题是是不是同一个人转世第二个是夺权正争还是预配之争我选第二个这里选B这里选恐惧因为恐惧会引的人看下去这里选对白驱动好 现在安德绝生成第一集的草案没有问题就选确认让它生成大纲这里面有项目定位</p><p>[02:42] 核心构想方式 人物动机 节奏视觉记忆点 创作约定接下来在这里点击风格库这里有很多样式可以选择有动漫感的 油画感的等等我们在这里选择B真的接下来是概念设计这是概念设计清单有人物道具 场景在这里点击产生所有概念图点击全部产生概念图产生完毕可以点开看一下这是女主这是男主这是玉佩这个玉佩做得非常漂亮这是现代的女夜街头</p><p>[03:13] 这是穿越过去的桃花林如果想修改角色可以在这里进行修改重新生土就可以如果没有问题就点击继续然后选择音色在这里有多个国家可以选择我们就默认让AR生成 点击确认它在生成的时候会贴心地告诉你这一段会消耗多少积分听一下女主的音色我叫苏婉嗯 感觉不错好 进入故事部分这里她说要补一张常见概念图确认 大家看一下做得很逼真如果中途发现前面做的有问题怎么办呢比如说我们发现哎 这个男主角和这个刺客</p><p>[03:44] 实在的太像像了我能不能把它改成白衣服呢我们来试一下把男主角的衣服改成白色吧女主觉得衣服改成粉色对话可以采用中文进行重新生成确认 我们看一下新的图这是男主角和刺客的区别就非常大这是女主角这个打扮就比较现代我们选择替换圆图继续所以始终有个兜花矿真是很贴心的设计它甚至能把上上一步你想挑战的地方还可以重新调整好 角色道具场景生成完毕之后进入故事部分现在正在生成分镜开支产这影片</p><p>[04:14] 视频正在逐渐生成在这期间我们给大家制作好的看一下比如这一段你别过来再来看一下这一段点击播放连她一起拿下要动她先过这一关我们可以看到角色一致性做得非常好这是第一个片段说过要回去吃饭的这个雷雨声也让人生灵起劲这是哪里好 终究战斗生成完毕在这里我们点一下审核六个片段第一个再看第二个第三个预配交出来</p><p>[04:44] 在这里我们要做三件事角色长相是不是一致古装发型穿着有没有中途变样台词对不对有没有弄字错字你你怎么会还有动作画面是不是符合逻辑别过来例如重伤之后浮数的感觉就很真实有问题可以点击视频在这里选择编辑视频就可以对视频进行重新编辑审核没有问题之后点击提交审核然后开始生成背景音乐这时候有个新技能BGM文方Oscar已经加载</p><p>[05:14] 它会为这五个场景各做一段配乐确认生成我们知道不同的场景是要有不同的配乐的而且在很多平台尽量采用语言创音乐避免清全正在创建背景音乐好 我们来听一下这是第一段的这是第二段的没有问题之后背景音乐可以自动将媒体加入时间轴建立新轨道查看相情它就会连续播放预览一下效果我们发现</p><p>[05:44] 前后段显接得很连贯几个镜头之间人物没有任何变化而且每段的配乐都不一样有的抒情有的紧张这里音乐变得紧张起来感觉是相当不错的我们可以点击输出然后开了输出在下载目录中可以找到它回到项目当中接下来实际款工具最厉害的地方</p><p>[06:15] 可以直接做第二集我们选择前往第二集把第二集的剧本给它贴上去选择加入新转折我们直接沿用第一集的选择这一集我们就快一点包括奥斯卡电影模式万三依然是书评选择对换一屏模式选择反体中文时间1.5分钟确认选A 选C确认是不是大纲选D 选A 选D 选C 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D 选D</p><p>[07:06] 轻松做出第三集最后我们总结一下只需要一段简短的剧本安德就能与你共创用几轮对话去打磨故事细节确保剧本不要出错而且还要吸引人接下来他会给你更详细的剧本例如刺客声音的冷应女主角的声音发扇几乎失声还有这种声音颤抖等很多细节都是AR帮你加上去的然后生成概念设计包含人物场景和道具再生成每个人的音色有不合适的可以通过对话进行修改然后生成分镜</p><p>[07:36] 为每个分镜配上合适的背景音乐最后把整个视频进行合成所以作为一集90秒的写诗古风短剧用万三的模型加上几次修正整体积分消耗其实比自己分开用好几个工具还要划算毕竟他帮你减省了大量的时间和反共成本如果你想做AR短剧联载不想折腾一堆工具希望角色画风稳定那么安德就非常适合你他不用你懂技术不用会画画只要会写故事就像打字聊天一样就能一个人干出一整支动画团队的火</p><p>[08:07] 工具链接我放的视频说明来自于前面也定在置顶评论大家可以自己点进去体验看看新语会进去还有免费点数可以使用好接下来是福利时刻嗨大家好我是罗哥接下来是福利时刻为了让大家更好的一划工具我们精心制作了本打视频曝光手册另外又有海外粉丝留言说原来搜寸的非诗元党不太好注册所以我们这次把所有的原创谷歌而且开放了下载权限您可以自由下载红国短决手册这个是2026年最新版它会告诉你收益的量级普通人最容易采用的</p><p>[08:37] 三个误区目前市面上小团队的真实打法还有爆款了五个铁律更关键的是如何分不住从零到上限包括设定剧本角色分镜脚本设计画面这本手册还告诉你如何选赛道从南平到女虫古风拳某悬衣反转访真人现代言情而且还有120条可以直接创的爆款提示词转场提示词如何避坑如何放大打法刚才的剧本只是泡砖引玉整个手册折的评论局回复提示词三个字就可以免费得到</p><p>[09:13] 如果觉得这是实测视频有帮助记得帮我点个赞订阅频道打个小铃铛后续我还会分享和测试更多AR工具带大家用最省事的办法做出最好的效果我是刘哥我们下支视频再见下面我们一起欣赏还要完整的两集短剧我说过要回去吃饭的这是哪里</p><p>[09:44] 刚才明明在马路上玉佩交出来我留你全尸玉佩我不会交她脖子上挂的就是玉佩连她一起拿下躲到我身后别出声先过我这一关你别过来</p><p>[10:29] 这里是什么地方你是谁跟我走我不会用剑</p><p>[11:01] 你刚才接得很稳先活下来为什么她会亮婉婉你回来了你叫我什么你怎么会知道三年前你就是在这片竹林不见的我找了你三年我来过什么一点也不怕她</p><p>[11:46] 别躲了把玉交出来玉留下人可以走</p></div></details>
+</article>
+<div class="pager"><a href="383-2026年最新域名注册教学和cloudflare域名解析教程-域名购买推荐-cloudflare解析DNS-和开启CDN.html">← 2026年最新域名注册教学和cloudflare域名解析教程</a><a href="385-全实测-Ether-fi-USDT直通美元-3-现金回馈U卡-四种美元转账通道.html">全实测！Ether.fi｜USDT直通美元｜3%现金回馈U卡 →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

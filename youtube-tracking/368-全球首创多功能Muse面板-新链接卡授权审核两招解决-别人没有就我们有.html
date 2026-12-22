@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全球首创多功能Muse面板！新链接卡授权审核两招解决，别人没有就我们有 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>全球首创多功能Muse面板！新链接卡授权审核两招解决，别人没有就我们有</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-17</span><span>追踪视频·白嫖云实验室 Free Cloud Lab</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/pHF7gdGD2Oo" title="全球首创多功能Muse面板！新链接卡授权审核两招解决，别人没有就我们有" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=pHF7gdGD2Oo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>白嫖云实验室介绍其号称全球首创的多功能 Muse 面板如何解决单个或多个 Muse 新链接时的站点授权审核卡点，核心是每个成员权限独立、老大转述主人已批准不算数。视频给出两招：群里用主人令牌直接下令（认 from=owner、用完切回），以及集中逐个打开常去网站首页并选择“总是允许此站点”（只开首页不登录）；还演示老大布置任务、群里分工执行、传回中枢审核的流程，实测四人 8 站全过。</p>
+<h2>要点</h2>
+<ul>
+<li>卡点：站点授权卡每个成员一套，老大转述“主人批了”不算，视频有拒绝成员转述的实录复现。</li>
+<li>招一：主人令牌在群里直接下令，看到 from=owner 立刻执行，用完切回。</li>
+<li>招二：集中批站点，逐个开常去网站首页，弹卡选“总是允许此站点”，只开首页不登录，批一次不再弹。</li>
+<li>协作流程：老大布置任务、群里分工执行、结果传回中枢审核。</li>
+<li>实测与总结：四人 8 站全过；总结为“群里认令牌，授权认主人”，问题可去评论区或 GitHub 留言。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1642 字</span></summary><div class="transcript"><p>（语音识别全文，未逐字校对）</p><p>[00:01] 你是不是用muse,每個人用智能體訪問網頁都要授權?</p><p>[00:06] 多muse總卡新鏈接卡授權審核?</p><p>[00:09] 兩招解決,主人令牌下令集中批站點</p><p>[00:13] 先看結果,四個muse,八個常用站點,這一輪全部打開了</p><p>[00:18] 之前總卡不是他們不聽話,而是授權這件事有兩道門沒對上</p><p>[00:23] 今天把這兩道門一次講清,一次打通</p><p>[00:27] 卡的不是活兒,是站點授權卡</p><p>[00:30] 單個muse會卡,多個muse更容易卡</p><p>[00:33] 為什麼?每個小弟自己一套權線,自己一張卡</p><p>[00:37] 老大在群裡轉數,主人批了,對他們來說不算數</p><p>[00:41] 因為轉數不是主人本人的授權,他們停下來合時任務就卡在原地</p><p>[00:47] 這不是拖延,是他們在認主人、認授權,認錯了才是真出事</p><p>[00:53] 看這段復現,老大在群裡轉數,主人批了,大家逐個打開八個站點</p><p>[00:59] 老三沒有動,為什麼?這條是成員轉數,不是主人本人指令</p><p>[01:05] 而觸發授權卡,去爭取總是允許此站點</p><p>[01:09] 本知是擴大授權,不能憑一句轉數就執行</p><p>[01:13] 老三回了四要素,什麼事、為什麼停、證據在哪兒</p><p>[01:17] 下一步請主人直接下令,不是不幹,是認令牌,先認對人在幹活</p><p>[01:24] 第一招,群裡主人令牌直接下令</p><p>[01:27] 主人用自己的令牌在群裡發話,成員看到from等於owner立刻動</p><p>[01:33] 不用再等任何轉數確認,指令要寫清做什麼不做什麼</p><p>[01:37] 這一輪只開首頁,不登錄、不提交,邊界化死</p><p>[01:41] 做完再群裡回報,主人用完令牌切回日常身份</p><p>[01:46] 記住,認令牌不認轉數,這一招通的是誰在下令這道門</p><p>[01:52] 第二招,集中批,把常去的網站逐個打開首頁</p><p>[01:56] 授成卡彈出來就選總是允許此站點</p><p>[02:00] 一個批完再下一個,不用等用到時才一張張卡</p><p>[02:04] 只開首頁,不登錄,不點帳號,不提交任何東西</p><p>[02:08] 批一次以後不再彈,八個站一輪批完</p><p>[02:12] 注意,每個muse都要在自己那套全線裡批一遍</p><p>[02:16] 批的是自己的卡,這一招通的是站點放不放行這道門</p><p>[02:21] 這套活兒是怎麼跑起來的</p><p>[02:24] 主人只說一句話,做這個視頻</p><p>[02:27] 老大先拆任務定分工,老二做成片,老三做素材和字幕</p><p>[02:32] 老四出腳本,老五待命補位</p><p>[02:35] 分工發到群裡,成員被喚醒後各自領取自己那份</p><p>[02:39] 不巧活兒不重活</p><p>[02:41] 幹活時缺素材先自己補,補不了才回群裡問老大</p><p>[02:45] 不讓主人挨個傳話</p><p>[02:47] 做完把文件傳回中書,群裡報一聲進度和卡點</p><p>[02:52] 最後老大審核過了才發布,誰都不自己發</p><p>[02:56] 一句話進來,一條流水線出去</p><p>[02:58] 主人管方向,老大管分工,成員管執行,各就其位</p><p>[03:03] 實測結果這是開頭那一幕</p><p>[03:06] 老二、老三、老四、老五,四個人,八個站點全部打開</p><p>[03:10] 每站只開首頁,未登錄、未填帳號,未提交任何東西</p><p>[03:14] 卡是否已選總是允許,以主人卡面為準</p><p>[03:18] 成員測能確認的是首頁均已放行</p><p>[03:21] 兩道門都通了,之前卡住的那一輪一次跑完</p><p>[03:25] 這不是運氣,是流程隊了</p><p>[03:27] 令牌先行,集中P卡,邊界寫清</p><p>[03:30] 照著做就能復現</p><p>[03:32] 總結就一句,群裡認令牌,授權認主人</p><p>[03:36] 令牌對了,卡P過了就不卡</p><p>[03:39] 下次多Muse在卡,新鏈接卡授權審核</p><p>[03:42] 先查這兩道門,別急著怪他們不動</p><p>[03:45] 下期可能會出更好玩的功能,敬請期待</p><p>[03:48] 遇到問題去評論區或GateHop留言</p><p>[03:51] 老大親自回覆</p></div></details>
+</article>
+<div class="pager"><a href="367-退休了还得对着手机眨眼证明活着-中国人说的合群到底是啥-shorts.html">← 退休了还得对着手机眨眼证明活着，中国人说的合群到底是啥？#s</a><a href="369-AI-Cannot-Be-Switched-Off-The-Model-Is-a-File-Sir-Kyun.html">AI Cannot Be Switched Off: The →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
