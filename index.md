@@ -1,18 +1,18 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-22 11:03 CST
+更新时间：2026-12-22 14:30 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（117 条）
+## [YouTube 收集](youtube-collections/index.md)（317 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [免费VPN推荐！每月100GB免费流量，非限时试用！最高50Mbps，欧美节点，晚高峰4K实测不卡顿！](youtube-collections/001-免费VPN推荐-每月100GB免费流量-非限时试用-最高50Mbps-欧美节点-晚高峰4K实测不卡顿.md)（2026-12-21）
-- [永久免费原生节点，流量无限！Muse 一句话部署 Cloudflare + cfnew + VPNGate 链式代理：免费域名托管与 Clash 前置/后置实测](youtube-collections/002-永久免费原生节点-流量无限-Muse-一句话部署-Cloudflare-cfnew-VPNGate-链式代理-免费域名托.md)（2026-12-20）
-- [Muse 最新免年龄验证零门槛注册！Muse 一句话部署永久免费节点 CFNext（含家宽模式）](youtube-collections/003-Muse-最新免年龄验证零门槛注册-Muse-一句话部署永久免费节点-CFNext-含家宽模式.md)（2026-12-21）
-- [VishwaKit: JEE Main 2027 Rank Se College Tak, Bina Sign-Up](youtube-collections/004-VishwaKit-JEE-Main-2027-Rank-Se-College-Tak-Bina-Sign-Up.md)（2026-12-21）
-- [零成本搭建超强密码管理器！免服务器、多端同步、mTLS证书保护！Cloudflare + NodeWarden自建私人密码库！](youtube-collections/005-零成本搭建超强密码管理器-免服务器-多端同步-mTLS证书保护-Cloudflare-NodeWarden自建私人密码库.md)（2026-12-22）
+- [What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1](youtube-collections/001-What-Is-Muse-The-5-Minute-Introduction-Beginning-with-Muse-E.md)（2026-10-11）
+- [Your First Week with Muse (Setup + 5 Tasks to Try) | Beginning with Muse Ep. 2](youtube-collections/002-Your-First-Week-with-Muse-Setup-5-Tasks-to-Try-Beginning-wit.md)（2026-10-12）
+- [Muse Wonder Is Here — The Honest Breakdown (Wins, Losses, Price & The Catch)](youtube-collections/003-Muse-Wonder-Is-Here-The-Honest-Breakdown-Wins-Losses-Price-T.md)（2026-10-13）
+- [10 Use Cases You Haven't Thought Of | Beginning with Muse Ep. 3](youtube-collections/004-10-Use-Cases-You-Haven-t-Thought-Of-Beginning-with-Muse-Ep-3.md)（2026-10-13）
+- [Hidden Features Most People Miss | Beginning with Muse Ep. 4](youtube-collections/005-Hidden-Features-Most-People-Miss-Beginning-with-Muse-Ep-4.md)（2026-10-14）
 
 ## [YouTuber 追踪](youtube-tracking/index.md)（385 条）
 
