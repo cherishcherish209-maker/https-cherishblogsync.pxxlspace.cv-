@@ -2,7 +2,7 @@
 
 追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（167/249 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-共 249 条，更新时间 2026-12-22 11:03 CST。
+共 249 条，更新时间 2026-12-22 20:39 CST。
 
 - [Comment “Board” and I’ll send you the setup guide 👇](001-Comment-Board-and-I-ll-send-you-the-setup-guide.md)（2026-12-21，@mavgpt）— 介绍用Claude根据家人信息设计专属桌游，并生成可打印版本作圣诞礼物。
 - [人類不用再操作電腦了？](002-人類不用再操作電腦了.md)（2026-12-21，@jeff.creatorflow）— 作者实测 Skydive，全程用语音操作电脑，从开浏览器、打游戏到把败局做成电影海报，并畅想人人拥有贾维斯般的助手。
