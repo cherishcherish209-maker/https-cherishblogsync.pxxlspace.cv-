@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安卓端 Clash Meta 完整使用指南 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>安卓端 Clash Meta 完整使用指南</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-20</span><span>网络工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/aeR21SswATk" title="安卓端 Clash Meta 完整使用指南" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=aeR21SswATk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>追踪·Andy Cross Border 安迪跨境：演示 Clash Meta for Android 在安卓手机上的完整使用流程，从认准官方安装包下载、导入并激活订阅，到启动后测延迟选节点和日常使用规则模式。视频重点排查新手最容易卡住的 5 个问题——装错包、导入未激活、启动后刷不出来、找不到改规则入口、更新后节点消失，并实测了把电脑端 Clash 的 YAML 配置文件整份导入安卓端。</p>
+<p>推送日期：2026-12-20 第 10 条</p>
+<h2>要点</h2>
+<ul>
+<li>Clash Meta 只是客户端、不自带节点，须先准备订阅链接；安卓端不用外区账号，安装包认准 GitHub 官方仓库的 Clash Meta for Android 全名，软件免费与订阅费用是分开的。</li>
+<li>导入订阅路径：首页「配置」→右上角加号→「从 URL 导入」→填名称和链接→保存；导完必须点选该配置使其激活，否则首页仍用旧配置。可放多份配置、手动或自动更新，订阅链接应另行备份。</li>
+<li>启动选节点：首次启动允许建立 VPN 连接，在代理页测延迟、避开超时节点、选低延迟节点再用网页实测；日常选规则模式，国内直连、国外走代理。刷不出来先查配置是否激活、节点延迟是否正常、模式是否为规则模式，再更新订阅。</li>
+<li>电脑端 Clash 的 YAML 文件可经配置页「浏览文件」导入安卓端，但选完文件必须点保存才生效，导入前先备份；订阅规则在软件内改不了（编辑页只有名称/链接/自动更新，覆写只有端口/DNS/模式），想用自有规则需整份导入配置文件。</li>
+<li>更新后节点没了：先在配置菜单点更新重新拉取，并确认激活的是常用配置；日常保留两三个常用节点轮换、定期更新订阅并留意上次更新时间。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2803 字</span></summary><div class="transcript"><p>大家好，欢迎来到安迪跨境，本期视频跟大家分享 Clash Meta，也就是 Clash Meta for Android，在安卓手机上的安装与使用。电脑端 Clash Verge、苹果手机端小火箭，前两期都讲完了，这期轮到安卓端。最后还有 5 个新手容易卡住的地方，一个一个带你排查。我安卓手机上现在用的就是 Clash Meta，日常就是点启动、选个节点，其他基本不用管。但新手刚上手的时候，卡住的地方其实就那么几个，而且大多不是节点的问题，是下载、导入、激活这几步没对上。这期我就按我自己的用法，从下载讲到能正常用，中间把这几个卡点逐个说清楚。</p><p>先说清楚一件事：Clash Meta 只是一个客户端，它自己不带节点。装了软件，没有订阅，还是连不上网。所以开始之前，先准备一个订阅链接，就是你用的服务给你的那个链接，里面是你所有节点的清单。如果没有订阅的话，可以用 EqualVPN，他家有订阅可以使用，链接我会放到评论区。先看这张总表，全片就四件事：下载安装，别在安装包这一步翻车；导入订阅，让节点进来；启动选节点，让规则生效；第四，5 个新手必卡点，逐个排查。这 5 个卡点是：下载装错包、订阅导进来没激活、启动了刷不出来、想改规则找不到入口、更新后节点没了，待会儿一个一个过。</p><p>第一个卡点，下载。安卓端不用外区账号，这是它比苹果端省事的地方，但安装包的来源要认准。我自己是从GitHub 上这个官方仓库下载的安装包，搜的时候认准 Clash Meta forAndroid 这个全名，别下到名字相近、来路不明的打包版本。装的时候系统可能会提示安装来源的授权，按提示允许这一次就行。还有一句，软件本身是免费的，节点和订阅是另外的，这两笔钱是分开的，装之前先想清楚，别以为装了软件就什么都有了。装好打开，先认识一下界面。</p><p>首页最上面是一个大卡片，写着已停止、点此启动，这就是开关。开关下面是配置，写着当前激活的是哪一份订阅。再往下是日志、设置、帮助、关于。这期主要就讲首页、配置页和代理页这三页，设置页一般不用动。接下来导订阅。先把你的订阅链接复制好，点首页的配置，进到配置页，点右上角的加号，点从URL导入，按提示把名称和链接填好，点右上角保存。</p><p>导进来之后，配置列表里会出现你这份订阅，点选它，让它变成激活状态，回到首页，配置下面会显示已激活。这里就是第二个卡点：很多人导进来就以为完事了，没有点选激活，首页用的还是旧配置，节点自然对不上。订阅用久了，节点会变，记得更新：在配置卡片的菜单里点更新，节点就重新拉下来了。配置卡片上会显示上次更新的时间，扫一眼就知道这份订阅多久没更新了。这里多说一句多份配置怎么管。配置页里可以放好几份订阅，点选哪一份，首页激活的就是哪一份，互不影响。</p><p>哪份不用了，在它的菜单里点删除就行，另一份不受影响。订阅链接也别只存在软件里，单独存一份，换手机的时候直接粘贴导入，省得再去服务商后台翻。编辑页里还有一个自动更新的选项，可以填一个间隔，让它自己定期拉新节点；填不填看你自己的习惯，我的做法是隔段时间手动更新一次，顺手看一眼状态。导进来之后先别急着连，先测一下。回到首页点启动，第一次启动，系统可能会问你要不要允许建立 VPN 连接，点允许。启动之后进代理页，节点都在这里，点测延迟的图标，节点后面会显示延迟数字，数字越小一般越快；显示超时的节点，这一轮就先别选它。</p><p>挑一个延迟低的节点点中。延迟只是参考，真正稳不稳，得打开网页试一下。节点用着用着变慢了，不用重新导订阅，直接在代理页换一个就行。接下来讲模式，也是第三个卡点的一部分。入口在代理页右上角三个点的菜单模式里，日常用选规则模式就行，规则模式的意思是按配置文件里的规则分流，国内网站直连，国外网站走代理。这一套逻辑写在订阅文件里面，常见的写法是中国的地址走直连，剩下的全部走代理兜底，你不用自己去改，知道它是怎么分的就行。</p><p>国内网站不绕一圈，打开快，也不费订阅流量；国外网站走节点，该走的都走。这就是规则模式日常够用的原因。很多人启动了刷不出来，先查三件事：配置激活的是不是你刚导的那份、节点选的是不是延迟正常的、模式是不是规则模式。这三样对上了，再打开网页试。还不行，就去配置页把订阅更新一次，节点过期或者服务商换了节点，都会出现连上没流量的情况。再讲一个我自己实测过的用法，电脑端用 Clash 的朋友用得上。</p><p>我电脑上的 Clash 配置文件，是一份 YAML 文件，我把它导进 Clash Meta 试过：进配置页，点浏览文件，选好这份文件，然后回到配置页，点右上角的保存，导入才算完成。之后代理页里，我那份配置的节点组就进来了，三个节点都能选，连上之后网页能正常打开。也就是说，电脑上配好的东西，安卓手机上不用从零再配一遍。这里提醒一句，选完文件别急着退出，保存这一步漏了，导入是不生效的，这是我自己踩过的一个坑。还有，这只是我这份文件实测的结果，你的文件能不能整份搬过来，得看你自己的配置，导之前先备份。第四个卡点，想改规则找不到入口。</p><p>先说结论：订阅配置在软件里面是改不了规则的。我点开看过，配置的编辑页里只有名称、链接、自动更新这些，设置里的覆写也只有端口、DNS、模式这类参数，没有给订阅加规则的入口。规则是在订阅文件本身里面的，服务商写好什么样，你用的就是什么样。想用自己的规则，就把整份配置文件导进来，刚才讲的 YAML 导入就是这个用法。把这个边界搞清楚，能少走很多弯路，不用在设置里翻来翻去找一个不存在的开关。第五个卡点，更新后节点没了。</p><p>软件更新、订阅更新，都不用怕，怕的是更新完发现节点没了、配置变了。我的习惯是，更新之前先确认两件事：订阅链接还在不在，配置页里激活的是哪一份。万一更新后节点没了，先在配置的菜单里点更新，重新拉一次；配置不对了，去配置页确认激活的是你常用的那一份。订阅链接建议单独存一份在备忘录里，换手机、重装软件的时候，直接粘贴导入，几分钟就恢复了。还有一个日常小习惯，顺手说一下。节点不是延迟最低就一定最好，延迟测的是这一瞬间，晚高峰的时候，同一个节点可能就慢下来了。</p><p>我的做法是，代理页留两三个常用的节点，哪个慢了就换一个，不用每次都重新测一遍。订阅也一样，隔段时间去配置页更新一次，顺手看一眼上次更新的时间，别等节点全失效了才想起来。最后验证一下。配置激活，选一个延迟正常的节点，点启动，打开 Google，能正常打开，这期要做的事情就全做完了。下载、导订阅、启动选节点，再加上 5 个卡点的排查，照着做，安卓手机上这套就能跑起来。博客里有这期的图文版和完整清单，遇到问题可以对着查，查不到的，评论区留言，我看到会回。</p><p>电脑端的用法看 Clash Verge 那期，苹果手机端看小火箭那期。这期就到这里，我是安迪，我们下期见。</p></div></details>
+</article>
+<div class="pager"><a href="020-20-Passive-Income-Ideas-With-AI-How-to-Make-in-2027.html">← 20 Passive Income Ideas With A</a><a href="022-免费云电脑Replicas-2核CPU-8GB内存-98GB储存-完整root权限的免费主机-free-vps测试练手神.html">免费云电脑Replicas：2核CPU、8GB内存、98GB →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
