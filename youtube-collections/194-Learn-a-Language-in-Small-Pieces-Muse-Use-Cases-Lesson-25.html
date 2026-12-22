@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn a Language in Small Pieces | Muse Use Cases Lesson 25 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Learn a Language in Small Pieces | Muse Use Cases Lesson 25</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-20</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/cJTqcv5ebdA" title="Learn a Language in Small Pieces | Muse Use Cases Lesson 25" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=cJTqcv5ebdA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Learn Muse 第 25 课讲如何用 Muse 以「小块」学语言：语言学习失败通常不是努力问题，而是单位错了——孤立背单词只能识别、不能回忆。替代方案是每天 10 个完整短语（真实会说的、按情境选、含救命短语）、大声说出声、并用间隔复习在遗忘前把每句带回来；Muse 负责维护清单、主持练习、追踪到期复习，你每天只需出现 10 分钟开口说。以一位六周后去西班牙语地区旅行的示例学习者演示：第一天 10 句（问候、结账、厕所在哪、我听不懂、请慢点重复等），第四天 6 句新+4 句到期复习，每周一次情境角色扮演检验真实反应。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>核心单位是完整短语而非单词：单词只给识别感，短语是语法已组装好的「一招」，在真实时刻能直接用；按你将站的情境选句，不按教材顺序</li>
+<li>每天 10 句、10 分钟：每句做成卡片（短语、含义、何时说、一个发音注意点）；能完成的一课胜过欣赏的一课，完成才带来明天</li>
+<li>练习顺序：先给情境、凭记忆大声说出，再揭示短语诚实对比（词对不对、顺序对不对、是不是说话速度）；每次出声、严格自评，「接近」不算会，复习周期需要真相来排期</li>
+<li>间隔复习：明天→几天后→一周→两周，说得流利间隔拉长，错/犹豫则提前回来；如第四天 6 句新（出租车/酒店）+4 句到期旧句，仍是 10 句 10 分钟</li>
+<li>每周一次情境扮演（Muse 演前台、你用已有短语应对），暴露你伸手去抓却没有的句子并排到次日复习最前；救命短语（I do not understand / Can you repeat that slowly）在场景里变成反射</li>
+<li>清单按情境排序、每句带记录（何时学、何时说对、何时到期），不看 streak；反复失败的句子要问原因——太长就缩短、与另一句相撞就成对练、情境不对就替换</li>
+<li>每日形状：2 分钟复习到期 + 5 分钟今日 10 句 + 2 分钟场景 + 1 分钟更新记录定明日清单；漏一天不崩，回来按最旧到期先补</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8697 字</span></summary><div class="transcript"><p>Learn Muse. &gt;&gt; Most language learning dies the same quiet death. You download an app, you keep a streak alive for two weeks, you can recognize 40 words on a screen, and then a real person says hello, and every one of those words leaves the building. The problem is rarely effort. The problem is the unit. Single words, studied alone, recognized instead of recalled, and never brought back at the moment you were about to forget them. Tonight, we build the opposite unit. 10 whole phrases a day. Phrases you would actually say, practiced out loud, and reviewed on a cycle that returns each one before it fades.</p><p>Muse keeps the list, runs the practice, and tracks what is due. You just show up for 10 minutes and talk. Our practice learner is a sample built for this lesson. One traveler, one trip, six weeks out, and a simple goal. Handle the everyday moments in Spanish without freezing. Not fluency, not grammar lectures. The check-in desk, the cafe, the taxi, the moment you are lost and need a human being to point. The raw material is deliberately small. 10 phrases for day one. Each one a complete thing a person says. Each one tied to a situation instead of a vocabulary list. Good morning. Please. Thank you.</p><p>Excuse me. Where is the bathroom? The check, please. I would like water. How much does it cost? I do not understand. Can you repeat that slowly? Look at what those 10 have in common. Every one of them earns its place on day one of a real trip. And two of them, I do not understand and can you repeat that slowly, are rescue phrases. They buy you time in every conversation you will ever have in the That is the first lesson inside the lesson. Choose phrases by the situations you will actually stand in, not by the order a textbook prefers. The first instruction to Muse is about the unit. Ask for phrases, never bare words, and say why.</p><p>A word alone gives you recognition. You see it, you nod, you feel like you know it. A phrase gives you a move you can make in a real moment with the grammar already assembled inside it. Watch the difference on the sample. The word for check is a fact. The check please, said at the right moment with a small wave, is a finished job. Muse builds each phrase card the same way. The phrase, what it means, when you say it, and one thing to watch, like a sound your mouth will want to flatten. 10 cards, one situation each. And here is the quiet advantage of the small number. 10 phrases fit in 10 minutes.</p><p>A lesson you finish beats a lesson you admire because finishing is what brings you back tomorrow. And tomorrow is where the learning actually happens. Now, the practice and the order is everything. Muse shows you the situation first, not the answer. You are at the cafe, you want the check. Say it out loud from memory before anything appears on screen. Then Muse reveals the phrase and you compare, honestly. Did you get the words? Did you get them in the right order? Did you come out at speaking speed or did you assemble it piece by piece like furniture? That gap between what you said and what the card says is the entire lesson.</p><p>Recognition practice hides the gap because the answer is sitting there nodding at you. Recall practice exposes it while the stakes are zero, in your kitchen instead of at a counter with a line behind you. Two rules make this step work. Say it out loud every time because your mouth needs the rehearsal as much as your memory does. mark yourself strictly. Close is not known. Close is a phrase that will abandon you under pressure, and the review cycle needs the truth to schedule its return. Here is where most self-taught language plans quietly fall apart, and where Muse earns its keep. A phrase you nailed on Monday is not learned.</p><p>It is borrowed. Without a return visit, it fades on a schedule you can almost set a watch by. So, Muse tracks every phrase and brings each one back just before it would slip. Tomorrow, then a few days later, then a week out, then two. Get it right at speaking speed and the gap stretches. Miss it or hesitate and it comes back sooner, without judgment and without restarting the whole course. Run that on our sample and day four looks like this. Six new phrases for the taxi and the hotel, plus four returning from day one that your memory was about to drop. The session is still 10 phrases, still 10 minutes.</p><p>But now the 10 minutes are doing two jobs at once, adding new ground and defending old ground. And the defending is the part no streak counter ever did for you. Over six weeks, that cycle is the difference between 200 phrases you once saw and a hundred you can actually say. Phrases in isolation still have one weakness. Real conversations do not announce which phrase comes next. So, once a week, Muse runs a scene instead of a list. You are checking in. Muse plays the desk, one short line at a time, and you answer with what you have. You will not have everything, and that is the point. The scene shows you exactly which phrase you reached for and did not own, and that phrase goes to the front of tomorrow&#x27;s review.</p><p>Notice what the scene does to your rescue phrases. I do not understand stops being a card you memorized and becomes the tool you actually grab when the desk clerk answers faster than you expected. That is the moment a phrase turns into a reflex. Keep the scenes short, keep them kind, and keep them inside situations you will really face. Five minutes of a scene you might live beats an hour of dialogues about buying a train ticket to a city you will never visit. Each new day adds one situation, not one [clears throat] random topic. Day two, the taxi. Day three, asking directions. Day four, the market.</p><p>Muse keeps the master list sorted by situation, so before any real outing, you can review exactly the phrases that outing needs in the order you will need them. And the list stays honest in one more way. Every phrase carries its record, when you learned it, when you last said it clean, and when it is due again. No vibes, no streaks, no green check marks for showing up. If a phrase is solid, the record says so. If it is shaky, the record says that too, and tomorrow&#x27;s 10 minutes start there. That honesty is what makes 10 minutes a day enough. The minutes are never spent restudying what you already own or skimming what you never learned.</p><p>They land exactly on the edge of what you are about to forget. There is one more discipline in this step, and it protects the whole system. When a phrase keeps failing, do not just review it harder. Ask why it fails. Sometimes the phrase is too long for the moment it serves, and a shorter version exists that real people actually say. Sometimes two phrases are colliding because they start the same way, and practicing them back to back on purpose separates them faster than a week of solo reviews. Sometimes the situation itself was wrong, a phrase for a formal desk when you needed the casual version for a market stall.</p><p>Muse can spot the pattern in the record, three misses, same phrase, same hesitation, and propose the fix. Shorten it, pair it, or replace it. A failing phrase is information, not a verdict on you. Treat it that way, and the list keeps getting more usable, not just longer. Put it together, and the daily shape is almost embarrassingly small. Two minutes reviewing what is due, five minutes on today&#x27;s 10, said out loud before they are shown. Two minutes in a scene, or replaying yesterday&#x27;s scene faster. One minute letting Muse update the record and set tomorrow&#x27;s list. 10 minutes, one situation, every phrase spoken.</p><p>Miss a day, and nothing breaks, because the cycle simply serves what is due when you return. Oldest first. That is the whole habit. Phrases chosen by situation, recall before recognition. A review cycle that returns each phrase before it fades. A weekly scene that tests the moment, not the list, and a record that tells the truth. A language stops being a mountain you admire from the bottom and becomes a path you walk 10 minutes at a time. And six weeks of that path is a traveler who can greet, ask, pay, apologize, and recover, out loud in real rooms. Your homework is to pick 10 phrases you would actually say this week in whatever language you are learning, and build day one around them.</p><p>Choose by situation, not by textbook order, and include at least one rescue phrase, the one that buys you time when you are lost. Have Muse make the cards. Run the practice situation first, and set the review cycle before you close the tab. Say every phrase out loud and mark yourself strictly. Then tell us in the comments, what are your 10 phrases? And which one did you reach for and miss? The most useful rescue phrase wins the week.</p></div></details>
+</article>
+<div class="pager"><a href="193-375-000-Lines-in-2-Days-Locked-Away-Meet-GPT-Ada-Learn-Muse-.html">← 375,000 Lines in 2 Days, Locke</a><a href="195-Fake-Muse-Apps-Are-Stealing-Facebook-Accounts-Check-the-Sell.html">Fake Muse Apps Are Stealing Fa →</a></div>
+<footer>更新时间：2026-12-22 14:30 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
