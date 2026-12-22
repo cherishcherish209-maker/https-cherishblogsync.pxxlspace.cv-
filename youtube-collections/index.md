@@ -2,7 +2,7 @@
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-共 318 条，更新时间 2026-12-22 20:27 CST。
+共 318 条，更新时间 2026-12-22 20:39 CST。
 
 - [“20元的玩客云，60S打造史上最强软路由；选择推荐+接线演示+刷机OpenWrt系统+科学上网PassWall 插件设置+本地网络设置  实现真全局科学上网 ， 新手入门到精通管家式全教程。](001-20元的玩客云-60S打造史上最强软路由-选择推荐-接线演示-刷机OpenWrt系统-科学上网PassWall-插件设置.md)（2025-05-16，节点/代理/IP）— 本期教程演示如何用标题所称20元的玩客云打造软路由，涵盖设备选择推荐、接线演示、刷机OpenWrt系统，以及PassWall插件和本地网络设置，目标是实现真全局
 - [What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1](002-What-Is-Muse-The-5-Minute-Introduction-Beginning-with-Muse-E.md)（2026-10-11，Muse/自动化）— 这是《Beginning with Muse》第一集，用约 5 分钟介绍 Muse 是什么、适合谁，以及它与 ChatGPT 和 Gemini 有何不同。视频的
