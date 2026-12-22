@@ -1,22 +1,22 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-22 15:10 CST
+更新时间：2026-12-22 20:27 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（317 条）
+## [YouTube 收集](youtube-collections/index.md)（318 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1](youtube-collections/001-What-Is-Muse-The-5-Minute-Introduction-Beginning-with-Muse-E.md)（2026-10-11）
-- [Your First Week with Muse (Setup + 5 Tasks to Try) | Beginning with Muse Ep. 2](youtube-collections/002-Your-First-Week-with-Muse-Setup-5-Tasks-to-Try-Beginning-wit.md)（2026-10-12）
-- [Muse Wonder Is Here — The Honest Breakdown (Wins, Losses, Price & The Catch)](youtube-collections/003-Muse-Wonder-Is-Here-The-Honest-Breakdown-Wins-Losses-Price-T.md)（2026-10-13）
-- [10 Use Cases You Haven't Thought Of | Beginning with Muse Ep. 3](youtube-collections/004-10-Use-Cases-You-Haven-t-Thought-Of-Beginning-with-Muse-Ep-3.md)（2026-10-13）
-- [Hidden Features Most People Miss | Beginning with Muse Ep. 4](youtube-collections/005-Hidden-Features-Most-People-Miss-Beginning-with-Muse-Ep-4.md)（2026-10-14）
+- [“20元的玩客云，60S打造史上最强软路由；选择推荐+接线演示+刷机OpenWrt系统+科学上网PassWall 插件设置+本地网络设置  实现真全局科学上网 ， 新手入门到精通管家式全教程。](youtube-collections/001-20元的玩客云-60S打造史上最强软路由-选择推荐-接线演示-刷机OpenWrt系统-科学上网PassWall-插件设置.md)（2025-05-16）
+- [What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1](youtube-collections/002-What-Is-Muse-The-5-Minute-Introduction-Beginning-with-Muse-E.md)（2026-10-11）
+- [Your First Week with Muse (Setup + 5 Tasks to Try) | Beginning with Muse Ep. 2](youtube-collections/003-Your-First-Week-with-Muse-Setup-5-Tasks-to-Try-Beginning-wit.md)（2026-10-12）
+- [Muse Wonder Is Here — The Honest Breakdown (Wins, Losses, Price & The Catch)](youtube-collections/004-Muse-Wonder-Is-Here-The-Honest-Breakdown-Wins-Losses-Price-T.md)（2026-10-13）
+- [10 Use Cases You Haven't Thought Of | Beginning with Muse Ep. 3](youtube-collections/005-10-Use-Cases-You-Haven-t-Thought-Of-Beginning-with-Muse-Ep-3.md)（2026-10-13）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（385 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（386 条）
 
-追踪 85 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 86 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
 - [Julian Goldie SEO（@JulianGoldieSEO）](youtube-tracking/001-Julian-Goldie-SEO-JulianGoldieSEO.md)（2026-12-22）
 - [Anqiqii（@anqiqii9879）](youtube-tracking/002-Anqiqii-anqiqii9879.md)（2026-12-22）
