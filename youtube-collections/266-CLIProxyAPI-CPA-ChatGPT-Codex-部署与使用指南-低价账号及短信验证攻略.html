@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-07-16</span><span>AI模型/工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/MaUdXay8oLg" title="CLIProxyAPI（CPA）+ ChatGPT(Codex) 部署与使用指南：低价账号及短信验证攻略" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=MaUdXay8oLg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>二进制_Sindri 演示用开源项目 CLIProxyAPI（CPA）反代聚合多个 GPT/Codex 账号：CPA 提供兼容 OpenAI 的 API，可直接用其密钥登录已与 ChatGPT 合并的 Codex，从而稳定使用并叠加多账号额度，作者称已自测约两个月。视频完整走通 VPS+Docker Compose 与 Windows 本地两种部署、OAuth 授权导入账号、生成 CPA API 密钥登录的流程，并附带低价账号选购、短信验证与多账号环境隔离的说明和风险提醒。</p>
+<p>频道：二进制_Sindri（）</p>
+<p>收集日期：2026-12-16</p>
+<h2>要点</h2>
+<ul>
+<li>CPA 是开源的多 AI 账号聚合管理项目，提供统一且兼容 OpenAI 的 API；作者只推荐用其 GPT/Codex 反代功能，称自测约两个月稳定、X 上也有官方人员推荐。</li>
+<li>两种部署：首选 VPS+Docker Compose（跨设备/跨网络、固定 IP 更稳，低配 VPS 即可），关键配置是开启远程访问（改 true）并设置强管理密钥；Windows 本地部署推荐命令行 AMD64 版，必须设密钥，且需额外配置代理（TUN 模式或填代理 URL），VPS 则无需。</li>
+<li>导入账号推荐 OAuth 登录授权：在 CPA 管理界面生成授权链接，在已登录账号的浏览器打开后把回调地址提交回来即可；官方 API 没必要，认证文件是第三方特殊形式。</li>
+<li>短信验证分情况：长期账号建议绑长期保号的海外号码，临时账号可用接码平台（作者用的是俄罗斯平台）；实操中购买的账号未触发短信验证，但作者不确定是否只是个例。</li>
+<li>低价账号提醒：市场有羊毛号、黑卡充值、共享号、日抛号等，作者不推荐打着“质保 30 天掉订阅补号”高价售卖的账号、不想冒风险应买正规订阅；演示的账号星球两种账号为 59 元（经其渠道质保 2 天+5 元券）与 99 元（经其渠道质保 15 天+10 元券），多账号建议用指纹浏览器做环境隔离，最后在 CPA 生成并保存 API 密钥、用“其他方式登录”粘贴密钥登录 Codex/ChatGPT。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6159 字</span></summary><div class="transcript"><p>Hello，大家好，我是二进制。今天来给大家分享一个 Codex 的高级玩法，用 CPA 反代的方式来达到一个稳定使用以及叠加额度的效果。目前我自己已经稳定测试了差不多两个月左右这两天我在 X 上面看到官方的人员都在推荐使用 CPA。那我就可以放心的分享和推荐给你们了但是大家这里要注意因为CPA的话它是属于一种聚合型的 AI 账号管理但是目前的话只推荐大家去用GPT 的一个反代功能。今天这期教程的话内容会比较多一点所以我整个节奏会稍微快一点我会在视频的简介上面放上一个时间标签大家可以根据自己的需求跳到想看的内容OK,这里的话我们直接到我们的博客文章来看一下CPA的话是属于一个开源的项目它主要是负责管理多个 AI 账号，然后提供统一的 API 接口。它最大的亮点就是 CPA 的 API 兼容 OpenAI 的 API，就是我们直接可以用 CPA 的 API 去登录 Codex。</p><p>这两天 Codex 也做了一个升级，目前已经跟 ChatGPT 合并。目前的软件已经更新为 ChatGPT 了。这个CPA的项目的话我在这里就不多做介绍了然后放了官方的开源项目链接有兴趣的可以去看一下相关的官方文档链接也放在这里，有需要的可以去看一下。本期教程的话主要会给大家推荐演示两种部署方式第一种就是 VPS + Docker Compose 的形式。这种的话适合长期的生产环境的一个运行还支持跨设备去使用第二种 Windows 本地部署适合没有 VPS，然后使用然后只需要在本机使用的一些粉丝用户我们这里来看一下第一个方案就是vps方案这是我最推荐的一个方案这个方案的优点很明确,就是你不局限于当前单台设备。也不局限与当前的网络环境你可以跨设备和跨网络去访问另外vps本身的一个网络的稳定性也会高一点之前再给大家推荐AI部署方案的时候也有给大家推荐用vps去搭建一个固定的IP用于一个稳定的网络环境去使用如果你之前已经购买了相关的vps的话,直接可以在这个vps上去部署就可以了如果还没有VPS用物可以参考之前的教程也可以直接到这个VPS推荐的网站去选购就可以了目前所有推荐的AI环境的话基本上用低配的RN就可以了下面的话就直接先来给大家演示如何通过vps加Docker Compose来做一个简单的部署这边的话用之前给大家演示龙虾的一个虚拟机来当作vps给大家做一个演示正常用VPS的话就是要通过这个客户端去连接到我们的服务器然后让我们直接通过命令去做相关的部署这边相关的部署代码我都放在文章中了。</p><p>所以为了方面提见我直接把我这个文档放在里旁边,然后直接去复制粘贴就可以了这里我们先复制这个命令去获取它的源码。OK，这里下载完成了，然后我们进入 CPA 的文件夹。进入文件加之后我们要去复制它的一个配置模板复制完成之后,我们要去编辑一下这个配置文件这里进来之后我们可以看到这一个参数如果需要远程访问和管理，这里必须开启远程访问的权限。所以我们要改一下我们直接删除它改成 true然后再一个的话就是我们要编辑一个管理密钥这个的话是用于我们后续管理页面的一个登录密码建议大家使用复杂一点的强密码，我这里演示就用简单一点的。关键配置的话主要是这两个其他配置的话你也可以同步去修改但是我更推荐大家通过管理页面去做一个管理和配置好吧这个修改完成之后我们就保存退出然后通过这个命令去启动这个docker刚刚的话应该是权限不够我加了个权限之后就可以正常地去下载这个镜像了OK,这边的话就成功的运行了,我们可以看一下运行状态OK,这里的话我们是正常运行的运行成功之后我们就可以通过官方的一个管理后台地址去访问我们先复制一下然后粘贴到这里因为我们是通过vps去部署的所以我们这里要改成对应的IP然后我这里的话是用的本地虚拟机嘛我用它的对应的IP也是可以的OK,这里的话就成功访问了但这里大家可以看到它爆了一个问题啊因为我们相关的这个key的这配置没去做一个处理但这个没有关系,不用去管它我们可以在后台再去删除它我们直接点击这个去管理就可以了OK,这里的话就进入到一个管理页面然后我们这里输入我们刚才设置的一个管理密钥就是我刚刚配置的这个简单的密码哦这个错应该是2026，然后我们点击登录就可以了ok这里的话就登录进来啦这里正常如果你跟我之前推荐的部署系统都是乌班图的话一般防火墙的话应该是没有关系的但是根据不同的系统它可能防火墙会有问题你如果按照这个步骤操作下来如果访问异常的话可以看一下是否防火墙有问题下面的话我们来看一下Windows的本地部署本地部署的话它是有两个版本一个是CPA的官方的命令行版本另外一个的话就是桌面图形版本这我推荐大家用命令版本就可以了因为频道的小白的粉丝会多一点,所以这里也简单地说一下,如果你使Windows系统的话我们下的版本的话是对应的AMD64的版本这个不要下错了这边的话我还是以我安装的一个Windows11的一个虚拟机来给大家做一个演示这个的话就是官方的一个下载页面然后大家记得一定要去下载这个AMD64的版本然后这里的话就是我下载解压完成的一个文件夹我们这里可以看一下这里的话是一个运行程序然后这里的话也有一个配置文件对不对然后我们要复制它一下然后粘贴它一个副本然后这个我们要改成它一个配置文件的格式这样的话这个文件就可以作为我们运行程序的一个配置文件让我们现在要来编辑它一下这里需要编辑的参数跟前面其实是一样的。</p><p>主要是这个是否开启远程以及这个密钥像这里，如果本地访问的话，我们就不需要去开启一个远程访问我这就不去修改它的一个配置然后这里的密钥的话是必须要去添加的否则的话你后续是没办法正常的去访问OK,这里我们添加好之后保存一下然后这的话我们直接去运行这个程序我们直接通过管理员去运行下吧ok看到这个界面的话就说明运行成功了但记着这个界面不要去关掉它这个时候的话我们就可以去访问我们当前的一个管理页面这里的话就是本地的一个管理地址在博客里面也会有然后我们直接去访问然后因为我也没有修改相关的密钥配置它还是跟之前一样会跳出这个反馈，我们不管它OK，我们这样就进入了这个登录界面然后我们仍然去输入我们的登录密钥OK,这里的话也成功的进来了对吧但是这个本地部署区别VPS的话VPS它本身的网络是有优势的，所以它不需要做任何网络配置。</p><p>但是本地的话我们需要做一个网络管理我们需要到这个配置面板之一来然后点击这个完整的配置版本然后我们点击这里的网络配置然后可以看到这里有一个代理配置是不是这里的话我们有两种选择一个的话就是把本地的一个代理开启TUN模式也就是虚拟网卡的模式另外一个的话就是在这里添加代理的URL把你的代理地址和端口添加到这里来让CPA可以去走代理的流量这个的话也是比较重要的一点OK，现在 CPA 已经部署完成了。现在需要把相关的 AI 模型导入到 CPA 服务中，然后才可以进行反代操作。目前 CPA 主要支持三种方式。一种是官方 API，另一种是认证文件。第三种是通过 OAuth 登录授权。正常使用的话，使用 OAuth 登录授权就可以了；AI官方完全没有必要，认证文件属于第三方的一种特殊形式。这个有机会的话，再给大家讲。</p><p>登录授权的话，可以到 CPA 管理界面点击登录。你可以选择需要的服务这里还是只推荐大家用 Codex 作为登录方式。点击登录之后，会生成一个授权链接。然后到你已经登录的页面去访问这个链接浏览器会返回一个回调地址，然后提交这个地址就可以了。等会也会给大家做一个实操演示。这里的话简单带一下,就是很多人会遇到的一个问题,就是在登录 Codex 的时候会遇到手机验证的问题。这也会分两种情况一个如果是你长期用的账号的话是建议你去绑定一个长期保号的一个海外账号的这两天也整理了一版外海手机号的综合攻略如果你有需要的话可以去看一下但是今天的话会给大家推荐一些临时账号的方案那这种账号的话就不需要用一个长期保号的海外号码完全可以用接码平台去做一个完成验证操作就可以了我现在用的是俄罗斯的一个平台。有需要的可以去注册使用一下。</p><p>这边先给大家讲一下低价账号的说明。目前我了解到的GPT账号市场上的价格是比较混乱的,因为它目前的情况也比较多无论是羊毛账号还是黑卡充值或者一些共享账号、日抛号等很多种账号。所以大家一定要注意甄别购买的是什么类型。但是大部分小白应该甄别不了。这里重点给大家提一下，目前很多打着质保30天，掉订阅就补号的旗号去售卖高价的这种情况,这个一定要注意啊不推荐大家去购买这种账号如果不想冒风险的话还是推荐大家去购买一个正规的订阅然后可以参考之前的教程好吧今天这个视频给大家推荐的话是账号星球推出的两种低价账号一种的话是之前给大家推荐过的一个无质保的账号售价是 59 元，之前有做三天质保。现在通过我这个渠道，质保延长到了两天。如果不走这个渠道的话，是没有质保的。然后现在还有额外5元的优惠券然后第二种的话是部分质保账号目前官方质保是七天。</p><p>然后如果通过我这个渠道的话可以延长质保到15天然后还有额外的十元优惠券。除了这两种账号的话其实之前也阶段性的给大家推荐一些羊毛账号,但是目前这种情况的话不太稳定所以还没有给大家做一个进步的分享这里可以看一下目前这个服务器的话是我目前自用了一个状态然后目前是有5个账号这个账号就是最开始给大家做的一个账号星球的一个59元的账号当时我是用满一个月的但之前的话也有部分粉丝反亏用了几天也会掉的这个的话就可能就是看运气了这两个是之前给大家分享过的羊毛号。然后目前的话仍然是稳定在用的然后这个的话是我前两天弄的一个账号但是已经挂了，好像就一天左右，基本属于日抛号。这个是我今天刚弄的一个羊毛号。我看如果能活满三天,我就給大家推荐这个账号好吧这个的话性价比应该会更高一点,但是不做任何质保如果有需要的话可以在粉丝群留意一下我到时候会在粉丝群里做一个分享应该不会单独做一个视频分享好吧OK这边的话我们先来看下如何去购买这个GPT的低价账号我们直接通过这个链接进来然后点击这个GPT的账号然后这里注意啊一定要通过我的专属的链接进来,这里可以看到99 元的话是质保 15 天。</p><p>但这个59是无质保的对不对这的话应该是后台商品没有把相关的链接做好但是你只要通过我的链接去购买后台他们应该是可以看得到的如果两天之内有问题你可以去找客服做质保要求；如果客服那边有问题，也可以联系我。我会帮你去做一个沟通处理好吧然后这里的话我也看了一下如果你不是通过我链接的话15 天质保是 119 元，然后 99 元是 7 天质保。这是没有通过我的链接去访问的一个结果所以大家一定要通过我的一个链接去做一个访问好吧这边的话我们先要去这个头像这里去做一个口令兑换我们先去兑换一下我们的一个优惠券我们在直接在这里输我们的口令然后我们点击确认兑换OK,这里的话就可以拿到两张券一张的话是59元的一个券另外一个是 99 元账号的十元优惠券。然后我们点击这个立即使用它没有直接跳转,没关系我们重新去点一下OK，我们选择这个质保 15 天的。</p><p>这里我们选择支付宝购买。然后点击确认支付。OK,这边的话我们就购买成功了,然后我们可以查看我们的账号密码这的话我们直接通过这里给到的账号密码去登录就可以了在登陆之前要给大家说一下如果你有多个账号管理的话还是建议你通过指纹浏览器去做一个管理做一个环境隔离好吧然后这里我自用的话就是这个DICloak的指纹浏览器之前给大家有推荐过但是我今天突然想起来我之前光给他推荐忘了给大家说有折扣码了如果你有我的折扣码的话是有九折优惠的虽然它有5个免费的额度如果你需要更多的额度的话你可以通过这个折扣码去购买好吧OK,这里的话我是新建了一个新的环境然后我们觉得在这个新的环境里面去登录我们刚刚购买的账号把邮箱粘贴过来。然后点继续这里因为没有邮箱验证码，我们只能通过密码登录点击通过密码继续。我们在这里输入密码点击继续这里发现邮箱和密码不能直接登录。</p><p>可能这个密码是邮箱密码，不是账号的登录密码。我们先返回，然后尝试用邮箱去登录。登录一下 Outlook 邮箱。把邮箱粘贴过来密码也粘贴一下，OK,能成功登录那说明这个给的是邮箱的账号密码,而不是说GPT一个登陆密码既然邮箱能登录，我们直接通过邮箱登录获取验证码就可以了。我们点个继续然后我们去接受一个验证码我们刷新一下应该是这个最新的把验证码复制一下粘贴过来OK，这边我们成功登录进来了，我们看一下这里的模型可以用最新的5.6的，而且也是正常的 Plus。现在我们就要去做一个授权的操作这里我直接到自用的服务器做一个授权演示。点击授权登录，再点击开始登录，然后复制这个链接。这里是已经登录账号的浏览器，把链接粘贴到这里。然后回车然后点击登录它OK，我们点击继续。这边好像可以直接授权,然后直接去复制它然后把回调地址粘贴到这里并提交。</p><p>等待认证，这里显示认证成功了。他们家的账号可能不需要短信验证，这一点还是比较好的。但我不确定是不是我这个账号正好不需要让我们回到我们的这里配额看一下然后这个的话就是刚刚的一个账号我们重新刷新一下额度看一下OK,这里的话就是百分百的一个额度对吧然后到这里的话我们的一个模型导入就导入完成了然后可以到我们这边的一个仪表盘来看一下可用模型正常的话你只会显示这个GPT因为我之前添加了一个Claude所以他相关的Claude模型也会显示OK,现在的话我们再回到这个虚拟机来演示看一下,当我们导入完我们的模型之后如何去使用CPA的API现在我们可以假设访问一下我们刚才部署的一个VPS的一个界面我们把这个地址直接改成刚刚部署的局域网的vpsOK，这个就是我们刚刚部署的另一个虚拟机地址。然后这边呢我们觉得通过刚刚的密钥去登录一下OK,这边我们可以正常去访问这个VPS对应的一个CPA服务，对吧然后我们登录进来之后,我们需要去管理这个密钥。</p><p>当我们模型导入之后,我们需要去通过创建API 密钥来去通过API去访问让我们直接添加然后这一点击生成就可以了这的话你可以提前去复制然后点去添加但其实你在这里也可以再去复制对不对你添加完成之后一定要看到这里它有一个未保存然后我们一定要去点击这个打钩保存然后我们确认保存OK这个时候我们这个密钥就可以正常地去使用了让我们去打开我们的这个Codex也就是现在的话叫Chat GPT然后我们选择这个用其他方式登录这里输入刚刚生成的 CPA 密钥，因为它兼容 OpenAI API。我们直接粘贴进来，然后点继续OK,这里可以看到我们成功的登录了对吧这里正常会显示通过 API 密钥登录。最后的话CPA其实还适用一些其他第三方的客户端后续如果有需要的话在单独做一个第三方的使用和推荐教程吧OK那本期的教程到這裡就基本上結束了如果你觉得哪里讲的不够的详细或者有任何的问题的话可以在视频下面留言最好的话可以到交流群做一个分享交流这样的话,得到反馈相对来说会快一点OK最后如果你觉得这个视频对你有帮助的话希望可以给我的视频点赞评论和转发如果你还没有订阅我的频道的话记得一定要订阅我的频道可以及时的获取更多的资讯和教程</p></div></details>
+</article>
+<div class="pager"><a href="265-California-Wants-a-Kill-Switch-for-AI-OpenAI-Has-a-Different.html">← California Wants a Kill Switch</a><a href="267-openai-Skydive-开源替代品-freefall-一天13k-star-实测.html">openai Skydive 开源替代品，freefall  →</a></div>
+<footer>更新时间：2026-12-22 14:30 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
