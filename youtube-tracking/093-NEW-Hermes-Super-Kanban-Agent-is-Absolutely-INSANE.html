@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW Hermes Super Kanban Agent is Absolutely INSANE! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>NEW Hermes Super Kanban Agent is Absolutely INSANE!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/uCO3opky9uo" title="NEW Hermes Super Kanban Agent is Absolutely INSANE!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=uCO3opky9uo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie 演示基于 Hermes Agent 的「Super Kanban」：扔进一句想法，代理团队自动分类、写计划，等你点批准后由项目经理代理带子代理在后台建成网站/工具/应用并交付到可预览的画廊。相比旧版 Kanban 的最大改进是加入人工审批关口，并把一切记录进 Obsidian 记忆库，代理之后能读上下文继续迭代。</p>
+<h2>要点</h2>
+<ul>
+<li>旧版 Hermes Kanban 的问题：给任务就直接干，没有人工参与——看不到计划、不知道它理解对没有；新版（他称 Kanban 2.0）在执行前先把计划送来审批或驳回</li>
+<li>流程五层：捕获想法→分类→审批关口→实施（项目经理+研究/设计/编码等子代理后台构建）→画廊实时预览（可全屏）；看板列为 Input、Human Approval、Implementation、Shipped、Failed</li>
+<li>演示案例：一句「为 AI Profit Boardroom 建一个漂亮的 SEO 博客」即生成含调研、目标关键词、设计、现代技术栈构建、内链、分析设置的计划与里程碑，批准后自动开工</li>
+<li>整个 Agent OS 住在 Obsidian 库里：想法、计划、成品都记在一处，代理能读历史上下文（如「把昨天那个博客设计改好」无需重新解释），相当于第二大脑</li>
+<li>内置自检器：交付前代理先自查自审再提交，减少劣质产出；他用 Hermes 里的 M3 模型运行，称质量更好且 token 不易耗尽</li>
+<li>价值主张：想法快速落地、一切井井有条、不遗忘不丢失；人只在审批时介入一次，从「被代理牵着走」变为「控制代理」</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8420 字</span></summary><div class="transcript"><p>New Hermes Super Kanban agent is absolutely insane. Today, I&#x27;m going to show you the new Hermes Super Kanban agent. You drop in one idea, a team of AI agents plans it, builds it, and ships it. You just click approve. It&#x27;s new, it&#x27;s simple, and it&#x27;s kind of scary good. Your old to-do list is about to get very jealous. Most people still drag cards around a board. They write the tickets, they do all the work. Then they forget half their ideas and they go back and forth in ChatGPT like it&#x27;s 2023. That&#x27;s over. What I&#x27;m about to show you is my agent operating system with a board that drives itself. It runs on Hermes agent. You type one idea, agents plan it, build it, and ship it. And it all lives in one place, so you can come back to it anytime. We&#x27;re talking idea in, finish thing out. A website, a tool, a game, an app, built while you go do something else. And there&#x27;s one part I&#x27;ll show you later that makes this way better than the old board, so stick with me. Okay, let&#x27;s get into it. First, what was the old Hermes Kanban? You gave it a task, it sorted the task, made a to-do list, and then did the work. So if you wanted keyword research, a team of Hermes agents would go do it and you&#x27;d come back later. Sounds good, right? But there was a big problem. No human in the loop. You give it a task. How do you see the plan? How do you know it&#x27;s working on the right thing? How do you know it even gets what you mean? You don&#x27;t. That&#x27;s the gap and my agent OS fills it. Now, it asks you to approve first. It uses your Obsidian memory log to build and log stuff before it finishes. And you can see everything it built in one single place. I&#x27;d call it Kanban 2.0. Let me show you a use case that would actually grow business. Say I type this into my Agent OS. Create a new SEO blog for the AI Profit boardroom. Make it beautiful. Show people how AI automation saves time and gets more leads, customers, and traffic. That&#x27;s it. One line. First, it captures the idea. Then it classifies it, so it works out what kind of idea this is. Then you click let the agents shape it, and the agents write a plan. They figure out what you want and map out how to do it. And here&#x27;s the key part. When the plan is done, it comes to you. You approve it or you reject it. That&#x27;s the human in the loop the old board was missing. Inside the plan, you see what it is and how it will get done. Research the topic, find target keywords, design the site, build it on a modern stack, add internal links, set up analytics. Then you get the first milestones and you see who builds it. A research agent, a designer, a coder, and more. These are all agents, not you, not me. So you click approve and build, and it just starts. It keeps working in the background while you go do other stuff. Quick pause before I show you the next part. If you want my full agent operating system, the exact one you&#x27;re looking at right now, you can get it inside the AI Profit boardroom. You don&#x27;t have to build it yourself. You can just get the Agent OS from us. It&#x27;s a full zip file ready to install with the video tutorial and all the prompts. And we&#x27;ve got a 30-day Agent OS roadmap to walk you through it. Day one, you install the Agent OS. Day two, you hook it up to your Obsidian vault. Day three, you drop in your first idea and approve your first build. And it keeps going from there, one simple step a day until you&#x27;ve got a whole team of agents building for you. On top of that, we run four coaching calls every week, so if you get stuck, you get help. And members are already using this exact stack, Hermes plus the Agent OS, to build stuff for their own businesses. So if you want to save hundreds of hours and get more customers with AI automation, this is the place. Link in the description or go to aiprofitboardroom.com. Okay, back to the board. It&#x27;s super easy to read. Input, human approval, implementation, then shipped and failed. When the project manager and the sub agents are building something, you see it right there. The old Kanban was just a to-do list. You dragged the cards, wrote the tickets, and did the work. This one runs itself. You drop an idea, it gets classified, routed, and planned. You approve it once. Then a project manager and a team of sub agents build the thing, and it ships into a gallery you can preview live. Let&#x27;s talk about that gallery. Every finished build lands there. You click preview and there it is. You can go full screen, too. In my Agent OS right now, there&#x27;s a meditation app in there and a habit tracker, built and ready to use whenever I want. Now, think about that for a business like the AI Profit Boardroom. You could drop in, build a simple habit tracker for AI Profit Boardroom members to track the AI automations they set up each week. Approve it, let it build, and it&#x27;s sitting in the gallery ready to go. Or try, build a landing page for the AI Profit Boardroom that converts, shows the value of AI automation, and explains every benefit of the community to get more customers, leads, and traffic. Same flow. Capture, classify, approve, build, gallery. So why does this matter? Number one, if I have an idea, I can build it fast. Number two, it keeps everything organized. Number three, I don&#x27;t forget it and I don&#x27;t lose it. I come back to it whenever I want. Most people are still stuck going back and in ChatGPT or the terminal. That&#x27;s the difference between the agent controlling you and you controlling the agent. Totally different frame. Okay, here&#x27;s the part I promised you. This whole agent OS lives in your Obsidian vault. Think of it like a second brain. Everything you build gets logged in one place. So for that AI profit boardroom blog, the idea, the plan, all of it gets saved there. Why does that matter? Because your AI agents can read it. They know what you built before so they can keep building on it. They have context. Say tomorrow I go back to Hermes and say, that AI profit boardroom blog you made yesterday, let&#x27;s make the design better. It checks the Obsidian log. It knows what the project is, where it&#x27;s stored, and how it was made, so I don&#x27;t have to explain it all again. Now, you might be thinking, I don&#x27;t have time for this. But that&#x27;s the whole point. It&#x27;s built to save you time. Or you might be thinking, this is too technical for me. It&#x27;s not. I&#x27;m not coding any of this myself. It gets built in the background. If you can type a sentence and hit enter, you can run this. And people ask me how many tokens this eats up. I&#x27;m running it with M3 inside Hermes agent. It builds better quality stuff and I don&#x27;t seem to run out of tokens. Here&#x27;s the easy way to picture it. Think of the board like a building with five floors. Your idea rides an elevator from the top to the bottom and you only step in once. Floor one, capture. Floor two, classify. Floor three, the gate where you approve it. Floor four, implement where the project manager and sub agents build it. Floor five, the gallery where you preview it live. And there&#x27;s one more thing. When I was building this out, sometimes the outputs just weren&#x27;t that nice. So we built in a self checker. Before it hands you the work, it checks its own work, reviews it, and makes sure it&#x27;s actually good. Then it submits it to you. So you&#x27;re not getting junk. You&#x27;re getting stuff that&#x27;s been checked first. So here&#x27;s the thing. There&#x27;s a window right now where most business owners haven&#x27;t figured this out. They&#x27;re still dragging cards around and doing all the work themselves. The people who set up an Agent OS now get a big head start. But that window won&#x27;t stay open forever. So if you want my agent operating system, join the AI Profit Boardroom. You can get the full Agent OS zip file inside, ready to install, so you&#x27;re not building it from scratch. Here&#x27;s what else you get. Daily tutorials so you always have the newest AI updates and agent setups. Four coaching calls every week where you can bring your board, your ideas, and your questions and get help in real time. A prompt library with the prompts behind systems like this one, so you can copy them and go. And the member map where you can find people in your local area who are building AI agents too. If you want to learn how to save hundreds of hours and grow your business with AI agents like the Hermes Super Kanban Agent, this is the best place to do it. Link in the description or go to aiprofitboardroom.com. See you in the next one.</p></div></details>
+</article>
+<div class="pager"><a href="092-常年断货王-VPS-圣诞促销取消-DMIT-洛杉矶-Pto-线路三网实测-154-IP段回收迁移-补货规律-套餐详细分析.html">← 常年断货王 VPS 圣诞促销取消？DMIT 洛杉矶 Pto </a><a href="094-Stay-on-Track-With-a-Health-Routine-Muse-Use-Cases-Lesson-26.html">Stay on Track With a Health Ro →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

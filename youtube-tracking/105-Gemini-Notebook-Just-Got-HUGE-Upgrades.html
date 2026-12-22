@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini Notebook Just Got HUGE Upgrades! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Gemini Notebook Just Got HUGE Upgrades!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/xdJhZYWtREY" title="Gemini Notebook Just Got HUGE Upgrades!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=xdJhZYWtREY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 NotebookLM 更名为 Gemini Notebook 后的重大升级，核心是基于 Gemini 3.5 与 Antigravity 的智能体聊天，以及每个笔记本自带的安全云电脑，能写代码、跑分析并直接产出可编辑文件。作者还演示了六套用法：AI 营销团队、视频构建、竞品追踪、培训机器、数据分析和 SEO 内容引擎。</p>
+<h2>要点</h2>
+<ul>
+<li>NotebookLM 已更名为 Gemini Notebook，新增智能体聊天，可用 Google 搜索找来源并展示更多思考过程。</li>
+<li>每个笔记本配有安全云电脑和 100 多项软件技能，能基于用户来源写代码、分析表格并生成图表。</li>
+<li>可直接生成可编辑的 Word、PDF、PowerPoint、Excel、CSV 文件，以及图片、数据表、深度研究、视频概览、闪卡和测验。</li>
+<li>六套实操系统包括营销内容包、短视频脚本、竞品对比、员工培训答疑、数据清洗分析和带引用的 SEO 简报。</li>
+<li>功能可用性取决于订阅计划和地区，作者提醒先从一个笔记本小规模开始，并核查 AI 输出。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7497 字</span></summary><div class="transcript"><p>Gemini Notebook just got huge upgrades. Wait, did your favorite Google research tool just disappear? It didn&#x27;t. It got a new name. But that new name hides a much bigger change. Most people only notice the logo. They missed what&#x27;s running underneath. Today, I&#x27;m showing you what&#x27;s new in Gemini Notebook. Then I&#x27;ll walk you through six simple setups you can build with it. This tool is available inside Agent OS, and we are using it in this video. Stay with me because there&#x27;s one change here that most people completely miss. So here&#x27;s what happened. NotebookLM is now called Gemini Notebook. Google announced the new name on July 16th, 2026. But the name is the small part. On June 8th, Google gave it a gentic chat. It runs on Gemini 3.5 and anti-gravity, and it shows more of its thinking as it works. Here are the 10 things worth knowing. Some are brand new. Some Google added earlier this year. One, a gentic chat. You can start with a loose idea. The chat helps you find sources with Google Search, and you choose what goes in. Two, every notebook gets its own secure cloud computer. It writes code and runs it using your sources, so it can analyze a spreadsheet and draw the chart. Three, real files. Word docs, PDFs, PowerPoint decks, Excel sheets, and CSV files. You can edit them after they&#x27;re made. Four, images made with Nano Banana. Five, data tables. It turns your sources into a clean table you can export to Google Sheets. Six, deep research. It does the web research for you and brings back a report. Seven, cinematic video overviews. They turn your sources into animated videos. When Google launched them, they were for ultra users aged 18 and over in English. Eight, video styles. Whiteboard, watercolor, anime, retro print, and more. Nine, configure chat. You choose custom and it who to be, like a marketing strategist. 10, flashcards and quizzes from your sources with the difficulty you choose. Now, why does that cloud computer matter? Now the notebook writes code, runs it, and hands you a finished file. And it works from your own sources, so better sources give you better results. A quick note on access. Google started with Ultra users, then said Pro users on the web were next. Check your notebook for the new chat and file options. Okay, let&#x27;s build the team. System one, the AI marketing team. Make one notebook your business brain. Load your offers, past emails, sales call notes, customer reviews, and competitor pages. Then ask for a monthly content pack. Four blog drafts as Word docs, one carousel as a PowerPoint deck, five emails, and a 30-day calendar as a spreadsheet. The prompt is, using only my sources, create this month&#x27;s content pack. Match the tone of my past emails. Quick pause before I show you the next part. If you want to learn Agent OS properly, we&#x27;ve built a complete 30-day roadmap inside the AI Profit Boardroom. The full Agent OS zip file is in there too, ready to install. The roadmap walks you through the tools step by step, so you&#x27;re never guessing what to do next. We also run four coaching calls every week. So if you get stuck on Gemini Notebook or anything else inside Agent OS, you can ask and get unstuck. You&#x27;ve just seen what this tool can do. The roadmap helps you set it up. Link in the description or go to aiprofitboardroom.com. System two, the video building system. Drop in one source, like a blog post or notes from one sales call. Then ask, turn this source into five short video ideas. For each one, write a 60-second script, a hook, and three slides. System three, the competitor tracker. Run deep research on five competitors. Then ask for an offer comparison as an Excel sheet, a gap analysis as a PDF, and a list of ad angles they&#x27;re not using. The prompt is, compare these five businesses side by side. Show what each one offers, who it&#x27;s for, and what its customers complain about. Then, list 10 angles none of them are covering. System four, the training machine. Upload your SOPs and the transcripts from your training recordings. Build a video overview for each process, plus quizzes and flashcards. Then, set up the chat as a staff help desk. Click configure chat, choose custom, and type, you are our team help desk. Answer only from our SOPs. If the answer isn&#x27;t in them, say so and tell them who to ask. System five, the numbers analyst. Drop in a messy sheet or an ad report. Prompt, clean this data. Then, run the numbers in code. Show the top five products, the weekly trend, and which channel brings the most leads. Give me two charts and an Excel summary. System six, the SEO content engine. Start with deep research on a keyword. Then ask, using my research sources, write an SEO brief for this keyword. Include search intent, the questions people ask, an outline with H2s, and a citation for every fact. From there, you can make the article as a Word doc, an audio overview, and a slide deck. Because every fact links back to a source, it&#x27;s easier to check. Let me explain why this setup works. Each notebook&#x27;s cloud computer comes with more than 100 curated software skills. Think of those as ready-made abilities for building files, charts, and analysis. You don&#x27;t pick them yourself. You describe what you want, and the chat works out how to build it. Then you can edit the result and download it from the studio panel. That&#x27;s different from a normal chatbot. A normal chatbot gives you text to copy and paste. Here, you get the finished file. And because the chat shows more of its thinking, you can see how it got there. If something looks off, you ask it to change it. You describe, you check, you adjust, and you download. One more thing. You can also create and open notebooks inside the Gemini app. They sync with the standalone Gemini notebook. Google says notebooks are coming to AI mode in search soon, too. So you can start in one place and pick up in the other. Now, how do you start today? Keep it small. Open Gemini Notebook and make one notebook called Business Brain. Add five sources like your offer page, three of your best emails, and your reviews. Go to configure chat, set it to custom, and tell it to act as your marketing strategist. Then ask for your first content pack. And since this tool is available inside Agent OS, you can also use Gemini Notebook inside Agent OS. That&#x27;s how we used it in this video. If you already work in Agent OS, this slots right into how you work. A few tips before you go. Start with one notebook, not six. Keep your sources clean and relevant because that decides your results. And always read the outputs before you use them. AI can make mistakes, even when it&#x27;s working from your files. Google says the same about its video overviews, which may contain inaccuracies. Also, remember that some features depend on your plan and where you live. So check what you see in your own account. Here&#x27;s the thing. Right now, there&#x27;s a window where most business owners haven&#x27;t figured this out yet. And that window won&#x27;t stay open forever. So the smart move is to get ahead on learning the tool. Inside the AI Profit Boardroom, you get daily tutorials so you can learn step by step. You get four coaching calls every week so you can ask your questions. You get a prompt library so you&#x27;re never starting from a blank page. And you get the member map, which helps you find your way around everything inside. The full Agent OS zip file is in there, ready to install with a complete 30-day roadmap. Link in the description or go to aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="104-BitBoo-实测体验-美国独享-IP-低风险台湾节点-用-ChatGPT-Gemini-4K-到底稳不稳.html">← BitBoo 实测体验：美国独享 IP + 低风险台湾节点，</a><a href="106-Your-Bank-Is-Hiding-This-0-39-vs-4-70-Savings.html">Your Bank Is Hiding This: 0.39 →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
