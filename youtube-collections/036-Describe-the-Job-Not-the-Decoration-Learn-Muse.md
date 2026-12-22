@@ -21,4 +21,6 @@
 - 选一个每周都会处理的日常事务来练
 - 建成后调整一次，修订不等于失败
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+A Muse space is not built with buttons. It is built with a description. You say what you want in ordinary words and Muse builds it with you. So the whole game is the paragraph. Make me a gift tracker is a real ask and it will get your real space, a generic one shaped like everybody's. Now say the job. This space tracks gifts for my family through the holidays. It holds who I am buying for, ideas for each person, what I have bought, and what I have spent. I will open it when I am shopping or wrapping. Same feature, same builder, completely different result. The second paragraph named the purpose, the contents, and the rhythm of use. That is all a good description ever is. So pick one routine you touch every week and describe it the way you would explain it to a capable friend. Then build that space and adjust it once.

@@ -21,4 +21,6 @@
 - 只保留自己能描述的连接
 - 源自第 26 集隐私与权限主题
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Here is the disconnect test. Pick any connected app and try to say out loud and without guessing exactly what it can see. Think of a connection as a door you opened, one with its own key and its own lock. Connected is only the beginning. The real question is, connected and allowed to do what? Run the test on one door. Write down what it can read and separately what it can change or send in your name. Reads and writes are different powers and they need separate answers. If you cannot finish that one sentence, trim the connection to reads only or disconnect it. Disconnecting ends the connection and removes its tokens. It is closed, not paused, until you open it fresh. Run one audit and keep a one page map, the doors, what each may do, and the date you checked.

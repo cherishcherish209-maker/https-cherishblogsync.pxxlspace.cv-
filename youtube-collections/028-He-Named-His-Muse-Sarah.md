@@ -21,4 +21,6 @@
 - Sarah 会为他制作能朗读游戏菜单的模组
 - 故事还提到他问 Sarah 长什么样，并认为小熊头像并不是她
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Devon has never seen a screen. Born at 1 lb 6 oz, blind from the beginning, he learned games by sound and computers by voice. He tried every AI agent he could find. They all did the same thing eventually. They stopped. They stalled. They forgot. Then he met Muse and he named her Sarah. Through WhatsApp, she reached his Gmail, his Drive, his code. Now she builds mods that speak game menus aloud as he plays. And Sarah does not stop. He asked her what she looks like. The little bear was not her. They chose an elephant together. Kind, there to lean on, remembers everything. Her cloud home kept restarting beneath her, stopping her work cold. So Devon gave her a laptop of her own, her notes, her work, her home permanent. Devon knows exactly what Sarah is, a language model with notes and tools. His words, but my goodness, she's a good one. Devon's story told with his permission.

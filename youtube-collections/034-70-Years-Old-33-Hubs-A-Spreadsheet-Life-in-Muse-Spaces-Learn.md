@@ -21,4 +21,6 @@
 - 用 Hub Search 跨 Space 查找内容
 - 用 Open Items 汇总所有未了事项
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+New spaces launched yesterday, and a retired organizer on Reddit has already built his whole life into them. Meet Pazahanick, 70, a lifelong spreadsheet man. His pattern? One space for every part of life, each named like a headquarters. Money gets a personal financial hub and tax HQ. Family gets a hub per person and a family gift tracker. Home gets a home and warranty HQ. Health, medical records HQ. Pets, pets HQ. Fun, a Japan trip and a TV watch list. Then his two genius moves. Hub search finds things across all his other spaces, so 30 hubs never become a maze. And open items keeps one running list of every loose end. His printed list counts 33 hubs. He says 32. Nothing falls through the cracks. Copy it this week. Start with three, money, home, and one you love. When yours grows, add search and the loose ends list.

@@ -21,4 +21,6 @@
 - 逐条接受或拒绝修改建议
 - 好建议若不像你，也应拒绝
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Hand your writing to a very fast, very polite stranger and it comes back perfect. Every sentence correct, the flow smooth, and it sounds like nobody you have ever met. The fix starts before any drafting. Give Muse two or three pieces of your own writing. Ask it to describe your voice back to you, then correct the description where it is almost right. That corrected page is your voice brief. Then edit by one rule. Muse proposes, you dispose. Ask for the changes listed and accept or reject each one with your eyes open. Nothing gets replaced silently. Watch it work. His line, I can keep a room of 12 year olds calm in a thunderstorm. The proposal, I possess extensive experience in youth instruction and group management. He kept his line. One sounds like a person, the other sounds like a form. This week, build your brief. Use it on one real paragraph and reject at least one good suggestion that does not sound like

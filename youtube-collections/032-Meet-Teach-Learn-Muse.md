@@ -20,4 +20,6 @@
 - 强调注意细节，认为更好的提示词能在答案变乱之前修正问题
 - 不给观众打分，而是给提示词打分，并帮助提高分数
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Class, meet Teach. He is the mascot of Learn Muse. And yes, the round glasses, pointer, pocket protector, and little red tie are part of the uniform. Teach has one job, help you learn Muse one real skill at a time. No hype, no jargon pile up, just a clear lesson, a worked example, and one thing you can actually do. He is old school in the best way. He notices the details, circles the important part, and believes a better prompt can fix a messy answer before it becomes a mess. He does not grade you. He grades the prompt, then helps you raise the score. You will see Teach in Learn Muse episodes from here on. Class is in session.
