@@ -7,7 +7,7 @@
 
 ## 概括
 
-这是 Amazon Ergo 特别节目的精华片段，强调多数前沿模型只能租用，而开放权重模型则是把模型本身交到使用者手中。Ergo 的权重可免费下载，许可证允许在遵守 Amazon 可接受使用政策的前提下商用。
+短视频解释 open-weight（开放权重）与租用闭源前沿模型的区别：开放权重意味着可下载模型、在自有硬件运行、调整并构建产品。视频指出 Amazon Ergo 的许可允许包括商业用途在内的使用，并认为开放模型赛道在 Meta Llama 之后迎来了第二家美国巨头。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,16 @@
 
 ## 要点
 
-- 以“租用”与“交付”对比前沿模型和开放权重模型
-- Ergo 权重可免费下载
-- 许可证允许商用，但须遵守 Amazon 的可接受使用政策
-- 视频认为 Ergo 进入了 Meta 以 Llama 开辟的开放模型赛道
-- 本片是频道内完整 Ergo 特别节目的配套精华
+- 多数前沿模型是“租用”：请求发到公司电脑，模型本身不离开其机房。
+- 权重是模型训练得到的数值，决定其行为；发布权重等于把模型交到用户手里。
+- 用户可下载、本地运行、为自己的工作调整，并在此基础上做产品。
+- Ergo 许可允许商业使用，但须遵守 Amazon 的可接受使用政策。
+- Meta 以 Llama 开创了大规模开放权重路线，Amazon 的加入使该赛道多了一家美国巨头。
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Quick vocabulary because this term does real work. Most frontier models are rented. You send your words to a company's computers, the model answers, and the model itself never leaves their building. An open weight model is handed over.
+
+The weights are the model's trained insights, the numbers that make it behave the way it does. And when a company publishes them, you can download the model, run it on your own hardware, adjust it for your own work, and even build a product on it. Ergo's license allows exactly that, commercial use included under Amazon's acceptable use policy. Meta pioneered this lane at scale with Llama, years of releases that let anyone build on a serious model without renting it.
+
+Read that sentence again with Meta in the room. The open lane just got a second American giant, and it announced itself by saying the lane looked empty.

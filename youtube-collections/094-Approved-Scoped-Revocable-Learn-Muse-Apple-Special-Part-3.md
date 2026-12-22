@@ -7,7 +7,7 @@
 
 ## 概括
 
-这条短片提出审查任何接触你工作的 agent 的三问：是否获批、范围是否明确、是否可撤销。三个答案都是“是”，它才是工具；只要有一个“否”，就被形容为营销包装较好的影子 AI。内容出自 Learn Muse Apple Special 第 3 部分。
+46秒短片，提炼 Apple Special 第3部分的收尾：雇主能看见、限定范围、审计、撤销的 agent，与午休时自己侧载的 agent 是不同物种，哪怕后者更聪明。作业是对每个触及工作的 agent 做三问审计——是否被风险负责人具名批准、权限能否说清、能否被安装者以外的人撤销；三个是才是工具，任一否就是包装好的影子 AI。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,10 @@
 
 ## 要点
 
-- 用三个问题审查接触工作的 agent
-- 是否获批
-- 范围是否明确
-- 是否可撤销
-- 任一答案为否，即被视为包装较好的影子 AI
+- 可治理性比聪明程度更决定 agent 在工作场所的性质
+- 三问审计：具名批准？权限可列举？可被他人撤销？
+- 任一答案为否，就是「营销做得好的影子 AI」；把问题问出口本身就是治理
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+For workers, that means the agent your employer can see, scope, audit, and revoke is a different species from the one you sideload on your lunch break, even if the sideloaded one is smarter. Your homework, run the three question audit on every agent touching your work, including this one. Is it approved by name by whoever owns the risk? Is it scoped with permissions you can list out loud? Is it revocable by someone other than the person who installed it? Three yeses, it is a tool. Any no, it is shadow AI with good marketing. Ask the questions out loud at work this week. The asking is the governance.

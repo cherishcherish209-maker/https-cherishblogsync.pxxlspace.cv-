@@ -7,7 +7,7 @@
 
 ## 概括
 
-本视频强调 Muse 编辑的是文件本身所在位置的实际文件，而不是另做一份副本。它以 Paul J Lipsky 全天候在无头 Mac Mini 上运行 Muse 为例，并介绍他只使用备用机器的原则。
+视频引用创作者 Paul Lipsky 的实测：他让 Muse 在一台无屏 Mac Mini 上全天候干活，能总结文档并直接原地编辑本地文件、购物、给商家打电话、把语音备忘变成成品。最值得记住的是他的坦白——他特意把 Muse 放在一台没有自己全部文件的备用机器上。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,9 +15,12 @@
 
 ## 要点
 
-- Muse 直接编辑原文件，而非生成副本
-- Paul J Lipsky 在无头 Mac Mini 上全天候运行 Muse
-- 他的原则是使用备用机器，不把全部文件放在上面
-- 本条属于 Learn Muse Apple Special 第 1 集，完整节目另有链接
+- 最有说服力的画面来自创作者 Paul Lipsky，而非 Meta 官方
+- Muse 在无屏 Mac Mini 上 24 小时运行，坐在角落做事
+- 它总结文档后直接原地编辑本地文件本身，不是副本
+- 还能购物、给商家打电话、把语音备忘变成成品
+- Lipsky 特意只给它一台没有全部文件的备用机器——这是最诚实的一句评测
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+So, what is that worker actually do all day? The strongest footage is not from Meta. It is from a creator named Paul Lipsky, who runs Muse around the clock on a headless Mac Mini, a Mac with no screen attached, sitting in a corner doing jobs. In his videos, Muse summarizes documents and then edits a local file in place, not a copy, the actual file where it lives. It shops, it makes phone calls to businesses, it turns voice memos into finished work. And then Lipsky says the most honest sentence in any Muse review. He deliberately keeps it on a spare machine without all of his files on it. Remember that sentence.

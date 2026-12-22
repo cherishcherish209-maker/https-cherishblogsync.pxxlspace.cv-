@@ -7,7 +7,7 @@
 
 ## 概括
 
-这是第 8 课 Quote Checker 的精华片段，强调在每一行费用都写明用途之前，报价还不能算作明确价格。视频尤其指出，只写“材料”的条目还不是合格明细，而是一个尚未被追问的打包项。
+Muse Use Cases 第8课的短版核心规则：报价单在每一行都说清钱花在哪之前，还算不上一个价格。视频给出四步检查法，帮你在付款前读懂自己到底在为什么买单。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,12 @@
 
 ## 要点
 
-- 四步检查：逐行命名、核对算术、查找重复与打包项、指出缺失内容
-- 只写“材料”的条目被视为打包项，而非清楚的明细
-- 打包项意味着还有问题没有问清
-- 完整课程包含对一份真实报价的完整复查
-- 完整课程还会把两份报价放进同一张表，并以问题形式提出三个标记
+- 只写 materials、labor、miscellaneous 的行不是明细而是「一坨」，意味着有问题没问清
+- 先逐行命名：这是什么、是不是你要的活
+- 再验算：各行加总、小计加税费、百分比的基数是否对
+- 找重复收费（同一笔换两个名字）和大到能藏一行的笼统项
+- 指出缺失项：完工必需却不在纸面上的活，是低价报价中途变大账单的主因
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Here is the rule this whole lesson runs on. A quote is not a price until every line names what it pays for. A line that just says materials or labor or miscellaneous is not a line yet. It is a lump and a lump is a question you have not asked. First, name every line. What is it and is it work you asked for? Second, do the arithmetic. The lines add to the subtotal. The subtotal plus tax and fees adds to the total and any percentage is a percentage of the number it claims to be. Third, hunt the doubles and the lumps, the same charge wearing two names and any lump big enough to hide a line inside it. Fourth, name what is missing, the work the job cannot finish without that is somehow not on the paper because missing scope is how a low quote becomes a bigger bill halfway through the job. You are reading what you are about to pay for.

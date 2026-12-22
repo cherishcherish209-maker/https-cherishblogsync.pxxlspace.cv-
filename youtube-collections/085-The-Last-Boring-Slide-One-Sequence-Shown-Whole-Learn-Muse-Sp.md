@@ -7,7 +7,7 @@
 
 ## 概括
 
-本视频完整呈现 The Last Boring Slide 中的一个 swarm 序列，不做剪辑、变速或重排。完整演示共有 43 个站点并位于一个连续 3D 世界中，但频道表示尚未拿到它的完整录像。
+这条短片延续《The Last Boring Slide》的完整序列展示，强调频道的主张分级原则：屏上数字是作品自身标注 2026 年的主张，只是呈现、不予背书。画面收束为黑色太空中的行星弧线与不断累加的 AI 思考时间计数器，没有要点列表和图表杂讯，只有规模本身在移动。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,11 @@
 
 ## 要点
 
-- 所展示序列由 Joshua 用手机录制，并按原样播放
-- 全段为一镜到底，无内部修剪、速度变化或顺序调整
-- 镜头从智能体网格拉远到行星弧线，角落计数器持续上升
-- 计数器是演示自身的装置，用于累加 AI 思考时间
-- 画面中的 30,000 个智能体等数字属于演示自身的宣称
+- 频道分级原则：呈现作品主张不等于认证其数字
+- 屏上数字是演示稿自身 2026 年的主张
+- 结尾画面：黑色太空中的行星弧线，AI 累计思考时间计数器持续攀升
+- 无要点、无图表杂讯，只有规模在移动
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Here though is the way we grade claims on this channel. Those are the decks claims dated 2026 presented inside the piece. We are showing you what it says. We are not certifying the numbers. Out here the deck goes quiet. A planet curve over black space and a counter adding up accumulated AI thought time while you watch it climb. No bullet points, no chart junk, just scale moving.
