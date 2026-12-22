@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morning Command Center, With Muse | Muse Use Cases Lesson 18 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Morning Command Center, With Muse | Muse Use Cases Lesson 18</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-13</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/uEHFXPWPRgI" title="Morning Command Center, With Muse | Muse Use Cases Lesson 18" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=uEHFXPWPRgI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Lesson 18 教用 Muse 做一页式晨间指挥中心：把天气时间线、今日固定日程（含通勤与准备成本）和自己写的三件要事放在一起，并指出主任务的最佳时间窗。看点是五步法与样例推演——90 分钟预算表、午间预约、雨前散步如何被逐项算清并排进一天。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>指挥中心只答四问：天气何时变、什么已固定且隐性成本多少、我的前三要事是什么、最长干净时间窗在哪。</li>
+<li>五步顺序：先固定输入（今日日历、本地预报、亲笔三要事），再排固定点及成本，看天气时间线，匹配任务与窗口，最后回读核对。</li>
+<li>样例：8:00–9:30 正好放 90 分钟预算表，文件准备移到通话后空档，散步赶在 15:30 下雨前，取包裹因雨与截止撞车而改到次日并明说。</li>
+<li>核对不是客套：预报会变、日历条目只是计划，要查固定点是否属实、分钟数是否算对、首个事件拖延 10 分钟主任务是否还放得下。</li>
+<li>边界：Muse 只汇总排序计数，不预订、不取消、不发消息、不擅自改日历；只需事件时间与大致地点，不给消息内容与账号密码。</li>
+<li>作业：明天实跑一次五步晨检（一页、约五分钟），并写下自己每天都会问的 3–4 个晨间问题带到 Lesson 19。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8643 字</span></summary><div class="transcript"><p>[music] [music] &gt;&gt; Welcome to Muse use cases lesson 18. Today you build a morning command center. One short check done once that pulls your weather, your calendar, and your top priorities together on one page and names the best window in the day for your main task. Here is the morning most of us get instead. You wake up and the day arrives in pieces. The weather lives in one app, the calendar lives in another. The three things you actually need to finish live in your head where they compete with everything else. So the day decides for you. The first message sets the first task. The first appointment cuts the morning in half and the rain you did not see coming cancels the one job that had to happen outside. Nothing in that morning is hard. It is just scattered and scattered is enough to waste the best hours of the day. By the end of this lesson, the pieces sit on one page in order before the day starts moving. A command center is not a dashboard you admire and not a longer list to feel behind on. It is four lines that answer four questions. What is the weather actually doing today and when does it change? What is already fixed in the day and what does each fixed point cost in travel and preparation? What are the top three things that matter in your words, not an app&#x27;s guess? And where is the best window, the longest clean stretch that fits the main task before the weather or the calendar closes it? Results first before any process. On a good morning, the answer sounds like this. Rain at half past three, so the outdoor job moves to half past two. One appointment in town at noon, so you leave at 25 12. And the main task gets 8:00 to half past 9:00, 90 clean minutes, because that is the only stretch long enough to hold it. That is the whole product. Four questions, answered once, in plain language you can check. Here is the method, and the order matters. First, fix the inputs before you ask for anything. Today&#x27;s calendar, today&#x27;s local forecast, and your top three priorities written by you in your own words. Muse works from what you give it. It does not invent your priorities, and a check built on yesterday&#x27;s calendar is worse than no check at all. Second, ask Muse to lay the fixed points out in time order with the hidden costs attached. Drive time both ways, preparation time, and the gap each event leaves on either side. Third, ask for the weather as a timeline, not a single temperature. What it is doing this morning, when it changes, and which of your tasks that change touches. Fourth, ask Muse to match the main task to the longest clean window that can actually hold it, and to show the arithmetic out loud, window length against task length, with a buffer left over. Fifth, read the page back and correct it. Five steps. Fix the inputs, lay out the fixed points with their costs, read the weather as a timeline, match the task to the window, and check the page. Tomorrow, the same five steps take about five minutes because the questions stop changing. Watch it run on a plain sample morning. Sample town, sample calendar, nobody&#x27;s real day. The forecast says this, 44 degrees at 7:00 in the morning, rising to 59 by early afternoon, dry all morning, and rain arriving at half past 3:00, staying through the evening. The calendar holds three fixed points. A video call at home, half past 9:00 to 10:00. An appointment in town at noon, 45 minutes long, 25 minutes of driving each way. And a package to collect across town before the counter closes at 4:00. Your top three, in your words. Finish the budget sheet, a 90-minute focused job. Prepare the papers for the noon appointment, 30 minutes, and get a 30-minute walk in outside while the weather holds. Notice what the raw pieces do not tell you by themselves. The budget sheet is the longest job of the day, and nothing in the calendar read plainly says where 90 clean minutes live. The walk looks flexible until the rain gives it a deadline. And the noon appointment looks like one hour until the driving turns it into nearly two. The pieces are all true and the day is still unclear. That is exactly the gap the command center closes. Now, match the tasks to the day out loud so every step can be checked. The morning window runs from 8:00 to half past 9:00 when the video call starts. That is 90 minutes counted, not estimated, and the budget sheet needs 90 minutes. It fits exactly with one condition. The papers for the noon appointment cannot also live in that window or the main task gets cut. So the papers move to the gap after the call, 10:00 to 11:00, a full hour for a 30-minute job with time to spare. The appointment block then counts honestly. Leave at 25 to 12:00, 25 minutes of driving, 45 minutes at the appointment, 25 minutes home, back by 10 past 1:00. The walk goes where the weather says it must, half past 2:00 to 3:00, 30 minutes, finished a full half hour before the rain arrives at half past 3:00. And the package run, which looked urgent, is the one thing that moves. Collected tomorrow morning instead because today&#x27;s counter deadline and today&#x27;s rain arrive together. And the page says so plainly rather than letting you discover it in a wet parking lot. this lesson saved you time, subscribe. The lessons run in order and there is no noise. Every line of that plan came from the sample pieces in the last section. Nothing was added and nothing was guessed. Everything in that sample was tidy and your real mornings will not be, which is why the check is not a courtesy step, it is the lesson. A forecast is a forecast. It was written hours ago, it can move, and rain that arrives at 2:00 instead of half past 3:00 breaks a plan that treated the time as a promise. So the page keeps the word forecast on it and the outdoor task keeps its buffer. A calendar entry is a plan, not a fact. People reschedule, appointments move, and a call that was canceled last night can still be sitting on today&#x27;s page if the calendar was never updated. When Muse reads your calendar, it reads what is written there and only you know what changed by phone or in person. Check the page the way you would check a receipt. Does every fixed point match what you know? Does each window count the minutes the same way a clock does? Does the main task still fit if the first event runs 10 minutes long? A plan that survives those three questions is a plan you can start the day on. A plan that fails one gets fixed at the desk in a minute instead of failing out in the day at full price. Draw the line clearly the way this course always does. The command center gathers, orders, and counts. It does not act. In this lesson, Muse does not book anything, cancel anything, message anyone, or rearrange your calendar on its own. It hands you one checked page and you decide what moves. It also only knows what it was given. A priority you never wrote down is not on the page. A calendar you did not share is not read. And a local weather warning issued after the check is not in it, so on a severe weather day, the official local source is the authority, not a morning summary. Keep private material private, the same way you have throughout this course. The check needs event times, places in general terms, and your three priorities. It does not need message contents, account details, or anything with a password near it. And keep the habit human-sized. If the morning check ever grows into a long report you stop reading, cut it back to the four questions. A command center you actually read beats a briefing you admire once and ignore by Friday. Your homework, and it sets up the next lesson. First, run one real morning check tomorrow using the five steps in order. Fix the inputs, lay out the fixed points with their travel and preparation costs, read the weather as a timeline, match your main task to the longest clean window, and check the page before you act on it. Keep it to one page and about five minutes. If the day changes, note what changed and when you found out. That note is how the check gets better. Second, write down your three recurring morning questions. Not today&#x27;s questions, the questions you would ask almost every morning if the answer took 10 seconds. For most of us, they sound like this. What is fixed today? What is the weather doing and when does it change? And where is my best window? Yours may add a fourth or swap one out. Write the ones that are truly yours in your own words and keep the list to three or four at most. Bring that list with you to lesson 19 because the next lesson starts from knowing exactly what you reach for every morning and goes looking for the file you reach for just as often.</p></div></details>
+</article>
+<div class="pager"><a href="173-Plan-Your-Retirement-With-Muse-Muse-Use-Cases-Lesson-17.html">← Plan Your Retirement, With Mus</a><a href="175-Astra-6-3-Can-Outwork-Muse-Right-Now-How-Long-Will-That-Last.html">Astra 6.3 Can Outwork Muse Rig →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Follow Ups That Do Not Slip | Muse Use Cases Lesson 23 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Follow Ups That Do Not Slip | Muse Use Cases Lesson 23</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-18</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/JJ2PWr9E8PA" title="Follow Ups That Do Not Slip | Muse Use Cases Lesson 23" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=JJ2PWr9E8PA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Learn Muse 第 23 课讲如何用 Muse 管住不滑掉的跟进承诺：只维护一张清单，每行只记谁、什么事、何时到期，每周两次用两分钟复盘排序。用 7 条虚构样本演示逾期、今日到期、即将到期和无日期四类处理，并给出三级催办话术、无日期承诺补日期、兑现后闭环致谢的完整流程。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>清单格式刻意极简：每行只记三件事——人、承诺内容、到期日，不记整段对话和私人细节；放在你真会打开的地方，一张清单胜过五个周五就放弃的系统。</li>
+<li>固定排序：逾期最久的在前，其次今日到期，再按临近程度排即将到期，最后是单独标注的无日期堆；决策靠日期算术而非心情，整次复盘约两分钟。</li>
+<li>逾期催办分三级：一级默认善意问进展、二级点明原日期要新日期、三级要求做决定；都不指责、不为询问道歉，且 Muse 只起草、由你确认发送。</li>
+<li>无日期承诺最危险，因为它永远不会逾期、不会浮到顶部；用一条短消息把「改天」换成日期，如提议周五并给对方改期的容易出口。</li>
+<li>承诺兑现后要闭环：标完成日期并发短致谢，确认收到、说明你的下一步、肯定对方付出；已完成行保留一个月看模式，同一人反复逾期或自己总逾期都是重要信息。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8391 字</span></summary><div class="transcript"><p>Learn Muse. &gt;&gt; Everybody has a list like this, and almost nobody writes it down. Somebody promised you a quote last week. Somebody else was going to send the photos, review the document, or confirm the repair. You promised two things back, and one of them is due sooner than you think. None of it feels urgent on the day it is promised, so it lives in your head, in three message threads, and in one note you cannot find. Then it surfaces at midnight, usually after the date has already passed. Tonight, we fix that. You keep one follow-up list in one place with three facts per line: who, what, and by when. Muse reviews the list with you twice a week, sorts what is overdue from what is merely coming, and drafts the nudge while it can still sound friendly. The promise stops depending on your memory. It gets a date, and the date does the remembering. Our practice list tonight is a sample built for this lesson, and every person and promise on it is made up. Seven follow-ups. Maya promised a quote for a kitchen repair six days ago, due two days ago. June promised to send event photos nine days ago with no date attached. Priya owes a review of a draft proposal due today. You owe Marcus a reference letter due in two days. Sam, a landlord in our sample, owes an update on a repair due tomorrow. Elena owes comments on a contract due in three days, and Tom owes a confirmed meeting time due in four days. Count them with me. One overdue, one due today, four coming up, and one with no date at all. That last one matters most, and we will get to it. Everything is sample data invented for the lesson, so you can run this exact workflow on your own promises without putting a single real name on screen. The job is to sort all seven, draft the right nudge for each overdue item, and close the loop when a promise lands. The first instruction builds the list everything else depends on, and the format is deliberately small. Each line carries three facts: the person, the promise in plain words, and the date it was promised for. Not the whole conversation, not your feelings about the delay. Just who, what, and by when. Watch what that discipline does to our sample. Maya, kitchen repair quote due two days ago. That line is complete. It can be sorted, counted, and acted on without reopening a single message thread. June, event photos, no date. That line is honest, too, and its missing date is visible instead of hidden. Notice what does not go on the list. Private details from the conversation stay in the conversation. The list needs the promise, not the story around it. One list, kept where you will actually open it, beats five perfect systems you abandon by Friday. If a promise is not on the list, the system cannot see it, and neither, eventually, will you. The second instruction is a sorting job, and Muse does it the same way every time. Overdue first, oldest at the top, then due today, then upcoming, soonest first. Then the undated pile, which gets its own honest label. Run that sort on our sample, and the week gets clear fast. Maya is two days overdue. June is nine days old with no date, which makes her the quietest risk on the list. Priya is due today, so she needs no nudge yet, just a note to check tomorrow. Sam, Marcus, Elena, and Tom are upcoming, in that order, and none of them needs a message today. Notice what the sort prevents. Without it, people chase whoever they most awkward about or whoever messaged most recently, and the oldest promise keeps aging in silence. With it, the decision is arithmetic, not mood. Two items need action today. Five need nothing but a date on the calendar. That is the whole review, and it takes about two minutes. Now, the overdue items get their messages, and timing is the entire trick. A nudge sent two days late can be warm. The same nudge sent two weeks late has to work much harder to sound that way. Muse drafts three levels, and you pick the one that fits. Level one assumes good faith and asks for a status. Hi, Maya, checking in on the kitchen quote. Is there anything you need from me to finish it? Level two names the date and asks for a new one. Hi, Maya, the quote was due Tuesday. Can you give me a new date this week? Level three asks for a decision. Hi, Maya, I need to choose a repair date by Friday, so if the quote cannot land by then, tell me, and I will plan around it. Watch what none of them do. None accuses. None apologizes for asking. Each one makes replying easy because a specific question gets answered and a vague one gets postponed. And the boundary stays where it belongs. Muse drafts, you read, you send. Your name goes on the message, so your hand presses the button. June and her event photos are the most common failure on any follow-up list, so they get their own step. A promise with no date cannot be overdue, which sounds harmless and is exactly the problem. It never triggers a review, never rises to the top, and quietly becomes the thing you feel vaguely bad about for a month. The fix is one short message that converts someday into a date. Hi, June, no rush on the photos. Would Friday work or is another day better? Notice the shape of that ask. It offers a date instead of demanding one, and it gives her an easy way to name a different day. Either answer improves the list. A yes gives the promise a deadline. A different day gives it a real one. Even a not yet is information because now the line reads June, event photos, asked again today, and the next review knows exactly where it stands. Undated is not a status. It is a question you have not asked yet. When a promise lands, the last step is the one people skip, and it is the one that makes the next promise easier. Muse marks the line done with the date it arrived and drafts the short thank you while the relief is fresh. Thanks, Maya. Quote received. I will decide by Friday. That message does three jobs at once. It confirms receipt, so Maya is not wondering. It states your next step, so the ball is visibly on your side. And it notices the effort out loud because people repeat what gets noticed. The closed line stays on the list for the month, struck through or marked done for one practical reason, patterns. If the same name is overdue three reviews in a row, that is not bad luck. It is information about how much weight that promise can carry. If your own promises to other people keep landing in the overdue pile, that is information too, and it is better learned from a list than from a reputation. One list cleaned up once is a rescue. The habit version is a review twice a week, two minutes each on days you pick in advance. Muse reads the list, sorts it, and shows you only what changed, what became overdue, what is due before the next review, and what landed since last time. Everything else stays quiet. New promises get added the day they are made while the date is still in the conversation in front of you because adding a line takes 10 seconds and reconstructing one takes an evening. The same rule covers promises you make to other people, and those lines matter just as much. Your name on the overdue pile is the list doing its job, not failing at it, because a date you can see is a date you can still meet. Renegotiate honestly or release before it turns into an apology. That is the real trade tonight. You stop being the person who remembers promises at midnight and feels awkward asking about them a week late. You become the person with one honest list, a two-minute review, and a friendly nudge drafted before it ever needs to be anything else. Promises do not slip because people are careless. They slip because nobody wrote down the date. Your homework tonight comes straight from the slate. Keep one follow-up list current for a month. Start today with five lines, the promises you are already carrying in your head. Three facts each, who, what, and by when. Where a date is missing, write no date, honestly, and send the one short message that asks for one. Then pick your two review days and let Muse sort the list with you. Overdue first, drafts ready for anything that&#x27;s slipped. When a promise lands, close it out loud with a thank you and your next step. Tell us in the comments which promise had slipped the longest before it made your list and how many days it had been waiting. The longest wait wins the week, and somebody reading is carrying the same one right now.</p></div></details>
+</article>
+<div class="pager"><a href="198-Forms-Filled-Right-Muse-Use-Cases-Lesson-22.html">← Forms, Filled Right | Muse Use</a><a href="200-Gemini-Helium-1-50-a-Million-In-Titanium-30-Out-and-a-Backgr.html">Gemini Helium: $1.50 a Million →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

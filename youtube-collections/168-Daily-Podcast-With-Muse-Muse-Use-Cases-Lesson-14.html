@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Podcast, With Muse | Muse Use Cases Lesson 14 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Daily Podcast, With Muse | Muse Use Cases Lesson 14</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-09</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/sG5wYXtFJng" title="Daily Podcast, With Muse | Muse Use Cases Lesson 14" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=sG5wYXtFJng" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Lesson 14 把上一课七晚语音日记变成只给自己听的晨间播客：五分钟内只播自己记录里说过、未做完、要求先做的事，不加新闻与未要求的建议。看点是五段固定配方与样例推演，以及如何用固定开场、白话短句和以第一步收尾让它像节目而非念清单。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>五段顺序：昨夜结尾句原话、未完成事项直说不软化不说教、反复出现的那件事只点名一次、一个能在喧闹前做完的第一步、一句来自自己记录的定心话。</li>
+<li>样例：周二夜把清单与最近三晚日记交给 Muse，指令限定只用这些材料、结尾句逐字保留、存疑日期数字要标注；约四分钟稿核对时抓出一个错日子。</li>
+<li>像节目而非清单三招：每天同一句短开场、为耳朵写短句白话、以重述第一步结尾且其后什么都不加；太长就砍内容不加速。</li>
+<li>诚实边界：节目只和背后的记录一样新，停记一周就会播上周的生活；Muse 不知道今天实情、不报新闻、不替你排未完成事项的优先级。</li>
+<li>隐私：脚本与录音放在自己能控制的地方，敏感细节慎入可能外放的节目，他人私话未经明确同意绝不放入。</li>
+<li>作业：连做五天晨间节目，每晚一行记录第一步是否做完；第五晚选一件想学的事写成一行，从次日加入节目。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6587 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse use cases lesson 14. Last lesson, you kept a voice journal for seven nights. Two minutes a night, three things in order, and a 30 second review before you kept each entry. Then you ran the Sunday question and you did one more thing. You marked the items you wish someone would simply hand you each morning before the day starts. The closing lines you kept setting, the undone items that kept waiting, the one thing that kept coming back. Hold that list in front of you because today it becomes a show. Not a show for the public and not a show that tries to sound like the radio. A daily podcast made for an audience of one, you, in the first five minutes of your day, hearing exactly what your own record says today needs. A general morning show has to guess. It guesses what matters to thousands of people, so most of it is whether you could see out the window, news you did not ask for, and voices filling time because filling time is the job. Your show has the opposite problem, and it is a good problem. It knows too much to waste a minute. Every item in it came out of your own mouth, on your own nights, about your own work and your own house. That is why five minutes is enough. There is no introduction to sit through, no segment you skip, and no advice aimed at everybody and therefore at nobody. The test for every line is simple. Did I say this? Did I leave this undone? Or did I ask for this first? If the answer is no, the line does not belong in the show, no matter how interesting it sounds. Here is the recipe, and the order is the recipe. First, yesterday&#x27;s closing line, word for word. What night said today asks for first. Second, the undone items, named plainly and kept short. The things you said you would do and have not done yet, with no softening and no lecture. Third, the thing that kept coming back, the one repeated item from your recent entries. Named once, so you hear it before the day buries it again. Fourth, one first move, a single concrete action you can finish before the day gets loud, stated so plainly that done is obvious. Fifth and last, one line of steadiness, something true from your own record that reminds you the record is mostly kept promises. Five parts, in that order, and then the show ends. No headlines, no filler, no second first move. A show that ends on time is a show you will still be pressing play on in a month. Watched it built on a Tuesday night for Wednesday morning. A man finishes his two-minute entry and opens his morning list. His closing line from Tuesday is the call he still owes, now three days old. His undone items are two, that call and a receipt that never got matched to the garage record. The thing that kept coming back all week is early nights, promised four times, kept once. He hands Muse the list and his last three entries with a plain instruction. Write tomorrow&#x27;s morning show from only this material. Five parts in the recipe order. Use my closing line word for word. Name the undone items plainly. Invent nothing, add no news and no advice I did not ask for. And flag any date or number you are unsure of. The draft comes back at about four minutes of spoken words. He reads it once against his record, catches one wrong day, fixes it in seconds and keeps it. Wednesday, coffee in hand, he presses play and hears his own week handed back in order. The call first, the receipt second, the early night named without a scolding and a first move small enough to actually happen. Notice what the show did not do. It did not motivate him, score him, or surprise him. It started his day where his own record left it. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. A list read aloud is still a list, so three small choices carry this section. The first is the opening line, the same few words every morning so your ear knows the day has started. Keep it short, keep it yours, and do not change it for variety. The second is pace. Ask for short sentences and plain words written for the ear and not the page because you will hear this half awake and it has to land the first time. The third is the ending. The show closes on the first move restated once and nothing after it. No summary, no send off, no preview of tomorrow. You stand up knowing the one thing. If a morning&#x27;s show runs long, the fix is never to speak faster. The fix is to cut an undone item to a single line and let the record carry the rest. Five honest minutes heard once beats 12 polished minutes you start skipping by Friday. This lesson ends by drawing the line it has walked the whole way. The show is only as honest and as current as the record behind it. Skip the journal for a week and the show will cheerfully hand you last week&#x27;s life. So the 30-second review from lesson 13 is not optional homework anymore. It is the quality check for everything this lesson builds. Muse drafts well from your material. It orders it, shortens it, and keeps your closing line exact. What it cannot do is know what today actually holds, report the news, or judge which undone item matters most. That ranking stays yours every night in the closing line only you can set. Keep the material yours, too. These entries hold real names, real worries, and real family business. So keep the scripts and the recordings where you control them. Think before a sensitive detail goes into a show you might play out loud in a kitchen, and never put another person&#x27;s private words in without their clear agreement. Your mornings are your business. Handled that way, the show stays what it was meant to be private, useful, and yours. Your homework, and it sets up lesson 15. First, build the show five mornings in a row, starting tomorrow. Each night, hand muse that day&#x27;s morning list and your last three entries. Use the recipe order, check the draft against your record, and keep it only when every line is yours. Second, keep score in one line a night added to that night&#x27;s journal entry. Did the first move get done? Yes or no? And nothing more. Five nights of that score will tell you more about your mornings than any feeling about them. Third, on the fifth night, pick one thing you have been meaning to learn, something real that a working week could actually hold, and write it as a single line. From the next morning, add that line to your show right after the first move. One short learning line a day in your own words about the thing you picked. Keep that line running. Lesson 15, learn something new begins there. A real skill in lessons sized for a working week.</p></div></details>
+</article>
+<div class="pager"><a href="167-Learn-Muse---AI-Basics-Your-First-Week-With-AI.html">← Learn Muse - AI Basics: Your F</a><a href="169-Start-Here-7-Real-Jobs-Muse-Finishes-For-You-Today.html">Start Here: 7 Real Jobs Muse F →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

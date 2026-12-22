@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manage Your Finances, With Muse | Muse Use Cases Lesson 16 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Manage Your Finances, With Muse | Muse Use Cases Lesson 16</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-11</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/MaPUk2VdFpg" title="Manage Your Finances, With Muse | Muse Use Cases Lesson 16" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=MaPUk2VdFpg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本课教用 Muse 把一个完整月份的财务整理成一页“月度全景”：收入、带到期日的固定账单、按类别分组的灵活支出、逐项列出的小额定期扣费四堆，按日期排列并算出真实结余。看点不在预算 App 或省钱说教，而在消除信息分散造成的“雾”——分清什么是固定的、什么是可调节的、什么在泄漏，并强调分享前脱敏、逐项核对总额，Muse 不能替代会计或财务顾问。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>五步顺序即方法：收集上一个完整月的工资/账单/对账单 → 分享前去掉密码、完整账号等秘密 → 让 Muse 分成四堆 → 逐行核对每个总额 → 生成按日期排列的一页月度全景，以真实结余收尾。</li>
+<li>三问框架：固定支出围绕它做计划，灵活支出可以调节，泄漏（被遗忘的订阅等小额定期扣费）可以直接关掉；一页你会看的表胜过不会打开的电子表格。</li>
+<li>示例月演示：收入 $4,800，固定 $2,425、灵活 $1,410、9 项小额定期扣费 $132/月（合 $1,584/年），总支出 $3,967，真实结余 $833——第一个可修的泄漏就在明面上。</li>
+<li>核对就是本课核心：金额误读、账单重复计数、漏记入账都会让一页表自信地撒谎；收入要对工资单、固定账单只出现一次且金额以账单为准、四堆总和要对上对账单实际流出。</li>
+<li>安全与责任边界：永不给 Muse 密码、完整账号或动钱权限，它不是会计/财务顾问，税务、严重债务和重大决策要找可核验资质的专业人士；作业是做自己的月度全景、点名一个泄漏并关掉/挪动/改期、写下真实结余，为第 17 课退休规划做准备。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6646 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse Use Cases, lesson 16. Last lesson, you ran a full learning week, five days at 10 minutes, and you kept the honest count, the minutes you actually spent, not the minutes you planned. And one sentence on what the week bought you. Today, that same honesty turns to money, not a budget app you will abandon by February and not a lecture about lattes. Your whole month on one page. What really comes in, what really goes out, when it goes, and what is honestly left. Most people your age have never seen their own month laid out that plainly because the pieces live in six different places and none of them talk to each other. Today, Muse gathers the pieces and you check the gathering. Money trouble rarely starts with one big mistake. It starts with fog. The paycheck lands on one rhythm, the bills leave on three others, the subscriptions take their small bites on days nobody chose, and the card balance tells the story a month late. You can be working hard, earning fine, and still feel behind because you are steering by feel in fog. One page ends the fog. When the whole month sits in front of you, in order, with dates, the questions change. It stops being where does it all go and becomes three plain questions. What is fixed, what is flexible, and what is leaking? Fixed, you plan around. Flexible, you can steer. Leaking, you can close. That is the whole lesson, and it fits on one page because a page you will actually look at beats a spreadsheet you will not. Here is the method, and the order is the method. First, gather the paper. The last full month of pay, every regular bill, the card and bank statements, paper or files, whatever form they already live in. Second, strip the secrets before anything is shared. No passwords, no full account numbers, no login details, ever. Muse needs the amounts and the dates, not the keys to the account. Third, ask Muse to sort what you gathered into four piles. Money in, fixed bills with their due dates, flexible spending grouped by kind, and the small recurring charges listed one by one. Fourth, check every total against the statement in your hand, line by line, because a total you have not checked is a guess wearing a suit. Fifth, ask for the month at a glance, one page in date order, ending with the honest remainder. Gather it, strip the secrets, sort it in four piles, check the totals, and read the one page. That is the whole system, and it takes less time than the fog cost you. Watch it run on a plain sample month. Round numbers, nobody&#x27;s real life. Money in, two paychecks of $2,400, so 4800 for the month. Fixed bills, the house payment at 1,450, utilities averaging 260, two phone lines at 110, insurance at 185, and a truck payment at 420, which totals 2,425. Each with its due date written beside it. Flexible spending grouped from the statements. Groceries 640, fuel 310, eating out 285, and household odds and ends 175, which totals 1,410. Then the fourth pile, the one that surprises everybody. Nine small recurring charges. A streaming service here, a storage unit there, two app subscriptions nobody remembers starting. Adding up to $132 a month, which is $1,584 a year leaving on days nobody picked. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. Add the piles. 2,425 fixed, 1,410 flexible, 132 recurring, which is 3,967 out against 4,800 in, and the honest remainder is $833. Notice what the page did. Nobody was scolded and nothing was sold. The month simply became visible and the first fix, those forgotten charges, was sitting in plain sight the whole time. Everything in section four was sample numbers added carefully, and you should still not trust a single total in your own month until you have checked it yourself. That is not a disclaimer tacked onto this lesson. The check is the lesson. Muse is fast at sorting a pile of statements into piles of its own, and speed is exactly why the checking matters. A misread amount, a bill counted twice, a deposit missed. And the one page lies to you with complete confidence. So check the way you would check a contractor&#x27;s invoice. Does the money in match the pay stubs? Does every fixed bill appear once at the amount the bill itself states? Do the four piles add to what the statements say left the account? When a number looks wrong, it usually is, and finding it is not the method failing. Finding it is the method working because the page only earns your trust after it survives your checking. This lesson ends by drawing the line it has walked the whole way. Muse can sort your paper, total your piles, lay out your month, and remind you what is due when. What it cannot do is be responsible for your money. It is not an accountant and it does not know your taxes. It is not a financial advisor and this lesson is not advice about investing, debt, or retirement. Lesson 17 will plan with the remainder, and it will draw this same line again there. It should never hold your passwords, your full account numbers, or the ability to move your money. And any tool that asks for those to do a job this simple is asking for more than the job needs. And keep the paper honest in the other direction, too. A month at a glance shows the month you actually lived, including the parts that are not flattering. And editing the piles to feel better produces a page that helps nobody. Real stakes get real professionals. Taxes to a tax professional, serious debt to a counselor you can verify, and big decisions to people whose names and licenses you can check. Handled that way, one honest page a month stays what it was meant to be, clear, checked, and yours. Your homework, and it sets up lesson 17. First, build your real month at a glance, one full month, using the method in order. Gather the paper, strip the secrets, sort it into the four piles, check every total against the statements, and read the one page. Use copies, keep your originals where they belong, and share nothing with passwords or full account numbers in it. Second, name the one leak. Every month that gets this treatment has at least one charge, one habit, or one due date working against its owner. Write yours down in one line and close it, move it, or fix its date before the next month starts. Third, write down the honest remainder, the one number left after the checked piles, whether it is comfortable or not, and keep it somewhere you will see it. Bring that remainder with you. Lesson 17, plan your retirement, begins with that number. What is honestly left each month is what a retirement plan is actually built from, not the number we wish were left.</p></div></details>
+</article>
+<div class="pager"><a href="177-Muse-Went-Down-With-Instagram-That-Is-the-Story-Learn-Muse-S.html">← Muse Went Down With Instagram.</a><a href="179-Muse-Can-Shop-Walmart-Now-Amazon-Said-No-Learn-Muse-Special.html">Muse Can Shop Walmart Now. Ama →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

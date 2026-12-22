@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn Muse - AI Basics: Your First Week With AI · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Learn Muse - AI Basics: Your First Week With AI</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-09</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/osMcHcjMCyw" title="Learn Muse - AI Basics: Your First Week With AI" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=osMcHcjMCyw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI Basics 系列第10集（结业集），把全系列内容收成一个温和的「与 AI 的第一周」计划：7天每天约5分钟、一个小胜利，依次复习提问观察预测、改写提示词、新开对话、上传照片、核查幻觉、区分 chatbot/skill/agent、隐私陌生人规则。结尾逐一复述16个核心词汇，并布置当天就开始 Day 1 的小作业。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>7天计划：每天5分钟一件事，错过一天不破功，接着做即可</li>
+<li>Day1 问已知答案的问题观察预测；Day2 把粗糙提问改成清晰 prompt；Day3 新开对话感受干净的 context 桌面</li>
+<li>Day4 上传一张日常照片看它如何读图；Day5 挑一条说法核查，练习防幻觉的停顿</li>
+<li>Day6 把3件小事分拣为 chatbot/skill/agent 工作；Day7 用陌生人规则守隐私并瞥一眼账户设置，然后休息</li>
+<li>复述16词：private、tool、upload、hallucination、context、prompt、chatbot、skill、agent、AI、model、LLM、GPT、token、prediction、Muse</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7833 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome to AI Basics episode 10 and welcome to graduation day. You made it to the end of this series and that is worth saying out loud. When you started, AI may have felt loud, fast, and full of strange words. Now you have a calm picture of how it works and 16 words in your pocket to prove it. Today, we do not learn anything brand new. Instead, we put everything you already know into one gentle plan, your first week with AI, one small win per day. Each day takes about 5 minutes. Each day reuses one lesson you have already learned. There is no test at the end and there is no way to fail. Teach is here at the desk, ready to walk the week with you, one day at a time. Here is how the week works, so you can hold the whole thing in your head before you start. You will do one small thing each day for 7 days. Each thing takes about 5 minutes, no more. Keep a small list as you go, on paper or in a note, and put a little mark next to each day when it is done. That list is your proof that you are learning by doing, not just by watching. If you miss a day, nothing breaks. You simply pick up the next day or the day after that. The week waits for you. Think of the brain in this series. It works in tokens, bytes of words, one small bite at a time. Your week works the same way. One small bite per day, chewed slowly, is how real learning happens. By the end of the week, you will have used every idea from this series at least once with your own hands. You do not need a special app, a special account, or a special day to begin. The chatbot you already have is enough. The questions you already wonder about are enough. Ordinary tools, ordinary questions, ordinary days, that is all this week asks for, and that is exactly why it works so well for a true first week. Day one is the very first lesson. Come back to visit. Ask a chatbot one question you already know the answer to, and watch how it answers. Pick something simple and friendly, like the capital of your state or how many minutes are in two hours. You are not testing the librarian at the desk. You are watching prediction at work, the brain that read the whole library, guessing the next word one word at a time. Because you already know the answer, you can relax and just notice the style. That calm noticing is the win. Day two is about your words. Take one rough ask, the kind you might type in a hurry, and rewrite it into a clear prompt. A prompt is the instructions you hand over. Say who should answer, say what you want, and say how it should come back, short or long, plain or cheerful. Better instructions, better errand. That rewrite is the whole day, and it takes five quiet minutes. Day three is about the desk. Start one fresh chat on purpose, even if your old chat was going fine, and notice the clean desk. Context is the desk. Only so many papers fit on it at once. A fresh chat means a clean desk with nothing left over from yesterday. Notice how the answers feel simpler and clearer when the desk starts empty. That noticing is the win, and it teaches you when a fresh start helps. Day four is about showing, not just telling. Show the chatbot one photo and ask what it sees. An upload is handing over a paper from your desk, and a photo counts as a paper Choose something calm and ordinary. A plant on your porch, a meal you cooked, a view from a walk. Then read what it says, slowly. It will get some things right and it may miss a detail or two. Both parts are useful. You are learning what showing can do. A photo can carry details that would take many sentences to describe and the brain reads it the same calm way it reads your words, one small piece at a time. If the answer surprises you, that is fine too. Surprise is information and noticing it is part of the practice. Day five is about checking, calmly. Ask about yourself or your town and then check one thing it says. This is the confident friend lesson. Hallucination means a made-up answer that sounds true, given by a friend who would rather guess than say I do not know. So, pick one claim from the answer, just one, and check it against something you trust. A map, a book, or your own memory can be enough. You are not hunting for mistakes. You are practicing the pause that keeps you in charge. Day six is about sorting. Take three small tasks from your real life and sort each one. Is it a chatbot job, a skill job, or an agent job? A chatbot is the librarian at the desk who answers in words. A skill is that same librarian with one practiced run the same way every time. An agent is a personal assistant sent on errands who works through steps and comes back with the work done. If a tool allows it, where a tool is a connection that gives the assistant hands, hand over one tiny errand and watch what happens. Sorting is the win, even if you hand over nothing at all. Day seven is the quiet day and it matters just as much as the busy ones. Apply the stranger rule once. Before you share something, ask if you would say it out loud in public. Private means yours alone, kept in the locked drawer, not for the desk and not for the chat. Then glance at one account settings just for a minute, the way you did in the last lesson. That is the whole day. After that, rest. You have finished your first week and rest is part of the plan, not a reward for finishing it. In week two, there is no new list to chase. Keep the habits that felt good. Ask clear questions, start fresh chats when the desk feels crowded, check one claim when something matters. Keep private things in the drawer. Go at the speed that still feels calm. There is no rush and there never was. That is the whole week, seven small days, each one borrowed from a lesson you already know. Nothing in it needs talent, speed or special tools. It only needs five calm minutes and a little curiosity. Before your homework, let us say the words one last time all together, the way you would empty your pockets onto the table and smile at how much you are carrying. Here are the words you now know. Private, yours alone, not for the desk, not for the chat, kept in the locked drawer. Tool, a connection that gives the assistant hands. One connected thing it is allowed to use so it can carry out a step for you. Upload, handing over one of your own papers so it lands on the desk. Hallucination, a made up answer that sounds true. Context, the desk, everything in the current chat that the brain can still see and use. Prompt, the instructions you hand over. Chatbot, the librarian at the desk who answers you in words, in conversation, turn by turn. Skill, that same librarian with one practiced routine, taught once, saved and run the same way every time. Agent, a personal you send out on errands who works through the steps and comes back with the work done. AI, the umbrella word. Model, the brain that read the whole library. LLM, that brain&#x27;s full name. GPT, one maker&#x27;s family name. Token, a bite of a word. Prediction, the one job underneath it all. And muse, the AI this channel teaches, the second one at your desk. 16 words in your pocket now, the full pocket, and not one of them is a stranger anymore. Your homework is tiny and you cannot get it wrong. Start day one today. That is the whole assignment. Ask a chatbot one question you already know the answer to and watch how it answers. Pick something simple, something friendly, something where you are sure of the answer before you ask. Then just notice. Notice the words arriving one by one. Notice the calm style. Notice that you understand what is happening now. You are not a beginner watching magic anymore. You are a graduate watching prediction and you know exactly what you are seeing. Day one today. That first small win is yours whenever you are ready and the rest of the week will be waiting, one gentle day at a time.</p></div></details>
+</article>
+<div class="pager"><a href="166-Press-Play-Start-Right-With-Muse-Muse-Use-Cases-Lesson-14.html">← Press Play, Start Right, With </a><a href="168-Daily-Podcast-With-Muse-Muse-Use-Cases-Lesson-14.html">Daily Podcast, With Muse | Mus →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
