@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Silent Assistant: The App That Tripled While Nobody Announced Anything | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>The Silent Assistant: The App That Tripled While Nobody Announced Anything | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-01</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0XA6CCfXPy4" title="The Silent Assistant: The App That Tripled While Nobody Announced Anything | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0XA6CCfXPy4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Learn Muse Special 讲 Muse 在没有发布会、没有官宣的情况下日活约一个月翻三倍，并逐项摆数字、标来源、给可信度分级。看点是解释增长为何「安静」：它长在人们已在用的应用里、从答问题变成办事，黑五周 agent 下单份额与次日留存率是关键证据。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>下载量破 2000 万（摩根大通引 Sensor Tower，Alexander Wang 本人转发）：前 1000 万用近 40 天，后 1000 万约 28 天；11/22 单日 60 万创纪录、登顶美国免费榜</li>
+<li>日活：Meta 10/21 基线约 250 万（美加），第三方估 10 月底约 270 万→11/22 当周约 860 万、SimilarWeb 估 11 月中约 1000 万；分级为第三方估计、未经 Meta 确认</li>
+<li>增长原因：Muse 不是新去处，而是进驻主屏应用、浏览器、收件箱，逐步从答题变成办事（购物结账、可审计的 Chrome agent、Instagram 私信助理）</li>
+<li>黑五周 Forter 商户网络内 AI agent 实际下单中 Muse 占 53%（Grok 19%、ChatGPT 18%），仅为单一网络数据</li>
+<li>Sensor Tower：上线 5 周时新用户次日回访率 73%，近 ChatGPT 同期两倍——下载可买，次日回访买不到</li>
+<li>作业：数一周内 Muse 主动找到你的次数，再对比你主动打开找它的次数</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5691 字</span></summary><div class="transcript"><p>Something fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth twenty-first twenty-second twenty-third twenty-fourth twenty-fifth twenty-sixth twenty-seventh twenty-eighth twenty-ninth thirtieth thirty-first thirty-second thirty-third thirty-fourth thirty-fifth thirty-sixth thirty-seventh thirty-eighth thirty-ninth fortieth forty-first forty-second forty-third forty-fourth forty-fifth forty-sixth forty-seventh forty-eighth forty-ninth fiftieth fifty-first fifty-second fifty-third fifty-fourth fifty-fifth fifty-sixth fifty-seventh fifty-eighth fifty-ninth sixtieth sixty-first sixty-second sixty-third sixty-fourth sixty-fifth sixty-sixth sixty-seventh sixty-eighth sixty-ninth seventieth seventy-first seventy-second seventy-third seventy-fourth seventy-fifth seventy-sixth seventy-seventh seventy-eighth seventy-ninth eightieth eighty-first eighty-second eighty-third eighty-fourth eighty-fifth eighty-sixth eighty-seventh eighty-eighth eighty-ninth ninetieth ninety-first ninety-second ninety-third ninety-fourth ninety-fifth ninety-sixth ninety-seventh ninety-eighth ninety-ninth hundredth [music] [bell] Something strange happened to the app this channel covers and almost nobody announced it. There was no keynote, there was no launch event, no countdown, no celebrity demo. And yet, by the best public tracking we have, the number of people using Muse every day roughly tripled in about a month. This is a learn Muse special and we are going to do this the way this channel always does it. The numbers on the table, the sources named, and the grades set out loud because this story is exactly the kind that gets exaggerated as it travels. The assistant grew in silence. The question is whether the growth is real. Start with the hardest number we have. Downloads of Muse have crossed 20 million since the September launch. That figure comes from a JP Morgan report built on Sensor Tower data and it reached the public because Meta&#x27;s own chief AI officer, Alexander Wang, posted the excerpt himself. The detail inside it matters more than the headline. The first 10 million downloads took nearly 40 days. The next 10 million took about 28. Growth did not slow down after launch week. It sped up. On November 22nd, Muse set its single day record, 600,000 downloads in one day. And on Sunday, it was the top downloaded free app in the United States ahead of ChatGPT and Claude. Downloads, though, are not users. A download is a door opening. What matters is who walks through it every day. And that is where this story gets quieter and more interesting. Meta&#x27;s own last word on daily use came on October 21st on the earnings call. More than 10 million people in the US and Canada had set up Muse and around a quarter of them used it on any given day. Call that roughly two and a half million daily users in mid-October from Meta itself. Meta has said nothing official about daily users since the trackers have. One research firm&#x27;s table covering the US and Canada puts average daily users at about 2.7 million in the last week of October and about 8.6 million in the week ending November 22. the same shape, climbing to roughly 10 million daily users by mid-November. Two independent counters, one direction. Daily use roughly tripled from late October to late November. Graded the way we grade everything here, reported from third-party estimates, consistent with Meta&#x27;s own October baseline, and unconfirmed by Meta. If Meta&#x27;s next report contradicts it, we will say so on this channel. So why did it grow without a launch? Because Muse did not arrive as a new place to go. It arrived inside places people already were. It showed up in the apps on the home screen, in the browser, in the inbox, and feature by feature it started doing jobs instead of answering questions. This channel has covered the steps one at a time, shopping that ends at a checkout, a Chrome agent you can audit, an assistant living in your Instagram messages. Then came the loudest quiet week of all. During Black Friday week, the fraud firm Forter tracked the orders AI agents actually placed across its merchant network, and Muse placed 53% of them, ahead of Grok at 19 and ChatGPT at 18. That is one network, not the whole market, and we grade it reported. But it says the thing the download chart cannot. People were not just installing this assistant, they were handing it their wallets. There is one more number, and it might be the one that explains the rest. Sensor Tower&#x27;s figures, reported when Muse was 5 weeks old, said 73% of new users came back the day after they installed it, nearly double the return rate ChatGPT managed at the same age. Downloads can be bought with advertising, a next-day return cannot. An assistant that gets opened every morning becomes furniture, unglamorous, unannounced, and very hard to dislodge. That is the real meaning of the word silent in this The loudest products in AI announced themselves. The ones that win the home screen just keep being there when the day starts. Your homework is a measurement, not an opinion. This week, count how many times Muse reaches you before you go looking for it. A suggestion, a summary, a finished errand, a reminder that lands at the right moment. Write the number down. Then once open the app on purpose and ask it for something you would normally do yourself and watch [snorts] how much of the job it finishes before it needs you. The gap between those two numbers, the times it found you and the times you had to find it, is the whole strategy in one page of notes. The assistant is not getting louder. It is getting closer.</p></div></details>
+</article>
+<div class="pager"><a href="103-Resumes-With-Muse-Muse-Use-Cases-Lesson-5.html">← Resumes, With Muse | Muse Use </a><a href="105-It-Tripled-While-Nobody-Watched.html">It Tripled While Nobody Watche →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

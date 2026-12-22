@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resumes, With Muse | Muse Use Cases Lesson 5 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Resumes, With Muse | Muse Use Cases Lesson 5</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-30</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0RnTsJHC9GY" title="Resumes, With Muse | Muse Use Cases Lesson 5" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0RnTsJHC9GY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Muse Use Cases 第5课：把上一课作业写下的朴素工作经历页，变成一页真实、易读的简历。核心规则是「翻译，不要编造」——只把行话译成招聘方能懂的结果语言，不升级头衔、不编数字和职责，薄弱处标记出来而不是填满。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>简历两种常见失败：只有头衔没有内容，或堆满没人信的 inflated 词；招聘方只问「这人到底能做什么、凭什么信」</li>
+<li>每份工作「最擅长的一件事」那一行，就是强简历的脊柱；检验标准是能否当面举出真实例子，举不出就删</li>
+<li>一页结构：姓名与联系方式（不写家庭住址）、两行目标岗位+匹配理由、工作经历新到旧、只写确认过的技能块</li>
+<li>太长就删最旧最薄的行，不要缩小字号；30秒能读完才算合格</li>
+<li>完成前三查：真实查（逐行对应真实经历）、陌生人查（让 Muse 以不懂行的招聘经理视角挑毛病）、目标查（顶部摘要对准具体岗位）</li>
+<li>作业：用真实经历跑一遍并做三查；另写一份家庭维修/小项目清单，为第6课做准备</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6406 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse Use Cases Lesson 5. In last lesson, you turn the fixed points of your day into a routine Muse holds for you, and your homework ended with a different page, your work history in plain lines. Each job you have held, roughly when you held it, and the one thing you got good at in each one. [clears throat] Get that page out. Today that honest page becomes a resume, not the job you had at 25 dressed up in bigger words, but the job you want next built from the work you have actually done. If you have not written the page yet, pause here and write it. 10 plain lines are enough to start, and this lesson works from that page and nothing else. Most resumes fail in one of two quiet ways. The first is the list of job titles with nothing under them. A title tells a stranger where you sat, not what you could do. The second is the opposite, a page inflated with words nobody believes, managed and spearheaded and synergized until the real work disappears under the decoration. Both fail for the same reason. Neither one answers the only question the person reading it is asking, which is what can this man actually do and how do I know? Your page already answers that question better than either failure does because you wrote down the one thing you got good at in every job. That line, job after job, is the spine of a strong resume. Today Muse helps you turn that spine into a clean page in order, in plain language, with nothing added that you cannot stand behind. Here&#x27;s the rule this whole lesson runs on. Translate, do not invent. A work history line like fixed whatever broke on the line 10 years is honest, and it is also written in shop language a hiring office may not read the way you mean it. Translation keeps the fact and changes only the clarity. The same line becomes diagnosed and production equipment faults, keeping a manufacturing line running 10 years. Nothing new was added. No title was upgraded, no number was invented, no duty appeared that was not already in your line. That is the line Muse is never allowed to cross in this lesson, and you will say so in the instruction itself. Muse drafts, you decide, and the test for every single line is simple. Could I explain this line out loud with a real example if someone asked me about it in a room? If the answer is no, the line comes out, no matter how good it sounds. Watch one pass on a real shaped page. A man hands Muse his work history exactly as he wrote it. Warehouse, 3 years, got good at keeping inventory straight when the system was wrong. Plant operator, 8 years, got good at catching faults early. Shift lead, 6 years, got good at training new hands and covering gaps. Then he adds the one thing this lesson needs that the page does not hold, the job he wants in his own words, something like a maintenance lead or a senior operator role, days if I can get it. The instruction is plain. Build a one-page resume from this work history for a maintenance lead or senior operator job. Translate each line into plain result language. Do not invent titles, dates, numbers, or duties. Where a line is thin, flag it instead of filling it. The pass comes back with a short summary at the top, his jobs in order with two or three translated lines under each and two flags. One flag is useful. His lead years list no result a reader can weigh. So Muse asks him for one real example instead of inventing one. One flag is a gap. The page gives rough years only. So the draft shows the years as he wrote them and leaves the exact dates for him to confirm from his own records, not from a guess. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. A resume at this stage of a working life earns its keep by being easy to read in 30 seconds. So this lesson uses a plain shape and keeps it. At the top, your name and the best way to reach you, phone and email, and no home address, because a draft does not need it, and a sent resume does not either. Under that, two lines only, the job you want, and the one sentence that says why your history fits it, built from your strongest got good at line. Then the jobs, newest first, each with its translated lines under it, most space going to the most recent work. Then a short skills block, only skills you named on your page or confirmed in the past, written as plain nouns a reader can scan. One page is the target, not a punishment. If the draft runs long, the fix is cutting the oldest, thinnest lines, never shrinking the type until nobody can read it. Muse can produce this shape from your page in one pass, keeping every line true as your 10 minutes, and it is the 10 minutes that make the page worth sending. A resume is not finished when it reads well. It is finished when it survives three checks, and this lesson ends the build with them. First, the truth check. Read every line out loud and name the real day, job, or example behind it, and cut any line you cannot. Second, the stranger check. Hand the page to Muse and ask, read this as a hiring manager who knows nothing about my trade. Tell me which lines are unclear and which claims have nothing under them. Fix what it flags by clarifying or cutting, never by adding claims. Third, the target check. Read the description of the job you actually want, once, and make sure the summary at the top of your page speaks to that job and not to a job in general. When the job changes, the summary changes, and the history does not. That is the whole maintenance job on a resume from here on. One true page, retargeted at the top whenever you need it. Keep the work history page with it because the page is the source, and the resume is only ever a translation of it. Your homework, and it sets up lesson six. First, run the pass on your real work history page this week, translated, not invented, flags answered, and cut every line you could not explain out with a real example. Second, run the three checks before you call the page finished, truth, stranger, and target. And keep the checked one-page version somewhere you can find it again. and this is the one to keep, down the household job list you already carry in your head. The repairs, the fixes, the small projects waiting at home in plain lines, one job per line with no prices and no dates yet. That list is where lesson six, honey do planning, begins. The list, priced, scheduled, and handled.</p></div></details>
+</article>
+<div class="pager"><a href="102-Learn-Muse---AI-Basics-What-AI-Actually-Is.html">← Learn Muse - AI Basics: What A</a><a href="104-The-Silent-Assistant-The-App-That-Tripled-While-Nobody-Annou.html">The Silent Assistant: The App  →</a></div>
+<footer>更新时间：2026-12-22 20:27 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
