@@ -7,7 +7,7 @@
 
 ## 概括
 
-这条 Short 聚焦 Muse Charm 刚开售后的销售表现，引用 Meta 的 Andrew Bosworth 的说法，称销量超出他的预期。简介还提到，据 Bloomberg 报道，重新设计的 Charm 已计划于 2027 年推出。
+短片讲 $299 的 Muse charm 本周开售，可夹在包或腰带上、指纹一按唤醒 Muse，而 Meta 已在规划 2027 年重新设计的继任者（且不止一款）。硬件负责人 Bosworth 称首日销量超出他的预期，这是让公司继续做下去的信号。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,10 @@
 
 ## 要点
 
-- Muse Charm 刚开售
-- Andrew Bosworth 称销量超出他的预期
-- 据 Bloomberg，重新设计版已计划于 2027 年推出
-- 本片是专题《The Muse Charm Just Launched. A New One Is Coming.》的要点短片
+- Muse charm 售价 $299，夹包/腰带，指纹按压唤醒
+- Bloomberg 报道：2027 年有重新设计版，Meta 在探索多个继任者
+- Bosworth 不公布销量，但称首日表现超出预期
+- 全新品类一代产品的超预期，是继续投入的信号
 
 ## 全文转写稿
 

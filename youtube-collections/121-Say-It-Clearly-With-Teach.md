@@ -7,7 +7,7 @@
 
 ## 概括
 
-这条短片完整列出一个好请求的构成，并强调说清楚后，同一个“大脑”也会给出不同的回答。它是 Learn Muse《AI Basics》第 4 集《Prompts: Talking So It Understands》的一部分。
+这条短视频用一个给新手狗主人的幼犬首周指南作示例，演示如何把提示词说清楚：指定角色、受众、素材、限制、篇幅、结构和语气。核心是发送前数清提示词的组成部分，并要求 AI 不清楚时先提问。
 
 频道：Learn Muse（@learn_muse）
 
@@ -15,10 +15,14 @@
 
 ## 要点
 
-- 好请求要说明是为谁而做、想要什么
-- 要交出相关材料
-- 要说明希望以何种形式返回
-- 要说明什么样才算好
-- 出自《AI Basics》第 4 集，主题是提示词沟通
+- 示例同时给出角色（耐心的老师）和受众（没养过狗、很忙的邻居）。
+- 提供喂食、睡眠和一个简单训练游戏的粗略笔记，并限定只用这些素材、不要吓人内容。
+- 明确输出要求：200词以内、短标题、语气温暖。
+- 若有不清楚之处，要求 AI 先问一个问题。
+- 自检五部分：谁、做什么、我有什么、如何返回、什么算好。
 
-> 转写稿待补（空间内尚未补齐）。
+## 全文转写稿
+
+Answer as a patient teacher write for a busy neighbor who has never owned a dog, a short guide to her first week with a new puppy. Here are my rough notes about feeding, sleep, and one simple training game. Use these and nothing scary. Keep it under 200 words, use short headings, and sound warm.
+
+A good answer reads like kind advice that takes one minute to read. If anything is unclear, ask me one question first. Count the parts, who, what, what I have, how it should come back, and what good looks like.

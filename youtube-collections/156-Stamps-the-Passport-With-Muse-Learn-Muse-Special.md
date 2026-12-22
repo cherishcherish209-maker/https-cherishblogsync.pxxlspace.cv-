@@ -21,4 +21,4 @@
 
 ## 全文转写稿
 
-[00:05] The rollout is real enough to download and quiet enough that the only announcement so far is the app itself. Until Meta publishes its own launch post, the correct label for all of these details is the same, not yet confirmed. If anything is on that list that you do not remember approving, turn it off.
+The rollout is real enough to download and quiet enough that the only announcement so far is the app itself. Until Meta publishes its own launch post, the correct label for all of these details is the same, not yet confirmed. If anything is on that list that you do not remember approving, turn it off.
