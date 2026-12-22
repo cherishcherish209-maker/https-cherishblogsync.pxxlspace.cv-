@@ -1,6 +1,6 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-22 20:27 CST
+更新时间：2026-12-22 20:39 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
@@ -14,9 +14,9 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 - [Muse Wonder Is Here — The Honest Breakdown (Wins, Losses, Price & The Catch)](youtube-collections/004-Muse-Wonder-Is-Here-The-Honest-Breakdown-Wins-Losses-Price-T.md)（2026-10-13）
 - [10 Use Cases You Haven't Thought Of | Beginning with Muse Ep. 3](youtube-collections/005-10-Use-Cases-You-Haven-t-Thought-Of-Beginning-with-Muse-Ep-3.md)（2026-10-13）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（386 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（387 条）
 
-追踪 86 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 87 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
 - [Julian Goldie SEO（@JulianGoldieSEO）](youtube-tracking/001-Julian-Goldie-SEO-JulianGoldieSEO.md)（2026-12-22）
 - [Anqiqii（@anqiqii9879）](youtube-tracking/002-Anqiqii-anqiqii9879.md)（2026-12-22）
