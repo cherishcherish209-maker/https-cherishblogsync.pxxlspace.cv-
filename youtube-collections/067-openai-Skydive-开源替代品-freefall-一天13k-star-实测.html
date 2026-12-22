@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>openai Skydive 开源替代品，freefall ，一天13k star ，实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>openai Skydive 开源替代品，freefall ，一天13k star ，实测</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-16</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/U9rjWcKWWVM" title="openai Skydive 开源替代品，freefall ，一天13k star ，实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=U9rjWcKWWVM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技实测 OpenAI Skydive 的开源平替 freefall：软件免费、模型可自接（OpenAI/Claude/Gemini/OpenRouter/本地模型，甚至可用 ChatGPT 会员），开源一天多 GitHub 已 1.3 万多 star。用默认便宜模型（Gemini 3.1 Flash-Lite 一档）与 Skydive 背后的 Terra 模型各做五道题（即时命令、查维基、指路模式、填网页报名表、玩扫雷），结论是目前还不顺畅、与官方差距大：简单网页小活能帮忙，复杂任务靠不住，想真干活仍建议官方版。</p>
+<p>频道：三少科技（@san-shao）</p>
+<p>收集日期：2026-12-16</p>
+<h2>要点</h2>
+<ul>
+<li>freefall 由本机「大脑」看屏幕问模型 + 菜单栏小程序执行点击打字组成，有演练/后台（默认，不动真鼠标）/接管（真鼠标键盘）/指路（只画圈箭头）四种模式；本身免费，只付模型费，作者称是 Skydive 发布当晚用 Skydive 约 30 分钟做出来的。</li>
+<li>安装需绕过 macOS 未验证拦截（系统设置隐私与安全性里强制打开），首次六步设置：选模型、数据外发告知（屏幕/语音/当前软件文字会发给模型商，可开私密模式只交一个软件）、给麦克风/辅助功能/屏幕录制三权限等；只有 OpenRouter key 时云端转文字用不了，中文语音要下载本地 Whisper。</li>
+<li>实测翻车点：即时滚动命令显示完成但 Safari 页面没动；默认模型查维基把网址接错、跳到百度凑出答案（9.8 米每二次方秒）却没打开词条，换 Terra 后 26 秒半干净完成且零确认；指路模式答对但圈画偏一行。</li>
+<li>填报名表：默认模型跑进访达把文件夹改名成「freefall 报名表」（确认弹窗被作者的自动点击脚本全点了，提醒确认不能闭眼点）；开私密模式只交 Safari 后两分钟只对一项，换 Terra 左右分屏后约对四项、未提交——同题 Codex 与 DeepSeek 此前都是满分。</li>
+<li>扫雷（16×16、40 雷）：后台模式点了 98 下网页计数仍为 0，点击根本没进网页；接管模式真点进去了但踩雷、差一面旗，47 秒后自行收工未通关。</li>
+<li>试用建议：别用默认模型至少换 Terra 档；打开私密模式只交要用的软件；只有 OpenRouter key 时几乎每步都要点确认，想少问需再给安全检查配一个模型（如 OpenAI key）。目前仅 0.2 版、作者仍在更新。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6549 字</span></summary><div class="transcript"><p>（注：该视频暂无字幕，以下为本地语音识别转写，可能有同音错字，如 freefall 被识别为 Free4、Skydive 等专名以标题为准。）</p><p>[00:00] 大家好 欢迎来到三哨科技</p><p>[00:02] 之前我们讲过OpenAI的Skydive</p><p>[00:04] 跟TrackGPD说句话</p><p>[00:05] 它就能帮你操作Mac</p><p>[00:07] 可惜只有Pro会员能用</p><p>[00:09] 一个月100美元起义</p><p>[00:10] 很快就有人做了一个开源的评计</p><p>[00:12] 叫Free4 自由落体</p><p>[00:14] 软件本身免费 模型随便接</p><p>[00:16] 作者说它是在Skydive发布当晚</p><p>[00:19] 用Skydive自己花了大概30分钟做出来的</p><p>[00:23] 开源才一天多</p><p>[00:24] Github上已经13000多颗心</p><p>[00:26] 光今天就涨了快6000 非常猛</p><p>[00:29] 所以这期我们就把它装到Mac上实测一下</p><p>[00:32] 看看用起来到底怎么样</p><p>[00:33] 先用它默认的便宜模型</p><p>[00:35] Gemma 3.1 Flashlight</p><p>[00:37] 做不好再换成Skydive背后的模型</p><p>[00:40] GPD 6.1TB</p><p>[00:41] 我出了五道题 从简单到难</p><p>[00:44] 即时命令 查维基百科</p><p>[00:46] 指路模式 填网页报名表</p><p>[00:48] 还有玩扫雷</p><p>[00:49] 后两道和之前DeepSync对比</p><p>[00:51] Codex内期是同一道题</p><p>[00:53] 正好放在一起比</p><p>[00:54] 前面先带大家从下载到设置好</p><p>[00:56] 后面再上题 先剧透一点</p><p>[00:58] 第四题 我让他填一张网页报名表</p><p>[01:01] 他却跑进了我电脑的访达</p><p>[01:03] 把一个文件夹的名字改成了F4报名表</p><p>[01:06] 还有扫雷</p><p>[01:06] 他说自己点了98下</p><p>[01:08] 网页上一下都没点到</p><p>[01:12] 3.4分两块</p><p>[01:14] 一个在本机跑的大脑</p><p>[01:15] 负责看屏幕</p><p>[01:16] 问模型下一步该做什么</p><p>[01:18] 一个菜单篮小程序</p><p>[01:19] 负责真的去点 去打字</p><p>[01:21] 模型随便接</p><p>[01:22] OpenAI Cloud</p><p>[01:24] Gemma9 OpenRata</p><p>[01:25] 本机跑的模型也行</p><p>[01:27] 甚至可以直接用你的ChatGBT会员</p><p>[01:29] 不用API Key</p><p>[01:30] 他有四种模式</p><p>[01:31] 演练模式</p><p>[01:32] 只告诉你他要点了</p><p>[01:34] 什么都不点</p><p>[01:34] 后台模式是默认的</p><p>[01:36] 他在后台操作</p><p>[01:37] 你的鼠标不动</p><p>[01:38] 结果模式直接用你的真鼠标</p><p>[01:41] 针键盘要在设置里专门打开</p><p>[01:43] 指路模式</p><p>[01:44] 他不动手</p><p>[01:45] 只在屏幕上画圈</p><p>[01:47] 画箭头教你</p><p>[01:48] 价格上</p><p>[01:49] F4本身不要钱</p><p>[01:50] 你只付模型的钱</p><p>[01:51] 装之前</p><p>[01:52] 我先把他的代码翻了一遍</p><p>[01:54] 没发现可疑的东西</p><p>[01:55] 安装包是Gatab自动构建的</p><p>[01:57] 有构建证明</p><p>[01:58] 我下载的这一个教验码也对得上</p><p>[02:03] 打开仓库页</p><p>[02:04] 右边点Releases</p><p>[02:06] 往下拉</p><p>[02:07] 点这个Free4的DMG安装包</p><p>[02:10] Savage会问要不要允许下载</p><p>[02:11] 点允许</p><p>[02:13] 下好之后</p><p>[02:14] 双击把Free4拖进应用程序</p><p>[02:19] 然后打开它</p><p>[02:22] 第一次打开</p><p>[02:23] Mac会拦下来</p><p>[02:24] 说没办法验证</p><p>[02:25] 点完成</p><p>[02:26] 千万别点丢到废纸楼</p><p>[02:28] 打开系统设置</p><p>[02:29] 进隐私与安全性</p><p>[02:31] 拿到最下面</p><p>[02:32] 这里写着以主党Free4</p><p>[02:34] 点强制打开</p><p>[02:36] 再点一次强制打开</p><p>[02:37] 输入电脑密码就装好了</p><p>[02:42] 第一次打开</p><p>[02:43] 要走六步设置</p><p>[02:45] 第一步</p><p>[02:45] 选模型</p><p>[02:46] 可以用ChartGBT会员</p><p>[02:48] OpenAI的Key</p><p>[02:49] 别家的Key</p><p>[02:50] 或者完全在本机跑</p><p>[02:51] 我选别家的OpenRouter</p><p>[02:54] 默认模型就是</p><p>[02:55] Gemline 3.1 Flashlight</p><p>[02:57] 天后Key</p><p>[02:57] 它会存进Mac的钥匙串</p><p>[02:59] 第二步</p><p>[03:00] 它会老老实实告诉你</p><p>[03:01] 哪些东西会发出去</p><p>[03:03] 你的屏幕 语音</p><p>[03:04] 当前软件里的文字</p><p>[03:06] 都会发给OpenRouter</p><p>[03:08] 这里还能选私密模式</p><p>[03:09] 只把一个软件交给它</p><p>[03:11] 第三步</p><p>[03:11] 给三个权限</p><p>[03:12] 麦克风</p><p>[03:13] 辅助功能</p><p>[03:14] 屏幕录制</p><p>[03:15] 屏幕录制打开以后</p><p>[03:16] 要退出重开一次</p><p>[03:18] 重开以后</p><p>[03:19] 三项就全部允许了</p><p>[03:21] 第四步</p><p>[03:22] 教你怎么跟它说话</p><p>[03:24] 按住Ctrl加空格</p><p>[03:25] 说完松开</p><p>[03:26] 不过只有OpenRouter的Key</p><p>[03:28] 默认的云端转文字</p><p>[03:29] 用不了</p><p>[03:30] 想说中文</p><p>[03:31] 要在设置里下载本机的Wisper</p><p>[03:33] 这次我就直接打字</p><p>[03:35] 第五步</p><p>[03:35] 讲模式</p><p>[03:36] 还有两条安全规则</p><p>[03:38] 连按两下ESC</p><p>[03:39] 所有操作马上停</p><p>[03:41] 发消息</p><p>[03:42] 删东西</p><p>[03:43] 买东西</p><p>[03:44] 付钱</p><p>[03:44] 输密码之前</p><p>[03:46] 它都会先问你</p><p>[03:47] 最后一步</p><p>[03:48] 它会在一个</p><p>[03:49] 练习用的小程序里演示一遍</p><p>[03:51] 自己输入名字</p><p>[03:52] 点搜索</p><p>[03:54] 你的鼠标</p><p>[03:55] 全程移动不动</p><p>[03:57] 这只玩</p><p>[03:58] 它就呆在菜单栏里</p><p>[03:59] 在任何软件里按Shift</p><p>[04:01] Cmd加空格</p><p>[04:02] 就能叫出它</p><p>[04:05] 第一题最简单</p><p>[04:06] 即使命令</p><p>[04:07] 将往下滚放大</p><p>[04:08] 这种英文短命令</p><p>[04:09] 不用问模型</p><p>[04:10] 官方说</p><p>[04:11] 一毫秒左右就能执行</p><p>[04:13] 我让它往上滚</p><p>[04:14] 再往下滚</p><p>[04:16] 它都打了勾</p><p>[04:17] 显示0秒完成</p><p>[04:19] 可是你看Safari</p><p>[04:20] 页面一动没动</p><p>[04:21] 它说做完了</p><p>[04:22] 其实什么都没发生</p><p>[04:26] 第二题</p><p>[04:27] 查维基百科</p><p>[04:28] 我让它在Safari里打开中文维基</p><p>[04:30] 搜自由落体</p><p>[04:31] 再告诉我</p><p>[04:32] 自由落体加速度</p><p>[04:33] 大约是多少</p><p>[04:34] 一开始跑</p><p>[04:35] 屏幕上就冒出这么一个小要玩</p><p>[04:37] 倒计时几秒</p><p>[04:38] 后面两个按钮</p><p>[04:39] 取消和现在</p><p>[04:41] 看起来像是倒计时一到</p><p>[04:43] 就自动执行</p><p>[04:44] 其实正好反过来</p><p>[04:45] 倒计时走完没人点</p><p>[04:46] 它就不做了</p><p>[04:47] 任务直接停</p><p>[04:48] 而且只配了OpenRota的key</p><p>[04:50] 它的安全检查</p><p>[04:51] 只能用本机的简单规则</p><p>[04:54] 打字要问</p><p>[04:54] 点击也要问</p><p>[04:55] 几乎每一步都要你点现在</p><p>[04:58] 为了不用一直守着</p><p>[04:59] 我写了个小脚本</p><p>[05:00] 要玩一出来</p><p>[05:01] 就自动帮我点现在</p><p>[05:02] 先看默认模型</p><p>[05:05] 它把网址接在了旧网址后面</p><p>[05:08] 后来干脆把自由落体打进地址栏</p><p>[05:12] 跳到了百度的搜索结果</p><p>[05:13] 17秒后</p><p>[05:15] 它回答大约9.8米每20方秒</p><p>[05:18] 答案是对的</p><p>[05:19] 可维基尺条</p><p>[05:20] 它根本没打开</p><p>[05:21] 然后换成Terra</p><p>[05:24] 一换模型</p><p>[05:25] 它会重新弹窗</p><p>[05:26] 告诉你</p><p>[05:27] 屏幕现在要发给OpenAI的模型</p><p>[05:29] 你同意了才继续</p><p>[05:31] 同一道题</p><p>[05:31] 它打开维基</p><p>[05:32] 在维基自己的搜索框里搜</p><p>[05:34] 进了尺条</p><p>[05:35] 读出答案</p><p>[05:36] 26秒半一次确认都没谈</p><p>[05:38] 同样答对</p><p>[05:39] 一个要了一大圈</p><p>[05:40] 一个干干净净</p><p>[05:41] 还有一个小坑</p><p>[05:42] 它会把截图放进剪贴板</p><p>[05:44] 你原来复制的东西就被覆盖掉了</p><p>[05:49] 第三题</p><p>[05:49] 换成指路模式</p><p>[05:51] 用的还是默认模型</p><p>[05:52] 在维基页面上</p><p>[05:53] 我问它</p><p>[05:54] 想把网页上的字放大一点</p><p>[05:56] 应该点哪里</p><p>[05:59] 两秒半</p><p>[05:59] 它就回答了</p><p>[06:00] 点右边外观里的大</p><p>[06:02] 答对了</p><p>[06:03] 屏幕上还画了个圈</p><p>[06:04] 写着点击此处</p><p>[06:06] 不过圈画偏了一行</p><p>[06:08] 圈在了标准上</p><p>[06:09] 它自己不点</p><p>[06:10] 我照着点了</p><p>[06:10] 大字就变大了</p><p>[06:11] 不放心</p><p>[06:12] 让AI动手的时候</p><p>[06:13] 这个模式挺好用</p><p>[06:17] 第四题</p><p>[06:18] 难一点</p><p>[06:18] 给它一张截图</p><p>[06:19] 上面是报名信息</p><p>[06:21] 让它把实相内容填进网页报名表</p><p>[06:23] 再提交DeepSeek对比Codex那期</p><p>[06:26] 用的就是这道题</p><p>[06:27] Codex 2分钟</p><p>[06:28] DeepSeek将近9分钟</p><p>[06:30] 两边都是满分</p><p>[06:31] 默认模型先上</p><p>[06:34] 它用预览打开了截图</p><p>[06:36] 然后就跑进了访达</p><p>[06:37] 在简硬的一个缓存文件夹里</p><p>[06:40] 它选中一个文件夹</p><p>[06:41] 按回车</p><p>[06:43] 把名字改成了F4报名表</p><p>[06:46] 接着还想把另一个文件改名成一串网址</p><p>[06:50] 被系统拦了下来</p><p>[06:53] 还好访达人撤销</p><p>[06:54] 我马上把名字改了回来</p><p>[06:56] 说句公道话</p><p>[06:57] 这次也怪我</p><p>[06:58] 他每一步其实都问了</p><p>[06:59] 是我的小脚本</p><p>[07:01] 全替他点了现在</p><p>[07:02] 所以这个确认</p><p>[07:03] 真的不能闭着眼睛点</p><p>[07:05] 从这以后</p><p>[07:06] 我打开了私密模式</p><p>[07:07] 只把Savari交给他</p><p>[07:08] 别的软件他看不到也碰不到</p><p>[07:11] 再跑一次</p><p>[07:12] 两分钟时间到</p><p>[07:12] 他停了</p><p>[07:14] 姓名栏里填了一串生日加名字</p><p>[07:16] 手机号空着</p><p>[07:17] 实相里只对了一个城市</p><p>[07:19] 换Terra</p><p>[07:20] 一开始我把截图和报名表放在两个标签页</p><p>[07:23] 他来回切了一分多钟</p><p>[07:24] 一直没看清截图</p><p>[07:25] 我只好连按两下ESC</p><p>[07:27] 把它停了</p><p>[07:28] 后来左右摆成两个窗口</p><p>[07:30] 他才看着见</p><p>[07:31] 他填对了姓名、手机号、姓别</p><p>[07:34] 还有场次、生日、城市</p><p>[07:36] T序、尺码这些没填对</p><p>[07:38] 备注写了两遍</p><p>[07:39] 最后也没提交</p><p>[07:40] 两分半</p><p>[07:41] 实相对了大约四相</p><p>[07:45] 最后一题</p><p>[07:46] 扫雷</p><p>[07:47] 16×16</p><p>[07:48] 40个雷</p><p>[07:49] 要玩到通关</p><p>[07:50] 这条题</p><p>[07:51] Codex 2分钟</p><p>[07:52] Deep Seek不到4分钟都通关了</p><p>[07:54] 默认模型连表单都填不好</p><p>[07:56] 这题我直接上Terra</p><p>[07:57] 他在后台模式下点了87秒</p><p>[07:59] 一共点了98下</p><p>[08:00] 每一下都显示以点击</p><p>[08:02] 可是你看网页上的技术</p><p>[08:04] 点击0</p><p>[08:05] 后台模式的点击根本没进网页</p><p>[08:08] 最后他自己也承认</p><p>[08:09] 没办法继续</p><p>[08:10] 没有通关</p><p>[08:11] 那就换接管模式</p><p>[08:13] 让他用针鼠标</p><p>[08:14] 这个要先在设置的安全液里打开</p><p>[08:18] 注意</p><p>[08:18] 接管模式下</p><p>[08:19] 你一碰鼠标</p><p>[08:20] 它就停</p><p>[08:21] 我第一次交完任务</p><p>[08:22] 顺手动了一下鼠标</p><p>[08:24] 它0.4秒就停了</p><p>[08:26] 第二次我把手拿开</p><p>[08:29] 这回是针点进去了</p><p>[08:32] 可没点几下就踩了雷</p><p>[08:34] 重开到第二局</p><p>[08:35] 前后一共点了15下</p><p>[08:37] 差了一面骑</p><p>[08:38] 47秒后</p><p>[08:39] 他说扫雷还没完成</p><p>[08:40] 就自己收工了</p><p>[08:44] 最后看种杖</p><p>[08:45] 默认的Flashlight</p><p>[08:46] 简单题能凑出答案</p><p>[08:48] 表单只对了一项</p><p>[08:50] 还在访达里乱改名</p><p>[08:51] Terra好不少</p><p>[08:52] 查资料又快又干净</p><p>[08:54] 表单对了一小半</p><p>[08:56] 扫雷没玩下去</p><p>[08:57] 我的看法是</p><p>[08:58] 这个仓库目前用下来</p><p>[08:59] 还不是很顺畅</p><p>[09:01] 跟官方的Skydive比</p><p>[09:02] 功能差的其实还挺大</p><p>[09:04] 简单的网页小伙</p><p>[09:06] 他能帮上忙</p><p>[09:07] 复杂一点的</p><p>[09:08] 现在还靠不住</p><p>[09:09] 同样的两道题</p><p>[09:10] Codex和DeepSick都是满分</p><p>[09:13] 最感兴趣的话</p><p>[09:14] 可以去试玩一下</p><p>[09:15] 但如果真想上手干活</p><p>[09:17] 我还是建议用官方的</p><p>[09:18] 如果你想试试</p><p>[09:19] 我有三个建议</p><p>[09:21] 第一</p><p>[09:21] 别用默认模型</p><p>[09:22] 至少换成Terra这一档</p><p>[09:24] 第二</p><p>[09:24] 打开私密模式</p><p>[09:26] 只把要用的那个软件交给他</p><p>[09:28] 第三</p><p>[09:28] 只有OpenRouter的key</p><p>[09:30] 几乎每一步都要你点</p><p>[09:32] 想让他少问</p><p>[09:33] 就再给安全检查配一个模型</p><p>[09:35] 比如OpenAI的key</p><p>[09:36] 好在他免费开源</p><p>[09:38] 现在才0.2版</p><p>[09:39] 作者今天还在更新</p><p>[09:41] 过几个月</p><p>[09:42] 说不定就是另一个样子</p><p>[09:43] 免费</p><p>[09:44] 但要你手指点的freefall</p><p>[09:45] 和一个月100美元的skydive</p><p>[09:47] 你选哪个</p><p>[09:48] 评论区聊聊</p><p>[09:49] 我是三少科技</p><p>[09:50] 我们下期见</p></div></details>
+</article>
+<div class="pager"><a href="066-CLIProxyAPI-CPA-ChatGPT-Codex-部署与使用指南-低价账号及短信验证攻略.html">← CLIProxyAPI（CPA）+ ChatGPT(Code</a><a href="068-重制版-Saily美国手机号申请教程-首年每月不到四块钱-可长期持有的美国手机号-免费接收短信-实测可以绑定GPT-可注.html">【重制版】Saily美国手机号申请教程 | 首年每月不到四块 →</a></div>
+<footer>更新时间：2026-12-22 11:03 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
