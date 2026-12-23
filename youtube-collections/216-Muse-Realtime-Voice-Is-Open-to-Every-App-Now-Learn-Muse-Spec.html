@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse Realtime Voice Is Open to Every App Now | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Muse Realtime Voice Is Open to Every App Now | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-17</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/OdD791t4KEI" title="Muse Realtime Voice Is Open to Every App Now | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=OdD791t4KEI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期特别节目讲 Meta 于 2026 年 12 月 17 日通过 Meta Model API 向开发者开放 Muse Realtime Voice——就是 Muse 应用内同款语音模型 Muse-Realtime-Voice-1.0，每分钟 2 美分，并与 LiveKit、Pipecat 同步上线。它是端到端语音到语音模型，响应几百毫秒、等待时长可调，遇到需要推理或工具的请求会异步委派给开发者自己的智能体或 Meta 的 Muse 文本模型，同时输出双边转写稿。节目也提醒：基准分是上限、尚无独立实测、200 多种声音的权利细则未明，且会话应从服务器发起以保护 API 密钥。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>开放方式：2026-12-17 经 Meta Model API 上线，模型名 Muse-Realtime-Voice-1.0，首发伙伴 LiveKit 与 Pipecat，有公开文档、配方与 cookbook</li>
+<li>架构：语音到语音直通不经文本中转，跑在 Cosmos 实时推理平台，响应几百毫秒；开发者可设停顿等待 200–1000 毫秒，单条 websocket 会话、首条消息定全部配置，含按键说话模式</li>
+<li>委派机制：语音模型只管对话，需推理/工具时异步委派——客户端委派给自家智能体，或服务端委派给 Meta 的 Muse 文本模型（如 Muse Ember）；对话不中断，并附双边转写稿可审计</li>
+<li>声音与语言：200 多种预设声音可用指令设定人设、风格与策略，会话中途可换指令、载入历史；训练覆盖 70 多种语言，11 种经充分验证（含普通话）；API 仅音频，不含 Muse 通话的动画头像</li>
+<li>价格与边界：2 美分/分钟按秒计费、沉默也计、单会话上限 60 分钟，委派的思考另按 token 计；Artificial Analysis 估算约 $1.41/小时输入音频、指数 87 分，但为最强后端测得且无独立实测；会话须从自家服务器发起以免泄露 API 密钥</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8740 字</span></summary><div class="transcript"><p>Learn Muse. The voice you have been talking to inside Muse just went on the market. Not the app, the voice itself. Meta now rents it to any developer who wants their own app to hold a spoken conversation at 2 cents a minute. So, the next app you open that talks back like a person with patience, timing, and a personality someone chose on purpose might be running Muse under the hood. Stay with me because this changes what Muse is. It stops being only the assistant you talk to and becomes the voice other people&#x27;s products can be built on. Here is what happened. On December 17th, 2026, Meta opened Muse Realtime Voice to developers through the Meta Model API. It is a speech-to-speech model, and it is not a side project. Meta&#x27;s own research post says this is the same model that already powers voice conversations inside Muse. The one handling millions of conversations between people and their Muse. Until this month, you could not buy it at any price. There was no developer version and no API had even been announced. Now there is a model name Muse-Realtime-Voice-1.0. Public documentation and two launch partners, LiveKit and Pipecat, the frameworks a lot of voice apps are already built on. TechCrunch&#x27;s headline for the launch says it in one line. Meta&#x27;s Muse wants to be the voice of your app. And notice the pattern because it is the same one this channel covered yesterday with Muse Image 2 and Muse Video 2. Meta builds a model for its own products first, proves it there, and then opens the door to every developer at once. Two design choices make this more than a voice skin. First, it is speech-to-speech. Your voice goes in and a spoken reply comes out without the conversation being flattened into text and rebuilt at every step, which is where older voice systems picked up their lag and their robotic timing. Meta says responses land in a few hundred milliseconds running on Cosmos, its realtime inference platform, and the developer chooses how long the model waits after you stop talking before it answers. Anywhere from 200 to 1,000 milliseconds. So a thoughtful pause does not get trampled. A session runs over a single websocket connection and everything is set in the first message. The model, the instructions, the voice, how turns work, and who does the delegated work. There is even a push-to-talk mode for apps that want turns controlled by hand. Second, and this is the clever part, the voice model knows what it is not. It holds the conversation and when a request needs real reasoning or a tool, it delegates. With client-side delegation, the work goes to your own agent in your own app and your tools, policies, and workflow stay exactly as they are. With server-side delegation, a Muse text model that Meta runs does the work through the responses API. Muse Ember when speed and cost matter more than depth. And the API can even draft the delegation instructions from your tool descriptions. Either way, the delegation is asynchronous, which is a formal way of saying the voice keeps talking with you while the thinking happens in the background. Instead of going silent and leaving you staring at a spinner, you also get a transcript of both sides of the conversation as part of the output. On top of that engine sits a casting department. There are more than 200 preset voices to choose from, and the developer steers the persona with written instructions, personality, speaking style, wording, even application policies. Meta&#x27;s own demos for this include a Socratic science tutor, a tabletop game master, and a no-nonsense assistant, which tells you the intended range. It is not one voice with a pitch slider. The developer guide lists every voice with its language and a short description. So, casting works the way casting should. You read the character notes. You pick the one that fits your product. And if the product changes its mind next season, the same page lets a developer swap the voice without touching the brain behind it. New instructions can be applied mid session and take effect on the following turns, and developers can load conversation history from earlier sessions. So the voice in an app can pick up where you left off instead of meeting you fresh every time. And it speaks more than English. The model was trained on more than 70 languages with 11 extensively verified and recommended for building today. English, Spanish, French, German, Italian, Portuguese, Mandarin, Japanese, Korean, Hindi, and Malay. One honest boundary. The API is audio only. The animated avatar you see on a Muse call comes from a separate model that is not part of this release. So what shows up first? Start with the number that decides it. A voice front end that used to take a small team a season of stitching is now a connection, a voice choice, and a page of instructions. Think about every agent that already works in text and sounds like a robot the moment it opens its mouth. The old way to give it a voice was a three-part stitch. One service to transcribe, the agent in the middle, another service to speak with brittle glue code holding the timing together. This release deletes the stitch. A support agent that could already check your account can now hold the call itself and delegate the lookup mid-sentence. A tutoring app gets the Socratic tutor from Meta&#x27;s own demo page. A game gets a game master who can keep character for an hour. None of that needed a new brain. It needed a voice that could keep up with the brain that already existed. And that is precisely the shelf this model sits on. Meta is also removing every excuse not to try it. The launch ships with written recipes and a public cookbook of working examples. And because LiveKit and Pipecat carry it from day one, it drops into the voice stacks developers already run instead of demanding a rebuild. Even the transcript of both sides, the part that sounds like bookkeeping is a product feature. A spoken agent that produces its own written record is one a business can audit, search, and trust with real customers. Now, the numbers, because Meta clearly wants this fought on price. The voice costs 2 cents per minute of session time, metered per second for as long as the session stays connected, silence included, with sessions capped at 60 minutes. Do the small math. A 10-minute call costs 20 cents a voice, even if half of it was you thinking in silence. And the thinking, you delegate bills separately at the Muse model&#x27;s normal token rates. Run the all-in math the way artificial analysis measures it and you landed about $1.41 per hour of input audio. 120 of voice plus about 21 cents of Muse Ember tokens. And on their speech-to-speech index, the model scored 87, cheaper than every model that scored higher. Meta is pitching that directly against Google&#x27;s Gemini Live and OpenAI&#x27;s GPT Live, which sit in higher cost tiers. Two honest labels on the scoreboard. The 87 was measured with the strongest ember backend switch to max and launch week benchmarks are a ceiling, not a promise. Your mileage in your app with your users is the number that counts. So what should you actually believe today? Believe the opening itself. A model Meta would not sell at all this month is now a documented priced developer product with real partners. And that is a genuine change, not a demo. Believe the architecture because delegation and adjustable timing are checkable in the public docs. Hold the rest at arms length for now. There are no independent hands-on tests of the API beyond the benchmark suites yet. The fine print on the 200 voices, including what rights a developer gets to a voice a product becomes known by, is not spelled out in the launch material. The docs are blunt about one security point worth repeating. Whatever opens the connection holds your API key. So sessions are meant to start from your server, not from a stranger&#x27;s phone. And a per second meter that runs during silence means an idle session left open is a bill quietly growing. So the 60-minute cap is a mercy as much as a limit. None of that cancels the story. It just prices your excitement correctly. Your homework. Build the smallest talking thing you can using Meta&#x27;s developer guide or one of the launch partners. Stand up one voice session. Pick one of the 200 voices. Write it one short persona instruction and give it exactly one job it has to delegate, like looking something up or checking a list. Then watch the two scenes this special taught you to watch. Does it answer too fast and cut across a natural pause? And can you hear the moment the conversation hands work to the brain behind it? Tell us in the comments what you built, which voice you cast, and where the seams showed. The most honest first build wins the week.</p></div></details>
+</article>
+<div class="pager"><a href="215-Gemini-Helium-1-50-a-Million-In-Titanium-30-Out-and-a-Backgr.html">← Gemini Helium: $1.50 a Million</a><a href="217-免费VPN推荐-每月100GB免费流量-非限时试用-最高50Mbps-欧美节点-晚高峰4K实测不卡顿.html">免费VPN推荐！每月100GB免费流量，非限时试用！最高50 →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

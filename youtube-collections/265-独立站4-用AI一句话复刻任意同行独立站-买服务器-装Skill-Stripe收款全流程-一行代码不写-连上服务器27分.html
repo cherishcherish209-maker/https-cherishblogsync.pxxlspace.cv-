@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立站4｜用AI一句话复刻任意同行独立站：买服务器、装Skill、Stripe收款全流程，一行代码不写，连上服务器27分钟网站上线 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>独立站4｜用AI一句话复刻任意同行独立站：买服务器、装Skill、Stripe收款全流程，一行代码不写，连上服务器27分钟网站上线</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-16</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/sPtexO5ujkI" title="独立站4｜用AI一句话复刻任意同行独立站：买服务器、装Skill、Stripe收款全流程，一行代码不写，连上服务器27分钟网站上线" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=sPtexO5ujkI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者演示用 AI 一句话复刻同行独立站的全流程：买 Hostinger KVM2 服务器（送一年域名）、在 Claude 总控装“独立站复刻”Skill、把同行网址发给 Claude，27分钟在自己服务器上搭出带首页/分类/商品/购物车/后台的商城。之后用聊天换店名、上架自己的砂锅、下架原站商品，绑域名开 HTTPS，再接 Stripe 先沙盒测试、后换正式密钥收款，全程不写一行代码。</p>
+<p>频道：站长三月（@zhanzhang3yue）</p>
+<p>收集日期：2026-12-18</p>
+<h2>要点</h2>
+<ul>
+<li>前提：装好 Claude Code、注册好 Stripe（前几期讲过），本期只做搭站与收款</li>
+<li>服务器选 Hostinger KVM2（2核/8G/100G，录制时黑五24个月每月51.99，价格以页面为准），系统选 Ubuntu 24.04 LTS，送一年免费域名，需在两周内邮箱验证</li>
+<li>Skill 相当于操作手册：Claude 用真浏览器抓同行站商品/价格/图片/样式，服务器装开源商城，先评估再抓；示例站1000多商品网址去重约一半，先抓60个、360多张图约13分钟，12项自检通过，中断说“继续”可续跑</li>
+<li>复刻后必须换成自己的店名、Logo、图片文案和商品，顶别人牌子会被投诉、收款账户易被封；后台在域名后加 /admin，可改商品、规格、库存与上下架</li>
+<li>顺序要点：先绑域名并开 HTTPS 再接 Stripe，否则付款通知到不了、订单一直显示未付款；Stripe 先用沙盒 PK/SK 密钥测试下单，再确认换正式密钥，密钥只发给自己电脑上的 Claude</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5195 字</span></summary><div class="transcript"><p>【语音识别转写：原视频无字幕轨，个别词句可能识别有误，如“Cloud”为“Claude”、“玉米”为“域名”、“Hosinger/HOSTING”为“Hostinger”、“榴栏器”为“浏览器”、“电名”为“店名”】</p><p>[00:00] 用AI复刻任意网站的独立站 可以收款看中哪个同行的网站 把网址发给Cloud它就照着这个站的样子 在你自己的服务器上搭一个商城出来这个卖锅的网站 就是我照着一个同行官网复刻的首页分类 商品页 购物车 后台都有从连上服务器到网站能打开 27分钟商品换成我自己的杀锅 接上Stripe顾客下单 直接刷卡复款 整个站我一行带马没写先看一下成品 打开网站 首页大图 分类 商品 都是我自己的点进一个商品 选颜色 选尺寸 加入购物车去结账 填地址 下面就是Stripe的付款框 填卡号付款</p><p>[00:45] 复完回到Stripe后台 这一笔马上就能看到商城后台里 也多了一张新订单这就是今天我们要从零做出来的东西我打造的是一个系列的课程 看完让你能把自己的货卖到海外重点是不依赖任何平台 所有的流量都往自己的独立占颖客户都在自己手里 其他的设美只是工具 大家加油做这个要先装好Cloud Code 注册好Stripe这两样前面几期我都从头讲过了 链接放在简介里还没弄的先去看那几期 所以今天直接走到最后一步把站搭起来 把钱收进来今天的操作都在Cloud总控里做它是我做的Cloud Code 桌面板 简介里也有</p><p>[01:30] 剩下的就是一个你想照着做的网站网址找一个你喜欢的同行就行 还有一台海外服务器这个我们现在就去买服务器你可以把它理解成一台放在海外一直开着的电脑你的网站以后就住在这上面你自己的电脑关了 网站照样开着我这里用的是Hosinger 页面是中文的服务器和域名在一个地方就能买起打开简介里 我的链接它会直接跳到套餐与价格这一页价格下面有一个绿色的推荐码引用说明折扣已经带上了 顶上这一排 点VPS主机这里有4档 KVM1 KVM2 KVM4 KVM8我们选KVM2 两个CPU内核 8G内存 100G硬盘</p><p>[02:15] 我就是在这一档上把整个流程从头到尾跑通的KVM1配置最低 我没在上面测过KVM4和KVM8配置更高 作为一个占用不上 多花钱我录的时候正赶上黑五促销 KVM2买24个月每个月51.99 促销期间价格一直在变以你打开时页面上的维准 往下拉一点以包含在所有套餐中 这里写着免费玉米一年买服务器送一个玉米回到KVM2 点选择套餐 进到购物车第一个是周期 就是买多久 默认是24个月点开还有一个月和12个月 时间越长 每个月越便宜下面这一行 绿色的好消息本次订单可获振一年免费玉米右边订单在要里免费玉米</p><p>[03:00] 购买后选择是零元域 隐私保护也是零元如果你是第一次在后信者买东西订单在要里还会多一行20%的推广又会引用这是走我链接带上的折扣这三种周期我都切过 都送一年玉米我建议选12个月或者24个月 每个月更便宜正好这是我帮别人搭的独立站 就买了两年下面这个每日备份 默认不够 不用够再往下选择一个服务器位置 点开下拉框你的客户在哪就选哪 做美国市场就选美国再往下选择操作系统第一个标签普通操作系统 点油奔去这时候弹出一个框 版本默认是26.04这里要改一下 点开下拉 选Ubuntu 24.04 LTS</p><p>[03:46] 这个版本我用skill从头到尾跑通过然后点确认 注意 第一次点确认可能只是把下拉框收起来看到Ubuntu这个格子变成紫色 才是选上了都选好了 点右边紫色的继续第一次买 会先让你注册账号可以用谷歌github一键登录也可以填邮箱和密码注册 电话可以不填下面那个接收音效消息的gou不用gou我直接点了谷歌登录 一下就好了接下来是账单地址名字和信 谷歌账号会自动带出来居住国家默认是美国 我改成了中国改完以后周内一个就没有了地址就直接写我国内的地址城市 油边罩的田 电话田加86的手机号</p><p>[04:33] 点继续 到了付款第一种是银行卡 填卡上的名字卡号到期的月和年 还有卡背面的三位安全码第二种是paypal在网下有一组写着一个工作日里面有allipay china国内的朋友用支付宝 选他就行付款款会跳到一个祝贺你的页面点立即开始不点他也会到去时自动进去进到服务器的设置向导第一页问您的vps应该放在哪里这里已经带出了刚才选的美国机房直接点继续第二页是保护您的vps第一格是跟密码 也就是服务器的root密码要求是12到50个字符有大写 小写 数字 再加一个符号符号只能用页面上列出来的那几个</p><p>[05:19] 最省事的办法点下面的生成墙密码再点右边的复制按钮把它存到你寄密码的地方旁边的显示可以看也有没有存对下面的ssh密钥是另一种登录服务器的方式这里选不要添加ssh密钥就行Cloud后面会自己弄在下面两个go安装2e软件扫描器和安装dalker管理器都不用go 需要的东西Cloud会自己装点 设置 vps页面上写大约需要3分钟离开页面也会接着装下面问你要不要通知 点哪个都行我这次一分半就好了出来您的vps已准备就绪下面这一行root后面的数字就是服务器的ip把这个ip和刚才的密码寄下来等会要交给Cloud</p><p>[06:04] 接着零域名就在这个卡片上点击去免费域名说一个你想要的名字能免费领哪些后维点查看所有选项就能看到以你页面上列出来的为准我用的是张张声乐点tack点选择免费扩展下面这一行写着免费持续一年零元 点它 再点下一步确认页上写着第一年免费下面小字是明年的去非假点获取域名下页是域名的所有者信息大部分是从帐单地址自动带过来的只有地区 州 或省这一个是空的要自己选一下列表是英文的我选的是北京下面保存为默认联系人资料默认沟者不用管 点注册注册好底下有一条</p><p>[06:49] 绿色的以成功创建DNS记录点继续页面上还会提醒你两周之内要去邮箱验证打开你的邮箱找到hosting发来的这封virtify有email点里面的virtifyemail按钮看到有email is verified就验证好了这一步别忘了过了期限没验证域名会出问题回到后信之后台会谈一个问卷问你要拿服务器做什么点跳过就行接下来打开Cloud总控先装一个skillskill是什么呢你就把它理解成给Cloud一本操作手册Cloud会写代码但它不知道做一个独立战要走哪几步哪里有坑我自己作战踩过的坑还有每个坑怎么解决</p><p>[07:34] 都写进了这个skill里按control加shift加k打开技能面板再点技能库装基础技能往下找到独立战复刻点安装按钮变成卸载就说明已经装好了不用下载压售包也不用敲命令回到主界面点左边的新建项目名字随便起我这里叫我的独立战再点选择目录找个文件夹放他点创建项目一个战一个项目以后要改这个战就回到这个项目里了点新绘画然后输入一句话帮我复刻这个网站后面贴上网纸回车他先问你是只要展示页面还是要带商品购物车的商城我们要卖货选商城</p><p>[08:19] 然后他要服务器的IP和密码就是刚才Holstin的后台的那两个直接发给他他用密码登录一次就换成密要登录这个skill不会保存你的密码连上以后服务器上要用的东西他自己一次装好我这次只用了半分钟趁他干活我说一下他是怎么干的你的电脑上Cloud会打开一个榴栏器去那个网站把商品 价格 图片页面样式一页一页抓下来服务器上他装一套现成的开源商城系统Cloud在中间当搬运工把抓到的东西整理好一件一件放进商城他不会一上来就开干会先给你一份评估这个站有多少商品</p><p>[09:04] 能抓多少哪里可能卡住我照着做的这个站网站地图里有1000多个商品网址同一个商品不同颜色算了好几个去掉重复大概一半他问我全部要还是先抓一部分我让他先抓60个看效果有的网站有防护普通程序去抓会被拦所以他用的是真榴栏器像人一样去看电脑上弹出来的那个榴栏器窗口别关碰到人机验证就按提示自己点一下他再接着走60个商品抓了13分钟左右颜色 尺寸 价格 图片都带过来了这个站还不让服务器直接下载图片Cloud自己发现了换成用你电脑上的榴栏器把图片下载下来再传上去最后60个商品</p><p>[09:49] 360多张图片一张没丢他还会自己上去验一遍首页 分类 搜索选规格 加购物车后台登录12项全部通过才算完中间要是断了也不用慌跟他说一句 继续他会从断的地方接着跑从连上服务器到网站能打开我这次一共用了27分钟这完以后他会把网站地址后台地址后台的账号密码一起告诉你别光听他说好了自己上去点一遍首页能不能打开分类能不能点进去商品能不能选颜色尺寸加进购物车在登进后台看看商品是不是都在现在这个站电名 Logo 商品</p><p>[10:34] 用的还都是原站的只能自己看效果要拿来做生意得全部换成你自己的而且还是聊天第一句把电名换成站长3月他会把 Logo 上的字网页标题 页角一起换掉我这次两分半钟就换好了第二句上架我的商品然后把商品图片拖进来告诉他名字价格有哪些颜色尺寸我上了四口自己的砂锅他把商品建好图片传好还自己挨个打开商品页试了一遍能不能加进购物车第三句把原站的商品全部下架原站那60个商品就从前台消失了只剩我自己的四口锅这里的下架不是删除以后想恢复也是一句话的事想换首页大图就说首页大图</p><p>[11:19] 换成这张再拖一张图进来想改价格也是一句话这口锅改成多少钱我照着做的是台湾官网所以这个店的价格是新台币你照着美国的网站做价格就是美元这里提醒一句图片和文案一定要换成你自己有权用的顶着别人的牌子做生意会被投诉首款账户也很容易被封聊天改最省事但后台你也得会用平时上心改价看库存都在这里后台地址就是你的网址后面加斜杠Edmine账号密码Cloud做完的时候已经给你了左边点商品店里所有商品都在这再瘦的 下架的都能看到点进一个商品左边最上面是基本信息商品名称 SKU 价格</p><p>[12:06] 描述分类 直接改下面媒体是商品图片点上传就能换图 加图颜色尺寸在最下面的规格里点添加规格就能再加一个颜色或者尺寸右边商品状态启用就是上架停用就是下架刚才让Cloud下架原站商品 改的就是这一项右边库存管理库存选是填上数量库存状态选有货还是缺货改完点最下面的保存前台刷新就能看到要上新商品左边点新商品照这几栏填一遍就行电话好的再绑上自己的域名在HOSING的领的域名有个省市的地方它已经自动把域名指到了你这台服务器上你可以回到HOSTING的后台</p><p>[12:52] 左边点域名找到这个域名进到DNS NameSever下面的记录里类型是A的那一行内容就是你服务器的IP在WWW的那一条也一起加好了说明已经指好了页面上写着生效要15分到24小时我这次十几分就能打开了然后回到总控跟Cloud的说把域名绑上后面跟上你的域名它会把域名接到网站上再把HTTPS伸进好我这次一分半钟浏览器输入你的域名打开的就是你自己的站了地址栏前面有一把销售最后一步让顾客能在你的站上付钱注意这一步要放在绑完域名以后做因为stripe收到钱以后</p><p>[13:38] 要通过你的域名通知商城没有域名订单就一直显示没付款打开stripe后台先切到沙盒也就是测试环境里面的钱都是假的专门用来试点开发人员再点API密钥这里有两把钥匙一把是可发布密钥开头是PK一把是私密密钥开头是SK两把都点旁边的复制按钮回到总控跟客奥说帮我把stripe接上然后把两把钥匙贴给他他十几秒就接好了结账也多出一个信用卡付款付款通知也一起配好了接着他会自己下一笔测试单用stripe的测试卡付款再去核对两边的记录我这次一分钟跑完上城里多了一张订单状态是一付款stripe那边这笔也是付款成功</p><p>[14:23] 我们自己也可以试一下去网站挑个商品加购物车结账卡号填stripe给的测试卡号日期填以后的任一天付款回到stripe沙盒的后台这笔已经到了上城后台也多了一张以付款的订单点进这张订单顾客买了什么收获地址付没付款都在这要发货就点创建发货单测试没问题就换成正式的两把钥匙同样跟Cloud说一句stripe换成正式密钥它会先跟你确认一句从现在起顾客付的是真钱你说确认它才换从这一刻起顾客在你站上付的钱就是真钱了先进到你的stripe余额里怎么设成自动体现到银行卡上一期讲过</p><p>[15:08] 密钥只发给你自己电脑上的Cloud千万不要发给任何人好 一个独立站就这样做完了买一台服务器在Cloud总控里装上独立站复刻这个skill给它一个网址它把商城搭起来我们再用聊天换成自己的店名商品绑上域名接上stripe从网站到收钱全程没有写一行代码hosting的链接Cloud总控前面几期Cloud和stripe的视频我都放在简介里了需要的朋友自取有什么问题评论区留言感谢观看</p></div></details>
+</article>
+<div class="pager"><a href="264-2026最新实操-甲骨文云-Oracle-Cloud-注册-免费获取VPS-保姆级VPN节点搭建教程.html">← 2026最新实操！甲骨文云(Oracle Cloud)注册+</a><a href="266-DeepSeek-V4-1-Flash-1214-重磅发布-免费开源-实力究竟怎么样-一起来实测下-附最新模型下载-本地.html">DeepSeek V4.1 Flash 1214 重磅发布！ →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

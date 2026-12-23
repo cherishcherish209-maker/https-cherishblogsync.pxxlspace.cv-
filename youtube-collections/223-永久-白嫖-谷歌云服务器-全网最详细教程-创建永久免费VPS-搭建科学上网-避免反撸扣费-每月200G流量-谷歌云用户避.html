@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>永久“白嫖”谷歌云服务器 | 全网最详细教程 | 创建永久免费VPS | 搭建科学上网 | 避免反撸扣费 | 每月200G流量 | 谷歌云用户避坑指南 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>永久“白嫖”谷歌云服务器 | 全网最详细教程 | 创建永久免费VPS | 搭建科学上网 | 避免反撸扣费 | 每月200G流量 | 谷歌云用户避坑指南</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-20</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/CLHEzmUixI0" title="永久“白嫖”谷歌云服务器 | 全网最详细教程 | 创建永久免费VPS | 搭建科学上网 | 避免反撸扣费 | 每月200G流量 | 谷歌云用户避坑指南" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=CLHEzmUixI0" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者破天演示按谷歌云官方免费层政策开一台永久免费 VPS，并顺便用新用户 90 天 300 美元试用赠金建一台付费 VPS 搭建代理节点。内容覆盖注册绑卡与验卡扣款、免费/付费实例配置、防火墙放行、sing-box 一键脚本、静态 IP 管理，以及预算提醒、查账单、申请退款和关闭结算账号，重点提醒避免试用结束后被反撸扣费。（注：该视频无字幕轨道，转写稿由语音识别生成，个别词有识别误差。）</p>
+<p>频道：SofM Blog（@sofmblog）</p>
+<p>收集日期：2026-12-21</p>
+<h2>要点</h2>
+<ul>
+<li>注册绑卡：无痕模式进谷歌云，地址用俄勒冈州免税地址生成器；付款需实体 Visa/Mastercard（作者称谷歌云不支持虚拟卡，推荐中行/招行外币借记卡）；验卡或出现 50 美元预授权冻结（一周左右解除、不实际扣费），或需先付 30 美元预付款（关闭结算账号后一到两周退回）</li>
+<li>永久免费实例配置：区域选俄勒冈州，E2-micro（2核1G），Ubuntu 24.04 x86，30GB 标准永久性磁盘，无备份，勾选允许 HTTP/HTTPS，外部 IPv4 用临时，网络服务层级改成标准以享每月 200GB 免费出站流量，取消勾选可观测性</li>
+<li>付费实例与防火墙：费用先从 90 天 300 美元试用赠金扣、不手动升级不扣卡；区域推荐洛杉矶或港/台/韩/日，E2 默认配置、Debian 13、20GB，可预留静态 IP；在 VPC 防火墙建入站+出站两条规则，目标所有实例、范围 0.0.0.0/0、全部协议端口允许</li>
+<li>搭建代理节点：网页端 SSH 连接后 sudo -i 切 root，用老王 sing-box 的 SSH 综合工具一键脚本，依次更新系统、开启 IPv4 优先、开启 BBR 加速，再安装 sing-box，复制订阅链接导入代理软件测延迟；之后 SSH 里输入 sb 可查看节点信息</li>
+<li>防扣费收尾：静态 IP 先在实例里改回临时、再到 IP 地址页释放闲置静态地址（删实例后同样可释放）；预算提醒可设 0.2 美元但仅邮件通知、不会自动停机；试用期别提前升级，升级前先关付费 VPS 并释放静态 IP；停用时先申请预付款退款、再关闭结算账号</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6605 字</span></summary><div class="transcript"><p>（注：该视频无字幕轨道，以下为语音识别生成的全文转写稿，个别词有识别误差。）</p><p>[00:00] 大家好 我是破天</p><p>[00:01] 這期視頻帶大家吃透谷歌雲</p><p>[00:04] 教你按官方政策開一台永久免費的VPS</p><p>[00:08] 順便用三個月試用額度建一台付費VPS</p><p>[00:12] 從註冊榜卡、驗卡扣款</p><p>[00:14] 到搭建代理解點、管理靜態IP</p><p>[00:17] 再到設置帳單提醒、查看帳單</p><p>[00:20] 申請推款和關閉結算賬號</p><p>[00:23] 整套流程一次講透</p><p>[00:24] 本期用到的所有鏈接都在視頻簡介</p><p>[00:27] 廢話有點多我們開始戳</p><p>[00:30] 打開瀏覽器點擊右上角三個點</p><p>[00:35] 開啟無痕模式</p><p>[00:38] 進入谷歌雲官網</p><p>[00:42] 頁面上可以看到</p><p>[00:44] 立即開啟使用</p><p>[00:46] 獲取三個月免費的300美元證金</p><p>[00:49] 點擊免費開始使用</p><p>[00:53] 輸入你的谷歌郵箱</p><p>[00:56] 點擊下一步</p><p>[00:59] 繼續下一步</p><p>[01:02] 這裡如果有通行密要就點繼續登錄即可</p><p>[01:05] 沒有的話點擊試試其他方式</p><p>[01:10] 選擇輸入你的密碼</p><p>[01:14] 填好密碼後點擊下一步</p><p>[01:20] 國家或地區這裡顯示的</p><p>[01:22] 就是你當前網絡環境所在的國家</p><p>[01:25] 直接點擊同意並繼續</p><p>[01:29] 添加姓名和地址框點一下</p><p>[01:32] 資料類型組織改成個人</p><p>[01:37] 法定名稱保持默認就行</p><p>[01:39] 下面的地址信息</p><p>[01:41] 我們可以用美國免稅州地址生成器</p><p>[01:46] 瀏覽器輸入美國地址生成器網址</p><p>[01:49] 打開頁面</p><p>[01:50] 免稅州地址選擇俄勒岡州</p><p>[01:55] 點擊生成免稅地址</p><p>[01:57] 我們一次將接到地址</p><p>[02:00] 门牌号</p><p>[02:02] 城市</p><p>[02:04] 州</p><p>[02:06] 游边</p><p>[02:08] 前入对应位置</p><p>[02:10] 确认无误后点击保存</p><p>[02:12] 接下来重点讲一下付款方式</p><p>[02:20] 点击添加付款方式</p><p>[02:22] 这里提示需要一张必众支持美元的银行卡</p><p>[02:26] 意思就是说你需要添加一张Visa或者Mastercard的卡</p><p>[02:30] 五个云是不支持虚拟卡的</p><p>[02:33] 网上教你用虚拟卡的都是赚用金的无一例外</p><p>[02:37] 这里我们可以办一张实体的Visa或万事达卡</p><p>[02:41] 比如说中行Visa信用卡</p><p>[02:44] 中行万事达借机卡</p><p>[02:46] 招行全币种Visa信用卡</p><p>[02:49] 招行万事达借机卡都可以</p><p>[02:51] 这些卡同样也可以用来注册</p><p>[02:54] 甲果文云和亚马逊云</p><p>[02:56] 国内申请外币借机卡非常简单</p><p>[02:59] 直接在银行APP上申请即可</p><p>[03:02] 来我就拿招行万事达借机卡来演示</p><p>[03:05] 选择添加信用卡或借机卡</p><p>[03:09] 输入银行卡后</p><p>[03:11] 银行卡有效期和CVV</p><p>[03:13] 点击保存卡</p><p>[03:18] 再点击免费开始试用</p><p>[03:20] 验卡扣款这一步</p><p>[03:27] 我用了三个谷歌邮箱来测试</p><p>[03:30] 遇到了两种情况</p><p>[03:31] 先说第一种情况</p><p>[03:33] 提交时银行通常会收到一笔50美金的</p><p>[03:36] 预售权冻结通知</p><p>[03:38] 系统用来验证卡片是否有效的</p><p>[03:41] 临时核验</p><p>[03:42] 不会实际扣费</p><p>[03:44] 通常一周左右会自动解除</p><p>[03:46] 再说第二种情况</p><p>[03:47] 系统会要求支付30美金的一次性预付款</p><p>[03:51] 必须马上付款才能开始试用</p><p>[03:54] 这笔钱不用担心</p><p>[03:55] 等试用结束或者不想用了</p><p>[03:58] 直接关闭结算账号就会退货</p><p>[04:00] 通常一到两周到账</p><p>[04:02] 下面我分别演示两种情况</p><p>[04:04] 第一种情况</p><p>[04:05] 我们点继续</p><p>[04:06] 银行卡立马会给你发通知</p><p>[04:08] 提示50美金预售权冻结</p><p>[04:11] 等一周左右就给你解除了</p><p>[04:13] 我们看到页面显示正在免费试用</p><p>[04:15] 这就说明已经注册成功了</p><p>[04:18] 再看第二种情况</p><p>[04:19] 点击确定</p><p>[04:23] 页面显示您的免费试用待处理</p><p>[04:26] 我们点付款</p><p>[04:29] 再点立即支付</p><p>[04:32] 按提示付款就行了</p><p>[04:34] 接下来是创建实力</p><p>[04:41] 我们会开两个虚拟机</p><p>[04:43] 一个永久免费的</p><p>[04:44] 一个付费的</p><p>[04:45] 我们直接开始吧</p><p>[04:47] 点击左上角三条横杠</p><p>[04:51] 找到comput engine</p><p>[04:52] 选择虚拟机实力</p><p>[04:57] 第一次进来点一下启用API</p><p>[04:59] 等它加在完</p><p>[05:02] 我们先创建一个永久免费的实力</p><p>[05:05] 点击创建实力</p><p>[05:07] 名称这里随意填改不改都可以</p><p>[05:10] 区域选择俄勒岡州</p><p>[05:17] 可用区保持默认</p><p>[05:20] 机器配置保持默认的E2</p><p>[05:25] 机器类型选择E2</p><p>[05:27] micro</p><p>[05:29] 也就是两核一G的配置</p><p>[05:31] 其他不用动</p><p>[05:34] 接着选择操作系统和存储空间</p><p>[05:37] 点更改</p><p>[05:40] 这里选择系统的话可以选择无般图或者迪班</p><p>[05:45] 这里我选择无般图</p><p>[05:48] 版本选择无般图24.04</p><p>[05:51] 选择X86 AMD64</p><p>[05:56] 磁盘类型选择标准永久性磁盘</p><p>[06:00] 大小改成30GB</p><p>[06:02] 然后点击选择</p><p>[06:04] 点击数据保护</p><p>[06:06] 选择无备份</p><p>[06:09] 再到网络这里</p><p>[06:11] 勾选允许HTTP和HTPS流量</p><p>[06:15] 往下滑找到网络接口</p><p>[06:17] 点开</p><p>[06:19] 继续往下滑</p><p>[06:21] 外部IPV4地址这里</p><p>[06:23] 保持默认的临时即可</p><p>[06:25] 网络服务层级</p><p>[06:27] 这里改成标准</p><p>[06:29] 每月就有200GB的免费出占流量</p><p>[06:32] 再点可观测性</p><p>[06:35] 取消勾选</p><p>[06:37] 永久免费的VPS就配置完成了</p><p>[06:40] 直接点击创建</p><p>[06:42] 实力启动后</p><p>[06:45] 会给我们提供内网的IP地址</p><p>[06:48] 和公网的IP地址</p><p>[06:53] 接下来我们创建一个付费的VPS</p><p>[06:56] 点击创建实力</p><p>[06:58] 名称一样随意填</p><p>[07:00] 区域这里</p><p>[07:01] 如果想选美国</p><p>[07:02] 优先推荐洛杉矶</p><p>[07:04] 如果追求速度</p><p>[07:05] 可以选亚太地区的</p><p>[07:07] 香港,台湾,韩国,日本</p><p>[07:09] 这里我以香港为例</p><p>[07:11] 可用区保持默认</p><p>[07:13] 机器配置保持默认的E2就够用了</p><p>[07:17] 机器类型默认师</p><p>[07:21] E2,M2和4G</p><p>[07:23] 直接默认就行</p><p>[07:25] 来到操作系统和存储空间</p><p>[07:28] 刚才免费实力选了Ubuntu</p><p>[07:30] 我这里就选Db</p><p>[07:33] 版本选择Db13即可</p><p>[07:36] 磁盘类型保持默认</p><p>[07:39] 大小改成20GB</p><p>[07:42] 点击选择</p><p>[07:44] 数据保护这里</p><p>[07:45] 同样选择5倍份</p><p>[07:47] 网络这里</p><p>[07:48] 勾选允许HTTP和HTPS流量</p><p>[07:52] 找到网络接口</p><p>[07:54] 外部IPV4地址</p><p>[07:57] 保持默认临时也可以</p><p>[07:59] 选择</p><p>[08:00] 如果想使用靜台IP,就选预留靜台IP地址</p><p>[08:05] 名称随意填,点击预留</p><p>[08:09] 关于怎么释放靜台IP,我后面会讲到</p><p>[08:13] 可观测性这里,取消勾选</p><p>[08:16] 全部选好后,可以看到右侧的每月估算费用</p><p>[08:20] 新用户注册后有90天300美元的免费试用赠金</p><p>[08:25] 费用会先从这里面扣,不手动点击升级账号就没事,放心用</p><p>[08:29] 确认没问题,点击创建</p><p>[08:38] 创建实例时,我们只放行了HTTP和HTTPS,其余端口默认拦截</p><p>[08:45] 下面我们创建入站和出站两条防火墙规则</p><p>[08:49] 开放全部端口,点左上角三条横杠</p><p>[08:53] 找到VPC网络,选择防火墙</p><p>[09:00] 点击创建防火墙规则,名称输入近站</p><p>[09:07] 流量方向保持默认的入站即可</p><p>[09:11] 目标改为网络中的所有实例</p><p>[09:16] 来源IPV4范围,输入0.0.0.0,斜槓0</p><p>[09:24] 协议和端口选择全部允许,点击创建</p><p>[09:33] 接着我们再添加防火墙出站规则,点击创建防火墙规则</p><p>[09:40] 名称输入出站,流量方向改为出站</p><p>[09:46] 目标改为网络中的所有实例</p><p>[09:53] 目标IPV4范围,输入0.0.0.0,斜槓0</p><p>[10:00] 协议和端口选择全部允许</p><p>[10:03] 点击创建即可</p><p>[10:07] 防火墙规则就创建好了</p><p>[10:10] 直接点击这里的SSH连接</p><p>[10:20] 弹出窗口后点允许</p><p>[10:26] 就能通过网页端连上我们的VPS了</p><p>[10:29] 首先我们获取Root全线输入SoodoKongkang i</p><p>[10:34] 回车</p><p>[10:35] 搭建代理节点</p><p>[10:36] 推荐使用老王的SIMBOX一键脚板</p><p>[10:39] 打开项目页面往下滑</p><p>[10:44] 找到SSH综合工具</p><p>[10:49] 复制脚本</p><p>[10:51] 回到中端粘贴</p><p>[10:53] 回车</p><p>[10:56] 进去之后第一步输入2更新系统</p><p>[11:00] 等待一两分钟</p><p>[11:05] 完成后回车</p><p>[11:06] 第二步设置IPV4优先</p><p>[11:09] 输入10系统工具</p><p>[11:11] 回车</p><p>[11:12] 再输入10</p><p>[11:14] 回车</p><p>[11:15] 输入1</p><p>[11:16] 开启IPV4优先</p><p>[11:18] 回车</p><p>[11:19] 设置好后回车</p><p>[11:21] 再输入0返回左菜单</p><p>[11:23] 第三步</p><p>[11:24] 开启BBL加速</p><p>[11:26] 输入5回车</p><p>[11:28] 再输入20回车</p><p>[11:32] 再输入99退出脚本</p><p>[11:35] 接下来我们输入1看一下</p><p>[11:38] 都没问题</p><p>[11:39] 回车</p><p>[11:41] 输入12回车</p><p>[11:43] 输入2回车</p><p>[11:45] 再输入1安装SIMBOX</p><p>[11:48] 这里稍等片刻</p><p>[11:56] 安装好后往上滑</p><p>[11:58] 复制订阅链接</p><p>[12:00] 倒入到代理软件</p><p>[12:02] 我们先测一下延迟</p><p>[12:04] 看到都有延迟数值</p><p>[12:08] 说明节点都可以正常使用了</p><p>[12:10] 接着我们再打开IP检查工具看一下</p><p>[12:15] 如果在操作的时候</p><p>[12:16] 窗口突然弹出爆错</p><p>[12:18] 直接点击重视</p><p>[12:20] 再重新点一次授权</p><p>[12:25] 进来之后一样先输入</p><p>[12:26] sudo空格杠i</p><p>[12:28] 回车切到root</p><p>[12:30] 接着输入K回车</p><p>[12:32] 就能回到SSH综合工具箱了</p><p>[12:35] 如果之后想查看节点信息</p><p>[12:38] 打开SSH</p><p>[12:43] 先回到root</p><p>[12:45] 接着输入SB回车</p><p>[12:48] 再输入5回车</p><p>[12:52] 就能看到节点信息了</p><p>[12:56] 接下来我们讲一下</p><p>[12:58] 怎么释放和添加静态IP</p><p>[13:01] 前面创建复费VPS的时候</p><p>[13:03] 我们预留了一个静态IP</p><p>[13:05] 那要怎么把它释放掉呢</p><p>[13:07] 点击虚拟机实力</p><p>[13:10] 点上方的修改</p><p>[13:13] 往下找到网络接口</p><p>[13:17] 找到外部IPV4地址</p><p>[13:19] 把它从静态改成零时</p><p>[13:22] 再点击保存</p><p>[13:27] 接着我们返回</p><p>[13:30] 在顶部SOSRAN输入IP地址</p><p>[13:32] 并点进去</p><p>[13:35] 沟选刚才那条静态IP</p><p>[13:38] 点击上方的释放静态地址</p><p>[13:40] 确认点击释放</p><p>[13:44] 这样就把静态IP释放掉了</p><p>[13:47] 还有一种情况</p><p>[13:48] 如果你已经把实力删除了</p><p>[13:50] 没法再去修改设置</p><p>[13:52] 操作也一样</p><p>[13:53] 直接在顶部搜索框</p><p>[13:55] 搜索IP地址</p><p>[13:57] 点进去</p><p>[13:59] 沟选那条静态IP地址</p><p>[14:00] 选择选择一条闲置的静态IP</p><p>[14:02] 再点击释放静态地址确认就可以了</p><p>[14:05] 关于添加静态IP前面创建复费VPS的时候已经演示过了</p><p>[14:12] 这里再说一下怎么把已有的临时IP改成静态IP</p><p>[14:16] 点击VPS</p><p>[14:19] 找到外部IPV4地址</p><p>[14:22] 点一下零时</p><p>[14:24] 选择下面的预留静态IP地址</p><p>[14:27] 点击预留</p><p>[14:29] 最后再点下方的保存就可以了</p><p>[14:42] 试用期结束后不升级会自动停机</p><p>[14:45] 这里直接跳过即可</p><p>[14:47] 如果打算升级帐号继续白嫖</p><p>[14:50] 最好是个预算提醒</p><p>[14:52] 不过它只发邮件通知</p><p>[14:54] 不会自动停机</p><p>[14:55] 升级后记得平时多留意邮箱</p><p>[14:58] 点左上角三个横杠</p><p>[15:00] 进入结算</p><p>[15:07] 点前往关联的结算帐号</p><p>[15:09] 找到预算和上线</p><p>[15:16] 点新建</p><p>[15:23] 选择仅提醒</p><p>[15:29] 名称随意</p><p>[15:32] 点下一步</p><p>[15:34] 范围不用动直接下一步</p><p>[15:39] 预算提醒输入0.2</p><p>[15:42] 再点下一步</p><p>[15:44] 操作这里也不用动</p><p>[15:48] 直接点完成就搞定了</p><p>[15:57] 三个月试用期结束后</p><p>[15:59] 如果你</p><p>[16:00] 你打算升级账号</p><p>[16:01] 平时就要留意一下账单</p><p>[16:03] 怎么查看谷歌云账单呢</p><p>[16:05] 点击左上角的三条横杠</p><p>[16:07] 找到结算</p><p>[16:09] 点击前往关联的结算账号</p><p>[16:13] 进去之后点左侧的报告</p><p>[16:16] 这里看到的就是本月的费用</p><p>[16:21] 我们点一下时间范围</p><p>[16:23] 选择年初至今</p><p>[16:24] 点应用</p><p>[16:26] 就能看到这一年下来</p><p>[16:28] 一共花了0.02美元巨款了</p><p>[16:32] 如果到期后打算停用</p><p>[16:34] 也记得及时处理结算账号</p><p>[16:37] 点击上面的概览</p><p>[16:41] 点击结算模式</p><p>[16:45] 如果你一开始有预付款</p><p>[16:47] 这里就会出现申请退款的选项</p><p>[16:49] 直接点击申请退款</p><p>[16:51] 申请退款要等一两周</p><p>[16:53] 就会收到退款了</p><p>[16:54] 退款后再点击管理结算账号</p><p>[16:58] 点击关闭结算账号</p><p>[17:01] 输入关闭</p><p>[17:03] 再点关闭结算账号就完成了</p><p>[17:06] 最后再提醒大家</p><p>[17:10] 免费三个月试用期间</p><p>[17:12] 别急着提前升级账号</p><p>[17:14] 等试用期结束</p><p>[17:16] 打算继续用的时候</p><p>[17:17] 直接照着我前面创建</p><p>[17:19] 永久免费vps的步骤操作就行</p><p>[17:22] 不过升级之前</p><p>[17:23] 记得先把付费的vps关掉</p><p>[17:26] 把静态ip也释放干净</p><p>[17:28] 避免产生不必要的扣费</p><p>[17:30] 如果这期视频对你有帮助</p><p>[17:32] 麻烦点个赞</p><p>[17:33] 顺手点个关注</p><p>[17:35] 我是波天</p><p>[17:36] 我们下期见</p></div></details>
+</article>
+<div class="pager"><a href="222-Your-Muse-Just-Got-a-Social-Life-Muse-Network-Is-Live-Learn-.html">← Your Muse Just Got a Social Li</a><a href="224-Gemini-Notebook-Agent-OS-Changes-Everything.html">Gemini Notebook + Agent OS Cha →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

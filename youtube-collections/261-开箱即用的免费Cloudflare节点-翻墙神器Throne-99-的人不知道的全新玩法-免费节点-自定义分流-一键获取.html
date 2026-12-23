@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-18</span><span>节点/代理/IP</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/39ESG5PYBlU" title="开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=39ESG5PYBlU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍基于 sing-box 内核的代理软件 Throne，它内置 Cloudflare WARP 免费节点，无需注册、部署 Pages 或优选 IP，一键生成 WireGuard 与 MASQUE 两种协议的节点即可使用。作者实操了下载安装、生成并逐个添加 WARP 节点、测速启动，再导入机场订阅，并用远程路由配置加 GeoSite 规则集做自定义分流，让 YouTube、Google、AI 等流量走不同节点。结论是免费节点适合刷视频、推特或作备用，AI、跨境等对 IP 要求高的场景仍应搭配机场或自建节点，且 Throne 的菜单与分流设置门槛较高。</p>
+<p>频道：阿尔忒弥斯实验室（@artemislab_tech）</p>
+<p>收集日期：2026-12-18</p>
+<h2>要点</h2>
+<ul>
+<li>Throne 是 Nekoray/Nekobox 的后续项目，核心为 sing-box（可按需调用 xray），官网与 GitHub 均可下载；macOS 无签名需终端移除隔离标记或用 Homebrew 安装</li>
+<li>一键获取免费节点：新建配置档选 WireGuard 或 MASQUE，点生成 WARP 配置/身份标志自动注册，再查找 WARP 端点（约30秒，示例找到5个、延迟约200），克隆后逐个改 IP/端口添加，URL 测试后勾系统代理启动最低延迟节点</li>
+<li>三类节点分工：Cloudflare 免费节点刷 YouTube/推特不烧流量，机场节点保速度（作者用九云机场），VPS 自建节点提供固定 IP 给 Claude 等用途</li>
+<li>分流两步走：先下载中国远程路由配置启用基础分流（国内直连、国外代理），再用域名后缀或 geosite-youtube / geosite-google / AI 规则集自定义指定节点，注意规则自上而下触发、DNS 劫持与私人 IP 在前、兜底规则在最后，并可用路由查询测试</li>
+<li>缺点与风险：WireGuard 隐秘性不足易泄露真实 IP，MASQUE 节点太少；Throne 分流与 DNS 设置不便、菜单层级复杂，入门门槛高于 Clash、Karing</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4291 字</span></summary><div class="transcript"><p>[00:00] 如果你折腾过Cloudflare免费节点大致会经历下面的过程看项目文档创建账号上传源码压缩包部署Pages和workers然后优选IP再将订阅链接导入到代理软件中整个过程繁杂折腾到最后有可能连免费节点后台都打不开就算用上了</p><p>[00:26] 往后余生每天都在折腾优选IP所以你肯定想问折腾Cloudflare免费节点有没有更轻松一点的方法你别说还真有今天我们就来看看一款代理软件throne内置Cloudflare WARP免费节点无需注册和部署Pages在代理软件上一键完成并且结合机场我们顺带搞定分流</p><p>[00:53] Cloudflare免费节点用来刷油管和推特付费节点用来干对IP质量要求更高的事情首先我们打开Throne的官网右上角有语言切换的按钮点这个zh就可以切换成中文显示点击下面的开始使用在这里我们可以知道throne的主要核心是sing-box但是也可以按需调用xray这种是Nekoray的后续发展项目而它的安卓版本则是</p><p>[01:23] 从Nekobox发展而来可以说是一脉相承所以它们的界面是非常相似的Throne有两个下载的地方分别是官网和GitHub点击菜单栏上方的下载字样可以跳转到下载页面菜单栏右侧有一个gitHub图标点击它可以进入gitHub仓库同样可以下载既然已经在官网了我们就从官网下载吧</p><p>[01:51] Windows建议下载便携版解压后找到exe文件双击运行就可以了安卓手机下载apk文件传到手机安装后点击软件图标就可以运行了都非常简单我就不赘述了我这里要详细说一下macos的两种安装方式第一种是直接下载压缩包解压缩后</p><p>[02:16] 将throne.APP拖动到/applications中因为throne没有使用apple证书签名所以我们需要打开终端运行这一行命令来移除隔离标记第二种是通过homebrew来安装非常简单运行这一条命令就可以了并且不需要做额外的处理因为Windows和macos端的界面和使用逻辑是一样的我这里使用macos版本来录屏演示安装完成之后</p><p>[02:48] 我们打开throne为了显示效果更直观一些先做一些基础的调整点击这个settings选择第一个basic settings点击appearance在主题这里切换成Fusion再点击general在language这里选择简体中文点击右下角的ok保存接着会提示重启软件后生效我们选择yes</p><p>[03:17] throne最吸引人的一个功能就是使用内置的Cloudflare WARP节点来免费上网废话不多说我们直接上手实操点击左上角的程序选择配置档点击类型在中间这里看到Wireguard和MASQUE这两个都是Cloudflare袜的节点协议我们先选Wireguard下面的所有内容都不需要填写直接点击下方的生成WARP配置</p><p>[03:46] 新的弹窗我们选择是这里会使用脚本来帮我们注册Cloudflare账号稍等几秒钟之后就自动填写完成了接着点击右下角的查找WAPI端点来获取免费节点这个过程大概持续30秒左右我这里找到了5个节点延迟都在200上下还是比较快的我这里先截图保存一下</p><p>[04:13] Throne对节点的操作并不是很方便一次只能添加一个节点选中节点点击下面的使用端点然后在上面的名字这里我们填写001再点击下方的确定这样我们就成功添加了第一个节点接下来我们选中它点击右键选择克隆然后双击这个克隆出来的节点</p><p>[04:39] 名字我们改成002然后将IP地址和端口对照截图的第二行来修改就可以了用相同的方法我们将剩余的节点都添加进来这样我们就获得了个vWireGuard协议的免费节点接下来我们继续添加MASQUE协议的节点点击左上角的程序新建配置档在类型这里我们选择MASQUE</p><p>[05:06] 然后点击生成WARP身份标志也就是创建一个新的Cloudflare配置文件继续点击查找WARP端点来获取免费节点后面的操作跟WireGuard添加节点的步骤是一样的克隆后逐一添加就行了这里就不啰嗦了都添加完成之后按Ctrl+a全选然后右键</p><p>[05:31] 选择URL测试就可以测试延迟了这个时候我们需要勾选上方的系统代理然后选择延迟最低的右键点击启动这个节点就用起来了补充说明一下这个TUN模式很多时候系统流量不一定全部都会被代理软件所捕获开启TUN模式会让代理软件获得更高的权限</p><p>[05:56] 从而让系统的流量全部都通过代理软件来转发一般情况下我们不开启接下来打开浏览器找一个Youtube的4K视频检测一下这个速度还是不错的throne除了自带的Cloudflare免费节点之外它还是一款基于sing-box内核的代理软件所以接下来我们要看看它如何使用机场我平时科学上网一般准备三种节点</p><p>[06:27] 第一种是Cloudflare的免费节点第二个是一个网速稳定快速和性价比高的机场熟悉我的朋友都知道我一直使用九云机场6块钱150G流量性价比拉满第三个是VPS的自建节点平时看电影推特使用Cloudflare免费节点免费无限流量用起来不烧心</p><p>[06:51] 在运营自媒体的时候我使用机场节点获得极致的速度保证在使用Claude辅助开发的时候需要固定IP那么就使用VPS的自建节点不同的节点搭配不同的需求让我在任何时候都能在世界互联网畅游九阴机场目前有19块9的500G和29块9的1000G套餐感兴趣的朋友可以尝试一下</p><p>[07:17] 在机场的后台复制订阅链接回到Throne点击菜单栏的分组新建分组名称这里我填写九云类型这里改成订阅在URL这里粘贴订阅链接点击确定机场就导入成功了同样的全选后右键选择URL测试可以测试一下节点的延迟sing-box内核的分流功能是极其强悍的</p><p>[07:47] 其实有不少博主都做了Throne的教程但是分流功能几乎是没有说透彻的不啰嗦接下来我们给Throne设置分流第一步是使用远程配置文件实现基础分流第二步是通过UI界面来自定义分流在Throne的主界面我们依次点击路由下载路由配置档这里会出现三个国家中国伊朗和俄罗斯</p><p>[08:14] 大家根据自己所在的国家来下载我这里点中国弹窗我们选择确定稍等一小会在日志面板我们可以看到添加成功了接着我们继续点击路由路由设置中间这里的路由配置档就是当前软件包含的三个分流配置文件第一个是软件默认的配置几乎不包含分流规则</p><p>[08:39] 第二个是基础分流包含了国内域名直连国外域名走代理第三个是黑名单也就是黑名单中的域名请求走代理第二个配置项规则更完善一点我们点击它前面的小圆点来让它生效再次选中它点击右侧的编辑按钮在中间这里我们点击规则选项卡</p><p>[09:03] 就可以看到它包含的具体规则这个配置文件的分流规则也只是一个框架所以我们需要根据自己的需求来增加一些自定义规则首先很多小伙伴在日常使用的时候需要使用指定的节点访问某个独立的域名我这里举个例子比如使用003节点来访问gitHub我们点击这个新建规则名字我们改成GitHub</p><p>[09:32] 点击添加条件选择域名后缀填写github.com在下面这里选择003节点这样我们就实现了单个域名的分流接下来我们看一个更具体的需求比如这些就是我们在使用Claude的时候会访问的相关域名显然使用域名规则一条条添加是非常麻烦的Throne是内置了GeoSite和GeoIP规则集的大部分的分流规则都可以轻松添加</p><p>[10:05] 关于这两个规则集的详细知识大家可以移步我的这两期视频现在我们直接上手实操先选中第二条规则然后点击这个新建规则的按钮右侧的名称我们改成Youtube条件这里我们改成规则集内容我们填写geosite-youtube输入的时候会有提示出现提高了容错率还是很方便的节点这里我们选择001</p><p>[10:36] 依葫芦画瓢我们继续新建规则名字改成Google规则集内容填写geosite-google节点选002第三条规则名字改成AI规则集内容我们填写这个节点我们选择一个美国的最终我们自定义的分流规则是长这个样子的因为分流规则��从上至下触发的所以我们需要保证DNS</p><p>[11:04] 劫持和私人IP在最前面自定义的规则在中间最下面两条是兜底规则必须放在最下面另外长按任何一条规则都可以调整它们的顺序使用geosite来创建分流规则一般来说在后面打上名字就是对应的规则集比如Youtube Google apple Github等但是AI的规则名称就很特殊我建议大家不要死记</p><p>[11:35] 可以直接问AI你想要分流的域名在Geosite中是什么名称分流规则设置完成之后我们需要检测一下是否生效回到Throne主界面点击菜单栏的路由选择路由查询确保我们使用的是基础分流配置在域名这里我们输入Youtube然后点击右下角的测试按钮</p><p>[12:01] 可以看到Youtube触发的分流规则是这一条走的是001的节点同样的我们可以继续测试Google和chatgpt都已经实现了不同的请求走不同的节点Throne最大的优势就是内置了免费的Cloudflare的WARP节点一键配置一键应用可以说是开箱即用方便快捷</p><p>[12:26] 如果你在公共电脑或者备用电脑上不希望登录自己的主要翻墙工具或者节点又或者你喜欢折腾Cloudflare的免费节点而机场和自用节点当做备用那么throne还是很香的Cloudflare WARP两种协议Wireguard和MASQUE速度都不错但是Wireguard的节点隐秘性不足经常会泄露真实IP</p><p>[12:52] MASQUE协议是Cloudflare新推出的节点数量又太少回到Throne软件本身从功能性来说Throne的分流,DNS设置等并不是很方便菜单设置复杂重复层级不清晰也是它实实在在的缺点对比起其他的免费代理软件比如Clash系列，Karing入门的门槛要更高一些需要花更多的时间来熟悉和上手</p><p>[13:20] 综合来说基于sing-box内核的Throne是完全可以作为日常使用的一个功能强大的代理软件节点方面免费的Cloudflare节点作为失联备用或者刷油管推特等其他的场景比如使用AI或者跨境电商运营就需要切换到机场或者自建节点搭配分流规则来使用好啦今天的视频就先到这里了</p><p>[13:47] 如果这期视频对你有帮助别忘了点赞收藏和订阅有任何问题欢迎留言交流我是阿尔忒弥斯实验室我们下期视频再见</p></div></details>
+</article>
+<div class="pager"><a href="260-Your-Inbox-Is-Not-A-To-Do-List.html">← Your Inbox Is Not A To Do List</a><a href="262-比官方-WARP-更强-Usque-手机端实测-永久免费-免折腾-直连原生住宅-IP.html">比官方 WARP 更强！Usque 手机端实测：永久免费、免 →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
