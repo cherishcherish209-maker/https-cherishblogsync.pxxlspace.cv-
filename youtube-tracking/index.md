@@ -2,88 +2,88 @@
 
 追踪 87 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-共 387 条，更新时间 2026-12-22 20:39 CST。
+共 387 条，更新时间 2026-12-23 11:21 CST。
 
-- [Julian Goldie SEO（@JulianGoldieSEO）](001-Julian-Goldie-SEO-JulianGoldieSEO.md)（2026-12-22，追踪频道）— 空间内已导入 31 条视频，最新视频 2026-12-22。
-- [Anqiqii（@anqiqii9879）](002-Anqiqii-anqiqii9879.md)（2026-12-22，追踪频道）— 空间内已导入 13 条视频，最新视频 2026-12-22。
-- [Sir Kyun（@sirkyun）](003-Sir-Kyun-sirkyun.md)（2026-12-22，追踪频道）— 空间内已导入 71 条视频，最新视频 2026-12-22。
-- [半路极客（@halfgeek）](004-半路极客-halfgeek.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
-- [赛博情报站（@cyberdogge-edison）](005-赛博情报站-cyberdogge-edison.md)（2026-12-22，追踪频道）— 空间内已导入 5 条视频，最新视频 2026-12-22。
-- [Learn Muse（@learn_muse）](006-Learn-Muse-learn_muse.md)（2026-12-21，追踪频道）— 空间内已导入 15 条视频，最新视频 2026-12-21。
-- [科技奶茶（@techbobatea）](007-科技奶茶-techbobatea.md)（2026-12-21，追踪频道）— 空间内已导入 9 条视频，最新视频 2026-12-21。
-- [我爱研究.ILovestudy（@ilovestudycn）](008-我爱研究-ILovestudy-ilovestudycn.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [小何爱分享（@xiaoheai）](009-小何爱分享-xiaoheai.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
-- [MoneyMind98 （@moneymind98）](010-MoneyMind98-moneymind98.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [AI 玩家 Kevin（@aiplayerkevin）](011-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-21，追踪频道）— 空间内已导入 4 条视频，最新视频 2026-12-21。
-- [HAIRU 网络教室（@hairuroom）](012-HAIRU-网络教室-hairuroom.md)（2026-12-21，追踪频道）— 空间内已导入 9 条视频，最新视频 2026-12-21。
-- [江川枫·Maple（@江川枫）](013-江川枫-Maple-江川枫.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [零号协议（@linghaoxieyi）](014-零号协议-linghaoxieyi.md)（2026-12-21，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-21。
-- [多伦多不多了（@asarat007）](015-多伦多不多了-asarat007.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [科技自习室（@binzhao-wi6fs）](016-科技自习室-binzhao-wi6fs.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [路飞AI 每日免费额度与优惠（@lufeiai）](017-路飞AI-每日免费额度与优惠-lufeiai.md)（2026-12-21，追踪频道）— 空间内已导入 9 条视频，最新视频 2026-12-21。
-- [深空AI实测局（@shenkongai_lab）](018-深空AI实测局-shenkongai_lab.md)（2026-12-21，追踪频道）— 空间内已导入 5 条视频，最新视频 2026-12-21。
-- [三少科技（@san-shao）](019-三少科技-san-shao.md)（2026-12-21，追踪频道）— 空间内已导入 19 条视频，最新视频 2026-12-21。
-- [一万AI分享（@yiwanai）](020-一万AI分享-yiwanai.md)（2026-12-21，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-21。
-- [萌祥种树（@mengxiangzhongshu）](021-萌祥种树-mengxiangzhongshu.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [VitoCard-VCC-USDT 虚拟卡（@vcc-vitocard）](022-VitoCard-VCC-USDT-虚拟卡-vcc-vitocard.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
-- [科技共享（@kejigongxiang）](023-科技共享-kejigongxiang.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
-- [墨染（@moranweb3）](024-墨染-moranweb3.md)（2026-12-21，追踪频道）— 空间内已导入 4 条视频，最新视频 2026-12-21。
-- [麓安先生（@mr_luann）](025-麓安先生-mr_luann.md)（2026-12-21，追踪频道）— 空间内已导入 12 条视频，最新视频 2026-12-21。
-- [Teyir科技（@teyir-com）](026-Teyir科技-teyir-com.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
-- [谛都山Didushan（@didushan）](027-谛都山Didushan-didushan.md)（2026-12-21，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-21。
-- [氪學家（@kexue）](028-氪學家-kexue.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
-- [ZAIHOUSE（@zaihouse-com）](029-ZAIHOUSE-zaihouse-com.md)（2026-12-21，追踪频道）— 空间内已导入 4 条视频，最新视频 2026-12-21。
-- [束梦闺蜜私房SHOW（@束梦闺蜜私房show）](030-束梦闺蜜私房SHOW-束梦闺蜜私房show.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [站长三月（@zhanzhang3yue）](031-站长三月-zhanzhang3yue.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [零度解说（@lingdujieshuo）](032-零度解说-lingdujieshuo.md)（2026-12-20，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-20。
-- [一瓶奶油（@naiyou）](033-一瓶奶油-naiyou.md)（2026-12-20，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-20。
-- [疯狂赚钱实验室（@madmoneylabs）](034-疯狂赚钱实验室-madmoneylabs.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [薛定谔船长（@captain-wu）](035-薛定谔船长-captain-wu.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [星环无限「Rinfinity」（@星環無限）](036-星环无限-Rinfinity-星環無限.md)（2026-12-20，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-20。
-- [Jason 投资笔记（@wjcdestiny）](037-Jason-投资笔记-wjcdestiny.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [SofM Blog（@sofmblog）](038-SofM-Blog-sofmblog.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [Hush爬坡记（@hushjournal）](039-Hush爬坡记-hushjournal.md)（2026-12-20，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-20。
-- [Ricky情感（@natural_ricky）](040-Ricky情感-natural_ricky.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
-- [Cloud Skills Matrix（@cloudskillsmatrix）](041-Cloud-Skills-Matrix-cloudskillsmatrix.md)（2026-12-19，追踪频道）— 空间内已导入 5 条视频，最新视频 2026-12-19。
-- [八戒哥科技（@bajiegekeji）](042-八戒哥科技-bajiegekeji.md)（2026-12-19，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-19。
-- [Seven科技生活（@7techlife）](043-Seven科技生活-7techlife.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [婁哥教你學 AI | Lou Teaches AI（@louteachesai）](044-婁哥教你學-AI-Lou-Teaches-AI-louteachesai.md)（2026-12-19，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-19。
-- [影享者YingJoy（@yingxiangzhe-yingjoy）](045-影享者YingJoy-yingxiangzhe-yingjoy.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [安迪跨境 Andy Cross Border（@andycrossborder）](046-安迪跨境-Andy-Cross-Border-andycrossborder.md)（2026-12-19，追踪频道）— 空间内已导入 4 条视频，最新视频 2026-12-19。
-- [光速分享（@光速分享）](047-光速分享-光速分享.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [影享者（@yingxiangzhe）](048-影享者-yingxiangzhe.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [小白研究所（@xiaobaiit）](049-小白研究所-xiaobaiit.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [多米数字空间（@domidigitalspace）](050-多米数字空间-domidigitalspace.md)（2026-12-19，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-19。
-- [Whyke实验室（@whykelab）](051-Whyke实验室-whykelab.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [大娱大乐分享（@bigsharing）](052-大娱大乐分享-bigsharing.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
-- [Kevin Stratvert（@KevinStratvert）](053-Kevin-Stratvert-KevinStratvert.md)（2026-12-18，追踪频道）— 空间内已导入 4 条视频，最新视频 2026-12-18。
-- [GV帮办（@gvbb66）](054-GV帮办-gvbb66.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [阿尔忒弥斯实验室（@artemislab_tech）](055-阿尔忒弥斯实验室-artemislab_tech.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [瑞恩情感TV（@ryan91pro）](056-瑞恩情感TV-ryan91pro.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [一路向前（@一路向前-d1f）](057-一路向前-一路向前-d1f.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [Ai星码解说（@aixingma）](058-Ai星码解说-aixingma.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [有什么好玩playfulsoul（@playfulsoul-net）](059-有什么好玩playfulsoul-playfulsoul-net.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [爱分享的marco（@marcoshare）](060-爱分享的marco-marcoshare.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [洋拉图（@yanglatu）](061-洋拉图-yanglatu.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [极客指南（@geekzhinan）](062-极客指南-geekzhinan.md)（2026-12-18，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-18。
-- [KK日常折腾（@kkrczt）](063-KK日常折腾-kkrczt.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [自然社交（@naturalsocialization）](064-自然社交-naturalsocialization.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
-- [白嫖云实验室 Free Cloud Lab（@freecloudlab）](065-白嫖云实验室-Free-Cloud-Lab-freecloudlab.md)（2026-12-17，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-17。
-- [扎克伯（@扎克伯）](066-扎克伯-扎克伯.md)（2026-12-17，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-17。
-- [小帆船·SailTech（@sailtechtop）](067-小帆船-SailTech-sailtechtop.md)（2026-12-17，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-17。
-- [贝吉塔Again™（@0xjackkk）](068-贝吉塔Again-0xjackkk.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
-- [Hank学长（@hank学长）](069-Hank学长-hank学长.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
-- [不一样的强哥（@qgshare）](070-不一样的强哥-qgshare.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
-- [Linseng（@linseng516）](071-Linseng-linseng516.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
-- [亚蕾克斯（@alexsuen）](072-亚蕾克斯-alexsuen.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
-- [kevin科技迷（@kevindayly2030）](073-kevin科技迷-kevindayly2030.md)（2026-12-16，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-16。
-- [Porter科技迷（@porter-tech）](074-Porter科技迷-porter-tech.md)（2026-12-16，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-16。
-- [Hola Slashie 斜槓說（@holaslashie9810）](075-Hola-Slashie-斜槓說-holaslashie9810.md)（2026-12-15，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-15。
-- [大鱼BigFish（@bigfish2060）](076-大鱼BigFish-bigfish2060.md)（2026-12-14，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-14。
-- [Eianun科技碎片（@eianun）](077-Eianun科技碎片-eianun.md)（2026-12-14，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-14。
-- [二进制_Sindri（@nbvil.sindri）](078-二进制_Sindri-nbvil-sindri.md)（2026-12-12，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-12。
-- [Edward实验室（@edward_lab）](079-Edward实验室-edward_lab.md)（2026-12-10，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-10。
-- [小志分享（@xiaozhifenxiang）](080-小志分享-xiaozhifenxiang.md)（2026-12-08，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-08。
+- [Anqiqii（@anqiqii9879）](001-Anqiqii-anqiqii9879.md)（2026-12-23，追踪频道）— 空间内已导入 13 条视频，最新视频 2026-12-23。
+- [Sir Kyun（@sirkyun）](002-Sir-Kyun-sirkyun.md)（2026-12-23，追踪频道）— 空间内已导入 66 条视频，最新视频 2026-12-23。
+- [ZAIHOUSE（@zaihouse-com）](003-ZAIHOUSE-zaihouse-com.md)（2026-12-23，追踪频道）— 空间内已导入 6 条视频，最新视频 2026-12-23。
+- [Julian Goldie SEO（@juliangoldieseo）](004-Julian-Goldie-SEO-juliangoldieseo.md)（2026-12-23，追踪频道）— 空间内已导入 55 条视频，最新视频 2026-12-23。
+- [赛博情报站（@cyberdogge-edison）](005-赛博情报站-cyberdogge-edison.md)（2026-12-23，追踪频道）— 空间内已导入 5 条视频，最新视频 2026-12-23。
+- [Learn Muse（@learn_muse）](006-Learn-Muse-learn_muse.md)（2026-12-22，追踪频道）— 空间内已导入 12 条视频，最新视频 2026-12-22。
+- [我爱研究.ILovestudy（@ilovestudycn）](007-我爱研究-ILovestudy-ilovestudycn.md)（2026-12-22，追踪频道）— 空间内已导入 5 条视频，最新视频 2026-12-22。
+- [Hush爬坡记（@hushjournal）](008-Hush爬坡记-hushjournal.md)（2026-12-22，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-22。
+- [多伦多不多了（@asarat007）](009-多伦多不多了-asarat007.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [三少科技（@san-shao）](010-三少科技-san-shao.md)（2026-12-22，追踪频道）— 空间内已导入 16 条视频，最新视频 2026-12-22。
+- [阿尔忒弥斯实验室（@artemislab_tech）](011-阿尔忒弥斯实验室-artemislab_tech.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [深空AI实测局（@shenkongai_lab）](012-深空AI实测局-shenkongai_lab.md)（2026-12-22，追踪频道）— 空间内已导入 5 条视频，最新视频 2026-12-22。
+- [Hola Slashie 斜槓說（@holaslashie9810）](013-Hola-Slashie-斜槓說-holaslashie9810.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [零度解说（@lingdujieshuo）](014-零度解说-lingdujieshuo.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [影享者YingJoy（@yingxiangzhe-yingjoy）](015-影享者YingJoy-yingxiangzhe-yingjoy.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [八戒哥科技（@bajiegekeji）](016-八戒哥科技-bajiegekeji.md)（2026-12-22，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-22。
+- [站长三月（@zhanzhang3yue）](017-站长三月-zhanzhang3yue.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [极客指南（@geekzhinan）](018-极客指南-geekzhinan.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [Linseng（@linseng516）](019-Linseng-linseng516.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [洋拉图（@yanglatu）](020-洋拉图-yanglatu.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [墨染（@moranweb3）](021-墨染-moranweb3.md)（2026-12-22，追踪频道）— 空间内已导入 4 条视频，最新视频 2026-12-22。
+- [小白研究所（@xiaobaiit）](022-小白研究所-xiaobaiit.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [星环无限「Rinfinity」（@星環無限）](023-星环无限-Rinfinity-星環無限.md)（2026-12-22，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-22。
+- [瑞恩情感TV（@ryan91pro）](024-瑞恩情感TV-ryan91pro.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [科技自习室（@binzhao-wi6fs）](025-科技自习室-binzhao-wi6fs.md)（2026-12-22，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-22。
+- [小志分享（@xiaozhifenxiang）](026-小志分享-xiaozhifenxiang.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [KK日常折腾（@kkrczt）](027-KK日常折腾-kkrczt.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [不一样的强哥（@qgshare）](028-不一样的强哥-qgshare.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [亚蕾克斯（@alexsuen）](029-亚蕾克斯-alexsuen.md)（2026-12-22，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-22。
+- [零号协议（@linghaoxieyi）](030-零号协议-linghaoxieyi.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [影享者（@yingxiangzhe）](031-影享者-yingxiangzhe.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [半路极客（@halfgeek）](032-半路极客-halfgeek.md)（2026-12-22，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-22。
+- [科技奶茶（@techbobatea）](033-科技奶茶-techbobatea.md)（2026-12-21，追踪频道）— 空间内已导入 8 条视频，最新视频 2026-12-21。
+- [小何爱分享（@xiaoheai）](034-小何爱分享-xiaoheai.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
+- [MoneyMind98 （@moneymind98）](035-MoneyMind98-moneymind98.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
+- [AI 玩家 Kevin（@aiplayerkevin）](036-AI-玩家-Kevin-aiplayerkevin.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
+- [HAIRU 网络教室（@hairuroom）](037-HAIRU-网络教室-hairuroom.md)（2026-12-21，追踪频道）— 空间内已导入 8 条视频，最新视频 2026-12-21。
+- [江川枫·Maple（@江川枫）](038-江川枫-Maple-江川枫.md)（2026-12-21，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-21。
+- [路飞AI LufeiAI - AI实操与避坑指南（@lufeiai）](039-路飞AI-LufeiAI---AI实操与避坑指南-lufeiai.md)（2026-12-21，追踪频道）— 空间内已导入 8 条视频，最新视频 2026-12-21。
+- [一万AI分享（@yiwanai）](040-一万AI分享-yiwanai.md)（2026-12-21，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-21。
+- [萌祥种树（@mengxiangzhongshu）](041-萌祥种树-mengxiangzhongshu.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
+- [VitoCard-VCC-USDT 虚拟卡（@vcc-vitocard）](042-VitoCard-VCC-USDT-虚拟卡-vcc-vitocard.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
+- [科技共享（@kejigongxiang）](043-科技共享-kejigongxiang.md)（2026-12-21，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-21。
+- [麓安先生（@mr_luann）](044-麓安先生-mr_luann.md)（2026-12-21，追踪频道）— 空间内已导入 7 条视频，最新视频 2026-12-21。
+- [Teyir科技（@teyir-com）](045-Teyir科技-teyir-com.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
+- [谛都山Didushan（@didushan）](046-谛都山Didushan-didushan.md)（2026-12-21，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-21。
+- [氪學家（@kexue）](047-氪學家-kexue.md)（2026-12-21，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-21。
+- [束梦闺蜜私房SHOW（@束梦闺蜜私房show）](048-束梦闺蜜私房SHOW-束梦闺蜜私房show.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [一瓶奶油（@naiyou）](049-一瓶奶油-naiyou.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [疯狂赚钱实验室（@madmoneylabs）](050-疯狂赚钱实验室-madmoneylabs.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [薛定谔船长（@captain-wu）](051-薛定谔船长-captain-wu.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [Jason 投资笔记（@wjcdestiny）](052-Jason-投资笔记-wjcdestiny.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [SofM Blog（@sofmblog）](053-SofM-Blog-sofmblog.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [Ricky情感（@natural_ricky）](054-Ricky情感-natural_ricky.md)（2026-12-20，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-20。
+- [Cloud Skills Matrix（@cloudskillsmatrix）](055-Cloud-Skills-Matrix-cloudskillsmatrix.md)（2026-12-19，追踪频道）— 空间内已导入 3 条视频，最新视频 2026-12-19。
+- [Seven科技生活（@7techlife）](056-Seven科技生活-7techlife.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
+- [婁哥教你學 AI | Lou Teaches AI（@louteachesai）](057-婁哥教你學-AI-Lou-Teaches-AI-louteachesai.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
+- [安迪跨境 Andy Cross Border（@andycrossborder）](058-安迪跨境-Andy-Cross-Border-andycrossborder.md)（2026-12-19，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-19。
+- [光速分享（@光速分享）](059-光速分享-光速分享.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
+- [多米数字空间（@domidigitalspace）](060-多米数字空间-domidigitalspace.md)（2026-12-19，追踪频道）— 空间内已导入 2 条视频，最新视频 2026-12-19。
+- [Whyke实验室（@whykelab）](061-Whyke实验室-whykelab.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
+- [大娱大乐分享（@bigsharing）](062-大娱大乐分享-bigsharing.md)（2026-12-19，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-19。
+- [Kevin Stratvert（@kevinstratvert）](063-Kevin-Stratvert-kevinstratvert.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
+- [GV帮办（@gvbb66）](064-GV帮办-gvbb66.md)（2026-12-18，追踪频道）— 空间内已导入 1 条视频，最新视频 2026-12-18。
+- [一路向前（@一路向前-d1f）](065-一路向前-一路向前-d1f.md)（2026-12-18，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-18。
+- [Ai星码解说（@aixingma）](066-Ai星码解说-aixingma.md)（2026-12-18，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-18。
+- [有什么好玩playfulsoul（@playfulsoul-net）](067-有什么好玩playfulsoul-playfulsoul-net.md)（2026-12-18，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-18。
+- [爱分享的marco（@marcoshare）](068-爱分享的marco-marcoshare.md)（2026-12-18，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-18。
+- [自然社交（@naturalsocialization）](069-自然社交-naturalsocialization.md)（2026-12-18，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-18。
+- [白嫖云实验室 Free Cloud Lab（@freecloudlab）](070-白嫖云实验室-Free-Cloud-Lab-freecloudlab.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
+- [扎克伯（@扎克伯）](071-扎克伯-扎克伯.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
+- [小帆船·SailTech（@sailtechtop）](072-小帆船-SailTech-sailtechtop.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
+- [贝吉塔Again™（@0xjackkk）](073-贝吉塔Again-0xjackkk.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
+- [Hank学长（@hank学长）](074-Hank学长-hank学长.md)（2026-12-17，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-17。
+- [kevin科技迷（@kevindayly2030）](075-kevin科技迷-kevindayly2030.md)（2026-12-16，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-16。
+- [Porter科技迷（@porter-tech）](076-Porter科技迷-porter-tech.md)（2026-12-16，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-16。
+- [大鱼BigFish（@bigfish2060）](077-大鱼BigFish-bigfish2060.md)（2026-12-14，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-14。
+- [Eianun科技碎片（@eianun）](078-Eianun科技碎片-eianun.md)（2026-12-14，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-14。
+- [二进制_Sindri（@nbvil.sindri）](079-二进制_Sindri-nbvil-sindri.md)（2026-12-12，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-12。
+- [Edward实验室（@edward_lab）](080-Edward实验室-edward_lab.md)（2026-12-10，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-10。
 - [工具大师i（@gjds）](081-工具大师i-gjds.md)（2026-12-02，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-12-02。
 - [全球资源站X（@grxhub）](082-全球资源站X-grxhub.md)（2026-11-30，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-11-30。
 - [艾伦技术工坊（@masteralanlab）](083-艾伦技术工坊-masteralanlab.md)（2026-11-24，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-11-24。
@@ -91,303 +91,303 @@
 - [糖糖自动化（@tangtang-20）](085-糖糖自动化-tangtang-20.md)（2026-10-13，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-10-13。
 - [VPS风向标（@vpsfxb）](086-VPS风向标-vpsfxb.md)（2026-07-27，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-07-27。
 - [不良林（@bulianglin）](087-不良林-bulianglin.md)（2026-01-09，追踪频道）— 空间内已导入 0 条视频，最新视频 2026-01-09。
-- [Hermes Agent + Kimi K3.1 Is WILD! 🤯](088-Hermes-Agent-Kimi-K3-1-Is-WILD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie 在 Agent OS 里演示 Hermes Agent + Kimi K3.1 的三个技能：一句话生成完整动画广告、做一个永不「变脸
-- [NEW Grok Bot AI SEO Agents Are INSANE! 🤯](089-NEW-Grok-Bot-AI-SEO-Agents-Are-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie 用 Agent OS 里的 GrokBot 搭了五个 AI SEO 代理，专门查「AI 在推荐谁」：他让代理向 ChatGPT 与 
-- [VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需$12.88大带宽1Gbps带宽超高性价比VPS特价ipv4/6双栈超高性价比云服务器包年美国高速VPS racknerd](090-VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需-12-88大带宽1Gbps带宽超高性价比.md)（2026-12-22，追踪视频·Anqiqii）— 本视频围绕 RackNerd 2026 年双十二美国 VPS 年付特价展开，标题标注包年 12.88 美元、1Gbps 带宽和 IPv4/IPv6 双栈，并强调
-- [ISI Mark Kya Hai? Sabse Accha Product Nahi, Ek Licence Hai](091-ISI-Mark-Kya-Hai-Sabse-Accha-Product-Nahi-Ek-Licence-Hai.md)（2026-12-22，追踪视频·Sir Kyun）— 这条1分钟短片纠正一个常见误解：印度 ISI 标志不代表「最好的产品」，它本质是一张许可证。按 BIS《2018年合格评定法规》方案一，只有在特定场所生产、满足
-- [零成本搭建超强密码管理器！免服务器、多端同步、mTLS证书保护！Cloudflare + NodeWarden自建私人密码库！](092-零成本搭建超强密码管理器-免服务器-多端同步-mTLS证书保护-Cloudflare-NodeWarden自建私人密码库.md)（2026-12-22，追踪视频·半路极客）— 半路极客手把手演示零成本自建密码管理器 NodeWarden：它跑在 Cloudflare Workers 上、兼容 Bitwarden 官方客户端，密码上传前
-- [New Gemini Notebook Update is a GAME CHANGER!](093-New-Gemini-Notebook-Update-is-a-GAME-CHANGER.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Gemini Notebook（原 NotebookLM）新增「沉浸式音频概览」：在原有双人 Deep Dive 与单人 Brief 之外，笔记可变成带音乐、音
-- [常年断货王 VPS 圣诞促销取消？DMIT 洛杉矶 Pto 线路三网实测，154 IP段回收迁移 + 补货规律，套餐详细分析以及选购指南](094-常年断货王-VPS-圣诞促销取消-DMIT-洛杉矶-Pto-线路三网实测-154-IP段回收迁移-补货规律-套餐详细分析.md)（2026-12-22，追踪视频·赛博情报站）— 赛博情报站实测 DMIT 洛杉矶线路并给出选购指南：2026年12月21日324个国内测点下 Pro 三网平均162–169毫秒、无一超时，线路好但极难买，12
-- [NEW Hermes Super Kanban Agent is Absolutely INSANE!](095-NEW-Hermes-Super-Kanban-Agent-is-Absolutely-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— Julian Goldie 演示基于 Hermes Agent 的「Super Kanban」：扔进一句想法，代理团队自动分类、写计划，等你点批准后由项目经理代
-- [Stay on Track With a Health Routine | Muse Use Cases Lesson 26](096-Stay-on-Track-With-a-Health-Routine-Muse-Use-Cases-Lesson-26.md)（2026-12-21，追踪视频·Learn Muse）— Learn Muse 第26课讲如何用 Muse 守住健康 routine：多数计划不是崩掉的，而是在「说不清这周到底好不好」的雾里淡掉的，解法是让 Muse 
-- [This New Gemini Update Is WILD!](097-This-New-Gemini-Update-Is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 这条39秒短片讲 Google 一次放出两个 Gemini 更新：Gemini Live 能在你说话的同时干活，新的 Gemini 代理则会主动开口、提前发现日
-- [These NEW Grok Bot Builds Are INSANE! 🤯](098-These-NEW-Grok-Bot-Builds-Are-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— Julian Goldie 展示用 GrokBot 在 Agent OS 里做的六个新构建：五位 AI 董事开会吵架投票、用公开笔记训练的数字分身、能给自己加功
-- [Your Muse Just Got a Social Life: Muse Network Is Live | Learn Muse Special](099-Your-Muse-Just-Got-a-Social-Life-Muse-Network-Is-Live-Learn-.md)（2026-12-21，追踪视频·Learn Muse）— Meta 推出 Muse Network，让可信联系人的 Muse 之间在后台协调日程、转达信息与跟进事项，Spaces 也可共享共建。视频重点拆解隐私控制：加
-- [DeepSeek + OpenCode = FREE Claude Code!](100-DeepSeek-OpenCode-FREE-Claude-Code.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频演示用免费开源终端编程智能体 OpenCode 搭配免费的 DeepSeek V4.1 Flash 模型，无需账号和密钥即可用自然语言建网站、修 bug，效
-- [DediRock i9 Dream Revisited: NY i9-14900K VPS from $24.88/yr — Instant Setup, Renewal Price Still Hi](101-DediRock-i9-Dream-Revisited-NY-i9-14900K-VPS-from-24-88-yr-I.md)（2026-12-21，追踪视频·科技奶茶）— DediRock 推出 i9 Dream 系列 VPS，年付 24.88 美元起配 Intel i9-14900K 与 DDR5 内存，服务器位于纽约。看点是该
-- [DediRock再推i9 Dream：纽约i9-14900K VPS年付$24.88回访，即时开通但续费价仍没写](102-DediRock再推i9-Dream-纽约i9-14900K-VPS年付-24-88回访-即时开通但续费价仍没写.md)（2026-12-21，追踪视频·科技奶茶）— DediRock推出i9 Dream新系列：纽约机房、i9-14900K加DDR5内存和NVMe固态，年付24.88美元起，作者三分钟讲清配置、商家底细和国内访
-- [2027 is your year my friend](103-2027-is-your-year-my-friend.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者在年末复盘这一年的目标、最大错误与教训，展望 2027 年。他指出人们的购买方式已彻底改变：低价 Skool 社群（AI Profit Boardroom 
-- [谷歌免费 AI 写歌实测！Google Flow Music + Lyria 4：1 分钟生成中文神曲 + 免费四轨分轨](104-谷歌免费-AI-写歌实测-Google-Flow-Music-Lyria-4-1-分钟生成中文神曲-免费四轨分轨.md)（2026-12-21，追踪视频·我爱研究.ILovestudy）— 本期实测 Google Flow Music 及其背后的 Lyria 4 音乐模型，看看只用一个 Google 账号能否免费让 AI 写歌。视频从一句中文需求约
-- [NEW Claude Code Skill is WILD!](105-NEW-Claude-Code-Skill-is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲解 Claude Code 的 Skills：一个包含 skill.md 的小文件夹，把重复任务的步骤、规则、风格和要避开的错误写一次，之后 Claude
-- [BitBoo 实测体验：美国独享 IP + 低风险台湾节点，用 ChatGPT / Gemini / 4K 到底稳不稳？](106-BitBoo-实测体验-美国独享-IP-低风险台湾节点-用-ChatGPT-Gemini-4K-到底稳不稳.md)（2026-12-21，追踪视频·小何爱分享）— 视频实测 VPN 客户端 BitBoo（比波 VPN），主打一键直连、IEPL 专线和静态独享 IP，称可缓解用 ChatGPT/Gemini 时因 IP 不纯
-- [Gemini Notebook Just Got HUGE Upgrades!](107-Gemini-Notebook-Just-Got-HUGE-Upgrades.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 NotebookLM 更名为 Gemini Notebook 后的重大升级，核心是基于 Gemini 3.5 与 Antigravity 的智能体聊天
-- [Your Bank Is Hiding This: 0.39% vs 4.70% Savings](108-Your-Bank-Is-Hiding-This-0-39-vs-4-70-Savings.md)（2026-12-21，追踪视频·MoneyMind98 ）— 视频指出美联储加息后，美国储蓄账户全国平均利率仍只有 0.39%，而高收益储蓄账户最高可达 4.70%，以 1 万美元计一年利息相差约 431 美元，且同样有政
-- [NEW GPT‑Live‑1.2 is INSANE](109-NEW-GPT-Live-1-2-is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 OpenAI 的 GPT-Live-1.2 语音模型，它在全双工音频基础上加入原生全双工视频，能同时听、说和看，并可主动插话纠正用户。作者说明了其工作
-- [375,000 Lines in 2 Days, Locked Away: Meet GPT-Ada | Learn Muse Special](110-375-000-Lines-in-2-Days-Locked-Away-Meet-GPT-Ada-Learn-Muse-.md)（2026-12-21，追踪视频·Learn Muse）— OpenAI 通过新计划 Voyager 向少数企业和研究机构提前开放 GPT-Ada，约 70 个智能体两天写出逾 37.5 万行代码、近乎从零建成 Java
-- [Google Gemma 4 Just Got a HUGE Upgrade! 🤯](111-Google-Gemma-4-Just-Got-a-HUGE-Upgrade.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Google Gemma 4 开放权重模型新增的三种本地加速引擎：NVIDIA TensorRT-RTX、Apple Core AI 和 Intel 
-- [Bermuda Triangle: The Real Reason It's Not a Mystery](112-Bermuda-Triangle-The-Real-Reason-It-s-Not-a-Mystery.md)（2026-12-21，追踪视频·Sir Kyun）— 视频以 1945 年 5 架海军飞机、14 人在百慕大三角上空失踪为引，指出该海域并无官方名称和固定边界，海岸警卫队认为其损失率与繁忙航运、飞行走廊的交通量相称
-- [Muse 最新免年龄验证零门槛注册！Muse 一句话部署永久免费节点 CFNext（含家宽模式）](113-Muse-最新免年龄验证零门槛注册-Muse-一句话部署永久免费节点-CFNext-含家宽模式.md)（2026-12-21，追踪视频·AI 玩家 Kevin）— 视频先更新 Muse 注册方法（称旧方法已失效、新方法靠调整切换代理地区的顺序实测可注册成功），并说明邀请码 Token 额度已大幅缩水；随后演示把博客教程链接
-- [VishwaPDF: PDF Ko Exact 100 KB Tak Compress, Merge Aur Split](114-VishwaPDF-PDF-Ko-Exact-100-KB-Tak-Compress-Merge-Aur-Split.md)（2026-12-21，追踪视频·Sir Kyun）— 这是一条 Vishwa PDF 的短推广：考试报名表的 PDF 超过 100KB 时，它可以把文件压到 100KB，并支持合并、压缩、拆分和 JPEG 转 PD
-- [Gemini Omni 1.2 Flash + Claude Is ABSURD!](115-Gemini-Omni-1-2-Flash-Claude-Is-ABSURD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者用 Google 的 Gemini Omni 1.2 Flash 视频模型配合 Claude（在 Agent OS 中）演示了只打一段文字就生成带音乐的广告
-- [我把道德经81章压缩成了一句话，又让AI把95本书压成 4 座塔，结果发现了世界的底层代码](116-我把道德经81章压缩成了一句话-又让AI把95本书压成-4-座塔-结果发现了世界的底层代码.md)（2026-12-21，追踪视频·HAIRU 网络教室）— 作者把《道德经》81章用AI逐章拆解、逐层归纳成一座「思想金字塔」，并固化成可复用的AI技能；随后把得到「每天听本书」2016年的95本书全部转文字喂给AI按主
-- [Gemini Helium + Google Antigravity is INSANE!](117-Gemini-Helium-Google-Antigravity-is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者介绍 Google 新模型 Gemini Helium 在 Antigravity（应用、CLI 与 IDE 扩展）中的上线情况，强调它以更少输出 toke
-- [NEW Grok Bot Upgrades Are WILD! 🤯](118-NEW-Grok-Bot-Upgrades-Are-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 这条短视频快速列举 Grokbot 的新升级：一条聊天消息就能建网页应用并一键发布成链接，例程可在 Outlook 新邮件到达瞬间触发，机器人还能学会并保留技能
-- [Tibet Ke Upar Se Flights Kyun Nahi Guzarte? 3 Wajah](119-Tibet-Ke-Upar-Se-Flights-Kyun-Nahi-Guzarte-3-Wajah.md)（2026-12-21，追踪视频·Sir Kyun）— 视频解释航班为何绕开西藏上空：飞机飞得过去，难的是出事时降不下来——青藏高原平均海拔 4,500 米（14,800 英尺），而客舱失压后必须在乘客氧气耗尽前降到
-- [Into No Man's Land! Discovering Thousands of Ancient Buddhas！](120-Into-No-Man-s-Land-Discovering-Thousands-of-Ancient-Buddhas.md)（2026-12-21，追踪视频·江川枫·Maple）— 这条视频几乎没有口播解说：官方自动字幕只有零星人声（如「阿公阿公」「那個就是」「那麼難」和几声感叹）与多段[music]标记，语音识别也确认几乎无口播，全程以音
-- [Tibet Ke Upar Flight Kyun Nahi Jaati? Oxygen 12-22 Minute](121-Tibet-Ke-Upar-Flight-Kyun-Nahi-Jaati-Oxygen-12-22-Minute.md)（2026-12-21，追踪视频·Sir Kyun）— 这条印地语短视频解释飞机为何很少飞越西藏：飞机巡航约 35000 英尺、西藏高原平均约 15000 英尺，真正的问题不是山，而是客舱失压的紧急情况。氧气面罩只够
-- [免费VPN推荐！每月100GB免费流量，非限时试用！最高50Mbps，欧美节点，晚高峰4K实测不卡顿！](122-免费VPN推荐-每月100GB免费流量-非限时试用-最高50Mbps-欧美节点-晚高峰4K实测不卡顿.md)（2026-12-21，追踪视频·零号协议）— 作者实测一家海外云服务商的免费VPN：每月100GB流量、无需绑卡、限一台设备、单设备限速50Mbps，有欧洲和北美两个地区节点。晚高峰（近晚8点）实测播放Yo
-- [新手怎么选科学上网节点与VPN工具？热门VPN软件横评与排行](123-新手怎么选科学上网节点与VPN工具-热门VPN软件横评与排行.md)（2026-12-21，追踪视频·多伦多不多了）— 视频按需求帮新手选科学上网工具：只图方便、看视频刷网页可用机场，他只推荐自己用过的熊猫网络加速器，但强调机场不适合银行等敏感业务；更安全、适合长期用的是买服务器
-- [NEW Skydive Update is INSANE!](124-NEW-Skydive-Update-is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者介绍 OpenAI 的 Skydive（转写中也写作 Skyvern）更新：12 月 14 日先在 Mac 上线、12 月 18 日起 Windows 也可
-- [不要错过！SiteArche Host 免费主机，5GB 空间、每月 100GB 流量，还能搭建自己的图床，赶快领取！](125-不要错过-SiteArche-Host-免费主机-5GB-空间-每月-100GB-流量-还能搭建自己的图床-赶快领取.md)（2026-12-21，追踪视频·科技自习室）— 视频介绍免费虚拟主机 SiteArche：提供 5G 硬盘空间，官网称流量无限、但注册后面板显示每月 100G，并演示在其上搭建 EasyImages 图床的完
-- [【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付9美元低价VPS](126-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.md)（2026-12-21，追踪视频·Anqiqii）— 视频介绍十二月低价包年 VPS：先讲 CC 九周年庆活动推出 1 核到 18 核的 VPS，年付约 18.28 到 449.99，最低款为 1 核 1G、25G
-- [Gemini学生认证表单出不来/提示无法享受此优惠？别换号！30秒强行解锁 #Shorts](127-Gemini学生认证表单出不来-提示无法享受此优惠-别换号-30秒强行解锁-Shorts.md)（2026-12-21，追踪视频·路飞AI 每日免费额度与优惠）— 这条 Shorts 讲 Gemini 学生认证表单空白、或弹出「无法享受此优惠」时不要换号、不要连点重试，用两步约 30 秒强行解锁：先无痕打开 Google 
-- [#DeClaude 退订潮与 Claude 封号红线：刚充 2 小时被封拒退怎么办？OAuth、on hold 与 4 个稳号习惯（2026-12）](128-DeClaude-退订潮与-Claude-封号红线-刚充-2-小时被封拒退怎么办-OAuth-on-hold-与-4-个.md)（2026-12-21，追踪视频·深空AI实测局）— 视频借 #DeClaude 退订潮切入，梳理 Anthropic 新规争议，并重点讲普通付费开发者刚充值就被封号、拒退的原因与自救路径。核心是两条红线（支持地区
-- [obsidian+AI，打造你的第二大脑，新手保姆级教程](129-obsidian-AI-打造你的第二大脑-新手保姆级教程.md)（2026-12-21，追踪视频·三少科技）— 这是一期 Obsidian+AI「第二大脑」新手保姆级教程，共 13 章：前半从零搭 Obsidian 工作台（双链、属性、模板、看板、网页剪藏），后半按 Ka
-- [OpenAI’s New GPT-6.3 Astra Worlds Is INSANE!](130-OpenAI-s-New-GPT-6-3-Astra-Worlds-Is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [52 份周报，一句话交给 WorkBuddy 做成年终总结 PPT #Shorts](131-52-份周报-一句话交给-WorkBuddy-做成年终总结-PPT-Shorts.md)（2026-12-21，追踪视频·一万AI分享）— 这是一条 WorkBuddy 赞助的短视频实测，作者把 52 份周报交给 WorkBuddy 并选用 GPT-6.2-Astra 模型，一句话要求它按季度整理成
-- [（省480美金）我100%二次白嫖1整年谷歌AI Pro！反重力Antigravity+5TB，无需学生认证](132-省480美金-我100-二次白嫖1整年谷歌AI-Pro-反重力Antigravity-5TB-无需学生认证.md)（2026-12-21，追踪视频·萌祥种树）— 萌祥种树实操演示：谷歌向部分用户邮箱派发再送一整年 Google AI Pro 的续期福利，无需重新做学生认证，点击邮件中的 keep my plan 即可领取
-- [VishwaKit: JEE Main 2027 Rank Se College Tak, Bina Sign-Up](133-VishwaKit-JEE-Main-2027-Rank-Se-College-Tak-Bina-Sign-Up.md)（2026-12-21，追踪视频·Sir Kyun）— 这条短视频介绍 VishwaKit 工具站：可按 JEE 排名查可报的学院/专业，也集成了贷款 EMI 计算、GST 发票等工具，全部无需注册。视频强调工具在浏
-- [Grok Bot Just Got 10X Better!](134-Grok-Bot-Just-Got-10X-Better.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [Codex 接码收不到短信别白花钱！30秒自助退款+换美国实卡1秒收码 #Shorts](135-Codex-接码收不到短信别白花钱-30秒自助退款-换美国实卡1秒收码-Shorts.md)（2026-12-21，追踪视频·路飞AI 每日免费额度与优惠）— 这条 Shorts 讲 Codex 接码收不到短信验证码时的自助处理办法，重点是避免白花钱。简介称满 2 分钟可先免费自助换号，仍不行可截 2 张图在 30 秒
-- [手里有U，圣诞袜里也是一笔U？不出金也能花 #Shorts](136-手里有U-圣诞袜里也是一笔U-不出金也能花-Shorts.md)（2026-12-21，追踪视频·VitoCard-VCC-USDT 虚拟卡）— 这条 Shorts 介绍一种不先出金、直接用手里的 U 消费的方式：将 U 充入 VISA 虚拟卡，结账时填写卡号即可，也无需绑定自己的银行卡。视频同时说明开卡
-- [USDT不出金能花吗？圣诞收到一笔U，1美元开张VISA虚拟卡](137-USDT不出金能花吗-圣诞收到一笔U-1美元开张VISA虚拟卡.md)（2026-12-21，追踪视频·VitoCard-VCC-USDT 虚拟卡）— 这条视频讲如何把手里的 USDT 不经出金、直接充进 VitoCard 的 VISA 虚拟卡里花，结账时填卡号即可，也不用绑自己的银行卡。它以圣诞收到一笔 U 
-- [THIS Google Flow Update Is INSANE!](138-THIS-Google-Flow-Update-Is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [0元白嫖全球WireGuard节点！大陆一键直连通了，访问GoogleYouTubeX 解锁ChatGPTGemini不用服务器 无限流量 永久免费｜Free VPN WireGuard](139-0元白嫖全球WireGuard节点-大陆一键直连通了-访问GoogleYouTubeX-解锁ChatGPTGemini不.md)（2026-12-21，追踪视频·科技共享）— 视频整理了 6 个公益免费 IPv6 隧道平台（按小白好用程度排序，资源在博客），实测演示了其中 3 个：注册创建隧道、复制 WireGuard 配置，粘贴到一
-- [9 WILD Things I Built With Claude! 🤯](140-9-WILD-Things-I-Built-With-Claude.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [美区苹果礼品卡缺货，ChatGPT、Claude 和 Gemini 怎么续费？苹果官网原价买卡教程](141-美区苹果礼品卡缺货-ChatGPT-Claude-和-Gemini-怎么续费-苹果官网原价买卡教程.md)（2026-12-21，追踪视频·墨染）— 第三方美区苹果礼品卡缺货时，不必买溢价卡或囤余额，可直接在苹果美国官网原价自购 Email 电子礼品卡，再兑换到美区 Apple ID 续费 ChatGPT、C
-- [你身邊的人去滑雪，真的是去滑雪？滑雪圈到底有多亂｜麓安說261221](142-你身邊的人去滑雪-真的是去滑雪-滑雪圈到底有多亂-麓安說261221.md)（2026-12-21，追踪视频·麓安先生）— 麓安以新疆阿勒泰将军山光膀子“骑人滑雪”、教练抱滑摸腹肌等视频开场，猎奇讲述滑雪圈的暧昧乱象：腹肌陪滑官、公主抱下山、专陪阔太太的“雪少爷”、男女陪滑的私信与包
-- [领过0元Gemini Plus怎么转日区30元Pro？删掉它秒出720日元5TB+反重力！ #Shorts](143-领过0元Gemini-Plus怎么转日区30元Pro-删掉它秒出720日元5TB-反重力-Shorts.md)（2026-12-21，追踪视频·路飞AI 每日免费额度与优惠）— 短视频讲解领过0元 Gemini Plus 的账号转日区30元 Pro 的关键一步：不要点1280日元套餐，需先在 Delete Services 删除 Goo
-- [Bank Account Number Ka Koi National Format Nahi Hai](144-Bank-Account-Number-Ka-Koi-National-Format-Nahi-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片指出印度银行账号没有全国统一格式：各银行自定结构、位数从 9 位到 18 位不等，且账号里没有校验位。因此输错一位也可能恰好是同银行他人的真实账号，N
-- [油管热搜词汇排行 第一期 12月21日](145-油管热搜词汇排行-第一期-12月21日.md)（2026-12-21，追踪视频·HAIRU 网络教室）— HAIRU 网络教室首期油管热搜词汇排行（12月21日）解读全球 YouTube 上升热搜前十一名：游戏、主播与电影预告占大半，但 Meta 的 MUSE 视频
-- [New Starnet Changes AI Agents FOREVER! 😱](146-New-Starnet-Changes-AI-Agents-FOREVER.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [免费白嫖 Gemini Team 高级版！无限开 5X Business，Antigravity 模型全解锁爽蹬 Gemini Helium](147-免费白嫖-Gemini-Team-高级版-无限开-5X-Business-Antigravity-模型全解锁爽蹬-Gem.md)（2026-12-21，追踪视频·Teyir科技）— 演示利用 Google Workspace 后付费账单开通125美元/月的 Gemini Team Premium 并在 Antigravity 中使用5X额度
-- [Google Dropped ABSOLUTE Game Changing Updates! 🤯](148-Google-Dropped-ABSOLUTE-Game-Changing-Updates.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [【10.18美元包年VPS】最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？9美元包年VPS值值得买？VPN 15%循环折扣！](149-10-18美元包年VPS-最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-21，追踪视频·Anqiqii）— 该视频无口播解说：自动字幕全程只有背景音乐歌词碎片（“派对时间到”“我的嘴唇”“热浪”等）和零星“VPS/好的”，内容靠屏幕画面展示。按标题与简介，视频是年付 
-- [Codex 接码收不到验证码怎么办？30秒自助换号+投诉退款实拍（换5.2元美区实卡1秒过）](150-Codex-接码收不到验证码怎么办-30秒自助换号-投诉退款实拍-换5-2元美区实卡1秒过.md)（2026-12-21，追踪视频·路飞AI 每日免费额度与优惠）— 实拍演示 Codex 登录绑定海外手机号收不到验证码时的处理：先等2分钟解锁免费自助换号，连换多次仍被虚拟号段拦截则截报错页与换号记录两张凭证图投诉退款，再改用
-- [22 December Maths Day Kyun Hai - Ramanujan Ka Janmadin India Mein Kyun Manaya Jata Hai](151-22-December-Maths-Day-Kyun-Hai---Ramanujan-Ka-Janmadin-India.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片解释印度 12 月 22 日全国数学日源于数学家斯里尼瓦萨·拉马努金（1887 年 12 月 22 日生于泰米尔纳德邦埃罗德）的生日。印度政府 201
-- [This 1.7B AI Model Runs RIGHT on Your Laptop! 😱](152-This-1-7B-AI-Model-Runs-RIGHT-on-Your-Laptop.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [美国手机号怎么申请？T-Mobile 美国原生手机卡｜Codex接码、Telegram注册实测｜大陆长期持有｜15刀转3刀保号攻略｜Wi-Fi Calling｜eSIM｜谛都山Didushan](153-美国手机号怎么申请-T-Mobile-美国原生手机卡-Codex接码-Telegram注册实测-大陆长期持有-15刀转3.md)（2026-12-21，追踪视频·谛都山Didushan）— 介绍在大陆长期持有美国手机号的 T-Mobile 原生卡（非 Ultra Mobile 等虚拟运营商）：官网在售最低 15 美元套餐（5GB 美国本土流量+无限
-- [Aapke PAN Ka Paanchva Character Aapke Naam Se Aata Hai](154-Aapke-PAN-Ka-Paanchva-Character-Aapke-Naam-Se-Aata-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片拆解印度 PAN 卡 10 个字符的含义：第 3 位表示持有人类型（个人/HUF/公司），第 5 位来自姓名（个人通常为姓氏首字母，但也可能是名字首字
-- [ChatGPT Just Got a MASSIVE Upgrade! 🤯](155-ChatGPT-Just-Got-a-MASSIVE-Upgrade.md)（2026-12-21，追踪视频·Julian Goldie SEO）
-- [NEW GPT-Live Update is WILD! 🤯](156-NEW-GPT-Live-Update-is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 这条 29 秒短视频介绍 OpenAI 新的 GPT-Live 语音更新（字幕识别为 GPT-4 1.2）：它能在说话时同时聆听，用户中途插话也能顺势调整。已成
-- [Gemini 学生认证报错急救！表单出不来/无法享受此优惠/Plus转日区30元Pro全解（月底截止）](157-Gemini-学生认证报错急救-表单出不来-无法享受此优惠-Plus转日区30元Pro全解-月底截止.md)（2026-12-21，追踪视频·路飞AI 每日免费额度与优惠）— 针对 Gemini 学生认证月底截止前的三类报错给出实拍解法：表单空白/地区拦截时用无痕窗口并检查 Google 推断地区、换纯净节点重提链接且不要反复点 Tr
-- [UID Token: Company Ko Aapka Aadhaar Number Milta Hi Nahi](158-UID-Token-Company-Ko-Aapka-Aadhaar-Number-Milta-Hi-Nahi.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片介绍 Aadhaar 的 UID Token：用 Aadhaar 向公司验证时，公司拿到的不是 Aadhaar 号码本身，而是按机构区分的专属 tok
-- [OpenAI's New Codex Update Is INSANE! 😱](159-OpenAI-s-New-Codex-Update-Is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 OpenAI 在 Mac 版 ChatGPT 应用内推出的 SkyDive（与 Codex 共享用量、非独立 Codex 应用）：AI 能实时看屏幕、
-- [How Accurate Are Smart Rings Really? The Science](160-How-Accurate-Are-Smart-Rings-Really-The-Science.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语长视频深挖智能戒指到底多准：以印度售价 39,900 卢比起、月费 599 的 Oura 为主线，追溯 NFC 戒指到健康戒指的历史，解释 PPG 测心率
-- [This NEW Perplexity Computer Update is CRAZY! 🔥](161-This-NEW-Perplexity-Computer-Update-is-CRAZY.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Perplexity Computer 的新编辑流程：AI 生成的 Word/Markdown 文档可直接在 Google Docs 里手动改，点 F
-- [GSTIN Ka Aakhri Character Calculate Hota Hai](162-GSTIN-Ka-Aakhri-Character-Calculate-Hota-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片拆解印度 GSTIN 的 15 位结构：前 2 位州代码、中间 10 位就是 PAN、其后是实体编号和默认的 Z，最后第 15 位是由前 14 位计算
-- [Liquid AI’s NEW d1.3 Update is CRAZY!](163-Liquid-AI-s-NEW-d1-3-Update-is-CRAZY.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Liquid AI 的 d1.3 决策模型：它不写文本，而是在已知选项里做选择并给出 0-1 置信度，适合消息是否紧急、派给哪个团队、是否符合规范这类
-- [圣诞抽奖还没开奖，他家VPS先打折：德国EPYC年付$12起](164-圣诞抽奖还没开奖-他家VPS先打折-德国EPYC年付-12起.md)（2026-12-21，追踪视频·科技奶茶）— 科技奶茶介绍一家德国法兰克福 EPYC VPS 圣诞折扣：年付12美元起、4G内存25G盘万兆口款用码年付20美元，带独立 IPv4/IPv6 与月流量1T。商
-- [The Christmas Giveaway Isn't Drawn Yet, But This VPS Is Already $12/yr (Frankfurt EPYC)](165-The-Christmas-Giveaway-Isn-t-Drawn-Yet-But-This-VPS-Is-Alrea.md)（2026-12-21，追踪视频·科技奶茶）— 英文短片介绍法兰克福德国 EPYC VPS 促销：圣诞抽奖（12 月 25 日开奖）还没开，这家已先打折，年付 12 美元起，4GB 套餐用优惠券 20 美元/
-- [Aadhaar Ka Aakhri Ank Serial Number Nahi Hai](166-Aadhaar-Ka-Aakhri-Ank-Serial-Number-Nahi-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片说明 Aadhaar 12 位号码的最后一位不是流水号，而是由前 11 位经 Verhoeff 算法算出的校验位。随便写 12 位数字不会成为有效 A
-- [日区学生认证2.5 USDT 验证，30元/月开通日区Google AI Pro！畅用Gemini 4 helium Gemini 4 neon和Gemini 4 carbon⚡](167-日区学生认证2-5-USDT-验证-30元-月开通日区Google-AI-Pro-畅用Gemini-4-helium-G.md)（2026-12-21，追踪视频·Teyir科技）— 演示用 2.5 USDT 的 Telegram 机器人做日区学生认证：关键是不要自己点击验证链接，而是用 F12 脚本或越南人写的浏览器扩展提取链接后发给机器人
-- [Aapki Ring Neend Par Kitni Sahi Hai? 87% Ka Matlab](168-Aapki-Ring-Neend-Par-Kitni-Sahi-Hai-87-Ka-Matlab.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片用一项荟萃分析（26 篇文章、11 款指戴设备、2426 人）解读智能戒指睡眠数据的 87%：睡/醒判断总体准确率 87%，即约八分之一是错的；浅睡判
-- [Grok Bot AEO + Polar Rank Is WILD! 🤯](169-Grok-Bot-AEO-Polar-Rank-Is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲 Grok Bot 通过 Polar Rank 连接器做 AEO（答案引擎优化）：在对话里用大白话就能查 ChatGPT/Claude/Perplexit
-- [Muse Video 2 实测：一句话批量生成 12 条带货视频，换人、换语言全自动 | TK电商INS带货视频批量教学](170-Muse-Video-2-实测-一句话批量生成-12-条带货视频-换人-换语言全自动-TK电商INS带货视频批量教学.md)（2026-12-21，追踪视频·氪學家）— 实测 Meta 12 月 16 日发布的视频生成模型 Muse Video 2，通过 Higgsfield 调用演示带货视频换人、换语言/音色，并用 MCP 让
-- [中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路特别套餐汇总zgo云 VPS 方案介绍 | 中国优化网络 + 高性能硬件 美国洛杉矶高性能VPS（季付$18/年付$45）](171-中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路特别套餐汇总zgo云-VPS-方案介绍-中国优化网络-高性能.md)（2026-12-21，追踪视频·Anqiqii）— 介绍 ZgoCloud 双十二中国优化线路特别套餐：德国 VPS 一核 AMD 高性能处理器、中国优化网络、月流量1TB 年付45美元，内存储存翻倍款流量2TB
-- [Har IFSC Code Ke Paanchve Sthan Par Zero Hota Hai](172-Har-IFSC-Code-Ke-Paanchve-Sthan-Par-Zero-Hota-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片指出印度 IFSC 代码（11 位）第 5 位永远是 0，这是 RBI 格式规则、为未来用途预留的位置。前 4 位代表银行、后 6 位代表支行，第 5
-- [Macchar Ka Katna Kyun Chhota Hai: Kharish Ka Kaam Kaun Karta Hai](173-Macchar-Ka-Katna-Kyun-Chhota-Hai-Kharish-Ka-Kaam-Kaun-Karta-.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片纠正“蚊子咬人发痒”的认知：只有雌蚊为产卵需要血餐才用口器刺皮吸血，雄蚊不咬人。痒和包不是刺孔造成的，而是身体对雌蚊注入唾液的免疫反应，所以每个人反应
-- [MPChat 刷卡被风控？账单地址和 IP 不一致才是真凶 #MPChat #虚拟卡 #Shorts](174-MPChat-刷卡被风控-账单地址和-IP-不一致才是真凶-MPChat-虚拟卡-Shorts.md)（2026-12-21，追踪视频·ZAIHOUSE）— 短视频实测大陆身份证开的 MPChat 新加坡 Visa 可成功扣款 ChatGPT Plus 与 eBay，并提醒刷卡被风控的关键是账单地址与 IP 必须完全
-- [Gemini Notebook + Agent OS Changes Everything](175-Gemini-Notebook-Agent-OS-Changes-Everything.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲 Gemini Notebook 新增的联网搜索开关：关掉时只依据自己上传的文件回答、可逐条核源，打开时引入外部来源补市场趋势与竞品视角；作者再把 Not
-- [重度 AI 用户有必要买三网优化吗？RackNerd、DMIT 和 Just My Socks 实测与选购](176-重度-AI-用户有必要买三网优化吗-RackNerd-DMIT-和-Just-My-Socks-实测与选购.md)（2026-12-21，追踪视频·赛博情报站）— 2026 年 12 月 20 日晚用中国联通宽带实测六条线路（DMIT 洛杉矶三网优化、两台 RackNerd 黑五机、Just My Socks 订阅），以重
-- [NEW OpenAI Updates are ABSURD! 😱](177-NEW-OpenAI-Updates-are-ABSURD.md)（2026-12-20，追踪视频·Julian Goldie SEO）— 视频汇总 OpenAI 近期更新，核心是 12 月 14 日 ChatGPT 把 Chat 与 Work 两标签合并为一个对话：先提问、再在同一聊天里让它建落地
-- [Codex 登录提示验证海外手机号？5.2元美区实卡1秒收码丝滑登录 #Shorts](178-Codex-登录提示验证海外手机号-5-2元美区实卡1秒收码丝滑登录-Shorts.md)（2026-12-20，追踪视频·路飞AI 每日免费额度与优惠）— 短视频演示 Codex 登录提示验证海外手机号时用美区实卡接码：主力号选10.8元30天 AT&T 长效实卡可复接防二次验证，普通成品号用5.2元单次实卡；兑换
-- [ChatGPT Codex 接码登录教程：5.2元美国实卡1秒收码（主力号选10.8元长效 · 原速实录）](179-ChatGPT-Codex-接码登录教程-5-2元美国实卡1秒收码-主力号选10-8元长效-原速实录.md)（2026-12-20，追踪视频·路飞AI 每日免费额度与优惠）— 本期以 1.0x 原速实录演示 ChatGPT Codex 的海外手机号验证流程：从常用邮箱登录、选购美区实卡并在兑换页取号，到接收 6 位短信验证码后进入 C
-- [ISI Mark: Licence Number Kaise Check Karein](180-ISI-Mark-Licence-Number-Kaise-Check-Karein.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲解印度 ISI 标志的本质：它不是「产品最佳」的保证，而是一张许可证，且许可证不属于整个品牌，而是绑定某个印度标准（Indian S
-- [UPI Lite: ₹1,000 Tak Bina PIN, Wallet Limit ₹5,000](181-UPI-Lite-1-000-Tak-Bina-PIN-Wallet-Limit-5-000.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语介绍印度 UPI Lite 小额免密支付：为解决小额付款每次输 PIN 太麻烦、人们宁愿用现金的问题而设。据政府新闻稿，UPI Lit
-- [【Reloc虚拟定位 第3期】Reloc v1.0.9R69 加强稳定版！支持 iOS 16–27.3 长短距离定位 + 共享快捷指令自动化续签](182-Reloc虚拟定位-第3期-Reloc-v1-0-9R69-加强稳定版-支持-iOS-16-27-3-长短距离定位-共享.md)（2026-12-20，追踪视频·我爱研究.ILovestudy）— 本期是 Reloc 虚拟定位第3期，演示通过 SideStore 更新到 v1.0.9R69 加强稳定版，标题称支持 iOS 16–27.3 的长、短距离定位。
-- [永久免费原生节点，流量无限！Muse 一句话部署 Cloudflare + cfnew + VPNGate 链式代理：免费域名托管与 Clash 前置/后置实测](183-永久免费原生节点-流量无限-Muse-一句话部署-Cloudflare-cfnew-VPNGate-链式代理-免费域名托.md)（2026-12-20，追踪视频·AI 玩家 Kevin）— Kevin 演示用一句话提示词让 Muse 自动部署 cfnew + VPNGate 两个开源项目到 Cloudflare：先在 DNSHE 申请免费域名（如 
-- [Number Plate Kaise Padhein? State, RTO Aur BH Series Ka Matlab](184-Number-Plate-Kaise-Padhein-State-RTO-Aur-BH-Series-Ka-Matlab.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语教读印度车牌：普通车牌由邦代码（前两字母，如 GJ 古吉拉特、MH 马哈拉施特拉）、RTO 代码（接下来两位数字，表示在哪个 RTO 
-- [全世界都能用，唯独 Claude 不行！anthropic 为何若众怒，一期看懂](185-全世界都能用-唯独-Claude-不行-anthropic-为何若众怒-一期看懂.md)（2026-12-20，追踪视频·三少科技）— 三少科技复盘 Anthropic 12 月 18 日宣布下一代 Opus 起封锁大模型预训练相关研究（数据、tokenization、架构、训练调参、scali
-- [Learn a Language in Small Pieces | Muse Use Cases Lesson 25](186-Learn-a-Language-in-Small-Pieces-Muse-Use-Cases-Lesson-25.md)（2026-12-20，追踪视频·Learn Muse）— Learn Muse 第 25 课讲如何用 Muse 以「小块」学语言：语言学习失败通常不是努力问题，而是单位错了——孤立背单词只能识别、不能回忆。替代方案是每
-- [【闺蜜High】出来约要守规矩🤫闺蜜YP经验分享来了](187-闺蜜High-出来约要守规矩-闺蜜YP经验分享来了.md)（2026-12-20，追踪视频·束梦闺蜜私房SHOW）— 束梦闺蜜私房SHOW 的佳欣与竹子聊约炮（YP）的「规矩」，围绕三要素展开：第一是「活好」——见面前先验货，竹子分享用线上语音（phone sex）计时测对方持
-- [claude 最新，十大实用功能，一期看懂](188-claude-最新-十大实用功能-一期看懂.md)（2026-12-20，追踪视频·三少科技）— 三少科技盘点 Claude 12 月 9–18 日十天内推出的十余项新功能，挑出十大实用功能加一个隐藏彩蛋，逐个讲清适用套餐、开关位置、亮点与坑：QuickWr
-- [$1.99/mo Unmetered KVM Revisit: The Free Month Deal Is Gone - Still Worth It?](189-1-99-mo-Unmetered-KVM-Revisit-The-Free-Month-Deal-Is-Gone---.md)（2026-12-20，追踪视频·科技奶茶）— 科技奶茶（VPS deals daily）回访 Private Bites 达拉斯预算 VPS：此前年付送 1 个月的活动已结束，核查 $1.99/月不限流量 
-- [$1.99/月的不限流量KVM回访：送1个月活动没了？年付还值不值](190-1-99-月的不限流量KVM回访-送1个月活动没了-年付还值不值.md)（2026-12-20，追踪视频·科技奶茶）— 科技奶茶年末回访 PrivateByte NANO 达拉斯 KVM，订单页实测月付 $1.99、年付 $18.99（省20%）。此前宣传的「年付送1个月」现已在
-- [Tax UPI Se Bharne Par Limit ₹5 Lakh: Kya Badla](191-Tax-UPI-Se-Bharne-Par-Limit-5-Lakh-Kya-Badla.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语说明印度 UPI 缴税限额上调：据政府新闻稿，缴税的 UPI 单笔限额从 ₹1 lakh 提高到 ₹5 lakh（视频开头口播亦提到 
-- [ChatGPT / Codex 额度没空却一直模型繁忙（529 / at capacity）？换号秒回与疑似降智恢复 3 类分型排障（2026-12）](192-ChatGPT-Codex-额度没空却一直模型繁忙-529-at-capacity-换号秒回与疑似降智恢复-3-类分型排.md)（2026-12-20，追踪视频·深空AI实测局）— 深空AI实测局把 ChatGPT/Codex「额度没空却一直模型繁忙（529 / at capacity）」分成 3 类排障：假繁忙（社区观察约 25%，网页端
-- [无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己写爬虫｜TMS 本地部署教程](193-无审查大模型有多猛-我让它和-GPT-同题写小说-再让它自己写爬虫-TMS-本地部署教程.md)（2026-12-20，追踪视频·站长三月）— 视频通过两个实测案例演示 TMS 本地部署的无审查大模型：先用同一段提示词让 Codex 里的 GPT 与三月Agent 的本机模型同题写小说《夜班》，对比一个
-- [家家院里挖个水窖，一窖雨水全家喝一年，这也是中国农村 #shorts](194-家家院里挖个水窖-一窖雨水全家喝一年-这也是中国农村-shorts.md)（2026-12-20，追踪视频·麓安先生）— 视频以甘肃会宁农村的水窖为切入点，对比李子柒收雪水焖鱼的场景与当地人存雨雪水供全家喝一年的现实。作者质疑当地“农村人饮水不愁”的说法，认为愁不愁要看水窖里装的是
-- [skydive 太强了，20 种神级玩法，网友们都玩出了哪些花样？](195-skydive-太强了-20-种神级玩法-网友们都玩出了哪些花样.md)（2026-12-20，追踪视频·三少科技）— 三少科技盘点 ChatGPT 桌面版语音操控电脑功能（转写稿中称 Skyvern/Skydive，12 月 19 日凌晨推送 Windows Plus 与 Bu
-- [Ayushman Card Par 5 Lakh? Kya Cover Hota Hai Aur Kya Nahi](196-Ayushman-Card-Par-5-Lakh-Kya-Cover-Hota-Hai-Aur-Kya-Nahi.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲清印度 Ayushman 卡（PM-JAY）上「5 lakh」的含义：每户每年 ₹5 lakh，用于二级/三级住院治疗（大病与手术）
-- [Meta 突然放大招！Muse Glimmer 1.5 深夜发布，越狱无审查！30B 参数击败 Qwen4？本地部署实测来了！| 零度解说](197-Meta-突然放大招-Muse-Glimmer-1-5-深夜发布-越狱无审查-30B-参数击败-Qwen4-本地部署实测.md)（2026-12-20，追踪视频·零度解说）— 零度解说实测 Meta 深夜发布的开源模型 Muse Glimmer 1.5 30B 及其无审查越狱版，称其在 17 项基准中 16 项击败 Qwen 35B 
-- [Google Ads 昨天停投，今天扣了 30 美元？先查两个日期](198-Google-Ads-昨天停投-今天扣了-30-美元-先查两个日期.md)（2026-12-20，追踪视频·VitoCard-VCC-USDT 虚拟卡）— 视频针对 Google Ads 昨天停投、今天仍扣了 30 美元的疑问，提示先核对两个日期。内容通过一笔示例账单，区分扣款日与广告费发生日，并附官方排查链接供进
-- [【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付9美元低价VPS](199-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.md)（2026-12-20，追踪视频·Anqiqii）— 介绍2026年仍在售的低价包年VPS，最低年付8.8美元、不少套餐仍在10美元左右，但地区只有纽约和洛杉矶。视频还提到CC九周年庆VPS及已涨价的Roccone
-- [【2026最新】NAS从零搭建你的本地AI知识库AnythingLLM，构建你的AI第二大脑，从openclaw、codex、claude code随时调用、保存，成长型大脑，越用越聪明#一瓶奶油](200-2026最新-NAS从零搭建你的本地AI知识库AnythingLLM-构建你的AI第二大脑-从openclaw-code.md)（2026-12-20，追踪视频·一瓶奶油）— 一瓶奶油演示在 NAS（或软路由）上从零部署 AnythingLLM 本地 AI 知识库，把使用习惯、问题与解决办法存到本地，避免大模型遗忘、重复浪费 toke
-- [Argus 任务管理器，1 人+AI ，两个月，28k star，上手实测](201-Argus-任务管理器-1-人-AI-两个月-28k-star-上手实测.md)（2026-12-20，追踪视频·三少科技）— 三少科技实测开源 Windows 任务管理器 Argus：1 人与 AI 协作两个多月、开源不久已超 2.6 万 star，核心用 Rust 直读 Window
-- [一招搜到心坎里！TG老司机都在用的高级搜索技巧 | 神马搜索机器人实测与防骗](202-一招搜到心坎里-TG老司机都在用的高级搜索技巧-神马搜索机器人实测与防骗.md)（2026-12-20，追踪视频·疯狂赚钱实验室）— 视频以老牌机器人「神马搜索」实测演示 Telegram 的高效搜索法：搜索机器人不懂自然语言、只做关键词机械拆分，要删掉废话只留核心词，再按分类、时长和成员数筛
-- [A 40 g Packet Is Not 100 g](203-A-40-g-Packet-Is-Not-100-g.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲解食品包装营养标签的常见误读：包装上写的“每 100 克”只是为方便比较两个包装而定的固定参照，并不等于你手里这包就是 100 克，
-- [【10.18美元包年VPS】最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？10美元包年VPS值值得买？VPN 15%循环折扣！](204-10-18美元包年VPS-最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-20，追踪视频·Anqiqii）— 介绍美国地区10美元左右包年、Gbps级别的2026年VPS套餐，并实测中国大陆三网IPv4/IPv6在白天与晚高峰的访问情况。结论是电信整体最稳，联通IPv4
-- [2026年AI大逃杀！5款颠覆行业，5款明星AI跌落神坛！](205-2026年AI大逃杀-5款颠覆行业-5款明星AI跌落神坛.md)（2026-12-20，追踪视频·薛定谔船长）— 薛定谔船长以红黑榜形式盘点2026年AI大逃杀：Sora、remove.bg、腾讯QClaw、Character.AI、ChatGPT Atlas相继停服或破产
-- [Bina Internet UPI: 123Pay Aur ₹10,000 Ki Limit](206-Bina-Internet-UPI-123Pay-Aur-10-000-Ki-Limit.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语介绍印度的 UPI 123Pay：没有智能手机、没有互联网，也能用功能机打电话完成 UPI 付款。据政府新闻稿，其单笔交易限额已提高到
-- [Solid 英国虚拟Visa卡保姆级教程｜0开卡费｜中国护照可开｜3%返现+6%年化｜支持Apple Pay｜订阅ChatGPT/Claude｜星环无限](207-Solid-英国虚拟Visa卡保姆级教程-0开卡费-中国护照可开-3-返现-6-年化-支持Apple-Pay-订阅Cha.md)（2026-12-20，追踪视频·星环无限「Rinfinity」）— 星环无限保姆级演示 Solid 英国虚拟 Visa 卡开卡：0开卡费、0月费年费，链上自托管，支持 Apple Pay/Google Pay，日常消费最低返现3
-- [ChatGPT Skydive 开放 Plus 免费试用，还值得花 100 美元升 Pro 吗？Mac 实测对比 Gemini](208-ChatGPT-Skydive-开放-Plus-免费试用-还值得花-100-美元升-Pro-吗-Mac-实测对比-Gem.md)（2026-12-20，追踪视频·墨染）— 墨染实测 ChatGPT Skydive 向 Plus 开放的每周 60 分钟免费试用（至 2027 年 1 月 2 日，并登陆 Windows），在 Mac 
-- [美股全线反弹，纳指100定投选哪只？QQQ、QQQM、QNDX 全面对比| 新手必看](209-美股全线反弹-纳指100定投选哪只-QQQ-QQQM-QNDX-全面对比-新手必看.md)（2026-12-20，追踪视频·Jason 投资笔记）— 美股强势反弹、科技股收复失地之际，Jason 对比定投纳指100的三只ETF：QQQ、QQQM 与今年6月 State Street 新推出的 QNDX。三者跟
-- [永久“白嫖”谷歌云服务器 | 全网最详细教程 | 创建永久免费VPS | 搭建科学上网 | 避免反撸扣费 | 每月200G流量 | 谷歌云用户避坑指南](210-永久-白嫖-谷歌云服务器-全网最详细教程-创建永久免费VPS-搭建科学上网-避免反撸扣费-每月200G流量-谷歌云用户避.md)（2026-12-20，追踪视频·SofM Blog）— 作者破天演示按谷歌云官方免费层政策开一台永久免费 VPS，并顺便用新用户 90 天 300 美元试用赠金建一台付费 VPS 搭建代理节点。内容覆盖注册绑卡与验卡
-- [Why Indian Railway Tickets Stay Cheap: Who Pays the Rest](211-Why-Indian-Railway-Tickets-Stay-Cheap-Who-Pays-the-Rest.md)（2026-12-20，追踪视频·Sir Kyun）— 印度铁路客票为何便宜：官方数据显示提供客运服务的成本为100卢比时，票价平均只收57卢比，约43%是补贴（2024-25年约60239亿卢比）。视频用议会答复、
-- [中國禁的不是聖誕節，是你高興的權利｜麓安說261220](212-中國禁的不是聖誕節-是你高興的權利-麓安說261220.md)（2026-12-20，追踪视频·麓安先生）— 麓安以2008年重庆平安夜的满街热闹与近年上海圣诞老人被带进派出所、各地拆圣诞树、高校禁圣诞头像等对照开篇，追溯圣诞节在中国从“喜迎双旦”、平安果等本土化狂欢，
-- [16 我让AI接管了我的电脑，结果一塌糊涂，类似skydive复刻软件的使用记录](213-16-我让AI接管了我的电脑-结果一塌糊涂-类似skydive复刻软件的使用记录.md)（2026-12-20，追踪视频·HAIRU 网络教室）— 作者实测 Skydive 的开源平替：先用走截图路线的 Freefall，分别接 DeepSeek API 和 LM Studio 本地模型，文字指令能开记事本
-- [UAN Ke 12 Digits Kya Batate Hain](214-UAN-Ke-12-Digits-Kya-Batate-Hain.md)（2026-12-20，追踪视频·Sir Kyun）— 视频用印地语讲解印度 UAN（Universal Account Number，通用账户号）的12位数字意味着什么：它由 EPFO 分配、与当前有效的 PF（公
-- [谷歌账号的3个地区，你真的分得清吗？ #chatgpt #google  #claude](215-谷歌账号的3个地区-你真的分得清吗-chatgpt-google-claude.md)（2026-12-20，追踪视频·星环无限「Rinfinity」）— 有美国IP、Play商店也设为美国，谷歌账号却仍显示中国，是因为一个账号有三个互不联动的地区：账号关联地区、Play商店地区、付款资料地区。视频逐个讲清各自在哪
-- [TAN Number Kya Hota Hai? 10 Characters Ka Matlab](216-TAN-Number-Kya-Hota-Hai-10-Characters-Ka-Matlab.md)（2026-12-20，追踪视频·Sir Kyun）— 视频用印地语讲解印度 TAN（Tax Collection Account Number，税务征收账户号）是什么：它是由所得税部门签发的10位字母数字编号，凡是
-- [Token自由免费爽蹬Gemini 4 5倍AI容量！Gemini Team 高级版解锁Neon、Carbon、Helium、Hydrogen与Orchestrator](217-Token自由免费爽蹬Gemini-4-5倍AI容量-Gemini-Team-高级版解锁Neon-Carbon-Heli.md)（2026-12-20，追踪视频·Teyir科技）— Teyir科技演示利用 Google 后付费账单的出账规则开通 Gemini Team 高级版（125 美元/月、5 倍 AI 容量）：需要自有域名邮箱和一张 
-- [PRAN Number Kya Hai Aur Job Badalne Par Kya Hota Hai](218-PRAN-Number-Kya-Hai-Aur-Job-Badalne-Par-Kya-Hota-Hai.md)（2026-12-20，追踪视频·Sir Kyun）— 视频用印地语解释 PRAN（Permanent Retirement Account Number，永久退休账户号）是印度 NPS 国家养老金系统里换工作也不变
-- [跨境汇款神器，直达微信支付宝！Taptap Send 开户保姆级全攻略｜英国本地收款账户｜Visa卡刷多币种余额｜境外刷卡免外币交易费｜可汇往 80+个国家和地区 | 手把手实操演示一个视频讲清楚！](219-跨境汇款神器-直达微信支付宝-Taptap-Send-开户保姆级全攻略-英国本地收款账户-Visa卡刷多币种余额-境外刷.md)（2026-12-20，追踪视频·Hush爬坡记）— Hush爬坡记实测 Taptap Send 英国账户全流程：它已从跨境汇款工具扩展为多币种钱包加 Visa 借记卡，符合条件可获英国本地收款账号、Sort Co
-- [Aadhaar Ki Jagah VID Deni Chahiye: 16 Digits Ka Number](220-Aadhaar-Ki-Jagah-VID-Deni-Chahiye-16-Digits-Ka-Number.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲解印度 Aadhaar 的虚拟 ID（VID）：不必处处提供 Aadhaar 号，可改用 16 位、可撤销的 VID 代替。VID 
-- [我100%无限注册ChatGPT！白嫖无限会员Token额度，不接码、不封号！](221-我100-无限注册ChatGPT-白嫖无限会员Token额度-不接码-不封号.md)（2026-12-20，追踪视频·萌祥种树）— 萌祥种树演示不接码、不绑手机号批量注册 ChatGPT 的方法：用 AdsPower 指纹浏览器配动态住宅 IP，再用自建的免费域名邮箱收验证码，实测全程未触发
-- [CKYC Number: Bank Aapki KYC Ek Registry Mein Kyun Bhejta Hai](222-CKYC-Number-Bank-Aapki-KYC-Ek-Registry-Mein-Kyun-Bhejta-Hai.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语解释印度 CKYC（中央 KYC 登记）号码：每个新客户记录会生成一个 14 位唯一 KYC 标识，KYC 集中登记后其他银行可查阅。
-- [VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需$12.88大带宽1Gbps带宽超高性价比VPS特价ipv4/6双栈超高性价比云服务器包年美国高速VPS racknerd](223-VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需-12-88大带宽1Gbps带宽超高性价比.md)（2026-12-20，追踪视频·Anqiqii）— 本视频主推 RackNerd 2026 年双十二美国 VPS 包年特价，标题标注 $12.88/年、1Gbps 带宽，并以流量翻倍、IPv6 地址申请和 IPv
-- [2.8 km wide at its neck: the Strait of Malacca carries a fifth of sea trade](224-2-8-km-wide-at-its-neck-the-Strait-of-Malacca-carries-a-fift.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用英文短片讲马六甲海峡的战略重要性：这条印度尼西亚与马来西亚之间长 800 公里的水道最窄处菲利普水道仅 2.8 公里，却承载约 22% 的全
-- [全流程逐幀講解，藤校白富美長期關系如何保持，全程約會講解｜IQ滿分｜白富美｜建立吸引｜全流程講解｜約會講解｜](225-全流程逐幀講解-藤校白富美長期關系如何保持-全程約會講解-IQ滿分-白富美-建立吸引-全流程講解-約會講解.md)（2026-12-20，追踪视频·Ricky情感）— Ricky情感这期以全流程逐帧方式讲解一次约会，主题是如何与藤校白富美建立吸引并保持长期关系。简介称视频将从哲学和心理学视角探讨认知界限，拆解互动行为背后的心理
-- [7 家三网优化 VPS 横评｜电信、联通、移动各选哪两款？附晚高峰数据、换 IP 和退款时限](226-7-家三网优化-VPS-横评-电信-联通-移动各选哪两款-附晚高峰数据-换-IP-和退款时限.md)（2026-12-20，追踪视频·赛博情报站）— 赛博情报站按电信、联通、移动三网和预算横评 7 家精品线路 VPS（六六云、索隆云、丽萨主机、DMIT、Nosla、HostDare、搬瓦工），用网友晚高峰实测
-- [Seedance 2.6登场！四大AI视频模型真实测评 Seedance 2.6 vs kling4.5 vs HappyWan vs Muse Video 2！年底最强AI视频模型巅峰对决](227-Seedance-2-6登场-四大AI视频模型真实测评-Seedance-2-6-vs-kling4-5-vs-Happ.md)（2026-12-19，追踪视频·氪學家）— 氪學家在 Higgsfield 平台用相同提示词与素材，对比刚发布的 Seedance 2.6 与 Kling 4.5、阿里 HappyWan、Meta Mus
-- [海外刷卡总被拒？大陆身份证直开 MPChat 新加坡 Visa 卡，eBay ChatGPT 实测付通 #MPChat #虚拟卡 #Shorts](228-海外刷卡总被拒-大陆身份证直开-MPChat-新加坡-Visa-卡-eBay-ChatGPT-实测付通-MPChat-虚.md)（2026-12-19，追踪视频·ZAIHOUSE）— 这条 30 秒 Shorts 推广 MPChat 云影卡——一张新加坡 Visa 虚拟卡，主打不用境外账户、不用翻墙，大陆身份证加 86 手机号即可开卡。作者称
-- [417 Indus Signs, and Nobody Can Read Them](229-417-Indus-Signs-and-Nobody-Can-Read-Them.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频指出印度河文字至今未被破译：Mahadevan 1977年清单列了417个符号，其中只有5个有 Mahadevan 或 Parpola 提出的读法，其
-- [India's 1,000 km Quantum Link: Claimed, Not Shown](230-India-s-1-000-km-Quantum-Link-Claimed-Not-Shown.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频质疑印度政府宣称已建成1000公里量子安全链路的说法，指出它在国家量子任务（National Quantum Mission）自己的文件、试验报告和地
-- [Walmart+ and Sam's Club: $120. Prime: $139. Which One Earns It? | Learn Muse Special](231-Walmart-and-Sam-s-Club-120-Prime-139-Which-One-Earns-It-Lear.md)（2026-12-19，追踪视频·Learn Muse）— 视频用一个四口之家的示例购物篮，公开比价120美元/年的 Walmart+ 与 Sam's Club Plus 捆绑会员和139美元/年的 Amazon Pri
-- [张海如eplan视频教程高清重制版（下）](232-张海如eplan视频教程高清重制版-下.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 这是张海如 EPLAN 教程下半部分合集，从电位、信号、网络、连接的概念与符号管理讲起，演示符号库新建、符号绘制与变量、导出备份，再讲 3D 宏制作、ProPa
-- [Cm kamal yojna ye baat jarur yaad rakna  #kamalyojana #cm #register #important #cmkamalyojana2026](233-Cm-kamal-yojna-ye-baat-jarur-yaad-rakna-kamalyojana-cm-regis.md)（2026-12-19，追踪视频·Cloud Skills Matrix）— 这条42秒的印地语短视频提醒：即使填了 CM Kamal Yojana（कमल योजना）的表格，20,000卢比也可能到不了账，因为款项是通过 Aadhaa
-- [Bank Statement Mein Kya Likha Hota Hai? NEFT, IMPS, POS Codes Ka Matlab](234-Bank-Statement-Mein-Kya-Likha-Hota-Hai-NEFT-IMPS-POS-Codes-K.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频逐个拆解印度银行对账单上常见的 NEFT、IMPS、ECS/NACH、POS 和 ATM WDL 代码，说明它们分别代表哪种资金通道。看点在于用 RB
-- [Aadhaar Update Free Hai Ya Paid? UIDAI Ka Charge Chart 2026](235-Aadhaar-Update-Free-Hai-Ya-Paid-UIDAI-Ka-Charge-Chart-2026.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频回答印度 Aadhaar 更新到底免费还是收费，按生物识别、人口信息和证件三类更新逐项报出 UIDAI 的收费标准。看点是把免费情形与期限讲得很具体：
-- [GPT-Live-1.2 Sees You Live: 41 Voices, 5 Cents a Minute | Learn Muse Special](236-GPT-Live-1-2-Sees-You-Live-41-Voices-5-Cents-a-Minute-Learn-.md)（2026-12-19，追踪视频·Learn Muse）— 视频解读 OpenAI 12月18日发布的 GPT-Live-1.2：全双工语音模型可同时听、说、看，为 ChatGPT 语音带来实时视频与屏幕共享，成为 Pl
-- [VishwaAI — 29 Free AI Models, Ek Hi Jagah | Namaste Vishwa](237-VishwaAI-29-Free-AI-Models-Ek-Hi-Jagah-Namaste-Vishwa.md)（2026-12-19，追踪视频·Sir Kyun）— 35秒短片推广 VishwaAI：以“打开的书与升起的太阳”标志象征知识的新黎明，宣称29个AI模型全部免费、汇聚一处。覆盖写作、学习、编程与生图，号称无限制、
-- [Plan a Day Out Without 20 Tabs | Muse Use Cases Lesson 24](238-Plan-a-Day-Out-Without-20-Tabs-Muse-Use-Cases-Lesson-24.md)（2026-12-19，追踪视频·Learn Muse）— Muse 用例课第24讲：用虚构小镇 Riverbend 的周六一日游（5站、9点后出发、17:30前回家、预算$140、15点后可能下雨）演示不用开20个标签
-- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](239-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19，追踪视频·小何爱分享）— 视频实测多款免费公益 IPv6 隧道/WireGuard 节点，重点演示台湾节点（纯净度约4%）和英/波/美节点在电脑 V2RayN、Clash、WireGua
-- [Codex 报错 400 / 401 / 429 一次排清！3 倍效率为何仍撞 5h 窗口？重置时间真相 + 辟谣 .codexignore（2026-12）](240-Codex-报错-400-401-429-一次排清-3-倍效率为何仍撞-5h-窗口-重置时间真相-辟谣-codexign.md)（2026-12-19，追踪视频·深空AI实测局）— 视频解释 GPT-6.3 Astra 效率提升3倍后仍撞 Codex 429 的原因：Plus 的5小时滚动窗口与周限额是网页推理、生图、语音与本地 Codex
-- [Why Your Fridge Says 5 Star: 365 Days](241-Why-Your-Fridge-Says-5-Star-365-Days.md)（2026-12-19，追踪视频·Sir Kyun）— 58秒印地语短片解释冰箱五星贴纸的由来：星级只由一个数字决定——年耗电量，即日耗电×365÷1000得到的年用电单位数。关键是达标门槛随冰箱容量增大而提高，所以
-- [免费全球住宅IP白嫖，一台VPS快速部署筋斗云，指纹浏览器一窗一IP](242-免费全球住宅IP白嫖-一台VPS快速部署筋斗云-指纹浏览器一窗一IP.md)（2026-12-19，追踪视频·八戒哥科技）— 22秒 Shorts 预告：一台VPS快速部署筋斗云，几分钟开出六个、最多八个住宅IP代理，供指纹浏览器一窗一IP、互不干扰。完整部署教程指向主页第一条视频（简
-- [马斯克：ai 奇点已至，关乎钱包和未来，一期看懂](243-马斯克-ai-奇点已至-关乎钱包和未来-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技解读马斯克与 Tim Pool 94分钟访谈：以视频所称黎曼猜想被AI攻克为引，称奇点不是将至而是已在其中，超级智能如“超音速海啸”；但数字世界快、原子
-- [跨境支付通支持澳门了！内地银行0手续费秒转澳门蚂蚁银行实测｜附过数易登记与资金回流攻略](244-跨境支付通支持澳门了-内地银行0手续费秒转澳门蚂蚁银行实测-附过数易登记与资金回流攻略.md)（2026-12-19，追踪视频·Seven科技生活）— 2026年12月14日后内地与澳门跨境支付通正式上线，视频讲解南向/北向身份要求、首批银行、币种与时段，并实操用中国银行手机银行零手续费实时转账到澳门蚂蚁银行。
-- [23%：捏捏乐的达标率，9块9的爬行垫却卖得最好 #shorts](245-23-捏捏乐的达标率-9块9的爬行垫却卖得最好-shorts.md)（2026-12-19，追踪视频·麓安先生）— 34秒 Shorts 警示捏捏乐等软胶玩具拆包刺鼻味来自甲醛等挥发性有机物，而现行玩具国标并无挥发性有机物限值，统计达标率仅23%且多为出口版。并以泡沫爬行垫对
-- [Ramcharitmanas Bal Kand 1.3: A crow turns cuckoo](246-Ramcharitmanas-Bal-Kand-1-3-A-crow-turns-cuckoo.md)（2026-12-19，追踪视频·Sir Kyun）— 《罗摩功行录·童年篇》1.3 逐句诵读加印地语释义，主题是圣会（satsang）的伟力：沐浴之果立现，乌鸦变杜鹃、白鹭变天鹅，不必惊奇。瓦尔米基、那罗陀、阿迦斯
-- [codex + story-studio，短视频制作，完整实测教程](247-codex-story-studio-短视频制作-完整实测教程.md)（2026-12-19，追踪视频·三少科技）— 三少科技完整实测开源工具 StoryStudio 与 Codex 配合制作历史类短视频的全流程：从选题、钩子、800字脚本、MiniMax配音，到批量生成20张
-- [從慘不忍睹到電影畫質！最新ChatGPT 6.3從零做出4K九份雨夜｜保姆級全流程 EP40](248-從慘不忍睹到電影畫質-最新ChatGPT-6-3從零做出4K九份雨夜-保姆級全流程-EP40.md)（2026-12-19，追踪视频·婁哥教你學 AI | Lou Teaches AI）— 本期从零演示用 GPT-6.3＋Codex＋本地 Blender 自动搭建三维场景、逐版迭代到第九版，做出电影级写实的雨夜九份老街短片。视频面向零基础、不会写程
-- [一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2](249-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md)（2026-12-19，追踪视频·八戒哥科技）— 八戒哥演示开源项目「筋斗云 V2」：在一台 1 核 1G 的免费 VPS（如甲骨文）上部署，从 VPN Gate 志愿者节点池挑住宅节点，最多开出 8 个不同国
-- [Google Gemini 学生认证最新教程：日区5TB Pro 2分钟实测！国内信用卡可绑 + 唯一付款资料避坑（支持反重力）](250-Google-Gemini-学生认证最新教程-日区5TB-Pro-2分钟实测-国内信用卡可绑-唯一付款资料避坑-支持反重.md)（2026-12-19，追踪视频·路飞AI 每日免费额度与优惠）— 视频以1.0倍原速完整演示中国地区谷歌账号通过SheerID学生认证、再切换日本IP开通日区Google AI Pro 5TB的全过程，实测约2分钟通过认证。看
-- [真家宽机场推荐！节点干净、速度快又稳定？高性价比全球线路实测，不限用户数、不限时流量！4k机场推荐！](251-真家宽机场推荐-节点干净-速度快又稳定-高性价比全球线路实测-不限用户数-不限时流量-4k机场推荐.md)（2026-12-19，追踪视频·影享者YingJoy）— 影享者本期推荐GW云洞机场，主打真家宽节点，围绕节点是否干净、速度与稳定性以及全球线路的性价比展开实测。标题强调其不限用户数、不限时流量，并定位为面向4K观看需
-- [Fake Muse Apps Are Stealing Facebook Accounts. Check the Seller | Learn Muse Special](252-Fake-Muse-Apps-Are-Stealing-Facebook-Accounts-Check-the-Sell.md)（2026-12-19，追踪视频·Learn Muse）— 视频援引 12 月 17 日发布的一项独立安全调查（研究者 Hussein Salai，Meta 未发公告），揭露一批冒充 Muse 的假 App：它们以无害 
-- [ChatGPT、Claude、Codex、反重力到底啥关系？一个公式讲清 #Shorts](253-ChatGPT-Claude-Codex-反重力到底啥关系-一个公式讲清-Shorts.md)（2026-12-19，追踪视频·安迪跨境 Andy Cross Border）— 这条 Shorts 用一个公式梳理 ChatGPT、Claude、Codex 与反重力之间的关系，将主流 AI 分为大脑层（大模型）、编程智能体和个人智能体三层
-- [Google Antigravity 反重力全英文劝退？这招一键汉化，代码和对话全防误翻|光速分享](254-Google-Antigravity-反重力全英文劝退-这招一键汉化-代码和对话全防误翻-光速分享.md)（2026-12-19，追踪视频·光速分享）— 视频介绍用社区开源项目 Antigravity-Chinese-Localization 给 Google Antigravity 做简体中文汉化的方法：把整理
-- [Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token](255-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md)（2026-12-19，追踪视频·AI 玩家 Kevin）— 演示经免费网页代理（节点选以色列）打开muse.ai，用自建域名邮箱收验证码注册Muse，全程无须人机校验和年龄认证，并称已支持生成30秒视频。随后教用DNSH
-- [一图看懂所有主流AI！ChatGPT、Claude、Gemini怎么选？功能、优缺点、价格、适用人群全对比（附防封号底线）](256-一图看懂所有主流AI-ChatGPT-Claude-Gemini怎么选-功能-优缺点-价格-适用人群全对比-附防封号底线.md)（2026-12-19，追踪视频·安迪跨境 Andy Cross Border）— 用「一脑两手」三层架构一张图盘点主流AI：第一层大模型大脑（ChatGPT/Claude/Gemini及Grok、DeepSeek、豆包、Kimi），第二层编程
-- [🔥 Want to Win GitHub Swags & $200 GitHub Shop Credit for FREE?](257-Want-to-Win-GitHub-Swags-200-GitHub-Shop-Credit-for-FREE.md)（2026-12-19，追踪视频·Cloud Skills Matrix）— 印地语介绍GitHub Copilot Day抽奖活动：用GitHub Copilot Fusion在Copilot App里创作任意作品，公开分享到Twitt
-- [PMFBY Premium Kitna Hai? Kharif, Rabi Aur Horticulture Ka Poora Hisaab #knowledge #facts](258-PMFBY-Premium-Kitna-Hai-Kharif-Rabi-Aur-Horticulture-Ka-Poor.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲清印度 PMFBY 作物保险农民自付保费比例：秋收季粮食/油籽作物最高 2%、冬播季 1.5%、年度经济与园艺作物 5%，均取与精算
-- [美区Apple ID注册教程：2027最新无需绑卡，+86手机号100%实测成功，全程不用节点！苹果官方收紧换区规则，90天限制详解！](259-美区Apple-ID注册教程-2027最新无需绑卡-86手机号100-实测成功-全程不用节点-苹果官方收紧换区规则-90.md)（2026-12-19，追踪视频·影享者）— 影享者本期讲解美区 Apple ID 的注册方法，标题宣称这是 2027 最新教程，无需绑卡、可用 +86 手机号、全程不用节点，并称实测成功。视频还会详解苹果
-- [Kling 4.5 超燃动画之王！GPT-6.3 Astra操控AI视频Kling 4.5、Seedance 2.5、HappyWan谁更强？Higgsfield MCP教学](260-Kling-4-5-超燃动画之王-GPT-6-3-Astra操控AI视频Kling-4-5-Seedance-2-5-H.md)（2026-12-19，追踪视频·氪學家）— 演示「许愿式生成」：在ChatGPT里通过Higgsfield的MCP调用外部视频模型，只给熊猫形象图和参考视频，由GPT-6.3 Astra负责提示词、分镜并
-- [拿下欧洲超高颜值黑猫卡！BlackCat 开户保姆级全攻略 | 全套国内资料申请 | 首张实体卡全球免费平邮 | 欧元同名IBAN账户 | 丝滑绑定Apple钱包 | 手把手实操演示一个视频讲清楚！](261-拿下欧洲超高颜值黑猫卡-BlackCat-开户保姆级全攻略-全套国内资料申请-首张实体卡全球免费平邮-欧元同名IBAN账.md)（2026-12-19，追踪视频·Hush爬坡记）— 实测中国大陆居民用全套国内资料申请BlackCat（黑猫卡）：马耳他Papaya Ltd.持电子货币机构牌照，可开本人名下欧元IBAN并申请Mastercard
-- [微信订阅ChatGPT、Gemini、Claude 教程 | 无痛解决银行卡海外AI订阅拒付、苹果礼品卡停售无法订阅问题！！](262-微信订阅ChatGPT-Gemini-Claude-教程-无痛解决银行卡海外AI订阅拒付-苹果礼品卡停售无法订阅问题.md)（2026-12-19，追踪视频·小白研究所）— 视频开头介绍 GPT-6.3 Astra 和 Skydive 新功能，随后演示如何通过 WildAI 用微信订阅 ChatGPT、Claude 和 Gemini
-- [预算有限怎么二选一？重度实测 ChatGPT 6.3 Astra 对比 Gemini 4 Neon，哪种人别买错](263-预算有限怎么二选一-重度实测-ChatGPT-6-3-Astra-对比-Gemini-4-Neon-哪种人别买错.md)（2026-12-19，追踪视频·墨染）— 墨染同时开通两家会员重度实测后认为，跑分只差2分的GPT-6.3 Astra与Gemini 4 Neon脾气相反：Astra像有灵气的艺术设计师、上限高但易跑偏
-- [不是讀書無用，是學歷無用；不改變想法，未來只會身陷囹圄｜麓安說261219](264-不是讀書無用-是學歷無用-不改變想法-未來只會身陷囹圄-麓安說261219.md)（2026-12-19，追踪视频·麓安先生）— 麓安主张“不是读书无用，而是学历无用”：扩招使文凭大量贬值、许多专业内容过时、学校逼学生造假就业证明，考研多半是躲避社会，拿学历换饭碗的时代已经结束。他借历史类
-- [GPT-Live-1.2 语音模型，原生支持全双工视频，一期看懂](265-GPT-Live-1-2-语音模型-原生支持全双工视频-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技解读 OpenAI 新发布的 GPT-Live 1.2 语音模型：从全双工听说扩展到边看视频/共享屏幕边主动开口，复杂问题再转交后台更强模型。视频结合官
-- [RBI's June 2026 Report: Banks Safe, Four Risks Outside](266-RBI-s-June-2026-Report-Banks-Safe-Four-Risks-Outside.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 解读印度央行 2026 年 6 月《金融稳定报告》：报告同时说两件事——印度国内商业银行安全稳健，警告针对的是外部全球风险。看点在于纠正「RB
-- [【双十二全场五折】超大力度折扣ccs每月20TB大流量VPS黑色星期五年付VPS返场十二月黑色星期五大促销14美元包年特价VPS套餐限ccs特价美国大带宽年付VPS每月20TB高速G口流量双十二](267-双十二全场五折-超大力度折扣ccs每月20TB大流量VPS黑色星期五年付VPS返场十二月黑色星期五大促销14美元包年特价.md)（2026-12-19，追踪视频·Anqiqii）— 视频介绍一款每月20TB流量的超大流量VPS，演示在双十二五折优惠下选择最便宜套餐年付的下单流程，应用优惠码后年付为21.33美元。看点在于流量额度大、支持美国
-- [30B Beat Hundreds of Billions? Muse Glimmer 1.5 Runs at Home | Learn Muse Special](268-30B-Beat-Hundreds-of-Billions-Muse-Glimmer-1-5-Runs-at-Home-.md)（2026-12-19，追踪视频·Learn Muse）— 视频介绍 Meta 12 月 18 日发布的 Muse Glimmer 1.5：300 亿参数的稠密多模态模型，Apache 2.0 开源，可在单张消费级显卡的
-- [Gemini Helium 官数与幻觉反转：1/3 成本追平 Opus 5.5，但别开低思考裸问冷门事实｜附元素周期表一图选型](269-Gemini-Helium-官数与幻觉反转-1-3-成本追平-Opus-5-5-但别开低思考裸问冷门事实-附元素周期表一.md)（2026-12-19，追踪视频·深空AI实测局）— 视频解读 Gemini Helium：官方标价未涨、默认档追平上代最高分且更省字，第三方榜单中满血档以不到三分之一成本追平 Claude Opus 5.5、速度
-- [强烈推荐！ProductEcho 免费主机平台，免绑卡部署10个应用，单个512MB内存，还送1GB数据库！](270-强烈推荐-ProductEcho-免费主机平台-免绑卡部署10个应用-单个512MB内存-还送1GB数据库.md)（2026-12-19，追踪视频·科技自习室）— 介绍免费主机平台 ProductEcho：免绑卡可创建10个应用、单个最高512MB内存，并赠送1GB数据库空间，作者实测称不休眠、访问快。视频演示邮箱注册、上
-- [Why the Sky Is Blue and Not Violet](271-Why-the-Sky-Is-Blue-and-Not-Violet.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 用瑞利散射解释天空为何是蓝色而非紫色：空气分子让短波长光散射更强，蓝光散射约为红光六倍。紫光虽散射更强，但太阳发出的紫光更少、部分被臭氧吸收且
-- [Gold Hallmark: 22K 916, BIS Mark and the 6-Digit HUID](272-Gold-Hallmark-22K-916-BIS-Mark-and-the-6-Digit-HUID.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 解释印度金饰上的 BIS  hallmark（纯度标记）不是装饰而是检测记录：自 2021 年 7 月 1 日 HUID 推出后，标记由 BI
-- [2026年十二月超值机场特价：23.8包年特价机场极具性价比双十二不限客户端高速中转 0.2倍率节点省流神器（双十二活动期间限时88折）买套餐免费看Emby，极速科学上网VPN代理访问高速专线机场推荐](273-2026年十二月超值机场特价-23-8包年特价机场极具性价比双十二不限客户端高速中转-0-2倍率节点省流神器-双十二活动.md)（2026-12-19，追踪视频·Anqiqii）— 本视频无旁白，只有背景音乐，内容靠画面文字和测速录屏呈现：用0.2倍率的中转节点播放YouTube 4K视频并展示代理组测速，推广守候网络、红杏云、V云云等机场
-- [ChatGPT Plus 全球最低价！官方订阅直降25%｜完整订阅教程｜菲区订阅实测仅103元/月！](274-ChatGPT-Plus-全球最低价-官方订阅直降25-完整订阅教程-菲区订阅实测仅103元-月.md)（2026-12-19，追踪视频·多米数字空间）— 手把手演示菲区订阅ChatGPT Plus：准备菲律宾静态住宅IP、AdsPower指纹浏览器和海外银行卡，结账价从含12%增值税的1100比索（约115元），
-- [CM Kamal Yojana में Data Save करने में आ रही है दिक्कत? 😱 अब ऐसे करें ठीक! | Error Fix 2026](275-CM-Kamal-Yojana-म-Data-Save-करन-म-आ-रह-ह-द-क-कत-अब-ऐस-कर-ठ-क.md)（2026-12-19，追踪视频·Cloud Skills Matrix）— 印地语讲解CM Kamal Yojana申请时「数据保存出错，请重试」的报错：根源是网站eKYC故障，OTP后姓名/出生日期/性别不显示，反复提交或重置表单都无
-- [ISI Mark Sabse Accha Product Nahi - Woh Ek Licence Hai, Ek Standard Ke Liye](276-ISI-Mark-Sabse-Accha-Product-Nahi---Woh-Ek-Licence-Hai-Ek-St.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 纠正对印度 ISI 标志的误解：它不代表产品最好，而是一张针对某个印度标准、在某个生产场所生产的产品的许可证。BIS 会查厂、查文件设备与质控
-- [₹2 Ka Note Aakhri Baar Kab Chhapa Tha? RBI Ka Jawab](277-2-Ka-Note-Aakhri-Baar-Kab-Chhapa-Tha-RBI-Ka-Jawab.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 解释印度 ₹2 纸币为何停印：RBI 停印 ₹2 与 ₹5 纸币、改为硬币，因为印刷与处理成本超过纸币寿命价值。家中旧 ₹2 纸币至今仍是法定
-- [Seedance 2.6 上线，20 多个神级作品全拆，一期看懂](278-Seedance-2-6-上线-20-多个神级作品全拆-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技拆解 Seedance 2.6 上线首日的 20 多个作品：旗舰版可出原生 4K、Flash 版主打便宜快速，单次 4–30 秒、最多 50 个参考素材
-- [别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN](279-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md)（2026-12-19，追踪视频·科技共享）— 本期实测开源免费工具「住宅守护」的安卓版：先经博客/项目页下载 APK，首次打开注册或导入 WARP 账号并手动连接，再开启住宅守护模式，在日本、韩国等志愿者共
-- [别再折腾学生认证了 | Google AI Pro 官方最低1折 $1.99 | 13元/月起，免学生认证 | 日区平替方案 | 含刷不出排查与避坑 | Gemini Neon / Carbon](280-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md)（2026-12-19，追踪视频·Whyke实验室）— Whyke 介绍一种免学生认证开通 Google AI Pro 的官方优惠方案：通过苹果设备在 Google One 里走内购，运气好可刷到 1 折 $1.99
-- [Coal Mine Mein Blast Kyun Hota Hai? Aur Rescue Mein Din Kyun Lagte Hain](281-Coal-Mine-Mein-Blast-Kyun-Hota-Hai-Aur-Rescue-Mein-Din-Kyun-.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 以阿桑索尔附近 Chinakopuri 三号煤矿 12 月 13 日甲烷爆炸为引，解释煤矿为何爆炸、救援为何要数天：煤层甲烷与煤尘是常驻燃料，
-- [【10.18美元包年VPS】最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？10美元包年VPS值值得买？VPN 15%循环折扣！](282-10-18美元包年VPS-最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-19，追踪视频·Anqiqii）— 视频介绍美国地区10美元左右包年、Gbps级别的2026年新VPS套餐，先讲各套餐情况，再做三网TCP网页打开速度、晚高峰及IPv6测试。重点结论是移动网络大部
-- [Gemini Helium 发布， 更快 ，更强，更便宜，一期看懂](283-Gemini-Helium-发布-更快-更强-更便宜-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技介绍 Google 新模型 Gemini Helium：时隔 36 天接替 Gemini 4 Hydrogen，价格不变但输出 token 少 40%，
-- [£65 per Attack: AI Fights on Both Sides of the Cyber War](284-65-per-Attack-AI-Fights-on-Both-Sides-of-the-Cyber-War.md)（2026-12-19，追踪视频·Sir Kyun）— 这条印地语短片讨论 AI 同时武装网络攻击与防御：英国机构称防御方有结构性优势，欧洲央行研究则称防御方结构性落后，作者认为两者都对，前者指网络与日志掌握在防御方
-- [张海如天正电气视频教程高清重制版（下）](285-张海如天正电气视频教程高清重制版-下.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 这是张海如天正电气教程高清重制版的下集，承接上集以逐步实操的方式讲解软件操作与实际画图，适合电气工程师和正在学电气设计的同学跟练。本集从导线处理、设备标注与回路
-- [【推荐】Muse AI最新进阶用法🔥Muse可接入微信、电脑本地、浏览器和上百个海外平台｜中国免代理VPN使用｜云巢AI工作台增强Muse｜Muse注册300亿Token获得｜Muse隐藏新玩法大公开](286-推荐-Muse-AI最新进阶用法-Muse可接入微信-电脑本地-浏览器和上百个海外平台-中国免代理VPN使用-云巢AI工.md)（2026-12-19，追踪视频·大娱大乐分享）— 视频先用 Muse 浏览器插件抽取上期评论区的 10 个邀请码并逐个刷满 300 亿 Token，并提醒 12 月 16 日后注册的新号邀请上限降为 3 人、满
-- [OTR Pehle, Phir Scholarship Form: 31 December](287-OTR-Pehle-Phir-Scholarship-Form-31-December.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 提醒印度国家奖学金门户的真正截止日不在学生填表：学生表 12 月 30 日截止，但院校须在 1 月 15 日前审核、终审 1 月 31 日，院
-- [张海如天正电气视频教程高清重制版（上）](288-张海如天正电气视频教程高清重制版-上.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 张海如天正电气教程高清重制版上集，从安装目录的文件系统、图库管理和天正对象讲起，系统演示对象选择与过滤选择、天正拷贝、线型库、工程管理与初始设置。随后重点讲解平
-- [A Coin Is Not a Note: Rs 1,000 Is the Limit in One Deal](289-A-Coin-Is-Not-a-Note-Rs-1-000-Is-the-Limit-in-One-Deal.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 讲清印度硬币与纸币的法定货币区别：《2011 年铸币法》第 6 条规定单笔交易中 ₹1 及以上硬币上限 ₹1,000、50 派萨硬币上限 ₹1
-- [张海如EPLAN视频教程高清重制版（中）](290-张海如EPLAN视频教程高清重制版-中.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 张海如 EPLAN 教程中集（约 3 小时 51 分）系统讲解设备与项目管理：从设备导航器快捷键、在线/离线编号、符号部件与设备的区别、主功能与设备放置，讲到材
-- [Ramcharitmanas Bal Kand 1.6: Virtue weighed](291-Ramcharitmanas-Bal-Kand-1-6-Virtue-weighed.md)（2026-12-19，追踪视频·Sir Kyun）— 本集讲解《罗摩功行录》（Ramcharitmanas）Bal Kand 第1.6节：恶人的无德与圣者的美德都如深不可测的海洋，世间万物皆由善恶、功过交织而成。看
-- [A Torn Note Is Still Full Value - All Banks, Even Yours](292-A-Torn-Note-Is-Still-Full-Value---All-Banks-Even-Yours.md)（2026-12-19，追踪视频·Sir Kyun）— 视频纠正一个常见误解：破损或弄脏的印度卢比纸币并非作废，按印度储备银行（RBI）FAQ，污损（soiled）纸币可按全额面值兑换，且所有银行都必须受理、连非本行
-- [免费域名搭建专属域名邮箱！无限前缀、能收能发 | Cloudflare + CloudMail + Resend](293-免费域名搭建专属域名邮箱-无限前缀-能收能发-Cloudflare-CloudMail-Resend.md)（2026-12-19，追踪视频·半路极客）— 用囤的免费域名+Cloudflare+开源项目CloudMail（GitHub约1.7万Star）搭建0服务器成本域名邮箱：无限前缀、集中管理多域名、可开放注册
-- [美区 Apple 礼品卡缺货，ChatGPT、Claude 和 Gemini 怎么续费更划算？对比 35 个国家或地区的订阅价格](294-美区-Apple-礼品卡缺货-ChatGPT-Claude-和-Gemini-怎么续费更划算-对比-35-个国家或地区的.md)（2026-12-19，追踪视频·赛博情报站）— 2026年12月初美区 Apple 礼品卡因苹果审查企业批发渠道而在第三方平台大面积缺货涨价，视频实查35个国家或地区的 App Store 内购价并计入礼品卡
-- [张海如EPLAN视频教程高清重制版（上）](295-张海如EPLAN视频教程高清重制版-上.md)（2026-12-18，追踪视频·HAIRU 网络教室）— 张海如 EPLAN 教程高清重制版上集，作者声明本教程不针对初学者、也不按绘图顺序讲，而是把各知识点打散讲解，建议先做简单入门。内容依次覆盖按自己习惯重构部件库
-- [Voter List Final: 33,14,032 Notice, Form 6 Ab Bhi Khula](296-Voter-List-Final-33-14-032-Notice-Form-6-Ab-Bhi-Khula.md)（2026-12-18，追踪视频·Sir Kyun）— 视频提醒德里选民：最终选民名单将于12月22日公布（片中开头也提到12月20日），若名字不在名单上，现在填的Form 6也只能等最终名单之后才处理，等于错过这一
-- [Follow Ups That Do Not Slip | Muse Use Cases Lesson 23](297-Follow-Ups-That-Do-Not-Slip-Muse-Use-Cases-Lesson-23.md)（2026-12-18，追踪视频·Learn Muse）— Learn Muse 第 23 课讲如何用 Muse 管住不滑掉的跟进承诺：只维护一张清单，每行只记谁、什么事、何时到期，每周两次用两分钟复盘排序。用 7 条虚
-- [大陆身份证开新加坡U卡！MPChat 虚拟卡实测｜Wise充值 / ChatGPT / 微信支付宝 / Apple Pay（附5U奖励） #MPChat #虚拟卡 #出海必备](298-大陆身份证开新加坡U卡-MPChat-虚拟卡实测-Wise充值-ChatGPT-微信支付宝-Apple-Pay-附5U奖.md)（2026-12-18，追踪视频·ZAIHOUSE）— 介绍新加坡虚拟Visa卡MPChat：大陆身份证拍照即可认证、+86手机号注册、USDT入金开卡，作者实测可绑Apple Pay/微信/支付宝并支付eBay、W
-- [You Need $110K to Buy a Home (Most Earn $84K)](299-You-Need-110K-to-Buy-a-Home-Most-Earn-84K.md)（2026-12-18，追踪视频·MoneyMind98 ）— MoneyMind98 用数据解释美国买房为何变难：典型家庭年入约 8.4 万美元，买典型住房需约 11 万美元，差 2.6 万美元，但房价本身基本没涨。真正挤
-- [Lok Sabha vs Rajya Sabha: Sarkar Kaun Gira Sakta Hai?](300-Lok-Sabha-vs-Rajya-Sabha-Sarkar-Kaun-Gira-Sakta-Hai.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 用一分钟讲清印度人民院（Lok Sabha）与联邦院（Rajya Sabha）的分工：两院都能过法案，但只有人民院能让政府下台。人民院 543
-- [How to Use ChatGPT Skydive](301-How-to-Use-ChatGPT-Skydive.md)（2026-12-18，追踪视频·Kevin Stratvert）
-- [Gemini Helium: $1.50 a Million In. Titanium: $30 Out and a Background Check | Learn Muse Special](302-Gemini-Helium-1-50-a-Million-In-Titanium-30-Out-and-a-Backgr.md)（2026-12-18，追踪视频·Learn Muse）— Learn Muse 复盘 Google 48 小时内发布的两个方向相反的 Gemini 模型：12 月 18 日上线的 Helium 是面向高频/并行子代理的
-- [Cheque 3 Mahine Se Purana? Bank Kyun Mana Karta Hai](303-Cheque-3-Mahine-Se-Purana-Bank-Kyun-Mana-Karta-Hai.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 依据 RBI 原始文件解释印度支票为何 3 个月过期：2011 年 11 月 4 日 RBI 通函规定自 2012 年 4 月 1 日起银行不
-- [i9-14900K + DDR5 VPS from $24.88/yr? DediRock i9 Dream Review](304-i9-14900K-DDR5-VPS-from-24-88-yr-DediRock-i9-Dream-Review.md)（2026-12-18，追踪视频·科技奶茶）— 视频介绍 DediRock 新推出的 i9 Dream 系列年付 VPS：起价 24.88 美元/年，主打高主频 Intel i9 与 DDR5 内存，并给出三
-- [年付$24.88的i9 VPS来了：DediRock i9 Dream系列实测，真香还是有坑？](305-年付-24-88的i9-VPS来了-DediRock-i9-Dream系列实测-真香还是有坑.md)（2026-12-18，追踪视频·科技奶茶）— 视频实测 DediRock i9 Dream 系列年付 VPS：24.88 美元起，主打高主频 i9 与 DDR5，三档配置、ServerVerify 跑分排名
-- [CRR and SLR Are Not the Repo Rate: Where Your Deposit Actually Goes | Sir Kyun](306-CRR-and-SLR-Are-Not-the-Repo-Rate-Where-Your-Deposit-Actuall.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 讲清存款去向：银行不能把存款全贷出去，CRR（现金储备率，现 3%）以现金形式放在 RBI 且无利息，SLR（法定流动性比率，现 18%）须持
-- [2026最强海外包年流量卡！一次搞定全年无限流量，出差留学神卡Gv帮办](307-2026最强海外包年流量卡-一次搞定全年无限流量-出差留学神卡Gv帮办.md)（2026-12-18，追踪视频·GV帮办）— GV帮办推荐并实测一张香港包年无限流量 eSIM：国内可直接激活漫游、免实名免 VPN、可漫游全球 50 个国家和地区，高速流量用完后降速但低速可用满 365 
-- [The ₹2000 Note Is Still Legal Tender: What RBI Actually Said | Sir Kyun](308-The-2000-Note-Is-Still-Legal-Tender-What-RBI-Actually-Said-S.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 纠正“2000 卢比纸币已作废”的误解：RBI 的 FAQ 直到 2025 年仍写明 2000 卢比面额纸币继续是法定货币（legal ten
-- [LLM 走错路？JEPA是什么？一期看懂](309-LLM-走错路-JEPA是什么-一期看懂.md)（2026-12-18，追踪视频·三少科技）— 三少科技复盘浙大博士生孙俊涵在 X 上宣称“完全解决 JEPA、LLM 走错路”引发的热议：先讲清 JEPA 是 LeCun 2022 年提出的世界模型路线（丢
-- [一款游戏在中国卖了好几年都合法，疫情一来怎么就违法了？#shorts](310-一款游戏在中国卖了好几年都合法-疫情一来怎么就违法了-shorts.md)（2026-12-18，追踪视频·麓安先生）— 麓安先生这条 Shorts 提出疑问：一款游戏在中国合法销售多年，为何疫情到来后却变得“违法”了？标签显示话题涉及《瘟疫公司》与审查，它是完整版“先砍短剧再砍游
-- [Opensky ，5.4k star，开源版Skydive？实测体验](311-Opensky-5-4k-star-开源版Skydive-实测体验.md)（2026-12-18，追踪视频·三少科技）— 三少科技实测开源 4 天、GitHub 5k+ star 的 Opensky（自称最强开源版 Skydive），用 ChatGPT 订阅（GPT-6.1-Ter
-- [ChatGPT Plus 全球最低价！官方订阅直降25%｜完整订阅教程｜菲区订阅实测仅103元/月！](312-ChatGPT-Plus-全球最低价-官方订阅直降25-完整订阅教程-菲区订阅实测仅103元-月.md)（2026-12-18，追踪视频·多米数字空间）— 多米数字空间手把手演示菲区订阅 ChatGPT Plus：美区 $20/月，菲区标价 1100 菲律宾比索（含 12% 增值税），把账单地址填成美国免税州后税额
-- [Card Ke Aakhri Digits Aur CVV Ka Matlab Kya Hai? Decode](313-Card-Ke-Aakhri-Digits-Aur-CVV-Ka-Matlab-Kya-Hai-Decode.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 用官方标准解码银行卡号与 CVV：按 ISO 7812，卡号前段只标识发卡行，其后是银行分配的客户账号（9–18 位），末位数字不含种姓、收入
-- [经济烂了、老百姓吃不上饭，政权就会倒？古巴饿了30年越饿越老实 #shorts](314-经济烂了-老百姓吃不上饭-政权就会倒-古巴饿了30年越饿越老实-shorts.md)（2026-12-18，追踪视频·麓安先生）— 这条短视频质疑“经济烂了、老百姓吃不上饭，政权就会倒”的看法，并以古巴为例，称其饿了30年反而“越饿越老实”。它引向完整版《吹中共起飞和喊中共倒台的，都在卖你精
-- [A Seismic Zone Is Not a Forecast: What Zone V Actually Means | Sir Kyun](315-A-Seismic-Zone-Is-Not-a-Forecast-What-Zone-V-Actually-Means-.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 说明印度地震区划不是预报：Zone V 不表示地震将至，区划只告诉你该地区地面可能晃多厉害、何时晃没人能说。印度由印度标准局分为四个地震区（I
-- [The Hidden AI Tax: 54% of a Cheap Phone's Bill Is Memory | Sir Kyun](316-The-Hidden-AI-Tax-54-of-a-Cheap-Phone-s-Bill-Is-Memory-Sir-K.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 长片讲“AI 税”：没人征税，但每个买手机的人都在付——AI 数据中心的 HBM 与手机 LPDDR 同属 DRAM、共用同一批晶圆产能，HB
-- [开箱即用的免费Cloudflare节点——翻墙神器Throne，99%的人不知道的全新玩法！免费节点 | 自定义分流 | 一键获取Cloudflare WARP节点](317-开箱即用的免费Cloudflare节点-翻墙神器Throne-99-的人不知道的全新玩法-免费节点-自定义分流-一键获取.md)（2026-12-18，追踪视频·阿尔忒弥斯实验室）— 视频介绍基于 sing-box 内核的代理软件 Throne，它内置 Cloudflare WARP 免费节点，无需注册、部署 Pages 或优选 IP，一键生
-- [短剧在国外为啥火不起来？在中国却从两岁塞到八十岁 #shorts](318-短剧在国外为啥火不起来-在中国却从两岁塞到八十岁-shorts.md)（2026-12-18，追踪视频·麓安先生）— 这条 #shorts 提出一个对比问题：短剧为何在国外火不起来，却在中国覆盖从两岁到八十岁的受众。作者立场鲜明，将中国短剧形容为“全民奶嘴”和一场“精神麻醉的狂
-- [OpenAI Skydive 爆火！免费开源平替 Freefall 来了！动动嘴就能操控电脑，无需Token，支持 Win/Mac/安卓，附安装教程！ | 零度解说](319-OpenAI-Skydive-爆火-免费开源平替-Freefall-来了-动动嘴就能操控电脑-无需Token-支持-Wi.md)（2026-12-18，追踪视频·零度解说）— 本期介绍爆火的 OpenAI Skydive 的免费开源平替 Freefall，主打动动嘴就能操控电脑，且无需 Token。视频附带安装教程，支持 Window
-- [OpenDesign TV，首个开源全栈 AI 影视工作台，完整上手体验实测](320-OpenDesign-TV-首个开源全栈-AI-影视工作台-完整上手体验实测.md)（2026-12-18，追踪视频·三少科技）— 三少科技实测开源全栈 AI 影视工作台 OpenDesignTV（GitHub 上叫 OpenTV），从安装、接入 OpenRouter 自备 Key，到手动搭
-- [🔥 CM Kamal Yojna ₹10,000 | बैंक खाते में DBT Enable कैसे करें? पूरी प्रक्रिया हिंदी में](321-CM-Kamal-Yojna-10-000-ब-क-ख-त-म-DBT-Enable-क-स-कर-प-र-प-रक-र.md)（2026-12-18，追踪视频·Cloud Skills Matrix）— 这条印地语视频讲解申请 CM Kamal Yojna（₹10,000）时如何确认银行账户已开通 DBT（直接福利转账）：若银行未与 Aadhaar 关联，补助款
-- [The Monsoon Is Not the Rain: What a Wind Reversal Actually Is | Sir Kyun](322-The-Monsoon-Is-Not-the-Rain-What-a-Wind-Reversal-Actually-Is.md)（2026-12-18，追踪视频·Sir Kyun）— 视频纠正常见误解：季风不是雨本身，而是每年两次的风向反转，降雨只是这一反转的结果。6至9月海洋的湿润空气被吸向受热的陆地，经阿拉伯海与孟加拉湾两支带来降雨；判断
-- [不用购买 VPS，也能拥有免费海外网络？Route64 免费 IPv6 隧道，最高 200M 带宽！](323-不用购买-VPS-也能拥有免费海外网络-Route64-免费-IPv6-隧道-最高-200M-带宽.md)（2026-12-18，追踪视频·一路向前）— 介绍德国公益项目 Route64：免费注册即可创建一条最高 200M 带宽的 IPv6 隧道，配合 WireGuard 使用，无需购买 VPS 或绑卡。作者实测
-- [GPT-6.3 Astra，30 种神级玩法，碎纸机都拦不住](324-GPT-6-3-Astra-30-种神级玩法-碎纸机都拦不住.md)（2026-12-18，追踪视频·三少科技）— 三少科技梳理 X 上 170 多条帖子、挑出近 30 个 GPT-6.3 Astra 发布一周后的用户玩法，分六组展示：看一眼破译（碎纸还原、看手机背面猜密码）
-- [不用买服务器！这个开源网站统计工具太实用了，Cloudflare 免费搭建，数据自己掌控！](325-不用买服务器-这个开源网站统计工具太实用了-Cloudflare-免费搭建-数据自己掌控.md)（2026-12-18，追踪视频·Ai星码解说）— 本期介绍开源网站统计系统 InsightFlare，演示如何在 Cloudflare 上免费部署，无需另买 VPS 即可自建网站数据统计后台。视频涵盖项目介绍、
-- [Carbon × 6.3 Astra ｜静态影像《错季的对话》：纸短情长的Merry Christmas和Happy Birthday【卡黄】](326-Carbon-6-3-Astra-静态影像-错季的对话-纸短情长的Merry-Christmas和Happy-Birth.md)（2026-12-18，追踪视频·有什么好玩playfulsoul）— 这是粉丝向 AI MV《错季的对白》V07 静态影像版，以静态画面为主、穿插少量动态镜头，借圣诞与生日祝福送给卡黄及一路喜欢她们的观众。歌词沿用、改写自 NAV
-- [Gboard 谷歌键盘中文联想弱？手把手教你导入景行词库，提升中文输入体验！附5个实用技巧](327-Gboard-谷歌键盘中文联想弱-手把手教你导入景行词库-提升中文输入体验-附5个实用技巧.md)（2026-12-18，追踪视频·爱分享的marco）— Marco 推荐用谷歌 Gboard 替代国产输入法以减少隐私收集，并手把手演示从 GitHub 下载开源景行词库、导入 Gboard 个人词典来改善中文联想弱
-- [Jupiter 虚拟借记卡保姆级开卡教程｜0开卡费0年费｜刷美元0手续费返现2%～4%｜中国护照可开｜支持Apple Pay/订阅AI会员｜Rain与DCS费率全对比｜星环无限](328-Jupiter-虚拟借记卡保姆级开卡教程-0开卡费0年费-刷美元0手续费返现2-4-中国护照可开-支持Apple-Pay.md)（2026-12-18，追踪视频·星环无限「Rinfinity」）— 星环无限保姆级演示去中心化交易所 Jupiter 推出的虚拟借记卡：0 开卡费、0 月费年费，支持 Apple Pay/Google Pay 与 AI 订阅，日
-- [40%自动返佣来了！Kraken海妖注册攻略：美国合规交易所，安全出金必备](329-40-自动返佣来了-Kraken海妖注册攻略-美国合规交易所-安全出金必备.md)（2026-12-18，追踪视频·洋拉图）— 洋拉图介绍 Kraken（海妖）交易所的最新开户玩法：可零门槛用中国资料合规注册，通过其邀请可享 40% 手续费自动返佣，新老用户均可获取。视频完整演示注册与身
-- [Teen Trade Deal Ek Hafte Mein: EU Signed, US Conclusion, Canada 2027 | Sir Kyun](330-Teen-Trade-Deal-Ek-Hafte-Mein-EU-Signed-US-Conclusion-Canada.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 拆解印度一周内三项贸易协议的实际阶段：与欧盟已在布鲁塞尔签署、与美国 12 月 14 日达成实质性结论、与加拿大谈判结束但计划 2027 年签
-- [China’s Most Vibrant Ancient Market！](331-China-s-Most-Vibrant-Ancient-Market.md)（2026-12-18，追踪视频·江川枫·Maple）— 视频以音乐和现场原声呈现中国古集市的热闹氛围，几乎没有完整旁白，只有摊贩与顾客的零散对话。片段中能听到招呼客人、两块钱交易、开饭以及询问炒制食物味道等市井声响，
-- [Claude Pro 扣了钱却用不了？没付款后弹 KYC，应该如何处理？](332-Claude-Pro-扣了钱却用不了-没付款后弹-KYC-应该如何处理.md)（2026-12-18，追踪视频·墨染）— 墨染梳理 Claude Pro 付款后仍显示 Free、付款瞬间弹 Persona KYC、甚至账号被停用时的处理顺序：先关自动续费、查购买记录确认是否真扣款，
-- [Gemini入華就是第二個特斯拉：放進來當鯰魚，養肥國產模型後一腳踢開｜麓安說261218](333-Gemini入華就是第二個特斯拉-放進來當鯰魚-養肥國產模型後一腳踢開-麓安說261218.md)（2026-12-18，追踪视频·麓安先生）— 麓安从央视财经报道Gemini智能体、支持地区列出中国大陆（仅限Workspace）说起，指出这并不意味着谷歌回归或防火墙拆除，个人账号仍无法使用。他认为即便G
-- [Trans Fat in Packaged Food: The 2% Limit FSSAI Set | Sir Kyun](334-Trans-Fat-in-Packaged-Food-The-2-Limit-FSSAI-Set-Sir-Kyun.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 纠正一个误解：印度包装食品中的反式脂肪并非没有法律上限，FSSAI 设定的上限是 2%。关键细节是这 2% 指产品所含总油脂的比例、不是整个产
-- [苹果换区要等 90 天？下完 App 还能改回国区吗？](335-苹果换区要等-90-天-下完-App-还能改回国区吗.md)（2026-12-18，追踪视频·极客指南）— 极客指南讲解苹果更新的涉及中国大陆的换区规则，重点说明改回国区和从国区改出后可能涉及的两次90天等待期。视频还演示如何只切换App Store登录账号、保留iC
-- [How to Use UiPath Delegate](336-How-to-Use-UiPath-Delegate.md)（2026-12-18，追踪视频·Kevin Stratvert）
-- [Currency Notes in a Garland: What RBI Asked For in 2008 | Sir Kyun](337-Currency-Notes-in-a-Garland-What-RBI-Asked-For-in-2008-Sir-K.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 讲用钞票做花环不只是传统习俗问题：印度储备银行 RBI 在 2008 年 3 月 12 日的新闻稿中曾呼吁公众不要用钞票做花环，同一呼吁也适用
-- [把香港节点掏出来吧！Gemini进入香港，Claude依旧封号，差别究竟在哪？｜翻墙｜代理｜VPN｜节点｜科学上网｜聊点不同E104](338-把香港节点掏出来吧-Gemini进入香港-Claude依旧封号-差别究竟在哪-翻墙-代理-VPN-节点-科学上网-聊点不.md)（2026-12-18，追踪视频·KK日常折腾）— 本期重画香港 AI 服务地图：Google 的 Gemini 已逐步对香港开放（免费版、付费版、Spark、Antigravity），而 Claude 仍严格封
-- [India's Iodised Salt Rule: No Iodine, No Sale | Sir Kyun](339-India-s-Iodised-Salt-Rule-No-Iodine-No-Sale-Sir-Kyun.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 纠正误解：食盐加碘不是营销噱头，而是法律要求——按 2011 年食品安全标准法规 2.3.12，只有加碘盐才获准销售（少数例外除外）。原因是甲
-- [瑞恩學Game體驗人生來時的路 | 為這個行業而生的人 | 成名前的成長和經歷 |  我是誰系列 | 瑞恩情感TV](340-瑞恩學Game體驗人生來時的路-為這個行業而生的人-成名前的成長和經歷-我是誰系列-瑞恩情感TV.md)（2026-12-18，追踪视频·瑞恩情感TV）— 瑞恩重启停更两年的「我是誰」系列，用老照片和实战视频回溯自己如何走上情感导师这条路：2009年在温哥华通过《迷男方法》接触 Game，UBC 兄弟会、2012年
-- [包年超高性价比VPS特价十二月CC九周年特价VPS超高性价比VPS双十二云服务器包年美国高速VPS包年大促销2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付10.18美元](341-包年超高性价比VPS特价十二月CC九周年特价VPS超高性价比VPS双十二云服务器包年美国高速VPS包年大促销2026年十.md)（2026-12-18，追踪视频·Anqiqii）— 视频介绍CC九周年庆VPS（1到18核、年付18.28到449.99美元，含月付17.18美元起的Windows VPS），并对比仍在售的低价年付套餐：最低8.
-- [No Document Shows AI Cutting a Live Grid: The Gap, Measured | Sir Kyun](342-No-Document-Shows-AI-Cutting-a-Live-Grid-The-Gap-Measured-Si.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 把“AI 能关掉电网”拆成已证实与仅宣称两栏：视频称微软总裁 Brad Smith 警告 AI 事故 7 天内可能冲击关键基础设施、GAO 报
-- [Your Inbox Is Not A To Do List](343-Your-Inbox-Is-Not-A-To-Do-List.md)（2026-12-18，追踪视频·Learn Muse）— 这条 33 秒短视频点出收件箱的痛点：它冒充待办清单却做得很差，真正要做的两三件事被收据、简报、物流通知和伪装成闲聊的请求埋没。人们只能反复滚动、重读、把重要邮
-- [Gemini / Antigravity 突然掉回免费版？4 步查 Google One 账单、付款地区、账号资格与本地 OAuth 缓存](344-Gemini-Antigravity-突然掉回免费版-4-步查-Google-One-账单-付款地区-账号资格与本地-O.md)（2026-12-18，追踪视频·深空AI实测局）— Gemini / Antigravity 突然显示免费版时，先别删资料或注销：12 月 Google 更新附加条款、拆分工具权限与基础邮箱后，很多情况只是状态未
-- [15 muse定时任务怎么玩，从提示词到3d办公室](345-15-muse定时任务怎么玩-从提示词到3d办公室.md)（2026-12-18，追踪视频·HAIRU 网络教室）— 本期以三个真实在用的 Muse 定时任务为例，演示从写提示词到用空间看板、3D 团队办公室管理任务的完整玩法。看点在于一套可直接套用的提示词公式，以及对自动执行
-- [更新App提示「账户已在App Store和iTunes中被禁用」？号明明没封，1招解决（2026）](346-更新App提示-账户已在App-Store和iTunes中被禁用-号明明没封-1招解决-2026.md)（2026-12-18，追踪视频·极客指南）— 视频解释更新 App 时提示「账户已在 App Store 和 iTunes 中被禁用」、但当前 Apple ID 明明正常的原因：更新认的是当初下载该 App
-- [高富帅送法拉利都追不到的A9白富美，一约得吃甜甜恋爱！哈佛女企业家化身母狗喷水跪舔，专车接送吃黑珍珠餐厅，直言给她生孩子她自己养｜一約得吃｜私密空間｜內核｜約會｜戀愛｜dating in china](347-高富帅送法拉利都追不到的A9白富美-一约得吃甜甜恋爱-哈佛女企业家化身母狗喷水跪舔-专车接送吃黑珍珠餐厅-直言给她生孩子.md)（2026-12-18，追踪视频·自然社交）— 这是一段约会式长谈的自动字幕转写：女方聊到北大本科、在香港准备读研、从小玩单人游戏并因游戏想去佛罗伦萨等城市，也谈了角色建模渲染带来的面部美学兴趣、想做数字游民
-- [claude cli ，AI 使用手册，新手入门 vibe coding 必备](348-claude-cli-AI-使用手册-新手入门-vibe-coding-必备.md)（2026-12-18，追踪视频·三少科技）— 三少科技用一个个人记账项目贯穿 15 章 Claude Code 新手教程：从安装登录、/ 与 @、图片粘贴、ESC 中断，到权限/计划模式、双击 ESC 回滚
-- [Claude Pro 和 Max 官方自助直充 3 分钟上手教程与账号防封提醒 #Shorts](349-Claude-Pro-和-Max-官方自助直充-3-分钟上手教程与账号防封提醒-Shorts.md)（2026-12-18，追踪视频·路飞AI 每日免费额度与优惠）— 这条 Shorts 介绍 Claude Pro 与 Max 的官方自助直充流程，强调 3 步核心操作且无需交出账号密码，并讨论高频使用 Claude Code 
-- [不用20个工具，3个免费工具就够做动画 Shorts，已做11期 #科技资讯 #AI工具 #ClaudeCode #Shorts](350-不用20个工具-3个免费工具就够做动画-Shorts-已做11期-科技资讯-AI工具-ClaudeCode-Shorts.md)（2026-12-18，追踪视频·ZAIHOUSE）— 视频反驳了“装20个免费工具才能让Claude Code变动画工作室”的说法，指出对方画面里实际只装了4样。作者提出更精简的3件套方案，分别负责动画节奏、GSA
-- [iPhone不用买小火箭了？免费开源Hiddify实测：自带免费节点。](351-iPhone不用买小火箭了-免费开源Hiddify实测-自带免费节点.md)（2026-12-18，追踪视频·安迪跨境 Andy Cross Border）— 视频实测 iPhone 上免费开源客户端 Hiddify 的内置免费配置，看看不买“小火箭”能否先免费连上。实测延迟不低——主页 677 毫秒、代理列表最低 5
-- [2026年还有免费VPS吗？全网薅一遍，真相有点扎心](352-2026年还有免费VPS吗-全网薅一遍-真相有点扎心.md)（2026-12-18，追踪视频·科技奶茶）— 视频把 2026 年还活着的免费 VPS 方案重新梳理了一遍，结论扎心：能常年开机白嫖的只剩甲骨文 Always Free 与谷歌云 e2-micro，且甲骨文
-- [The Antibiotic You Never Needed: Why Antibiotic Resistance Is Rising | Sir Kyun](353-The-Antibiotic-You-Never-Needed-Why-Antibiotic-Resistance-Is.md)（2026-12-18，追踪视频·Sir Kyun）— 视频纠正“抗生素耐药主要怪人不吃完疗程”的说法：WHO 抗微生物耐药事实表把滥用和过度使用列为主要驱动因素，包括病毒感染时用抗生素或用错种类。机制是每次用药杀死
-- [iPhone不用买小火箭了！免费开源神器Hiddify实测：自带免费节点，全平台通用](354-iPhone不用买小火箭了-免费开源神器Hiddify实测-自带免费节点-全平台通用.md)（2026-12-18，追踪视频·安迪跨境 Andy Cross Border）— 实测免费开源客户端 Hiddify：iPhone 上不用先买小火箭或订阅，添加内置 WARP & Psiphon 免费配置就能连上，但实测延迟约 555–791
-- [VPS 补货通知怎么订阅？DMIT、搬瓦工、RackNerd 消息来源与赛博雷达使用指南](355-VPS-补货通知怎么订阅-DMIT-搬瓦工-RackNerd-消息来源与赛博雷达使用指南.md)（2026-12-18，追踪视频·赛博情报站）— 视频以12月15日 DMIT 补货为例指出转发频道比源头晚1小时43分钟、转发后不到半小时就暂停销售，说明只订转发频道很容易错过，并逐家讲解 DMIT、搬瓦工、
-- [【10.18美元包年VPS】双十二最低年付10美元1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？10美元包年VPS值值得买？VPN 15%循环折扣！](356-10-18美元包年VPS-双十二最低年付10美元1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-17，追踪视频·Anqiqii）— 视频介绍美国10美元左右包年、Gbps级别的2026年新VPS套餐（最便宜10.18美元/年、洛杉矶与纽约、IPv4+IPv6、流量可翻倍，CCS黑五款月流量1
-- [Forms, Filled Right | Muse Use Cases Lesson 22](357-Forms-Filled-Right-Muse-Use-Cases-Lesson-22.md)（2026-12-17，追踪视频·Learn Muse）— 本课用一份虚构的四页社区项目申请表演示如何让 Muse 正确填表：先建一份自己掌控的私人事实表，再让 Muse 把表格问题分成可直接填、需换算、事实表未覆盖三类
-- [How to Use Canva Cora AI — Tutorial for Beginners](358-How-to-Use-Canva-Cora-AI-Tutorial-for-Beginners.md)（2026-12-17，追踪视频·Kevin Stratvert）
-- [Muse Realtime Voice Is Open to Every App Now | Learn Muse Special](359-Muse-Realtime-Voice-Is-Open-to-Every-App-Now-Learn-Muse-Spec.md)（2026-12-17，追踪视频·Learn Muse）— 本期特别节目讲 Meta 于 2026 年 12 月 17 日通过 Meta Model API 向开发者开放 Muse Realtime Voice——就是 
-- [Muse Video 2 Shoots Whole Stories Now | Learn Muse Special](360-Muse-Video-2-Shoots-Whole-Stories-Now-Learn-Muse-Special.md)（2026-12-17，追踪视频·Learn Muse）— 本期讲 Meta 12 月 16 日发布的 Muse Video 2 与 Muse Image 2 这一对模型：Image 2 定画面外观，Video 2 赋予
-- [O Negative Is the Universal Donor. That Is Half the Story | Sir Kyun](361-O-Negative-Is-the-Universal-Donor-That-Is-Half-the-Story-Sir.md)（2026-12-17，追踪视频·Sir Kyun）— 视频拆解「O 型阴性是万能供血者」这个半真半假的说法：它只对红细胞成立，血浆恰恰相反。看点在于 O 型阴性对别人最有用、对自己选择最少——它不是「最好的血型」，
-- [The ₹1 Note the RBI Never Prints | Sir Kyun](362-The-1-Note-the-RBI-Never-Prints-Sir-Kyun.md)（2026-12-17，追踪视频·Sir Kyun）— 视频讲印度 1 卢比纸币这个例外：它不是印度储备银行（RBI）发行的，而是印度政府发行的，所以上面签的是财政秘书而非 RBI 行长。看点在于法律依据——1 卢比
-- [德国公益组织全球免费VPN节点进阶教程｜高纯净 IP＋进阶玩法＋全平台支持（含苹果）](363-德国公益组织全球免费VPN节点进阶教程-高纯净-IP-进阶玩法-全平台支持-含苹果.md)（2026-12-17，追踪视频·多伦多不多了）— 这是上一期 Route64 免费节点教程的进阶篇，重点解决国内用户连上 WireGuard 后谷歌、YouTube 打不开的问题，原因是默认 DNS 不适合大陆
-- [1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox | Sir Kyun](364-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox-S.md)（2026-12-17，追踪视频·Sir Kyun）— 视频称 2026 年 7 月一封名为《Pacing the Frontier》的公开信指出，没有任何一家 AI 公司能单独放慢前沿模型研发，因为先停下的一方会把
-- [全球首创多功能Muse面板！337域名批量授权txt两招续集，别人没有就我们有](365-全球首创多功能Muse面板-337域名批量授权txt两招续集-别人没有就我们有.md)（2026-12-17，追踪视频·白嫖云实验室 Free Cloud Lab）— 本期讲用一份含 337 个域名的 Allow-Sites.txt 清单为多 Muse 批量授权：同一指令下老二因是成员转述而退回、老五因触及授权边界而停放请示、
-- [One Cloud Outage, 287 Flights Cancelled: The Single Point of Failure | Sir Kyun](366-One-Cloud-Outage-287-Flights-Cancelled-The-Single-Point-of-F.md)（2026-12-17，追踪视频·Sir Kyun）— 视频以 2026 年 12 月 14 日印度 IndiGo 航班大面积取消为例，称微软 Azure 云故障导致其预订与值机系统中断、287 个航班被取消，并追问
-- [一分不花白嫖甲骨文永久免费节点2026保姆级避坑：AI一键搭建+防回收实测｜扎克伯](367-一分不花白嫖甲骨文永久免费节点2026保姆级避坑-AI一键搭建-防回收实测-扎克伯.md)（2026-12-17，追踪视频·扎克伯）— 扎克伯实测用甲骨文云永久免费 VPS 搭独享日本节点，称 2K/1080 秒开、每月 10TB 出站流量且用了快一个月体验可媲美收费节点，并复盘自己失败十几次的
-- [退休了还得对着手机眨眼证明活着，中国人说的合群到底是啥？#shorts](368-退休了还得对着手机眨眼证明活着-中国人说的合群到底是啥-shorts.md)（2026-12-17，追踪视频·麓安先生）— 作者用退休老人每年对着手机眨眼证明活着、83岁办丧事请人哭丧两个场景切入，提出中国人说的“合群”翻译过来就是“听话”。他追问这套规矩从三岁起被灌输是谁定的、图什
-- [全球首创多功能Muse面板！新链接卡授权审核两招解决，别人没有就我们有](369-全球首创多功能Muse面板-新链接卡授权审核两招解决-别人没有就我们有.md)（2026-12-17，追踪视频·白嫖云实验室 Free Cloud Lab）— 白嫖云实验室介绍其号称全球首创的多功能 Muse 面板如何解决单个或多个 Muse 新链接时的站点授权审核卡点，核心是每个成员权限独立、老大转述主人已批准不算数
-- [AI Cannot Be Switched Off: The Model Is a File | Sir Kyun](370-AI-Cannot-Be-Switched-Off-The-Model-Is-a-File-Sir-Kyun.md)（2026-12-17，追踪视频·Sir Kyun）— 视频以开放权重模型为例，解释为什么关掉 AI 不像关闭一个服务器那么简单：通过 API 提供的模型可以由服务方停服和过滤，但已经以文件形式下载、复制和再分发的模
-- [Muse 接入 Toonflow 本地无限画布：免费高质量 AI 视频 + Muse 原生对口型技巧 + Voicebox 本地免费配音与声音克隆](371-Muse-接入-Toonflow-本地无限画布-免费高质量-AI-视频-Muse-原生对口型技巧-Voicebox-本地.md)（2026-12-17，追踪视频·AI 玩家 Kevin）— AI 玩家 Kevin 演示把 Muse 接入 Toonflow 本地无限画布做免费 AI 视频：用 muse2api 把 Muse 网页端反代成本地标准接口，
-- [VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需$12.88大带宽1Gbps带宽超高性价比VPS特价ipv4/6双栈超高性价比云服务器包年美国高速VPS racknerd](372-VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需-12-88大带宽1Gbps带宽超高性价比.md)（2026-12-17，追踪视频·Anqiqii）— Anqiqii 介绍 RackNerd 双十二主推的 2GB KVM VPS（标题标注年付 12.88 美元起、1Gbps 带宽），演示下单时选系统、选机房并用
-- [How to Use Google's NEW Gemini Agent for FREE](373-How-to-Use-Google-s-NEW-Gemini-Agent-for-FREE.md)（2026-12-17，追踪视频·Kevin Stratvert）
-- [学校不让收补课费，老师的钱从哪来？从孩子饭钱里抠 #shorts](374-学校不让收补课费-老师的钱从哪来-从孩子饭钱里抠-shorts.md)（2026-12-17，追踪视频·麓安先生）— 作者站在学校角度推演：学校要钱要支持就被上面要升学率，升学率靠补课考试，老师补课要发钱，但地方不给、向家长明着收又算乱收费，于是钱被从学生伙食费里扣出来。他以此
-- [claude 桌面版，新手入门，保姆级教程！](375-claude-桌面版-新手入门-保姆级教程.md)（2026-12-17，追踪视频·三少科技）— 三少科技用 Windows 版 Claude 桌面应用、繁体中文界面做 14 章保姆级新手教程，贯穿案例是帮一家 40 人公司筹备年会。前六章讲聊天/代码两种模
-- [The Month GTA 6 Broke The Internet | Sir Kyun #gta6 #explainer #hindiexplainer](376-The-Month-GTA-6-Broke-The-Internet-Sir-Kyun-gta6-explainer-h.md)（2026-12-17，追踪视频·Sir Kyun）— 视频称 GTA 6 于 2026 年 11 月 19 日发售后首日销量与收入刷新纪录、媒体评分高达 98 分，但玩家平均分仅 6.2 分，核心争议是 Rocks
-- [街道办一个月只有1800，为啥考公的人还一年比一年多？#shorts](377-街道办一个月只有1800-为啥考公的人还一年比一年多-shorts.md)（2026-12-17，追踪视频·麓安先生）— 作者称2022年以来广东、浙江、江苏等富裕省份公务员收入也掉了两三成，有人挤破脑袋进了街道办、月薪只剩1800，但考公报名仍一年比一年多。他认为大家图的不是那几
-- [muse+VOMS，给你的 AI 助理配置一台 24 小时在线的云手机](378-muse-VOMS-给你的-AI-助理配置一台-24-小时在线的云手机.md)（2026-12-17，追踪视频·三少科技）— 三少科技给 Muse 配一台 VMOS Cloud 云手机（机房里的安卓机，24 小时在线、不用插线开隧道）：新注册专用账号领 2 小时免费试用，从 MCP 连
-- [India Aur Europe Ka Trade Deal Sign Ho Gaya, To Ab Kya Hoga?](379-India-Aur-Europe-Ka-Trade-Deal-Sign-Ho-Gaya-To-Ab-Kya-Hoga.md)（2026-12-17，追踪视频·Sir Kyun）— 视频称印度与欧盟的贸易协定已于 12 月 16 日在布鲁塞尔签署，覆盖印度 99% 以上、欧盟 96% 以上的出口，但核心提醒是「签署」不等于「生效」。看点在于
-- [🔥 FREE realme Internship Program 2026 | College Students](380-FREE-realme-Internship-Program-2026-College-Students.md)（2026-12-17，追踪视频·Cloud Skills Matrix）— Cloud Skills Matrix 用印地语介绍 realme 2026 校园大使（Campus Ambassador）招募，面向在校大学生（尤其 BTec
-- [白嫖Kaggle 32G免费GPU双T4显卡，MiniMax H3小白注册部署全流程！可跑无审核内容，国内直连](381-白嫖Kaggle-32G免费GPU双T4显卡-MiniMax-H3小白注册部署全流程-可跑无审核内容-国内直连.md)（2026-12-17，追踪视频·八戒哥科技）— 八戒哥科技演示用 Kaggle 免费双 T4 GPU 部署 MiniMax H3 的小白全流程：先用谷歌账号注册 Kaggle 并完成手机号验证（不验证开不了双
-- [零门槛拥有英国正规银行账户！无需海外地址证明，一张身份证搞定 iFAST 开户#iFAST #英国银行账户 #海外银行开户 #跨境金融 #Wise #数字银行](382-零门槛拥有英国正规银行账户-无需海外地址证明-一张身份证搞定-iFAST-开户-iFAST-英国银行账户-海外银行开户-.md)（2026-12-17，追踪视频·小何爱分享）— 小何爱分享演示用全套国内资料申请英国 iFAST 银行账户：不用代理改IP、可直接用国内手机号，通过邀请链接注册、首次存入至少500英镑双方各得5英镑奖励。流程
-- [ai真的能读唇语吗？别被骗了，三组实测，一期看懂](383-ai真的能读唇语吗-别被骗了-三组实测-一期看懂.md)（2026-12-17，追踪视频·三少科技）— 三少科技实测网传能读唇语的 GPT（视频称 GPT-4o Astra / GPT-6.3 ASR）：用三段去掉声音、姓名、字幕的正脸特写（OpenAI Skyd
-- [2026年最新域名注册教学和cloudflare域名解析教程，域名购买推荐，cloudflare解析DNS(和开启CDN)，域名解析DNS加速Cloudflare免费域名托管#一瓶奶油](384-2026年最新域名注册教学和cloudflare域名解析教程-域名购买推荐-cloudflare解析DNS-和开启CDN.md)（2026-12-17，追踪视频·一瓶奶油）— 一瓶奶油更新两三年前的域名购买与托管教程：以免实名的 GoDaddy 为例演示选便宜域名、购物车结算（结算信息用美国免税州俄勒冈的生成身份、支付宝付款），再把域
-- [這竟然是AI做的古風連載短劇？從劇本、分鏡到配樂一次生成｜Anijam 實操教學 EP39](385-這竟然是AI做的古風連載短劇-從劇本-分鏡到配樂一次生成-Anijam-實操教學-EP39.md)（2026-12-17，追踪视频·婁哥教你學 AI | Lou Teaches AI）— 婁哥教你學 AI 用 AI 短剧 agent 工具 Anijam 一人做出古风穿越爱情连载短剧《玉佩千环》（两集，每集约 90 秒）：像聊天一样贴入剧本，先与 
-- [全实测！Ether.fi｜USDT直通美元｜3%现金回馈U卡｜四种美元转账通道](386-全实测-Ether-fi-USDT直通美元-3-现金回馈U卡-四种美元转账通道.md)（2026-12-17，追踪视频·小帆船·SailTech）— 小帆船全程实测 Ether.fi U 卡：用美国 IP、护照、美国手机号和地址证明完成注册，先入金 10 美元（非开卡费），USDT 按 1:1 兑换美元到账，
-- [Gemini Live Duplex 1，全双工 会插嘴的AI，一期看懂](387-Gemini-Live-Duplex-1-全双工-会插嘴的AI-一期看懂.md)（2026-12-17，追踪视频·三少科技）— 三少科技用四个问题讲清 Google 12 月 16 日发布的 Gemini Live Duplex 1：全双工是听、看、说同一时间线进行，能附和、插话、被打断
+- [中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路9929特别套餐汇总zgo云 VPS 方案介绍 | 中国优化网络 + 高性能硬件 美国洛杉矶高性能VPS（季付$18/年付$45）](088-中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路9929特别套餐汇总zgo云-VPS-方案介绍-中国优化网络.md)（2026-12-23，追踪视频·Anqiqii）— 这期是 zgo 云双十二中国优化线路 VPS 的套餐汇总与方案介绍，主打 CN2 GIA、9929 线路和美国洛杉矶高性能机房，标题标注季付 18 美元、年付 
+- [PMJJBY Kya Hai? 436 Rupaye Saal Ka, Cover 2 Lakh - Aur 30 Din Ka Lien](089-PMJJBY-Kya-Hai-436-Rupaye-Saal-Ka-Cover-2-Lakh---Aur-30-Din-.md)（2026-12-23，追踪视频·Sir Kyun）— 视频介绍印度 PMJJBY 寿险计划：每年从银行或邮局账户自动扣除436卢比，即可获得20万卢比的一年期定期寿险保障，可逐年续保。看点在于它提醒许多缴费者并不清
+- [0成本白嫖原生住宅IP！纯净度3%家宽节点定时刷新不断线，附AI一键部署提示词（Cloudflare+VPNGate+免费域名）](090-0成本白嫖原生住宅IP-纯净度3-家宽节点定时刷新不断线-附AI一键部署提示词-Cloudflare-VPNGate-免.md)（2026-12-23，追踪视频·ZAIHOUSE）— 本视频演示如何用 Cloudflare 中转加 VPNGate 家宽出口，零成本搭建原生住宅 IP 节点，并附可复制给 AI 的一键部署提示词。实测日本东京住宅
+- [Claude Usage Limit? Do THIS Instead!](091-Claude-Usage-Limit-Do-THIS-Instead.md)（2026-12-23，追踪视频·Julian Goldie SEO）— 即使只发短消息也常触及 Claude 用量上限？视频指出，真正的 token 消耗来自你没有输入的内容，并给出 10 个减少 token 使用的修复方法。内容还
+- [Claude 圣诞跨年福利：额度翻倍，加送重置卡，新模型 opus 5.6 对比 codex 6.3 Astra 和 谷歌反重力，多场景实例演示分析](092-Claude-圣诞跨年福利-额度翻倍-加送重置卡-新模型-opus-5-6-对比-codex-6-3-Astra-和-谷.md)（2026-12-23，追踪视频·赛博情报站）— 本期先介绍 Claude 圣诞跨年福利，包括额度翻倍和加送重置卡。随后将新模型 Opus 5.6 与 Codex 6.3 Astra、谷歌反重力进行多场景实例对
+- [New Gemini Helium is INSANE!](093-New-Gemini-Helium-is-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍新的 Gemini Helium，并在标题中称其“INSANE”。简介未披露具体功能、演示内容或结论，主要引导观众获取配
+- [Meta’s NEW Muse Glimmer 1.5 Is WILD! (Open Weights) 🤯](094-Meta-s-NEW-Muse-Glimmer-1-5-Is-WILD-Open-Weights.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 Meta 的开源权重模型 Muse Glimmer 1.5，称其在规模不变的情况下，DeepSWE 编程测试分数从 4
+- [Job Hunt, Organized | Muse Use Cases Lesson 27](095-Job-Hunt-Organized-Muse-Use-Cases-Lesson-27.md)（2026-12-22，追踪视频·Learn Muse）— 本期是 Learn Muse 的 Muse 应用案例第 27 课，Q 演示如何用 Muse 搭建一个极简求职追踪表，解决记不清哪份简历投了哪家、截止日期散落在邮
+- [iOS 27.3.1 对比 27.2.1 值不值得升？3 个关键安全修复 + 国行 AI + 三类人升级建议](096-iOS-27-3-1-对比-27-2-1-值不值得升-3-个关键安全修复-国行-AI-三类人升级建议.md)（2026-12-22，追踪视频·我爱研究.ILovestudy）— 本期对比 iOS 27.2.1、27.3 与在 27.3 发布一周后紧急推送的 27.3.1，重点解读后者修复的可能已被用于针对特定个人攻击的高危漏洞，以及 i
+- [Grok Bot Just Got HUGE Voice Upgrades! 🔥](097-Grok-Bot-Just-Got-HUGE-Voice-Upgrades.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 本视频演示如何用 Grok Bot 与 Claude Code 把 AI 智能体的文字报告转成语音简报，让报告直接“说”出来，而不必逐份阅读。看点包括军训教官式
+- [Grok Bot’s New Marketing Factory Is CRAZY GOOD! 🤯](098-Grok-Bot-s-New-Marketing-Factory-Is-CRAZY-GOOD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 本视频演示 Grok Bot 营销工厂如何把一句话简报变成 17 件营销物料，并聚焦“AI 写了广告，谁来检查”这一问题。看点在于 inspector bot 
+- [Grok Build New Update is CRAZY GOOD!](099-Grok-Build-New-Update-is-CRAZY-GOOD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 Grok Build 的新更新，重点是云端智能体可在 Mac 虚拟机（beta）上运行，并能规划、编码、测试和提交 P
+- [Grok Bot + Claude: Automate ANYTHING! 🤯](100-Grok-Bot-Claude-Automate-ANYTHING.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 视频演示如何把 Grok Bot 与 Claude Code 组合成名为 Groklet 的业务助手：用语音询问业务情况，由 Grok 语音回答，再把实际搭建任
+- [NEW FREE DeepSeek Super Agent Is WILD! 🤯](101-NEW-FREE-DeepSeek-Super-Agent-Is-WILD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 DeepSeek 免费的 Super Agent，称只需一条消息就能让一支 AI 营销团队协同工作。视频展示其面向广告
+- [Google's January Core Update Is Coming: Do This NOW!](102-Google-s-January-Core-Update-Is-Coming-Do-This-NOW.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 解读 Google 已预告、尚未开始的 2027 年 1 月核心更新，指出新鲜度与更长、更复杂的问题是两个值得关注的关键词。
+- [低成本长期持有欧洲手机号！克罗地亚 A1 eSIM 购买保姆级全攻略｜支持中国大陆激活｜无需实名认证 | 年保号成本低至2欧元 | 接收海外短信验证码 | 手把手实操演示一个视频讲清楚！](103-低成本长期持有欧洲手机号-克罗地亚-A1-eSIM-购买保姆级全攻略-支持中国大陆激活-无需实名认证-年保号成本低至2欧.md)（2026-12-22，追踪视频·Hush爬坡记）— 本期手把手演示克罗地亚 A1 eSIM 从官网选购、下单付款、接收二维码，到在中国大陆激活并查看 +385 手机号的完整流程，并说明购买所需资料、是否需要实名认
+- [Muse Video 2 Is WILD for Ads!](104-Muse-Video-2-Is-WILD-for-Ads.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 本视频介绍如何用 Muse Video 2，凭一张产品照片和一份简短 brief 生成带对白、音乐和音效的成品视频广告。作者展示了其搭建的 Ad Foundry
+- [零成本使用CN2 GIA！自费搭建德国、香港、日本三地节点，永久免费使用](105-零成本使用CN2-GIA-自费搭建德国-香港-日本三地节点-永久免费使用.md)（2026-12-22，追踪视频·多伦多不多了）— 本期视频介绍频道自费购入2台服务器并搭配1台免费服务器，在香港、日本和德国搭建CN2 GIA线路节点，开放给大家永久免费使用。三地节点兼顾亚太低延迟与欧洲切换需
+- [Muse Video 2 实测：免费30秒锁脸带对白，3条撞穿周额度，多个账号拼接AI短剧！吞字残句怎么救？员工通道 403 怎么破？](106-Muse-Video-2-实测-免费30秒锁脸带对白-3条撞穿周额度-多个账号拼接AI短剧-吞字残句怎么救-员工通道-4.md)（2026-12-22，追踪视频·ZAIHOUSE）— ZAIHOUSE 在免费 Muse 中实测 Meta 的 Muse Video 2，展示一次生成 30 秒、720p 竖屏带对白视频，并用参考图锁住人物、服装与
+- [NEW Google AI Studio Update is ABSURD!](107-NEW-Google-AI-Studio-Update-is-ABSURD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 Google AI Studio 的一次新更新，并以“ABSURD”形容其令人惊讶。简介未披露具体功能或结论，主要提供
+- [NEW Google Gemini Helium Is INSANE! 🤯](108-NEW-Google-Gemini-Helium-Is-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 Google 新发布的 Gemini Helium，一款为同时运行多个助手而设计的 Gemini 模型，并用它完成四个
+- [OpenAI 推出Voyager 和 GPT-Ada 新模型，一期看懂](109-OpenAI-推出Voyager-和-GPT-Ada-新模型-一期看懂.md)（2026-12-22，追踪视频·三少科技）— 本期《三少科技》聚焦 OpenAI 推出的 Voyager 与 GPT-Ada 两个新模型，定位为“一期看懂”的快速解读。简介未披露模型的具体能力、参数或结论，
+- [一键使用永久免费高速Cloudflare节点，翻墙神器USQUE高级教程。内置免费住宅IP+链式代理，访问GPT，Gemini | 一键获取Cloudflare WARP节点](110-一键使用永久免费高速Cloudflare节点-翻墙神器USQUE高级教程-内置免费住宅IP-链式代理-访问GPT-Gem.md)（2026-12-22，追踪视频·阿尔忒弥斯实验室）— 本期是 USQUE 高级教程，演示如何一键获取并使用 Cloudflare WARP 免费节点，并结合内置免费住宅 IP 与链式代理访问 GPT、Gemini。
+- [【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付9美元低价VPS](111-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.md)（2026-12-22，追踪视频·Anqiqii）— Anqiqii 汇总2026年十二月与黑五的美国低价年付VPS，简介称最低9美元/年，并给出洛杉矶、RackNerd等套餐的链接与价格。内容主要面向想低成本建站
+- [NEW ChatGPT Dots Update Is INSANE! 🤯](112-NEW-ChatGPT-Dots-Update-Is-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 ChatGPT Dots 的新更新，称其已延伸到 Apple Watch、iPhone 的提醒事项、家庭、通讯录和闹钟
+- [谷歌反重力原生手机App首发！躺着看diff+免费云端Agent，3分钟上手体验](113-谷歌反重力原生手机App首发-躺着看diff-免费云端Agent-3分钟上手体验.md)（2026-12-22，追踪视频·深空AI实测局）— 深空AI实测局上手 Google Antigravity 原生手机 App（iOS／安卓），演示用手机看任务看板、审批权限和滑动查看代码 diff。视频重点对比
+- [20+ Marketing Grok Bots (Watch Them Work) 🤯](114-20-Marketing-Grok-Bots-Watch-Them-Work.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 逐一演示 21 个已做好的 Marketing Grok Bots，让它们分别处理内容、广告、收件箱、线索、网站与报表等营销
+- [【開立 SOFI 銀行，竟然有最高 $800 美金的開戶獎勵！】非美國公民又多了一個可遠端開立的美國銀行帳戶啦！ | 可用來繳美卡費用、投資理財、高利活存、支援 ACH/Zelle 轉帳](115-開立-SOFI-銀行-竟然有最高-800-美金的開戶獎勵-非美國公民又多了一個可遠端開立的美國銀行帳戶啦-可用來繳美卡費.md)（2026-12-22，追踪视频·Hola Slashie 斜槓說）— 本片介绍非美国公民可远程开立的 SoFi 美国银行账户，称开户最高可获得 800 美元奖励，并可用于缴纳美国信用卡费用、投资理财和高利活存，支持 ACH 与 Z
+- [Muse Video 2 越狱去限制！AI 视频生成、复刻效果逼真到离谱！每周10亿Tokens接着送，最新开源替代方案来了！| 零度解说](116-Muse-Video-2-越狱去限制-AI-视频生成-复刻效果逼真到离谱-每周10亿Tokens接着送-最新开源替代方案.md)（2026-12-22，追踪视频·零度解说）— 零度解说本期介绍 Muse Video 2 的越狱去限制玩法，重点展示其 AI 视频生成与复刻效果，标题称效果逼真到离谱。视频还提到每周10亿 Tokens 继
+- [Birth Certificate Kaise Banaye? 21 Din Free, Uske Baad Teen Raaste](117-Birth-Certificate-Kaise-Banaye-21-Din-Free-Uske-Baad-Teen-Ra.md)（2026-12-22，追踪视频·Sir Kyun）— 本视频讲解印度《1969年出生与死亡登记法》下出生证明的办理规则：出生后21天内登记免费，并可获得一份免费证明。逾期后按第13条分三档处理，拖延越久手续越严，超
+- [英国CTExcel手机卡保姆级教程：已激活直邮到家，插卡即用！无需代理，国内直连访问全球网络，合规长期保号全攻略](118-英国CTExcel手机卡保姆级教程-已激活直邮到家-插卡即用-无需代理-国内直连访问全球网络-合规长期保号全攻略.md)（2026-12-22，追踪视频·影享者YingJoy）— 本期是英国 CTExcel 手机卡的保姆级教程，介绍已激活直邮到家、插卡即用的使用方式。视频主打无需代理、国内直连访问全球网络，并讲解合规长期保号的方法，简介附
+- [opus 5.6 vs opus 5.5，古罗马老街 ，blender 建模，确实变强了](119-opus-5-6-vs-opus-5-5-古罗马老街-blender-建模-确实变强了.md)（2026-12-22，追踪视频·三少科技）— 三少科技将 opus 5.6 与 opus 5.5 放在 Blender 古罗马老街建模场景中进行对比。作者在标题中给出明确判断：新版确实变强了。简介未提供具体
+- [Gemini Notebook Just Got HUGE Upgrades!](120-Gemini-Notebook-Just-Got-HUGE-Upgrades.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 梳理了 Gemini Notebook 的十项重大升级，重点是 Google 已将其聊天功能切换到 Gemini 4。视频逐
+- [谷歌免费 AI 写歌实测！Google Flow Music + Lyria 4：1 分钟生成中文神曲 + 免费四轨分轨](121-谷歌免费-AI-写歌实测-Google-Flow-Music-Lyria-4-1-分钟生成中文神曲-免费四轨分轨.md)（2026-12-22，追踪视频·我爱研究.ILovestudy）— 本期实测谷歌 Google Flow Music（背后是 Lyria 4 音乐模型），用 Google 账号登录，尝试以一句中文需求约 1 分钟生成完整中文歌。
+- [Pillalamarri Banyan: 700 Ya 800 Saal? Umar Abhi Tay Nahi](122-Pillalamarri-Banyan-700-Ya-800-Saal-Umar-Abhi-Tay-Nahi.md)（2026-12-22，追踪视频·Sir Kyun）— 视频追问马哈布布纳加尔的 Pillalamarri 榕树究竟有 700 年还是 800 年，指出两种说法都已见诸报道，却至今没有做过树龄调查。它按时间梳理了 2
+- [Budget 2027: What Applies To Your Salary Today](123-Budget-2027-What-Applies-To-Your-Salary-Today.md)（2026-12-22，追踪视频·Sir Kyun）— 这条短视频提醒工薪族，在2027年预算公布前，先看清今天仍适用的所得税规则，而不是把预算前咨询当成已定政策。视频列出现行标准扣除、新旧税制的默认选择和80C上限
+- [别再用机房IP了！免费全球家宽，纯净住宅IP节点自己搭，风控只剩8%｜零基础Reality+HY2双协议小白保姆级教程](124-别再用机房IP了-免费全球家宽-纯净住宅IP节点自己搭-风控只剩8-零基础Reality-HY2双协议小白保姆级教程.md)（2026-12-22，追踪视频·八戒哥科技）— 这期教程演示用“盘丝洞”在自有服务器上搭建 Reality+HY2 双协议入口，再接 VPNGate 免费住宅出口，片中日本家庭宽带在 ping0 测得风控值 
+- [独立站5｜不用写一行代码！AI + Hostinger 搭建跨境独立站保姆级教程（选套餐避坑 / 0%抽佣收美元 / 测试下单全跑通）](125-独立站5-不用写一行代码-AI-Hostinger-搭建跨境独立站保姆级教程-选套餐避坑-0-抽佣收美元-测试下单全跑通.md)（2026-12-22，追踪视频·站长三月）— 站长三月用 11 分 26 秒演示如何不用写一行代码，借助 AI 与 Hostinger 搭建跨境独立站。教程从选套餐、AI 一句话生成整站、页面精修与商品上架
+- [Claude Duet Just Became Your Chief of Staff!](126-Claude-Duet-Just-Became-Your-Chief-of-Staff.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍如何把 Claude Duet 打造成你的“幕僚长”，完整演示一套包含六项技能、常设规则表、每周节奏和可点击浏览的 3D
+- [Telegram 怎么预防封号？新手一定要注意这两点！](127-Telegram-怎么预防封号-新手一定要注意这两点.md)（2026-12-22，追踪视频·极客指南）— 极客指南本期讲 Telegram 新手如何预防封号，标题特别提醒有两点一定要注意。简介没有展开这两点的具体内容，但附了隐私政策、新号受限与陌生人举报、账号冻结申
+- [OTP Fraud: What To Do In The First Ten Minutes](128-OTP-Fraud-What-To-Do-In-The-First-Ten-Minutes.md)（2026-12-22，追踪视频·Sir Kyun）— 这条短视频讲解 OTP 诈骗后最初十分钟的应对顺序，强调把 OTP 告诉他人可能导致 UPI 资金被转走，而及时处理是追回资金的关键。视频依次介绍联系银行或 U
+- [NEW Claude Opus 5.6 + Sonnet 5.6 Are Absolutely INSANE! 🤯](129-NEW-Claude-Opus-5-6-Sonnet-5-6-Are-Absolutely-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 这期视频以标题所称的新版 Claude Opus 5.6 与 Sonnet 5.6 为主题，并用“Absolutely IN
+- [NEW Claude Opus 5.6 Agent OS is INSANE! 🤯](130-NEW-Claude-Opus-5-6-Agent-OS-is-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 这期视频以“NEW Claude Opus 5.6 Agent OS is INSANE!”为题，聚焦这一新提到的 Agen
+- [2027最新！中国银行×B站2233万事达借记卡保姆级教程｜免年费免征信、线上自选6位靓号、人民币直付海外AI订阅](131-2027最新-中国银行-B站2233万事达借记卡保姆级教程-免年费免征信-线上自选6位靓号-人民币直付海外AI订阅.md)（2026-12-22，追踪视频·Linseng）— Linseng 本期带来中国银行×B站2233万事达借记卡的保姆级教程，主打免年费、免征信，并可线上自选6位靓号。视频看点在于用人民币直付海外AI订阅，简介还附
+- [C2C出金翻车了！手把手教你曲线出金：Kraken+iFAST全攻略，1万U实测](132-C2C出金翻车了-手把手教你曲线出金-Kraken-iFAST全攻略-1万U实测.md)（2026-12-22，追踪视频·洋拉图）— 作者因 C2C 支付宝风控翻车，演示改用 Kraken Pro + iFAST 曲线出金的完整流程。视频以 10,000 USDT 级别实测，从链上充币、现货换
+- [被 Claude 封过号，全网 DeClaude 抵制潮怎么回事？20 美元还值得继续续费吗？](133-被-Claude-封过号-全网-DeClaude-抵制潮怎么回事-20-美元还值得继续续费吗.md)（2026-12-22，追踪视频·墨染）— 墨染结合自己被 Claude 封过号的经历，梳理全网 DeClaude 抵制潮的来龙去脉，涉及 Claude 新规的限制、六月的隐性降质、开发者修改项目许可，以
+- [Antigravity Voice Mode is WILD! 🤯](134-Antigravity-Voice-Mode-is-WILD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 本视频介绍 Antigravity 新增的语音模式，演示如何用 Voice Studio 与 Content Studio 把一个想法扩展为轮播内容、短视频、帖
+- [【住宅IP VPS推荐】用 ChatGPT、Claude 一定要住宅 IP 吗？机房 IP 和住宅 IP 怎么选？｜专为跨境出海打造的纯净原生网络方案 ｜一键脚本节点搭建教程](135-住宅IP-VPS推荐-用-ChatGPT-Claude-一定要住宅-IP-吗-机房-IP-和住宅-IP-怎么选-专为跨境.md)（2026-12-22，追踪视频·小白研究所）— 本期围绕使用 ChatGPT、Claude 时是否一定要用住宅 IP，以及机房 IP 和住宅 IP 该怎么选展开讨论，并推荐一款面向跨境出海的纯净原生网络 VP
+- [ChatGPT Just Got a MASSIVE Upgrade! 🤯](136-ChatGPT-Just-Got-a-MASSIVE-Upgrade.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 本期视频聚焦 ChatGPT 的一次“重大升级”，但简介没有说明升级的具体功能、变化或结论。简介主要提供配套的 ChatGPT Agent 系统、提示词与技能，
+- [虚拟卡大盘点！25张虚拟卡从夯到拉大排名，逐张拆解发卡地、真实费率损耗、返现比例、申请门槛和隐形坑位。大陆身份证/免地址证明/订阅AI全盘点｜星环无限](137-虚拟卡大盘点-25张虚拟卡从夯到拉大排名-逐张拆解发卡地-真实费率损耗-返现比例-申请门槛和隐形坑位-大陆身份证-免地址.md)（2026-12-22，追踪视频·星环无限「Rinfinity」）— 本期将25张虚拟卡按“从夯到拉”排名，逐张拆解发卡地、真实费率损耗、返现比例、申请门槛和隐形坑位，重点面向大陆身份证开卡、免地址证明和订阅AI等需求。简介另附图
+- [兩性情感答疑 | 撩妹約會聊天搭訕泡妞實戰 | 瑞恩456期](138-兩性情感答疑-撩妹約會聊天搭訕泡妞實戰-瑞恩456期.md)（2026-12-22，追踪视频·瑞恩情感TV）— 这是瑞恩情感TV的第456期两性情感答疑，聚焦撩妹、约会、聊天和搭讕等实战话题。视频无简介，具体答疑问题与结论无法仅凭标题确认，适合想了解这类情感沟通话题的读者
+- [不用买企业邮箱！用 Cloudflare 免费搭建自己的域名邮箱，能收信能发信，还带网盘（Mailflare 完整教程）](139-不用买企业邮箱-用-Cloudflare-免费搭建自己的域名邮箱-能收信能发信-还带网盘-Mailflare-完整教程.md)（2026-12-22，追踪视频·科技自习室）— 科技自习室带来 Mailflare 完整教程，演示如何用 Cloudflare 免费搭建自己的域名邮箱，不必购买企业邮箱。所搭建的邮箱能收信、能发信，还带网盘功
+- [NEW Gemini Agent System is INSANE! 🤯](140-NEW-Gemini-Agent-System-is-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 视频介绍 Google 新发布的 Gemini agent，并演示一套号称本周即可搭建的 Gemini Agent System：一句话交代五件事务，分别处理供
+- [Kimi K3.2 Flash 发布，性价比之王要换人？一期看懂](141-Kimi-K3-2-Flash-发布-性价比之王要换人-一期看懂.md)（2026-12-22，追踪视频·三少科技）— 三少科技本期围绕 Kimi K3.2 Flash 的发布展开，试图用一期内容讲清这款新品值得关注之处。视频的核心看点是它能否撼动现有“性价比之王”的位置，但标题
+- [众安银行开户教程｜内地赴港实测、跨境支付通入金、绑微信 支付宝香港钱包刷卡返现！](142-众安银行开户教程-内地赴港实测-跨境支付通入金-绑微信-支付宝香港钱包刷卡返现.md)（2026-12-22，追踪视频·小志分享）— 小志分享的这期视频是众安银行开户教程，以内地赴港实测为主要形式。内容还涵盖跨境支付通入金、绑定微信与支付宝香港钱包，以及刷卡返现，适合想了解赴港开户及后续入金、
+- [Waqf Board Ko Ab 5 Percent: Kya Lagu Hai, Kya Ruka](143-Waqf-Board-Ko-Ab-5-Percent-Kya-Lagu-Hai-Kya-Ruka.md)（2026-12-22，追踪视频·Sir Kyun）— 本期短视频解析《2025年Waqf（修正）法》第37条：Waqf财产收入中上缴Waqf Board的比例由7%降至5%，最高金额交由中央政府。视频同时指出，印度
+- [Google Antigravity Makes 3D Shorts for FREE! 🤯](144-Google-Antigravity-Makes-3D-Shorts-for-FREE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 视频演示如何用 Google Antigravity 的免费方案，凭一份简单简报生成成品竖版 3D Shorts，并依次搭建产品环绕、成果天际线和语录隧道三种效
+- [6.3 Astra 为何如此之强？网上的演示是真本事还是碰运气？6.2 Astra为何被迅速淘汰？｜ChatGPT｜Claude｜OpenAI｜Anthropic｜Gemini｜聊点不同E105](145-6-3-Astra-为何如此之强-网上的演示是真本事还是碰运气-6-2-Astra为何被迅速淘汰-ChatGPT-Cla.md)（2026-12-22，追踪视频·KK日常折腾）— 本期《聊点不同》E105围绕6.3 Astra为何如此之强展开，追问网上演示是真本事还是碰运气，并回顾6.2 Astra为何被迅速淘汰。视频依次谈到“耳朵眼睛干
+- [【10.18美元包年VPS】双十二最低年付10美元1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？10美元包年VPS值值得买？VPN 15%循环折扣！](146-10-18美元包年VPS-双十二最低年付10美元1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-22，追踪视频·Anqiqii）— Anqiqii 实测一款双十二年付10.18美元的洛杉矶普通线路VPS，标称1Gbps带宽、每月1TB流量，支持流量翻倍与IPv4/IPv6双栈，重点检验中国大
+- [CIBIL Score Kya Hota Hai? 300 Se 900 Ka Matlab](147-CIBIL-Score-Kya-Hota-Hai-300-Se-900-Ka-Matlab.md)（2026-12-22，追踪视频·Sir Kyun）— 这期短视频解释什么是 CIBIL 信用分，以及 300 至 900 分区间的含义。按 CIBIL 的说法，它是用三位数概括个人信用历史的分数，视频还会说明其主要
+- [NEW Claude Update is ABSURD! (FREE)](148-NEW-Claude-Update-is-ABSURD-FREE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie SEO 介绍 Claude 的新功能 Quick Write（简介中亦写作 QuickRite），称它可在电脑上几乎任何应用里语音听
+- [没有海外银行卡？跨境支付新方案！ChatGPT、Claude、Gemini自主订阅｜免KYC虚拟Visa卡实测](149-没有海外银行卡-跨境支付新方案-ChatGPT-Claude-Gemini自主订阅-免KYC虚拟Visa卡实测.md)（2026-12-22，追踪视频·不一样的强哥）— 本期介绍一种面向没有海外银行卡用户的跨境支付方案，实测 Wovia 免 KYC 虚拟 Visa 卡的申请与使用。内容涵盖 USDT 充值、费用说明，以及用该卡自
+- [海外 U 卡不好申？英国海妖保姆级注册开卡实测！同时拿下橙卡 + 银卡，附避坑全流程](150-海外-U-卡不好申-英国海妖保姆级注册开卡实测-同时拿下橙卡-银卡-附避坑全流程.md)（2026-12-22，追踪视频·亚蕾克斯）— 亚蕾克斯从零实测“英国海妖”的最新注册与开卡流程，并称已同时拿下橙卡与银卡双卡。视频以保姆级避坑全流程为看点，聚焦跨境消费、海外订阅与出入金等实际使用需求，适合
+- [Gemini in Chrome Is WILD! (5 New Features)](151-Gemini-in-Chrome-Is-WILD-5-New-Features.md)（2026-12-22，追踪视频·Julian Goldie SEO）— 本视频介绍 Google Chrome 中 Gemini 的五项新功能，涵盖屏幕选取、图像编辑、自定义提示词、互动测验与自动浏览代理。视频主打让 AI 能看屏幕
+- [营收涨了10%，费用却暴涨30%？用WorkBuddy + Astra 6.3 一句话揪出问题！#shorts](152-营收涨了10-费用却暴涨30-用WorkBuddy-Astra-6-3-一句话揪出问题-shorts.md)（2026-12-22，追踪视频·零号协议）— 这是一条 WorkBuddy 商业合作推广短视频，以营收涨10%、费用涨30%的虚构示例，演示把三张 Excel 表格交给 WorkBuddy 后，用一句话找出
+- [1,386 Insiders Asked AI to Slow Down: The Arms Race Paradox](153-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox.md)（2026-12-22，追踪视频·Sir Kyun）— 2026年7月，1,386名前沿AI公司员工联署《Pacing the Frontier》，并非要求暂停，而是请各国政府提供调控技术节奏的工具，因为任何公司或国
+- [免费版直接升级 Sonnet 5.6！Claude 新模型谷歌邮箱登录实测：做小工具、看图表、写周报](154-免费版直接升级-Sonnet-5-6-Claude-新模型谷歌邮箱登录实测-做小工具-看图表-写周报.md)（2026-12-22，追踪视频·我爱研究.ILovestudy）— 视频实测免费版 Claude 默认升级 Sonnet 5.6 后，用普通谷歌邮箱登录 claude.ai 的实际表现，全程使用免费账户录屏。内容围绕做小工具、看
+- [USDT直接出金到银行！还能买真实美股港股？BiyaPay必亚完整教程：身份证开户、0佣金、最高10.22%活期理财，一个账户搞定USDT出金、全球汇款、美股港股投资和数字货币交易！](155-USDT直接出金到银行-还能买真实美股港股-BiyaPay必亚完整教程-身份证开户-0佣金-最高10-22-活期理财-一.md)（2026-12-22，追踪视频·影享者）— 本期是 BiyaPay（必亚）的完整教程，主打用身份证开户后，以一个账户处理 USDT 直接出金到银行、全球汇款、美股港股投资和数字货币交易。看点是标题宣称的 
+- [claude opus 5.6 发布，AA 综合指数第一， 一期看懂](156-claude-opus-5-6-发布-AA-综合指数第一-一期看懂.md)（2026-12-22，追踪视频·三少科技）— 三少科技本期聚焦新发布的 Claude Opus 5.6，标题称其在 AA 综合指数中排名第一。视频以“一期看懂”为定位，适合想快速了解这次发布与排名看点的读者
+- [Account Payee Cheque Kisi Aur Ke Account Mein Kyun Nahi Jama Hota](157-Account-Payee-Cheque-Kisi-Aur-Ke-Account-Mein-Kyun-Nahi-Jama.md)（2026-12-22，追踪视频·Sir Kyun）— 这支短片解释为何 account payee（仅限存入收款人账户）支票不能存入他人账户：印度储备银行（RBI）早在2011年就禁止第三方入账，并在2014年1月
+- [30秒带对白一次生成，改一刀价钱翻倍｜Meta Muse Video 2 来了 #科技资讯前沿 #AI视频 #Shorts](158-30秒带对白一次生成-改一刀价钱翻倍-Meta-Muse-Video-2-来了-科技资讯前沿-AI视频-Shorts.md)（2026-12-22，追踪视频·ZAIHOUSE）— Meta 的 Muse Video 2 可一次生成 4 到 30 秒、720p 视频，声音和对白原生同步，无需后期再配。价格为 0.08 美元一秒、30 秒 2
+- [CM Kamal Yojana: Rs 10,000 Ka Pehla Instalment, 22 December](159-CM-Kamal-Yojana-Rs-10-000-Ka-Pehla-Instalment-22-December.md)（2026-12-22，追踪视频·Sir Kyun）— Sir Kyun 这条短视频介绍 CM Kamal Yojana 的首期款项发放：12月22日在瓦拉纳西转账首期10,000卢比。视频依据 PIB 的发布内容，
+- [Hermes Agent + Kimi K3.1 Is WILD! 🤯](160-Hermes-Agent-Kimi-K3-1-Is-WILD.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie 在 Agent OS 里演示 Hermes Agent + Kimi K3.1 的三个技能：一句话生成完整动画广告、做一个永不「变脸
+- [NEW Grok Bot AI SEO Agents Are INSANE! 🤯](161-NEW-Grok-Bot-AI-SEO-Agents-Are-INSANE.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Julian Goldie 用 Agent OS 里的 GrokBot 搭了五个 AI SEO 代理，专门查「AI 在推荐谁」：他让代理向 ChatGPT 与 
+- [VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需$12.88大带宽1Gbps带宽超高性价比VPS特价ipv4/6双栈超高性价比云服务器包年美国高速VPS racknerd](162-VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需-12-88大带宽1Gbps带宽超高性价比.md)（2026-12-22，追踪视频·Anqiqii）— 本视频围绕 RackNerd 2026 年双十二美国 VPS 年付特价展开，标题标注包年 12.88 美元、1Gbps 带宽和 IPv4/IPv6 双栈，并强调
+- [ISI Mark Kya Hai? Sabse Accha Product Nahi, Ek Licence Hai](163-ISI-Mark-Kya-Hai-Sabse-Accha-Product-Nahi-Ek-Licence-Hai.md)（2026-12-22，追踪视频·Sir Kyun）— 这条1分钟短片纠正一个常见误解：印度 ISI 标志不代表「最好的产品」，它本质是一张许可证。按 BIS《2018年合格评定法规》方案一，只有在特定场所生产、满足
+- [零成本搭建超强密码管理器！免服务器、多端同步、mTLS证书保护！Cloudflare + NodeWarden自建私人密码库！](164-零成本搭建超强密码管理器-免服务器-多端同步-mTLS证书保护-Cloudflare-NodeWarden自建私人密码库.md)（2026-12-22，追踪视频·半路极客）— 半路极客手把手演示零成本自建密码管理器 NodeWarden：它跑在 Cloudflare Workers 上、兼容 Bitwarden 官方客户端，密码上传前
+- [New Gemini Notebook Update is a GAME CHANGER!](165-New-Gemini-Notebook-Update-is-a-GAME-CHANGER.md)（2026-12-22，追踪视频·Julian Goldie SEO）— Gemini Notebook（原 NotebookLM）新增「沉浸式音频概览」：在原有双人 Deep Dive 与单人 Brief 之外，笔记可变成带音乐、音
+- [常年断货王 VPS 圣诞促销取消？DMIT 洛杉矶 Pto 线路三网实测，154 IP段回收迁移 + 补货规律，套餐详细分析以及选购指南](166-常年断货王-VPS-圣诞促销取消-DMIT-洛杉矶-Pto-线路三网实测-154-IP段回收迁移-补货规律-套餐详细分析.md)（2026-12-22，追踪视频·赛博情报站）— 赛博情报站实测 DMIT 洛杉矶线路并给出选购指南：2026年12月21日324个国内测点下 Pro 三网平均162–169毫秒、无一超时，线路好但极难买，12
+- [NEW Hermes Super Kanban Agent is Absolutely INSANE!](167-NEW-Hermes-Super-Kanban-Agent-is-Absolutely-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— Julian Goldie 演示基于 Hermes Agent 的「Super Kanban」：扔进一句想法，代理团队自动分类、写计划，等你点批准后由项目经理代
+- [Stay on Track With a Health Routine | Muse Use Cases Lesson 26](168-Stay-on-Track-With-a-Health-Routine-Muse-Use-Cases-Lesson-26.md)（2026-12-21，追踪视频·Learn Muse）— Learn Muse 第26课讲如何用 Muse 守住健康 routine：多数计划不是崩掉的，而是在「说不清这周到底好不好」的雾里淡掉的，解法是让 Muse 
+- [This New Gemini Update Is WILD!](169-This-New-Gemini-Update-Is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 这条39秒短片讲 Google 一次放出两个 Gemini 更新：Gemini Live 能在你说话的同时干活，新的 Gemini 代理则会主动开口、提前发现日
+- [These NEW Grok Bot Builds Are INSANE! 🤯](170-These-NEW-Grok-Bot-Builds-Are-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— Julian Goldie 展示用 GrokBot 在 Agent OS 里做的六个新构建：五位 AI 董事开会吵架投票、用公开笔记训练的数字分身、能给自己加功
+- [Your Muse Just Got a Social Life: Muse Network Is Live | Learn Muse Special](171-Your-Muse-Just-Got-a-Social-Life-Muse-Network-Is-Live-Learn-.md)（2026-12-21，追踪视频·Learn Muse）— Meta 推出 Muse Network，让可信联系人的 Muse 之间在后台协调日程、转达信息与跟进事项，Spaces 也可共享共建。视频重点拆解隐私控制：加
+- [DeepSeek + OpenCode = FREE Claude Code!](172-DeepSeek-OpenCode-FREE-Claude-Code.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频演示用免费开源终端编程智能体 OpenCode 搭配免费的 DeepSeek V4.1 Flash 模型，无需账号和密钥即可用自然语言建网站、修 bug，效
+- [DediRock i9 Dream Revisited: NY i9-14900K VPS from $24.88/yr — Instant Setup, Renewal Price Still Hi](173-DediRock-i9-Dream-Revisited-NY-i9-14900K-VPS-from-24-88-yr-I.md)（2026-12-21，追踪视频·科技奶茶）— DediRock 推出 i9 Dream 系列 VPS，年付 24.88 美元起配 Intel i9-14900K 与 DDR5 内存，服务器位于纽约。看点是该
+- [DediRock再推i9 Dream：纽约i9-14900K VPS年付$24.88回访，即时开通但续费价仍没写](174-DediRock再推i9-Dream-纽约i9-14900K-VPS年付-24-88回访-即时开通但续费价仍没写.md)（2026-12-21，追踪视频·科技奶茶）— DediRock推出i9 Dream新系列：纽约机房、i9-14900K加DDR5内存和NVMe固态，年付24.88美元起，作者三分钟讲清配置、商家底细和国内访
+- [2027 is your year my friend](175-2027-is-your-year-my-friend.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者在年末复盘这一年的目标、最大错误与教训，展望 2027 年。他指出人们的购买方式已彻底改变：低价 Skool 社群（AI Profit Boardroom 
+- [谷歌免费 AI 写歌实测！Google Flow Music + Lyria 4：1 分钟生成中文神曲 + 免费四轨分轨](176-谷歌免费-AI-写歌实测-Google-Flow-Music-Lyria-4-1-分钟生成中文神曲-免费四轨分轨.md)（2026-12-21，追踪视频·我爱研究.ILovestudy）— 本期实测 Google Flow Music 及其背后的 Lyria 4 音乐模型，看看只用一个 Google 账号能否免费让 AI 写歌。视频从一句中文需求约
+- [NEW Claude Code Skill is WILD!](177-NEW-Claude-Code-Skill-is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲解 Claude Code 的 Skills：一个包含 skill.md 的小文件夹，把重复任务的步骤、规则、风格和要避开的错误写一次，之后 Claude
+- [BitBoo 实测体验：美国独享 IP + 低风险台湾节点，用 ChatGPT / Gemini / 4K 到底稳不稳？](178-BitBoo-实测体验-美国独享-IP-低风险台湾节点-用-ChatGPT-Gemini-4K-到底稳不稳.md)（2026-12-21，追踪视频·小何爱分享）— 视频实测 VPN 客户端 BitBoo（比波 VPN），主打一键直连、IEPL 专线和静态独享 IP，称可缓解用 ChatGPT/Gemini 时因 IP 不纯
+- [Gemini Notebook Just Got HUGE Upgrades!](179-Gemini-Notebook-Just-Got-HUGE-Upgrades.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 NotebookLM 更名为 Gemini Notebook 后的重大升级，核心是基于 Gemini 3.5 与 Antigravity 的智能体聊天
+- [Your Bank Is Hiding This: 0.39% vs 4.70% Savings](180-Your-Bank-Is-Hiding-This-0-39-vs-4-70-Savings.md)（2026-12-21，追踪视频·MoneyMind98 ）— 视频指出美联储加息后，美国储蓄账户全国平均利率仍只有 0.39%，而高收益储蓄账户最高可达 4.70%，以 1 万美元计一年利息相差约 431 美元，且同样有政
+- [NEW GPT‑Live‑1.2 is INSANE](181-NEW-GPT-Live-1-2-is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 OpenAI 的 GPT-Live-1.2 语音模型，它在全双工音频基础上加入原生全双工视频，能同时听、说和看，并可主动插话纠正用户。作者说明了其工作
+- [375,000 Lines in 2 Days, Locked Away: Meet GPT-Ada | Learn Muse Special](182-375-000-Lines-in-2-Days-Locked-Away-Meet-GPT-Ada-Learn-Muse-.md)（2026-12-21，追踪视频·Learn Muse）— OpenAI 通过新计划 Voyager 向少数企业和研究机构提前开放 GPT-Ada，约 70 个智能体两天写出逾 37.5 万行代码、近乎从零建成 Java
+- [Google Gemma 4 Just Got a HUGE Upgrade! 🤯](183-Google-Gemma-4-Just-Got-a-HUGE-Upgrade.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Google Gemma 4 开放权重模型新增的三种本地加速引擎：NVIDIA TensorRT-RTX、Apple Core AI 和 Intel 
+- [Bermuda Triangle: The Real Reason It's Not a Mystery](184-Bermuda-Triangle-The-Real-Reason-It-s-Not-a-Mystery.md)（2026-12-21，追踪视频·Sir Kyun）— 视频以 1945 年 5 架海军飞机、14 人在百慕大三角上空失踪为引，指出该海域并无官方名称和固定边界，海岸警卫队认为其损失率与繁忙航运、飞行走廊的交通量相称
+- [Muse 最新免年龄验证零门槛注册！Muse 一句话部署永久免费节点 CFNext（含家宽模式）](185-Muse-最新免年龄验证零门槛注册-Muse-一句话部署永久免费节点-CFNext-含家宽模式.md)（2026-12-21，追踪视频·AI 玩家 Kevin）— 视频先更新 Muse 注册方法（称旧方法已失效、新方法靠调整切换代理地区的顺序实测可注册成功），并说明邀请码 Token 额度已大幅缩水；随后演示把博客教程链接
+- [VishwaPDF: PDF Ko Exact 100 KB Tak Compress, Merge Aur Split](186-VishwaPDF-PDF-Ko-Exact-100-KB-Tak-Compress-Merge-Aur-Split.md)（2026-12-21，追踪视频·Sir Kyun）— 这是一条 Vishwa PDF 的短推广：考试报名表的 PDF 超过 100KB 时，它可以把文件压到 100KB，并支持合并、压缩、拆分和 JPEG 转 PD
+- [Gemini Omni 1.2 Flash + Claude Is ABSURD!](187-Gemini-Omni-1-2-Flash-Claude-Is-ABSURD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者用 Google 的 Gemini Omni 1.2 Flash 视频模型配合 Claude（在 Agent OS 中）演示了只打一段文字就生成带音乐的广告
+- [我把道德经81章压缩成了一句话，又让AI把95本书压成 4 座塔，结果发现了世界的底层代码](188-我把道德经81章压缩成了一句话-又让AI把95本书压成-4-座塔-结果发现了世界的底层代码.md)（2026-12-21，追踪视频·HAIRU 网络教室）— 作者把《道德经》81章用AI逐章拆解、逐层归纳成一座「思想金字塔」，并固化成可复用的AI技能；随后把得到「每天听本书」2016年的95本书全部转文字喂给AI按主
+- [Gemini Helium + Google Antigravity is INSANE!](189-Gemini-Helium-Google-Antigravity-is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者介绍 Google 新模型 Gemini Helium 在 Antigravity（应用、CLI 与 IDE 扩展）中的上线情况，强调它以更少输出 toke
+- [NEW Grok Bot Upgrades Are WILD! 🤯](190-NEW-Grok-Bot-Upgrades-Are-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 这条短视频快速列举 Grokbot 的新升级：一条聊天消息就能建网页应用并一键发布成链接，例程可在 Outlook 新邮件到达瞬间触发，机器人还能学会并保留技能
+- [Tibet Ke Upar Se Flights Kyun Nahi Guzarte? 3 Wajah](191-Tibet-Ke-Upar-Se-Flights-Kyun-Nahi-Guzarte-3-Wajah.md)（2026-12-21，追踪视频·Sir Kyun）— 视频解释航班为何绕开西藏上空：飞机飞得过去，难的是出事时降不下来——青藏高原平均海拔 4,500 米（14,800 英尺），而客舱失压后必须在乘客氧气耗尽前降到
+- [Into No Man's Land! Discovering Thousands of Ancient Buddhas！](192-Into-No-Man-s-Land-Discovering-Thousands-of-Ancient-Buddhas.md)（2026-12-21，追踪视频·江川枫·Maple）— 这条视频几乎没有口播解说：官方自动字幕只有零星人声（如「阿公阿公」「那個就是」「那麼難」和几声感叹）与多段[music]标记，语音识别也确认几乎无口播，全程以音
+- [Tibet Ke Upar Flight Kyun Nahi Jaati? Oxygen 12-22 Minute](193-Tibet-Ke-Upar-Flight-Kyun-Nahi-Jaati-Oxygen-12-22-Minute.md)（2026-12-21，追踪视频·Sir Kyun）— 这条印地语短视频解释飞机为何很少飞越西藏：飞机巡航约 35000 英尺、西藏高原平均约 15000 英尺，真正的问题不是山，而是客舱失压的紧急情况。氧气面罩只够
+- [免费VPN推荐！每月100GB免费流量，非限时试用！最高50Mbps，欧美节点，晚高峰4K实测不卡顿！](194-免费VPN推荐-每月100GB免费流量-非限时试用-最高50Mbps-欧美节点-晚高峰4K实测不卡顿.md)（2026-12-21，追踪视频·零号协议）— 作者实测一家海外云服务商的免费VPN：每月100GB流量、无需绑卡、限一台设备、单设备限速50Mbps，有欧洲和北美两个地区节点。晚高峰（近晚8点）实测播放Yo
+- [新手怎么选科学上网节点与VPN工具？热门VPN软件横评与排行](195-新手怎么选科学上网节点与VPN工具-热门VPN软件横评与排行.md)（2026-12-21，追踪视频·多伦多不多了）— 视频按需求帮新手选科学上网工具：只图方便、看视频刷网页可用机场，他只推荐自己用过的熊猫网络加速器，但强调机场不适合银行等敏感业务；更安全、适合长期用的是买服务器
+- [NEW Skydive Update is INSANE!](196-NEW-Skydive-Update-is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者介绍 OpenAI 的 Skydive（转写中也写作 Skyvern）更新：12 月 14 日先在 Mac 上线、12 月 18 日起 Windows 也可
+- [不要错过！SiteArche Host 免费主机，5GB 空间、每月 100GB 流量，还能搭建自己的图床，赶快领取！](197-不要错过-SiteArche-Host-免费主机-5GB-空间-每月-100GB-流量-还能搭建自己的图床-赶快领取.md)（2026-12-21，追踪视频·科技自习室）— 视频介绍免费虚拟主机 SiteArche：提供 5G 硬盘空间，官网称流量无限、但注册后面板显示每月 100G，并演示在其上搭建 EasyImages 图床的完
+- [【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付9美元低价VPS](198-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.md)（2026-12-21，追踪视频·Anqiqii）— 视频介绍十二月低价包年 VPS：先讲 CC 九周年庆活动推出 1 核到 18 核的 VPS，年付约 18.28 到 449.99，最低款为 1 核 1G、25G
+- [Gemini学生认证表单出不来/提示无法享受此优惠？别换号！30秒强行解锁 #Shorts](199-Gemini学生认证表单出不来-提示无法享受此优惠-别换号-30秒强行解锁-Shorts.md)（2026-12-21，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 这条 Shorts 讲 Gemini 学生认证表单空白、或弹出「无法享受此优惠」时不要换号、不要连点重试，用两步约 30 秒强行解锁：先无痕打开 Google 
+- [#DeClaude 退订潮与 Claude 封号红线：刚充 2 小时被封拒退怎么办？OAuth、on hold 与 4 个稳号习惯（2026-12）](200-DeClaude-退订潮与-Claude-封号红线-刚充-2-小时被封拒退怎么办-OAuth-on-hold-与-4-个.md)（2026-12-21，追踪视频·深空AI实测局）— 视频借 #DeClaude 退订潮切入，梳理 Anthropic 新规争议，并重点讲普通付费开发者刚充值就被封号、拒退的原因与自救路径。核心是两条红线（支持地区
+- [obsidian+AI，打造你的第二大脑，新手保姆级教程](201-obsidian-AI-打造你的第二大脑-新手保姆级教程.md)（2026-12-21，追踪视频·三少科技）— 这是一期 Obsidian+AI「第二大脑」新手保姆级教程，共 13 章：前半从零搭 Obsidian 工作台（双链、属性、模板、看板、网页剪藏），后半按 Ka
+- [OpenAI’s New GPT-6.3 Astra Worlds Is INSANE!](202-OpenAI-s-New-GPT-6-3-Astra-Worlds-Is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 OpenAI 的 GPT-6.3 Astra Worlds 72 小时挑战：用新模型 GPT-6.3 Astra 构建一个可探索的虚拟世界，录制 3 
+- [52 份周报，一句话交给 WorkBuddy 做成年终总结 PPT #Shorts](203-52-份周报-一句话交给-WorkBuddy-做成年终总结-PPT-Shorts.md)（2026-12-21，追踪视频·一万AI分享）— 这是一条 WorkBuddy 赞助的短视频实测，作者把 52 份周报交给 WorkBuddy 并选用 GPT-6.2-Astra 模型，一句话要求它按季度整理成
+- [（省480美金）我100%二次白嫖1整年谷歌AI Pro！反重力Antigravity+5TB，无需学生认证](204-省480美金-我100-二次白嫖1整年谷歌AI-Pro-反重力Antigravity-5TB-无需学生认证.md)（2026-12-21，追踪视频·萌祥种树）— 萌祥种树实操演示：谷歌向部分用户邮箱派发再送一整年 Google AI Pro 的续期福利，无需重新做学生认证，点击邮件中的 keep my plan 即可领取
+- [VishwaKit: JEE Main 2027 Rank Se College Tak, Bina Sign-Up](205-VishwaKit-JEE-Main-2027-Rank-Se-College-Tak-Bina-Sign-Up.md)（2026-12-21，追踪视频·Sir Kyun）— 这条短视频介绍 VishwaKit 工具站：可按 JEE 排名查可报的学院/专业，也集成了贷款 EMI 计算、GST 发票等工具，全部无需注册。视频强调工具在浏
+- [Grok Bot Just Got 10X Better!](206-Grok-Bot-Just-Got-10X-Better.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Grok Bot（与 Grok 聊天 App 不同，是有自己云端电脑、可操作浏览器和文件的 AI 助手）12 月 11-12 日的两项大更新：Poin
+- [Codex 接码收不到短信别白花钱！30秒自助退款+换美国实卡1秒收码 #Shorts](207-Codex-接码收不到短信别白花钱-30秒自助退款-换美国实卡1秒收码-Shorts.md)（2026-12-21，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 这条 Shorts 讲 Codex 接码收不到短信验证码时的自助处理办法，重点是避免白花钱。简介称满 2 分钟可先免费自助换号，仍不行可截 2 张图在 30 秒
+- [手里有U，圣诞袜里也是一笔U？不出金也能花 #Shorts](208-手里有U-圣诞袜里也是一笔U-不出金也能花-Shorts.md)（2026-12-21，追踪视频·VitoCard-VCC-USDT 虚拟卡）— 这条 Shorts 介绍一种不先出金、直接用手里的 U 消费的方式：将 U 充入 VISA 虚拟卡，结账时填写卡号即可，也无需绑定自己的银行卡。视频同时说明开卡
+- [USDT不出金能花吗？圣诞收到一笔U，1美元开张VISA虚拟卡](209-USDT不出金能花吗-圣诞收到一笔U-1美元开张VISA虚拟卡.md)（2026-12-21，追踪视频·VitoCard-VCC-USDT 虚拟卡）— 这条视频讲如何把手里的 USDT 不经出金、直接充进 VitoCard 的 VISA 虚拟卡里花，结账时填卡号即可，也不用绑自己的银行卡。它以圣诞收到一笔 U 
+- [THIS Google Flow Update Is INSANE!](210-THIS-Google-Flow-Update-Is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲解 Google Flow 接入 Gemini Omni 1.2 Flash（Flow 内显示为 Omni Flash 1.2）后的更新，并给出把故事做成
+- [0元白嫖全球WireGuard节点！大陆一键直连通了，访问GoogleYouTubeX 解锁ChatGPTGemini不用服务器 无限流量 永久免费｜Free VPN WireGuard](211-0元白嫖全球WireGuard节点-大陆一键直连通了-访问GoogleYouTubeX-解锁ChatGPTGemini不.md)（2026-12-21，追踪视频·科技共享）— 视频整理了 6 个公益免费 IPv6 隧道平台（按小白好用程度排序，资源在博客），实测演示了其中 3 个：注册创建隧道、复制 WireGuard 配置，粘贴到一
+- [9 WILD Things I Built With Claude! 🤯](212-9-WILD-Things-I-Built-With-Claude.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 作者倒数展示与自建仪表盘 Agent OS 相连的 9 个构建：从 Google AI Studio 生成预约工具、Hallmark 设计技能、Obsidian
+- [美区苹果礼品卡缺货，ChatGPT、Claude 和 Gemini 怎么续费？苹果官网原价买卡教程](213-美区苹果礼品卡缺货-ChatGPT-Claude-和-Gemini-怎么续费-苹果官网原价买卡教程.md)（2026-12-21，追踪视频·墨染）— 第三方美区苹果礼品卡缺货时，不必买溢价卡或囤余额，可直接在苹果美国官网原价自购 Email 电子礼品卡，再兑换到美区 Apple ID 续费 ChatGPT、C
+- [你身邊的人去滑雪，真的是去滑雪？滑雪圈到底有多亂｜麓安說261221](214-你身邊的人去滑雪-真的是去滑雪-滑雪圈到底有多亂-麓安說261221.md)（2026-12-21，追踪视频·麓安先生）— 麓安以新疆阿勒泰将军山光膀子“骑人滑雪”、教练抱滑摸腹肌等视频开场，猎奇讲述滑雪圈的暧昧乱象：腹肌陪滑官、公主抱下山、专陪阔太太的“雪少爷”、男女陪滑的私信与包
+- [领过0元Gemini Plus怎么转日区30元Pro？删掉它秒出720日元5TB+反重力！ #Shorts](215-领过0元Gemini-Plus怎么转日区30元Pro-删掉它秒出720日元5TB-反重力-Shorts.md)（2026-12-21，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 短视频讲解领过0元 Gemini Plus 的账号转日区30元 Pro 的关键一步：不要点1280日元套餐，需先在 Delete Services 删除 Goo
+- [Bank Account Number Ka Koi National Format Nahi Hai](216-Bank-Account-Number-Ka-Koi-National-Format-Nahi-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片指出印度银行账号没有全国统一格式：各银行自定结构、位数从 9 位到 18 位不等，且账号里没有校验位。因此输错一位也可能恰好是同银行他人的真实账号，N
+- [油管热搜词汇排行 第一期 12月21日](217-油管热搜词汇排行-第一期-12月21日.md)（2026-12-21，追踪视频·HAIRU 网络教室）— HAIRU 网络教室首期油管热搜词汇排行（12月21日）解读全球 YouTube 上升热搜前十一名：游戏、主播与电影预告占大半，但 Meta 的 MUSE 视频
+- [New Starnet Changes AI Agents FOREVER! 😱](218-New-Starnet-Changes-AI-Agents-FOREVER.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍开源工具 Starnet：把 AI Agent 变成住在像素空间站里的小角色，可实时观看它们走动、交谈和干活，每个角色都对应 Agent 的真实活动、没
+- [免费白嫖 Gemini Team 高级版！无限开 5X Business，Antigravity 模型全解锁爽蹬 Gemini Helium](219-免费白嫖-Gemini-Team-高级版-无限开-5X-Business-Antigravity-模型全解锁爽蹬-Gem.md)（2026-12-21，追踪视频·Teyir科技）— 演示利用 Google Workspace 后付费账单开通125美元/月的 Gemini Team Premium 并在 Antigravity 中使用5X额度
+- [Google Dropped ABSOLUTE Game Changing Updates! 🤯](220-Google-Dropped-ABSOLUTE-Game-Changing-Updates.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频汇总 Google 三项更新：Stitch 可一次性设计整站多页面并保持风格一致、改一处不牵动全局、品牌色与字体可全项目同步；Gemini Agent 不再
+- [【10.18美元包年VPS】最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？9美元包年VPS值值得买？VPN 15%循环折扣！](221-10-18美元包年VPS-最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-21，追踪视频·Anqiqii）— 该视频无口播解说：自动字幕全程只有背景音乐歌词碎片（“派对时间到”“我的嘴唇”“热浪”等）和零星“VPS/好的”，内容靠屏幕画面展示。按标题与简介，视频是年付 
+- [Codex 接码收不到验证码怎么办？30秒自助换号+投诉退款实拍（换5.2元美区实卡1秒过）](222-Codex-接码收不到验证码怎么办-30秒自助换号-投诉退款实拍-换5-2元美区实卡1秒过.md)（2026-12-21，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 实拍演示 Codex 登录绑定海外手机号收不到验证码时的处理：先等2分钟解锁免费自助换号，连换多次仍被虚拟号段拦截则截报错页与换号记录两张凭证图投诉退款，再改用
+- [22 December Maths Day Kyun Hai - Ramanujan Ka Janmadin India Mein Kyun Manaya Jata Hai](223-22-December-Maths-Day-Kyun-Hai---Ramanujan-Ka-Janmadin-India.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片解释印度 12 月 22 日全国数学日源于数学家斯里尼瓦萨·拉马努金（1887 年 12 月 22 日生于泰米尔纳德邦埃罗德）的生日。印度政府 201
+- [This 1.7B AI Model Runs RIGHT on Your Laptop! 😱](224-This-1-7B-AI-Model-Runs-RIGHT-on-Your-Laptop.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 1.7B 参数的本地小模型 MiniCoM2（基于 Liquid AI 的 LFM3 微调，文件仅 1GB 出头），可在普通笔记本甚至浏览器里本地运行
+- [美国手机号怎么申请？T-Mobile 美国原生手机卡｜Codex接码、Telegram注册实测｜大陆长期持有｜15刀转3刀保号攻略｜Wi-Fi Calling｜eSIM｜谛都山Didushan](225-美国手机号怎么申请-T-Mobile-美国原生手机卡-Codex接码-Telegram注册实测-大陆长期持有-15刀转3.md)（2026-12-21，追踪视频·谛都山Didushan）— 介绍在大陆长期持有美国手机号的 T-Mobile 原生卡（非 Ultra Mobile 等虚拟运营商）：官网在售最低 15 美元套餐（5GB 美国本土流量+无限
+- [Aapke PAN Ka Paanchva Character Aapke Naam Se Aata Hai](226-Aapke-PAN-Ka-Paanchva-Character-Aapke-Naam-Se-Aata-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片拆解印度 PAN 卡 10 个字符的含义：第 3 位表示持有人类型（个人/HUF/公司），第 5 位来自姓名（个人通常为姓氏首字母，但也可能是名字首字
+- [ChatGPT Just Got a MASSIVE Upgrade! 🤯](227-ChatGPT-Just-Got-a-MASSIVE-Upgrade.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲解 ChatGPT 12 月 14 日上线的重大升级：原先分开的 Chat 与 Work 两个标签合并为一个对话，从随口一问可直接长成网站、报告或演示文稿
+- [NEW GPT-Live Update is WILD! 🤯](228-NEW-GPT-Live-Update-is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 这条 29 秒短视频介绍 OpenAI 新的 GPT-Live 语音更新（字幕识别为 GPT-4 1.2）：它能在说话时同时聆听，用户中途插话也能顺势调整。已成
+- [Gemini 学生认证报错急救！表单出不来/无法享受此优惠/Plus转日区30元Pro全解（月底截止）](229-Gemini-学生认证报错急救-表单出不来-无法享受此优惠-Plus转日区30元Pro全解-月底截止.md)（2026-12-21，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 针对 Gemini 学生认证月底截止前的三类报错给出实拍解法：表单空白/地区拦截时用无痕窗口并检查 Google 推断地区、换纯净节点重提链接且不要反复点 Tr
+- [UID Token: Company Ko Aapka Aadhaar Number Milta Hi Nahi](230-UID-Token-Company-Ko-Aapka-Aadhaar-Number-Milta-Hi-Nahi.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片介绍 Aadhaar 的 UID Token：用 Aadhaar 向公司验证时，公司拿到的不是 Aadhaar 号码本身，而是按机构区分的专属 tok
+- [OpenAI's New Codex Update Is INSANE! 😱](231-OpenAI-s-New-Codex-Update-Is-INSANE.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 OpenAI 在 Mac 版 ChatGPT 应用内推出的 SkyDive（与 Codex 共享用量、非独立 Codex 应用）：AI 能实时看屏幕、
+- [How Accurate Are Smart Rings Really? The Science](232-How-Accurate-Are-Smart-Rings-Really-The-Science.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语长视频深挖智能戒指到底多准：以印度售价 39,900 卢比起、月费 599 的 Oura 为主线，追溯 NFC 戒指到健康戒指的历史，解释 PPG 测心率
+- [This NEW Perplexity Computer Update is CRAZY! 🔥](233-This-NEW-Perplexity-Computer-Update-is-CRAZY.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Perplexity Computer 的新编辑流程：AI 生成的 Word/Markdown 文档可直接在 Google Docs 里手动改，点 F
+- [GSTIN Ka Aakhri Character Calculate Hota Hai](234-GSTIN-Ka-Aakhri-Character-Calculate-Hota-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片拆解印度 GSTIN 的 15 位结构：前 2 位州代码、中间 10 位就是 PAN、其后是实体编号和默认的 Z，最后第 15 位是由前 14 位计算
+- [Liquid AI’s NEW d1.3 Update is CRAZY!](235-Liquid-AI-s-NEW-d1-3-Update-is-CRAZY.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频介绍 Liquid AI 的 d1.3 决策模型：它不写文本，而是在已知选项里做选择并给出 0-1 置信度，适合消息是否紧急、派给哪个团队、是否符合规范这类
+- [圣诞抽奖还没开奖，他家VPS先打折：德国EPYC年付$12起](236-圣诞抽奖还没开奖-他家VPS先打折-德国EPYC年付-12起.md)（2026-12-21，追踪视频·科技奶茶）— 科技奶茶介绍一家德国法兰克福 EPYC VPS 圣诞折扣：年付12美元起、4G内存25G盘万兆口款用码年付20美元，带独立 IPv4/IPv6 与月流量1T。商
+- [The Christmas Giveaway Isn't Drawn Yet, But This VPS Is Already $12/yr (Frankfurt EPYC)](237-The-Christmas-Giveaway-Isn-t-Drawn-Yet-But-This-VPS-Is-Alrea.md)（2026-12-21，追踪视频·科技奶茶）— 英文短片介绍法兰克福德国 EPYC VPS 促销：圣诞抽奖（12 月 25 日开奖）还没开，这家已先打折，年付 12 美元起，4GB 套餐用优惠券 20 美元/
+- [Aadhaar Ka Aakhri Ank Serial Number Nahi Hai](238-Aadhaar-Ka-Aakhri-Ank-Serial-Number-Nahi-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片说明 Aadhaar 12 位号码的最后一位不是流水号，而是由前 11 位经 Verhoeff 算法算出的校验位。随便写 12 位数字不会成为有效 A
+- [日区学生认证2.5 USDT 验证，30元/月开通日区Google AI Pro！畅用Gemini 4 helium Gemini 4 neon和Gemini 4 carbon⚡](239-日区学生认证2-5-USDT-验证-30元-月开通日区Google-AI-Pro-畅用Gemini-4-helium-G.md)（2026-12-21，追踪视频·Teyir科技）— 演示用 2.5 USDT 的 Telegram 机器人做日区学生认证：关键是不要自己点击验证链接，而是用 F12 脚本或越南人写的浏览器扩展提取链接后发给机器人
+- [Aapki Ring Neend Par Kitni Sahi Hai? 87% Ka Matlab](240-Aapki-Ring-Neend-Par-Kitni-Sahi-Hai-87-Ka-Matlab.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片用一项荟萃分析（26 篇文章、11 款指戴设备、2426 人）解读智能戒指睡眠数据的 87%：睡/醒判断总体准确率 87%，即约八分之一是错的；浅睡判
+- [Grok Bot AEO + Polar Rank Is WILD! 🤯](241-Grok-Bot-AEO-Polar-Rank-Is-WILD.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲 Grok Bot 通过 Polar Rank 连接器做 AEO（答案引擎优化）：在对话里用大白话就能查 ChatGPT/Claude/Perplexit
+- [Muse Video 2 实测：一句话批量生成 12 条带货视频，换人、换语言全自动 | TK电商INS带货视频批量教学](242-Muse-Video-2-实测-一句话批量生成-12-条带货视频-换人-换语言全自动-TK电商INS带货视频批量教学.md)（2026-12-21，追踪视频·氪學家）— 实测 Meta 12 月 16 日发布的视频生成模型 Muse Video 2，通过 Higgsfield 调用演示带货视频换人、换语言/音色，并用 MCP 让
+- [中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路特别套餐汇总zgo云 VPS 方案介绍 | 中国优化网络 + 高性能硬件 美国洛杉矶高性能VPS（季付$18/年付$45）](243-中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路特别套餐汇总zgo云-VPS-方案介绍-中国优化网络-高性能.md)（2026-12-21，追踪视频·Anqiqii）— 介绍 ZgoCloud 双十二中国优化线路特别套餐：德国 VPS 一核 AMD 高性能处理器、中国优化网络、月流量1TB 年付45美元，内存储存翻倍款流量2TB
+- [Har IFSC Code Ke Paanchve Sthan Par Zero Hota Hai](244-Har-IFSC-Code-Ke-Paanchve-Sthan-Par-Zero-Hota-Hai.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片指出印度 IFSC 代码（11 位）第 5 位永远是 0，这是 RBI 格式规则、为未来用途预留的位置。前 4 位代表银行、后 6 位代表支行，第 5
+- [Macchar Ka Katna Kyun Chhota Hai: Kharish Ka Kaam Kaun Karta Hai](245-Macchar-Ka-Katna-Kyun-Chhota-Hai-Kharish-Ka-Kaam-Kaun-Karta-.md)（2026-12-21，追踪视频·Sir Kyun）— 印地语短片纠正“蚊子咬人发痒”的认知：只有雌蚊为产卵需要血餐才用口器刺皮吸血，雄蚊不咬人。痒和包不是刺孔造成的，而是身体对雌蚊注入唾液的免疫反应，所以每个人反应
+- [MPChat 刷卡被风控？账单地址和 IP 不一致才是真凶 #MPChat #虚拟卡 #Shorts](246-MPChat-刷卡被风控-账单地址和-IP-不一致才是真凶-MPChat-虚拟卡-Shorts.md)（2026-12-21，追踪视频·ZAIHOUSE）— 短视频实测大陆身份证开的 MPChat 新加坡 Visa 可成功扣款 ChatGPT Plus 与 eBay，并提醒刷卡被风控的关键是账单地址与 IP 必须完全
+- [Gemini Notebook + Agent OS Changes Everything](247-Gemini-Notebook-Agent-OS-Changes-Everything.md)（2026-12-21，追踪视频·Julian Goldie SEO）— 视频讲 Gemini Notebook 新增的联网搜索开关：关掉时只依据自己上传的文件回答、可逐条核源，打开时引入外部来源补市场趋势与竞品视角；作者再把 Not
+- [重度 AI 用户有必要买三网优化吗？RackNerd、DMIT 和 Just My Socks 实测与选购](248-重度-AI-用户有必要买三网优化吗-RackNerd-DMIT-和-Just-My-Socks-实测与选购.md)（2026-12-21，追踪视频·赛博情报站）— 2026 年 12 月 20 日晚用中国联通宽带实测六条线路（DMIT 洛杉矶三网优化、两台 RackNerd 黑五机、Just My Socks 订阅），以重
+- [NEW OpenAI Updates are ABSURD! 😱](249-NEW-OpenAI-Updates-are-ABSURD.md)（2026-12-20，追踪视频·Julian Goldie SEO）— 视频汇总 OpenAI 近期更新，核心是 12 月 14 日 ChatGPT 把 Chat 与 Work 两标签合并为一个对话：先提问、再在同一聊天里让它建落地
+- [Codex 登录提示验证海外手机号？5.2元美区实卡1秒收码丝滑登录 #Shorts](250-Codex-登录提示验证海外手机号-5-2元美区实卡1秒收码丝滑登录-Shorts.md)（2026-12-20，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 短视频演示 Codex 登录提示验证海外手机号时用美区实卡接码：主力号选10.8元30天 AT&T 长效实卡可复接防二次验证，普通成品号用5.2元单次实卡；兑换
+- [ChatGPT Codex 接码登录教程：5.2元美国实卡1秒收码（主力号选10.8元长效 · 原速实录）](251-ChatGPT-Codex-接码登录教程-5-2元美国实卡1秒收码-主力号选10-8元长效-原速实录.md)（2026-12-20，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 原速实录从零登录 ChatGPT 并用美国实卡接码进入 Codex 工作台的全过程：邮箱注册后在手机验证环节购买接码卡密，兑换出美国实体卡号码，约一秒收到六位短
+- [ISI Mark: Licence Number Kaise Check Karein](252-ISI-Mark-Licence-Number-Kaise-Check-Karein.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲解印度 ISI 标志的本质：它不是「产品最佳」的保证，而是一张许可证，且许可证不属于整个品牌，而是绑定某个印度标准（Indian S
+- [UPI Lite: ₹1,000 Tak Bina PIN, Wallet Limit ₹5,000](253-UPI-Lite-1-000-Tak-Bina-PIN-Wallet-Limit-5-000.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语介绍印度 UPI Lite 小额免密支付：为解决小额付款每次输 PIN 太麻烦、人们宁愿用现金的问题而设。据政府新闻稿，UPI Lit
+- [【Reloc虚拟定位 第3期】Reloc v1.0.9R69 加强稳定版！支持 iOS 16–27.3 长短距离定位 + 共享快捷指令自动化续签](254-Reloc虚拟定位-第3期-Reloc-v1-0-9R69-加强稳定版-支持-iOS-16-27-3-长短距离定位-共享.md)（2026-12-20，追踪视频·我爱研究.ILovestudy）— Reloc 虚拟定位第3期：发布 v1.0.9R69 加强稳定版（支持 iOS 16–27.3，长短距离定位），讲解新增的地图指南针、高德/苹果/谷歌地图分享定
+- [永久免费原生节点，流量无限！Muse 一句话部署 Cloudflare + cfnew + VPNGate 链式代理：免费域名托管与 Clash 前置/后置实测](255-永久免费原生节点-流量无限-Muse-一句话部署-Cloudflare-cfnew-VPNGate-链式代理-免费域名托.md)（2026-12-20，追踪视频·AI 玩家 Kevin）— Kevin 演示用一句话提示词让 Muse 自动部署 cfnew + VPNGate 两个开源项目到 Cloudflare：先在 DNSHE 申请免费域名（如 
+- [Number Plate Kaise Padhein? State, RTO Aur BH Series Ka Matlab](256-Number-Plate-Kaise-Padhein-State-RTO-Aur-BH-Series-Ka-Matlab.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语教读印度车牌：普通车牌由邦代码（前两字母，如 GJ 古吉拉特、MH 马哈拉施特拉）、RTO 代码（接下来两位数字，表示在哪个 RTO 
+- [全世界都能用，唯独 Claude 不行！anthropic 为何若众怒，一期看懂](257-全世界都能用-唯独-Claude-不行-anthropic-为何若众怒-一期看懂.md)（2026-12-20，追踪视频·三少科技）— 三少科技复盘 Anthropic 12 月 18 日宣布下一代 Opus 起封锁大模型预训练相关研究（数据、tokenization、架构、训练调参、scali
+- [Learn a Language in Small Pieces | Muse Use Cases Lesson 25](258-Learn-a-Language-in-Small-Pieces-Muse-Use-Cases-Lesson-25.md)（2026-12-20，追踪视频·Learn Muse）— Learn Muse 第 25 课讲如何用 Muse 以「小块」学语言：语言学习失败通常不是努力问题，而是单位错了——孤立背单词只能识别、不能回忆。替代方案是每
+- [【闺蜜High】出来约要守规矩🤫闺蜜YP经验分享来了](259-闺蜜High-出来约要守规矩-闺蜜YP经验分享来了.md)（2026-12-20，追踪视频·束梦闺蜜私房SHOW）— 束梦闺蜜私房SHOW 的佳欣与竹子聊约炮（YP）的「规矩」，围绕三要素展开：第一是「活好」——见面前先验货，竹子分享用线上语音（phone sex）计时测对方持
+- [claude 最新，十大实用功能，一期看懂](260-claude-最新-十大实用功能-一期看懂.md)（2026-12-20，追踪视频·三少科技）— 三少科技盘点 Claude 12 月 9–18 日十天内推出的十余项新功能，挑出十大实用功能加一个隐藏彩蛋，逐个讲清适用套餐、开关位置、亮点与坑：QuickWr
+- [$1.99/mo Unmetered KVM Revisit: The Free Month Deal Is Gone - Still Worth It?](261-1-99-mo-Unmetered-KVM-Revisit-The-Free-Month-Deal-Is-Gone---.md)（2026-12-20，追踪视频·科技奶茶）— 科技奶茶（VPS deals daily）回访 Private Bites 达拉斯预算 VPS：此前年付送 1 个月的活动已结束，核查 $1.99/月不限流量 
+- [$1.99/月的不限流量KVM回访：送1个月活动没了？年付还值不值](262-1-99-月的不限流量KVM回访-送1个月活动没了-年付还值不值.md)（2026-12-20，追踪视频·科技奶茶）— 回访此前介绍过的达拉斯不限流量 KVM 小鸡，核查年付送一个月活动是否还在，并用两分钟讲清价格与配置：月付1.99美元、年付18.99美元，1核512MB内存、
+- [Tax UPI Se Bharne Par Limit ₹5 Lakh: Kya Badla](263-Tax-UPI-Se-Bharne-Par-Limit-5-Lakh-Kya-Badla.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语说明印度 UPI 缴税限额上调：据政府新闻稿，缴税的 UPI 单笔限额从 ₹1 lakh 提高到 ₹5 lakh（视频开头口播亦提到 
+- [ChatGPT / Codex 额度没空却一直模型繁忙（529 / at capacity）？换号秒回与疑似降智恢复 3 类分型排障（2026-12）](264-ChatGPT-Codex-额度没空却一直模型繁忙-529-at-capacity-换号秒回与疑似降智恢复-3-类分型排.md)（2026-12-20，追踪视频·深空AI实测局）— 深空AI实测局把 ChatGPT/Codex「额度没空却一直模型繁忙（529 / at capacity）」分成 3 类排障：假繁忙（社区观察约 25%，网页端
+- [无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己写爬虫｜TMS 本地部署教程](265-无审查大模型有多猛-我让它和-GPT-同题写小说-再让它自己写爬虫-TMS-本地部署教程.md)（2026-12-20，追踪视频·站长三月）— 教程演示在自己电脑上通过 TMS 软件中心安装无审查大模型（三月 Agent 本地模型），并用两个案例对比云端 GPT：同一条成人小说提示词 GPT 直接拒绝，
+- [家家院里挖个水窖，一窖雨水全家喝一年，这也是中国农村 #shorts](266-家家院里挖个水窖-一窖雨水全家喝一年-这也是中国农村-shorts.md)（2026-12-20，追踪视频·麓安先生）— 短视频以李子柒收集雪水焖鱼的视频作引子，对比甘肃会宁农村收集雨雪水的原因并非美食，而是缺水：家家在院里挖水窖，下雨时把雨水引进去储存，供一家人喝一年。视频提到村
+- [skydive 太强了，20 种神级玩法，网友们都玩出了哪些花样？](267-skydive-太强了-20-种神级玩法-网友们都玩出了哪些花样.md)（2026-12-20，追踪视频·三少科技）— 三少科技盘点 ChatGPT 桌面版语音操控电脑功能（转写稿中称 Skyvern/Skydive，12 月 19 日凌晨推送 Windows Plus 与 Bu
+- [Ayushman Card Par 5 Lakh? Kya Cover Hota Hai Aur Kya Nahi](268-Ayushman-Card-Par-5-Lakh-Kya-Cover-Hota-Hai-Aur-Kya-Nahi.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲清印度 Ayushman 卡（PM-JAY）上「5 lakh」的含义：每户每年 ₹5 lakh，用于二级/三级住院治疗（大病与手术）
+- [Meta 突然放大招！Muse Glimmer 1.5 深夜发布，越狱无审查！30B 参数击败 Qwen4？本地部署实测来了！| 零度解说](269-Meta-突然放大招-Muse-Glimmer-1-5-深夜发布-越狱无审查-30B-参数击败-Qwen4-本地部署实测.md)（2026-12-20，追踪视频·零度解说）— 零度解说实测 Meta 深夜发布的开源模型 Muse Glimmer 1.5 30B 及其无审查越狱版，称其在 17 项基准中 16 项击败 Qwen 35B 
+- [Google Ads 昨天停投，今天扣了 30 美元？先查两个日期](270-Google-Ads-昨天停投-今天扣了-30-美元-先查两个日期.md)（2026-12-20，追踪视频·VitoCard-VCC-USDT 虚拟卡）— 视频针对 Google Ads 昨天停投、今天仍扣了 30 美元的疑问，提示先核对两个日期。内容通过一笔示例账单，区分扣款日与广告费发生日，并附官方排查链接供进
+- [【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月特价美国大带宽VPS特价VPS黑五超高性价比VPS最低年付9美元低价VPS](271-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.md)（2026-12-20，追踪视频·Anqiqii）— 介绍2026年仍在售的低价包年VPS，最低年付8.8美元、不少套餐仍在10美元左右，但地区只有纽约和洛杉矶。视频还提到CC九周年庆VPS及已涨价的Roccone
+- [【2026最新】NAS从零搭建你的本地AI知识库AnythingLLM，构建你的AI第二大脑，从openclaw、codex、claude code随时调用、保存，成长型大脑，越用越聪明#一瓶奶油](272-2026最新-NAS从零搭建你的本地AI知识库AnythingLLM-构建你的AI第二大脑-从openclaw-code.md)（2026-12-20，追踪视频·一瓶奶油）— 一瓶奶油演示在 NAS（或软路由）上从零部署 AnythingLLM 本地 AI 知识库，把使用习惯、问题与解决办法存到本地，避免大模型遗忘、重复浪费 toke
+- [Argus 任务管理器，1 人+AI ，两个月，28k star，上手实测](273-Argus-任务管理器-1-人-AI-两个月-28k-star-上手实测.md)（2026-12-20，追踪视频·三少科技）— 三少科技实测开源 Windows 任务管理器 Argus：1 人与 AI 协作两个多月、开源不久已超 2.6 万 star，核心用 Rust 直读 Window
+- [一招搜到心坎里！TG老司机都在用的高级搜索技巧 | 神马搜索机器人实测与防骗](274-一招搜到心坎里-TG老司机都在用的高级搜索技巧-神马搜索机器人实测与防骗.md)（2026-12-20，追踪视频·疯狂赚钱实验室）— 视频以老牌机器人「神马搜索」实测演示 Telegram 的高效搜索法：搜索机器人不懂自然语言、只做关键词机械拆分，要删掉废话只留核心词，再按分类、时长和成员数筛
+- [A 40 g Packet Is Not 100 g](275-A-40-g-Packet-Is-Not-100-g.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲解食品包装营养标签的常见误读：包装上写的“每 100 克”只是为方便比较两个包装而定的固定参照，并不等于你手里这包就是 100 克，
+- [【10.18美元包年VPS】最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？10美元包年VPS值值得买？VPN 15%循环折扣！](276-10-18美元包年VPS-最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-20，追踪视频·Anqiqii）— 介绍美国地区10美元左右包年、Gbps级别的2026年VPS套餐，并实测中国大陆三网IPv4/IPv6在白天与晚高峰的访问情况。结论是电信整体最稳，联通IPv4
+- [2026年AI大逃杀！5款颠覆行业，5款明星AI跌落神坛！](277-2026年AI大逃杀-5款颠覆行业-5款明星AI跌落神坛.md)（2026-12-20，追踪视频·薛定谔船长）— 薛定谔船长以红黑榜形式盘点2026年AI大逃杀：Sora、remove.bg、腾讯QClaw、Character.AI、ChatGPT Atlas相继停服或破产
+- [Bina Internet UPI: 123Pay Aur ₹10,000 Ki Limit](278-Bina-Internet-UPI-123Pay-Aur-10-000-Ki-Limit.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语介绍印度的 UPI 123Pay：没有智能手机、没有互联网，也能用功能机打电话完成 UPI 付款。据政府新闻稿，其单笔交易限额已提高到
+- [Solid 英国虚拟Visa卡保姆级教程｜0开卡费｜中国护照可开｜3%返现+6%年化｜支持Apple Pay｜订阅ChatGPT/Claude｜星环无限](279-Solid-英国虚拟Visa卡保姆级教程-0开卡费-中国护照可开-3-返现-6-年化-支持Apple-Pay-订阅Cha.md)（2026-12-20，追踪视频·星环无限「Rinfinity」）— 星环无限保姆级演示 Solid 英国虚拟 Visa 卡开卡：0开卡费、0月费年费，链上自托管，支持 Apple Pay/Google Pay，日常消费最低返现3
+- [ChatGPT Skydive 开放 Plus 免费试用，还值得花 100 美元升 Pro 吗？Mac 实测对比 Gemini](280-ChatGPT-Skydive-开放-Plus-免费试用-还值得花-100-美元升-Pro-吗-Mac-实测对比-Gem.md)（2026-12-20，追踪视频·墨染）— 墨染实测 ChatGPT Skydive 向 Plus 开放的每周 60 分钟免费试用（至 2027 年 1 月 2 日，并登陆 Windows），在 Mac 
+- [美股全线反弹，纳指100定投选哪只？QQQ、QQQM、QNDX 全面对比| 新手必看](281-美股全线反弹-纳指100定投选哪只-QQQ-QQQM-QNDX-全面对比-新手必看.md)（2026-12-20，追踪视频·Jason 投资笔记）— 美股强势反弹、科技股收复失地之际，Jason 对比定投纳指100的三只ETF：QQQ、QQQM 与今年6月 State Street 新推出的 QNDX。三者跟
+- [永久“白嫖”谷歌云服务器 | 全网最详细教程 | 创建永久免费VPS | 搭建科学上网 | 避免反撸扣费 | 每月200G流量 | 谷歌云用户避坑指南](282-永久-白嫖-谷歌云服务器-全网最详细教程-创建永久免费VPS-搭建科学上网-避免反撸扣费-每月200G流量-谷歌云用户避.md)（2026-12-20，追踪视频·SofM Blog）— 作者破天演示按谷歌云官方免费层政策开一台永久免费 VPS，并顺便用新用户 90 天 300 美元试用赠金建一台付费 VPS 搭建代理节点。内容覆盖注册绑卡与验卡
+- [Why Indian Railway Tickets Stay Cheap: Who Pays the Rest](283-Why-Indian-Railway-Tickets-Stay-Cheap-Who-Pays-the-Rest.md)（2026-12-20，追踪视频·Sir Kyun）— 印度铁路客票为何便宜：官方数据显示提供客运服务的成本为100卢比时，票价平均只收57卢比，约43%是补贴（2024-25年约60239亿卢比）。视频用议会答复、
+- [中國禁的不是聖誕節，是你高興的權利｜麓安說261220](284-中國禁的不是聖誕節-是你高興的權利-麓安說261220.md)（2026-12-20，追踪视频·麓安先生）— 麓安以2008年重庆平安夜的满街热闹与近年上海圣诞老人被带进派出所、各地拆圣诞树、高校禁圣诞头像等对照开篇，追溯圣诞节在中国从“喜迎双旦”、平安果等本土化狂欢，
+- [16 我让AI接管了我的电脑，结果一塌糊涂，类似skydive复刻软件的使用记录](285-16-我让AI接管了我的电脑-结果一塌糊涂-类似skydive复刻软件的使用记录.md)（2026-12-20，追踪视频·HAIRU 网络教室）— 作者实测 Skydive 的开源平替：先用走截图路线的 Freefall，分别接 DeepSeek API 和 LM Studio 本地模型，文字指令能开记事本
+- [UAN Ke 12 Digits Kya Batate Hain](286-UAN-Ke-12-Digits-Kya-Batate-Hain.md)（2026-12-20，追踪视频·Sir Kyun）— 视频用印地语讲解印度 UAN（Universal Account Number，通用账户号）的12位数字意味着什么：它由 EPFO 分配、与当前有效的 PF（公
+- [谷歌账号的3个地区，你真的分得清吗？ #chatgpt #google  #claude](287-谷歌账号的3个地区-你真的分得清吗-chatgpt-google-claude.md)（2026-12-20，追踪视频·星环无限「Rinfinity」）— 有美国IP、Play商店也设为美国，谷歌账号却仍显示中国，是因为一个账号有三个互不联动的地区：账号关联地区、Play商店地区、付款资料地区。视频逐个讲清各自在哪
+- [TAN Number Kya Hota Hai? 10 Characters Ka Matlab](288-TAN-Number-Kya-Hota-Hai-10-Characters-Ka-Matlab.md)（2026-12-20，追踪视频·Sir Kyun）— 视频用印地语讲解印度 TAN（Tax Collection Account Number，税务征收账户号）是什么：它是由所得税部门签发的10位字母数字编号，凡是
+- [Token自由免费爽蹬Gemini 4 5倍AI容量！Gemini Team 高级版解锁Neon、Carbon、Helium、Hydrogen与Orchestrator](289-Token自由免费爽蹬Gemini-4-5倍AI容量-Gemini-Team-高级版解锁Neon-Carbon-Heli.md)（2026-12-20，追踪视频·Teyir科技）— Teyir科技演示利用 Google 后付费账单的出账规则开通 Gemini Team 高级版（125 美元/月、5 倍 AI 容量）：需要自有域名邮箱和一张 
+- [PRAN Number Kya Hai Aur Job Badalne Par Kya Hota Hai](290-PRAN-Number-Kya-Hai-Aur-Job-Badalne-Par-Kya-Hota-Hai.md)（2026-12-20，追踪视频·Sir Kyun）— 视频用印地语解释 PRAN（Permanent Retirement Account Number，永久退休账户号）是印度 NPS 国家养老金系统里换工作也不变
+- [跨境汇款神器，直达微信支付宝！Taptap Send 开户保姆级全攻略｜英国本地收款账户｜Visa卡刷多币种余额｜境外刷卡免外币交易费｜可汇往 80+个国家和地区 | 手把手实操演示一个视频讲清楚！](291-跨境汇款神器-直达微信支付宝-Taptap-Send-开户保姆级全攻略-英国本地收款账户-Visa卡刷多币种余额-境外刷.md)（2026-12-20，追踪视频·Hush爬坡记）— Hush爬坡记实测 Taptap Send 英国账户全流程：它已从跨境汇款工具扩展为多币种钱包加 Visa 借记卡，符合条件可获英国本地收款账号、Sort Co
+- [Aadhaar Ki Jagah VID Deni Chahiye: 16 Digits Ka Number](292-Aadhaar-Ki-Jagah-VID-Deni-Chahiye-16-Digits-Ka-Number.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲解印度 Aadhaar 的虚拟 ID（VID）：不必处处提供 Aadhaar 号，可改用 16 位、可撤销的 VID 代替。VID 
+- [我100%无限注册ChatGPT！白嫖无限会员Token额度，不接码、不封号！](293-我100-无限注册ChatGPT-白嫖无限会员Token额度-不接码-不封号.md)（2026-12-20，追踪视频·萌祥种树）— 萌祥种树演示不接码、不绑手机号批量注册 ChatGPT 的方法：用 AdsPower 指纹浏览器配动态住宅 IP，再用自建的免费域名邮箱收验证码，实测全程未触发
+- [CKYC Number: Bank Aapki KYC Ek Registry Mein Kyun Bhejta Hai](294-CKYC-Number-Bank-Aapki-KYC-Ek-Registry-Mein-Kyun-Bhejta-Hai.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用印地语解释印度 CKYC（中央 KYC 登记）号码：每个新客户记录会生成一个 14 位唯一 KYC 标识，KYC 集中登记后其他银行可查阅。
+- [VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需$12.88大带宽1Gbps带宽超高性价比VPS特价ipv4/6双栈超高性价比云服务器包年美国高速VPS racknerd](295-VPS流量翻倍与ipv6地址申请移动用户必备2026年双十二美国VPS包年仅需-12-88大带宽1Gbps带宽超高性价比.md)（2026-12-20，追踪视频·Anqiqii）— 介绍 RackNerd 双十二美国 VPS 并演示下单流程，重点讲两个隐藏福利：流量翻倍和 IPv6 地址申请。以2GB KVM 套餐年付35.99美元为例，演
+- [2.8 km wide at its neck: the Strait of Malacca carries a fifth of sea trade](296-2-8-km-wide-at-its-neck-the-Strait-of-Malacca-carries-a-fift.md)（2026-12-20，追踪视频·Sir Kyun）— Sir Kyun 用英文短片讲马六甲海峡的战略重要性：这条印度尼西亚与马来西亚之间长 800 公里的水道最窄处菲利普水道仅 2.8 公里，却承载约 22% 的全
+- [全流程逐幀講解，藤校白富美長期關系如何保持，全程約會講解｜IQ滿分｜白富美｜建立吸引｜全流程講解｜約會講解｜](297-全流程逐幀講解-藤校白富美長期關系如何保持-全程約會講解-IQ滿分-白富美-建立吸引-全流程講解-約會講解.md)（2026-12-20，追踪视频·Ricky情感）— Ricky 带学员逐帧讲解与一位 IQ145、美国藤校毕业女生第三次见面（第二次吃饭）的全流程约会实录，重点不在话术而在状态与带领：见面像老朋友一样不过度给注意
+- [7 家三网优化 VPS 横评｜电信、联通、移动各选哪两款？附晚高峰数据、换 IP 和退款时限](298-7-家三网优化-VPS-横评-电信-联通-移动各选哪两款-附晚高峰数据-换-IP-和退款时限.md)（2026-12-20，追踪视频·赛博情报站）— 赛博情报站按电信、联通、移动三网和预算横评 7 家精品线路 VPS（六六云、索隆云、丽萨主机、DMIT、Nosla、HostDare、搬瓦工），用网友晚高峰实测
+- [Seedance 2.6登场！四大AI视频模型真实测评 Seedance 2.6 vs kling4.5 vs HappyWan vs Muse Video 2！年底最强AI视频模型巅峰对决](299-Seedance-2-6登场-四大AI视频模型真实测评-Seedance-2-6-vs-kling4-5-vs-Happ.md)（2026-12-19，追踪视频·氪學家）— 氪學家在 Higgsfield 平台用相同提示词与素材，对比刚发布的 Seedance 2.6 与 Kling 4.5、阿里 HappyWan、Meta Mus
+- [海外刷卡总被拒？大陆身份证直开 MPChat 新加坡 Visa 卡，eBay ChatGPT 实测付通 #MPChat #虚拟卡 #Shorts](300-海外刷卡总被拒-大陆身份证直开-MPChat-新加坡-Visa-卡-eBay-ChatGPT-实测付通-MPChat-虚.md)（2026-12-19，追踪视频·ZAIHOUSE）— 这条 30 秒 Shorts 推广 MPChat 云影卡——一张新加坡 Visa 虚拟卡，主打不用境外账户、不用翻墙，大陆身份证加 86 手机号即可开卡。作者称
+- [417 Indus Signs, and Nobody Can Read Them](301-417-Indus-Signs-and-Nobody-Can-Read-Them.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频指出印度河文字至今未被破译：Mahadevan 1977年清单列了417个符号，其中只有5个有 Mahadevan 或 Parpola 提出的读法，其
+- [India's 1,000 km Quantum Link: Claimed, Not Shown](302-India-s-1-000-km-Quantum-Link-Claimed-Not-Shown.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频质疑印度政府宣称已建成1000公里量子安全链路的说法，指出它在国家量子任务（National Quantum Mission）自己的文件、试验报告和地
+- [Walmart+ and Sam's Club: $120. Prime: $139. Which One Earns It? | Learn Muse Special](303-Walmart-and-Sam-s-Club-120-Prime-139-Which-One-Earns-It-Lear.md)（2026-12-19，追踪视频·Learn Muse）— 视频用一个四口之家的示例购物篮，公开比价120美元/年的 Walmart+ 与 Sam's Club Plus 捆绑会员和139美元/年的 Amazon Pri
+- [张海如eplan视频教程高清重制版（下）](304-张海如eplan视频教程高清重制版-下.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 这是张海如 EPLAN 教程下半部分合集，从电位、信号、网络、连接的概念与符号管理讲起，演示符号库新建、符号绘制与变量、导出备份，再讲 3D 宏制作、ProPa
+- [Cm kamal yojna ye baat jarur yaad rakna  #kamalyojana #cm #register #important #cmkamalyojana2026](305-Cm-kamal-yojna-ye-baat-jarur-yaad-rakna-kamalyojana-cm-regis.md)（2026-12-19，追踪视频·Cloud Skills Matrix）— 这条42秒的印地语短视频提醒：即使填了 CM Kamal Yojana（कमल योजना）的表格，20,000卢比也可能到不了账，因为款项是通过 Aadhaa
+- [Bank Statement Mein Kya Likha Hota Hai? NEFT, IMPS, POS Codes Ka Matlab](306-Bank-Statement-Mein-Kya-Likha-Hota-Hai-NEFT-IMPS-POS-Codes-K.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频逐个拆解印度银行对账单上常见的 NEFT、IMPS、ECS/NACH、POS 和 ATM WDL 代码，说明它们分别代表哪种资金通道。看点在于用 RB
+- [Aadhaar Update Free Hai Ya Paid? UIDAI Ka Charge Chart 2026](307-Aadhaar-Update-Free-Hai-Ya-Paid-UIDAI-Ka-Charge-Chart-2026.md)（2026-12-19，追踪视频·Sir Kyun）— 这条短视频回答印度 Aadhaar 更新到底免费还是收费，按生物识别、人口信息和证件三类更新逐项报出 UIDAI 的收费标准。看点是把免费情形与期限讲得很具体：
+- [GPT-Live-1.2 Sees You Live: 41 Voices, 5 Cents a Minute | Learn Muse Special](308-GPT-Live-1-2-Sees-You-Live-41-Voices-5-Cents-a-Minute-Learn-.md)（2026-12-19，追踪视频·Learn Muse）— 视频解读 OpenAI 12月18日发布的 GPT-Live-1.2：全双工语音模型可同时听、说、看，为 ChatGPT 语音带来实时视频与屏幕共享，成为 Pl
+- [VishwaAI — 29 Free AI Models, Ek Hi Jagah | Namaste Vishwa](309-VishwaAI-29-Free-AI-Models-Ek-Hi-Jagah-Namaste-Vishwa.md)（2026-12-19，追踪视频·Sir Kyun）— 35秒短片推广 VishwaAI：以“打开的书与升起的太阳”标志象征知识的新黎明，宣称29个AI模型全部免费、汇聚一处。覆盖写作、学习、编程与生图，号称无限制、
+- [Plan a Day Out Without 20 Tabs | Muse Use Cases Lesson 24](310-Plan-a-Day-Out-Without-20-Tabs-Muse-Use-Cases-Lesson-24.md)（2026-12-19，追踪视频·Learn Muse）— Muse 用例课第24讲：用虚构小镇 Riverbend 的周六一日游（5站、9点后出发、17:30前回家、预算$140、15点后可能下雨）演示不用开20个标签
+- [太全了！24 国公益免费 WireGuard 节点全汇总：台/港/日/美/英任选，无限原生 IP 解 AI/Telegram 实测！支持v2rayn/clash/小火煎/#WireGuard](311-太全了-24-国公益免费-WireGuard-节点全汇总-台-港-日-美-英任选-无限原生-IP-解-AI-Telegr.md)（2026-12-19，追踪视频·小何爱分享）— 视频实测多款免费公益 IPv6 隧道/WireGuard 节点，重点演示台湾节点（纯净度约4%）和英/波/美节点在电脑 V2RayN、Clash、WireGua
+- [Codex 报错 400 / 401 / 429 一次排清！3 倍效率为何仍撞 5h 窗口？重置时间真相 + 辟谣 .codexignore（2026-12）](312-Codex-报错-400-401-429-一次排清-3-倍效率为何仍撞-5h-窗口-重置时间真相-辟谣-codexign.md)（2026-12-19，追踪视频·深空AI实测局）— 视频解释 GPT-6.3 Astra 效率提升3倍后仍撞 Codex 429 的原因：Plus 的5小时滚动窗口与周限额是网页推理、生图、语音与本地 Codex
+- [Why Your Fridge Says 5 Star: 365 Days](313-Why-Your-Fridge-Says-5-Star-365-Days.md)（2026-12-19，追踪视频·Sir Kyun）— 58秒印地语短片解释冰箱五星贴纸的由来：星级只由一个数字决定——年耗电量，即日耗电×365÷1000得到的年用电单位数。关键是达标门槛随冰箱容量增大而提高，所以
+- [免费全球住宅IP白嫖，一台VPS快速部署筋斗云，指纹浏览器一窗一IP](314-免费全球住宅IP白嫖-一台VPS快速部署筋斗云-指纹浏览器一窗一IP.md)（2026-12-19，追踪视频·八戒哥科技）— 22秒 Shorts 预告：一台VPS快速部署筋斗云，几分钟开出六个、最多八个住宅IP代理，供指纹浏览器一窗一IP、互不干扰。完整部署教程指向主页第一条视频（简
+- [马斯克：ai 奇点已至，关乎钱包和未来，一期看懂](315-马斯克-ai-奇点已至-关乎钱包和未来-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技解读马斯克与 Tim Pool 94分钟访谈：以视频所称黎曼猜想被AI攻克为引，称奇点不是将至而是已在其中，超级智能如“超音速海啸”；但数字世界快、原子
+- [跨境支付通支持澳门了！内地银行0手续费秒转澳门蚂蚁银行实测｜附过数易登记与资金回流攻略](316-跨境支付通支持澳门了-内地银行0手续费秒转澳门蚂蚁银行实测-附过数易登记与资金回流攻略.md)（2026-12-19，追踪视频·Seven科技生活）— 2026年12月14日后内地与澳门跨境支付通正式上线，视频讲解南向/北向身份要求、首批银行、币种与时段，并实操用中国银行手机银行零手续费实时转账到澳门蚂蚁银行。
+- [23%：捏捏乐的达标率，9块9的爬行垫却卖得最好 #shorts](317-23-捏捏乐的达标率-9块9的爬行垫却卖得最好-shorts.md)（2026-12-19，追踪视频·麓安先生）— 34秒 Shorts 警示捏捏乐等软胶玩具拆包刺鼻味来自甲醛等挥发性有机物，而现行玩具国标并无挥发性有机物限值，统计达标率仅23%且多为出口版。并以泡沫爬行垫对
+- [Ramcharitmanas Bal Kand 1.3: A crow turns cuckoo](318-Ramcharitmanas-Bal-Kand-1-3-A-crow-turns-cuckoo.md)（2026-12-19，追踪视频·Sir Kyun）— 《罗摩功行录·童年篇》1.3 逐句诵读加印地语释义，主题是圣会（satsang）的伟力：沐浴之果立现，乌鸦变杜鹃、白鹭变天鹅，不必惊奇。瓦尔米基、那罗陀、阿迦斯
+- [codex + story-studio，短视频制作，完整实测教程](319-codex-story-studio-短视频制作-完整实测教程.md)（2026-12-19，追踪视频·三少科技）— 三少科技完整实测开源工具 StoryStudio 与 Codex 配合制作历史类短视频的全流程：从选题、钩子、800字脚本、MiniMax配音，到批量生成20张
+- [從慘不忍睹到電影畫質！最新ChatGPT 6.3從零做出4K九份雨夜｜保姆級全流程 EP40](320-從慘不忍睹到電影畫質-最新ChatGPT-6-3從零做出4K九份雨夜-保姆級全流程-EP40.md)（2026-12-19，追踪视频·婁哥教你學 AI | Lou Teaches AI）— 保姆级全流程演示用 ChatGPT 6.3 + Codex + Blender 从零做出九份老街雨夜的电影感短片：直接用提示词生成效果惨不忍睹，改走代码驱动三维
+- [一台免费VPS白嫖8个住宅IP代理？指纹浏览器一窗一IP，小白轻松部署筋斗云V2](321-一台免费VPS白嫖8个住宅IP代理-指纹浏览器一窗一IP-小白轻松部署筋斗云V2.md)（2026-12-19，追踪视频·八戒哥科技）— 八戒哥演示开源项目「筋斗云 V2」：在一台 1 核 1G 的免费 VPS（如甲骨文）上部署，从 VPN Gate 志愿者节点池挑住宅节点，最多开出 8 个不同国
+- [Google Gemini 学生认证最新教程：日区5TB Pro 2分钟实测！国内信用卡可绑 + 唯一付款资料避坑（支持反重力）](322-Google-Gemini-学生认证最新教程-日区5TB-Pro-2分钟实测-国内信用卡可绑-唯一付款资料避坑-支持反重.md)（2026-12-19，追踪视频·路飞AI LufeiAI - AI实操与避坑指南）— 实录中国地区 Google 账号两分钟通过 Gemini Pro 学生认证并订阅日区 5TB 方案：复制验证表单完整链接提交资格核验，约两分钟通过后切换日本 I
+- [真家宽机场推荐！节点干净、速度快又稳定？高性价比全球线路实测，不限用户数、不限时流量！4k机场推荐！](323-真家宽机场推荐-节点干净-速度快又稳定-高性价比全球线路实测-不限用户数-不限时流量-4k机场推荐.md)（2026-12-19，追踪视频·影享者YingJoy）— 影享者YingJoy 推荐一家运营约五年的老机场，主打香港、日本、台湾等地的家宽节点及新加坡、美国 PRO 专线，称节点 IP 纯净度高、晚高峰 4K 视频可秒
+- [Fake Muse Apps Are Stealing Facebook Accounts. Check the Seller | Learn Muse Special](324-Fake-Muse-Apps-Are-Stealing-Facebook-Accounts-Check-the-Sell.md)（2026-12-19，追踪视频·Learn Muse）— 视频援引 12 月 17 日发布的一项独立安全调查（研究者 Hussein Salai，Meta 未发公告），揭露一批冒充 Muse 的假 App：它们以无害 
+- [ChatGPT、Claude、Codex、反重力到底啥关系？一个公式讲清 #Shorts](325-ChatGPT-Claude-Codex-反重力到底啥关系-一个公式讲清-Shorts.md)（2026-12-19，追踪视频·安迪跨境 Andy Cross Border）— 安迪跨境这条 55 秒 Shorts 是引子：ChatGPT、Claude、Gemini、Codex、反重力、Muse 等 AI 名字太多，很多人装了一堆、买了
+- [Google Antigravity 反重力全英文劝退？这招一键汉化，代码和对话全防误翻|光速分享](326-Google-Antigravity-反重力全英文劝退-这招一键汉化-代码和对话全防误翻-光速分享.md)（2026-12-19，追踪视频·光速分享）— 视频介绍用社区开源项目 Antigravity-Chinese-Localization 给 Google Antigravity 做简体中文汉化的方法：把整理
+- [Muse 注册大放水！无需年龄验证零门槛注册+ muse原生30 秒 AI 视频生成，搭配 Cloudflare 免费域名邮箱领 10 亿 Token](327-Muse-注册大放水-无需年龄验证零门槛注册-muse原生30-秒-AI-视频生成-搭配-Cloudflare-免费域名.md)（2026-12-19，追踪视频·AI 玩家 Kevin）— 演示经免费网页代理（节点选以色列）打开muse.ai，用自建域名邮箱收验证码注册Muse，全程无须人机校验和年龄认证，并称已支持生成30秒视频。随后教用DNSH
+- [一图看懂所有主流AI！ChatGPT、Claude、Gemini怎么选？功能、优缺点、价格、适用人群全对比（附防封号底线）](328-一图看懂所有主流AI-ChatGPT-Claude-Gemini怎么选-功能-优缺点-价格-适用人群全对比-附防封号底线.md)（2026-12-19，追踪视频·安迪跨境 Andy Cross Border）— 用「一脑两手」三层架构一张图盘点主流AI：第一层大模型大脑（ChatGPT/Claude/Gemini及Grok、DeepSeek、豆包、Kimi），第二层编程
+- [🔥 Want to Win GitHub Swags & $200 GitHub Shop Credit for FREE?](329-Want-to-Win-GitHub-Swags-200-GitHub-Shop-Credit-for-FREE.md)（2026-12-19，追踪视频·Cloud Skills Matrix）— 印地语介绍GitHub Copilot Day抽奖活动：用GitHub Copilot Fusion在Copilot App里创作任意作品，公开分享到Twitt
+- [PMFBY Premium Kitna Hai? Kharif, Rabi Aur Horticulture Ka Poora Hisaab #knowledge #facts](330-PMFBY-Premium-Kitna-Hai-Kharif-Rabi-Aur-Horticulture-Ka-Poor.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 用印地语讲清印度 PMFBY 作物保险农民自付保费比例：秋收季粮食/油籽作物最高 2%、冬播季 1.5%、年度经济与园艺作物 5%，均取与精算
+- [美区Apple ID注册教程：2027最新无需绑卡，+86手机号100%实测成功，全程不用节点！苹果官方收紧换区规则，90天限制详解！](331-美区Apple-ID注册教程-2027最新无需绑卡-86手机号100-实测成功-全程不用节点-苹果官方收紧换区规则-90.md)（2026-12-19，追踪视频·影享者）— 影享者称苹果自 2027 年 1 月 21 日起收紧换区：大陆账号改到其他地区须等 90 天才能改回、改回大陆需大陆手机号收验证码且 90 天内不能再改，客服也
+- [Kling 4.5 超燃动画之王！GPT-6.3 Astra操控AI视频Kling 4.5、Seedance 2.5、HappyWan谁更强？Higgsfield MCP教学](332-Kling-4-5-超燃动画之王-GPT-6-3-Astra操控AI视频Kling-4-5-Seedance-2-5-H.md)（2026-12-19，追踪视频·氪學家）— 演示「许愿式生成」：在ChatGPT里通过Higgsfield的MCP调用外部视频模型，只给熊猫形象图和参考视频，由GPT-6.3 Astra负责提示词、分镜并
+- [拿下欧洲超高颜值黑猫卡！BlackCat 开户保姆级全攻略 | 全套国内资料申请 | 首张实体卡全球免费平邮 | 欧元同名IBAN账户 | 丝滑绑定Apple钱包 | 手把手实操演示一个视频讲清楚！](333-拿下欧洲超高颜值黑猫卡-BlackCat-开户保姆级全攻略-全套国内资料申请-首张实体卡全球免费平邮-欧元同名IBAN账.md)（2026-12-19，追踪视频·Hush爬坡记）— 实测中国大陆居民用全套国内资料申请BlackCat（黑猫卡）：马耳他Papaya Ltd.持电子货币机构牌照，可开本人名下欧元IBAN并申请Mastercard
+- [微信订阅ChatGPT、Gemini、Claude 教程 | 无痛解决银行卡海外AI订阅拒付、苹果礼品卡停售无法订阅问题！！](334-微信订阅ChatGPT-Gemini-Claude-教程-无痛解决银行卡海外AI订阅拒付-苹果礼品卡停售无法订阅问题.md)（2026-12-19，追踪视频·小白研究所）— 小白研究所针对苹果礼品卡停售、海外银行卡订阅被拒付的问题，介绍用微信给自己的 ChatGPT/Gemini/Claude 账号开通会员的 AI 订阅平台（转写听
+- [预算有限怎么二选一？重度实测 ChatGPT 6.3 Astra 对比 Gemini 4 Neon，哪种人别买错](335-预算有限怎么二选一-重度实测-ChatGPT-6-3-Astra-对比-Gemini-4-Neon-哪种人别买错.md)（2026-12-19，追踪视频·墨染）— 墨染同时开通两家会员重度实测后认为，跑分只差2分的GPT-6.3 Astra与Gemini 4 Neon脾气相反：Astra像有灵气的艺术设计师、上限高但易跑偏
+- [不是讀書無用，是學歷無用；不改變想法，未來只會身陷囹圄｜麓安說261219](336-不是讀書無用-是學歷無用-不改變想法-未來只會身陷囹圄-麓安說261219.md)（2026-12-19，追踪视频·麓安先生）— 麓安主张“不是读书无用，而是学历无用”：扩招使文凭大量贬值、许多专业内容过时、学校逼学生造假就业证明，考研多半是躲避社会，拿学历换饭碗的时代已经结束。他借历史类
+- [GPT-Live-1.2 语音模型，原生支持全双工视频，一期看懂](337-GPT-Live-1-2-语音模型-原生支持全双工视频-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技解读 OpenAI 新发布的 GPT-Live 1.2 语音模型：从全双工听说扩展到边看视频/共享屏幕边主动开口，复杂问题再转交后台更强模型。视频结合官
+- [RBI's June 2026 Report: Banks Safe, Four Risks Outside](338-RBI-s-June-2026-Report-Banks-Safe-Four-Risks-Outside.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 解读印度央行 2026 年 6 月《金融稳定报告》：报告同时说两件事——印度国内商业银行安全稳健，警告针对的是外部全球风险。看点在于纠正「RB
+- [【双十二全场五折】超大力度折扣ccs每月20TB大流量VPS黑色星期五年付VPS返场十二月黑色星期五大促销14美元包年特价VPS套餐限ccs特价美国大带宽年付VPS每月20TB高速G口流量双十二](339-双十二全场五折-超大力度折扣ccs每月20TB大流量VPS黑色星期五年付VPS返场十二月黑色星期五大促销14美元包年特价.md)（2026-12-19，追踪视频·Anqiqii）— 视频介绍一款每月20TB流量的超大流量VPS，演示在双十二五折优惠下选择最便宜套餐年付的下单流程，应用优惠码后年付为21.33美元。看点在于流量额度大、支持美国
+- [30B Beat Hundreds of Billions? Muse Glimmer 1.5 Runs at Home | Learn Muse Special](340-30B-Beat-Hundreds-of-Billions-Muse-Glimmer-1-5-Runs-at-Home-.md)（2026-12-19，追踪视频·Learn Muse）— 视频介绍 Meta 12 月 18 日发布的 Muse Glimmer 1.5：300 亿参数的稠密多模态模型，Apache 2.0 开源，可在单张消费级显卡的
+- [Gemini Helium 官数与幻觉反转：1/3 成本追平 Opus 5.5，但别开低思考裸问冷门事实｜附元素周期表一图选型](341-Gemini-Helium-官数与幻觉反转-1-3-成本追平-Opus-5-5-但别开低思考裸问冷门事实-附元素周期表一.md)（2026-12-19，追踪视频·深空AI实测局）— 视频解读 Gemini Helium：官方标价未涨、默认档追平上代最高分且更省字，第三方榜单中满血档以不到三分之一成本追平 Claude Opus 5.5、速度
+- [强烈推荐！ProductEcho 免费主机平台，免绑卡部署10个应用，单个512MB内存，还送1GB数据库！](342-强烈推荐-ProductEcho-免费主机平台-免绑卡部署10个应用-单个512MB内存-还送1GB数据库.md)（2026-12-19，追踪视频·科技自习室）— 介绍免费主机平台 ProductEcho：免绑卡可创建10个应用、单个最高512MB内存，并赠送1GB数据库空间，作者实测称不休眠、访问快。视频演示邮箱注册、上
+- [Why the Sky Is Blue and Not Violet](343-Why-the-Sky-Is-Blue-and-Not-Violet.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 用瑞利散射解释天空为何是蓝色而非紫色：空气分子让短波长光散射更强，蓝光散射约为红光六倍。紫光虽散射更强，但太阳发出的紫光更少、部分被臭氧吸收且
+- [Gold Hallmark: 22K 916, BIS Mark and the 6-Digit HUID](344-Gold-Hallmark-22K-916-BIS-Mark-and-the-6-Digit-HUID.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 解释印度金饰上的 BIS  hallmark（纯度标记）不是装饰而是检测记录：自 2021 年 7 月 1 日 HUID 推出后，标记由 BI
+- [2026年十二月超值机场特价：23.8包年特价机场极具性价比双十二不限客户端高速中转 0.2倍率节点省流神器（双十二活动期间限时88折）买套餐免费看Emby，极速科学上网VPN代理访问高速专线机场推荐](345-2026年十二月超值机场特价-23-8包年特价机场极具性价比双十二不限客户端高速中转-0-2倍率节点省流神器-双十二活动.md)（2026-12-19，追踪视频·Anqiqii）— 本视频无旁白，只有背景音乐，内容靠画面文字和测速录屏呈现：用0.2倍率的中转节点播放YouTube 4K视频并展示代理组测速，推广守候网络、红杏云、V云云等机场
+- [ChatGPT Plus 全球最低价！官方订阅直降25%｜完整订阅教程｜菲区订阅实测仅103元/月！](346-ChatGPT-Plus-全球最低价-官方订阅直降25-完整订阅教程-菲区订阅实测仅103元-月.md)（2026-12-19，追踪视频·多米数字空间）— 手把手演示菲区订阅ChatGPT Plus：准备菲律宾静态住宅IP、AdsPower指纹浏览器和海外银行卡，结账价从含12%增值税的1100比索（约115元），
+- [CM Kamal Yojana में Data Save करने में आ रही है दिक्कत? 😱 अब ऐसे करें ठीक! | Error Fix 2026](347-CM-Kamal-Yojana-म-Data-Save-करन-म-आ-रह-ह-द-क-कत-अब-ऐस-कर-ठ-क.md)（2026-12-19，追踪视频·Cloud Skills Matrix）— 印地语讲解CM Kamal Yojana申请时「数据保存出错，请重试」的报错：根源是网站eKYC故障，OTP后姓名/出生日期/性别不显示，反复提交或重置表单都无
+- [ISI Mark Sabse Accha Product Nahi - Woh Ek Licence Hai, Ek Standard Ke Liye](348-ISI-Mark-Sabse-Accha-Product-Nahi---Woh-Ek-Licence-Hai-Ek-St.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 纠正对印度 ISI 标志的误解：它不代表产品最好，而是一张针对某个印度标准、在某个生产场所生产的产品的许可证。BIS 会查厂、查文件设备与质控
+- [₹2 Ka Note Aakhri Baar Kab Chhapa Tha? RBI Ka Jawab](349-2-Ka-Note-Aakhri-Baar-Kab-Chhapa-Tha-RBI-Ka-Jawab.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 解释印度 ₹2 纸币为何停印：RBI 停印 ₹2 与 ₹5 纸币、改为硬币，因为印刷与处理成本超过纸币寿命价值。家中旧 ₹2 纸币至今仍是法定
+- [Seedance 2.6 上线，20 多个神级作品全拆，一期看懂](350-Seedance-2-6-上线-20-多个神级作品全拆-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技拆解 Seedance 2.6 上线首日的 20 多个作品：旗舰版可出原生 4K、Flash 版主打便宜快速，单次 4–30 秒、最多 50 个参考素材
+- [别买住宅代理了！0元白嫖全球原生住宅IP，永久免费无限流量，日本/韩国一键切换，实测纯净度拉满｜Free Residential VPN](351-别买住宅代理了-0元白嫖全球原生住宅IP-永久免费无限流量-日本-韩国一键切换-实测纯净度拉满-Free-Residen.md)（2026-12-19，追踪视频·科技共享）— 本期实测开源免费工具「住宅守护」的安卓版：先经博客/项目页下载 APK，首次打开注册或导入 WARP 账号并手动连接，再开启住宅守护模式，在日本、韩国等志愿者共
+- [别再折腾学生认证了 | Google AI Pro 官方最低1折 $1.99 | 13元/月起，免学生认证 | 日区平替方案 | 含刷不出排查与避坑 | Gemini Neon / Carbon](352-别再折腾学生认证了-Google-AI-Pro-官方最低1折-1-99-13元-月起-免学生认证-日区平替方案-含刷不出.md)（2026-12-19，追踪视频·Whyke实验室）— Whyke 介绍一种免学生认证开通 Google AI Pro 的官方优惠方案：通过苹果设备在 Google One 里走内购，运气好可刷到 1 折 $1.99
+- [Coal Mine Mein Blast Kyun Hota Hai? Aur Rescue Mein Din Kyun Lagte Hain](353-Coal-Mine-Mein-Blast-Kyun-Hota-Hai-Aur-Rescue-Mein-Din-Kyun-.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 以阿桑索尔附近 Chinakopuri 三号煤矿 12 月 13 日甲烷爆炸为引，解释煤矿为何爆炸、救援为何要数天：煤层甲烷与煤尘是常驻燃料，
+- [【10.18美元包年VPS】最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍 中国大陆地区IPv4和IPv6实测，晚高峰到底能不能用？10美元包年VPS值值得买？VPN 15%循环折扣！](354-10-18美元包年VPS-最低年付10美元双十二1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.md)（2026-12-19，追踪视频·Anqiqii）— 视频介绍美国地区10美元左右包年、Gbps级别的2026年新VPS套餐，先讲各套餐情况，再做三网TCP网页打开速度、晚高峰及IPv6测试。重点结论是移动网络大部
+- [Gemini Helium 发布， 更快 ，更强，更便宜，一期看懂](355-Gemini-Helium-发布-更快-更强-更便宜-一期看懂.md)（2026-12-19，追踪视频·三少科技）— 三少科技介绍 Google 新模型 Gemini Helium：时隔 36 天接替 Gemini 4 Hydrogen，价格不变但输出 token 少 40%，
+- [£65 per Attack: AI Fights on Both Sides of the Cyber War](356-65-per-Attack-AI-Fights-on-Both-Sides-of-the-Cyber-War.md)（2026-12-19，追踪视频·Sir Kyun）— 这条印地语短片讨论 AI 同时武装网络攻击与防御：英国机构称防御方有结构性优势，欧洲央行研究则称防御方结构性落后，作者认为两者都对，前者指网络与日志掌握在防御方
+- [张海如天正电气视频教程高清重制版（下）](357-张海如天正电气视频教程高清重制版-下.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 这是张海如天正电气教程高清重制版的下集，承接上集以逐步实操的方式讲解软件操作与实际画图，适合电气工程师和正在学电气设计的同学跟练。本集从导线处理、设备标注与回路
+- [【推荐】Muse AI最新进阶用法🔥Muse可接入微信、电脑本地、浏览器和上百个海外平台｜中国免代理VPN使用｜云巢AI工作台增强Muse｜Muse注册300亿Token获得｜Muse隐藏新玩法大公开](358-推荐-Muse-AI最新进阶用法-Muse可接入微信-电脑本地-浏览器和上百个海外平台-中国免代理VPN使用-云巢AI工.md)（2026-12-19，追踪视频·大娱大乐分享）— 视频先用 Muse 浏览器插件抽取上期评论区的 10 个邀请码并逐个刷满 300 亿 Token，并提醒 12 月 16 日后注册的新号邀请上限降为 3 人、满
+- [OTR Pehle, Phir Scholarship Form: 31 December](359-OTR-Pehle-Phir-Scholarship-Form-31-December.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 提醒印度国家奖学金门户的真正截止日不在学生填表：学生表 12 月 30 日截止，但院校须在 1 月 15 日前审核、终审 1 月 31 日，院
+- [张海如天正电气视频教程高清重制版（上）](360-张海如天正电气视频教程高清重制版-上.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 张海如天正电气教程高清重制版上集，从安装目录的文件系统、图库管理和天正对象讲起，系统演示对象选择与过滤选择、天正拷贝、线型库、工程管理与初始设置。随后重点讲解平
+- [A Coin Is Not a Note: Rs 1,000 Is the Limit in One Deal](361-A-Coin-Is-Not-a-Note-Rs-1-000-Is-the-Limit-in-One-Deal.md)（2026-12-19，追踪视频·Sir Kyun）— Sir Kyun 讲清印度硬币与纸币的法定货币区别：《2011 年铸币法》第 6 条规定单笔交易中 ₹1 及以上硬币上限 ₹1,000、50 派萨硬币上限 ₹1
+- [张海如EPLAN视频教程高清重制版（中）](362-张海如EPLAN视频教程高清重制版-中.md)（2026-12-19，追踪视频·HAIRU 网络教室）— 张海如 EPLAN 教程中集（约 3 小时 51 分）系统讲解设备与项目管理：从设备导航器快捷键、在线/离线编号、符号部件与设备的区别、主功能与设备放置，讲到材
+- [Ramcharitmanas Bal Kand 1.6: Virtue weighed](363-Ramcharitmanas-Bal-Kand-1-6-Virtue-weighed.md)（2026-12-19，追踪视频·Sir Kyun）— 本集讲解《罗摩功行录》（Ramcharitmanas）Bal Kand 第1.6节：恶人的无德与圣者的美德都如深不可测的海洋，世间万物皆由善恶、功过交织而成。看
+- [A Torn Note Is Still Full Value - All Banks, Even Yours](364-A-Torn-Note-Is-Still-Full-Value---All-Banks-Even-Yours.md)（2026-12-19，追踪视频·Sir Kyun）— 视频纠正一个常见误解：破损或弄脏的印度卢比纸币并非作废，按印度储备银行（RBI）FAQ，污损（soiled）纸币可按全额面值兑换，且所有银行都必须受理、连非本行
+- [免费域名搭建专属域名邮箱！无限前缀、能收能发 | Cloudflare + CloudMail + Resend](365-免费域名搭建专属域名邮箱-无限前缀-能收能发-Cloudflare-CloudMail-Resend.md)（2026-12-19，追踪视频·半路极客）— 用囤的免费域名+Cloudflare+开源项目CloudMail（GitHub约1.7万Star）搭建0服务器成本域名邮箱：无限前缀、集中管理多域名、可开放注册
+- [美区 Apple 礼品卡缺货，ChatGPT、Claude 和 Gemini 怎么续费更划算？对比 35 个国家或地区的订阅价格](366-美区-Apple-礼品卡缺货-ChatGPT-Claude-和-Gemini-怎么续费更划算-对比-35-个国家或地区的.md)（2026-12-19，追踪视频·赛博情报站）— 2026年12月初美区 Apple 礼品卡因苹果审查企业批发渠道而在第三方平台大面积缺货涨价，视频实查35个国家或地区的 App Store 内购价并计入礼品卡
+- [张海如EPLAN视频教程高清重制版（上）](367-张海如EPLAN视频教程高清重制版-上.md)（2026-12-18，追踪视频·HAIRU 网络教室）— 张海如 EPLAN 教程高清重制版上集，作者声明本教程不针对初学者、也不按绘图顺序讲，而是把各知识点打散讲解，建议先做简单入门。内容依次覆盖按自己习惯重构部件库
+- [Voter List Final: 33,14,032 Notice, Form 6 Ab Bhi Khula](368-Voter-List-Final-33-14-032-Notice-Form-6-Ab-Bhi-Khula.md)（2026-12-18，追踪视频·Sir Kyun）— 视频提醒德里选民：最终选民名单将于12月22日公布（片中开头也提到12月20日），若名字不在名单上，现在填的Form 6也只能等最终名单之后才处理，等于错过这一
+- [Follow Ups That Do Not Slip | Muse Use Cases Lesson 23](369-Follow-Ups-That-Do-Not-Slip-Muse-Use-Cases-Lesson-23.md)（2026-12-18，追踪视频·Learn Muse）— Learn Muse 第 23 课讲如何用 Muse 管住不滑掉的跟进承诺：只维护一张清单，每行只记谁、什么事、何时到期，每周两次用两分钟复盘排序。用 7 条虚
+- [大陆身份证开新加坡U卡！MPChat 虚拟卡实测｜Wise充值 / ChatGPT / 微信支付宝 / Apple Pay（附5U奖励） #MPChat #虚拟卡 #出海必备](370-大陆身份证开新加坡U卡-MPChat-虚拟卡实测-Wise充值-ChatGPT-微信支付宝-Apple-Pay-附5U奖.md)（2026-12-18，追踪视频·ZAIHOUSE）— 介绍新加坡虚拟Visa卡MPChat：大陆身份证拍照即可认证、+86手机号注册、USDT入金开卡，作者实测可绑Apple Pay/微信/支付宝并支付eBay、W
+- [You Need $110K to Buy a Home (Most Earn $84K)](371-You-Need-110K-to-Buy-a-Home-Most-Earn-84K.md)（2026-12-18，追踪视频·MoneyMind98 ）— MoneyMind98 用数据解释美国买房为何变难：典型家庭年入约 8.4 万美元，买典型住房需约 11 万美元，差 2.6 万美元，但房价本身基本没涨。真正挤
+- [Lok Sabha vs Rajya Sabha: Sarkar Kaun Gira Sakta Hai?](372-Lok-Sabha-vs-Rajya-Sabha-Sarkar-Kaun-Gira-Sakta-Hai.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 用一分钟讲清印度人民院（Lok Sabha）与联邦院（Rajya Sabha）的分工：两院都能过法案，但只有人民院能让政府下台。人民院 543
+- [How to Use ChatGPT Skydive](373-How-to-Use-ChatGPT-Skydive.md)（2026-12-18，追踪视频·Kevin Stratvert）— Kevin 演示 ChatGPT Skydive 如何通过打字或语音直接操控电脑：中途改需求、跨应用读邮件查 Excel 价格再起草报价，也能一步步指着屏幕教你
+- [Gemini Helium: $1.50 a Million In. Titanium: $30 Out and a Background Check | Learn Muse Special](374-Gemini-Helium-1-50-a-Million-In-Titanium-30-Out-and-a-Backgr.md)（2026-12-18，追踪视频·Learn Muse）— Learn Muse 复盘 Google 48 小时内发布的两个方向相反的 Gemini 模型：12 月 18 日上线的 Helium 是面向高频/并行子代理的
+- [Cheque 3 Mahine Se Purana? Bank Kyun Mana Karta Hai](375-Cheque-3-Mahine-Se-Purana-Bank-Kyun-Mana-Karta-Hai.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 依据 RBI 原始文件解释印度支票为何 3 个月过期：2011 年 11 月 4 日 RBI 通函规定自 2012 年 4 月 1 日起银行不
+- [i9-14900K + DDR5 VPS from $24.88/yr? DediRock i9 Dream Review](376-i9-14900K-DDR5-VPS-from-24-88-yr-DediRock-i9-Dream-Review.md)（2026-12-18，追踪视频·科技奶茶）— 视频介绍 DediRock 新推出的 i9 Dream 系列年付 VPS：起价 24.88 美元/年，主打高主频 Intel i9 与 DDR5 内存，并给出三
+- [年付$24.88的i9 VPS来了：DediRock i9 Dream系列实测，真香还是有坑？](377-年付-24-88的i9-VPS来了-DediRock-i9-Dream系列实测-真香还是有坑.md)（2026-12-18，追踪视频·科技奶茶）— 视频实测 DediRock i9 Dream 系列年付 VPS：24.88 美元起，主打高主频 i9 与 DDR5，三档配置、ServerVerify 跑分排名
+- [CRR and SLR Are Not the Repo Rate: Where Your Deposit Actually Goes | Sir Kyun](378-CRR-and-SLR-Are-Not-the-Repo-Rate-Where-Your-Deposit-Actuall.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 讲清存款去向：银行不能把存款全贷出去，CRR（现金储备率，现 3%）以现金形式放在 RBI 且无利息，SLR（法定流动性比率，现 18%）须持
+- [2026最强海外包年流量卡！一次搞定全年无限流量，出差留学神卡Gv帮办](379-2026最强海外包年流量卡-一次搞定全年无限流量-出差留学神卡Gv帮办.md)（2026-12-18，追踪视频·GV帮办）— GV帮办推荐并实测一张香港包年无限流量 eSIM：国内可直接激活漫游、免实名免 VPN、可漫游全球 50 个国家和地区，高速流量用完后降速但低速可用满 365 
+- [The ₹2000 Note Is Still Legal Tender: What RBI Actually Said | Sir Kyun](380-The-2000-Note-Is-Still-Legal-Tender-What-RBI-Actually-Said-S.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 纠正“2000 卢比纸币已作废”的误解：RBI 的 FAQ 直到 2025 年仍写明 2000 卢比面额纸币继续是法定货币（legal ten
+- [LLM 走错路？JEPA是什么？一期看懂](381-LLM-走错路-JEPA是什么-一期看懂.md)（2026-12-18，追踪视频·三少科技）— 三少科技复盘浙大博士生孙俊涵在 X 上宣称“完全解决 JEPA、LLM 走错路”引发的热议：先讲清 JEPA 是 LeCun 2022 年提出的世界模型路线（丢
+- [一款游戏在中国卖了好几年都合法，疫情一来怎么就违法了？#shorts](382-一款游戏在中国卖了好几年都合法-疫情一来怎么就违法了-shorts.md)（2026-12-18，追踪视频·麓安先生）— 麓安先生借《瘟疫公司》下架吐槽：这款让玩家制造病毒传染全世界的游戏在中国卖了好几年一直合法，2020 年武汉疫情爆发后冲上中国苹果付费榜第一，随即被以「含有中国
+- [Opensky ，5.4k star，开源版Skydive？实测体验](383-Opensky-5-4k-star-开源版Skydive-实测体验.md)（2026-12-18，追踪视频·三少科技）— 三少科技实测开源 4 天、GitHub 5k+ star 的 Opensky（自称最强开源版 Skydive），用 ChatGPT 订阅（GPT-6.1-Ter
+- [ChatGPT Plus 全球最低价！官方订阅直降25%｜完整订阅教程｜菲区订阅实测仅103元/月！](384-ChatGPT-Plus-全球最低价-官方订阅直降25-完整订阅教程-菲区订阅实测仅103元-月.md)（2026-12-18，追踪视频·多米数字空间）— 多米数字空间手把手演示菲区订阅 ChatGPT Plus：美区 $20/月，菲区标价 1100 菲律宾比索（含 12% 增值税），把账单地址填成美国免税州后税额
+- [Card Ke Aakhri Digits Aur CVV Ka Matlab Kya Hai? Decode](385-Card-Ke-Aakhri-Digits-Aur-CVV-Ka-Matlab-Kya-Hai-Decode.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 用官方标准解码银行卡号与 CVV：按 ISO 7812，卡号前段只标识发卡行，其后是银行分配的客户账号（9–18 位），末位数字不含种姓、收入
+- [经济烂了、老百姓吃不上饭，政权就会倒？古巴饿了30年越饿越老实 #shorts](386-经济烂了-老百姓吃不上饭-政权就会倒-古巴饿了30年越饿越老实-shorts.md)（2026-12-18，追踪视频·麓安先生）— 麓安先生反驳「经济烂了、老百姓吃不上饭政权就会倒」的常见剧本，以古巴为例：苏联倒台断援后经济烂了三十多年、电网崩溃十几回、有的地方一天停电二十小时，民众仍排队领
+- [A Seismic Zone Is Not a Forecast: What Zone V Actually Means | Sir Kyun](387-A-Seismic-Zone-Is-Not-a-Forecast-What-Zone-V-Actually-Means-.md)（2026-12-18，追踪视频·Sir Kyun）— Sir Kyun 说明印度地震区划不是预报：Zone V 不表示地震将至，区划只告诉你该地区地面可能晃多厉害、何时晃没人能说。印度由印度标准局分为四个地震区（I
