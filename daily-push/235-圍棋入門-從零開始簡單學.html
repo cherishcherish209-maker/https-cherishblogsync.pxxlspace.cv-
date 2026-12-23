@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圍棋入門：從零開始簡單學 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>圍棋入門：從零開始簡單學</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-05</span><span>围棋入门</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/zM3ndCctbLA" title="圍棋入門：從零開始簡單學" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=zM3ndCctbLA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>围棋看起来很难，其实规则非常简单，10 分钟就能从完全不会到下第一盘。视频从最基础讲起：棋盘有 9 路、13 路、19 路，新手先从最小的 9 路开始；黑棋先下、白棋后下轮流落子；棋子要下在线与线的交叉点上；最核心的概念是“气”——棋子周围的空交叉点就是它的气，气被堵死就会被吃掉；被包围时可以“延气”自救。最后说围棋不只是输赢，更是和人互动交流、从中领悟东西的游戏。</p>
+<p>推送日期：2026-12-05 第 6 条</p>
+<h2>要点</h2>
+<ul>
+<li>棋盘分 9 路、13 路、19 路，新手先从 9 路开始</li>
+<li>黑先白后，轮流落子，棋子下在交叉点上</li>
+<li>核心概念“气”：棋子周围的空交叉点</li>
+<li>气被堵死就被吃掉；延气可以自救</li>
+<li>10 分钟从完全不会到能下第一盘</li>
+<li>围棋不只是输赢，也是与人交流的方式</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5310 字</span></summary><div class="transcript"><p>[0:00]  圍棋是不是給你的感覺就是非常的</p><p>[0:02] 難但其實圍棋的規則</p><p>[0:04] 是非常簡單的所以今天我想教</p><p>[0:07] 各位從一開始完全不會下到</p><p>[0:10] 簡單會下這個過程就分享</p><p>[0:12] 給各位啦那就開始吧首先我們</p><p>[0:15] 第一個下圍棋的時候會有黑</p><p>[0:19] 棋和白棋也就是黑子</p><p>[0:24] 和白子然後還有這個棋盤</p><p>[0:28] 這個棋盤是9路的棋</p><p>[0:30] 盤那棋盤的話有9路</p><p>[0:33] 還有13路這麼大的以及甚至</p><p>[0:38] 有19路的19路就是有</p><p>[0:41] 像這麼大的棋盤是更大</p><p>[0:43] 版的那我們在剛開始想要</p><p>[0:46] 接觸圍棋的話盡量都是</p><p>[0:48] 先從最小開始9路或</p><p>[0:51] 13路先下手會比較適</p><p>[0:53] 合喔那我們下圍棋嘛那</p><p>[0:56] 你一定會想說到底誰要</p><p>[0:58] 先下答案很簡單就是黑</p><p>[1:01] 棋先下白棋後下也</p><p>[1:07] 就是我們現在圍棋規則就是</p><p>[1:08] 黑棋先下白棋後下</p><p>[1:11] 就這樣黑白黑白然後黑</p><p>[1:15] 然後再換白然後再換黑</p><p>[1:18] 再換白就是一直這樣子不斷</p><p>[1:21] 迴圈黑先下白後下</p><p>[1:24] 就這樣那你一定會想說</p><p>[1:26] 黑的先下不會比較有利</p><p>[1:28] 嗎這個問題問得非常好其實</p><p>[1:31] 我們下圍棋的時候黑棋雖</p><p>[1:34] 然是先下但他要貼</p><p>[1:36] 目那什麼是貼目呢貼</p><p>[1:39] 目就是要多給白棋一些</p><p>[1:42] 金錢的概念就是說因為你是</p><p>[1:47] 先下嘛那你就等於說</p><p>[1:49] 你要多給白棋一些金錢</p><p>[1:52] 對多給他一些錢那這樣子</p><p>[1:56] 才算是一個達到平衡</p><p>[1:57] 的效果大致上可以這樣</p><p>[1:59] 理解好那接下來我們很關</p><p>[2:03] 鍵喔既然黑棋先下</p><p>[2:05] 白棋後下那下棋的</p><p>[2:08] 若子的正確就是下棋</p><p>[2:10] 要下在哪裡這也很重要</p><p>[2:11] 下棋要下在這種地方線</p><p>[2:14] 與線之間的交叉點</p><p>[2:15] 才是最正確的如果下</p><p>[2:18] 在這種空格裡你覺得是</p><p>[2:20] 對的嗎當然是不對啦下</p><p>[2:22] 在這種交叉點上才是</p><p>[2:24] 正確的那如果說下在</p><p>[2:25] 這種比較模糊的地段你</p><p>[2:27] 覺得可以嗎當然也是不對啦必</p><p>[2:30] 須要把棋子擺好擺</p><p>[2:32] 正擺在這種與線與線</p><p>[2:34] 線之間的交叉點才</p><p>[2:37] 是最正確的啦好既</p><p>[2:41] 然我們都知道黑棋先下</p><p>[2:42] 白棋後下還有下對交</p><p>[2:45] 叉點上這個都是很重要的</p><p>[2:48] 那接下來我們來講講圍棋</p><p>[2:50] 的氣為什麼要講圍棋的</p><p>[2:53] 氣呢其實啊我們下圍棋</p><p>[2:55] 的那個氣其實跟我們啊植</p><p>[2:58] 物還有人一樣都是需要生命</p><p>[3:01] 力去支撐的也就是說如果</p><p>[3:04] 說一個植物啊沒有生命</p><p>[3:06] 也就是沒有呼吸那很難</p><p>[3:09] 生存嘛那圍棋啊一樣</p><p>[3:11] 是跟植物和人一樣的</p><p>[3:12] 道理它一樣是要看棄</p><p>[3:15] 比如說擺在這個中心點</p><p>[3:17] 的這個位置它的棄是怎麼</p><p>[3:19] 算的呢是這樣算的就是它</p><p>[3:21] 延伸出來的線這一顆子</p><p>[3:23] 啊它延伸出來的線有</p><p>[3:25] 上面這一條左邊這一條下</p><p>[3:28] 方這一條以及右邊這一條</p><p>[3:31] 所以這顆子啊它的氣有</p><p>[3:33] 一 二 三 四有四口氣</p><p>[3:37] 也就是說這顆子的棄其實</p><p>[3:39] 是蠻多的蠻長的那</p><p>[3:41] 當白棋啊下一個這個那</p><p>[3:45] 你覺得黑棋還剩下多少</p><p>[3:47] 棄呢給各位思考一下答</p><p>[3:55] 案是三個哪三個呢</p><p>[3:58] 一樣延伸出來那個線一個這一</p><p>[4:01] 顆子啊下方也有延</p><p>[4:02] 伸出來一個線也就是第二個右</p><p>[4:05] 邊也有一個三個所以總</p><p>[4:07] 共這顆子它有三口</p><p>[4:09] 棄那如果白棋繼續下呢</p><p>[4:12] 黑棋還有幾個這個很簡單</p><p>[4:15] 了嘛兩個為什麼呢就是它延</p><p>[4:17] 伸出來這個線一個這邊一個所以</p><p>[4:20] 只剩下兩個那如果白棋</p><p>[4:21] 繼續下呢還剩下幾個</p><p>[4:24] 答案剩下一個就是這一口</p><p>[4:26] 棄了那如果說黑棋啊</p><p>[4:29] 沒有繼續往這邊想辦法去讓</p><p>[4:31] 自己的生命繼續維持下去</p><p>[4:33] 白棋只要下一步繼續堵</p><p>[4:35] 住黑棋這個棄這樣子白下去</p><p>[4:39] 黑棋是不是全部被白這四</p><p>[4:41] 顆整個包圍了那包</p><p>[4:43] 圍就等於說你的生命</p><p>[4:44] 啊被你的呼吸一樣被人</p><p>[4:46] 家堵住的一樣的概念</p><p>[4:48] 就好比說你在呼吸的時候</p><p>[4:49] 你的鼻孔啊都被人家</p><p>[4:51] 塞住了就難以呼吸</p><p>[4:52] 那這四個啊就把黑</p><p>[4:54] 棋這個鼻孔全部塞住了</p><p>[4:56] 那這一個塞住完之後黑</p><p>[4:58] 的就沒有棄那沒有棄啊</p><p>[5:00] 也就意味著棋子就</p><p>[5:01] 死掉了就跟植物一樣</p><p>[5:04] 沒有呼吸就很難生存</p><p>[5:05] 嘛就跟我們人一樣那如果</p><p>[5:07] 這個四個都把黑的包</p><p>[5:09] 圍住了沒有活路了沒有</p><p>[5:11] 呼吸了那這一顆子啊</p><p>[5:13] 當然就被吃掉了也就是</p><p>[5:15] 簡單來講這顆子就死</p><p>[5:16] 掉的意思那如果這個被吃</p><p>[5:18] 掉了也就死掉那會</p><p>[5:20] 放在棋子的就是會放</p><p>[5:22] 在棋盤的外面對這個</p><p>[5:25] 等於說你這顆士兵</p><p>[5:26] 啊就被對方吃掉了</p><p>[5:28] 所以我們下棋的時候就跟戰</p><p>[5:30] 場一樣士兵一樣就是說你要想</p><p>[5:33] 辦法讓你士兵啊的那個</p><p>[5:35] 生命力啊能越好能</p><p>[5:37] 越長就越好為什麼呢因為</p><p>[5:39] 能避免被對方包圍</p><p>[5:41] 被對方吃掉等於說</p><p>[5:43] 對方派出了四個白</p><p>[5:45] 棋士兵就把黑棋這</p><p>[5:46] 顆士兵啊吃掉了所以</p><p>[5:49] 黑棋這個時候要怎麼救才</p><p>[5:51] 能把這個黑棋這顆棋</p><p>[5:53] 子啊黑棋這個士兵啊</p><p>[5:55] 繼續延長壽命呢答案</p><p>[5:58] 也很簡單你下這個要點</p><p>[6:00] 就能把黑棋吃掉那</p><p>[6:01] 黑棋是不是一樣下那個要點</p><p>[6:04] 呢沒錯黑棋只要下到</p><p>[6:07] 黑棋啊只要下到這個</p><p>[6:09] 要點上這個位置那黑</p><p>[6:12] 棋就把這一顆士兵啊</p><p>[6:14] 整個救出來了等於說</p><p>[6:15] 黑棋目前有這兩顆黑</p><p>[6:17] 棋他的棋啊馬上多了</p><p>[6:19] 很多有幾個呢我們再算</p><p>[6:21] 一次延伸出來的線我們都是</p><p>[6:23] 看延伸出來的線喔所以</p><p>[6:25] 這兩個有左邊一個黑棋</p><p>[6:27] 這邊有一個下方有一個這</p><p>[6:29] 兩個右邊有一個三個所以</p><p>[6:32] 等於說黑棋一走出來</p><p>[6:33] 把這個士兵救出來黑棋</p><p>[6:35] 已經又獲得了三口棋</p><p>[6:38] 如果沒有走的話被白棋一</p><p>[6:40] 包圍黑棋零口棋也</p><p>[6:42] 就被吃掉了那如果黑</p><p>[6:44] 棋這個時候有發現派出另外</p><p>[6:46] 一個士兵來解圍一下那</p><p>[6:49] 黑棋瞬間變三口棋</p><p>[6:50] 那個生命力啊直接爆表</p><p>[6:52] 大幅增加白棋啊就</p><p>[6:54] 很難把黑棋吃掉了</p><p>[6:56] 黑的等於說棄呀延</p><p>[6:58] 長壽命的感覺這就是下</p><p>[7:01] 圍棋最重要的地方好那我們</p><p>[7:04] 簡單再來複習一次首先圍棋</p><p>[7:07] 就是黑棋喔拿錯了圍</p><p>[7:10] 棋就是黑棋先下白棋</p><p>[7:13] 後下不斷的這樣迴圈</p><p>[7:17] 就是最正確的啦好懂</p><p>[7:21] 了嗎接下來講第二個囉接下來就是</p><p>[7:23] 講的就是下圍棋的正</p><p>[7:26] 確的要下在哪裡下在</p><p>[7:28] 棋盤上最正確的地方</p><p>[7:29] 怎麼下呢要下在這種線</p><p>[7:32] 與線之間的交叉點</p><p>[7:33] 才是最正確的啊如果</p><p>[7:34] 我下在這種空格那當然</p><p>[7:37] 就不對啦下這種模糊的</p><p>[7:39] 的地方也是不正確的必</p><p>[7:43] 須要下在這種剛好這種</p><p>[7:45] 交叉點上這樣才是最</p><p>[7:47] 正確的最一百分的</p><p>[7:48] 下法好第三個可能會有</p><p>[7:51] 一點難啊所以我再多講</p><p>[7:52] 一次接下來就是講圍棋的棄</p><p>[7:54] 圍棋的棄啊比如說這個</p><p>[7:56] 中間這一顆黑子他有</p><p>[7:58] 四個棄哪四個呢就是</p><p>[8:01] 他衍生出來的線一個兩個</p><p>[8:03] 三個四個等於說白</p><p>[8:06] 棋如果花了三首棋把</p><p>[8:08] 黑棋剛剛那四個一二</p><p>[8:11] 三四的走了三個白棋</p><p>[8:14] 後黑棋啊就只剩下</p><p>[8:16] 一個線了也就是一口棄</p><p>[8:18] 了那黑棋這個時候啊要</p><p>[8:20] 很小心啊如果沒有在下的話</p><p>[8:22] 白棋只要把你這個在</p><p>[8:23] 堵住這一口鼻孔那黑</p><p>[8:24] 棋這顆子啊就被吃</p><p>[8:27] 掉了等於說就被白</p><p>[8:28] 棋這個四個士兵啊包</p><p>[8:30] 圍住黑棋這個士兵啊</p><p>[8:32] 所以黑棋這個時候如果想辦法</p><p>[8:34] 要逃跑的話黑棋這個時候</p><p>[8:36] 就要發揮神乎其技</p><p>[8:37] 的下法怎麼下呢就是必</p><p>[8:39] 須延伸出你自己的氣</p><p>[8:41] 走在這等於說這一顆</p><p>[8:43] 子啊和這一顆子士</p><p>[8:45] 兵兩個一起互相合作氣</p><p>[8:47] 生命力馬上又延長</p><p>[8:49] 了好幾年啊瞬間多</p><p>[8:51] 了一二三原本一口</p><p>[8:53] 現在變三口氣馬上變</p><p>[8:56] 成很多很多了總之啊以上</p><p>[8:59] 這就是圍棋的從一開始</p><p>[9:01] 不會下到基本會下的感覺</p><p>[9:03] 從一開始黑棋先下白</p><p>[9:06] 棋後下還有黑棋要下</p><p>[9:08] 在這種就是說下圍棋要下</p><p>[9:10] 在這種交叉點上還有氣</p><p>[9:13] 要怎麼看就是它延伸出來</p><p>[9:14] 的線比如說剛剛講的這一</p><p>[9:17] 二三四這樣子有四口那</p><p>[9:20] 如果白棋下了這四個</p><p>[9:23] 黑棋啊就被包圍了</p><p>[9:25] 也就是說黑棋啊就被吃</p><p>[9:26] 掉了被白棋吃掉那</p><p>[9:28] 吃掉的話就要放在棋</p><p>[9:29] 盤外對等於說這一顆</p><p>[9:32] 子啊就是出局啦所以我們</p><p>[9:35] 下圍棋啊就是這麼的規</p><p>[9:36] 則就是這麼的簡單所以其實大家</p><p>[9:39] 可能會覺得說圍棋很難</p><p>[9:41] 對圍棋確實在下棋</p><p>[9:42] 的過程中是蠻複雜</p><p>[9:44] 的但是它的規則啊是非常</p><p>[9:46] 簡單如果大家有什麼興趣的話</p><p>[9:49] 也歡迎啊就是來學學看</p><p>[9:52] 喔圍棋真的規則很簡單</p><p>[9:53] 啊以上就是我今天這個影片圍</p><p>[9:56] 棋的教學如果喜歡的話歡迎</p><p>[9:59] 點個讚喔總之啊我</p><p>[10:01] 個人是這樣覺得圍棋充滿著</p><p>[10:03] 文化與內涵因為即使</p><p>[10:05] 啊你的語言跟對方語</p><p>[10:07] 言本身是並不通好了</p><p>[10:08] 你也能透過啊圍棋</p><p>[10:10] 看出他的個性與性格</p><p>[10:12] 因為在下圍棋的過程</p><p>[10:14] 中啊可以去看對方的</p><p>[10:15] 棋風那他的風格屬於</p><p>[10:17] 哪一種像我的話就是屬</p><p>[10:20] 於的風格就是穩健型</p><p>[10:21] 的風格可能在個性上</p><p>[10:23] 來講也算是比較保守</p><p>[10:26] 的個性的風格那有</p><p>[10:28] 些人呢他攻擊性比較</p><p>[10:30] 強他下棋有時候很積</p><p>[10:32] 極那他可能就是代表說</p><p>[10:34] 他也很有自己的看法與</p><p>[10:35] 夢想這是我個人的猜測</p><p>[10:37] 總之啊下圍棋啊就是</p><p>[10:39] 人與人之間的交流</p><p>[10:40] 真的是很好的一件事即使</p><p>[10:43] 啊你是跟美國人下棋語</p><p>[10:43] 言沒有很通也可以透過圍</p><p>[10:45] 棋啊跟對方去交流</p><p>[10:46] 跟對方感受彼此的</p><p>[10:48] 那個對奕的過程啊總</p><p>[10:51] 之我覺得很有趣圍棋啊就是</p><p>[10:53] 這樣很多大老闆他們都喜歡</p><p>[10:55] 下棋圍棋啊不是只有輸</p><p>[10:57] 贏而已而是可以在與人</p><p>[11:00] 與人之間的那個互動</p><p>[11:01] 與交流也可以從圍棋之</p><p>[11:03] 中學到很多不一樣的東西</p><p>[11:05] 領悟出不一樣的東西總</p><p>[11:07] 之這個影片就分享給各位啦</p><p>[11:08] 喜歡的話歡迎留言給看法喔</p><p>[11:11] 這個影片對你有沒有幫助呢</p><p>[11:12] 趕緊留言喔</p></div></details>
+</article>
+<div class="pager"><a href="234-This-Blue-Dot-Is-Circling-the-Closest-Known-Black-Hole-to-Ea.html">← This Blue Dot Is Circling the </a><a href="236-Sleep-Hacks-Tier-List-I-Ranked-24-Sleep-Hacks-by-Science.html">Sleep Hacks Tier List: I Ranke →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
