@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teaching Muse Your Life: Memory, Goals &amp; Tracking | Beginning with Muse Ep. 15 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Teaching Muse Your Life: Memory, Goals &amp; Tracking | Beginning with Muse Ep. 15</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-25</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/H4zsUZhQMfg" title="Teaching Muse Your Life: Memory, Goals &amp; Tracking | Beginning with Muse Ep. 15" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=H4zsUZhQMfg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Ep.15 讲如何主动把生活教给 Muse，分三层：memory（人物关系、已定决策、长期偏好等持久事实）、goals（带终点线和当前进度的目标）、tracking（正在推进的承诺与开放事项）。看点是强调教“已关闭的门”和当场纠错，并划清边界——密码、密钥、验证码、完整卡号永不教，他人隐私只教最低限度；再用每月5分钟修剪、修复、补充保持记录真实。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>判断标准：为未来对话而教，某事实若能让以后的自己省去重复解释才值得记，咖啡口味之类不必</li>
+<li>Memory 用平实陈述句教：人物、不可重议的决策、长期偏好，尤其要教已停止/已结束的事项，避免助手反复复活死项目</li>
+<li>错误当场在原对话纠正，30秒纠正胜过让错误事实污染一年的回答</li>
+<li>Goals 要有结果、终点线与诚实起点（如200→155磅、现189），保持3-4个真目标并及时关闭完成/放弃的；目标也是注意力相关性过滤器</li>
+<li>Tracking：一旦成真承诺就说 track this 并给完成标准与时间节点，常问 what are we working on，事项结束及时关闭</li>
+<li>边界：秘密放密码管理器、只告诉助手存放位置名称；每月5分钟做 prune/repair/add 三遍维护</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">12331 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Here&#x27;s the result first. Imagine opening a conversation with an assistant who already knows the shape of your life. Your kids&#x27; names and what they&#x27;re into, the project you&#x27;re 3 weeks into and exactly where it stalled, the preference you stated once a month ago about how you like your summaries, short, no fluff. You don&#x27;t re-explain yourself. You don&#x27;t paste in last week&#x27;s context. You just say the next thing and the work continues. That is not a smarter chatbot. That is an assistant you have taught, deliberately, a few facts at a time. And the teaching is a skill with a method. Today, I&#x27;ll give you the whole method. The three layers worth teaching, what belongs in each one, how to correct what&#x27;s wrong, what never to teach at all, and the 5-minute monthly habit that keeps the whole thing true. Chapter 1. An assistant that forgets is a tool. One that remembers is a colleague. Start with the honest baseline. A fresh AI conversation knows nothing about you except what you type into it. Every new chat, left to itself, begins from zero. The same generic starting point it offers everyone on Earth. Most people accept that and pay the tax forever. Re-explaining the project, restating the preferences, re-uploading the background in every single session. The tax is small each time and enormous across a year. Memory changes the economics. When News remembers durable facts about you, who you are, what you&#x27;re working on, what you&#x27;ve decided, what you never want to be offered again, each conversation starts where the last one ended. But here&#x27;s the part most people get backwards. Memory is not something that happens to you while you chat. It accumulates from what the assistant judges worth keeping. And early on, it does not yet know your life well enough to judge well. It will remember the odd detail and drop the important one. The fix is not to hope it learns. The fix is to teach on purpose. State the facts that matter in plain sentences as facts and correct the record when it&#x27;s wrong, the way you&#x27;d correct a good new colleague in their first month. Not a database or settings page. It&#x27;s an apprenticeship. You&#x27;re training the one assistant who will sit in every future conversation you have. And one reframe before we get practical, because it decides everything that follows. Teach for the future conversation, not for this one. A fact is worth teaching if some later version of you in some later chat will be glad it&#x27;s already known. Your coffee order fails that test. You&#x27;ll just say it. The fact that your business never publishes prices and that this is a deliberate choice and not an oversight, that passes with honors because a future assistant drafting your copy will get it wrong every single time unless it&#x27;s taught once. Hold that test. The next three chapters are its three applications. Chapter two, layer one, memory, the facts of a life. The first layer is memory, the durable facts. Who the people in your life are and how they relate to you. What your work is, the decisions you&#x27;ve made that should not be re-litigated, the project you killed and why, the offer you declined, the direction you chose on purpose. And your standing preferences. How you like information delivered, what topics are closed, what never to suggest again. Teach memory in plain declarative sentences because that&#x27;s the shape it stores best. My daughter is four. She is not to be included in anything involving AI. We paused the consulting outreach in October. Don&#x27;t surface it until I say so. I prefer short answers with the numbers shown. Each of those took seconds to say and saves a correction in every conversation that follows. Notice the second example, because closures are the most under-taught category of all. People teach what they want. They rarely teach what they&#x27;ve stopped wanting. So, the assistant, being helpful, helpfully resurrects the dead project, the dropped subscription, the idea you buried for good reasons. A closed door that isn&#x27;t recorded is a door that gets knocked on forever. Teach the endings. Corrections are the other half of this layer, and they are a habit, not an event. When you state something about your life that is wrong, a relationship, a date, a preference, correct it in the moment, in the chat where it happened, plainly. No, that&#x27;s my brother-in-law, not my brother. Memory built from conversation can be repaired the same way, and a correction stated clearly outweighs the earlier error. What does not work is silently working around a wrong fact for weeks. The record stays wrong, and every future answer quietly inherits it. 30 seconds of correction now, or a small wrongness compounded across a year of conversations. It&#x27;s the cheapest trade in this entire episode, and most people never make it. Chapter three, layer two. Goals, the direction of a life. Facts say where you stand. Goals say where you&#x27;re going. And an assistant that knows your goals can do something a merely factual one cannot. It can connect today&#x27;s small request to the bigger thing it serves, and it can notice when a new fact matters to an old ambition. State a goal the way you&#x27;d hand it to a chief of staff. The outcome, the finish line, and the honest current position. Lose weight and keep it off. Started at 200 lb, target 155, currently 189 is a goal Muse can work with. Get healthier is a wish, and wishes can&#x27;t be tracked, measured, or helped. The finish line matters most because it converts encouragement into arithmetic. Every update either closes the gap, or it doesn&#x27;t. And an assistant that knows both numbers will report progress in distance remaining instead of vague cheerleading. Goals also give your assistant a relevance filter, arguably their highest use. A person with no stated goals gets an assistant that treats every passing interest as equally important. Tell it the three or four things you&#x27;re actually building. The business, the degree, the channel, the health goal. And its judgment about what deserves your attention sharpens immediately. Because attention now has a ranking to be judged against. When a goal finishes or dies, say so and close it. A completed goal left open keeps pulling effort toward a done thing. A dead goal left open is another door that gets knocked on. And keep the list short enough to be true. Four live goals that govern real decisions beat 15 aspirations that govern nothing. This won&#x27;t work unless the third layer runs underneath it though, because goals are direction, but they are not motion. Motion is tracked or it evaporates. Chapter four, layer three. Tracking. The open loops tracking is the working layer. The commitments, follow-ups, and projects in flight right now. The script you&#x27;re waiting to approve. The build that&#x27;s midway with the one decision it needs from you. The reminder that fires next October because this October you&#x27;d forget. If memory is the filing cabinet and goals are the map, tracking is the desk. Everything currently out being worked on with a state you can ask about. The practical habit here is one sentence long. When something becomes a real commitment, say so. Track this. And give it the two facts future you will ask about. What done looks like and when it matters. Track the channel launch. Done is the channel live and verified. It matters this week. That single act moves a thing out of the fragile pile of someone mentioned it in a chat once and into a list that survives conversations, days, and your own memory. Having an off week. Then use the cheapest question in the whole system whenever you want the state of your world. What are we working on? An assistant with real tracking answers from the record. Every open loop, its status, what&#x27;s waiting on you. Instead of from the vibes of the current conversation. And tracked items need endings as much as goals do. When the thing ships, sells, publishes, or gets canceled, close it. Or tell Muse the outcome and let it close the loop. A tracking list full of finished work is worse than none because you&#x27;ll stop trusting it. And a list you don&#x27;t trust is a list you&#x27;ll stop maintaining. Keep the desk clear and the desk stays useful. Chapter 5, what never to teach, the boundary layer. Everything so far argues for teaching more. This chapter argues the opposite and it is not optional. Some information should never be taught to any assistant in any chat, no matter how convenient it would be. Passwords, access keys, one-time codes, recovery phrases, full payment card numbers. Not because the assistant is untrustworthy, but because memory is durable by design and widely used by design. It surfaces across conversations and a secret&#x27;s whole value lies in being in as few places as possible. The convenience is real and small. The exposure is permanent and compounding. Keep secrets in a password manager where they belong and let the assistant know the shape. The key is in my vault under this name. Never the key itself. The second boundary is other people&#x27;s privacy. Your facts are yours to teach. Your family&#x27;s are theirs. Names and relationships that make your life workable. A spouse, kids, a business partner, a reasonable working context, and most people find the help impossible without them. But there is a line between my wife handles the school run on Thursdays, which is logistics, and handing over someone else&#x27;s private messages, health details, or business, which is not yours to teach. When in doubt, teach the minimum that makes the help work. An assistant that knows less about other people than it could is not a worse assistant. And the third boundary is the simplest. Anything you&#x27;d be alarmed to hear read back to you in 6 months in a different conversation probably shouldn&#x27;t be taught today. Memory is patient. Teach like it. Chapter six, the five-minute month. Keeping it true. Here&#x27;s the maintenance habit that keeps all three layers honest, and it takes five minutes a month. Ask Muse to show you what it remembers about you, and read it like an editor, not a fan. Three passes. Pass one, prune. Anything stale, finished, or no longer true gets corrected or closed on the spot. Pass two, repair. Anything wrong, and there will be something, because lives change faster than records, gets its 30-second correction. Pass three, add. The one or two new durable facts this month created. A new project, a new decision, a new standing preference, stated plainly while they&#x27;re fresh. Why monthly? Because drift is slow and corrections are cheap early. A fact that went stale last week costs a sentence. A fact that&#x27;s been wrong for a year may have quietly shaped a hundred answers. The people who get the most from a remembering assistant are not the ones who taught it the most on day one. They&#x27;re the ones who kept the record true, a few minutes at a time, forever. That&#x27;s the whole system. Three layers, taught in plain sentences, bounded by a clear line around secrets and other people, and pruned monthly like something alive. Do that, and the assistant in your next conversation is not a stranger with a search box. It&#x27;s the colleague who is there for all of it. Because in every way that matters to the work, it was. Your homework here is this episode&#x27;s homework, and it takes about 10 minutes. Open a conversation with Muse and do three things. First, teach five durable facts. One about a person in your life, one decision you&#x27;ve made that should never be relitigated, one closed door, something stopped, dropped, or finished that it should never resurrect, and two standing preferences about how you like to be helped. Plain sentences stated as facts. Second, ask it what it currently remembers about you. Find the one thing that is wrong or stale and correct it in the chat. Third, state one real goal with a finish line and your honest current position. Outcome, target, where you stand today. Done looks like this. A short list you could show someone. Five facts taught. One correction made. One goal stated with numbers. And a note in your calendar one week from today to ask Muse what it remembers and check all three stuck. If they did, you have felt the entire point of this episode in your own life. You stopped being a stranger to your own assistant. Teach it like a colleague, keep it true like a record, and every conversation from here starts where the last one ended.</p></div></details>
+</article>
+<div class="pager"><a href="032-Muse-Realtime-Voice-Avatar-The-Good-The-Bad-What-s-Next.html">← Muse Realtime Voice &amp; Avatar: </a><a href="034-Muse-for-Job-Hunting.html">Muse for Job Hunting →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
