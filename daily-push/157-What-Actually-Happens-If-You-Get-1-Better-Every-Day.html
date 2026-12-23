@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Actually Happens If You Get 1% Better Every Day? · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>What Actually Happens If You Get 1% Better Every Day?</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-13</span><span>学习成长</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/GLfXYAjXE-w" title="What Actually Happens If You Get 1% Better Every Day?" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=GLfXYAjXE-w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>用两个平行人生拆解“每天进步 1%、一年 37 倍”：算术没错，但人不是复利账户，早期进步快、后面越来越慢。21 天养成习惯也只是整形外科医生 Maltz 的观察；Lally 等人研究里新习惯平均约 66 天才趋于自动，范围 18–254 天，偶尔漏一天影响不大，长期三天打鱼才真伤。适合给自己的学习计划降降不切实际的预期。</p>
+<p>推送日期：2026-12-13 第 4 条</p>
+<h2>要点</h2>
+<ul>
+<li>1.01^365≈37.8 是计算，不是实测</li>
+<li>进步符合练习规律：先快后慢</li>
+<li>21 天说法源于 1960 年观察，不是习惯研究</li>
+<li>习惯自动平均约 66 天，个体差异很大</li>
+<li>漏一天没关系，长期不一致才伤</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5436 字</span></summary><div class="transcript"><p>[0:00.30] This is Theo. [music]</p><p>[0:02.50] Every morning, Theo makes coffee and</p><p>[0:05.10] looks at that guitar.</p><p>[0:06.90] He bought it four years ago.</p><p>[0:09.60] It has been a very expensive coat hanger</p><p>[0:12.10] ever since.</p><p>[0:13.50] This morning, he has two options, 10</p><p>[0:15.70] minutes of guitar</p><p>[0:17.40] or 10 minutes [music] of phone. So let&#x27;s</p><p>[0:19.90] do both. Two Theo&#x27;s, same flat, same</p><p>[0:23.20] coffee, same morning. [music]</p><p>[0:25.50] Left, he plays. Right, he scrolls.</p><p>[0:29.10] And the internet has a promise for left</p><p>[0:31.00] Theo.</p><p>[0:32.00] Get 1% better every day, and after one</p><p>[0:35.10] year, you are [music]</p><p>[0:36.90] 37 times better. 1.01</p><p>[0:40.60] to [music] the power of 365</p><p>[0:43.50] 37.8</p><p>[0:46.00] And right Theo [music]</p><p>[0:47.50] 0.99</p><p>[0:49.10] to the same power is basically zero. So</p><p>[0:53.10] is that how it works? [music] Let&#x27;s run</p><p>[0:55.10] both lives and see what the research</p><p>[0:57.10] actually says.</p><p>[1:01.20] Day one, left Theo learns that guitar</p><p>[1:03.90] strings are basically cheese wire.</p><p>[1:06.80] Right Theo learns that a celebrity got a</p><p>[1:09.20] new dog. Day three, his fingertips hurt.</p><p>[1:13.00] The neighbor knocks.</p><p>[1:14.50] On the right, nothing hurts. Nothing</p><p>[1:17.00] happens.</p><p>[1:18.30] Day seven, [music] and here&#x27;s the first</p><p>[1:20.50] surprise. Left Theo can play three</p><p>[1:23.10] chords badly, but three.</p><p>[1:26.60] Researchers have measured this for</p><p>[1:28.10] decades. When you practice something,</p><p>[1:30.39] [music] the biggest jumps come right at</p><p>[1:32.20] the start.</p><p>[1:33.40] After that, every step gets smaller.</p><p>[1:36.40] But Theo knows the other famous rule. It</p><p>[1:38.91] [music] takes 21 days to build a habit.</p><p>[1:41.80] So he counts. Day 21 [music]</p><p>[1:44.60] and nothing.</p><p>[1:46.50] No fireworks.</p><p>[1:48.10] He still has to drag himself to the</p><p>[1:49.80] guitar because that 21 comes from a</p><p>[1:52.60] plastic surgeon.</p><p>[1:54.40] In 1960, Maxwell Maltz wrote that his</p><p>[1:57.20] patients needed a minimum of about 21</p><p>[1:59.60] days to used [music] to a new face.</p><p>[2:02.19] A minimum of about</p><p>[2:05.09] for faces. [music]</p><p>[2:06.89] Somewhere along the way that became 21</p><p>[2:09.49] days done. [music]</p><p>[2:13.79] So how long does it really take?</p><p>[2:16.19] In 2010 researchers in London asked 96</p><p>[2:19.29] people to pick one new daily habit and</p><p>[2:21.79] tracked how automatic it felt. [music]</p><p>[2:23.69] On average it took 66 days.</p><p>[2:26.59] Some got there in 18. For others the</p><p>[2:29.34] [music] curve pointed to more than 8</p><p>[2:31.09] months.</p><p>[2:32.19] A big review in 2024 landed in the same</p><p>[2:35.09] place, about 2 months for a typical</p><p>[2:37.49] habit,</p><p>[2:38.49] not 3 weeks,</p><p>[2:40.39] which brings us to week 6. [music]</p><p>[2:42.69] Left Theo practices every day and it</p><p>[2:45.49] feels like nothing is changing.</p><p>[2:47.99] The 37 times curve is [music] shooting</p><p>[2:50.19] off into space.</p><p>[2:51.99] His real curve looks like this.</p><p>[2:55.39] That&#x27;s where a lot of people quit, not</p><p>[2:57.99] because they failed, [music] because</p><p>[2:59.99] they expected the wrong curve. Day 40</p><p>[3:03.49] Theo gets the flu and misses a day.</p><p>[3:06.29] The streak is broken. Everything is</p><p>[3:08.09] ruined.</p><p>[3:09.29] Actually, no. [music] In that same study</p><p>[3:11.89] missing a single day didn&#x27;t really hurt.</p><p>[3:14.99] What hurt was missing lots [music] of</p><p>[3:16.89] them. And then somewhere around month 2</p><p>[3:20.29] something quiet happens.</p><p>[3:22.49] Coffee, guitar.</p><p>[3:25.09] He doesn&#x27;t decide [music] anymore.</p><p>[3:27.39] It&#x27;s just what mornings are. Meanwhile</p><p>[3:29.79] on the right the guitar now holds a</p><p>[3:31.89] jacket [music]</p><p>[3:32.99] and a scarf.</p><p>[3:34.79] It has become a load-bearing coat</p><p>[3:36.79] hanger. End of year [music] 1 is left</p><p>[3:39.39] Theo 37 times better?</p><p>[3:42.09] No.</p><p>[3:43.09] He knows a handful of songs all [music]</p><p>[3:44.79] played slightly too fast,</p><p>[3:47.09] but the gap between the two lives has</p><p>[3:49.25] [music] started to open.</p><p>[3:53.19] So what did [music] the famous math get</p><p>[3:55.09] wrong?</p><p>[3:56.59] Nothing. The math is right. It&#x27;s just</p><p>[3:59.49] not about [music] humans.</p><p>[4:01.29] Money in a bank grows faster every year.</p><p>[4:04.29] People grow fast at first, [music]</p><p>[4:06.19] then slowly.</p><p>[4:08.09] What keeps going is the habit, and what</p><p>[4:10.69] really adds up isn&#x27;t the skill. It&#x27;s</p><p>[4:13.49] [music] the doors it opens.</p><p>[4:16.29] Year two, he plays at a friend&#x27;s</p><p>[4:18.29] birthday.</p><p>[4:19.59] Year three, someone asks him to join</p><p>[4:21.89] their terrible little band. Year five,</p><p>[4:24.59] the [music] band is slightly less</p><p>[4:26.09] terrible.</p><p>[4:27.49] Year seven, a gig in the back room of a</p><p>[4:30.19] bar.</p><p>[4:31.39] Someone in the front row keeps coming</p><p>[4:33.09] back. [music]</p><p>[4:34.29] Her name is Lena. On the right, nothing</p><p>[4:37.29] bad happens. That&#x27;s the thing.</p><p>[4:39.69] Same sofa, same [music] feed, same</p><p>[4:42.29] jacket on the same guitar.</p><p>[4:44.69] A perfectly fine life.</p><p>[4:46.89] Just the same one.</p><p>[4:51.69] Year 10,</p><p>[4:52.99] right Theo walks home past a bar and</p><p>[4:55.49] hears a song.</p><p>[4:57.09] The one he always wanted to learn. He</p><p>[4:59.59] looks through the window</p><p>[5:01.29] and for one second, he sees the life he</p><p>[5:04.19] didn&#x27;t pick.</p><p>[5:05.69] The difference isn&#x27;t 37 times. Nobody</p><p>[5:08.39] can measure that.</p><p>[5:10.19] It&#x27;s a whole other life.</p><p>[5:12.69] And it started on a day when nothing</p><p>[5:14.69] happened. Right [music] Theo goes home.</p><p>[5:17.49] He looks at the guitar</p><p>[5:19.19] and takes the jacket off. Day one.</p><p>[5:21.61] [music]</p></div></details>
+</article>
+<div class="pager"><a href="156-Your-Grip-Predicts-Your-Death-Better-Than-Blood-Pressure.html">← Your Grip Predicts Your Death </a><a href="158-How-to-Build-an-Emergency-Fund-From-0-in-2027-Simple-6-Step-.html">How to Build an Emergency Fund →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
