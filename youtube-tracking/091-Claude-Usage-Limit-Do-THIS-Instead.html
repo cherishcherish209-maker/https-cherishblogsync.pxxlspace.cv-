@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Usage Limit? Do THIS Instead! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Claude Usage Limit? Do THIS Instead!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/7r3zA6gVkho" title="Claude Usage Limit? Do THIS Instead!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=7r3zA6gVkho" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>即使只发短消息也常触及 Claude 用量上限？视频指出，真正的 token 消耗来自你没有输入的内容，并给出 10 个减少 token 使用的修复方法。内容还包括对流行省 token 工具的实测，以及如何检查用量，适合想延长 Claude 可用额度的用户快速参考。</p>
+<h2>要点</h2>
+<ul>
+<li>先拆解 token 到底耗在哪里，解释为何短消息也会撞到用量上限</li>
+<li>优化输入与上下文：上传数据而非粘贴、避免巨大的命令结果、精简工具和规则文件、不同任务之间及时清理</li>
+<li>调整模型与执行方式：选对模型、调低 effort 设置、把嘈杂工作移交子代理，并给 Claude 明确目标</li>
+<li>测试附加组件及流行的省 token 工具，最后检查实际用量</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8218 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（en-orig）】</p><p>Claude usage limit? Do this instead. Rationing Claude like it&#x27;s your last bottle of water? Short messages, fewer questions, and you still hit the limit?You&#x27;re cutting in the wrong place. The real drain is stuff you never typed. I&#x27;m using Claude code inside Agent OS today. That&#x27;s our one dashboard where your AI models and your memory live together. Stick around because one popular token saver showed huge numbers on its own screen, and a real test told a very different story. A token is a small chunk of text, about four letters, and your usage is counted in them. Each time you send a message,Claude gets the whole conversation again. Your first message, every reply,every file it opened. In Claude code, every tool step sends it all once more.</p><p>I tested this and typed one word, hi. That word was two tokens, more than 60,000 tokens loaded before it. That&#x27;s Claude&#x27;s instructions, tool descriptions, your rules, and your skills. So you have three jobs. Shrink what loads at the start, keep junk out the chat, and match the brainpower to the task. Fix one, upload your data, don&#x27;t paste it. Anthropic, the company behind Claude, tested this with a big table and 25 questions.Paste it into the prompt, it was about 91,000 tokens on every request, and Claude got seven right. Uploaded as a file, Claude could write a bit of code and look things up. It got all 25 right, and the run was about 12 times lighter. So attach your spreadsheet or sales export as a file</p><p>with code execution switched on. Claude can then pull what it needs without reading every row. This works in the Claude app, too. Fix two, stop giant command results from flooding your chat. Say Claude runs a test. It can get back thousands of lines when it only needed the one that failed. Anthropic&#x27;s own guide suggests a hook, which is a little rule that runs at a set moment. It can pull out just the error lines from a huge log. That takes tens of thousands of tokens to hundreds. So, we built a mod called Token Saver. A mod is a small add-on that changes how Claude code behaves. You can use it inside Agent OS,and I&#x27;m using it in this video. I tested it on a noisy test run with 3,000 results and one failure. The raw result was about 71,000 tokens. With Token</p><p>Saver, it was about 1,400, and the failure and its reason were still there.That&#x27;s one command, though. Your whole session won&#x27;t shrink by that much.Still, lines you keep out never get sent again with later messages, and that helps in a long session. Here&#x27;s how it works. When a result comes back huge,Token Saver keeps the top, the bottom, and the lines that mention a problem,plus a few lines after each one. It trims the rest before Claude reads it.</p><p>The full result is saved to a file, and Claude is told where to find it. It also handles giant files. The first time Claude tries to read one all at once,Token Saver stops it and tells it to search instead. If Claude truly needs the whole thing, it can ask again. You get a live meter, too, and a warning when your context passes 60% full. Context just means everything Claude is holding in the chat right now. Quick pause before I show you the next part. Inside the AI Profit boardroom, we&#x27;ve built a 30-day roadmap for setting this up step by step. It covers uploads, tool cleanup, your rules file, and model settings. You get the Token Saver mod with install steps. You also get the full Agent OS zip file ready to install. There are four coaching calls every</p><p>week. Bring your own setup, show us where you&#x27;re stuck, and find out what&#x27;s eating your tokens. Then fix it one habit at a time. Link in the description or go to aiprofitboardroom.com. Fix three, cut your pile of tools. Every app you connect, like email or a calendar, adds tools that need describing. A feature called tool search helps by loading the details only when Claude needs them. Anthropic reported up to 85%fewer tool tokens this way, and Claude code now does it by default. Still, type slash context to see what&#x27;s up room. Then type /mcp and switch off the connections you aren&#x27;t using. MCP is the plug that connects Claude to your apps.</p><p>Fix four. Trim your rules file. It&#x27;s called claude.md and it loads every session. Anthropic says to aim for under 200 lines. Keep your everyday rules there. Move one-off jobs like a weekly report into a skill which only loads when it&#x27;s needed. Fix five. Clear between jobs. When you switch to something new, type /clear. Clearing uses nothing. Halfway through a job,first ask for a three-line note on what you&#x27;re doing, what you tried, and what&#x27;s next. Clear, then paste it back. Token saver has a slash handoff command that helps. Want to keep going instead? Type /compact to sum up your chat. It has to read everything to do that, so don&#x27;t wait until you&#x27;re full. I like doing it around 60% at a natural break. After a long pause, Claude may need to process</p><p>the whole chat fresh. So clear first if you&#x27;re starting something new. Fix six.Pick the right model. Anthropic&#x27;s current advice is to use Opus, the heavier model, for most coding and multi-step work. Drop to Sonnet for lighter, clearly defined jobs. Use Haiku for simple helper tasks. Type /model to switch or pick Opus plan where Opus plans and Sonnet builds. Fix seven. Turn down the effort dial. Effort is how hard Claude thinks before it answers. Type /effort to change it. In one of Anthropic&#x27;s coding tests with Opus, extra high solved about 97 tasks in 100 and low solved 87.</p><p>But extra high was close to seven times heavier to run. So use low or medium for simple stuff and save the top settings for hard problems. Fix eight.Move noisy work somewhere else. Hand jobs like reading docs or digging through logs to a sub agent. That&#x27;s a helper with its own conversation and it sends back a short summary. It still uses tokens, so give it a smaller model for simple work. Be careful with agent teams. Anthropic says they use about seven times more tokens than a normal session when teammates run in plan mode.</p><p>Keep them small and shut them down when they&#x27;re done. Fix nine. Give Claude a clear target. Improve this project sends Claude reading everywhere. Add a check to the login form in this file, sends it straight to the spot. Tell it what done looks like, such as a test that should pass. If it heads the wrong way, press escape, then type slash rewind to go back. Fix 10. Test your add-ons. This is the story I promised. Headroom shrinks what Claude reads. The project reports 15 to 20% fewer tokens for coding and much more on structured data. Ponytail pushes Claude to write less code and advertises about 54% less. When JetBrains tested it, they saw about 15% less code and tasks came out about 10%lighter. Caveman makes Claude talk in short bursts. It advertises 65% less</p><p>output and JetBrains measured about 8.5%.Then there&#x27;s RTK, which trims command results and can report big reductions.But when JetBrains tested it on real agent work at low effort, the typical task got about 7.6% heavier. At high effort, there was no real change. Less text in one spot doesn&#x27;t always mean less used overall. That goes for token saver too. Add one thing, do a normal job and compare. To check your number,type slash usage. On a Claude plan, it shows what&#x27;s using your allowance, like skills, helpers, plugins, and connections, and it suggests changes.</p><p>And stop scheduled loops you don&#x27;t need because they keep sending your context while you&#x27;re away. You may see the number 80% thrown around for stacking these fixes. Treat that as the very top end, not a promise. If you&#x27;re already careful, you&#x27;ll see a smaller change. There&#x27;s a window right now where most business owners haven&#x27;t figured this out yet, and that window won&#x27;t stay open forever. Inside the AI Profit boardroom, you get daily tutorials so you can learn one habit at a time as Claude changes. You get four weekly coaching calls where you can ask your own setup. You get a prompt library with ready starting points so your requests are clear, and you get the member map to find people near you who are learning this too, plus the full Agent OS zip file ready to</p><p>install with a complete 30-day roadmap. Link in the description or go to aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="090-0成本白嫖原生住宅IP-纯净度3-家宽节点定时刷新不断线-附AI一键部署提示词-Cloudflare-VPNGate-免.html">← 0成本白嫖原生住宅IP！纯净度3%家宽节点定时刷新不断线，附</a><a href="092-Claude-圣诞跨年福利-额度翻倍-加送重置卡-新模型-opus-5-6-对比-codex-6-3-Astra-和-谷.html">Claude 圣诞跨年福利：额度翻倍，加送重置卡，新模型 o →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

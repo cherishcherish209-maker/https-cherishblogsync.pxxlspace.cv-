@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grok Build New Update is CRAZY GOOD! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Grok Build New Update is CRAZY GOOD!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/PkH-4jkln2U" title="Grok Build New Update is CRAZY GOOD!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=PkH-4jkln2U" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Grok Build 的新更新，重点是云端智能体可在 Mac 虚拟机（beta）上运行，并能规划、编码、测试和提交 PR。视频还讲解一提示词调度多个智能体、从手机、Slack、Linear 或 GitHub 启动任务等用法，并提醒 beta 的具体限制尚未公布。</p>
+<h2>要点</h2>
+<ul>
+<li>云端智能体拥有自己的机器，Mac 虚拟机可配合 Xcode 和 iOS 模拟器使用，也涉及 iPad 与 Apple Watch 场景</li>
+<li>智能体提交的 PR 中会附截图和录屏作为工作证明</li>
+<li>支持用一个提示词调度一队智能体，并可通过手机、Slack、Linear、GitHub 启动；Android 应用可作遥控</li>
+<li>还覆盖 Android 模拟器的嵌套虚拟化，以及 Windows 虚拟机、.NET 和团队控制</li>
+<li>视频包含安装、查文档和选择环境的使用步骤，并讨论 iPhone、Android、代码审查和团队等用例</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8553 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（en-orig）】</p><p>Groq Build new update is crazy good.</p><p>Wait, what if your coding agent could</p><p>borrow its own Mac? Not yours, its own.</p><p>It builds the app, it taps through it,</p><p>it records the proof, all while you&#x27;re</p><p>away from your desk. So, why is nobody</p><p>talking about this? Today, I&#x27;m breaking</p><p>down the new Groq Build update. I&#x27;ll</p><p>show you what changed, how to switch it</p><p>on for iPhone and Android apps, and the</p><p>one feature that lets a single prompt</p><p>start a whole team of agents.</p><p>Stick around because that last part is</p><p>the one most people will miss. First,</p><p>quick background because the name might</p><p>confuse you. Groq Build is the new name</p><p>for the app you may know as Cursor.</p><p>On November 30th, the company renamed</p><p>it. The desktop app is now Groq Build,</p><p>and the Cursor logo stayed. If you tag</p><p>the tool in Slack or GitHub, that tag</p><p>changed from Cursor to Build on December</p><p>7th. So, what is it? It&#x27;s a coding</p><p>platform where AI agents plan the work,</p><p>write the code, run the tests, and open</p><p>pull requests. A pull request is just a</p><p>way of saying, here are my changes,</p><p>please check them.</p><p>Think of it like handing in homework for</p><p>a teacher to review. Here&#x27;s the key</p><p>part. These agents can run in the cloud.</p><p>That means they work on a computer far</p><p>away, not on yours.</p><p>Each cloud agent gets its own machine.</p><p>It runs the code, it runs the tests,</p><p>then it sends back a pull request with</p><p>proof. That proof is the big idea in</p><p>this update. Why does that matter? With</p><p>normal AI coding help, you get code back</p><p>and you have to guess if it works. You</p><p>still have to download it, run it, and</p><p>click around yourself. That takes time.</p><p>Cloud agents flip that. The agent does</p><p>the running and the clicking. You get</p><p>back results you can look at. The Groq</p><p>Build page describes agents that plan,</p><p>write, test, and open pull requests on</p><p>their own, and that keep going while</p><p>you&#x27;re offline.</p><p>So, the real question is simple. What</p><p>happens when an agent can test on every</p><p>kind of device? That&#x27;s what this update</p><p>answers.</p><p>now the update. This week, GrokBuild</p><p>announced that its cloud agents now run</p><p>on Mac virtual machines. This is in</p><p>beta.</p><p>A virtual machine is a computer that</p><p>lives inside another computer. You don&#x27;t</p><p>see a screen. The agent just gets one to</p><p>work on. Why does a Mac matter? Because</p><p>to build an iPhone app, you need a Mac.</p><p>You need Apple&#x27;s tool called Xcode.</p><p>Until now, cloud agents couldn&#x27;t run on</p><p>a Mac, so iPhone work was off the table.</p><p>Now, every Mac machine comes with Xcode</p><p>already installed. It also comes with</p><p>the iOS simulator. That&#x27;s a fake iPhone</p><p>that runs on the screen. So the agent</p><p>can build your app, open it in that fake</p><p> iPhone, and test its own changes. And</p><p>here&#x27;s a detail I like. For simulator</p><p>runs, you don&#x27;t need an Apple account or</p><p>code signing. That&#x27;s one less thing to</p><p>set up. Then the agent comes back with</p><p>screenshots and recordings. They get</p><p>attached to the pull request. So when</p><p>you review the work, you&#x27;re not just</p><p>reading code, you&#x27;re watching what the</p><p>app actually did. Quick pause before I</p><p>show you the next part. We&#x27;ve built a</p><p>30-day GrokBuild roadmap inside the AI</p><p>Profit boardroom. It walks you through</p><p>the tools step by step so you can learn</p><p>it at your own pace. On top of that,</p><p>there are four coaching calls every</p><p>week.</p><p>So when you get stuck on a setting or a</p><p>prompt, you can bring it to a call and</p><p>get unstuck fast. Everything you&#x27;re</p><p>hearing about cloud agents and pull</p><p>requests is the kind of thing the</p><p>roadmap helps you practice. Link in the</p><p>description or go to</p><p>aiprofitboardroom.com.</p><p>The same setup also works for iPadOS and</p><p>watchOS apps, so iPad and Apple Watch</p><p>are covered too.</p><p>Now, what if you build for Android</p><p>instead? Same update, different route.</p><p>GrokBuild says full Android emulators</p><p>now run in its Linux cloud environments.</p><p>An emulator is a fake phone, just like</p><p>the simulator, but for Android. To make</p><p>it run fast, they use something called</p><p>nested virtualization. In plain words,</p><p>that means a virtual computer can run</p><p>another virtual computer inside it. It</p><p>gives the fake phone hardware speed up</p><p>so it runs fast. With this, an agent can</p><p>build your Android app. It can then</p><p>reproduce a bug inside the emulator</p><p>using what they call computer use.</p><p>That means the agent looks at the screen</p><p>and taps around like a person would.</p><p>After that, it checks that its fix</p><p>worked before it opens the pull request.</p><p>And again, the pull request can include</p><p>screenshots and videos.</p><p>One more thing. Nested virtualization</p><p>also supports other virtual machine</p><p>tools like QEMU, Firecracker microVMs,</p><p>and Kata Containers. If those names mean</p><p>nothing to you, that&#x27;s fine. It just</p><p>means this setup is flexible. Now,</p><p>here&#x27;s the part I told you most people</p><p>will miss. GroqBuild says one prompt to</p><p>a GroqBuild project can start a whole</p><p>fleet of cloud agents. They run across</p><p>Mac, Linux, and Windows all at the same</p><p>time. A coordinator agent plans the work</p><p>and hands out the pieces. Let that sink</p><p>in. You don&#x27;t open three computers. You</p><p>don&#x27;t switch between three setups. You</p><p>write one prompt and the work gets split</p><p>across every system. And you don&#x27;t have</p><p>to be at your desk to start it. You can</p><p>kick off work from your phone.</p><p>You can start it from a Slack thread,</p><p>you can start it by mentioning at build</p><p>in a linear issue, or you can start it</p><p>from a GitHub issue. There&#x27;s also a</p><p>Windows piece you should know about.</p><p>Just before that, on December 16th,</p><p>GroqBuild added Windows virtual machines</p><p>for cloud agents. They can compile,</p><p>test, and check .NET framework apps and</p><p>desktop apps. That update also added</p><p>controls for bigger teams. Those include</p><p>hidden HTTP secrets, custom roles for</p><p>who can do what, setup environments you</p><p>write once and reuse, a project API, and</p><p>incremental builds.</p><p>Together with the Mac and Linux update,</p><p>that&#x27;s all three big systems. There&#x27;s</p><p>also an Android app for GroqBuild on</p><p>Google Play. It lets you launch cloud</p><p>agents and follow your active tasks from</p><p>your phone.</p><p>One note, it does not compile code on</p><p>the phone. The work still happens in the</p><p>cloud. The phone is your remote control.</p><p>So how do you actually use this? Let me</p><p>walk you through it. Step one, install</p><p>Groq build. You can get the desktop app</p><p>or the command line tool from</p><p>groq.com/product/download.</p><p>There&#x27;s also a one-line install command</p><p>on the Groq build page. The desktop app</p><p>works on Mac, Linux, and Windows.</p><p>Step two, read the docs at</p><p>docs.groq.com/build.</p><p>And for mobile work, read the mobile</p><p>development guide. That guide covers</p><p>setup and the limits of the beta.</p><p>Step three, for iPhone apps, open the</p><p>agent window and choose macOS as the</p><p>environment. For Android apps, turn on</p><p>nested virtualization in your Linux</p><p>environment. That&#x27;s it. Those are the</p><p>two switches. Step four, give the agent</p><p>a clear job and let it run. Then review</p><p>the pull request, including the</p><p>screenshots and recordings. A good first</p><p>job is a small one. Ask for one change,</p><p>then check the recording. Once you trust</p><p>the flow, give it bigger work. And</p><p>remember, this is beta. Things can</p><p>change, so keep an eye on the docs.</p><p>Mobile development is available to all</p><p>users today in beta, so you can try it</p><p>right now. Now, let me be straight with</p><p>you about what I don&#x27;t know. The</p><p>announcement doesn&#x27;t list any limits for</p><p>the beta.</p><p>It doesn&#x27;t list the hardware inside the</p><p>Mac machines. It also doesn&#x27;t say how</p><p>many agents you can run at once. So read</p><p>that mobile guide first and don&#x27;t assume</p><p>anything. I&#x27;d rather tell you that than</p><p>guess.</p><p>What could you do with this in general?</p><p>Here are some ideas based only on what</p><p>the feature does. If you build an iPhone</p><p>app but don&#x27;t own a Mac, a cloud Mac</p><p>gives your agent the tools it needs.</p><p>If you build for both iPhone and</p><p>Android, one prompt can send agents to</p><p>both. If you want to review work without</p><p>running anything yourself, the</p><p>screenshots and recordings let you check</p><p>results by watching. And if you work</p><p>with a team, the agents can take tasks</p><p>straight from Slack, Linear, or GitHub.</p><p>Now, zoom out for a second because this</p><p>update sits inside a bigger platform.</p><p>Right now, a window where most business</p><p>owners haven&#x27;t figured out GrokBuild</p><p>yet, and that window won&#x27;t stay open</p><p>forever. The sooner you learn this tool,</p><p>the further ahead you&#x27;ll be. That&#x27;s why</p><p>we built the AI Profit Boardroom.</p><p>Inside, you get daily tutorials so you</p><p>can learn a little each day. You get</p><p>four coaching calls every week where you</p><p>can ask questions and get help live.</p><p>You get a prompt library so you don&#x27;t</p><p>start from a blank page, and you get the</p><p>member map which shows you where to</p><p>start and where to go next. Link in the</p><p>description or go to</p><p>aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="098-Grok-Bot-s-New-Marketing-Factory-Is-CRAZY-GOOD.html">← Grok Bot’s New Marketing Facto</a><a href="100-Grok-Bot-Claude-Automate-ANYTHING.html">Grok Bot + Claude: Automate AN →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

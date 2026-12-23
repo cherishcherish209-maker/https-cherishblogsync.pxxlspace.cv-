@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude 圣诞跨年福利：额度翻倍，加送重置卡，新模型 opus 5.6 对比 codex 6.3 Astra 和 谷歌反重力，多场景实例演示分析 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Claude 圣诞跨年福利：额度翻倍，加送重置卡，新模型 opus 5.6 对比 codex 6.3 Astra 和 谷歌反重力，多场景实例演示分析</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·赛博情报站</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/4CKI_t1uRZE" title="Claude 圣诞跨年福利：额度翻倍，加送重置卡，新模型 opus 5.6 对比 codex 6.3 Astra 和 谷歌反重力，多场景实例演示分析" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=4CKI_t1uRZE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期先介绍 Claude 圣诞跨年福利，包括额度翻倍和加送重置卡。随后将新模型 Opus 5.6 与 Codex 6.3 Astra、谷歌反重力进行多场景实例对比，涵盖鹈鹕骑车短片、同题对画、三家同场考试和洗车题等演示。视频最后给出三家会员的选购建议，适合正在比较三家 AI 或考虑订阅的读者参考。</p>
+<h2>要点</h2>
+<ul>
+<li>00:00 Claude 用量翻倍与免费重置：介绍圣诞跨年福利、额度翻倍和加送重置卡</li>
+<li>01:15 鹈鹕骑车短片演示，随后 03:16 Claude 与 Astra 同题对画</li>
+<li>04:20 三家 AI 同场考试，对比 Opus 5.6、Codex 6.3 Astra 与谷歌反重力</li>
+<li>06:26 AI 洗车题翻车环节，呈现多场景实测中的失误案例</li>
+<li>07:14 三家会员选购建议</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3363 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 人工字幕（zh）】</p><p>赶快上号 赶快上号手里有 Claude 会员的 先别划走圣诞加元旦 它给大家发福利了第一个 用量直接翻倍第二个 白送一次免费重置重点是这个重置你不点 它可就没了过了北京时间 12 月 25 日下午 3 点 59 分 直接作废打开 Claude 的设置 点进用量网页、电脑、手机上都能点点一下 已经用掉的额度全部清零 从头再来不过先别急着点等额度快见底了再用最划算每周额度马上就刷新的等刷新完 用掉一些再点记住别拖过 25 号下午再说翻倍 这个不用领 自动就有平时用 10 次扣 10 次现在用 10 次只扣 5 次一直到 2027 年 1 月 4 日北京时间早上 8 点Pro、Max、Ultra 会员都有份公司用的 Team 版也有在苹果和谷歌商店里订的也算账号得在北京时间 12 月 22 日凌晨 2 点之前就注册好了要是老账号 之后才开的会员翻倍照样有 重置就没了免费版这次两样都没有领福利不用升级版本但是想用新出的 Opus 5.6网页和手机上 菜单里直接选电脑上用 Claude Code 的得升到 2.1.354 以上输入 claude update 就行行 额度到手了 拿来玩点啥呢先看看别人都玩成什么样了注意看 这只鹈鹕在学骑自行车刚上车还有点晃没一会儿就在海边飙起来了下雨它骑 下大雪它还骑外卖小哥看了都得给它点个赞骑到最后 它直接冲出了码头好家伙 车不要了鸟自己飞走了这近两分钟的画面全是 AI 写代码做出来的干这活的就是 Claude Opus 5.6 2026 年 12 月 21 日刚发布给它的要求翻译过来就两句画一只骑自行车的鹈鹕能做多牛就做多牛不过先别急着掏钱发视频这哥们儿</p><p>自己就在 Claude 的公司上班还给 AI 配好了 3D 软件咱们随手丢一句话过去大概率没这个待遇你可能纳闷 为啥非得是鹈鹕这是 AI 圈的一道祖传考题出题的程序员叫 Simon Willison你想啊 鹈鹕腿短嘴又大自行车又全是细杆子早几年的 AI 一画这个就崩画出来那叫一个抽象再看这次的两个新模型脚老老实实踩在踏板上脖子上还给围了条围巾最绝的是车筐里还有鱼行 连午饭都带上了出题的 Simon 也没闲着新模型发布的时候他正在旧金山机场等飞机顺手给 Claude 派了个离谱的活让这座机场自己站起来变成机甲 走两步看看然后它真的站起来了Simon 还特意叮嘱了一句动作得符合物理规律Claude 听完可太当真了全程给你标着重心在哪连体重都算好了 210 万吨就这体格 跑道都得重修Simon 一看 还能更损一点他说你给我做个视频要多烂有多烂AI 味越冲越好Claude 吭哧吭哧干了 50 分钟端上来一只叫 Gary 的虾147 岁生日 一个人都没来横幅上的生日快乐还写错了角落里居然还挂着一条观众留存率的曲线它是懂短视频的GPT-6.3 Astra 也做过这道题主角换成了一只海豚你听听它叫什么它也叫 Gary这俩怕不是一个班毕业的网友那边就更疯了有人让它拍游隼抓兔子还是游隼的第一视角这俯冲 看得人脚底发软总共花了 44 分钟 13 美元咱们拉两个出来比一比YouTube 上有个频道 Two Bits出了七道题 两家一起做一边是 Claude Opus 5.6一边是 GPT-6.3 Astra每题只给一次机会不许用现成图片 只能写代码你也跟着认一认哪边是谁画的先来一道送分题猫把水杯推下桌</p><p>养猫的朋友血压已经上来了橘猫是 Claude 画的你看它 推之前先瞅你一眼就问你气不气然后是男人吃意大利面题目里可没提胡子也没提红酒、面包和格子桌布结果这四样 两家全给画上了AI 对意大利人的刻板印象算是焊死了Astra 还额外送了一片湖吃个面 吃出了度假的感觉最热闹的是这道霸王龙它要踩着滑板飞过一辆校车Claude 那边坡道搭好了Astra 给恐龙配了双球鞋潮是挺潮的可你再看看驾驶座这校车没人开啊那到底谁赢了呢作者跑去问了 Astra Astra 说 我投我自己行 主打一个自信Claude 连投票的机会都没有因为这期视频就是它剪的裁判兼选手 得避嫌看到这你肯定要问谷歌呢 谷歌怎么没来来了 博主 Peter Yang把三家凑到了一张考桌上谷歌这边上的是 Gemini 4 Neon第一题 用 3D 重做 GTA 6 预告片Astra 和谷歌二话不说 开干Claude 呢 当场就不乐意了它说这个有版权 我不能照抄然后自己另外拍了一段可惜跑题了 这局归 Astra第二题是改造一个二手网站本来就是个卖旧沙发的地方Claude 上来就给你造了座城一座 3D 的旧金山满分 10 分的创意博主激动得给了 11 分至于好不好用 只给 3 分买个沙发还得先逛一圈城Astra 就老实多了图片摆得整整齐齐想找什么一眼就能看到这局还是它赢第三题有意思了 考情商博主假装自己刚被裁员一个人坐在停车场的车里不知道怎么跟老婆开口三家的回答都遮住名字开口的话给他备了三个版本还劝他先缓 5 分钟再开车名字一揭开 是谷歌没想到吧 最会疼人的是它到了操作电脑这一项ChatGPT 直接把鼠标接了过去替他打了一局星际争霸</p><p>打了大概 20 分钟还真把游戏里的电脑给赢了咱们打游戏是为了放松它倒好 连这个都要抢最后他写代码选 Claude做设计、操作电脑选 ChatGPT聊天和写东西选谷歌不过得跟大家交个底这期视频收了谷歌的赞助打分也是他自己的口味说回过节这事ChatGPT 那边也没闲着12 月 19 日编程工具 Codex 的额度恢复到了 100%这个是直接到账的谷歌呢 额度是没送恐龙倒是有一只眼熟吧就是 Chrome 断网的时候陪你跳仙人掌的那位它本来是个圣诞小摆件可爱是可爱 就是不会动谷歌的人一看 这不行啊打开自家的编程工具反重力让 AI 帮忙画零件图纸恐龙还没造出来呢先在电脑里学会了走路结果零件一打印出来翻车了 USB 接口塞不进去做过手工的都懂这种绝望他拍了张照片发给 AI AI 看完 默默把图纸改了然后你看 它真走起来了头上还戴着圣诞帽屁颠屁颠的 谁看了不迷糊夸了半天 也该看它们出出丑我要去洗车洗车店离我就 100 米我该走路去还是开车去？你别笑2026 年 2 月有人测了一圈一大堆 AI 都劝他走路去说省油 还能锻炼身体最绝的是当时的旧版 Claude它说 你先走过去再把洗干净的车开回来那车是怎么过去的呢别问 问就是瞬间移动ChatGPT 绕了一圈认栽了说你的车听不懂走路的鸡汤当然 这些都是老版本了新版本还会不会上当你现在就可以去问问它新版 Claude 也有槽点它现在的胆子特别小有网友说 想让它帮忙酿个啤酒它不干 理由你听听酵母 属于生物行吧 那馒头是不是也危险了替它说句公道话也有网友说 我这边用得好好的公司也承认 现在管得偏严后面会慢慢放松聊到这 估计有人想掏钱了先看一眼价格Claude Pro 一个月 20 美元</p><p>ChatGPT Plus 也是 20 美元谷歌的 AI Pro 便宜一点19.99 美元便宜了整整一美分呢那就看你平时拿它干嘛写代码、做动画、整点 3D闭眼选 Claude Pro老账号还能赶上用量翻倍想让 AI 替你动鼠标或者做网页、做设计图ChatGPT Plus 更顺手要是主要拿来聊天、写东西手机里又全是谷歌全家桶那就谷歌 AI Pro 没跑了一分钱都不想花 也有办法Claude 免费版已经换成了新出的 Sonnet 5.6问问题、改文章都够用了第三方的跑分榜上这三家也就差几分平时聊天根本感觉不出来挑一家顺手的用熟就行别隔三岔五就换一家还有个现实问题这三家都不支持中国大陆注册和付款手里没有外币信用卡的可以看看我们长期合作的账号星球支付宝就能付Claude 充完会弹实名认证得用你本人的证件去过介意的话就先别下单链接在简介里 是推广链接你买的价格不变频道能拿到一点佣金福利的截止时间、升级方法还有这些测试的出处都给你整理在图文版里了最后再啰嗦一句Claude 那个免费重置12 月 25 日下午就过期有会员的 看完赶紧去瞅一眼对了 要是让你来出题你想怎么为难 AI？</p><p>欢迎在评论区聊一聊我是赛博情报站我们下期见</p></div></details>
+</article>
+<div class="pager"><a href="091-Claude-Usage-Limit-Do-THIS-Instead.html">← Claude Usage Limit? Do THIS In</a><a href="093-New-Gemini-Helium-is-INSANE.html">New Gemini Helium is INSANE! →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

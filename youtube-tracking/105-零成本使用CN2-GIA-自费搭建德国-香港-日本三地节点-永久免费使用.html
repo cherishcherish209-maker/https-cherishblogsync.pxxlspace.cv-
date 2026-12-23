@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>零成本使用CN2 GIA！自费搭建德国、香港、日本三地节点，永久免费使用 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>零成本使用CN2 GIA！自费搭建德国、香港、日本三地节点，永久免费使用</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·多伦多不多了</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/YkKOfaz6eWs" title="零成本使用CN2 GIA！自费搭建德国、香港、日本三地节点，永久免费使用" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=YkKOfaz6eWs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期视频介绍频道自费购入2台服务器并搭配1台免费服务器，在香港、日本和德国搭建CN2 GIA线路节点，开放给大家永久免费使用。三地节点兼顾亚太低延迟与欧洲切换需求，电脑和手机均可使用，适合想零成本体验该线路的观众按视频方法获取并连接。</p>
+<h2>要点</h2>
+<ul>
+<li>香港、日本、德国三地部署，可按亚太或欧洲需求自由切换</li>
+<li>三台服务器均采用CN2 GIA线路，强调连接体验与稳定性</li>
+<li>由频道自费采购并持续维护，节点永久免费开放</li>
+<li>电脑与手机多端均可上手，按视频方式获取即可连接</li>
+<li>作者邀请观众在评论区反馈三地节点的延迟与速度测试结果</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11306 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（en-orig）】</p><p>Thank you all so much for your support along the way. I now have 4,200 subscribers on YouTube, and my Telegram also has 4,400 subscribers. It’s not a huge number, but it’s not small either. So, to show my appreciation for your incredible support, I’ve made these videos. First, let me explain to everyone why I&#x27;m doing this. I don’t charge a cent, I won&#x27;t consider adding ads, I won&#x27;t collect any of your data, and I certainly won’t try to scrape your personal information to make money off of it. Because I believe that since I chose to provide this service, I must do my best to make it better; out of a sense of responsibility to you all, I will not collect any of your data. Technically speaking, if I were to rely purely on technical means to dig into your information, I could probably find a way to do it.</p><p>But I guarantee you here, because these are servers I bought and set up myself, I will never access any of your data. If any data I were to access caused any impact on you, I would take full legal and personal responsibility for it. Alright, let’s stop the small talk and take a look at the two servers I bought. I bought Hong Kong and Japan servers on Ewok. This one is Japan, specifically Osaka, and this one here is Hong Kong. Next, let’s see how much the monthly fee is. I’ll click on billing here, then click on my invoices. Okay, as you can see, I pay 12 dollars a month. The first one is Japan, and the second one is Hong Kong. That’s about 100-plus RMB each; together, it’s around 200, maybe 180 or 170. Let’s just round it up to about 200 yuan. Alright, let’s click on the dashboard.</p><p>You can see that when I released my previous video, the Japan server was out of stock, but it’s been restocked today. So, why did I choose to buy servers from Ewok? The reason isn&#x27;t that their servers are cheap, but that the CPUs they use are quite rare. I think at this price point, they are extremely rare to find. Because for just 100 yuan a month, you get an AMD CPU with a top frequency of 6GHz, and even during peak hours, it still performs like a beast. Honestly, with other people&#x27;s nodes or servers, the connection lags whenever it wants, and you can&#x27;t bypass the firewall when it fails. But with theirs, you can bypass as much as you want; it can even handle your full bandwidth because of its powerful CPU and what you&#x27;d call a robust network.</p><p>If you buy their standard network, it&#x27;s usable, but for their premium network, you can see options here for Kuala Lumpur, Malaysia, as well as Hong Kong and Japan. I’ve tested Hong Kong, and Telecom uses CN2 GIA. For Kuala Lumpur, Malaysia, it uses optimized routing for all three major carriers, meaning Telecom, Mobile, and Unicom all run on CN2 GIA, which is that premium-grade line. Alright, let&#x27;s open up our server info now so I can run a live test and show you how its three-network return path performs. We&#x27;ll start by testing Hong Kong. I&#x27;m using a one-click script from a tech expert here; it has a speed test function, so we&#x27;ll just enter eight and hit enter. Okay, I&#x27;ll select twelve to test our three-network return paths, and at the same time, I&#x27;ll also run the test for the Japan server. Alright, you can see the three-network return path results are in.</p><p>For our Hong Kong server, Beijing Telecom uses CN2 GIA, but Beijing Unicom and Beijing Mobile—our northern routes—use other, standard lines. Then for Shanghai, Telecom uses CN2 GIA, Mobile uses CMI, while Unicom goes through other lines. Over in Shenzhen, or rather the Guangdong area, Telecom, Unicom, and Mobile all use the carrier backbones; Telecom uses CN2, Unicom uses Unicom 169, and Mobile uses CMI. Looking at Japan, it seems all of them go through the three-network backbones, meaning Japan is more balanced than Hong Kong. But I consider Hong Kong a &quot;Telecom joy machine&quot; since you can see Telecom is always on CN2 GIA, and even the lowest-tier Telecom uses its backbone. As you can see, for Unicom and Mobile— here Beijing Mobile and Shanghai Unicom —they just use standard, plain lines. Meanwhile, Japan uses the three-network backbones across the board.</p><p>Alright, our return path tests are finished. Are you satisfied with these network routes? And this is my way of giving back to everyone, free for you to use forever. Alright, now let&#x27;s open our node and see if we can use it to access YouTube normally. Why am I asking if it can open YouTube instead of running a speed test? As those who know me are aware, I&#x27;ve exceeded my mobile data limit, so how am I getting internet on my computer? I use a mobile hotspot for my computer; my phone connects to it, and after using nearly 300GB, my speed has been throttled to 1Mbps, so a speed test won&#x27;t yield a baseline result. However, if it can open YouTube, it proves that my node is currently valid, and I kindly ask you to subscribe to my YouTube channel, join my Telegram channel to get these nodes, and comment below on your test results.</p><p>But please don&#x27;t all run speed tests, as I&#x27;m afraid the data will be completely exhausted. Alright, now let&#x27;s add my node to my v2ray and take a look. I&#x27;ll use Hong Kong as an example for now, since my Japan server was just set up. Setting up the panel on the Japan server would take me a lot of time, so I&#x27;ll just use the Hong Kong server for the demo. Of course, after watching this video, join my Telegram channel; by the end of this month, my Hong Kong and Japan nodes will be available on time for everyone to use for free forever. Alright, let&#x27;s first answer a question for everyone. Many beginners here ask: &quot;Wow, how do I set up the panel and the nodes?&quot; Please watch my previous videos: go to my homepage, click on my playlists, and look for the &quot;3 x-ui Panel Setup&quot; playlist. Click it to learn how to set up the panel and build your own nodes.</p><p>Alright, without further ado, let&#x27;s go to the left sidebar, click on &quot;Inbounds,&quot; then &quot;Clients&quot;—my mistake, click &quot; Clients&quot;—then click &quot;Add Client,&quot; enter &quot;Demo,&quot; and for &quot;Enable Inbounds,&quot; I&#x27;ll select all. Then click &quot;Create.&quot; Alright, I&#x27;ll click on the QR code. Then scroll down. Copy this, then open our v2ray. Click on a blank space and paste it in. Alright, let&#x27;s select it, right-click, and test the latency to see if it has any delay. In Kazakhstan, the latency is bound to be quite high because the routing through Kazakhstan isn&#x27;t optimized for Chinese networks, but as you can see, it is usable despite the latency. If you are a domestic user, you would be routed through the three major carrier backbones or China Telecom&#x27;s CN2 GIA. We’ll set it to active, then enable the system proxy. Next, we open a new tab. Now we open YouTube, let&#x27;s click on YouTube.</p><p>Well, as you can see, YouTube opens normally, and it shows HK, which means I haven&#x27;t been &quot;sent to China&quot;—you can see that for yourself. It is possible to open and access YouTube normally. Why is the speed so slow? As I said, my phone has been speed-limited, so there&#x27;s nothing I can do; it&#x27;s pretty good that it can open at all at 1 Mbps, don&#x27;t you think? I had to wait almost two hours just to upload a video to YouTube. Okay, let&#x27;s close YouTube and try a Google search. I&#x27;ll just type something and hit enter to search and see what happens. Great, as you can see, it&#x27;s searching perfectly fine. You can see here that the location is displayed as Hong Kong. Now, I think Hong Kong might be blocked for Gemini and many other AI apps, so let me check if my node can access AI. If it doesn&#x27;t work, don&#x27;t worry, I&#x27;ll find a way to unlock it later. We click on Google Gemini.</p><p>Alright, as you can see, my node is able to open Gemini normally, so Gemini is usable. Now, let&#x27;s open a new tab and see if ChatGPT can be accessed normally. No, as you can see, ChatGPT cannot be opened; it says please try again later, and if you have a VPN on, try turning it off. I should say it&#x27;s likely unsupported, although it didn&#x27;t explicitly say my region is unsupported, I&#x27;m not sure. I think it&#x27;s because I have v2ray enabled, or perhaps this Hong Kong node simply cannot access ChatGPT. Okay, let&#x27;s open another new tab to check how the IP quality is. We&#x27;ll just open any IP detection website here, and I&#x27;ll search for &quot;IP check&quot;. Okay, we&#x27;ll open this site to check our IP quality. Alright, as you can see, this is our IP, followed by the ASN, the bot traffic percentage, and here are the IP sources: broadcast IPs, data center IPs, and neutral ones.</p><p>Because for this node, what I can tell you is that it uses high-quality network, but I can&#x27;t guarantee it&#x27;s a native or residential IP. If it were a native or residential IP, it wouldn&#x27;t be this price, nor could it be free. Those of you familiar with node services know that those types of nodes aren&#x27;t something you can just get for free, right? What can we do by scrolling down further? Close the new tab, close this tab, then open a fresh one, and let&#x27;s see if it opens normally. Oh, I&#x27;m worried this video might get flagged, so I won&#x27;t look at that here. Those who need it can test it yourselves and take a look. Alright, to wrap things up here, I want to make a statement: after I roll out the new Japan and Hong Kong nodes by the end of this month, what is my strategy? That is, for every user starting out, since I&#x27;m still in the early stages, traffic will be a bit low.</p><p>After all, it&#x27;s completely free, and as I said, I won&#x27;t insert any ads or collect any data; I&#x27;ll provide 1.5 GB of free monthly traffic. Also, I&#x27;m currently working on a wrapper app for mobile. I’ll be upfront: I’m just making a wrapper app. I didn’t develop the software myself; I won&#x27;t claim to be as fancy or impressive as other creators. I wrapped it, and I&#x27;ll admit it. I wrapped it, I&#x27;ll admit it. In there, you can manually check in; for every day you check in, you get 50MB, and for every seven days, you get 200MB of traffic. Then come February or March, I will continue to add new servers and keep increasing the free quota for everyone, potentially up to 3GB, 5GB, 10GB, 20GB, or 30GB. But no matter what, I will find a way to get everyone at least 20GB of traffic, completely for free. Also, here is a final disclaimer.</p><p>My nodes do not support downloading large files, nor do they support any illegal or non-compliant activities. Once I discover any non-compliant activity, including black-market operations, gray-market industries, or anything skirting the edge of the law, I will immediately and permanently ban you. Therefore, I urge everyone to maintain a clean online environment while using our nodes. I provide these nodes for free, indefinitely, for everyone to use forever. Alright, if you haven&#x27;t subscribed to my YouTube channel or joined my Telegram channel yet, hurry up and join my YouTube channel and subscribe to my Telegram channel. I will continue to provide updates, including more useful free VPNs, as well as paid or low-cost high-quality VPS options, tutorials on how to set up nodes on VPS, and everything else; I&#x27;ll cover it all. If you need this, just go ahead and subscribe to me.</p><p>If you found this video helpful, please leave a comment below the video, give it a like, or say, &quot;Wow, I love it!&quot; Thank you all very much, and thank you for your support throughout this journey. Alright, thank you for watching this video, and I&#x27;ll see you in the next one.</p></div></details>
+</article>
+<div class="pager"><a href="104-Muse-Video-2-Is-WILD-for-Ads.html">← Muse Video 2 Is WILD for Ads!</a><a href="106-Muse-Video-2-实测-免费30秒锁脸带对白-3条撞穿周额度-多个账号拼接AI短剧-吞字残句怎么救-员工通道-4.html">Muse Video 2 实测：免费30秒锁脸带对白，3条撞 →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
