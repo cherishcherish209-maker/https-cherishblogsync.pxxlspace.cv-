@@ -1,10 +1,10 @@
 # cherish 追踪空间同步博客
 
-> cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取。更新时间 2026-12-22 20:39 CST。先读 /index.md 总索引，或 /data.json 机器可读汇总；每条有 Markdown 与 HTML 文章页两个版本。
+> cherish 各追踪空间的静态同步镜像（文章库式呈现），供 AI 读取。更新时间 2026-12-23 11:21 CST。先读 /index.md 总索引，或 /data.json 机器可读汇总；每条有 Markdown 与 HTML 文章页两个版本。
 
 ## YouTube 收集
 
-cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。 共 318 条。索引：/youtube-collections/index.md，文章库列表页：/youtube-collections/index.html
+cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。 共 333 条。索引：/youtube-collections/index.md，文章库列表页：/youtube-collections/index.html
 
 ## YouTuber 追踪
 
@@ -12,11 +12,11 @@ cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
 ## 每日 YouTube 推送
 
-每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。 共 349 条。索引：/daily-push/index.md，文章库列表页：/daily-push/index.html
+每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。 共 359 条。索引：/daily-push/index.md，文章库列表页：/daily-push/index.html
 
 ## Instagram 追踪
 
-追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（167/249 条）、原文转写稿与画面文字，无语音/图片帖如实标注。 共 249 条。索引：/instagram/index.md，文章库列表页：/instagram/index.html
+追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（189/271 条）、原文转写稿与画面文字，无语音/图片帖如实标注。 共 271 条。索引：/instagram/index.md，文章库列表页：/instagram/index.html
 
 ## 抖音追踪
 

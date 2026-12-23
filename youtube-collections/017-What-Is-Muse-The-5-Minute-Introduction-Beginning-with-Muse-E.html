@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-11</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/v1nNvf7Mn2c" title="What Is Muse? (The 5-Minute Introduction) | Beginning with Muse Ep. 1" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=v1nNvf7Mn2c" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是《Beginning with Muse》第1集，用5分钟介绍 Meta 的个人 AI 代理 Muse：它与 ChatGPT、Gemini 的核心区别是能连接 Gmail、日历等应用并真正执行任务，而不只是生成文字。视频还列举了它能做的事（邮件分拣、排会、定时简报、调研、做文档等）、适合的人群，以及去 muse.ai 免费注册、先连一个应用试小任务的上手方法。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>定位区别：ChatGPT 是聪明的对话、回答问题，Muse 是聪明的助理、替你做事——例如直接找到客户、起草并发送跟进邮件，无需复制粘贴或打开其他应用</li>
+<li>能连接 Gmail、Google Calendar、Spotify 等应用，处理邮件、日程、提醒与周期任务、调研摘要、文档/演示/表格、图片与音频、目标习惯追踪和每日晨间简报</li>
+<li>三大差异：能采取行动（发邮件、订约、管文件）、能在后台持续工作（关掉应用也不停、完成会通知）、能主动按计划检查并提醒</li>
+<li>适合事多时间少的人，尤其小企业主、自由职业者、学生和忙碌的家长；用得越多越懂你的偏好、日程和目标</li>
+<li>上手方法：muse.ai 建号（免费版够体验），先只连 Gmail 或日历中的一个，给个小任务试试，像对人说话一样下指令即可；同时提醒 Muse 仍在演进、部分功能还粗糙</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3936 字</span></summary><div class="transcript"><p>You&#x27;ve heard of Chat GPT. You&#x27;ve heard of Gemini. But there&#x27;s a new AI in town, and it does something neither of them do. It&#x27;s called Muse. It&#x27;s built by Meta. And it&#x27;s not just a chatbot. It&#x27;s a personal agent that actually does things for you. In the next 5 minutes, I&#x27;m going to tell you exactly what Muse is, who it&#x27;s for, and how to get started. No hype, no jargon. Let&#x27;s go. So, what is Muse? Muse is Meta&#x27;s personal AI agent. The keyword is agent. Chat GPT answers your questions. Muse does your tasks. Here&#x27;s the difference. You ask Chat GPT, &quot;What&#x27;s a good email to send a client?&quot; It writes the email. You copy it, open Gmail, paste it, and send it. You tell Muse, &quot;Send a follow-up email to my client.&quot; Muse finds the client, drafts the email, and sends it. You didn&#x27;t open another app. You didn&#x27;t copy-paste anything. That&#x27;s the shift. Chat GPT is a really smart conversation. Muse is a really smart assistant. What can it actually do? Muse connects to the apps and services you already use, Gmail, Google Calendar, Spotify, and more. Once connected, it can read and triage your email, schedule meetings and manage your calendar, set reminders and recurring tasks, research topics and write summaries, create documents, presentations, and spreadsheets, generate images and audio, track your goals and habits, send you a daily briefing every morning, and it does this proactively. You can set up scheduled tasks, say, &quot;Every morning at 7:00, summarize my inbox and tell me what needs my attention.&quot; Muse does it, every day, without you asking again. It also remembers things, not in a creepy way, in a useful way. It learns your preferences, your schedule, your goals. The more you use it, the more personalized it gets. Who is it for? Honestly, anyone who has too much to do and not enough time. But, it&#x27;s especially powerful for small business owners drowning in admin work, freelancers juggling clients and deadlines, students managing classes and assignments, busy parents coordinating family logistics, anyone who&#x27;s ever thought, &quot;I wish I had an assistant.&quot; If you&#x27;ve ever paid for a virtual assistant or wished you could, Muse is worth a look. How is it different from Chat GPT or Gemini? Three big differences. First, Muse takes action. Chat GPT and Gemini mostly generate text. Muse connects to your accounts and does things, sends emails, books appointments, manages files. Second, Muse works in the background. You can give it a task, close the app, and it keeps working. When it&#x27;s done, it notifies you. Chat GPT stops when you close the tab. Third, Muse is proactive. It can check things on a schedule, watch for changes, and alert you. It&#x27;s less ask me anything and more I&#x27;ve got this. That&#x27;s not to say Chat GPT and Gemini are bad. They&#x27;re excellent at what they do, but they&#x27;re tools you use. Muse is more like a team member you delegate to. How do you get started? It&#x27;s simple. Go to muse.ai, create an account, and start chatting. The free tier gives you a real feel for what it can do. Then, connect one thing, just one. Your Gmail or your calendar. Give Muse a small task. What&#x27;s on my calendar tomorrow? Summarize my unread emails. See what happens. That&#x27;s it. You don&#x27;t need a tutorial. You don&#x27;t need to learn prompting. Just talk to it like you&#x27;d talk to a person and tell it what you need. One thing to know, Muse is still evolving. New features drop regularly. Some things work great. Some are still rough around the edges. That&#x27;s why this series exists. I&#x27;m testing everything in the real world so you don&#x27;t have guess. In the next episode, we&#x27;re going deep on your first week with Muse. The exact setup steps, which accounts to connect first, and the five tasks to try on day one that&#x27;ll show you what this thing can really do. If you want to try Muse yourself, there&#x27;s a link in the description. And if you use my referral code, we both get bonus tokens to keep exploring. See you in episode two.</p></div></details>
+</article>
+<div class="pager"><a href="016-20元的玩客云-60S打造史上最强软路由-选择推荐-接线演示-刷机OpenWrt系统-科学上网PassWall-插件设置.html">← “20元的玩客云，60S打造史上最强软路由；选择推荐+接线演</a><a href="018-Your-First-Week-with-Muse-Setup-5-Tasks-to-Try-Beginning-wit.html">Your First Week with Muse (Set →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

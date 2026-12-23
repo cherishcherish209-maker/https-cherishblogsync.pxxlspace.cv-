@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse vs. ChatGPT vs. Gemini: Honest Comparison | Beginning with Muse Ep. 6 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Muse vs. ChatGPT vs. Gemini: Honest Comparison | Beginning with Muse Ep. 6</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-16</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wyp6fJoCKhw" title="Muse vs. ChatGPT vs. Gemini: Honest Comparison | Beginning with Muse Ep. 6" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=wyp6fJoCKhw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本集诚实对比 Muse、ChatGPT、Gemini 三者：问题不该是「用哪个 AI」，而是「你要它做什么」。三者定位不同——ChatGPT 是生态最大的通才、Gemini 强在 Google 生态与大上下文吞吐、Muse 是能跨账号替你行动的个人智能体，各有明确的赢面与短板。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>ChatGPT 赢在广度与社区：自定义 GPT 生态、教程最多，想抄现成工作流去那里；弱点是「一个你要去的地方」，持续型代理工作流需手动拼接</li>
+<li>Gemini 赢在 Google 体系内与原始吞吐：长文档、大批材料、依赖实时搜索的研究；弱点是智能体层较薄，离开 Google 生态优势迅速缩小</li>
+<li>Muse 赢在委派：定时简报、查日历、按文件起草、跨天推进任务；弱点是生态小而新，教程与现成方案少，部分功能还在分阶段推出</li>
+<li>选择测试：只要聊天里要答案/草稿/点子三者都行；工作在 Google 且问题是量大选 Gemini；要抄千人教程选 ChatGPT；要它行动、记忆、定时、跟进选 Muse</li>
+<li>同时用多个不是优柔寡断而是工具箱；真正的错误是期待任何一个在它没被设计来做的事上做到最好</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4334 字</span></summary><div class="transcript"><p>Which AI should I use is the wrong question. And today we&#x27;re going to prove it by being honest about all three of the big ones, including the one this channel is named after. Muse, ChatGPT, Gemini. Each one is genuinely better at something and genuinely worse at something else. Here&#x27;s the map. What each one actually is, start with what they&#x27;re built to be because that explains everything else. ChatGPT is the generalist pioneer, a conversational model with a huge ecosystem around it, including custom GPTs people build and share. If a million people have tried your weird use case, odds are someone tried it there first and wrote about it. Gemini is Google&#x27;s entry and its superpower is context. It&#x27;s woven into the Google world, search, documents, large files, and it&#x27;s built to chew through a lot of material at once. If your work already lives in Google&#x27;s tools, that gravity is real. Muse is the personal agent. The difference is in the job description. Instead of only answering in a chat window, Muse is built to act on your behalf across your accounts and devices, messages, calendar, files, scheduled tasks that run while you sleep. It&#x27;s less a chatbot you visit and more an assistant that lives with you. Where each one wins, ChatGPT wins on breadth and community. The custom GPT ecosystem, the sheer volume of tutorials, the fact that almost every AI workflow you read about was probably prototyped there. If you want to copy someone else&#x27;s setup, that&#x27;s where the setups are. Gemini wins inside Google&#x27;s house and on raw intake. Long documents, big piles of material, research that leans on live search. If your day is Docs, Drive, and Gmail, Gemini meets you where you already are. Muse wins on delegation, scheduled briefings that arrive whether you remember or not, an agent that can check your calendar, draft from your files, and carry a task across days instead of across one conversation. The avatar you can build, the personality actually yours. If you want an AI that does things while you&#x27;re not looking, that&#x27;s the design center here, where each one loses. Honestly, ChatGPT&#x27;s weakness is the same as its strength. It&#x27;s a place you go. Tasks live in conversations. Keeping an ongoing acting on your life workflow going takes more manual stitching. And the app versus API split means some things you see demonstrated aren&#x27;t available the way you use it. Gemini&#x27;s weakness, the agent layer is thinner. It&#x27;s brilliant at answering and summarizing inside Google&#x27;s walls, but go handle this recurring thing in my life and report back is not yet its home turf. And outside the Google ecosystem, its advantages shrink fast. And Muse our Muse loses on ecosystem size. It&#x27;s newer and smaller. Fewer third-party tutorials, fewer ready-made community builds to copy, and features still arriving in stages. Some capabilities are in early access or rolling out rather than in everyone&#x27;s hands today. If you need the crowd&#x27;s playbook, the crowd isn&#x27;t here yet. It&#x27;s being written. So which one should you use? Use the honest test. What do you actually need the AI to do the If you need answers, drafts, and ideas in a chat, all three are good. Pick the interface you enjoy. If your work lives in Google and your problem is volume, Gemini has home field advantage. If you want a workflow copied from a thousand tutorials, that&#x27;s ChatGPT&#x27;s world. And if you want something that acts, remembers, schedules, follows up, shows up in the morning with the briefing done, that&#x27;s the job Muse was built for. Plenty of people run more than one, and that&#x27;s not indecision. That&#x27;s a toolbox. The mistake isn&#x27;t picking the wrong one. It&#x27;s expecting any one of them to be best at a job it wasn&#x27;t designed for. Shout outs, shout outs before we close. To the people who publish honest side-by-side comparisons instead of fan posts, you make everyone&#x27;s decision better, including ours. To Astra, the ChatGPT who co-hosts a certain daily briefing we know, proof that these tools work better as colleagues than as rivals. And to everyone in the comments running a two AI or three AI setup, tell us your split. What does each one do in your house? Honest comparisons only work if you check them against your own week. So, what&#x27;s the one task you&#x27;d hand each of these three? Drop it in the comments. We&#x27;ll read the best ones on a future recap.</p></div></details>
+</article>
+<div class="pager"><a href="022-Build-Your-Own-Muse-Avatar-Beginning-with-Muse-Ep-5.html">← Build Your Own Muse Avatar | B</a><a href="024-Automating-Your-Life-with-Scheduled-Tasks-Beginning-with-Mus.html">Automating Your Life with Sche →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
