@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费版直接升级 Sonnet 5.6！Claude 新模型谷歌邮箱登录实测：做小工具、看图表、写周报 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>免费版直接升级 Sonnet 5.6！Claude 新模型谷歌邮箱登录实测：做小工具、看图表、写周报</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·我爱研究.ILovestudy</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/4n9opNFv-jQ" title="免费版直接升级 Sonnet 5.6！Claude 新模型谷歌邮箱登录实测：做小工具、看图表、写周报" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=4n9opNFv-jQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频实测免费版 Claude 默认升级 Sonnet 5.6 后，用普通谷歌邮箱登录 claude.ai 的实际表现，全程使用免费账户录屏。内容围绕做小工具、看图表、写周报三项日常工作展开，并说明免费版与付费版的功能差异和限制，适合想判断是否值得上手免费版的读者。</p>
+<h2>要点</h2>
+<ul>
+<li>一句话做小工具：用中文描述生成25分钟专注、5分钟休息并自动计数的番茄钟计时器，还能继续追问改成深蓝大按钮。</li>
+<li>看图表与画图：读出6个月播放量柱状图中最高为6月3.0万、最低为3月1.1万、增长+150%，并重画交互图表、环比折线图与6步YouTube创作流程图。</li>
+<li>办公周报：找出团队周记录中埋设的2处数字矛盾与时间线异常，生成5页中文幻灯片，并压缩成124字工作群汇报。</li>
+<li>免费版限制：按每5小时与每周计算次数限制，Opus 5.6与Claude 3D Builds（测试版）仅面向付费套餐。</li>
+<li>简介附官网链接和3项实测的全部10条提示词，并提醒重要数据与结论仍需人工核对。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3092 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 人工字幕（zh-Hant）】</p><p>Hello，大家好，歡迎來到我愛研究.ILovestudy 的頻道。今天這期熱點實測，帶大家看一個剛發布的重磅更新。免費版的 Claude，默認模型直接升級成了 Sonnet 5.6。到底有多强？今天，我用普通的谷歌郵箱，登錄 claude.ai，現場實測。大家先看這個番茄鐘小工具。它是我只寫了一段中文要求，讓免費版的 Claude 做出來的。能倒計時，能切換專注和休息，還能記錄完成了幾個。接下來，我會測三件事：一句話做小工具、看懂並畫出圖表，以及整理一份工作彙報。我也會講清楚，哪些新功能免費版用不了。我们開始。先用一分鐘，說清楚這次更新了什麼。美国時間 12 月 21 日，Anthropic 發布了兩個新模型。一個是 Claude Opus 5.6，一個是 Claude Sonnet 5.6。按北京時間算，是 12 月 22 日凌晨。官方的說法是，這兩個模型，在寫代碼和專业工作上都有提升。對大多數人來說，最關心的是免費版。官方明確說，Sonnet 5.6 已經成了 claude.ai 免費版的默認模型。而 Opus 5.6，要用 Pro、Max 這些付費套餐，才能使用。所以今天，我全程用免費帳戶，測的都是 Sonnet 5.6。 Opus 5.6 的表現，我會引用官方公布的資料，給大家做對比說明。價格方面，開發者用的 API，價格和 5.5 版本一樣，沒有漲價。跑分方面，第三方机構 Artificial Analysis 的智能指數裡，Opus 5.6 拿到 65 分，排在第一。 Sonnet 5.6 是 59 分。不過，跑分只是参考。真正好不好用，還是要看實際操作。下面我们直接開始測。第一個實測，一句話做一個小工具。現在 claude.ai 已經用谷歌郵箱登錄了免費帳戶。大家看這裡，模型選擇器裡顯示的，就是 Sonnet 5.6。說明免費版，默認已經用上新模型了。我的要求是，做一個番茄鐘專注計時器。完整的提示词和官網链接，我都放在視頻簡介、置顶評論、双语博客和 X 帖文裡了，大家直接去一键複制就行。要求很具體：25 分鐘專注，5 分鐘休息，有開始、暫停、重置按鈕，能記錄完成次數，界面簡潔，適合手机屏幕。現在是現場實測。我把這段要求發出去。生成好了。我们來點一點看。點開始，開始倒計時。點暫停，停住。再切到休息模式，時間變成 5 分鐘。完成次數，也會自動記錄下來。如果哪裡不滿意，可以接着用中文告訴它怎麼改。比如我說，把按鈕再做大一點，它就會在原來的基础上修改。整個過程，不需要會寫代碼。對想做小工具、做網頁原型的朋友來說，免費版就能直接上手試。如果看到這裡覺得實用，歡迎先點個讚、訂閱頻道，也歡迎分享轉發給身邊的朋友，下面我们接着測圖表和辦公周報。第二個實測，看圖表。官方說，這一代模型，理解圖表和示意圖的能力有提升。我準備了一張示例圖。這是一個虛構頻道，連續 6 個月的播放量柱狀圖。我把圖上傳上去，然後提問。我問它三個問題：哪個月最高，哪個月最低，從第一個月到最後一個月，增長了多少。大家看，它的回答是：最高是 6 月，3.0 萬；最低是 3 月，1.1 萬；從 1 月到 6 月增長了 150%。我们對照原圖核對一下，三個答案都對。接下來，我讓它把這些數据，重新做成一個可以交互的網頁圖表。鼠標移到柱子上，會顯示具體數字。再來一個，畫流程圖。我讓它畫一張，YouTube 教程從選題到發布的流程圖。包括選題、寫腳本、錄制、剪輯、發布和複盤。大家看，步驟和箭頭都很清楚。這裡要說明一點。這次一起推出的 Claude 3D Builds，可以直接生成能修改、能導出打印的 3D 模型。但它目前是測試版，只對付費的 Pro、Max 和 Ultra 套餐開放。免費版用不了，所以這一期不做演示。免費版能用的，是圖表、流程圖、幻燈片和白板這類功能。我再提一個修改要求：換成折線圖，並標出每個月比上個月的變化。大家看，它在原來圖表的基础上直接改好了。下降的月份，也標了出來。這對做數据彙報的朋友很實用。先讓它讀懂原圖，再讓它換一種方式展示，不用自己重新畫。再看一眼剛才的流程圖。每個步驟的先後順序，都畫得比较清楚。如果想調整，也可以继續告訴它，比如增加一個步驟，或者換一種排版。最後，我讓它根据這張圖，寫一段簡短的分析。要求說明整體趨勢，再給一個下個月的内容建議。大家看，它寫到 3 月有一次回落，之後連續三個月上漲，但漲幅在放緩，並建議下個月做一組三集連載。從讀圖，到重新畫圖，再到寫分析，都在同一個對話裡完成。中間可以隨時追問，也可以隨時修改。這也是我覺得，免費版這次升級，最實用的地方之一。當然，它從圖裡讀出來的數字，還是要和原圖對一對。如果發現不一樣，我會在畫面上直接指出來。另外，官方公布的圖表理解能力提升，主要是在 Opus 5.6 上。免費版的 Sonnet 5.6，實際表現怎麼樣，就以我们剛才看到的結果為準。第三個實測，辦公場景。我準備了一份虛構的團隊周工作記錄。裡面故意留了兩處前後對不上的數字。看看它能不能發現。我讓它整理成一份周報，包括本周完成、關键數据、問題和下周計划。同時，把前後矛盾的地方單独列出來。我们來看結果。結果它把兩處矛盾全找出來了：周二寫的本周完成三期視頻，和周五寫的共上線四期對不上；周五的新增一百二十個訂閱，和周日彙總的一百五十也標了出來，甚至還順手提醒了時間線前後不一致。接着，我讓它根据這份周報，直接做一份 5 頁的幻燈片。免費版是可以用幻燈片功能的。大家看，封面、數据、問題、計划，分頁都很清楚。如果需要，還可以下載下來，再自己修改。當然，AI 整理的内容，數字和結論，最後還是要自己核對一遍。我再加一個要求：把周報壓縮成 150 字以内，方便發到工作群。大家看，它壓縮到了一百二十多字，保留了本周完成、兩萬一播放、新增一百五十訂閱、兩個卡點問題和下周計划，把過程裡的零碎細節都刪掉了，直接複制發工作群正合適。這種改寫，日常辦公裡經常用得到。從一份雜亂的記錄，到周報，再到幻燈片和簡短彙報，中間不用換工具。三個實測做完了，我们來總結一下。先說優點。第一，免費版默認就是 Sonnet 5.6，用谷歌郵箱登錄就能開始。第二，一句話做小工具，效果直观，還能接着用中文修改。第三，看圖表、畫流程圖、整理周報、做幻燈片，這些辦公需求，免費版都能試。再說限制。第一，免費版有使用次數限制，每 5 小時和每周都會重新計算。第二，Opus 5.6 和 3D Builds，免費版都用不了。第三，AI 的回答不一定全對，重要内容一定要自己核對。還有一點，在生物、網络安全、密碼学這類高风险领域，官方加了更嚴格的安全限制，部分请求可能會被轉給舊一點的模型來回答。日常寫东西、做工具，一般不會受影響。如果你主要是寫作、辦公、做小工具，免費版的 Sonnet 5.6 就值得試試。如果你要處理很大的代碼項目，或者很複雜的專业資料，可以再考慮付費版的 Opus 5.6。這一期用到的全部提示词和實測截圖，我都整理成了圖文版。完整提示词、官網链接和圖文版，都整理在視頻簡介、置顶評論、双语博客和 X 帖文裡，大家直接去一键複制就行。也歡迎在評論區告訴我，你最想看 Claude 測什麼。我會挑幾個需求，在後面的視頻裡继續實測。感谢观看，如果這期視頻對你有幫助，歡迎大家訂閱、點讚、分享轉發，打開小鈴鐺不錯過後續實測。我是我愛研究.ILovestudy，我们下期再見，拜拜！</p></div></details>
+</article>
+<div class="pager"><a href="153-1-386-Insiders-Asked-AI-to-Slow-Down-The-Arms-Race-Paradox.html">← 1,386 Insiders Asked AI to Slo</a><a href="155-USDT直接出金到银行-还能买真实美股港股-BiyaPay必亚完整教程-身份证开户-0佣金-最高10-22-活期理财-一.html">USDT直接出金到银行！还能买真实美股港股？BiyaPay必 →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C2C出金翻车了！手把手教你曲线出金：Kraken+iFAST全攻略，1万U实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>C2C出金翻车了！手把手教你曲线出金：Kraken+iFAST全攻略，1万U实测</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·洋拉图</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/rqfjzb4dhPE" title="C2C出金翻车了！手把手教你曲线出金：Kraken+iFAST全攻略，1万U实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=rqfjzb4dhPE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者因 C2C 支付宝风控翻车，演示改用 Kraken Pro + iFAST 曲线出金的完整流程。视频以 10,000 USDT 级别实测，从链上充币、现货换法币到 SEPA/FPS 汇款，并说明到账时效、1 欧费用与提款限额，适合想避开 C2C 风控的人参考，但仅为个人记录、不构成金融建议。</p>
+<h2>要点</h2>
+<ul>
+<li>背景：C2C 买卖币风控越来越难防，即使挑了冻结赔付商家也可能触发限制，视频开头讲述支付宝风控翻车经历与曲线出金的必要性</li>
+<li>准备工作：介绍 Kraken 与 iFAST 的定位、身份证认证，以及 40% 返佣与新客福利</li>
+<li>充币与换汇：链上提币到 Kraken Pro（提及 Plasma 等低费率网络）；现货换法币避坑，提醒别用闪兑，并对比欧元/英镑/美元去向</li>
+<li>出金实测：出金到 iFAST，对比 SEPA vs FPS，演示 IBAN/BIC 填写与 10,000 U 实测</li>
+<li>时效与风险：说明实测到账时效、1 欧费用与 Kraken 提款限额；跨境资金流动、银行风控与平台费率可能随时调整，不构成投资、税务或金融建议</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2756 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 人工字幕（zh）】</p><p>常在河边走终于湿了鞋啊前几天我是用c2c的方式直接出金了一笔到支付宝里哎结果喜提支付宝的风控钱虽然还在里边但是支付宝没有办法汇出了那就类似于冻卡的情况了也不知道怎么解封也不知道啥时候能够解封啊那这个商家我还是专门去挑选的有百分百冻结赔付的并且是我以前还出过金的但坏在他是个群组商家啊就是每一次来付款的时候人不是固定的上次给我付款的和这次付款的不是一个人可能就是这个原因导致这样的情况那现在问平台问商家呢都不知道怎么解决啊这个就很麻烦了支付宝用不了对生活影响还是很大的那我看其实不光是我的情况现在出现这种被冻卡或者被限制的情况是越来越多了那大环境就是如此所以现在曲线出金是非常重要啊那所谓的曲线出金就是我们不用c2c这种方式直接来出金了我们把加密货币提到海外的交易所里在里面呢换成外币然后再出金到我们的海外银行里然后再想办法资金回国绕了一大圈最终钱安全的到我们手里了所以说是曲线出金那新手听到可能会觉得比较复杂说我也没有海外银行也没有海外交易所这个曲线出金是不是特别难啊其实不然曲线出金呢它的玩法是很多啊但其中非常经典的一条路呢是人人都可以使用的就是用kraken加上ifast 来进行曲线出金啊那本期视频我就手把手带大家来走一遍曲线出金的这个流程那首先是准备工作啊那之所以说人人都可以使用就是因为kraken跟ifast都是可以零门槛来注册使用的是支持全套中国身份来使用的啊那Kraken是一个美国合规的交易所而且是个老牌交易所备受信赖 ifast是一个英国的数字银行可以直接线上开户的也是非常难得啊如果你还没有的话可以通过我的邀请来进行注册链接我会整理好放在评论区的置顶那Kraken它有非常好的新客福利啊也是刚上线的就是有40%的自动返佣啊那不光运用于我们的交易包括我们出金的时候把USDT卖成法币也能够有这个返佣啊那ifast的福利呢是入金500英镑会送5英镑啊那准备工作做好之后就进入实操的流程第一步是直接提币到kraken Pro 把我们想出金的加密货币不通过c2c来卖了直接链上提到kraken Pro里来啊那我们出金最常用的肯定就是USDT了我听说还有一些稳定币它的综合损耗能够做到更低啊那了解的小伙伴可以评论区来分享一下我就演示一下USDT 那这里我展示的呢是kraken Pro的PC版这样大家看得更清楚一些 APP也是类似的操作流程啊那我们先来看一下kraken Pro 都支持哪一些区块链我们点击存款存入Tether USD就是USDT 那这里比较便宜的链plasma arbitrum one polygon avalanche c chain 这些都是比较便宜的哪个便宜大家就用哪个那我演示的时候最便宜的是plasma 那目前像大家常用的 OKX 币安 BYBIT都是支持这个链的就可以优先用这个链来进行提币损耗微乎其微啊那通常两三分钟就能够到账那充币到账之后就进入第二个环节了把加密货币换成外币啊那这里需要注意首先就是产品我们一定要用Kraken Pro 不要用Kraken 因为Kraken Pro它的手续费更低更便宜然后呢就是我们交易的时候不要用闪兑啊闪兑虽然看起来是比较方便的但是它的滑点价差是比较高的它是比较贵的我们要直接在现货里面搜索对应的交易对啊在这里我们搜索一下USDT 可以看到kraken支持的法币非常的丰富啊很强悍的美元欧元英镑澳元瑞朗加元日元都可以啊那我们到底要换成什么币种呢这要取决于最终我们资金的去向比如说如果说我想直接出金到香港的银行那我们就换成美元 kraken是支持美元直接汇款到香港的啊那之前就有观众跟我说他早年就是用kraken 直接出金到香港银行资金百万级的都可以啊那如果你是想通过 ifast来入金到券商比如说IBKR 或者通过ifast入金到香港银行或者其他的海外银行那你就换成英镑换成英镑那如果你想入金到wise啊虽然说Kraken我觉得是可以直插wise的我自己也经常这么操作但是这个话题毕竟还是有争议的所以稳妥起见我们呢还是先出金到ifast里再通过ifast中转到wise 这里呢我就建议大家出金欧元啊出金欧元那我自己是比较喜欢出金欧元欧元呢它的应用场景是更丰富更加灵活一些那我就以欧元为例来演示一下操作的过程这里呢就选择EUR 点击卖出我们要卖出USDT获得欧元啊选择市价单来快速的成交输入我们要卖出的USDT的数量比如说100U 然后下单卖出成交就可以了那可以看到啊那预估的手续费是0.2U 就是kraken里面把加密货币兑换成法币它的手续费是2/1,000 这个手续费其实挺贵的啊那你看像okx和币安呢它现货的手续费都是1/1,000嘛但好在我的邀请是有 40%的手续费返现的那在你交易完成之后通常是第二天系统呢就会自动的返还给你你可以在投资组合里面有活动看到具体的流水啊是以USDC的形式返还给你的所以说这个返佣的权益是非常香非常重要的那现在我们的加密货币换成法币了就可以汇款给ifast了在投资组合这里我们点击提款选择现金选择我们要出金的币种啊那Kraken当然也是支持汇英镑给ifast的如果汇英镑的话你就选择境内FPS的方式来汇出啊它可以即时到账单笔的费用是1.95镑啊通过Openpayd来进行汇出的那我们要汇出的是欧元啊那就选择境内SEPA&amp;SEPA Instant 这个是欧洲境内的一个快速支付的一个系统也是通过Openpayd完成的是3个工作日内到账单笔呢是一欧元啊也不贵然后呢要填写我们收款信息啊默认上面显示的姓名是我们中文的姓名因为我们开的都是国区的嘛这个没有问题啊 ifast上是英文这里是中文也是没有问题的我们就需要去ifast里来获取收款的信息那进入我们的ifast 点击这里选择国际的哎就可以获取相关的信息了在这里呢有我们的i班把我们的i班复制过来还有BIC Swift code 复制到这里就ok了这个操作过程是非常简单的啊然后呢给这个账户取一个昵称这里就方便我们自己记就可以了比如说就说是ifast EUR继续然后输入我们要提取的金额那我这里实测的呢是直接出金了10000USDT的欧元啊给他汇出点击查看可以看到汇款的费用就1欧啊非常的便宜确认完成汇出就可以了那到账的情况如何呢这个让我真的很惊讶呀我是周日并非是工作日来汇出的结果过了10分钟就到了我的ifast啊所有的费用就是这个1欧所以说用kraken来汇出到 ifast真的是很好用啊那kraken提款的限额是多少呢每天是10万美元等值每月是50万美元等值这个额度还是很高的啊所以说kraken是非常适合大额来出金的而且出金ifast这个路是久经大家来验证的非常的好用币圈的小伙伴一定要掌握啊</p></div></details>
+</article>
+<div class="pager"><a href="131-2027最新-中国银行-B站2233万事达借记卡保姆级教程-免年费免征信-线上自选6位靓号-人民币直付海外AI订阅.html">← 2027最新！中国银行×B站2233万事达借记卡保姆级教程｜</a><a href="133-被-Claude-封过号-全网-DeClaude-抵制潮怎么回事-20-美元还值得继续续费吗.html">被 Claude 封过号，全网 DeClaude 抵制潮怎么 →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
