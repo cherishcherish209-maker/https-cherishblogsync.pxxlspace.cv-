@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon Ergo: The Open Model That Took Aim at Meta&#x27;s Lane | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Amazon Ergo: The Open Model That Took Aim at Meta&#x27;s Lane | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-02</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/HRiws_RKoJc" title="Amazon Ergo: The Open Model That Took Aim at Meta&#x27;s Lane | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=HRiws_RKoJc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 Amazon 在 re:Invent 发布的前沿开放权重模型 Ergo：已上线 Bedrock、集成 Kiro，完整权重可在 Hugging Face 免费下载，许可允许商业使用。它面向编码和长程智能体任务，并配套 Trainium 3 SR 推理系统与 AWS Greenlight 治理工具；视频特别提醒性能与基准数字目前主要来自 Amazon 自报，尚待独立验证。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>定位：写代码和运行多步骤智能体；开放权重意味着可下载、本地运行、调整并构建产品，这条赛道此前由 Meta Llama 开创。</li>
+<li>规格（Amazon 公布）：总参数1.1万亿的混合专家模型、每段文本约激活550亿参数；100万 token 上下文、单次输出最高12.8万 token。</li>
+<li>Bedrock 上称输出超过400 token/秒，价格为输入1美元/百万 token、输出3美元/百万 token。</li>
+<li>Trainium 3 SR 的 Turbo 模式称最高2200 token/秒，限量预览且未公布价格；策略被概括为“送模型、卖速度”。</li>
+<li>基准成绩如 Deep SWE 74.2 等均为 Amazon 发布或自测，视频强调开放权重的好处是独立测试者可以亲自复核。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6017 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Yesterday in Las Vegas, Amazon did something it has never done. At its reinvent conference, the company released a frontier AI model called Ergo. And instead of keeping it locked behind its own doors, Amazon gave the model itself away. Ergo is built for the heavy end of AI work, writing code and running agents, the kind of AI that carries out long multi-step jobs on its own, like building a working feature from a design document or checking a stack of documents against a policy.</p><p>As of yesterday, it is live on Amazon&#x27;s Bedrock platform. It is built into Kiro, Amazon&#x27;s developer workspace, and this is the part that matters, its full weights are sitting on hugging face, free for anyone to download. This channel covers Muse, and Ergo is not a Muse story on its face. It becomes one in about 30 seconds because the lane Amazon just drove into is the lane Meta built.</p><p>Quick vocabulary because this term does real work. Most frontier models are rented. You send your words to a company&#x27;s computers, the model answers, and the model itself never leaves their building. An open weight model is handed over.</p><p>The weights are the model&#x27;s trained insides, the numbers that make it behave the way it does. And when a company publishes them, you can download the model, run it on your own hardware, adjust it for your own work, and even build a product on it. Ergo&#x27;s license allows exactly that, commercial use included under Amazon&#x27;s acceptable use policy. Meta pioneered this lane at scale with Llama, years of releases that let anyone build on a serious model without renting it.</p><p>Amazon&#x27;s own chip chief said the quiet part out loud to Reuters this week. In words, there is a miss in the market. No American company with Amazon&#x27;s reputation providing an open weight model, so Amazon decided to plug that hole. Read that sentence again with Meta in the room.</p><p>The open lane just got a second American giant and it announced itself by saying the lane looked empty. Ergo is a very large model with a frugal habit. It holds 1.1 trillion parameters in total, but it is built as a mixture of experts, so only about 55 billion of them wake up for any given piece of text. Think of a library with a trillion books where only the shelves your question needs light up.</p><p>That design is how it stays fast. On Bedrock, Amazon says Ergo produces over 400 output tokens per second, roughly 20 pages a minute at a price of $1 per million input tokens and $3 per million output tokens, a fraction of what comparable closed models charge. Its context window runs to a million tokens, so an agent can hold a whole project in mind at once and a single answer can run to 128,000 tokens. Every figure in this section is Amazon&#x27;s own published specification, stated here as exactly that.</p><p>What the model is has been published. How well it truly performs is the next section and it comes with a label. Amazon did not just release a model. It released the machine the model wants to live on.</p><p>Trainium 3 SR is a new inference system that pairs Amazon&#x27;s Trainium 3 processor with memory chips that hold the whole model in fast built-in storage, so the system stops waiting on slower memory while it writes. In its turbo mode, Ergo reaches up to 2,200 output tokens per second, more than five times the standard rate. One respected trade paper summed up the whole strategy in a single line. Give away the model and sell the speed.</p><p>Turbo is in limited preview today. Its pricing is not announced and Amazon says capacity grows over the coming months with the next chip, Trainium 4, slated for the second half of 2027 at about 10 times the compute. Announced the same day and worth a line for anyone who lets agents do real work, AWS Greenlight, a service in preview that turns your policies into rules an agent is mechanically not allowed to cross. The model got the headlines.</p><p>The guard rail may be the part that ages best. Now the claims with their labels on. Amazon reports that Ergo ranks first among American open weight models on all seven coding benchmarks it published and first or second among open weight models anywhere. On Deep SWE, a public coding benchmark, Ergo scored 74.2, second behind Kimi K 3.1 Pro at 77.9.</p><p>On Amazon&#x27;s own engineering evaluation, Ergo finished its tasks in about 14 minutes at a $1.41 each against Kimi&#x27;s 22 minutes at a $1.58. And in the keynote, Amazon&#x27;s Peter DeSantis said plainly that Ergo beats the previous generation of closed models from OpenAI and Anthropic and trails their newest ones. Here is the discipline this show keeps. Every one of those numbers is Amazon grading Amazon&#x27;s homework.</p><p>They may hold up. Independent testers are downloading the weights right now and because the model is open, they actually can check, which is the strongest thing about this release. A closed model&#x27;s scoreboard is a promise. An open model&#x27;s scoreboard is an invitation to verify and the verdicts will land over the next few weeks.</p><p>So what does an Amazon model mean for a Muse viewer? Three things. First, the open lane is now a race between giants and races push prices down and speeds up for everyone, including people who never touch AWS. Second, the center of gravity in AI is moving from models that answer to agents that work.</p><p>And every major player, Meta included, is now building for that world. Amazon shipping a governance tool beside its model is the tell. Third, if you have ever wanted to run a serious model on hardware you control, the menu just got a frontier option with a free license. Your homework, pick one job you currently send to a rented model, something routine and low risk, and ask one question about it.</p><p>Could an open model on my own machine do this well enough? Do not migrate anything today. Just learn which of your jobs have that option now because as of yesterday, the answer changed. The checked quote from the last lesson applies to models, too.</p><p>Read the lines, know what you are actually paying for, and now you know one of the prices is zero.</p></div></details>
+</article>
+<div class="pager"><a href="129-Run-the-Errand-With-Teach.html">← Run the Errand, With Teach</a><a href="131-Amazon-Gave-the-Model-Away.html">Amazon Gave the Model Away →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

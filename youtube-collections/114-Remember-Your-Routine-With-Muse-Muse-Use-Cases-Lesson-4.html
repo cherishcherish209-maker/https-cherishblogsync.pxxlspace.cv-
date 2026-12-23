@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Remember Your Routine, With Muse | Muse Use Cases Lesson 4 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Remember Your Routine, With Muse | Muse Use Cases Lesson 4</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-29</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/9VptEbDbVqQ" title="Remember Your Routine, With Muse | Muse Use Cases Lesson 4" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=9VptEbDbVqQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Muse Use Cases 第4课：把一天的固定时间点写成 Muse 替你保管的作息卡，日子形状不再只装在脑子里。作息分两层——锚点（起床、开工、午饭、收工、睡前等几乎不动的时间）钉死，弹性事项只归入上午/工作日/晚上区块、不排到分钟；区块超载要标记出来而不是悄悄堆叠。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>作息不是性格特质，而是带时间的清单；看着自律的人只是把清单放在了脑子外面</li>
+<li>两层结构：锚点钉在真实时间，弹性事项（散步、消息、文书、锻炼、跑腿）只进区块；把弹性事项按分钟排是多数作息崩掉的原因</li>
+<li>一句话指令示例：按固定点建作息、锚点钉死、其余分三区块、装不下的标记别堆叠；午饭这种浮动时间不当承诺</li>
+<li>早晚两张清单各最多4行：需要滚动的清单你迟早不看；Muse 只能从已确认的作息卡和日历取材，不替你编优先级</li>
+<li>特殊日子规则：锚点动、作息不破，只重建当天；周末用自己的固定点另做一版，每月花5分钟校准漂移</li>
+<li>作业：真实固定点跑一遍并记下标记、用清单三天、写下朴素的工作经历页为第5课简历做准备</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6421 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse Use Cases Lesson 4. Last lesson, you turned a list of commitments into calendar entries that carry themselves and your homework ended with a page, the fixed points of your ordinary day. When you wake, when work actually starts, when lunch really happens, when the workday ends, and when the house winds down, get that page out. Today, those five or six honest times become the frame of your whole day. A routine muse holds for you in writing, so the shape of your day stops living only in your head where it competes with everything else in there and loses on the busy mornings, which are exactly the mornings you needed it. Nobody loses his routine because he is careless. He loses it because the routine was never written anywhere. So every morning starts with the same quiet rebuild. What comes first? What can wait? What did I mean to do before I leave? That rebuild costs more than time. It costs the first clear hour of the day and it fails in a predictable place. The small steps that only happen if you remember them. The medication on the counter, the form that has to go in the truck, the call that is easy at 8 and awkward at noon. Here&#x27;s the plain truth this lesson runs on. A routine is not a personality trait. It is a list with times on it. Men who look disciplined are usually men whose list lives somewhere outside their heads. Today, yours moves out, too. A routine that works is built in two layers and the order matters. The first layer is your anchors, the fixed points from your page, the times that barely move. Wake, work start, lunch, work end, wind down, bed. The second layer is the flex, everything that has to happen sometime in a block, not in a minute. The walk, the messages, the paperwork, the workout, the errands. The mistake most routines make is scheduling the like anchors, minute by minute, until one late meeting breaks the whole chain and the day feels ruined by 10. Muse&#x27;s job in this lesson is to take your page and build the two layers honestly. pinned at their real times, sorted into the block where it belongs, morning, workday, or evening, with nothing promised at a precision your real day cannot keep. Your job is the same split as always. Muse drafts, you decide. And when a block is overloaded, the draft has to say so instead of quietly stacking it. Watch one pass on a real shaped page. A man hands Muse his fixed points exactly as he wrote them. Up at 5:40, at the plant by 7:00, lunch when the line stops, usually 12:30, out at 4:00, house winds down at 9:00, lights out near 10:30. The instruction is one sentence. Build my routine from these fixed points. Pin the anchors at their times. Sort the rest into morning, workday, and evening blocks. Flag anything that does not fit instead of stacking it. The pass comes back with a routine card he can read in 20 seconds. The anchors in order, three morning flex items, two evening ones, and two flags. One flag is honest and useful. His evening block holds a workout, a call to his brother, dinner, and an hour of paperwork. And that is more than the block can carry on a work night. One flag is a gap. Lunch is a floating time, so the card treats the midday block as flexible instead of pretending 12:30 is a promise. Now his 10 minutes, move the paperwork to Saturday morning where he said it honestly belongs. Keep the rest and confirm the card. One page of rough times is now a day with a shape he can hand to anyone, including himself at 5:40 in the morning. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. A routine card earns its keep at two moments. The first 10 minutes of the morning and the last 10 minutes of the evening. So this lesson turns the card into two short checklists, and short is the point. The morning list has four lines at most. The anchor, the one thing that must leave the house with you, the one flex item that matters most today, and the first commitment from your calendar, which you already know how to build from lesson three. The evening list closes the day instead of letting it trail off. Tomorrow&#x27;s first anchor, anything to lay out tonight, and one line written to tomorrow&#x27;s list while today is still fresh in your head. Two rules keep the lists honest. First, a checklist you have to scroll is a checklist you will stop reading. So four lines is a ceiling, not a starting point. Second, when Muse drafts your lists, have it pull only from the routine card and the calendar you confirmed. Never invent a priority for you. Choosing the day&#x27;s one important flex item is your call. Muse holds the frame. You steer inside it. Routines do not die on normal days. They die on the first strange one, the shift swap, the trip, the sick kid, the Saturday that looks nothing like a Tuesday. So the card needs a rule for strange days, and the rule is simple. The anchors move, the routine does not break. When a day changes, hand Muse the one changed anchor and ask for that day only. Today work starts at 9:00 instead of 7:00. [clears throat] Rebuild today&#x27;s blocks around it, anchors first. Weekends get their own honest version of the card built from their own fixed points, not a weekday card with the work lines crossed out. And once a month, give the card 5 minutes. Read it against the day you are actually living now because routines drift quietly as jobs, seasons, and families change. The card Muse holds is only useful while it is true. Keeping it true is a 5-minute monthly job, not a rebuild. And it is the reason this system is still working for you in 6 months instead of being one more good intention from the fall. Your homework, and it sets up lesson five. First, run the pass on your real fixed points this week. Anchors pinned, flex sorted into blocks, flags answered, and write down what the draft flagged because that flag is the lesson. Second, use the two checklists, morning and evening, for three ordinary days, four lines each, and note the one line you kept wanting to add because that tells you what your routine was missing. Third, and this is the one to keep, write down your work history in plain lines. Each job you have held, roughly when you held it, and the one thing you got good at in each one. No titles polished, no dates perfect, honest beats fancy. That page is where lesson five, resumes, begins. The job you want next, built from the work you have actually done.</p></div></details>
+</article>
+<div class="pager"><a href="113-Pin-Your-Day-With-Muse-Muse-Use-Cases-Lesson-4.html">← Pin Your Day, With Muse | Muse</a><a href="115-Tell-It-Straight-With-Muse-Muse-Use-Cases-Lesson-5.html">Tell It Straight, With Muse |  →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

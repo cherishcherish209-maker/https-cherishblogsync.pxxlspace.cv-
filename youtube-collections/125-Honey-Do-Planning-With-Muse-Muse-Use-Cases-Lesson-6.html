@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Do Planning, With Muse | Muse Use Cases Lesson 6 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Honey Do Planning, With Muse | Muse Use Cases Lesson 6</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-01</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/yBtmWSUHGyA" title="Honey Do Planning, With Muse | Muse Use Cases Lesson 6" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=yBtmWSUHGyA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Muse Use Cases 第6课把脑子里记着的家务维修清单变成计划：用 Muse 对同一张清单做三遍处理——估价（只给区间）、排序（安全优先）、排期（落到真实日子）。看点是全程强调区间不是报价、估不准的要标记而不是猜，并用厨房水龙头、车库门传感器等六件活演示一遍完整流程。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>核心规则：一件活没有价格区间、时间区间和日期之前不算计划好，只是「有名有姓的担忧」</li>
+<li>估价只给区间、永不给精确价；Muse 不许把区间说成报价，估不了的标记出来而非猜</li>
+<li>排序顺序：安全第一，其次水与天气，再次拖久了更贵的，最后其他</li>
+<li>排期：一格一活并留余量，快赢的活先做，同房间/同趟采购的活合并，大活排「决策日」打电话拿真报价</li>
+<li>每件活归入三桶：自己干、外包（涉及燃气/主电/结构/屋顶）、有意推迟（写上月份而非愧疚感）</li>
+<li>作业为下一课铺垫：点名那条一直躲着没回的消息</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6900 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse Use Cases lesson six. Last lesson, you turned your work history into a resume that tells the truth in plain language, and your homework ended with a different list, the household jobs you already carry in your head. The repairs, the fixes, the small projects waiting at home, written in plain lines, one job per line, with no prices and no dates yet. Get that list out. Today, that list stops living in your head and becomes a plan. Every job priced as a range, sorted by what actually matters and scheduled on real days, so the house stops reminding you about it one drip at a time. If you have not written the list yet, pause here and write it. Eight or 10 plain lines are enough to start, and this lesson works from that list and nothing else. A list carried in your head fails in a quiet, predictable way. Nothing on it has a price, so every job feels bigger than it is, and the small cheap ones wait behind the one expensive one you keep picturing. Nothing on it has a date, so the urgent job and the someday job carry the same weight, and you end up fixing whatever complained loudest that week instead of whatever mattered most. And nothing on it is written down, so the list is rebuilt from memory every Saturday morning, usually in the doorway, usually with half of it forgotten by lunch. The fix is not motivation, and it is not a free weekend appearing out of nowhere. The fix is three plain passes over the same list. Price it, sort it, schedule it. That is the whole lesson, and Muse does the paperwork part of all three while you stay the one who decides. Here is the rule this whole lesson runs on. A job is not planned until it has a price range, a time range, and a date. Until then, it is just a worry with a name. Pricing means a range, never a single exact number, because a range is honest about what you do not know Parts of the store or contractor&#x27;s day rate if the job is not yours to do. Sorting means the list gets in order that is not about which job you dread most. Safety first, then water and weather, then the jobs that get more expensive if they wait, then everything else. Scheduling means each job lands on a real day that fits its time range with the jobs that share a store run or a room grouped together, so one trip and one setup cover three jobs instead of one. Muse is never allowed to turn a range into a quote in this lesson, and you will say so in the instruction itself. A range you check is a plan. A number you trust without checking is a surprise waiting for a date. Watch one pass on a real shaped list. A man hands Muse his list exactly as he wrote it. Kitchen faucet drips all night. Bathroom tub needs new caulk. Garage door sensor blinks and the door reverses. Furnace filter is overdue. Back gate latch does not catch. Porch light fixture is loose. The instruction is plain. Take this household job list. For each job, give me a rough cost range for doing it myself and a rough cost range for hiring it out. A rough time range, the parts and tools it needs, and a flag if it touches safety, water, or weather. Use ranges only, never exact prices, and flag anything you cannot price instead of guessing. The pass comes back sorted, not in his order. The garage sensor and the furnace filter sit at the top. Cheap, fast, and one of them is safety. The faucet and the caulk come next because water jobs get more expensive when they wait. The gate latch and the porch light close the list, grouped as one Saturday outside run. And there are two flags worth hearing. The loose porch fixture touches electrical, so the pass prices the hire it out column first and says plainly, if the wiring is damaged, this one is not a do-it-yourself job. And the faucet price is flagged as a range with a gap in it because the pass cannot know whether the fix is a washer or a whole new faucet until the water is off and it is open. That flag is not a failure. That flag is the plan telling the truth. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. Assorted list is still not a schedule, and this is where most plans quietly die. So this lesson schedules the way a working week actually runs. One job per slot, sized to its time range with room to spare, because a two hour slot for a two hour job is a plan to finish frustrated and half done. The quick wins go first on a weekday evening if they truly fit in an hour, because a list that starts with two jobs crossed off builds its own momentum. The grouped jobs share one store run, written at the top of the plan as a single parts list, so Saturday starts at the store once instead of three times. And the big or hired jobs get a different kind of date, not a work day, a decision day. The day you make the calls and get real quotes against the range Muse gave you, so you can hear how close the range was before you commit. Muse can lay this out as a clean week by week plan from your sorted list in one pass. Keeping the days honest is your 10 minutes, and it is the 10 minutes that make the plan survive contact with a real week. Every job on the sorted list ends in one of three honest buckets, and this lesson closes the build by naming them. Do it yourself. The job is inside your skills. The tools are already in the garage or cheap to add, and nothing about it can hurt you if you get it wrong slowly. Hired out. The job touches gas, main electrical, structure, or a roof, or the hired out range is close enough to the do it yourself range that your Saturday is worth more than the difference. Let it wait on purpose. The job is cosmetic. It is not getting worse, and it goes back on the list with a month next to it instead of a guilty feeling. Waiting chosen on purpose is a decision. Waiting because the list lives in your head is just drift. Muse can sort your list into these three buckets and show its reasons for each one in plain language you can argue with. Argue with it. The bucket call is yours because it is house, your money, and your Saturday. Your homework, and it sets up lesson seven. Whichever one, run the three passes on your real household list this week. Priced as ranges, sorted safety first, and scheduled on real days with every range checked against one real store price or one real call before money moves. Second, finish the first quick win on the plan, the cheap fast job at the top of the sorted list and cross it off where you can see it. Third, and this is the one to keep, name the one message you have been avoiding. The reply to a boss, a contractor, or a grown kid that you keep drafting in your head and not sending. Do not write it yet. Just name who it goes to in one plain line and find the thread it belongs to so it is waiting in one place. That message is where lesson seven, the hard conversation, begins. The message you have been avoiding, answered straight with a clear head.</p></div></details>
+</article>
+<div class="pager"><a href="124-The-Muse-Charm-Is-On-Sale-299-and-You-Order-It-by-Asking-Mus.html">← The Muse Charm Is On Sale: $29</a><a href="126-You-Buy-It-by-Asking-Muse.html">You Buy It by Asking Muse →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
