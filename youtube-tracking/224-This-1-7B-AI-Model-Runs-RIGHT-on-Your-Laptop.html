@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>This 1.7B AI Model Runs RIGHT on Your Laptop! 😱 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>This 1.7B AI Model Runs RIGHT on Your Laptop! 😱</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/bp_V-KmevJ8" title="This 1.7B AI Model Runs RIGHT on Your Laptop! 😱" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=bp_V-KmevJ8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 1.7B 参数的本地小模型 MiniCoM2（基于 Liquid AI 的 LFM3 微调，文件仅 1GB 出头），可在普通笔记本甚至浏览器里本地运行、数据不出机。它有 low/high/max 三档思考模式，在基础款 MacBook Air 上约 99 tokens/秒；基准平均分 75.4 略高于基座 73.4 且用词更省，但并非全面胜出。作者强调它适合分类消息、写短回复、总结等重复小任务，不能替代大模型，且商用需留意 LFM Open License 条款。</p>
+<h2>要点</h2>
+<ul>
+<li>MiniCoM2：1.7B 参数、文件约 1GB 出头，基于 Liquid AI 的 LFM3 微调，能做数学、写代码、答难题；另有约 594MB 的 Flash 版，测试分约 64.8 对完整版 75.4，体积与智力取舍</li>
+<li>三档思考模式 low/high/max：low 最快适合简单问题，high 为默认平衡速度与智力，max 想得最深但仅略胜 high 且更费时——选合适的思考量比拉满更聪明</li>
+<li>速度与隐私：无风扇基础款 MacBook Air 约 99 tokens/秒；有浏览器版免安装、用本机算力运行，问题和数据留在本地，是设计上私有而非靠承诺</li>
+<li>基准（8 项平均）：MiniCoM2 75.4 对基座 LFM3 73.4；AIME 类数学 70.8 对 68.3、GPQA Diamond 66.7 对 62.6、HumanEval+ 95.2 对 92.9，但 MATH-500 以 95.8 落后基座 97.5</li>
+<li>效率诚实注脚：答题 token 用量比基座少约 22%，但部分增益来自提示词写法，给基座同样提示也能得到相近结果，功劳不全在模型</li>
+<li>适用与边界：适合新成员欢迎语、长聊天总结、问题分类等不外发私有数据的重复小活；小模型会自信地答错、替代不了大模型；LFM Open License 非完全开源，年收入高的企业商用前先读许可；上手可先试浏览器 demo 或下载 GGUF 版</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9559 字</span></summary><div class="transcript"><p>[00:00] This 1.7 billion AI model runs right on your laptop. That&#x27;s the topic today. A tiny AI model running right on your own computer. No big cloud computer needed. Let me tell you what this thing is. It&#x27;s called mini-co M2. It&#x27;s small. Really small. Only 1.7 billion parameters. That&#x27;s tiny compared to the huge AI models you hear about. But here&#x27;s the thing. Small doesn&#x27;t mean weak.</p><p>[00:30] A little model can think. It can reason. And it fits on your laptop in a file just over 1 gigabyte. 1 gigabyte. That&#x27;s smaller than a lot of video games on your phone. And it&#x27;s an AI model that can solve math problems, write code, and answer hard questions.</p><p>[00:49] Here we go. This kind of thing lived only in giant data centers. You needed huge computers, expensive setups. Now, a model like this can sit on a regular laptop and still do real thinking. Let&#x27;s slow down and look at what makes this model special.</p><p>[01:06] Mini-co M2 is built on top of another model called LFM3, made by a company called LiquidAI. The team behind Mini-co M2 took that base model and fine tuned it. That means they trained it some more to make it sharper and more efficient.</p><p>[01:23] Here&#x27;s the cool part. This model has three different thinking modes. Low, high, and max. Think of it like a dial on a stove. Low heat cooks fast, but simple. High heat gives you a better result, but takes a little longer.</p><p>[01:39] Max heat gives you the deepest result, but it costs more time and more effort. Low mode is the fastest. It uses less thinking power. Good for quick, simple questions. High mode is the default. It balances speed and smarts.</p><p>[01:55] This is the one most people would use every day. Max mode thinks the hardest. It&#x27;s for tough problems, but it barely beats high mode in test scores while using more effort to get there. So bigger isn&#x27;t always better. Sometimes the smart move is picking the right amount of thinking, not the most thinking. Now here&#x27;s a number that matters.</p><p>[02:17] On a basic MacBook Air, this model ran at about 99 tokens per second. Tokens are just small chunks of words, so basically it spits out words fast. Almost instantly, like it&#x27;s talking back to you in real time.</p><p>[02:33] And that number came from a regular fanless laptop. No noisy fan, no gaming computer, just a normal everyday laptop. All right, quick pause before I show you the next part, because this ties directly into something we&#x27;re already teaching.</p><p>[02:49] We&#x27;ve built a full 30 day local AI roadmap inside the AI profit boardroom built specifically around small private models like this one.</p><p>[02:59] Day one, you set up the model and run your first prompt. Day two, you connect it to your actual client messages and start sorting them.</p><p>[03:08] Day three, you build your first automated reply draft. It keeps stacking from there. We run four coaching calls every single week. And members are already running this exact stack to handle leads and customer questions without sending anything to outside servers.</p><p>[03:25] Link in the description or go to AIProfitBorderM.com.</p><p>[03:30] Okay, let&#x27;s keep going because there&#x27;s more to this model worth knowing. Let&#x27;s talk about the browser version. You don&#x27;t even need to install anything fancy. You can open a web browser and try the model right there.</p><p>[03:43] It runs using your own computer&#x27;s power, not some far away server. That means your questions and your data stay local. It&#x27;s private by design, not because someone promised to keep it private.</p><p>[03:56] Then there&#x27;s the flash version. This one is even smaller, only about 594 megabytes. That&#x27;s less than some photo albums on your phone. But smaller comes with a trade-off. Flash scores lower on tests.</p><p>[04:10] Around 64.8 compared to 75.4 for the full model. So flash is faster and lighter, but it&#x27;s not a sharp. It&#x27;s a trade between size and smart.</p><p>[04:22] Now, let&#x27;s talk benchmarks, but I&#x27;ll keep it simple. Benchmarks are basically tests. Just like a school test, except the student is an AI model. Researchers gave MiniCoM2 a bunch of tests, like math problems and coding challenges.</p><p>[04:38] And compared it to its base model, LFM3. On average, across eight tests, MiniCoM2 scored 75.4. The base model scored 73.4. So the fine-tuned version did a little better overall.</p><p>[04:55] On a tricky math test called AIM, MiniCoM2 scored 70.8 versus 68.3 for the base model. On a science test called GPQA Diamond, it scored 66.7 compared to 62.6.</p><p>[05:12] On a coding test called HumanEvilePlus, it scored 95.2 versus 92.9 for the base model. But not every score went up. On a test called Math 500, the base model actually did better, scoring 97.5 compared to 95.8 for MiniCoM2.</p><p>[05:33] So it&#x27;s not perfect across the board. It&#x27;s better in some places and a little behind in others. Here&#x27;s something interesting too. The researchers found that MiniCoM2 used about 22% fewer tokens to answer questions compared to the base model.</p><p>[05:49] Fewer tokens basically means fewer words used to think through the answer. That&#x27;s more efficient. But there&#x27;s an honest twist here. Some of that efficiency came from the way the prompt was written, not just from the model itself.</p><p>[06:03] When they gave the base model the same kind of prompt, it got similar results too. So the model deserves some credit, but not all of it. That&#x27;s the kind of honest detail that matters if you&#x27;re trying to really understand how these tools work.</p><p>[06:17] Instead of just believing the hype. Now let&#x27;s talk about something real. What can you actually do with a model like this? Let&#x27;s say you&#x27;re growing an online community like the AI Profit Boardroom.</p><p>[06:29] You could use a local model like MiniCoM2 to draft short welcome messages for new members. Or to summarize long chat threads into short recaps. Or to sort through member questions and group them by topic so you know what people need help with the most.</p><p>[06:45] None of that requires sending private community data anywhere else. It all happens right on your computer. That&#x27;s the quiet power of small AI models. They&#x27;re not here to replace the giant AI systems. They&#x27;re here to run quietly in the background doing small jobs, saving you time without needing a huge setup. Let&#x27;s be fair here though. This is not a replacement for the big AI models you already use.</p><p>[07:12] A 1.7 billion parameter model is small. It can make mistakes. It can give you a wrong answer with full confidence. It won&#x27;t handle every task a massive AI system can handle.</p><p>[07:25] And one more honest detail. This model is released under something called the LFM Open License. Not a fully open license.</p><p>[07:33] If you&#x27;re using it for a business and that business makes a lot of money each year, there are license terms you need to check first.</p><p>[07:40] So before you build anything serious with it, go read the license carefully.</p><p>[07:45] Now where is this heading? A year ago running any kind of reasoning model locally on a laptop felt slow and clunky.</p><p>[07:54] Today, we&#x27;ve got a model doing almost 100 tokens a second on a basic laptop. No special hardware needed. If that curve keeps climbing, we&#x27;re looking at a future where more and more AI tools</p><p>[08:07] quietly run on your own device instead of needing a cloud subscription for everything. That&#x27;s a big shift. Less reliance on outside servers. More control over your own data. More tools that just work right there on your machine.</p><p>[08:23] So here&#x27;s what I&#x27;d actually do if I were you. If you&#x27;re curious about AI but you&#x27;re not a coder, try the browser demo first. No installing anything.</p><p>[08:33] Just open it and ask it a real question tied to something in your business like drafting a short reply to a customer message.</p><p>[08:40] If you&#x27;re comfortable downloading files, try the GGUF version on your laptop. Load it into a simple local AI app and test it with your own prompts.</p><p>[08:50] If you&#x27;re a business owner, think about where you repeat the same small task over and over sorting messages, writing short replies, summarizing notes. That is exactly where a small local model like this can quietly save you time.</p><p>[09:06] And if you manage your team, this is worth understanding. Even if you&#x27;re not the one typing the prompts. Small private AI tools are becoming part of daily business operations.</p><p>[09:17] It is worth knowing what is possible so you can guide your team toward using it well. So here&#x27;s where I land on all of this.</p><p>[09:25] Mini-co M2 isn&#x27;t trying to be the biggest AI model out there. It&#x27;s not trying to beat the giant systems. It&#x27;s showing us something different.</p><p>[09:34] That a small model running quietly on your own laptop can still think, reason and help you with real daily tasks.</p><p>[09:42] And the bigger lesson underneath all of this is simple. AI is not staying locked inside huge data centers anymore. It is slowly moving closer to you.</p><p>[09:52] On to your own device. Into your own hands. There&#x27;s a window right now where most business owners haven&#x27;t even figured out that tools like this exist. Let alone how to use them.</p><p>[10:03] That window is not going to stay open forever because once everyone catches on, the advantage disappears.</p><p>[10:10] Right now inside the AI profit boardroom, we&#x27;re running daily tutorials showing exactly how to use local AI models like this one for real business tasks.</p><p>[10:21] Four coaching calls every week where you can bring your own setup and get live help. A prompt library built for tools like Mini-co M2 and a member map so you can connect with other business owners already running this stuff near you.</p><p>[10:36] Link in the description or go to AIProfitBorderM.com.</p></div></details>
+</article>
+<div class="pager"><a href="223-22-December-Maths-Day-Kyun-Hai---Ramanujan-Ka-Janmadin-India.html">← 22 December Maths Day Kyun Hai</a><a href="225-美国手机号怎么申请-T-Mobile-美国原生手机卡-Codex接码-Telegram注册实测-大陆长期持有-15刀转3.html">美国手机号怎么申请？T-Mobile 美国原生手机卡｜Cod →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

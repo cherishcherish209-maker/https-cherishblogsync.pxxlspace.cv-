@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BitBoo 实测体验：美国独享 IP + 低风险台湾节点，用 ChatGPT / Gemini / 4K 到底稳不稳？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>BitBoo 实测体验：美国独享 IP + 低风险台湾节点，用 ChatGPT / Gemini / 4K 到底稳不稳？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·小何爱分享</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TQBiI5-aoOs" title="BitBoo 实测体验：美国独享 IP + 低风险台湾节点，用 ChatGPT / Gemini / 4K 到底稳不稳？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=TQBiI5-aoOs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频实测 VPN 客户端 BitBoo（比波 VPN），主打一键直连、IEPL 专线和静态独享 IP，称可缓解用 ChatGPT/Gemini 时因 IP 不纯净出现的人机验证、降质与账号受限。演示以台湾节点为主：测 IP 纯净度与欺诈值、未登录使用 ChatGPT 及 Gemini/Grok，并测 TikTok 与 YouTube 4K 晚高峰播放。</p>
+<h2>要点</h2>
+<ul>
+<li>BitBoo 为官方自研客户端，支持 Windows、Mac、安卓、iOS，称支持 IEPL 专线、定制专线与静态独享 IP；商城静态专线目前主要提供美国和日本，VIP 分周卡、月卡、季卡（转写未报具体价格）。</li>
+<li>注册福利：不注册直接登录只有 2G，注册填邀请码可增加 7 天 30G、合计 8 天 32G；一个设备只能注册一个账号。</li>
+<li>界面操作集中在首页：节点切换、全局/智能分流（默认智能分流，不影响国内网站和微信）、TUN 模式开关。</li>
+<li>台湾节点实测：IP 纯净度显示 27%、欺诈值 5 分；Gemini 回复快，ChatGPT 无需登录即可使用，Grok 也可正常访问。</li>
+<li>视频实测：TikTok 刷动流畅，YouTube 无需登录可播 4K，晚 9 点统计信息显示能跑到五六万；作者提醒效果因个人带宽环境而异，建议先从周卡体验。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2478 字</span></summary><div class="transcript"><p>平时用 ChatGPT 或者 Gemini 等 AI 模型。 最烦的就是人机验证、降质。 账号受限或者无法访问。 其实这并不是你账号的问题。 可能是因为你的 IP 不纯净。 你使用了万人骑的高风险 IP。 什么才叫纯净的 IP？ 比如我们打开一个无痕模式。 什么才叫纯净 IP？ 比如我们打开一个无痕模式。 打开之后我在这里访问 ChatGPT。 像这个直接就打开了。 可以看到我输入你好。 它直接快速的进行了回复。 而且我这个是连账号都没有登录。 这个客户端它提供静态的独享 IP。 日常我们使用 AI 是非常方便的。 我们可以看一下它的 IP 质量。 可以看到这个 IP 是一个原生的。 纯净度 20% 多。 日常访问 AI 是绝对没有任何问题。 我们再看一下它的欺诈值。 欺诈值分数也非常低。 各位小伙伴大家好，这里是小何爱分享。 最近有小伙伴一直给我发私信。 说我频道里分享的主要是免费 VPN 软件。 使用起来也可以。 但是他想要我分享一些关于独享 IP 的。 因为免费的大家都可以使用。 他担心会成为万人骑的高风险节点。 所以想备一个静态的独享 IP。 还不想要价格太高，不需要家宽。 那今天这期我们就来分享一款我之前使用过的一款 VPN 客户端。 首先我们打开它的官网。 这款客户端的名字叫做 Bitboo 比波 VPN。 它是官方自研的一款产品。 告别繁琐的设置，一键直连。 非常适合小白。 同时它支持 100 家的 IEPL 专线。 覆盖了大部分的地区。 支持我们日常的 AI 使用，像 Claude。 Codex、Gemini 等大模型。 还支持定制专线，静态独享 IP。 有效的解决 IP 污染。 客户端的话支持也比较丰富。 目前主流的平台像 Windows、Mac 电脑。 包括安卓、iOS 都全部支持。 这里我给大家先演示一下 Windows 上的使用教程。 首先来到这里，我们点击这里进行下载。 下载完成之后，我们找到这个文件夹。 先把它进行解压。 解压之后我们会得到它的安装文件。 双击进行安装。 然后我们选择上面的我同意，点下一步。 在这里我们可以修改它的安装路径。 如果你 C 盘空间够大。 你可以直接使用这个路径。 我这里修改了一下路径，然后点击下一步。 再点击下一步，点击安装。 等待它进行安装完成。 现在已经成功安装了，点击完成。 然后返回桌面。 我们双击这个图标。 打开之后会看到这个登录页面。 你可以选择直接登录。 但是这个送的流量比较少。 建议你点上面的注册，输入自己的邮箱。 邀请码这里填写大写的小何。 因为你直接不注册账号登录它只有 2G。 填写邀请码可以给你增加 7 天 30G。 一共是 8 天 32G。 我们点注册。 如果你之前注册过，它会弹出这个提示。 因为一个设备它只能注册一个账号。 然后它就成功进行了一个登录。 登录之后就会看到现在这个页面。 操作界面非常简单，非常适合小白。 直接在上面点击链接即可启动链接。 右侧这里是选择节点。 你可以进行节点切换。 它的节点非常多，下面这里是代理模式。 在这里你可以选择全局，还有智能分流。 默认的话它是智能分流。 这样你访问国内的网站或者微信它就不受影响。 再往下就是 TUN 模式。 需要使用的话打开开关即可。 所有操作基本都在这个首页进行完成。 然后我给大家测试一下台湾的节点。 我们选中这个台湾的。 显示已成功连接，接下来我们打开浏览器。 先看一下它的 IP。 这个 IP 显示就是台湾的 27%。 我们复制一下这个 IP。 再看一下它的欺诈值。 这个欺诈值也非常低，5 分。 像这种纯净度。 你日常的使用 AI 都是没有任何问题的。 接下来给大家测试一下 AI。 先测试一下谷歌的 Gemini。 可以看到它非常流畅的打开了谷歌的 Gemini。 回复也非常快，我们再看一下 ChatGPT。 ChatGPT 我们先测试一下不登录。 可以看到无需登录。 我们就直接可以使用 ChatGPT。 接着我们看一下 Grok。 Grok 也可以正常的打开和访问。 都可以流畅的进行使用。 所以日常 AI 的使用是完全没有问题。 接下来我们返回客户端。 先断开连接。 我们可以看到它左侧这里有个商城的面板。 点开商城。 进入商城之后可以看到它里面分为 VIP 套餐， 还有流量包，以及这个静态专线。 静态专线目前主要提供美国以及日本。 你也可以定制专线。 现在我们可以看到它的 VIP 套餐分为周卡。 月卡和季卡。 如果有需要你可以根据你的需求进行购买。 我建议大家一般从周卡体验开始。 因为不管你使用什么网络工具。 每个人的带宽环境都不一样。 所以体验效果也是因人而异。 比如我使用这个节点。 在我的带宽环境下能够连接。 速度也非常快，但你使用相同的节点。 在你的网络环境下就不一定达到同样的效果。 这是因人而异。 好，接下来我们再看一下它观看视频的一个效果。 先启动链接。 现在已连接成功。 可以看到 TikTok 是可以正常访问的。 可以看到他刷 TikTok 也是非常流畅的。 我们再看一下 YouTube。 我们找一个 4K 视频测试一下。 你访问 YouTube 它就会要求你必须登录账号。 像这个节点它是可以不用登录账号直接播放视频的。 我们把它的清晰度调整一下。 现在我们切换到 4K。 可以看到它也能流畅地进行一个播放。 我们看一下它的统计信息，快进一下。 在晚高峰它可以跑到 6 万多。 现在是晚上 9 点，它能跑到五六万。 这个速度是非常不错的。 这就是这期视频给大家分享的这款客户端。 你可以根据自己的需求进行使用。 像其他的系统版本，安卓。 iOS 还有这个 Mac 电脑。 它的客户端界面都是一样的。 使用方法和教程也都是一样的。 这里就不再给大家进行演示。 客户端的下载链接和注册邀请码我会放在视频的说明简介区。 好了，今天的视频就到这里。 如果你喜欢我的视频，麻烦点赞支持一下。 订阅一下我的频道，谢谢。 我们下期再见。</p></div></details>
+</article>
+<div class="pager"><a href="177-NEW-Claude-Code-Skill-is-WILD.html">← NEW Claude Code Skill is WILD!</a><a href="179-Gemini-Notebook-Just-Got-HUGE-Upgrades.html">Gemini Notebook Just Got HUGE  →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

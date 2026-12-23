@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW GPT‑Live‑1.2 is INSANE · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>NEW GPT‑Live‑1.2 is INSANE</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0w6ZDXyYuAQ" title="NEW GPT‑Live‑1.2 is INSANE" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0w6ZDXyYuAQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 OpenAI 的 GPT-Live-1.2 语音模型，它在全双工音频基础上加入原生全双工视频，能同时听、说和看，并可主动插话纠正用户。作者说明了其工作原理、适用计划与 API 变化，也提醒相关成绩多来自 OpenAI 或合作公司自述，模型仍可能漏看快速动作、误读小字或误判步骤已完成。</p>
+<h2>要点</h2>
+<ul>
+<li>核心升级是原生全双工视频：持续处理语音、摄像头画面或共享屏幕，并自行决定何时开口。</li>
+<li>推理、指令遵循、语音表现力和嘈杂环境中的说话人区分都有提升，ChatGPT 新增 15 种声音，总计 41 种、覆盖 11 种语言。</li>
+<li>单一模型同时处理输入与输出音频，复杂推理可转交 OpenAI 的前沿模型；API 新增 10 种声音和 speech_eagerness 设置。</li>
+<li>Plus、Pro、Team、Enterprise 用户可在 iOS/Android 使用实时视频和屏幕共享，Free/Go 使用 mini 版本，开发者可通过 API 使用全双工视频。</li>
+<li>OpenAI 承认的限制包括可能漏看快速动作、误读小字、误报步骤完成，重要操作仍需用户自行核查。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7997 字</span></summary><div class="transcript"><p>New GPT-4o is insane. Still think voice AI can only hear you? What if it could watch you work and jump in before you even ask? OpenAI just made that real, and it is already in ChatGPT. So what did they actually change? And what&#x27;s the limit OpenAI admits to? In this video, I&#x27;ll break down what GPT-4o is, what to expect from it, how it works, and who can use it today. And stick around to the end because I&#x27;ll show you the limits OpenAI admits to. You&#x27;ll want to know them before you try it. Let&#x27;s start with what this is. GPT-4o is OpenAI&#x27;s new voice model. OpenAI calls it their smartest and most natural sounding voice model yet. The announcement went up on December 18th, 2026. Here&#x27;s the big change. The first version, GPT-4, could listen and speak at the same time. That&#x27;s called full duplex audio. That lets it handle interruptions more smoothly. Now, OpenAI has added video to that. They call it native full duplex video. So the model can listen, speak, and see all at once. It keeps processing your speech plus the video frames coming from your camera or from your phone screen if you share it. Think about older turn-based voice systems. You talk, it waits, it answers. This is closer to a real call with someone who&#x27;s looking at the same thing you are. And here&#x27;s the part I want you to remember. The model decides for itself when to speak. It can even chime in without being asked. OpenAI&#x27;s own example is correcting your yoga form while you&#x27;re still mid-pose. Hold that thought. Okay, so what should you expect from this update? Three things stand out. First, it&#x27;s smarter. OpenAI says it&#x27;s better at reasoning through what you say and following your instructions. That includes how much detail it gives you and when it should jump in. Second, it sounds more real. The speech is more expressive and the accents stay more consistent across languages. That&#x27;s a small detail, but it&#x27;s what makes a voice feel less robotic. Third, it handles noisy places better. Open AI says it can tell different speakers apart, keep track of who said what, and know when it&#x27;s being spoken to, so background chatter should confuse it less. There&#x27;s also a bigger voice lineup. In ChatGPT, there are 15 new voices. They cover English in the UK, India, Australia, and Ireland, plus Egyptian Arabic, Mandarin Chinese, Spanish from Spain, and Turkish. That brings ChatGPT to 41 unique voices across 11 languages. Now, what can you do with the video side? Open AI lists a few things. Step-by-step guidance like assembling furniture, troubleshooting a dishwasher, handling a flat tire, or following a recipe. Identifying plants, landmarks, and parking signs. Translating menus, street signs, and museum signs, and walking you through apps or phone settings while it follows your shared screen. To be clear, those are the examples Open AI lists. They&#x27;re not my own tests. Quick pause before I show you the next part. If you want to learn tools like GPT Live 1.2 faster, check out the AI Profit boardroom. We&#x27;ve got a 30-day roadmap that walks you through new AI tools like this one, step by step, so you&#x27;re not guessing where to start. There are also four coaching calls every week. So if you get stuck on a new voice tool or you&#x27;re not sure how to set something up, you can bring it to a call and get unstuck. It ties right back to what you just learned. New features land fast and having a plan makes them easier to learn. Link in the description or go to aiprofitboardroom.com. Next, how does it work? Let me keep this simple. Older voice setups were chained together. One part turned your speech into text. Another part did the thinking. Another part turned the text back into speech. Open AI describes those handoffs as slow and brittle. GPT Live handles listening and speaking in one single model. It reasons over the audio coming in and the audio going out together. That&#x27;s how it handles interruptions better. With version 1.2, video frames get added into that same loop. Here&#x27;s another key piece. The voice model doesn&#x27;t do all the heavy thinking by itself. OpenAI says it decides when to speak and when to hand complex reasoning over to its frontier models, so you get fast, natural talk up front and deeper thinking behind the scenes when the question needs it. So, how do you start? Open a voice conversation in ChatGPT. For live video, tap the video icon in the top right. For screen sharing, open the plus menu and tap Share Screen. And this part matters. OpenAI says the camera is only active when you turn on live video, so it&#x27;s your call when it can see. Now, more details. Let&#x27;s talk about the results with a warning. These numbers come from OpenAI, not from independent testers. OpenAI says GPT-4 scored higher than or tied with every other model it tested on four of five video benchmarks and higher than every other model on four of five voice benchmarks. The only exact score on the page is 50.6% on one part of a test called proactive video QA. So I treat the rest as claims until more people test it. Some companies shared early results, too. Be My Eyes says it cut hallucinations in voice responses by an order of magnitude and improved answer reliability by about 20% compared with the last version. And Be My Eyes is testing it to give real-time guidance to blind and low vision users. Again, those are company stated. On safety, OpenAI added video input safety training and new video evaluations. They also widened the audio safety checks to cover everyday conversations, sensitive topics, and chats with teens. They say it beat GPT live 1.1 on most audio safety tests and beat advanced voice mode on video safety tests. There&#x27;s a system card if you want the full details. Developers get extras, too. There are 10 new API voices in Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English. That makes 40 API voices total. And there&#x27;s a new setting called speech_eagerness. Higher values give you faster back and forth. Lower values give people more time to pause and think. Now the limits I promised. OpenAI says the model may miss quick movements. It may misread small text, and it may even say you finished a step that you actually skipped. So don&#x27;t trust it blindly. If it says a step is done, check it yourself, especially when a mistake would matter. OpenAI says it will keep improving the live video experience. So who can use this? In ChatGPT, GPT-4o is now the default voice model for Plus, Pro, Team, and Enterprise users. Live video and screen sharing are available in the iOS and Android apps for those same plans. And OpenAI says those features are no longer powered by advanced voice, which it retired earlier this month. If you&#x27;re on a Free or Go plan, you get a version called GPT-4o mini as your default voice model. OpenAI says it&#x27;s smarter than GPT-4o with better audio perception and better instruction following. But the page lists live video and screen sharing only for the plans I just named. Developers can use GPT-4o through the API, including full duplex video. One more thing. OpenAI&#x27;s page doesn&#x27;t state usage limits or which countries get it. So check your own app to see what you have. So here&#x27;s the recap. GPT-4o listens, speaks, and sees at the same time. It can speak up on its own. It sounds more natural, and it comes with limits you should know about. The best way to understand it is to open a voice chat and try it yourself. Here&#x27;s something to think about. Right now, there&#x27;s a window where most business owners haven&#x27;t figured out tools like this yet, and that window won&#x27;t stay open forever. The AI Profit Boardroom is built to help you get ahead on learning them. Inside, you get daily tutorials so you can learn a new tool in small steps. You get four coaching calls every week where you can ask questions and get help live. There&#x27;s a prompt library so you&#x27;re never starting from a blank page. And there&#x27;s the member map, a way to see and connect with the other members. Link in the description or go to aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="180-Your-Bank-Is-Hiding-This-0-39-vs-4-70-Savings.html">← Your Bank Is Hiding This: 0.39</a><a href="182-375-000-Lines-in-2-Days-Locked-Away-Meet-GPT-Ada-Learn-Muse-.html">375,000 Lines in 2 Days, Locke →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

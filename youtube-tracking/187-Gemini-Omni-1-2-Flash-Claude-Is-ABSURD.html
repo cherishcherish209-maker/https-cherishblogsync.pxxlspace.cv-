@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini Omni 1.2 Flash + Claude Is ABSURD! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Gemini Omni 1.2 Flash + Claude Is ABSURD!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/eCX0G5VJbR0" title="Gemini Omni 1.2 Flash + Claude Is ABSURD!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=eCX0G5VJbR0" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者用 Google 的 Gemini Omni 1.2 Flash 视频模型配合 Claude（在 Agent OS 中）演示了只打一段文字就生成带音乐的广告视频，涵盖香水发布、顾客式竖屏、吉祥物系列、本地商家和一周内容等六个虚构案例。看点是对话式改视频：同一支广告改四次（夜晚、换色、暴雨、雪山小屋）产品与标签始终不变。</p>
+<h2>要点</h2>
+<ul>
+<li>Gemini Omni 1.2 Flash 于 11 月 5 日发布：可生成/编辑最长 15 秒视频（上一版 10 秒），画面与音乐、音效、人声同步生成，唇形同步更清晰且支持多人说话。</li>
+<li>支持对话式编辑：生成后只需说改哪一处，不必重做；人脸、服装、包装、文字和品牌色在不同机位下保持一致，并支持横屏与竖屏。</li>
+<li>用法：在 Google AI Studio 登录拿 API key，再给 Claude 一个 skill（写视频提示词、发给 Gemini Omni、等待并保存文件）；每条视频约 30 秒到 2 分钟，skill 还会把 24 帧平滑到 60 帧。</li>
+<li>提示技巧：先低分辨率打草稿再放大；把场景、镜头、光线、声音和音乐都写清；最多喂 6 张参考图锁定角色与产品；场景保持简单，高速运动和复杂物理仍在改进；视频带不可见 SynthID 水印。</li>
+<li>六个演示：Lumnocten 香水发布广告、Ember Roast 三条顾客式竖屏、吉祥物 Puff 五集系列、Fizzenko 柠檬水四次对话改版、咖啡馆/健身房/牙科本地广告、Cloud Nest 枕头一周七条内容。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7858 字</span></summary><div class="transcript"><p>Gemini Omni Flash 1.2 plus Claude is absurd. Who needs a film crew anymore? Not for the perfume ad I just made inside Agent OS. There was never a bottle, never a studio, never a camera. Just one paragraph I typed. Even the music came with it. And that was only the first video. Today, it&#x27;s Gemini Omni 1.2 Flash, Google&#x27;s video model. It&#x27;s available inside Agent OS, and we&#x27;re using it in this video. Stay with me because I&#x27;ll show you one ad I changed four times by typing one sentence each time, and the product never changed. First, what did Google actually release? Gemini Omni 1.2 Flash came out on November 5th. You describe a scene in words, and you get back a finished video. Here&#x27;s what&#x27;s new. One, the videos are longer. You can now make and edit clips up to 15 seconds. The last version stopped at 10. And 15 seconds is the length of a full social ad. Two, it makes the sound with the picture, music, sound effects, and people talking. Google says the lip sync is clearer now, and it can handle more than one speaker. Three, you can edit by chat. You make a video, then tell it what to change. It changes that one thing instead of starting over. Four, it stays consistent. Google says faces, clothes, packaging, text, and brand colors stay the same across camera angles. And it does widescreen for your website and vertical for your phone. So how did I use it? Gemini Omni lives in Google AI Studio, Google&#x27;s site for its AI models. You sign in with your Google account and get an API key. That&#x27;s just a password that lets other tools talk to Gemini. Then I gave Claude a skill. A skill is a saved set of instructions Claude reads before it starts a job. Mine tells Claude how to write a good video prompt, send it to Gemini Omni, wait, and save the finished file. Each video took between 30 seconds and 2 minutes. Omni video at 24 frames a second, so the skill also smooths each one up to 60. Every business you&#x27;re about to see is made up. None of the people are real. Before you type your first prompt, here&#x27;s what to know. Draft first. Google lets you draft at a lower resolution, then upscale to a sharper one once you like the result. So don&#x27;t polish a video you haven&#x27;t picked yet. Describe everything, the scene, the camera, the light, and the sound. Tell it about the music, too. Use reference pictures. You can feed it up to six at once, so you can lock in a character and a product together. Keep scenes simple. Google says fast sports action, rapid script changes, and complex physics are still being worked on. And every video carries an invisible [snorts] SynthID watermark so it&#x27;s clear where it came from. Be honest that it&#x27;s AI and use it for what it&#x27;s great at. Product shots, mascots, concepts, and scenes you could never film. And plan before you generate. Write out the whole week of videos in one sitting before you make a single one. Quick pause before I show you the next part. If you want to learn this properly, the AI Profit Boardroom has a 30-day roadmap built around Agent OS, and the full Agent OS zip file is inside, ready to install. There are four coaching calls every week, so when you get stuck on a prompt or a setup step, you can bring it to a call. The Gemini Omni Ad Studio pack is in there too. It has the Omni video skill for Claude, 30 ad prompts ready to paste, and a shot list template for planning a week of videos. Link in the description or go to aiprofitboardroom.com. Build one, product launch ads. The perfume ad from the start is for a made-up perfume called Lumnocten. The bottle rises out of black water, gold light ripples out, and the label says Lumnocten in every single shot, even while the camera moves around it. 15 seconds, music included. Build two, customer style ads. These are vertical videos where a person talks straight to camera. I made three for a made-up coffee brand called Ember Roast. A woman in her kitchen holding up the bag, a guy in his car at 6:00 in the morning raising his cup, and a woman at her home office desk opening a fresh bag. Each took about 40 seconds. The tip that made them work is to ask for handheld phone footage, natural daylight, and real skin texture. Leave that out and everyone looks like they&#x27;re in a glossy studio. Build three, a mascot series. Meet Puff, a little cloud with a golden umbrella for a made-up brand. In episode one, Puff floats into a bakery at dawn and makes a rainbow. Then I took one frame of Puff and gave it back to Gemini as a reference picture for every new episode. Puff rides a paper boat down a rainy street, parachutes onto a sandcastle, and falls asleep next to a kitten. Same face, same cheeks, same umbrella, five episodes. Build four is the one I promised, editing by chat. I started with one ad, a lemonade bottle called Fizzenko on a sunny seaside table. Then I typed four things, one at a time. Make it night, swap the bottle to deep purple with a gold label, add heavy rain, and turn it into a snowy mountain cabin, keeping the bottle exactly the same. Four sentences, four new versions, and the brand name on the label held the whole way through. Build five, local business ads. I made 10-second ads for a cafe, a gym, and a dentist. Driftwood Cafe with latte art, Iron Tide gym with a whole class training under the big sign, and Bright Harbor Dental with a kid giving a thumbs up. The shop names show up on the signs and walls, so your brand name lives inside the video. Build six, one idea becomes a week of video. I started with one product idea, a cloud-shaped pillow called Cloud Nest. Monday was a teaser. I took a frame of that pillow as the reference, then asked for six more days, from a hand pressing in for the hero shot to a finale with pillows falling like snow. Seven days of posts from idea, and the pillow looks the same every day. Now, let&#x27;s put the old way next to the new way. The old way to get one good product ad is to book a studio, hire a camera person, get the product shipped in, film for a day, and wait for an editor. Most small businesses just don&#x27;t bother, so they post the same three photos all year. The new way is a paragraph of text. You get the wide screen ad and the vertical one with sound in a couple of minutes. You change the season, the color, or the weather by typing a sentence, and you plan a whole week in one sitting. And here&#x27;s where it gets bigger. Agent OS is the new generation of how we work with AI. It puts multiple AI models in one dashboard with Obsidian as the memory layer, so you aren&#x27;t jumping between tabs and losing track of your notes. Gemini Omni 1.2 Flash is available inside Agent OS, which is why we&#x27;re using it in this video. You can use these same tools inside Agent OS yourself. That&#x27;s the idea behind Agent OS. So here&#x27;s what you can do this week. Step one, go to Google AI Studio, sign in, and get your API key. Step two, pick one product or service and write one paragraph that describes the scene, the camera, the light, and the sound. Step three, make the vertical version, then edit it by chat with one change, like night, rain, or a new color. Step four, grab your best frame and use it as the reference for six more days of posts, one ad at a time. Drop a comment and tell me which you&#x27;d make first, a product launch ad or a mascot series. Right now, there&#x27;s a window where most business owners haven&#x27;t figured this out yet, and that window won&#x27;t stay open forever. The best time to get ahead on learning Agent OS is while it&#x27;s still new. Inside the AI Profit boardroom, you get daily tutorials so you learn one step at a time. You get four coaching calls every week so you can get unstuck. You get a prompt library so you&#x27;re not starting from a blank page, and you get the member map. The full Agent OS zip file is inside, ready to install with a 30-day roadmap to go with it. Link in the description or go to aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="186-VishwaPDF-PDF-Ko-Exact-100-KB-Tak-Compress-Merge-Aur-Split.html">← VishwaPDF: PDF Ko Exact 100 KB</a><a href="188-我把道德经81章压缩成了一句话-又让AI把95本书压成-4-座塔-结果发现了世界的底层代码.html">我把道德经81章压缩成了一句话，又让AI把95本书压成 4  →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

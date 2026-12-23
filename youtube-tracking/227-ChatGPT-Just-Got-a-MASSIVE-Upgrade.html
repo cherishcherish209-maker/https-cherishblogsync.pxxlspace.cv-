@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT Just Got a MASSIVE Upgrade! 🤯 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>ChatGPT Just Got a MASSIVE Upgrade! 🤯</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/HMBaXFue3js" title="ChatGPT Just Got a MASSIVE Upgrade! 🤯" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=HMBaXFue3js" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频讲解 ChatGPT 12 月 14 日上线的重大升级：原先分开的 Chat 与 Work 两个标签合并为一个对话，从随口一问可直接长成网站、报告或演示文稿。新增 Instant 起步并自动切换深度思考的推理滑杆、内置可真正操作网站的浏览器、对话内直接生成和编辑文件；Plus/Pro/Business 已推出，企业版数周内跟进。作者认为本质是 ChatGPT 从答问题变成在一个地方把想法做成成品。</p>
+<h2>要点</h2>
+<ul>
+<li>Chat 与 Work 合并：不再切换标签，同一对话里从简单问题一路做到完整网站/报告/演示，贴合想法自然生长的工作方式；12 月 14 日上线，Plus/Pro/Business 推出中，企业版数周内</li>
+<li>思考模式：默认 Instant 快速答日常问题，识别到大任务自动切深度思考；也可点模型名用滑杆手动选 Instant/Medium/High/Pro（视套餐），按任务大小选火力</li>
+<li>内置浏览器：Medium 及以上思考时可打开真实网站比较、读页面、在允许的站点填表，并可在你离开时继续干活，如找 10 位已在用 AI 的小企业主并整理名单</li>
+<li>文件生成：对话内直接建并编辑演示、表格、文档、网站，如先研究高转化落地页再逐段建好，不再需要设计师或折腾模板</li>
+<li>用量注意：部分套餐 ChatGPT 与 Codex 共享一个用量池，深度研究/大文件更耗池，但简单 Instant 聊天即使池子见底仍不限量，可在设置-用量查看余额</li>
+<li>上手建议：只问快问的人试深度模式让它做东西；经营者用浏览器调研市场竞品；没生成过文件的人先从一份简单文档或演示开始</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11059 字</span></summary><div class="transcript"><p>[00:00] ChatGPT just got a massive upgrade. And this one is not a small tweak. This one changes</p><p>[00:06] how you actually use ChatGPT every single day. Here&#x27;s what happened. OpenAI just merged</p><p>[00:13] two separate tools into one. Before this, you had Chat, and you had Work. They were</p><p>[00:19] two different tabs, two different tools. Now they&#x27;re one thing. Let me explain why that</p><p>[00:25] matters. Before, if you wanted to ask ChatGPT a quick question, you used Chat. If you wanted</p><p>[00:32] ChatGPT to build you a website or a presentation or a spreadsheet, you had to switch to Work. Two</p><p>[00:39] tools, two tabs, two separate starting points. Now you don&#x27;t switch at all. You start one</p><p>[00:46] conversation. You ask a simple question. Then you keep going in that same chat. You can</p><p>[00:52] turn that one question into a full website, into a report, into a finished presentation,</p><p>[00:58] all without ever leaving the chat box. Think about how you actually work in a day. You don&#x27;t</p><p>[01:04] think in neat little boxes. You have one idea. Then it grows. Then it turns into five more</p><p>[01:11] ideas. ChatGPT now works the same way you think. This update went live on December 14th.</p><p>[01:19] It&#x27;s rolling out to Plus, Pro, and Business plans right now. Enterprises getting it in the</p><p>[01:24] next few weeks. So if you have one of those plans, you likely already have this. Let&#x27;s get</p><p>[01:30] into exactly what changed. Because there are a few parts to this, and each one builds on</p><p>[01:35] the last. The first big change is how ChatGPT thinks. ChatGPT now starts most conversations</p><p>[01:43] on something called instant. Instant is fast. It&#x27;s made for quick, everyday questions.</p><p>[01:49] Nothing fancy. Just quick answers. But here&#x27;s the clever part. When ChatGPT sees that your</p><p>[01:55] question is actually a big task, it can switch itself to deeper thinking. You don&#x27;t have</p><p>[02:01] to ask it to think harder. It notices on its own. Picture it like this. Imagine asking</p><p>[02:07] a friend a simple question. Like what time it is? They answer right away. Now imagine</p><p>[02:12] asking that same friend to plan your entire week. They&#x27;re going to stop, think, and actually</p><p>[02:19] work through it. ChatGPT now does that switch automatically. Let&#x27;s say you&#x27;re working</p><p>[02:24] on something for the AI Profit Boardroom community. You ask ChatGPT a simple question.</p><p>[02:31] Like what&#x27;s a good headline for a post? That&#x27;s quick. Instant handles it. But then you</p><p>[02:36] ask it to research five competing AI communities and compare what they offer. That&#x27;s a bigger</p><p>[02:42] job. ChatGPT notices and it switches into deeper thinking mode by itself. You can also</p><p>[02:48] control this yourself if you want to. There&#x27;s a new slider right in the message box. You</p><p>[02:54] click the model name and you can pick how hard ChatGPT thinks. Instant for quick stuff.</p><p>[03:00] Medium for bigger jobs. High for deep research. And pro if your plan supports it for the</p><p>[03:06] heaviest work. Think of the slider like a dial on an oven. Low heat for toast. High heat</p><p>[03:13] for a big roast. You pick the setting based on the size of the job. Let&#x27;s pause here for</p><p>[03:18] just a second before we get into the next part. If you want to really dig into this ChatGPT</p><p>[03:23] update, we&#x27;ve mapped out a full 30-day roadmap inside the AI Profit Boardroom built around</p><p>[03:29] exactly this. Day one you set up your account and learn the new reasoning slider. Day two you</p><p>[03:37] use the browser feature to research your own market and competitors. Day three you build</p><p>[03:43] your first file, a presentation or a landing page straight from a conversation. We&#x27;ve got</p><p>[03:48] four coaching calls every week where you can bring your setup and ask questions live. And a lot</p><p>[03:54] of our members are already using this exact ChatGPT update to save time in their own businesses</p><p>[04:00] right now. Link in the description or go to AIProfitBordroom.com. Okay, let&#x27;s keep going.</p><p>[04:08] Because there&#x27;s more here. Now here&#x27;s the part that really changes things for anyone</p><p>[04:13] running a business, a page or a community. ChatGPT now has a browser built right in. And</p><p>[04:20] it can actually use it, not just search, use it. Once you&#x27;re in medium thinking or higher,</p><p>[04:26] ChatGPT can go look at real websites. It can compare them. It can read through pages. It can</p><p>[04:32] even fill out forms on sites that allow it. And it can keep working on that task while you step</p><p>[04:38] away and do something else. Here&#x27;s a simple way to use this for the AI ProfitBordroom. You could</p><p>[04:44] ask ChatGPT to go find 10 small business owners online who are already using AI tools and have it</p><p>[04:51] pulled together their names, their businesses and what they&#x27;re doing with AI right now. That used</p><p>[04:57] to take someone sitting there for an hour, clicking through site after site. Now you just ask</p><p>[05:03] and ChatGPT goes and does the digging for you. The next piece is File Creation. ChatGPT can now build</p><p>[05:11] and edit real files right inside the same chat. Presentations, spreadsheets, documents, websites,</p><p>[05:19] all without switching anywhere. Let&#x27;s make this real. Say someone inside the AI ProfitBordroom</p><p>[05:26] wants to show a new member exactly how AI automation can help their business. You could ask ChatGPT</p><p>[05:32] to build a short presentation explaining what AI automation is, how it saves time and how it brings</p><p>[05:39] in more customers. ChatGPT builds the actual slides right there ready to show someone. Or picture this.</p><p>[05:48] You want a simple landing page that explains the AI ProfitBordroom, what members get and why it&#x27;s</p><p>[05:54] worth joining. You ask ChatGPT to build it. It researches what makes landing pages convert well.</p><p>[06:01] Then it builds the page section by section right in front of you. This is a huge shift. Before,</p><p>[06:08] you needed a designer or hours of fiddling with templates. Now you describe what you want</p><p>[06:15] and ChatGPT builds a working version you can look at immediately. Let&#x27;s talk about something small</p><p>[06:21] but important. ChatGPT and a coding tool called Codex now share one pool of usage on certain plans.</p><p>[06:29] That means heavier tasks like deep research or big file building can use up more of that shared pool.</p><p>[06:36] But simple instant chats stay unlimited even if that shared pool runs low. You can check how much</p><p>[06:42] you have left under settings, then usage. Just something good to know so you&#x27;re not caught off guard.</p><p>[06:48] Now let&#x27;s zoom out for a second because I think this is the real story here. This update isn&#x27;t really</p><p>[06:55] about ChatGPT adding a browser or a slider or file tools. It&#x27;s about ChatGPT becoming one place</p><p>[07:03] where an idea turns into a finished result. You don&#x27;t plan it out across five tools anymore.</p><p>[07:09] You just keep talking and it keeps building. A year ago if you wanted a website, a presentation</p><p>[07:15] and a research report, that was three separate jobs. Maybe three separate people. Today, that can be</p><p>[07:22] one conversation one afternoon with one tool doing the heavy lifting. Here&#x27;s something worth</p><p>[07:29] thinking about. If you run a small business or you&#x27;re trying to grow one, your biggest shortage</p><p>[07:34] usually isn&#x27;t ideas. It&#x27;s hours in the day. This update is directly aimed at giving you more of</p><p>[07:41] those hours back by taking tasks that used to eat up your whole afternoon and shrinking them down</p><p>[07:48] to minutes. Let&#x27;s go through a few more ways you could actually use this. Built around growing</p><p>[07:53] something like the AI Prophet Boardroom. You could ask ChatGPT to research what other AI</p><p>[08:00] communities are offering and where they&#x27;re weak. ChatGPT uses the browser, pulls the information</p><p>[08:06] and hands you a clean comparison. You could ask it to write five short posts explaining what</p><p>[08:12] members get inside the AI Prophet Boardroom, one post for each day of the week. It builds all five in</p><p>[08:19] one go. You could ask it to build a simple welcome guide for new members explaining the coaching</p><p>[08:25] calls, the tutorials and the community all laid out and ready to send. Notice something about all of</p><p>[08:32] these examples. None of them are complicated. None of them need you to know how to code or design.</p><p>[08:38] You just describe what you want in plain words and ChatGPT handles the rest. That&#x27;s really the whole</p><p>[08:45] shift here. This isn&#x27;t a tool just for developers anymore. It&#x27;s a tool for anyone trying to save</p><p>[08:51] time and get more done in their business, whether that&#x27;s finding customers, building something to show</p><p>[08:57] them or keeping track of what&#x27;s working. Let&#x27;s talk about where this goes next. Right now this is</p><p>[09:03] rolling out across plus, pro and business. Enterprises coming in the next few weeks. Given how fast</p><p>[09:10] OpenAI has been moving lately, it&#x27;s a safe bet we&#x27;ll see this get even deeper over the next few</p><p>[09:16] months. More automation. More things ChatGPT can do fully on its own while you focus on other parts</p><p>[09:23] of your day. So here&#x27;s what I&#x27;d actually do with this. Broken down simply. If you&#x27;re someone who</p><p>[09:28] uses ChatGPT for quick questions only, start testing the deeper thinking mode on bigger tasks. Let it</p><p>[09:35] build something for you instead of just answering a question. If you run any kind of business or</p><p>[09:40] community, try using the browser feature to research your market or your competitors. Let ChatGPT</p><p>[09:48] do the digging while you focus on talking to actual customers. If you&#x27;ve never tried having</p><p>[09:53] ChatGPT build a file for you, start small. Ask it for one simple document or one simple presentation</p><p>[10:01] and see how close it gets on the first try. If you&#x27;re someone who&#x27;s been putting off learning</p><p>[10:05] these tools because it feels overwhelming, I&#x27;d gently say now is the easiest time to start.</p><p>[10:12] The tools are doing more of the work for you than ever before. You don&#x27;t need to be technical.</p><p>[10:18] You just need to ask clearly. I think that&#x27;s the real takeaway here. This update isn&#x27;t about ChatGPT</p><p>[10:25] being smarter in some abstract way. It&#x27;s about ChatGPT becoming a tool that actually finishes</p><p>[10:32] things for you instead of just talking about them. Right now there&#x27;s a window where most business</p><p>[10:37] owners haven&#x27;t figured any of this out yet. They&#x27;re still clicking between five different tools</p><p>[10:42] while you could be doing it all in one conversation. That window won&#x27;t stay open forever because tools</p><p>[10:49] like this are only going to get more common and the people who move first are the ones who get the</p><p>[10:54] head start. Inside the AI Profit Boardroom we&#x27;ve got daily tutorials walking you through exactly</p><p>[11:01] how to use updates like this the moment they come out. Four coaching calls every week where you can bring your own setup, a prompt library built specifically around tools like ChatGPT</p><p>[11:12] and a member map so you can connect with people near you who are already using this stuff.</p><p>[11:18] Link in the description or go to AIProfitBordroom.com. Thanks for watching. I&#x27;ll see you in the</p><p>[11:24] next one.</p></div></details>
+</article>
+<div class="pager"><a href="226-Aapke-PAN-Ka-Paanchva-Character-Aapke-Naam-Se-Aata-Hai.html">← Aapke PAN Ka Paanchva Characte</a><a href="228-NEW-GPT-Live-Update-is-WILD.html">NEW GPT-Live Update is WILD! 🤯 →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
