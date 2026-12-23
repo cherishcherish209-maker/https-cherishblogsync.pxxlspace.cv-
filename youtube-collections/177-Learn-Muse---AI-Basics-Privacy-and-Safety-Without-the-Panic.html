@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn Muse - AI Basics: Privacy and Safety, Without the Panic · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Learn Muse - AI Basics: Privacy and Safety, Without the Panic</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-08</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/41hYQxMYSwE" title="Learn Muse - AI Basics: Privacy and Safety, Without the Panic" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=41hYQxMYSwE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI Basics 第9集，冷静讲隐私与安全：什么永远不要交出去。用「陌生人规则」判断能否分享，列出绝不粘贴的四类信息，说明日常问题大多没问题，并教如何识破催促型诈骗（含冒充 AI/亲人声音）。新词是 private，作业是打开一个账户设置慢慢看两三分钟。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>陌生人规则：把 AI 聊天当和友善陌生人说话，只分享愿意当众大声说的内容</li>
+<li>绝不粘贴：密码、银行/卡号、证件号码、他人的隐私信息——都是钥匙或身份证明</li>
+<li>日常使用大多安全：通用问题、自己的草稿清单、去掉姓名号码的烦恼都可以问；公私混合时只分享公开部分</li>
+<li>账户安全：偶尔打开设置核对姓名邮箱、登录设备、更强的两步验证；密码要长、各账户不同、永不进聊天</li>
+<li>诈骗识别：催你立刻行动、别告诉任何人就是破绽；停下不粘贴不付款不点击，用自己已知的号码向信任的人核实</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7916 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome to AI Basics, episode nine. In episode eight, you learned what happens when the assistant gains hands. A tool is a connection, and you hand over the keys one at a time. Today, we talk about the other side of that same coin, calmly. What should never be handed over at all? By the end of this episode, you will know what not to paste. You will have one simple rule for deciding what is safe to share, and you will know how to spot the common scams. No panic in this lesson, I promise. Privacy sounds scary, but it is really just a few calm habits. Teach is here, sitting at the desk with one drawer that stays locked. Let us learn why that drawer matters and how easy it is to keep it shut. Here is the one rule that carries this whole episode. Treat an AI chat like talking to a kind stranger. A kind stranger can be helpful, friendly, and clever. You might happily ask a stranger for directions. You might show a stranger a photo of your garden, but you would not hand a stranger your house keys. You would not tell a stranger your bank details out loud in a public place. So, share only what you would say out loud in public. If you would lower your voice before saying it, keep it out of the chat. If you would not mind a stranger overhearing it, it is probably fine to type. That is the stranger rule. It needs no technical words at all. Before you paste anything, picture the kind stranger and ask one question. Would I say this out loud, here, in public? Your own answer will guide you almost every time. Now, let make the rule concrete with the short list of things that never go on the desk. First, passwords. A password is a key, and keys never get pasted into a chat. Not yours, not anyone else&#x27;s. Second, bank details and card numbers. Money numbers stay with your bank and with you, never in a conversation. Third, ID numbers, like the numbers on a license or a government card. Those numbers prove who you are, so they stay private. Fourth, private information about other people. Their address, their health, their private news. It is not yours to hand over, even with good intentions. Notice the pattern. Each of these is either a key or a proof of who someone is. The librarian at the desk never needs your keys to answer a question. If a chat seems to need one, that is your signal to stop. Here is the calm other side, because most everyday use is perfectly fine. General questions are fine. How do I soften butter quickly? What is a kind way to word this thank you note? A recipe, a poem, a packing list, a tricky sentence you want polished, all fine. Your own everyday words are fine too. A draft you wrote, a list you made, a photo of your garden that you chose to upload, hand it over like a paper from your desk. The brain works in tokens, bites of words, and most of those bites are just ordinary life. A question about a place, a word, or a piece of history is fine. Help planning a trip, a meal, or a birthday speech is fine. Even a worry can be shared in general words, without names, numbers, or addresses attached to it. The librarian can answer the general question just as well, and often better, because the answer stays clear and simple. The line is not between using AI and avoiding it. The line between public things and private things. Public things can go on the desk. Private things stay in the locked drawer. When a paper mixes both, share the public part and leave the private part out. You can almost always ask the question without the secret inside it. Next, your accounts, because safety lives there more than in any single chat. An account is your named place in a tool, and its settings are simply the choices written down for that place. Once in a while, it is worth opening those settings and reading them slowly the way you would read a short letter. Look for the basics in plain words. Is the name and email right? Do you recognize the places where you are signed in? Is there a stronger sign-in choice you can turn on? Like a second step that asks your phone to confirm it is really you. You do not need to change everything, and you do not need to do it today. Think of the settings page as the label on your locked drawer. It tells you what is inside, who holds a key, and what happens if a key is ever lost. Reading the label takes a minute, and it turns a vague worry into a short, clear list. Just knowing where the settings live is most of the skill. And keep your passwords long, different for each important account, and never shared in a chat. That habit protects you far beyond AI, everywhere on the internet. Now the part people worry about most, said plainly. A scam is a trick that tries to rush you into handing over money, keys, or private things. Some scams now pretend to be AI. A message may claim to be a famous tool or a voice on the phone may sound like someone you love, even when it is not really them. Here is what gives a scam away almost every time. It rushes you. It says, act now, tell no one, send this today. Real help never needs that kind of hurry. So, here is your calm response. Stop. Do not paste, do not pay, do not press anything. Check with a person you trust using a number or an address you already know, not one the message gave you. The confident friend in this series would rather guess than say I do not know. A scammer is worse, a stranger who wants you to skip checking. A real bank, a real tool, and a real family member can all wait while you check. Only a trick falls apart when you pause, and that is exactly why the trick asks you not to. Slowing down is not fear. Slowing down is the skill. Underneath all of this sits one small idea. Public things go on the desk and private things stay in the drawer. The stranger rule helps you sort them in seconds. Your account settings are worth a slow look now and then, and any message that rushes you has already told you what it is. You do not need to be an expert, and you do not need to be afraid. You just need the pause before you paste. That pause is the whole lesson, and you already know how to do it. Here are the words you now know. Private is the new word. It means yours alone, not for the desk, not for the chat, kept in the locked drawer. And still yours from before, tool, a connection that gives the assistant hands. One connected thing it is allowed to use so it can carry out a step for you. Upload, handing over one of your own papers so it lands on the desk. Hallucination, a made-up answer that sounds true. Context, the desk, everything in the current chat that the brain can still see and use. Prompt, the instructions you hand over. Chatbot, the librarian at the desk who answers you in words, in conversation, turn by turn. Skill, that same librarian with one routine, taught once, saved, and run the same way every time. Agent, a personal assistant you send out on errands who works through the steps and comes back with the work done. AI, the umbrella word. Model, the brain that read the whole library. LLM, that brain&#x27;s full name. GPT, one maker&#x27;s family name. Token, a bite of a word. Prediction, the one job underneath it all. And Muse, the AI this channel teaches, the one at your desk. 16 words in your pocket now, and private is the newest one. Your homework is tiny and you cannot get it wrong. Sometime this week, pick one account you use, anyone, and open its settings. That is all. Just open them and read them slowly for two or three minutes. Notice your name and email. Notice where you are signed in. Notice whether a stronger sign-in choice is offered. You do not have to change a single thing. Looking is the assignment and looking counts. You have just practiced the calm habit at the heart of this episode, knowing where your keys live. And it sets up episode 10, your first week with AI, where everything from this whole series comes together into one gentle seven-day plan, one small win at a time.</p></div></details>
+</article>
+<div class="pager"><a href="176-Garage-Keeper-With-Muse-Muse-Use-Cases-Lesson-12.html">← Garage Keeper, With Muse | Mus</a><a href="178-Keep-It-Private-With-Teach.html">Keep It Private, With Teach →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse Is Live on Windows. It Can Run Your PC, If You Let It. | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Muse Is Live on Windows. It Can Run Your PC, If You Let It. | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-16</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TI_5SgqoK7w" title="Muse Is Live on Windows. It Can Run Your PC, If You Let It. | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=TI_5SgqoK7w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 Muse 正式登陆 Windows 并上架 Microsoft Store，补齐了此前只有手机、网页和 Mac 的平台缺口。重点讲解文件访问与操作 PC 两个可选权限、云端 VM 持续运行的架构、首批用户用法，以及原生程度、MXC 沙箱、权限粒度与未来收费等未解问题，并建议新用户先只开文件权限试用。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>应用名为 Muse for Meta，Microsoft Store 免费下载，支持 Windows 11 与 Windows 10 19041.0 以上、x64 与 Arm64，覆盖范围为已有 48 个国家加香港</li>
+<li>安装有小坑：商店只下载一个小安装器需手动启动；下载前务必核对发布者为 Meta，谨防仿冒安装包</li>
+<li>两个可选权限：文件权限可查找读取编辑 PC 文件，PC 权限可点击打字、操作应用并截图；花钱、发消息、分享信息仍须用户批准</li>
+<li>重活在 Muse 云端安全 VM 中运行，关掉应用甚至关机后任务仍继续，完成或需决策时再通知用户</li>
+<li>未解问题包括应用到底多原生、微软 MXC 执行容器是否已集成、每次点击与文件修改是否都要批准、未来是否收费</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8876 字</span></summary><div class="transcript"><p>Learn Muse. Muse is now live on Windows. That is the whole announcement, in the words of Meta AI chief Alexander Wang, posted yesterday when the app reached the Microsoft Store. Mark Zuckerberg added his own version, restart not required. Here is why this launch matters more than one more app icon. Until yesterday, Muse could work for you from your phone and from a Mac, but the computer most people actually sit at all day was a gap in the map. Windows was the missing room. Now the pitch from Meta is the biggest one an assistant has ever made. Anything you can do on a computer, Muse can now do. Clicking, typing, reading your files, running your apps, that is the promise, and it deserves a serious look instead of a victory lap. So today, we do both. We cover what launched, we open the two permission switches that decide how much of that promise is real on your machine. We walk through what people are already doing with it, and we end with the questions the launch coverage has not answered yet.</p><p>The app is called Muse for Meta. It is in the Microsoft Store now, and it is free. It runs on Windows 11 and on Windows 10 version 19041.0 or later, which is the May 2020 update, so a lot of older machines qualify. It covers both kinds of modern PC processor, x64 and Arm64, which means ordinary Intel and AMD machines and the newer Arm laptops, Snapdragon systems and Nvidia RTX Spark machines included. The rollout follows the map Muse already covers, reported at 48 countries plus Hong Kong, so the Windows app does not open new countries. It completes the set instead. Muse arrived on phones and the web in September. The Mac app followed later that month, and Windows was the platform people kept asking about. Two practical notes before the interesting part. First, the install has a quirk. The store downloads a small installer rather than installing the app directly, and you launch that installer yourself to finish. If you click get and nothing seems to happen, that is the step you were missing. Second, check the publisher before you download. Lookalike Muse installers were circulating before the real app existed, and a fake listing was flagged in the store back in October. The real one says Meta. Anything else is not Muse.</p><p>Setup is where this app stops being a chatbot and becomes a decision. Muse asks for two permissions, and both of them are optional. You can decline both and still use the app to chat. Permission one is your files. Let Muse find, read, and edit files on your PC. That is the difference between an assistant you paste things into and an assistant that can go and get the document itself. Permission two is your PC. Let Muse operate the machine, clicking, typing, using your apps, and taking screenshots so it can see what it is doing. Read that second one slowly because it is the real headline. With it on, Muse is not limited to the services you connected. It can work inside the programs already on your computer, including the ones with no integration, no plugin, and no API. Both permissions can be changed later in settings, so a yes today is not a forever yes, and a no today costs you nothing but the features. One more rule sits above both switches, and it matters. Muse must get your approval before it spends money, sends a message, or shares your information. The hands can move on their own. The commitments cannot.</p><p>Here is the part that surprises people. The heavy work does not happen on your PC. Muse&#x27;s tasks run inside the Muse secure VM, a dedicated cloud computer that holds the agent and your connected data, powered by Meta&#x27;s Muse Spark model. That design is why a task keeps going after you close the app and even after you shut the PC down completely. You hand Muse a job at your desk, close the lid, and it pings you later when the job is done or when it reaches a step that needs your decision. So, think of the Windows app as two things at once. It is the doorway, the place you talk to Muse on the machine where your work lives. And with the second permission on, it is also the hands reaching from that cloud computer into your actual files and apps. The brain was already in the cloud. What Windows adds is reach.</p><p>The app has been out for a day, so this section mixes two things, honestly. What the first hands-on reports describe and what the two permissions are plainly built to unlock. We will flag which is one which as we go. Start with the files because Windows users have been asking for this the longest. Before the official app existed, people on Reddit&#x27;s Muse board were asking how to get Muse to read local files on Windows at all. And the workarounds were cloud drive syncing and hand-built connectors. One community connector built just to bridge that gap picked up thousands of downloads, most of them on Windows. That is pent-up demand with a number on it. The file permission turns all of that into one toggle. Find the contract you saved somewhere last spring, read across three folders, and pull every invoice into one list. Rename and sort a downloads folder that has become an archaeological site. That is reported demand now answered by a switch. Next, the PC permission, and this one is capability stated plainly. Clicking, typing, and screenshots mean the repetitive work inside your existing apps is in scope. Filling the same form for the 20th time, moving numbers from one program into another that refuses to export, checking a setting buried four menus deep. If a job is you doing the same clicks in the same order every week, it is a candidate. Then there are the errands, the work Muse already does from the cloud, now one click closer to your desktop life. Managing email, booking reservations, watching shopping deals, organizing your schedule, carrying longer projects forward. And because the cloud computer keeps working after shutdown, those jobs do not need your PC awake or you watching.</p><p>Two real reports from launch week round this out. In a launch day demo, creator Kellen McMullen showed Muse set to start with her PC and take dictation when she holds the Alt key, so email gets spoken instead of typed. While she runs a full-time job and plans a wedding at the same time, that is the Windows app as a daily habit, not a novelty. And Windows Central editor Daniel Rubino, after several days with Muse, describes the part nobody expects. The agent is proactive. It suggests tasks it could take off your plate, and it sends notifications that it finished things you had not asked for yet. He calls the results practical and the feeling a bit weird in the same breath. Both halves of that sentence are worth remembering.</p><p>Now the questions, because a launch this big earns a few. First, how native is the app really? The reports conflict. Windows Central and The Verge describe a full Windows application rather than a wrapped web app. Neowin reports the shipped app is built on web technology and uses WinUI components for window management and desktop integration. Meta has not settled the argument with documentation, so we are reporting the disagreement, not picking a winner. Second, the sandbox. At Microsoft&#x27;s October 7 event, Muse for Windows was announced with Microsoft Execution Containers, MXC, Microsoft&#x27;s framework for keeping an agent contained on your PC. Whether that integration is actually in the app that shipped is unconfirmed. Nobody has documented it in the release, and it is the first thing we will check when Meta publishes real Windows documentation. Third, the fine grain of the permissions. We know the two switches exist and that approvals guard spending, messages, and sharing. Meta has not yet explained whether approval also applies to every click and every file change, and that detail decides how closely you need to watch the PC permission in its first weeks. Fourth, price. The app is free today, and the store listing says so. Rubino expects Meta to charge premiums once people are hooked. That is his expectation, not a Meta announcement, but it is a reasonable way to set your own. And finally, Meta&#x27;s own warning printed in the listing itself. Muse may be inaccurate or take unexpected actions. That sentence is not a reason to stay away. It is the instruction manual for week one. Start with one permission, watch the work, expand when the trust is earned.</p><p>Your homework is to install it and give it one real job. Get Muse from Meta in the Microsoft Store, check that the publisher says Meta, and launch the installer the store downloads. In setup, grant exactly one permission, the file access, and leave PC operation off for now. Then hand Muse the messiest folder you own and ask it to find, list, and organize what is in there. Watch how it works before you widen the door. Tell us in the comments, what did it find in that folder and what did you catch it getting wrong? The most honest first run wins the week.</p></div></details>
+</article>
+<div class="pager"><a href="202-Find-Any-File-in-Seconds-Muse-Use-Cases-Lesson-19.html">← Find Any File in Seconds | Mus</a><a href="204-Stay-on-Track-With-a-Health-Routine-Muse-Use-Cases-Lesson-26.html">Stay on Track With a Health Ro →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

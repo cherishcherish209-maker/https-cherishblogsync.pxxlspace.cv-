@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn Something New, With Muse | Muse Use Cases Lesson 15 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Learn Something New, With Muse | Muse Use Cases Lesson 15</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-10</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/PcR0rPATrOs" title="Learn Something New, With Muse | Muse Use Cases Lesson 15" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=PcR0rPATrOs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Lesson 15 把上一课写下的学习一行变成可执行计划：每天 10 分钟学一个真实技能，按真实工作周的容量设计而非理想空闲。看点是以电子表格为例演示一周五课，并强调每课必须在自己的真实材料上动手试、再如实回报，计划靠弯曲而非硬撑存活。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>两小时课程需要整晚空闲，一年难遇几次；10 分钟能塞进班前、咖啡旁与晚饭后，疲惫日也能完成，五次小课胜过一次总被推迟的大课。</li>
+<li>五步：各用一句话说清目标技能与真实起点；拆成按初学者顺序排列的每日一想法；每课以在真实材料上的小动手收尾；如实回报懂了什么、卡在哪、试出了什么；下一课按回报调整，没学会就无羞耻地重来。</li>
+<li>样例周：周一安全录入改数、周二常用公式、周三排序筛选、周四做一张能交主管的干净表、周五无笔记完整跑一遍，共 50 分钟学会五件实事。</li>
+<li>回报要具体：指出哪一步、发生了什么、原本预期什么；含糊的“还行”教不了计划，同一卡点两次没过就换更小块或先看例题。</li>
+<li>边界：Muse 不能替你练习或看你的手；电气、医疗、持证类高风险技能只用此法做理论准备，实操须有资质的人把关，关键规则要查真实来源。</li>
+<li>作业：跑满五天学习周，漏一天不补双份也不放弃；每天记实际分钟数，周末写一句这周真正学会了什么。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6715 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse Use Cases, lesson 15. Last lesson, you built your own morning show, five mornings in a row, and you kept a one-line score on whether the first move got done. On the fifth night, you did one more thing. You picked one thing you have been meaning to learn, something real that a working week could actually hold. And you wrote it as a single line. Then you added that line to your show, one short learning line a day. Hold that line in front of you, because today it becomes a plan. Not a course you buy and abandon, and not an evening class your week cannot carry. A real skill, learned 10 minutes at a time, in lessons sized for the week you actually live. Most learning plans fail before they start, and the reason is honest. They are sized for a man with free evenings, and that man does not live in your house. A two-hour lesson needs a clear night, a clear head, and nobody needing anything. And a working week offers that combination about twice a year. 10 minutes asks for none of it. 10 minutes fits before the shift, beside the coffee, or in the quiet after supper. And it fits on the tired days, too, which is the whole point. A plan that only works on your best day is a plan that ends on your first normal day. Small is not a compromise here. Small, repeated is how hands actually learn. One idea, tried once, then the next idea standing on it. Five 10-minute lessons in a week will teach you more than the two-hour lesson you keep meaning to start, because the five lessons happen. Here is the method, and the order is the method. First, name the skill and your real starting point in plain sentence each. What you want to be able to do and what you can honestly do today. Second, ask Muse to break the skill into daily lessons, one idea at a time, in the order a beginner actually needs them. Each lesson short enough to read and try inside 10 minutes. Third, every lesson ends with a try, one small action on real material of yours, not a quiz and not more reading. Fourth, when you finish, report back in plain words what landed, what confused you, and what the try actually produced. Fifth, the next lesson is built from that report, at the size that fits, repeating a step without shame when a step did not land. Name it plainly, break it small, try it for real, report back honestly, and let the plan bend. That is the whole system, and it bends instead of breaking, which is why it is still standing on Friday. Watch it run on something ordinary, the spreadsheet program at work, the one a man can open and not much more. He states his start plainly. I can open a file and type in a box. I can not fix a number without worrying I broke the sheet. Monday is 10 minutes on entering and fixing numbers safely, ending with a try on a copy of a real list. So nothing real is at risk. Tuesday is the handful of formulas that do most of the work. Try it on that same list until the totals match what he can add by hand. Wednesday is sorting and filtering, so the list answers a question instead of just sitting there. Thursday is building one clean table he would not be embarrassed to hand his supervisor. Friday is 10 minutes of practice on the whole run, start to finish with no notes. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. Notice what did not happen that week. He did not finish the program and nobody claimed he did. He went from opening a file to doing five real things with it in 50 minutes spread across a working week, and every step was tried on his own material. So, the skill is in his hands and not just in his reading. A lesson you only read is a story about a skill. The try and the report back are what turn it into yours. So, treat those two steps as the lesson itself, not the homework after it. Report back the way you would talk to a man standing beside you. The sorting worked, the formula kept breaking, and I do not know why the total changed. That sentence is gold to Muse because each part points at a different fix. Keep the sorting, rebuild the formula smaller, and hunt the changed total before anything new is added. Vague reports get vague lessons. It went fine teaches the plan nothing, and I am lost without a place teaches it almost nothing. Name the step, name what happened, and name what you expected instead. Three short clauses, and the next lesson arrives at exactly your size. And when a step does not land twice, say so and ask for it a different way, a smaller piece, a worked example first, or the same idea on easier material. Asking for the bend is not falling behind. It is the method working as designed. This lesson ends by drawing the line it has walked the whole way. Muse can sequence a skill, explain a step in plain words, build practice out of your own material, and adjust the plan when you report back. What it cannot do is practice for you, watch your hands, or stand behind the result. Some skills carry real stakes, electrical work, medical decisions, anything licensed, anything where a wrong step costs money or safety. For those, this method builds the book learning and the preparation, and a qualified human checks the real attempt. That is not a weakness in the plan. It is the plan knowing its job. Keep the same honesty about sources, too. When a step states a rule, a number, or a requirement that matters, ask where it came from and check it against the real source before you rely on it. Because a confident lesson can still carry a wrong fact. Learn the skill in small pieces, verify the pieces that carry weight, and let qualified people judge the attempts that carry risk. Handle that way, 10 minutes a day stays what it was meant to be, steady, safe, and actually yours. Your homework, and it sets up lesson 16. First, run one full learning week on the skill from your learning line. Five days, 10 minutes a day, one idea at a time, each lesson ending with a try on your own material and a plain report back after every try. If a day is missed, do not double up and do not quit. Pick the plan up at the next lesson the following day. Because the streak that bends survives and the streak that must be perfect does not. Second, keep the count in one line a day next to your morning show score, the minutes you actually spent, not the minutes you planned. At the end of the week, add them up and write the true total down. Third, write one sentence on what the week bought you, naming the things you can now do that you could not do on Monday. Bring that honest minutes total with you. Lesson 16, manage your finances, begins with the same honesty pointed at money. What a week really costs, what it really earns, and the month at a glance.</p></div></details>
+</article>
+<div class="pager"><a href="186-One-Model-Reads-Five-Brain-Scanners-Meta-s-Universal-Brain-M.html">← One Model Reads Five Brain Sca</a><a href="188-Plan-Your-Retirement-With-Muse-Muse-Use-Cases-Lesson-17.html">Plan Your Retirement, With Mus →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

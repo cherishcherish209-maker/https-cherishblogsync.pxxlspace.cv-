@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turn Messages Into a To Do List | Muse Use Cases Lesson 20 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Turn Messages Into a To Do List | Muse Use Cases Lesson 20</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-15</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-IBZoYxXRas" title="Turn Messages Into a To Do List | Muse Use Cases Lesson 20" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=-IBZoYxXRas" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Learn Muse 第 20 课演示把收件箱消息交给 Muse 分拣成待办清单：用 8 条样本消息实测，最终只留下 3 条真行动，其余归档或忽略。核心方法是按「对方在要求什么」而非主题阅读，每条行动都带负责人、截止日期和原文引用句作证据。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>三类判定：Act（有人等你做具体事）、File（值得留存的信息）、Ignore（无需任何处理）；分拣是只读操作，Muse 不回复、不删除、不标记已读。</li>
+<li>每条行动必须三要素齐全：负责人、具体事项、截止时间，并附消息原文引用句作证；指不出原句的事项不上清单。</li>
+<li>两个典型陷阱：藏在寒暄里的请求（老同事顺带要承包商名字）是真行动且无日期就写「未注明日期」、绝不编造截止日；语气紧急但没有请求的邻居来信只是信息，紧急是语气、行动是句子。</li>
+<li>长邮件串要当作一条消息读、最新信息为准，被取代的旧要求标注 superseded，证据句须来自最终定案的那封。</li>
+<li>习惯版只需每天早上两分钟一句指令分拣新消息，核对一遍后关掉收件箱、只按清单工作。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8154 字</span></summary><div class="transcript"><p>Learn Muse. Your inbox is not a to-do list, but it acts like one, and it is bad at the job. Somewhere in this morning&#x27;s pile, there are two or three things you actually have to do, buried under receipts, newsletters, shipping notices, and one very friendly message that is secretly a request wearing a costume. So, you do what everyone does. You scroll, you re-read, you keep the important ones open in tabs. And by lunch, the pile has grown, and the two real actions are still hiding in it. Tonight, we fix that the agent way. You hand Muse the whole pile. Muse reads every message for the one thing that matters, what is being asked, and sorts the pile into a short action list, each item with an owner, a due date, and the line from the message that proves it belongs there. Everything else gets named as what it is and set aside. Eight messages go in, three actions come out. That is the whole lesson.</p><p>Our practice inbox tonight is a sample inbox built for this lesson with eight messages in it, and every one of them is made up. There&#x27;s a note from a sample landlord about a lease renewal. There&#x27;s a message from a sample coach about a changed practice time. There&#x27;s a receipt, a shipping notice, a newsletter, a store sale flyer, a friendly hello from an old coworker, and a short note from a sample neighbor. Three of these eight are real actions, things somebody is genuinely waiting on you to do. Five are noise, worth a glance, worth nothing more. Everything is sample data invented for the lesson, so you can copy this workflow on your own inbox without putting a single real message on screen. The job is to the three, prove they are the three, and leave the five behind without a second thought. Here is the habit change at the heart of this lesson. When you read a message yourself, you read for the topic. What is this about? An agent reads for the ask.</p><p>What does somebody need to happen because this message exists? So, we give Muse the pile with one instruction. Read every message and sort it into one of three verdicts. Act, meaning somebody is waiting on a specific thing. File, meaning it is information worth keeping, but nothing is being asked. Ignore, meaning it needs nothing from you, now or later. Watch what that does to the pile. The receipt is a file. The shipping notice is a file. The newsletter and the sale flyer are ignores, and Muse says why for each one. No ask, no deadline, nothing waiting. The friendly hello from the old co-worker takes a second look, and we will come back to it. The landlord, the coach, and one more are still standing. And notice again what Muse did not do. It did not reply to anyone, delete anything, or mark anything read. Sorting is a read-only job. The agent reads, it reports, and you decide. That order never changes in this workflow. A verdict is not enough.</p><p>An action item needs three parts, and Muse pulls all three out of the message itself. Who owns it, what exactly has to happen, and by when. The landlord&#x27;s note becomes, you send the signed renewal back by Friday, and here is the line that says so, quoted word for word. Please return the signed copy by Friday so we can hold your rate. The coach&#x27;s message becomes, you confirm the new practice time works by tomorrow evening, with the line quoted to match. That quoted line is the proof step, and it matters for the same reason it mattered in the file lesson. A summary can drift, but a quote cannot. If Muse cannot point to the line in the message that asks for the thing, the item does not go on the list. Ask for the quote every time. It takes one second to check, and it is the difference between a list you trust and a list you have to re-verify against the inbox you were trying to escape. Now, the two interesting messages, because every real inbox has them.</p><p>First, the friendly hello from the old co-worker. It opens with catching up. It closes with we should get coffee sometime, and in the middle, one sentence does all the work. Could you send me the name of the contractor who fixed your roof when you get a chance? That is an action hiding in a hello. It goes on the list. You send the contractor&#x27;s name and notice the due date because the message does not give one. It says when you get a chance, which is not a date. So the list says exactly that. No date stated. Muse never invents a deadline the sender did not set, and neither should you. A made-up date creates fake pressure today and a fake failure later. Second, the neighbor&#x27;s note, which sounds urgent and is not. It is long. It is worried. It uses the word soon three times, and when Muse reads it for the ask, there is no ask in it. It is information and feelings, both real, neither one a task. It gets filed with a clear conscience. Urgency is a tone. An action is a sentence.</p><p>Learn to tell them apart, and your list gets short and stays honest. What comes back is one short list, and it should fit on one screen because a to-do list you have to scroll is just the inbox wearing a new hat. Three items. Each one shows the action in plain words, the owner, the date, or the honest words no date stated, and the quoted line underneath it, small, so the proof travels with the task. Read the list once, top to bottom, and check it against your memory of the morning. Does anything you were worried about not appear? Then either it was noise and the worry can go, or it was never in the messages at all and it belongs on the list by hand. That check takes a minute and it is yours to do, not the agent&#x27;s. The agent sorted what arrived. You are the only one who knows what never got written down. When the list passes your check, it becomes the list. Work from it, not from the inbox, and let the inbox go back to being what it is, a mailbox, not a manager.</p><p>Real piles have one more trap and it is the thread. Six messages deep, three people talking, and the subject line still says the thing the first message was about, which is no longer the thing anyone needs. Read top to bottom. A thread will hand you yesterday&#x27;s ask and hide today&#x27;s. So the instruction changes by one word. Read the thread as one message, newest information winning. Muse lays the thread out in order, watches the ask change as it goes, and reports the final state of it. Who ended up owing what by when in the last message that settled it. The earlier asks are not deleted from the record. They are marked superseded with the message that replaced them named so you can check the chain yourself in seconds. This is the step where the quote rule earns its keep twice over because the proof line now has to come from the message that settled the question, not the one that first raised it. Threads are where inboxes go to waste your afternoon. Read as one story with one ending.</p><p>They give up their action like everything else. One good triage is a rescue. The habit version takes two minutes at the start of the day and it is one sentence. Turn these messages into my to-do list. Muse reads what arrived since yesterday, sorts, act, file, and ignore, and hands you the short list with owners, dates, and quotes. You check it once, the way you just learned, and then you close the inbox and work the list. The pile never gets a chance to become a swamp because the sorting happens while the pile is small. The people who seem on top of their messages are not reading faster than you. They are refusing to let the mailbox double as the plan, and they pay the two minutes every morning instead of the lost hour every Friday. Your homework tonight comes straight from the slate. Run your own inbox once and keep only the actions. Take the pile as it stands right now, hand it to Muse, and ask for the three verdicts. Then look at what comes back with tonight&#x27;s eyes.</p><p>Check every action for its quoted line. Check every date and strike any date the sender never actually set. Count what is left. Most people find the real list is three to five items long, and the relief is not that the list is short. The relief is knowing the rest was never yours to carry. Tell us in the comments how many messages went in and how many actions came out. The most lopsided pile wins the week.</p></div></details>
+</article>
+<div class="pager"><a href="195-Gemini-Is-a-Personal-Agent-Now-Muse-Has-Company-Learn-Muse-S.html">← Gemini Is a Personal Agent Now</a><a href="197-Skydive-ChatGPT-Can-Drive-Your-Mac-Now-Learn-Muse-Special.html">Skydive: ChatGPT Can Drive You →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

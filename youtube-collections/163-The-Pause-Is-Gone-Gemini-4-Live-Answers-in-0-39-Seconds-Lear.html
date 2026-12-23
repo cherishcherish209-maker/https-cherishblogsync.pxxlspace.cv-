@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Pause Is Gone: Gemini 4 Live Answers in 0.39 Seconds | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>The Pause Is Gone: Gemini 4 Live Answers in 0.39 Seconds | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-07</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/bEARWkzGAGk" title="The Pause Is Gone: Gemini 4 Live Answers in 0.39 Seconds | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=bEARWkzGAGk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期直面报道竞品：2026年12月2日 Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 两个语音模型，核心变化不是新功能，而是把说完话到机器开口之间的停顿几乎消除——Google 自测约0.39秒开始说话，比上一代一秒多快三倍以上（尚无独立实验室复测）。视频讲清停顿如何改变人的说话方式、实时翻译为何关键，并提醒快不等于对，Muse 今后也会被这条新标准衡量。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>2026年12月2日 Google 发布 Gemini 4 Live（语音对话）与 Gemini 4 Live Translate（边说边译）</li>
+<li>Google 自测 Gemini 4 Live 约0.39秒开始说话，上一代一秒多，称快三倍以上；无独立实验室复测，数字应标注为 Google 自报</li>
+<li>人类互相回应约需五分之一秒，机器过去是其五倍；停顿让人学会像留言一样问完整问题、不敢打断</li>
+<li>Gemini 4 Live Translate 支持70多种语言，Google 称启动时间从三秒多降到两秒以内</li>
+<li>Gemini 4 Live 有可调 thinking levels，含可选 high 档处理多步任务，同一模型内按任务选速度或深度</li>
+<li>推出是分阶段的：已进 Gemini app，Search 随后几周跟进，Gemini 眼镜12月10日到；节目组未亲自测试</li>
+<li>提醒：开口快不等于答得对，准确性要在数月真实使用中判断</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6886 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; This channel covers Muse and we are not going to pretend otherwise. But on December 2nd, 2026, Google shipped something every one of us who talks to an AI needs to hear about because it changes what a conversation with a machine feels like. Google released two new voice models that day, Gemini 4 Live, which holds a spoken conversation, and Gemini 4 Live Translate, which translates speech between people while they talk. This is a competitor&#x27;s launch on a Muse channel covered straight. When somebody moves the bar, you deserve to know where it moved to, whoever moved it. And this time, what moved is the pause, not a new trick, not a longer list of features. The weight itself, the dead air between you finishing a sentence and the machine starting its answer, is what Google says it has cut down to almost nothing. That sounds like a small thing until you remember that the weight is the part of every AI conversation you have always felt, every single time. Think about every voice conversation you have ever had with an AI. You finish your sentence and then you wait, a second, sometimes two, of dead air while the machine thinks. That gap is small, but it is the whole reason talking to an AI has never felt like talking to a person. People answer each other in about a fifth of a second without thinking about it. Machines took five times that, and your brain noticed every time, even when you did not. The delay was never a side detail. The delay was the thing that made it feel like a machine wearing a voice as a costume. It also changed how you behaved. You learned to ask one complete question at a time, the way you would leave a voicemail. You learned not to interrupt because interrupting confused it. You learned to keep your expectations low and your sentences tidy. None of that is how people talk. All of it was you quietly working around the pause. Google says that gap has now mostly closed. By Google&#x27;s own measurement, Gemini 4 live starts speaking in about 0.39 seconds, down from more than a second for the version before it, which Google describes as more than three times faster. Hold those words by Google&#x27;s own measurement because no independent lab has repeated the test yet, and this show does not hand you a company&#x27;s numbers as proven fact. But even taken with care, the direction is unmistakable, and it is worth hearing with your own ears rather than taking our word for it. Here is Google&#x27;s own demo in Gemini&#x27;s own voice. Listen for one thing only, the space between the question ending and the answer beginning. That space is the entire subject of this episode. &gt;&gt; Can you give me a step-by-step on how to make this sturdy so it doesn&#x27;t break apart immediately? &gt;&gt; To build a sturdier house, start with a dense, well-baked gingerbread recipe and trim the edges for a perfect fit. Use thick royal icing or melted sugar as your glue. &gt;&gt; When the answer starts almost as soon as you stop talking, the whole shape of the exchange changes. You stop performing for the machine. You stop speaking in careful, finished paragraphs and start talking the way you talk to a person, in half sentences, with corrections, changing your mind in the middle. You interrupt and it can stop and listen. For the working adults this channel serves, that is not a toy difference. It is the difference between dictating at a tool and thinking out loud with a helper, walking a job site and asking questions as they come, talking through a schedule with your hands full, getting a quick answer in the truck without ever looking at a screen. It also lowers the courage it takes to use the thing at all. Plenty of people tried voice mode once, felt foolish talking into a silence and never opened it again. A tool that answers the way a person answers does not make you feel foolish. It makes you ask the second question and the third, and that is where the real usefulness has been hiding all along. The second model deserves its own minute. Gemini 4 Live Translate turns speech in one language into speech in another while the conversation is still happening across more than 70 languages. And Google says it now starts in under two seconds, down from more than three. Again, Google&#x27;s figures stated as theirs. Picture what that means at ground level. A foreman and a new hire who do not share a language, a nurse and a patient, a traveler and a shopkeeper talking in something close to real time instead of passing a phone back and forth and waiting. Translation that keeps up with speech stops being a presentation and starts being a conversation. The under two seconds matters as much as the language count. A translation that arrives three or four seconds late lands after the moment has passed, and both people learn to keep their sentences short and their meaning smaller. One that keeps pace, lets people say the full thing they actually meant, which is the whole point of talking in the first place. Two more things belong in this story. First, Gemini 4 Live can think harder when the task is harder. Google built in adjustable thinking levels, including an optional high setting for multi-step work in the same model rather than a separate one. Speed for the easy questions, patience for the hard ones, chosen per task. Second, the fine print because this show reads it out loud. These speed numbers are Google&#x27;s own, [clears throat] measured their way. The rollout is staged. The model is in the Gemini app now. Search follows over the coming weeks, and Google&#x27;s new Gemini glasses arrived December 10. And we have not tested it ourselves. So this episode reports the launch and the claims clearly labeled and nothing more. One more honest note, a fast start is not the same as a right answer. A model can begin speaking in 0.39 seconds and still be wrong in the first sentence. Speed buys the conversation. Accuracy still has to earn it. And that part gets judged over months of real use, not on launch day. So here is where it lands for Muse users, stated plainly. A rival voice assistant just got fast enough that the pause, the oldest tell that you were talking to a machine, mostly went away. That is now the standard every voice assistant will be judged against, Muse included. And it is fair to expect Muse to be measured against it from here on. Your homework this week is simple, and it takes five minutes. Have one real voice conversation with an AI, whichever one is on your phone, and pay attention to the pauses. Count the weight after you finish speaking. Notice how it changes what you say and how you say it. Then you will know in your own ears exactly what Google is claiming to have removed and exactly what to ask of Muse next. Write the number down if it helps. That little count, the weight you measured yourself, is now the most useful review you can give any voice assistant, including the one this channel is named for.</p></div></details>
+</article>
+<div class="pager"><a href="162-Moving-In-With-Muse-Learn-Muse-Special.html">← Moving In, With Muse | Learn M</a><a href="164-It-Answers-Instantly-With-Muse-Learn-Muse-Special.html">It Answers Instantly, With Mus →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

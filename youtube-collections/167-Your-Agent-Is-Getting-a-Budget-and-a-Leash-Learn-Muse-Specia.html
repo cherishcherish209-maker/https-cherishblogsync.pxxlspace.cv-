@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Agent Is Getting a Budget and a Leash | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Your Agent Is Getting a Budget and a Leash | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-07</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/cHKIzAVqrfk" title="Your Agent Is Getting a Budget and a Leash | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=cHKIzAVqrfk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期讲 Google 与 AWS 同一季给 agent 立规矩：Google 要求外部 agent 从2027年2月1日起经 Workspace MCP 服务器或命令行工具访问 Gmail、Drive、Calendar 等数据，4月1日起 scaled tier 按每1000次成功请求计费；AWS 则预览 GreenLight（在 agent 之外强制执行规则）和 Bedrock Gateway（按用户/组/IAM 角色设美元消费上限）。看点是把「新门、新电表、新缰绳」讲清楚，并给出普通用户也能做的权限与成本盘点作业。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>2027年2月1日起，外部 AI agent 访问 Google Workspace 数据必须走 Workspace MCP 服务器或 Workspace 命令行界面；继续直调 REST API 的将被限制在 standard tier 配额</li>
+<li>Standard tier 免费但有上限：每个项目、每个产品每天最多5000次请求，且是整个项目共享的池子</li>
+<li>2027年4月1日起 scaled tier 开始计费：light 10美分、medium 20美分、plus 25美分、premium 50美分（每1000次成功请求）；读一条消息属 medium 档，且无每日免费额度</li>
+<li>企业内部 agent 不强制用 MCP，符合条件的内部项目可申请 internal use exception 提高 REST API 配额，但 MCP 配额不在例外范围内</li>
+<li>AWS GreenLight（预览）把自然语言规则变成 agent 之外、不可绕过的确定性检查；Bedrock Gateway（ gated 预览）可设美元消费上限，超限请求在到达模型前就被停掉</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5795 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Two of the biggest names in cloud software spent the same season saying the same thing in different ways. Agents are useful and agents need rules. Google is changing how outside agents may reach Gmail, Drive, Calendar, and the rest of Workspace. AWS is previewing tools that check an agent before it acts and stop model requests when a dollar limit is reached. If you use Muse to help with email, files, scheduling, or work projects, this matters even if you never build software. The agent you send into your inbox does not float in empty space. It walks through doors owned by other companies, uses keys you approved, and may soon leave a small charge each time it reads, searches, or fetches. This special explains the new doors, the new meter, and the new leash in plain language with the dates and limits kept separate from the hype. First, two plain definitions. An API is a service window where one program asks another program for specific things in a set format. When an agent reads your mail through an API, it is not opening Gmail like a person. It is sending structured requests such as search this inbox, fetch that message, or list files changed this week. MCP, short for Model Context Protocol, is a standard plug-in menu that lets an agent find tools and use them in a common way. Instead of every agent learning a private path into every app, MCP gives it a named set of tools with clearer permissions and logs. Google now wants outside agents to use its Workspace MCP servers or its Workspace command line tool as the managed doorway into Workspace data. That difference sounds technical, but it decides who can see the agent, what it may touch, and when the meter starts. Here is the Google date to circle. From February 1st, 2027, external AI agents that access Google Workspace data must use Google Workspace MCP servers or the Google Workspace command line interface. If an outside agent keeps calling the workspace REST APIs directly, Google says it is limited to standard tier quotas, regardless of the tier selected for the project. Standard tier is free, and that sounds gentle until you see the cap. Across the generally available workspace MCP servers, standard tier allows up to 5,000 requests per day per project per product. That pool can be shared by a whole project, not handed to each person one by one. A busy team agent that searches threads, opens messages, checks calendars, and lists files can spend requests quickly, especially when one user request turns into many small lookups behind the scenes. The second Google date is April 1st, 2027, when scaled tier billing begins. Google sorts operations into price buckets per 1,000 successful requests. Light at 10 cents, medium at 20 cents, plus at 25 cents, and premium at 50 cents. Reading one message sits in the medium bucket at 20 cents per 1,000 requests. On the scaled tier, Gmail, Calendar, and Drive MCP use has no daily no charge allowance, so charges begin from the first successful request. That is why per read pricing matters. People read an inbox once and move on. Agents loop. They search, fetch, compare, retry, summarize, and check again after new mail arrives. A charge that looks tiny on one read can become a real line item when thousands of reads happen every day across a company, a tool, or a popular personal agent. Now the part that can save your employer money with a careful limit. Google says internal agentic use cases are not required to use MCP. A company may let its own internal agents choose REST APIs, MCP servers, or the workspace command line tool. Eligible projects used only inside the same Google Workspace organization may also claim the internal use exception to request higher REST API quotas without moving to the scaled tier. That is not a blanket exemption from every rule. Google also says MCP server quotas are not eligible for increases under that exception. So the split is simple to say and easy to get wrong. A tool built for one company and kept inside that company may have a different path, while an outside vendor agent or a personal agent connected to your accounts should not assume the same treatment. AWS is working on the other half of the problem, not the doorway, but behavior and spend. AWS GreenLight is in preview. It lets organizations define rules in natural language, then uses automated reasoning to turn them into deterministic checks enforced outside the agent where the agent cannot change or bypass them. A call that breaks a rule is blocked before it runs. Amazon Bedrock Gateway is in gated preview. It lets administrators set dollar spend limits per user, group, or IAM role and requests stop when a limit is reached before they reach a model. Put together, the idea is plain. A prompt can ask an agent to behave. A rule outside the agent can make some behavior impossible, and a budget can stop the meter before a busy loop becomes a bad bill. Your homework is a short audit you can do on paper. Before February, list every agent that can touch your email, calendar, or files. Next to each one, write three answers. Which door it uses, who pays when it reads acts, and what rule or budget stops it. If you do not know, ask the vendor or the person who set it up. Ask whether outside agents will move to Google Workspace MCP servers or the command line tool before February 1, 2027. Ask what happens on April 1st, 2027 when scaled tier billing begins. At work, ask whether the tool is truly internal only or whether an outside service receives access. At home, be slower with broad permissions and keep your own approval on anything that sends, deletes, pays, shares, or changes access. Agents can still save you hours. The grown-up version is simple. Know the door, know the meter, and know who holds the leash.</p></div></details>
+</article>
+<div class="pager"><a href="166-Check-the-Total-With-Muse-Learn-Muse-Special.html">← Check the Total, With Muse | L</a><a href="168-Count-Every-Read-With-Muse-Learn-Muse-Special.html">Count Every Read, With Muse |  →</a></div>
+<footer>更新时间：2026-12-23 11:21 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
