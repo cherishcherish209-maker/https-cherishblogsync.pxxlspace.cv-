@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白嫖百个原生家宽 IP！免费开源代理神器XEHN更新：WireGuard/AWG/OpenVPN 全协议测速与防泄露教程#家宽节点 #住宅IP #OpenVPN #WireGuard #开源工具 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>白嫖百个原生家宽 IP！免费开源代理神器XEHN更新：WireGuard/AWG/OpenVPN 全协议测速与防泄露教程#家宽节点 #住宅IP #OpenVPN #WireGuard #开源工具</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-19</span><span>网络工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Gy7rcx_ob-Q" title="白嫖百个原生家宽 IP！免费开源代理神器XEHN更新：WireGuard/AWG/OpenVPN 全协议测速与防泄露教程#家宽节点 #住宅IP #OpenVPN #WireGuard #开源工具" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Gy7rcx_ob-Q" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>小何更新免费开源代理客户端 XEHN，演示白嫖上百个原生家宽 IP：先多站核查 IP 纯净度与欺诈值，再实测 WireGuard、AWG、MASQUE、赛风与 OpenVPN 的速度与 DNS 防泄露。WireGuard 下行近 500Mbps，MASQUE H3 仅十几兆不建议选；本次修复了分流规则失效、TUN 模式 DNS 泄露与 OpenVPN 断连，OpenVPN 可用节点增至 100 多个。</p>
+<p>推送日期：2026-12-19 第 9 条</p>
+<h2>要点</h2>
+<ul>
+<li>家宽 IP 不能只看归属地，要结合纯净度与欺诈值多站交叉核查，免费节点来自 VPN Gate</li>
+<li>本次修复：分流规则生效、TUN 模式多协议 DNS 泄露、退出残留进程、OpenVPN 节点增至 100 多个且修复断连</li>
+<li>测速：WireGuard 下行近 500Mbps 上行跑满千兆；AWG 下行约 300Mbps；MASQUE H3 仅十几兆不建议</li>
+<li>赛风与 OpenVPN 出口实测无 DNS 泄露；TUN 模式日本 OpenVPN 下行 100 多兆</li>
+<li>订阅模式支持 Clash 导入但慢于 Warp 模式；绕过大陆分流规则验证生效</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7627 字</span></summary><div class="transcript"><p>[00:00] 我们现在可以看到这个 IP 是澳大利亚的。</p><p>[00:04] 一个家宽 IP。</p><p>[00:06] 我们再换一个网站对比一下。</p><p>[00:14] 用 IPLark 查询，它也是显示家宽 IP ISP。</p><p>[00:28] 接着我们再换一个国家的看一下。</p><p>[00:32] 我们刷新一下。</p><p>[00:34] 刷新一下可以看到这个是加拿大的一个家宽。</p><p>[00:41] 我们用这个 ping0 再看一下。</p><p>[00:45] 用这个 ping0 查询，它也是加拿大的家宽。</p><p>[00:53] 但我们看家宽不要只看它这个 IP 的。</p><p>[00:56] 纯净度，还有欺诈值，我们要结合起来看。</p><p>[01:01] 我们在这里查询一下欺诈值。</p><p>[01:04] 像这个欺诈值就是比较高。</p><p>[01:08] 所以说你看这个 IP 到底干不干净。</p><p>[01:10] 不能只看一个网站的。</p><p>[01:12] 尤其是大家最常用的这个 ping0。</p><p>[01:15] 这些 IP 都是 VPN Gate 的免费家宽 IP。</p><p>[01:18] 想要获取更多的这种免费家宽 IP。</p><p>[01:21] 可以看我的视频教程。</p><p>[01:23] 接下来来到我的博客，好。</p><p>[01:25] 接下来还是来到我的博客。</p><p>[01:28] 我们看一下这次主要修复了哪些内容。</p><p>[01:32] 这次电脑版本大家反映比较多的就是分流规则。</p><p>[01:36] 说之前的分流规则没有真正的生效。</p><p>[01:39] 这次对分流规则进行了一个</p><p>[01:41] 重新的修复和优化。</p><p>[01:45] 我测试了之后。</p><p>[01:46] 基本上发现分流规则目前是没有什么问题的。</p><p>[01:50] 你们自己可以进行一个测试。</p><p>[01:52] 第二个还是 DNS 的防泄露。</p><p>[01:55] DNS 之前的防泄露可能有问题。</p><p>[01:58] 在系统代理模式下是没有问题。</p><p>[02:01] 但是当你开启 TUN 模式之后。</p><p>[02:03] 就会发现好几种协议都出现了</p><p>[02:06] DNS 泄露的问题。</p><p>[02:08] 这个也进行了修复和排查。</p><p>[02:12] 第四个就是 TUN 模式。</p><p>[02:14] TUN 模式之前启动之后退出之后电脑非常卡。</p><p>[02:17] 它没有自动清理环境，还原你的网络环境。</p><p>[02:21] 导致系统残留了这个 mihomo 的进程。</p><p>[02:25] 还有就是 TUN 模式。</p><p>[02:27] 你启动后有些协议你点击连接。</p><p>[02:29] 它会提示失败，无法使用这个 TUN 模式。</p><p>[02:33] 这个也进行了一个修复。</p><p>[02:35] 但是我还是建议大家，</p><p>[02:37] 平时主要用这个系统代理就行了。</p><p>[02:40] TUN 模式一般不需要使用。</p><p>[02:43] 最关键的就是最后 OpenVPN 的修复。</p><p>[02:46] OpenVPN 之前我们在手机版上也讲了。</p><p>[02:49] 之前我们获取的节点数量比较少。</p><p>[02:52] 现在进行了重新的一个修复。</p><p>[02:54] 获取节点从 90 多个直接拉到 100 多个。</p><p>[02:57] 这样可用节点的数量会更多。</p><p>[03:00] 还有就是 OpenVPN 节点会出现这个</p><p>[03:03] 连接上不到一分钟就出现自动断开。</p><p>[03:07] 然后进行重连。</p><p>[03:08] 导致中间的网络或 IP 可能更改。</p><p>[03:11] 现在也进行了优化，包括对这个保护措施。</p><p>[03:16] 还有 OpenVPN 的连接时间相比之前</p><p>[03:20] 也进行了一个压缩。</p><p>[03:23] 最后就是下载地址和这个仓库地址。</p><p>[03:26] 仓库地址目前同步的只是源码。</p><p>[03:28] 不是下载安装包，所以小伙伴要注意了。</p><p>[03:31] 尤其是不看视频的。</p><p>[03:32] 直接去这个仓库里面下载。</p><p>[03:34] 那里面的版本是之前的老版本。</p><p>[03:37] 新版本通过上面的下载链接进行下载。</p><p>[03:39] 我所有的测试都是基于我的</p><p>[03:41] Windows 电脑进行测试的。</p><p>[03:43] 有可能是在我这里使用正常。</p><p>[03:46] 你使用的时候会出现个别的问题。</p><p>[03:48] 所以你遇到什么问题。</p><p>[03:50] 建议在视频下方进行留言。</p><p>[03:52] 或者在博客里面进行留言。</p><p>[03:55] 好，接下来我们看具体的操作教程。</p><p>[03:58] 下载完成之后，你会得到一个压缩包。</p><p>[04:01] 首先第一步是我们先解压这个压缩包。</p><p>[04:07] 解压之后会得到这个文件夹。</p><p>[04:11] 双击进行打开，里面有这个主程序。</p><p>[04:16] 如果你运行经常出问题。</p><p>[04:18] 建议你在这里右键以管理员方式运行。</p><p>[04:23] 提前把你电脑的智能应用控制给关掉。</p><p>[04:26] 这个之前的视频讲过。</p><p>[04:28] 不会操作的可以看之前的视频。</p><p>[04:30] 我这里演示的是双击打开。</p><p>[04:33] 打开之后我们可以看到这个客户端的界面。</p><p>[04:36] 还是之前熟悉的界面。</p><p>[04:38] UI 并没有发生变化。</p><p>[04:40] 视频的结尾会给大家看一下。</p><p>[04:43] 我自己使用这个客户端单独设置了一套 UI。</p><p>[04:47] 首先我们测试一下速度。</p><p>[04:49] 我们先选择 WireGuard。</p><p>[04:51] 点击连接，第一次连接用时可能会比较长。</p><p>[04:56] 因为第一次连接它需要扫描端点。</p><p>[05:00] 扫描端点之后它会进行缓存。</p><p>[05:04] 然后下次连接就快了。</p><p>[05:07] 显示已连接，我们打开测速网站。</p><p>[05:13] 先测试一下它的速度。</p><p>[05:26] WireGuard 的下行可以跑到将近 500 兆。</p><p>[05:30] 上行是跑满了我们的千兆带宽。</p><p>[05:38] 好，接下来我们关闭。</p><p>[05:40] 我们切换为 AWG 协议，重新进行连接。</p><p>[05:54] 好，AWG 协议已成功连接。</p><p>[05:59] 我们返回这里刷新一下。</p><p>[06:06] AWG 相对于 WireGuard 是稍微慢一点。</p><p>[06:09] 因为多了一层加密协议。</p><p>[06:12] 它跑到了将近 300 兆的下行。</p><p>[06:14] 上行也是跑满了我们的千兆带宽。</p><p>[06:20] 这个速度比一般的机场节点要快很多。</p><p>[06:25] 好，接下来我们断开。</p><p>[06:28] 关于这个 GOOL 协议以及这个 MASQUE H2。</p><p>[06:31] 我们都不测试了。</p><p>[06:32] 包括这个 MASQUE in MASQUE。</p><p>[06:34] 这个双层协议它主要的目的是</p><p>[06:37] 改变它的出口 IP，让它在国外。</p><p>[06:40] 但目前是 Cloudflare 有问题。</p><p>[06:42] 连接上之后出口 IP 依旧在国内。</p><p>[06:45] 而且多套一层协议速度会比较慢。</p><p>[06:48] 所以我们就不测试了，直接测 MASQUE H3。</p><p>[07:01] 好，现在 MASQUE H3 也成功连接。</p><p>[07:04] 我们重新测试一下它的速度。</p><p>[07:07] 因为这个协议经过多轮的优化。</p><p>[07:11] 它的速度始终是比前两个慢。</p><p>[07:15] 我们测试一下。</p><p>[07:17] 可以看到 MASQUE H3 的下行只有十几兆。</p><p>[07:23] 速度是比较慢的。</p><p>[07:26] 所以这里一般不建议小伙伴选择这个协议。</p><p>[07:32] 你只选择前两个协议就可以了。</p><p>[07:44] 接下来我们返回客户端，还是断开。</p><p>[07:47] 现在单层协议我们已经测试完了。</p><p>[07:50] 接下来我们开始测试这个出口。</p><p>[07:55] 首先第一步，我们测试这个赛风出口。</p><p>[08:01] 赛风出口里面国家列表，我们选择新加坡。</p><p>[08:04] 香港不要选择。</p><p>[08:06] 因为赛风出口的服务器没有香港。</p><p>[08:08] 它这个更新是不准的。</p><p>[08:10] 但是只要你选择任何一个赛风出口</p><p>[08:13] 成功连接一次，它列表就会进行更新。</p><p>[08:16] 我们把协议切换为 WireGuard。</p><p>[08:19] 让它作为前置，因为它的速度快。</p><p>[08:22] 或者你切换 AWG 都可以。</p><p>[08:25] 接下来点击链接。</p><p>[08:33] 好，赛风出口已成功进行连接。</p><p>[08:36] 我们先测试一下它的速度。</p><p>[08:43] 新加坡节点正常就是跑到二三十兆。</p><p>[08:46] 所以这个速度是完全正常的。</p><p>[08:48] 日常的访问 AI 是没有任何问题的。</p><p>[08:52] 这个节点不是让你刷视频的。</p><p>[08:55] 就是让你来访问 AI 使用的。</p><p>[08:58] 好，接下来我们看一下它的 DNS 泄露情况。</p><p>[09:14] DNS 的赛风模式是没有任何泄露的。</p><p>[09:21] 好，返回客户端，我们断开。</p><p>[09:27] 下面是比较关键的。</p><p>[09:29] 我们测试这个 OpenVPN 出口。</p><p>[09:32] 第一步需要刷新节点。</p><p>[09:35] 之前刷新的话可能就是 90 多个节点。</p><p>[09:38] 现在刷新我们看一下一共多少个节点。</p><p>[09:42] 好，现在节点已经刷新出来。</p><p>[09:48] 点击日志我们可以看到</p><p>[09:50] 一共是 100 多个节点。</p><p>[09:57] 国家也明显比之前的国家要多了一点。</p><p>[10:03] 美国的也增加到了 7 个。</p><p>[10:05] 之前美国的是经常没有。</p><p>[10:11] 接下来我们对它进行一个速度测试。</p><p>[10:14] 之前的话，如果你想测试的话。</p><p>[10:17] 直接点一下这里，只测试这个国家。</p><p>[10:21] 这样的话它就不会全部测试。</p><p>[10:24] 用时就比较短。</p><p>[10:26] 你要选全部测试的话，用时会稍微长一点。</p><p>[10:30] 美国的测试完毕，显示有三个节点可用。</p><p>[10:36] 我们先选择第一个，点击连接。</p><p>[10:43] 好，美国的节点已成功进行连接。</p><p>[10:46] 我们还是先看一下它 DNS 是否泄露。</p><p>[10:55] 美国的 DNS 也是无泄露。</p><p>[10:57] 说明 OpenVPN 出口目前是没有泄露的。</p><p>[11:01] 我们看一下这个 IP。</p><p>[11:03] 这个 IP 显示是美国的家宽 IP。</p><p>[11:09] 纯净度应该说是一般。</p><p>[11:11] 人机占比的话人是比较多的。</p><p>[11:15] 还有一点就是查询 IP。</p><p>[11:17] 建议大家不要只看一个网站。</p><p>[11:20] 我们复制一下。</p><p>[11:23] 最好是用这个欺诈值查询一下。</p><p>[11:29] 欺诈值查询可以发现这个风险是比较高的。</p><p>[11:33] 但你如果只用这个 ping0 来看的话。</p><p>[11:36] 它会显示纯净度比较高。</p><p>[11:38] 所以 IP 查询不能只看一个网站的。</p><p>[11:41] 尤其是这个欺诈值查询，一定要核对一遍。</p><p>[11:45] 这样才能确定你的 IP 是否真的纯净。</p><p>[11:49] 好，接下来我们返回客户端，先断开连接。</p><p>[11:57] 回到设置。</p><p>[12:01] 下面我们开始测试这个 TUN 虚拟网卡。</p><p>[12:07] 如果你是通过以管理员方式启动。</p><p>[12:09] 你切换 TUN 模式的话。</p><p>[12:11] 它是不会重启客户端的。</p><p>[12:13] 但我是以双击运行的。</p><p>[12:15] 所以我切换它会进行提示框。</p><p>[12:18] 然后进行重启客户端。</p><p>[12:28] 现在客户端已经重启。</p><p>[12:32] 模式已经切换为 TUN 虚拟网卡。</p><p>[12:35] 我们先测试虚拟网卡这个 OpenVPN 出口。</p><p>[12:39] 选择的是日本的节点。</p><p>[12:44] 点击连接。</p><p>[12:52] 好，日本节点现在已连接成功。</p><p>[12:59] 先刷新一下，看一下它 DNS 是否泄露。</p><p>[13:06] DNS 没有泄露是正常的。</p><p>[13:09] 测试一下它的速度。</p><p>[13:31] 这个日本节点跑到了 100 多的下行。</p><p>[13:33] 这个免费节点它的速度还是不错的。</p><p>[13:43] 我们再看一下它的 IP。</p><p>[13:44] 这个 IP 显示是家宽的 IP。</p><p>[13:52] 但是纯净度是一般。</p><p>[13:58] 接下来返回客户端，点击断开。</p><p>[14:02] 好，接下来我们测试这个赛风出口。</p><p>[14:06] 看 Warp TUN 模式赛风出口正常不正常。</p><p>[14:10] 点击连接。</p><p>[14:22] 好，现在已成功连接。</p><p>[14:26] 返回首页。</p><p>[14:29] 我们还是先测一下它的 DNS 泄露。</p><p>[14:37] 因为它是 Cloudflare 的。</p><p>[14:39] 两个都不是我们国内的地址。</p><p>[14:42] 所以这个是假泄露，这个不用担心。</p><p>[14:45] 我们再看一下它的速度。</p><p>[14:51] 速度能跑到下行二三十兆也正常。</p><p>[14:55] 这是没有问题的。</p><p>[14:58] 接下来我们断开。</p><p>[15:01] 开始测试这个订阅模式。</p><p>[15:06] 点击模式，在这里切换订阅模式。</p><p>[15:11] 如果你要添加订阅，点加号，添加订阅。</p><p>[15:15] 从剪贴板导入都可以。</p><p>[15:17] 支持的只是 Clash 订阅。</p><p>[15:19] 不要使用 V2RayN 的订阅。</p><p>[15:22] 因为我之前已添加了，所以里面有。</p><p>[15:24] 我们就使用这个延迟最低的。</p><p>[15:26] 目前我们选择的还是赛风出口。</p><p>[15:29] 先测试一下，点击连接。</p><p>[15:40] 同样先测一下它的速度。</p><p>[15:48] 使用订阅模式，同一个新加坡节点。</p><p>[15:51] 可以看到它的速度</p><p>[15:52] 没有 Warp 模式时候快。</p><p>[15:55] 它只能跑到 10 兆左右。</p><p>[16:03] 好，返回之后我们断开。</p><p>[16:10] 接着我们来测试 OpenVPN 出口。</p><p>[16:15] 最好先给它测试一遍延迟。</p><p>[16:17] 因为之前的延迟测试是通过</p><p>[16:19] Warp 模式测试的。</p><p>[16:21] 先给它测一遍延迟。</p><p>[16:27] 好，延迟已经测试完毕。</p><p>[16:29] 我们就选择第一个。</p><p>[16:32] 点击连接。</p><p>[16:43] 显示已成功连接。</p><p>[16:53] 我们还是先看一下它的速度。</p><p>[17:04] 可以看到订阅模式下它的速度并不快。</p><p>[17:07] 它这个只跑到了 5 兆多。</p><p>[17:10] 我们换一个节点再测试一下。</p><p>[17:18] 现在已成功连接。</p><p>[17:20] 刷新一下，我们重新测试。</p><p>[17:24] 这个下行只跑到了五六兆，速度也不快。</p><p>[17:28] 所以还是建议大家使用这个家宽出口</p><p>[17:31] 的时候，优先选择 Warp 模式。</p><p>[17:35] 然后我们看一下它的 DNS 泄露。</p><p>[17:40] 刷新一下。</p><p>[17:55] DNS 是没有泄露的。</p><p>[17:58] 返回客户端，我们断开。</p><p>[18:03] 全局这里选择绕过大陆。</p><p>[18:08] 先测试这个 OpenVPN 出口。</p><p>[18:11] 看它的分流规则是否生效，点击连接。</p><p>[18:19] 好，现在已成功连接。</p><p>[18:21] 测试分流规则，我使用的是这个网站。</p><p>[18:26] 你们也可以找其他的网站进行测试。</p><p>[18:29] 我们点击刷新。</p><p>[18:35] 刷新之后可以看到它识别了两个出口。</p><p>[18:37] 一个是国内的，一个是国外的。</p><p>[18:46] 这里的检测显示分流规则已生效。</p><p>[18:48] 由于这个有泄露 IP 的风险。</p><p>[18:51] 所以我就不多演示这个分流规则的测试了。</p><p>[18:54] 你们下去可以自行的测试。</p><p>[18:57] 接下来我们返回客户端。</p><p>[19:01] 先断开连接。</p><p>[19:05] 然后模式我们切换成 Warp 模式。</p><p>[19:12] 设置里面我们切换到赛风出口。</p><p>[19:16] 选择的还是绕过大陆。</p><p>[19:18] 点击连接。</p><p>[19:25] 显示已成功连接。</p><p>[19:31] 我们刷新一下这个界面。</p><p>[19:35] 可以看到这个分流规则的检测也是生效的。</p><p>[19:40] 这就是这次客户端的主要升级和更新。</p><p>[19:44] 可能还有其他的小问题。</p><p>[19:46] 如果你在使用过程中发现有什么问题。</p><p>[19:49] 可以在视频的下方留言。</p><p>[19:51] 或者在博客里进行留言。</p><p>[19:53] 最后给大家看一下</p><p>[19:54] 我自己使用的这个客户端的 UI。</p><p>[20:03] 这个是我自己使用的客户端。</p><p>[20:06] 重新设计了一个 UI。</p><p>[20:07] 包括它里面的模式也做了一个简单的修复。</p><p>[20:11] 但它的分流规则和 DNS 可能还存在问题。</p><p>[20:15] 这是它的设置界面、日志界面。</p><p>[20:19] 协议切换在这里切换。</p><p>[20:22] 连接是通过这里进行连接的。</p><p>[20:26] 因为我感觉什么 UI 都满足不了</p><p>[20:30] 所有人的眼光和需求。</p><p>[20:33] 这是我自己设置的日常使用的。</p><p>[20:37] 里面也支持这个颜色的切换。</p><p>[20:40] 增加了一个动画效果。</p><p>[20:43] 给大家简单看一下连接的一个动画效果吧。</p><p>[20:47] 这个客户端是基于上一期的版本 1.1.35。</p><p>[20:51] 只是把 UI 做了一个修复。</p><p>[20:53] 其他的像 DNS 泄露和这个分流规则</p><p>[20:57] 还没有做具体的调整。</p><p>[20:59] 所以这个只是我自己测试和使用的一个。</p><p>[21:05] 这是连接的一个动画效果。</p><p>[21:08] 因为每个人的眼光都不同吧。</p><p>[21:11] 好了，今天的分享就到这里。</p><p>[21:12] 下一期的视频我们会讲之前那个</p><p>[21:14] Cloudflare 部署项目，</p><p>[21:17] 那个是获取家宽节点的。</p><p>[21:19] 如果你想要使用家宽节点。</p><p>[21:21] 尤其是现在这个客户端不支持 iOS。</p><p>[21:24] 可以使用我那个项目。</p><p>[21:26] 那个项目的代码也进行了一些重构。</p><p>[21:29] 获取的节点会更多。</p><p>[21:31] 可用的节点数量也会更多。</p><p>[21:33] 下期我们会进行分享。</p><p>[21:36] 今天的分享就到这里。</p><p>[21:37] 如果你喜欢我的视频，麻烦点赞支持一下。</p><p>[21:41] 订阅一下我的频道，谢谢。</p><p>[21:43] 我们下期再见。</p></div></details>
+</article>
+<div class="pager"><a href="051-Google-Nano-Banana-3-实测-效果强到离谱-一键分离图层-主角团角色高度一致.html">← Google Nano Banana 3 实测：效果强到离谱</a><a href="053-2026最新-嘉信理财国际版开户全流程-全套大陆资料-身份证直开-0门槛-手把手填完-W-8BEN-税务表.html">【2026最新】嘉信理财国际版开户全流程｜全套大陆资料＋身份 →</a></div>
+<footer>更新时间：2026-12-24 14:43 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
