@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grok Bot Just Turned Slack Bots Into Real Teammates! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Grok Bot Just Turned Slack Bots Into Real Teammates!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/rvnsDGkvj3I" title="Grok Bot Just Turned Slack Bots Into Real Teammates!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=rvnsDGkvj3I" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Grok Bot 的 Slack 更新，称它能让 AI 机器人更像真正的队友：标记合适的同事、查看谁暂时不在，并自动跟进，减少人工催问。视频将演示具体用法、8 项 Slack 技能和 4 个现成的例行任务，并强调在让机器人代为发消息前应设置一条审批规则。</p>
+<h2>要点</h2>
+<ul>
+<li>新功能包括标记合适的队友、查看成员是否暂时不在，以及自动跟进事项</li>
+<li>讲解在 Slack 线程和私信中使用 Grok Bot 的方法，以及机器人何时应保持安静以减少噪音</li>
+<li>介绍 8 项 Slack 技能，涵盖消息发送、搜索等用途</li>
+<li>展示 4 个可自动化重复工作的现成例行任务，并举例说明其在外联、SEO 和项目中的应用</li>
+<li>说明开始使用所需的设置，以及机器人代发消息前先经审批的关键规则</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8912 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（rvnsDGkvj3I.ar-orig.json3），第1次尝试成功】</p><p>[00:00] لقد حوّل Grokbot روبوتات Slack إلى زملاء</p><p>[00:02] عمل حقيقيين. من الذي يلاحق فريقك للحصول</p><p>[00:05] على إجابات الآن؟ إذا كنت أنت، فتوقف عن</p><p>[00:07] ذلك. هناك شيء في Slack تعلم القيام بهذه</p><p>[00:09] الملاحقة. إنه يعرف من يسأل. حتى أنه يعرف</p><p>[00:12] من هو غير موجود. فلماذا لا تزال تكتب &quot;</p><p>[00:15] أطمئن فقط&quot;؟ اليوم، لدينا Grokbot وتحديثه</p><p>[00:18] الكبير الجديد لـ Slack. سأعرض لك ما تغير</p><p>[00:21] ، ومهارات Slack الثماني، وأربعة إجراءات</p><p>[00:23] روتينية يمكنك تجربتها الآن. وفي النهاية</p><p>[00:26] ، سأشاركك القاعدة الوحيدة التي يجب وضعها</p><p>[00:28] قبل السماح لأي روبوت بالنشر نيابة عنك.</p><p>[00:31] أولاً، ما هو Grokbot؟ إنه فريق من</p><p>[00:33] المساعدين الأذكياء. يُسمى كل مساعد &quot;</p><p>[00:36] روبوت&quot;. تمنحه مهمة فيعمل في السحابة.</p><p>[00:39] يمكنك مراسلته كما تراسل أي شخص. كان</p><p>[00:43] Grokbot يعمل بالفعل في Slack سابقاً. هذا</p><p>[00:45] الجزء ليس جديداً. الجديد هو كيفية تصرفه</p><p>[00:48] بمجرد دخوله إلى هناك. فكر في كيفية عمل</p><p>[00:51] العديد من روبوتات Slack. تطرح سؤالاً،</p><p>[00:54] فتحصل على إجابة. ثم يبقى الروبوت خاملاً</p><p>[00:57] . إذا نسيت الرد، فلا يحدث شيء. وإذا لم</p><p>[01:00] يكن الشخص المناسب في الدردشة، فهذه</p><p>[01:02] مشكلتك. هذا التحديث يغير ذلك. يمكن</p><p>[01:05] للروبوت الآن العثور على زميل العمل</p><p>[01:07] المناسب والإشارة إليه. يمكنه معرفة من</p><p>[01:09] متصل ومن غير موجود. إنه يعرف الوقت ومكان</p><p>[01:12] تواجد كل شخص. وإذا صمتّ، فسيقوم هو</p><p>[01:15] بالمتابعة. هذا ما يفعله زميل العمل الجيد</p><p>[01:18] . لا يكتفون بالإجابة، بل يحافظون على</p><p>[01:20] استمرار العمل. فكيف تستخدمه؟ تكتب &quot;@bot</p><p>[01:23] &quot; في سلسلة محادثات Slack. ينضم روبوتك</p><p>[01:26] الخاص باسمه وصورته الخاصة. إذا أشار إليه</p><p>[01:29] ثلاثة أشخاص في نفس السلسلة، يحصل كل منهم</p><p>[01:32] على روبوته الخاص. يمكنك أيضاً إرسال</p><p>[01:35] رسالة مباشرة إلى &quot;@bot&quot;. تلك دردشة فردية</p><p>[01:38] مع روبوتك الرئيسي دون مغادرة Slack. وهذا</p><p>[01:41] هو الجزء الذي يعجبني حقاً. ليس عليك</p><p>[01:44] إضافة كل روبوت تملكه إلى Slack. يمكن</p><p>[01:46] لروبوتك الرئيسي التحقق مما تعمل عليه</p><p>[01:49] روبوتاتك الأخرى. ثم يمكنه إسناد المهمة</p><p>[01:51] للروبوت الأنسب لها. هناك المزيد مما</p><p>[01:53] يمكنه فعله في المحادثة، وسأنتقل لذلك</p><p>[01:55] لاحقاً. ما الذي يمكن لهذه الروبوتات فعله</p><p>[01:58] أيضاً؟ يمكنها مراسلة عدد من الزملاء</p><p>[02:00] واحداً تلو الآخر وجمع الإجابات. يمكنها</p><p>[02:02] إعادة توجيه رسالة. يمكنها أخذ رد من</p><p>[02:05] سلسلة محادثات ومشاركته مع القناة بأكملها</p><p>[02:07] . يمكنها الاستماع إلى المقاطع الصوتية</p><p>[02:09] أيضاً. وإذا عدلت رسالتك بعد إرسالها،</p><p>[02:11] فسيلاحظ الروبوت ذلك. ألن يسبب هذا ضجيجاً</p><p>[02:14] ؟ في القنوات الكبيرة، تظل الروبوتات</p><p>[02:16] صامتة ما لم يتم الإشارة إليها. وقبل أن</p><p>[02:19] يرد الروبوت، فإنه يتحقق من الموضوع مرة</p><p>[02:21] أخرى. إذا كان أحد أعضاء الفريق قد أجاب</p><p>[02:23] بالفعل، فإنه يتراجع. الآن، المهارات.</p><p>[02:26] المهارة هي مجموعة من الخطوات المحفوظة</p><p>[02:29] التي توضح للبوت كيفية القيام بمهمة ما.</p><p>[02:31] تدرج صفحة Slack في متجر Grok ثماني</p><p>[02:34] مهارات. رقم واحد، مراسلة Slack. هذا يكتب</p><p>[02:38] ويصيغ ويجدول رسائلك وردودك. رقم اثنان،</p><p>[02:42] بحث Slack. هذا يعثر على الرسائل والملفات</p><p>[02:45] والقنوات والأشخاص. رقم ثلاثة، مستندات</p><p>[02:48] Slack. هذا يبحث عن الأشياء في صفحات</p><p>[02:51] المساعدة الخاصة بـ Slack للمطورين. رقم</p><p>[02:53] أربعة، Block Kit. هذا هو نظام Slack</p><p>[02:56] لبناء التخطيطات مثل الأزرار ونماذج</p><p>[02:58] النوافذ المنبثقة. تعمل هذه المهارة على</p><p>[03:00] بناء التخطيط والتحقق من صحته. ولكن أولاً</p><p>[03:03] ، توقف سريع قبل أن أريكم الجزء التالي.</p><p>[03:06] إذا كنت تريد المساعدة في تعلم أدوات كهذه</p><p>[03:09] ، انضم إلينا في AI Profit Boardroom.</p><p>[03:11] لدينا خارطة طريق مدتها 30 يوماً حتى تعرف</p><p>[03:13] ما يجب تعلمه أولاً وما يجب تعلمه لاحقاً</p><p>[03:15] . هناك أيضاً أربع مكالمات تدريبية كل</p><p>[03:18] أسبوع. لذا لنفترض أنك تقوم بإعداد</p><p>[03:20] Grokbot في Slack ولست متأكداً من المهمة</p><p>[03:22] التي يجب تسليمها له أولاً. اطرح هذا</p><p>[03:24] السؤال في مكالمة وناقشه. لقد رأيت للتو</p><p>[03:27] كيف يعمل وضع العلامات والمتابعات. الخطوة</p><p>[03:30] التالية هي جعلها تناسب طريقة عمل فريقك،</p><p>[03:33] وهذا أسهل مع وجود أشخاص تسألهم. الرابط</p><p>[03:35] في الوصف أو اذهب إلى</p><p>[03:37] aiprofitboardroom.com. حسناً، بالعودة</p><p>[03:40] إلى Slack. رقم خمسة، إنشاء تطبيق Slack.</p><p>[03:43] هذا يضبط تطبيقاً أو وكيلاً جديداً من</p><p>[03:46] قالب جاهز. رقم ستة، واجهة برمجة تطبيقات</p><p>[03:49] Slack. واجهة برمجة التطبيقات هي الطريقة</p><p>[03:51] التي يتحدث بها تطبيقان مع بعضهما البعض.</p><p>[03:53] تعثر هذه المهارة على الطلب المناسب</p><p>[03:56] للاستخدام، وتخبرك بالوصول الذي يحتاجه،</p><p>[03:58] وتساعدك عند حدوث خطأ. رقم سبعة، Slack</p><p>[04:02] CLI. هذا يعني أنك تتحكم في تطبيقات Slack</p><p>[04:05] عن طريق كتابة الأوامر. هذا يقوم بتشغيل</p><p>[04:07] ونشر وإدارة تطبيقك. ورقم ثمانية، اختبار</p><p>[04:11] تطبيق Slack. هذا يجرب تطبيقك في مساحة</p><p>[04:14] اختبار آمنة. إذن، الاثنان الأولان مخصصان</p><p>[04:17] للجميع. الستة الأخرى مخصصة في الغالب</p><p>[04:19] للأشخاص الذين يبنون أشياء في Slack. إذا</p><p>[04:21] لم تكن مطوراً، ابدأ بالمراسلة والبحث.</p><p>[04:24] لكن المهارة تخبر البوت فقط بكيفية القيام</p><p>[04:27] بالمهمة. إذن ما الذي يخبره متى؟ هذا هو</p><p>[04:30] الروتين. يعمل الروتين وفق جدول زمني أو</p><p>[04:32] عند حدوث شيء ما في تطبيق. وهو يعمل في</p><p>[04:35] السحابة، لذا يمكن إغلاق حاسوبك المحمول.</p><p>[04:38] تُظهر صفحة Slack أربعة روتينات. الأول هو</p><p>[04:41] ملخص التنقيب ليوم الجمعة. في كل أسبوع،</p><p>[04:44] يلخص التواصل الذي أرسلته، ومن رد عليك،</p><p>[04:47] وما الذي ينتظرك. الثاني هو إيجاز يومي.</p><p>[04:50] يرسل لك رسالة قصيرة عبر &quot;سلاك&quot; في</p><p>[04:52] الثامنة صباحاً تتضمن أهم أخبار الذكاء</p><p>[04:55] الاصطناعي والتقنية. الثالث هو فحص</p><p>[04:57] المحادثات العاجلة. هذا مخصص لعمليات</p><p>[05:00] التوظيف. يرصد الرسائل التي قد تؤثر على</p><p>[05:02] مقابلة حددتها مسبقاً، ويقوم بصياغة رد</p><p>[05:05] عليها. الرابع هو مسح الطلبات الواردة</p><p>[05:07] خلال أيام الأسبوع. في صباح كل يوم عمل،</p><p>[05:09] يسجل طلبات الفعاليات التي وصلت خلال</p><p>[05:12] الليل. ثم يحدد الطلبات التي تتطلب قراراً</p><p>[05:15] في ذلك اليوم. يمكنك إنشاء واحد بطلب ذلك</p><p>[05:18] بكلمات بسيطة. قل ما تريده ومتى تريده،</p><p>[05:20] مثل كل يوم عمل في الساعة الثامنة. ثم</p><p>[05:23] تحقق من الجدول الذي قام بحفظه. إذا كان</p><p>[05:25] هناك زر للاختبار، فاستخدمه. فقط اعلم أن</p><p>[05:28] الاختبار يقوم بالعمل الفعلي، لذا جربه</p><p>[05:30] على شيء آمن. كل عملية تشغيل تُحسب ضمن</p><p>[05:33] استهلاكك. الروتين الذي يراقب قناة نشطة</p><p>[05:36] جداً قد يستهلك رصيدك الأسبوعي بسرعة. لذا</p><p>[05:38] وجهه لقناة واحدة وحدد بوضوح الرسائل</p><p>[05:41] المهمة. التالي، الروبوتات التي بناها</p><p>[05:44] الأشخاص باستخدام &quot;سلاك&quot;. تدرج الصفحة 54</p><p>[05:47] منها. إليك أربعة أمثلة. يراقب &quot;</p><p>[05:50] Overheard&quot; الويب للبحث عن إشارات لاسمك</p><p>[05:52] أو علامتك التجارية. يدير مدير المشاريع</p><p>[05:55] مشاريع الفريق من &quot;Notion&quot;. يعثر التنقيب</p><p>[05:57] الخارجي على الأشخاص المناسبين لما تبحث</p><p>[06:00] عنه ويصيغ رسالة أولية. يقوم مكتب تحسين</p><p>[06:02] محركات البحث (SEO) وتحسين تجربة البحث (</p><p>[06:04] AEO) بتحويل الكلمات المفتاحية إلى ملخصات</p><p>[06:06] محتوى. توضح الصفحة أيضاً التطبيقات</p><p>[06:08] الأخرى التي تتصل بها هذه الروبوتات. &quot;</p><p>[06:10] Notion&quot; هو على رأس القائمة. ثم لديك &quot;</p><p>[06:13] Gmail&quot; و &quot;Google Sheets&quot; و &quot;Linear&quot; و &quot;</p><p>[06:15] Google Calendar&quot; و &quot;Figma&quot; و &quot;Granola&quot; و</p><p>[06:18] &quot;Salesforce&quot;. إذن كيف يمكنك الحصول عليه</p><p>[06:20] ؟ ستحتاج إلى الإصدار 1.14 أو أحدث من</p><p>[06:23] تطبيق &quot;Grokbot&quot; لسطح المكتب. يقوم مسؤول</p><p>[06:26] الفريق بتفعيل تطبيق &quot;سلاك&quot; مرة واحدة،</p><p>[06:29] وقد يحتاج مسؤول &quot;سلاك&quot; للموافقة عليه.</p><p>[06:31] بعد ذلك، في المرة الأولى التي تراسل فيها</p><p>[06:34] روبوتاً، سيطلب منك ربط حسابك. إذا كنت</p><p>[06:36] تريد روبوتاً واحداً يشترك فيه الفريق</p><p>[06:38] بأكمله، فهذا يسمى روبوت الفريق، ويحتاج</p><p>[06:41] إلى خطة فريق أو خطة مؤسسة. الآن، القاعدة</p><p>[06:43] التي وعدتك بها: الموافقات. ينص دليل &quot;</p><p>[06:46] Grok&quot; الخاص على طلب الموافقة قبل أن يرسل</p><p>[06:49] الروبوت رسائل، أو يحذف أشياء، أو ينشر أي</p><p>[06:52] شيء. لذا دعه يقوم بالصياغة أولاً. تقرأها</p><p>[06:55] أنت، ثم تقول نعم. وهناك تحديث آخر يستحق</p><p>[06:58] المعرفة إذا كنت تكتب الكود من أداة</p><p>[07:00] مختلفة. يحتوي &quot;Claude Code&quot; على أمر جديد</p><p>[07:03] يسمى slash eval builder. تم تصميمه لفحص</p><p>[07:06] ميزة مراجعة الكود الخاصة بـ &quot;Claude Code</p><p>[07:09] &quot;، وهي slash code review. يعثر على طلبات</p><p>[07:11] السحب القديمة، وهي تغييرات كود سابقة</p><p>[07:14] تعرف مسبقاً بوجود خطأ فيها. ثم يقوم</p><p>[07:17] بتشغيل المراجعة عليها ويعرض ما تم</p><p>[07:19] اكتشافه وما فاته. يمكنك إضافة قواعد</p><p>[07:21] جديدة إلى ملف يسمى review.md، وتشغيله</p><p>[07:23] مجدداً، ومعرفة ما إذا كانت تلك القواعد</p><p>[07:26] قد ساعدت. إنه في مرحلة تجريبية وتحتاج</p><p>[07:28] إلى اشتراك في Claude. فلنختتم حديثنا</p><p>[07:31] إذاً. يمكن للبوتات في Slack الآن الإشارة</p><p>[07:33] إلى الشخص المناسب، ومعرفة من هو غير متاح</p><p>[07:35] ، والمتابعة عندما تصبح غير نشط. إذا أردت</p><p>[07:38] تجربة أمر واحد هذا الأسبوع، اختر مهمة</p><p>[07:40] صغيرة في قناة واحدة واجعل البوت يصيغها</p><p>[07:43] لك. هناك فرصة متاحة حالياً حيث لم يدرك</p><p>[07:46] معظم أصحاب الأعمال هذا الأمر بعد، وهذه</p><p>[07:48] الفرصة لن تبقى متاحة للأبد. لذا إذا أردت</p><p>[07:52] التقدم في تعلم Grokbot، انضم إلى مجلس</p><p>[07:54] إدارة AI Profit. ستحصل على دروس يومية</p><p>[07:57] لتشاهد كيفية عمل الأداة وتطبقها خطوة</p><p>[08:00] بخطوة. ستحصل على أربع مكالمات توجيه</p><p>[08:02] أسبوعية حيث يمكنك الاستفسار عن إعداداتك</p><p>[08:04] الخاصة. ستحصل على مكتبة أوامر حتى لا</p><p>[08:07] تبدأ من صفحة فارغة عند توجيه البوت،</p><p>[08:09] وستحصل على خريطة الأعضاء التي تساعدك في</p><p>[08:11] العثور على أعضاء آخرين. الرابط في الوصف</p><p>[08:14] أو اذهب إلى aiprofitboardroom.com،</p><p>[08:16] وسأراكم في المقطع القادم.</p></div></details>
+</article>
+<div class="pager"><a href="119-NEW-DeepSeek-Super-Agent-Builds-Are-WILD.html">← NEW DeepSeek Super Agent Build</a><a href="121-NEW-Claude-Opus-5-6-Agents-Are-CRAZY-GOOD.html">NEW Claude Opus 5.6 Agents Are →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
