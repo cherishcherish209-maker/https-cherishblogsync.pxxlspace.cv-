@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>改密码也没用！OpenWrt 潜伏 13 年的 9.8 分漏洞，教你自查和应急｜ iOS曝高危证书漏洞 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>改密码也没用！OpenWrt 潜伏 13 年的 9.8 分漏洞，教你自查和应急｜ iOS曝高危证书漏洞</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-24</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/k66B1LDpJVs" title="改密码也没用！OpenWrt 潜伏 13 年的 9.8 分漏洞，教你自查和应急｜ iOS曝高危证书漏洞" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=k66B1LDpJVs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期讲 OpenWrt 潜伏 13 年、评分 9.8 的高危漏洞：攻击者只要能访问路由器网页后台，无需密码就可能获得 Root 权限，因此仅改密码并不足以防范。视频会说明受影响范围，实操演示软路由自查及暂时无法升级时的应急办法，同时介绍苹果 iOS 已修复的 TLS 证书验证漏洞及其可能带来的中间人截获风险。</p>
+<p>频道：爱分享的marco（@marcoshare）</p>
+<p>收集日期：2026-12-25</p>
+<h2>要点</h2>
+<ul>
+<li>自查方法：用 cat /etc/openwrt_release 查看系统版本，并按系统版本用 opkg 或 apk 命令检查已安装的 uHTTPd 版本。</li>
+<li>判断标准：版本为 2026.11.05 且带 93b05e0b 或更新即已修复；更早版本如 2025.07.06 未修复；未安装 uhttpd-mod-ubus 则不受此漏洞影响。</li>
+<li>临时应急：确认 SSH 能登录后，可执行 service uhttpd stop 和 service uhttpd disable 停用网页后台，需要时再用 service uhttpd start 临时开启。</li>
+<li>OpenWrt 官方 25.12 系列应升级到 25.12.7；第三方固件的修复情况核对于 2026 年 12 月 23 日，之后以各项目最新公告为准。</li>
+<li>iOS 修复版本：iPhone 11 及更新机型为 iOS 27.3.1，iPhone XS / XS Max / XR 为 iOS 18.7.13。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4129 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（k66B1LDpJVs.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] 大家好，欢迎来到我的频道</p><p>[00:02] 最近，OpenWrt 和苹果 iOS 系统</p><p>[00:05] 接连曝出两个值得关注的安全漏洞</p><p>[00:08] 其中，OpenWrt 的漏洞涉及了一段存在了 13 年的代码</p><p>[00:13] 攻击者在满足一定条件的情况下</p><p>[00:16] 不需要知道路由器的管理密码</p><p>[00:18] 就有可能获得 Root 权限</p><p>[00:21] 而苹果 iOS 的漏洞则涉及了 TLS 证书验证</p><p>[00:25] 可能导致中间人攻击</p><p>[00:27] 这两个漏洞对于我们使用软路由和 iOS 设备的用户来说</p><p>[00:31] 都值得关注</p><p>[00:33] 今天我们就分别来看一下这两个漏洞</p><p>[00:36] 首先来看 OpenWrt 的漏洞</p><p>[00:39] 如果你正在使用 OpenWrt</p><p>[00:41] ImmortalWrt、iStoreOS</p><p>[00:44] 或者其他基于 OpenWrt 开发的第三方路由器固件</p><p>[00:48] 那么最近曝光的这个安全漏洞，你一定要关注一下</p><p>[00:52] 这个漏洞涉及了一段存在了 13 年的代码</p><p>[00:56] 危险评分高达 9.8 分</p><p>[00:58] 在满足攻击条件的情况下</p><p>[01:00] 攻击者不需要知道你的路由器管理密码</p><p>[01:03] 就有可能获得 Root 权限</p><p>[01:06] 而且这次漏洞影响的并不仅仅是 OpenWrt 官方固件</p><p>[01:11] 因为漏洞出现在 uHTTPd 的 ubus 模块中</p><p>[01:15] 而很多第三方固件也使用了这个组件</p><p>[01:18] 因此，只要你的固件使用了存在漏洞的组件</p><p>[01:22] 并且没有合入安全补丁</p><p>[01:24] 就可能受到影响</p><p>[01:26] 所以，不管你使用的是硬路由刷机</p><p>[01:29] 还是小主机软路由</p><p>[01:31] 都建议检查一下</p><p>[01:32] 那么 uHTTPd 是什么呢？</p><p>[01:35] 我们平时在浏览器里面输入路由器的 IP 地址</p><p>[01:38] 就可以打开 OpenWrt 的管理后台</p><p>[01:42] 这个管理后台背后运行的 Web 服务器</p><p>[01:45] 通常就是 uHTTPd</p><p>[01:47] ubus 则是 OpenWrt 内部不同程序之间进行通信的一套机制</p><p>[01:53] uHTTPd 通过相应的模块</p><p>[01:56] 可以与 ubus 进行交互</p><p>[01:58] 从而实现各种系统管理功能</p><p>[02:01] 而这次漏洞就出现在这个模块处理数据的过程中</p><p>[02:05] 由于程序没有正确处理某些内存操作</p><p>[02:09] 导致了内存越界写入</p><p>[02:12] 这种问题不仅可能导致程序崩溃</p><p>[02:14] 在特定条件下，还可能被攻击者利用</p><p>[02:18] 实现任意代码执行</p><p>[02:20] 更严重的是，这个漏洞发生在身份验证之前</p><p>[02:24] 也就是说，即使你设置了一个非常复杂的软路由密码</p><p>[02:28] 也无法阻止这个漏洞本身被利用</p><p>[02:31] 如果攻击者成功获得了 Root 权限</p><p>[02:34] 那么理论上就可以读取路由器里的各种配置文件</p><p>[02:39] 包括你的代理节点、订阅链接、认证密码等</p><p>[02:43] 甚至可以修改 DNS、防火墙规则，或者植入后门</p><p>[02:48] 不过大家也不要过度恐慌</p><p>[02:50] OpenWrt 默认的防火墙配置</p><p>[02:53] 会阻止来自 WAN 接口的设备访问网页管理后台</p><p>[02:57] 所以，如果你没有将管理后台暴露到公网</p><p>[03:01] 来自互联网的直接攻击风险相对较低</p><p>[03:05] 但是局域网内部的恶意设备仍然可能构成威胁</p><p>[03:09] 重点来了</p><p>[03:10] 不是所有系统版本都有安全补丁可以直接修复</p><p>[03:15] 官方 25.12 系列</p><p>[03:17] 升级到 25.12.7 就修复好了</p><p>[03:21] 但是 24.10 今年 9 月已经停止维护</p><p>[03:25] 官方明确说不再提供安全修复</p><p>[03:27] 我也查了几个国内常用的分支</p><p>[03:30] ImmortalWrt、iStoreOS 和 Lean 的源码</p><p>[03:34] 25.12 或者主线都已经合并了修复</p><p>[03:38] 但是 ImmortalWrt 和 iStoreOS 的 24.10</p><p>[03:42] 到今天还是旧代码</p><p>[03:44] 所以，还在用 24.10 的朋友不要干等</p><p>[03:48] 尽快规划升级到 25.12</p><p>[03:50] 那么如何查看自己的软路由系统当中是否存在这个漏洞呢？</p><p>[03:55] 我们可以通过 SSH 命令连接我们的软路由</p><p>[03:59] 通过相应命令查询即可</p><p>[04:01] 比如说，我这里通过 SSH 命令连接一下我的软路由</p><p>[04:06] 然后输一下密码</p><p>[04:07] 然后这样我们就进入系统了</p><p>[04:09] 你可以看到，我这里的系统版本号是 24.10</p><p>[04:13] 官方是不会针对这个版本直接发布安全补丁的</p><p>[04:18] 如果你不知道当前软路由的系统版本号</p><p>[04:21] 也可以通过这个命令</p><p>[04:23] 按回车</p><p>[04:25] 然后在这里出现数字的地方就是当前的系统版本号</p><p>[04:28] 查看 uHTTPd 漏洞，它的命令是这个</p><p>[04:32] 通过这个命令，我们可以查看当前软路由系统中</p><p>[04:36] uHTTPd 的版本号</p><p>[04:38] 然后我们这里按回车</p><p>[04:40] 可以看到我这里是 2025.07.06</p><p>[04:42] 如果这里查询出来的系统版本号是 2025.07.06</p><p>[04:48] 那么这个就是没有修复的</p><p>[04:51] 如果你这里查询出来的日期是 2026.11.05</p><p>[04:56] 并且后面的字符编码是 93b05e0b</p><p>[05:01] 那么你的当前软路由系统其实已经修复这个漏洞了</p><p>[05:05] 如果你的软路由上没有安装 uhttpd-mod-ubus</p><p>[05:09] 那么你的软路由是不受这个漏洞影响的</p><p>[05:12] 如果你当前系统是 25.12</p><p>[05:14] 可以直接升级到 25.12.7</p><p>[05:17] 就可以直接修复这个漏洞</p><p>[05:19] 如果是我这里像这种比较旧的 24.10</p><p>[05:23] 我们需要重新刷写系统固件</p><p>[05:26] 用最新的固件才能修复这个漏洞</p><p>[05:29] 如果是 24.10 这种比较旧的系统，暂时升级不了</p><p>[05:33] 也可以通过这两行命令</p><p>[05:36] 暂时把 uHTTPd 给停用</p><p>[05:39] 如果要使用这个后台功能</p><p>[05:41] 再临时打开就可以了</p><p>[05:43] 比如说我们这里可以先停用</p><p>[05:45] 如果需要登录后台的话</p><p>[05:47] 可以这样临时开启</p><p>[05:49] 不过这个方法只是临时应急用的</p><p>[05:52] 最好的方法，我们还是直接把它升级到最新的固件</p><p>[05:56] 接下来我们来看苹果 iOS 的漏洞</p><p>[05:59] 这个漏洞涉及苹果对 BoringSSL 的集成使用</p><p>[06:04] 主要问题出现在 TLS 证书验证环节</p><p>[06:07] 根据苹果的安全公告</p><p>[06:09] 处于有利网络位置的攻击者</p><p>[06:12] 可能拦截用户的网络通信</p><p>[06:14] 为什么证书验证出现问题会导致这么严重的后果呢？</p><p>[06:18] 我们平时访问 HTTPS 网站的时候</p><p>[06:21] TLS 不仅负责数据加密</p><p>[06:24] 还负责验证服务器的身份</p><p>[06:26] 比如我们访问谷歌</p><p>[06:28] 手机需要通过数字证书来确认</p><p>[06:31] 对方确实是谷歌</p><p>[06:33] 而不是某个冒充谷歌的服务器</p><p>[06:35] 如果证书验证失败</p><p>[06:37] 正常情况下，客户端就应该拒绝建立连接</p><p>[06:42] 这也是为什么即使机场运营者</p><p>[06:44] 能够接触到我们的 HTTPS 流量</p><p>[06:47] 通常也无法直接读取里面的内容</p><p>[06:50] 如果大家使用过 Charles、Fiddler</p><p>[06:53] 或者 mitmproxy 等抓包工具</p><p>[06:57] 就会知道，想要解密 HTTPS 流量</p><p>[07:00] 通常需要在手机上安装并信任抓包工具的 CA 根证书</p><p>[07:06] 因为只有这样，手机才会信任抓包工具提供的证书</p><p>[07:10] 而这一次 iOS 的漏洞</p><p>[07:12] 恰好影响了证书的验证机制</p><p>[07:15] 如果攻击者能够利用这个漏洞</p><p>[07:17] 让客户端错误地信任服务器身份</p><p>[07:20] 那么就可能实现中间人攻击</p><p>[07:23] 这里需要注意</p><p>[07:25] 攻击者并没有破解 TLS 的加密算法</p><p>[07:28] 而是可能绕过了身份验证这一环节</p><p>[07:32] 对于 iOS 用户来说</p><p>[07:34] 机场服务器、公共 Wi-Fi</p><p>[07:36] 被控制的路由器</p><p>[07:38] 都可能处于网络通信的路径上</p><p>[07:41] 因此，这类漏洞值得我们关注</p><p>[07:44] 对于普通用户来说</p><p>[07:45] 最有效的解决办法就是及时安装苹果发布的安全更新</p><p>[07:50] 以上就是最近值得关注的两个安全漏洞</p><p>[07:53] 一个涉及 OpenWrt 路由器的远程代码执行</p><p>[07:56] 另一个涉及 iOS 的 TLS 证书验证</p><p>[08:00] 这两个漏洞也提醒我们</p><p>[08:01] 科学上网不仅仅要关注节点速度、线路质量</p><p>[08:05] 和代理协议的安全性</p><p>[08:07] 还需要关注路由器、操作系统以及客户端软件本身的安全性</p><p>[08:12] 再安全的协议，也无法弥补系统实现中的所有漏洞</p><p>[08:17] 相关的官方安全公告，我会放在视频下方的简介里</p><p>[08:21] 好了，以上就是本期视频的全部内容</p><p>[08:24] 感谢大家的观看</p><p>[08:25] 我们下期视频再见</p></div></details>
+</article>
+<div class="pager"><a href="004-RedPocket红包卡Wi-FiCalling一打电话就断-从网络底层拆解原因与2-种解决思路-GSMA-vs-GSM.html">← RedPocket红包卡Wi-FiCalling一打电话就断</a><a href="006-GitHub-23万星-OpenCode-2-0-彻底杀疯了-0元白嫖-Code-Mode省钱90.html">GitHub 23万星！OpenCode 2.0 彻底杀疯了 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

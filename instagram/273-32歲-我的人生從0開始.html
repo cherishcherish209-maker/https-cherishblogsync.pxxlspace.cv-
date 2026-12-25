@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>32歲，我的人生從0開始 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>32歲，我的人生從0開始</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-11-19</span><span>@jeff.creatorflow</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/Df7VNCxER8c/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者分享32岁人生从零开始的感悟，鼓励低潮迷惘者不要放弃自己。</p>
+<p>账号：Jeff｜懶人創作流（@jeff.creatorflow）</p>
+<p>点赞：39</p>
+<p>播放：2423</p>
+<h2>要点</h2>
+<ul>
+<li>抱怨不会让人生变好</li>
+<li>人生要不成功，要不成长</li>
+<li>对了庆祝，错了记住</li>
+<li>最怕中途放弃自己</li>
+</ul>
+<h2>文案全文</h2>
+<p>32歲，我的人生從0開始</p>
+<p>後來才懂，抱怨不會讓人生變好</p>
+<p>人生沒有所謂失敗</p>
+<p>要不成功，要不成長</p>
+<p>對了就慶祝，錯了就記住</p>
+<p>最怕的不是重新開始</p>
+<p>而是你中途放棄自己</p>
+<p>如果你也正在低潮、迷惘，</p>
+<p>希望這支影片可以給你一點鼓勵，</p>
+<p>祝福你找到屬於自己的路，一起加油!</p>
+<p>Music: &quot;Easy Day&quot;, &quot;Constancy Part One&quot;, &quot;Fretless&quot;, &quot;Side Path&quot; by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0</p>
+<p>#懶人創作流 #重新開始 #職場故事 #自我成長</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">933 字</span></summary><div class="transcript"><p>S1: 我今年32歲，我的人生從零開始了。我曾經在一間即將上市的公司，從專員一路晉升到區域總監，意氣風發。</p><p>S1: 但很快挑戰來了。新市場我沒有人脈，要扛業績，又要帶團隊。當時的我很自負，想的是怎麼樣保住這個頭銜。所以人一個一個走，最後我也離開了公司。</p><p>S1: 一位貴人點醒了我：抱怨不會讓人生變好。心態正確才看得見機會。於是我開始大量閱讀，一步一腳印地去學習。</p><p>S1: 後來在前同事的婚禮上，我跟前主管重新聯繫上，他邀我回去上班。從零大膽地返職場，我選擇這顆頭銜，先把眼前的事情做好。</p><p>S1: 半年後我帶出400多位合作對象，直屬我的會有13位。這半年上，我選擇放下身段，下班後從免費到半夜，每個月200美金的方案，只為了把事情做好。完全無法用。於是我花了幾萬塊去買課，學習頂尖的AI工程師怎麼用AI。</p><p>S1: 慢慢摸索自動化流程，結果越做越上手，省下一個月。提升他使用AI的效率，讓超級員工變成你的形狀。帶13位學員用AI，去解決他們工作上的問題。想幫助更多的人，IG從0粉起號，不到兩個月累積300多粉絲，但對我來說意義非凡。</p><p>S1: 人生沒有所謂失敗，要不成功，要不成長，對了就慶祝，錯了就記住。最怕的不是重新開始，而是你中途放棄自己。祝福你找到屬於自己的路。</p><p>S2: 我今年32歲，我的人生從0開始了。我曾經在一間知名公司，從專員一路晉升到區域總監，意氣風發。但很快，挑戰來了。新市場我沒有人脈，當時自負又要扛業績，想的是怎麼樣保住這個頭銜。所以這一役我很自負，最後人一個個走。當時的我很自負，艾木虛榮，想的是怎麼樣保住這個頭銜。最後人一個個走。當時的我很自負，艾木虛榮，想的是怎麼樣保住這個頭銜。最後人一個個走。一位貴人點醒了我：抱怨不會讓人生變好。心態正確才看得見機會。我開始在下班後學習AI，一步一腳印地去摸索。後來在前同事的婚禮上，我鼓起勇氣重新聯繫上他要我回去接手專案。從視大營運逐漸萎縮，我選擇這顆頭銜，先把眼前的事情做好。半年後，我帶著13位學員用AI，去解決他們工作上的問題。想幫助更多的人。IG從0粉起號，但對我來說意義非凡，但卻讓我看見人生的方向。如果你也正在低潮、迷惘，希望這支影片可以給你一點鼓勵，祝福你找到屬於自己的路，一起加油！</p></div></details><details class="grp"><summary>画面文字<span class="cnt">436 字</span></summary><div class="transcript"><p>我今年32歲，</p><p>我的人生，從0開始了。</p><p>我曾經在一間</p><p>從專員</p><p>一路晉升到區域總監</p><p>意氣風發</p><p>但很快，挑戰來了。</p><p>新市場我沒有人脈</p><p>要扛業績</p><p>當時的我很自負</p><p>想的是怎麼樣</p><p>保住這個頭銜</p><p>所以人一個一個走</p><p>最後我也離開公司</p><p>當時我在想</p><p>沒有人脈就努力</p><p>沒資源就拚命努力</p><p>一位貴人點醒了我：</p><p>抱怨，不會讓人生變好。</p><p>心態正確才看得見機會</p><p>於是開始大量閱讀</p><p>一步一腳印地去學習</p><p>後來在前同事的婚禮上</p><p>我跟前主管重新聯繫上</p><p>他邀我回去上班</p><p>從零大膽地返職場</p><p>我選擇這顆頭銜</p><p>先把眼前的事情做好</p><p>半年後我帶出</p><p>400多位合作對象</p><p>直屬我的會有13位</p><p>這半年上</p><p>$0 免費</p><p>下班後從免費到半夜</p><p>$160／月</p><p>每個月200美金的方案</p><p>$200／月</p><p>只為了把事情做好</p><p>完全無法用</p><p>於是我花了幾萬塊去買課</p><p>學習頂尖的AI工程師</p><p>怎麼用AI</p><p>慢慢摸索自動化流程</p><p>結果越做越上手</p><p>省下1個月</p><p>提升他使用AI的效率</p><p>讓超級員工變成你的形狀</p><p>帶13位學員用AI</p><p>去解決他們工作上的問題</p><p>想幫助更多的人</p></div></details>
+</article>
+<div class="pager"><a href="272-以前AI助理得一直付雲端費用.html">← 以前AI助理得一直付雲端費用</a><a href="274-感謝我大哥-megabit-kyo-借我主機-只能說不要臉的人先享受邁阿密去了喔齁齁.html">感謝我大哥@megabit.kyo 借我主機😘 只能說不要臉 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

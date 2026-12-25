@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RedPocket红包卡Wi-FiCalling一打电话就断?从网络底层拆解原因与2 种解决思路！GSMA vs GSMT深度对比 通话掉线原因与iOS系统机制解析软路由/网络层级原理与运营商策略分析 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>RedPocket红包卡Wi-FiCalling一打电话就断?从网络底层拆解原因与2 种解决思路！GSMA vs GSMT深度对比 通话掉线原因与iOS系统机制解析软路由/网络层级原理与运营商策略分析</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-24</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wazhp1T5yQU" title="RedPocket红包卡Wi-FiCalling一打电话就断?从网络底层拆解原因与2 种解决思路！GSMA vs GSMT深度对比 通话掉线原因与iOS系统机制解析软路由/网络层级原理与运营商策略分析" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=wazhp1T5yQU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期聚焦美国 Red Pocket（红包卡）在国内使用 Wi-Fi Calling 时显示已开启、短信正常，却一打电话就秒挂或断开的问题。Kevin 从计算机网络底层与 iOS 系统机制出发，拆解手机端网络层级限制和新版 iOS 强制位置上报两个核心原因，对比 GSMA（AT&amp;T）与 GSMT（T-Mobile）的漫游、流量与资费差异，并给出选卡与解决思路。</p>
+<p>频道：kevin科技迷（@kevindayly2030）</p>
+<p>收集日期：2026-12-25</p>
+<h2>要点</h2>
+<ul>
+<li>两种解决思路总览：软路由/TUN 网络方案，或切换到 GSMT 网络；视频还说明漫游 100 分钟通话额度与需要 Wi-Fi Calling 的使用场景。</li>
+<li>方法一讲 OpenWrt 软路由与 PC 端 TUN 模式共享热点，并解释手机端代理软件为何无法接管 Wi-Fi Calling 的网络层。</li>
+<li>解析 iOS 18 以下与 iOS 26 以上的位置上报差异；社区提及的软件证书与硬件尾插方案存在安全与风控隐患，频道不推荐，仅作技术原理科普。</li>
+<li>全面对比 GSMA 与 GSMT 的网络政策，并解释 Ultra Mobile 紫卡可以漫游、而红包卡 GSMT 不行的 MVNO 策略差异。</li>
+<li>回应已购买 30 美元 GSMA 年付套餐能否转网 GSMT，并按不同需求给出 GSMA 与紫卡的选卡建议。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7912 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 大家好我是凯文,欢迎回到我的频道</p><p>[00:02] 今天给大家讲一下这个红包卡</p><p>[00:04] 就是美国的red pocket</p><p>[00:07] 开启wifi calling</p><p>[00:10] 就解决通话,一打电话就断的,两种方法</p><p>[00:15] 这里这个视频呢会从底层的技术原理</p><p>[00:18] 为什么会这样,以及通过什么方法去解决啊</p><p>[00:22] 这个视频供大家参考啊</p><p>[00:24] 因为有很多人现在有很多人就</p><p>[00:27] 买了一倍上这个红包卡</p><p>[00:31] 就是美国的手机卡,这个手机卡因为它的号码比较好啊</p><p>[00:35] 验证什么AI啊</p><p>[00:37] 还是什么tik tok,还是tikam,拔起拔刀的各种平台</p><p>[00:40] 它不是虚拟号,相对来说比较好用,而且它的资费比较便宜啊</p><p>[00:45] 所以越来越多的人拥有这个卡,那么很多人就发现了</p><p>[00:50] 我买了这个卡以后啊</p><p>[00:52] 我wifi calling啊</p><p>[00:54] 是可以开启的,不管是美国IP也好,大陆IP也好</p><p>[00:58] 我都可以开启</p><p>[01:00] wifi calling</p><p>[01:02] 而且呢,红包卡后台可以设置卖油中国啊</p><p>[01:05] 关号是允许的卖油的</p><p>[01:07] 也可以开启wifi calling</p><p>[01:09] 但是在这个wifi calling状态下,你发这个</p><p>[01:12] 短信</p><p>[01:14] 收发短信是没问题的</p><p>[01:16] 但是一打电话就自动挂断,一打电话就自动挂断</p><p>[01:21] 嗯</p><p>[01:23] 它在卖油的那个套餐里边是有100分钟的那个通话时长的</p><p>[01:29] 如果说100分钟通话时长够用了</p><p>[01:32] 那你这个视频就可以不看了</p><p>[01:35] 因为你可以在卖油状态下打100分钟的美国的电话</p><p>[01:40] 已经足够零用了,就没有必要再去研究这个啊,我还靠你了</p><p>[01:44] 但是有很多人说自己在玩美卡</p><p>[01:47] 就是开美国的银行账户啊,需要给美国的一些</p><p>[01:54] 运营商啊或者服务公司进行电话沟通</p><p>[01:58] 可能一打电话就需要半个小时啊</p><p>[02:01] 它需要就是超过100分钟</p><p>[02:03] 那么就需要解决这个wifi calling的通话的问题</p><p>[02:07] 因为在wifi calling状态下这个通话是无限的</p><p>[02:10] 那么我今天给大家提供两种这个解决方案啊</p><p>[02:16] 这两种方案呢一种是</p><p>[02:19] 一种是这个通过软路由的形式</p><p>[02:21] 软路由</p><p>[02:22] 一种方法是软路由</p><p>[02:25] 第二个方法是这个</p><p>[02:27] 一种是软路由</p><p>[02:30] 第二种方法就是这个</p><p>[02:33] 转换这个网络啊</p><p>[02:34] 就是GSMT</p><p>[02:37] 那么我分开</p><p>[02:39] 两部分给大家详细讲解一下</p><p>[02:42] 这里再来一段看你使用哪一种啊</p><p>[02:45] 第一种话就是通过软路由的形式</p><p>[02:49] 软路由的形式</p><p>[02:50] 现在这个软路由就是说你的</p><p>[02:53] 你的</p><p>[02:55] 啊</p><p>[02:56] 很多人应该知道我软路由什么意思啊</p><p>[02:57] 软路由就是说你的你的你的节点应用是应用在这个</p><p>[03:02] 路由器上</p><p>[03:03] 你不需要在手机里面去连接节点</p><p>[03:06] 你的可以通过什么现在一些开源的时候吗</p><p>[03:09] open</p><p>[03:10] open</p><p>[03:12] 一个开源叫openwrt</p><p>[03:15] 上一些软路由系统</p><p>[03:16] 把你的这个节点信息写到路由器里边</p><p>[03:19] 然后你这个路由器本身就是能够</p><p>[03:21] 连接科学上网的</p><p>[03:23] 然后你手机呢</p><p>[03:24] 不需要翻产软件直接连到这个软路由里边</p><p>[03:28] 啊</p><p>[03:28] 这是一种方式</p><p>[03:30] 再一个就是如果你实在没有软路由</p><p>[03:32] 你可以在你的电脑上通过v2ray</p><p>[03:34] 啊</p><p>[03:34] 现在v2ray有那种tano模式</p><p>[03:37] tano</p><p>[03:39] tano可以分享</p><p>[03:40] 把这个热点给分享出来</p><p>[03:41] 然后通过手机去连接这个</p><p>[03:43] 呃pc的热点</p><p>[03:44] 或者是软路由的这个放出了这个wifi信号</p><p>[03:48] 为什么这种方式可行</p><p>[03:49] 而在手机里边不可行啊</p><p>[03:51] 这个</p><p>[03:53] 手机节点</p><p>[03:54] 很多人说我直接在手机节点里面</p><p>[03:55] 我用烧火箭</p><p>[03:56] 我开车</p><p>[03:57] 开启了这个</p><p>[03:59] 连的美国节点</p><p>[04:00] 我也</p><p>[04:00] wifi快点我也打开了</p><p>[04:01] 为什么一打电话就断了</p><p>[04:03] 其实这里边有</p><p>[04:04] 有这么几个原因啊</p><p>[04:06] 主要有两个原因啊</p><p>[04:08] 我本身是学网络计算机这个这一块的</p><p>[04:11] 所以这个东西我研究的</p><p>[04:13] 研究一段时间</p><p>[04:14] 终于把这个东西搞明白了</p><p>[04:17] 第一个就是这个网络底层的问题啊</p><p>[04:20] 就是说你的这个iphone啊</p><p>[04:22] 你用的这个小火箭</p><p>[04:25] 小火箭是在</p><p>[04:26] 这个网络底层的上面一层的</p><p>[04:29] 它是在这个网络层的上面</p><p>[04:30] 什么意思呢</p><p>[04:31] 就是说你在这个</p><p>[04:33] 用wifi通话也好</p><p>[04:35] 开启这个wifi calling也好</p><p>[04:37] 其实它</p><p>[04:38] 你这个节点</p><p>[04:39] 你并没有应用到这个</p><p>[04:41] 就是这个wifi calling这一层</p><p>[04:43] 什么意思呢</p><p>[04:44] 就是你在</p><p>[04:45] 其实那个运营商</p><p>[04:47] 它连接的还是这个</p><p>[04:48] 你本地的网络</p><p>[04:50] 比方说你的家庭网络是</p><p>[04:51] 是大陆的</p><p>[04:52] 这款</p><p>[04:53] 它能准确的识别到你的</p><p>[04:55] 你的这个ipd只是在国内</p><p>[04:57] 而不是在国外</p><p>[04:58] 就是说你的小火箭</p><p>[04:59] 是在网络底层的上面一层</p><p>[05:01] 上面一层</p><p>[05:03] 当去</p><p>[05:04] 当这个</p><p>[05:05] 当这个网络层</p><p>[05:06] 往这个就是给这个</p><p>[05:09] 运营商汇报ip的时候</p><p>[05:10] 你这个其实它是能更</p><p>[05:12] 能够看到的是在</p><p>[05:13] 在这个大陆的</p><p>[05:16] 这也就是说</p><p>[05:16] 为什么用软路由能解决这问题</p><p>[05:18] 因为软路由呢</p><p>[05:19] 和pttunnel是在手机的</p><p>[05:21] 更上面一层</p><p>[05:22] 什么概念呢</p><p>[05:24] 画箭头</p><p>[05:25] 它两个还在这个网络底层的上面</p><p>[05:29] 在这一块</p><p>[05:30] 所以说</p><p>[05:32] 所以说你就能通过软路由和pttunnel的形式</p><p>[05:35] 它就是在网络底层的更上一层</p><p>[05:38] 就越过手机了</p><p>[05:39] 再更上一层</p><p>[05:40] 第二话你就不会说</p><p>[05:42] 让这个运营商</p><p>[05:44] 就是手机就不会上报到你这个大陆的这个ip了</p><p>[05:48] 这是一个点</p><p>[05:50] 再有点就是gps强制上报的问题</p><p>[05:53] 有很多人说</p><p>[05:54] 哎我关了gps</p><p>[05:55] 为什么我关了gps</p><p>[05:57] 还能检测到我的位置</p><p>[05:58] 现在最新版的这个这个iPhone系统</p><p>[06:02] 包括26以上的系统</p><p>[06:04] 它是</p><p>[06:05] 很多地方是强制上报你的地理位置的</p><p>[06:07] 就是哪怕你关闭的</p><p>[06:09] 就是因为由于运营商的一些政策</p><p>[06:12] 它是需要你强制教训的gps</p><p>[06:15] 那么它也会默认上报你的位置</p><p>[06:17] iPhone会大概估算</p><p>[06:19] 通过WiFi和通过蓝眼</p><p>[06:20] 很多的技术手段都可以</p><p>[06:23] 包括你的gps的历史产流</p><p>[06:25] 都可以把这个真实位置给报上去</p><p>[06:27] 你关闭gps是没有用的</p><p>[06:30] 什么情况还要有用呢</p><p>[06:31] 就是手机在18以下</p><p>[06:34] 手机在18以下</p><p>[06:36] 你的系统在18就很老很老的iPhone</p><p>[06:39] 老系统iPhone 6s 6s Plus</p><p>[06:42] 这些手机你关闭gps是有效的</p><p>[06:46] 你到26以上</p><p>[06:47] 这个gps它是默认强制上报</p><p>[06:49] 你关来没用</p><p>[06:50] 26以上强制上报</p><p>[06:53] 那么如果说</p><p>[06:54] 那我用的就是新版系统</p><p>[06:57] 那我又不想折腾软入油</p><p>[06:59] 那怎么办呢</p><p>[07:00] 插上有网友很多反馈说</p><p>[07:01] 可以用另外两种解释方案</p><p>[07:04] 一个是软件的</p><p>[07:07] 一个是硬件的</p><p>[07:09] 软件就是wlock</p><p>[07:11] 一个开源的给它号编一个软件</p><p>[07:13] 还有就是一个硬件的一个伪差</p><p>[07:16] 这两种方法</p><p>[07:17] 有很多插网友</p><p>[07:18] 推特上的网友</p><p>[07:22] 也成功了</p><p>[07:22] 但是我是不建议用这两种方法的</p><p>[07:26] 这两种方法就是</p><p>[07:28] 这个软件需要有一个正书信任</p><p>[07:33] 包括这个伪差</p><p>[07:34] 这本身都属于一种这个作弊行为</p><p>[07:38] 就是这伪差是通过这种</p><p>[07:42] 以前叫这个iphone给这个</p><p>[07:45] 给一些外界的硬件提供了一种便利</p><p>[07:48] 都是都是其实就是绕过系统限制的一些方法</p><p>[07:51] 这两个方法我都不建议</p><p>[07:52] 这个安全性是有待考量的</p><p>[07:54] 如果说你热终于研究</p><p>[07:56] 热终技术研究</p><p>[07:57] 你可以去尝试研究一下</p><p>[07:59] 这两话我是不建议的</p><p>[08:02] 这是第一种方法</p><p>[08:03] 就是通过软路由加老系统</p><p>[08:06] 没有软路由</p><p>[08:07] 你可以通过pt他的模式</p><p>[08:09] 分享这点也可以</p><p>[08:11] 这是第一种</p><p>[08:13] 第二种的就是运营商的问题</p><p>[08:17] 运营商的就是</p><p>[08:18] 大家在买红包卡的时候</p><p>[08:19] 他分两种情况</p><p>[08:20] 一个是GSMA网络</p><p>[08:23] GSMA网络就是这个</p><p>[08:24] 美国电话电报att公司</p><p>[08:26] 卖由的att公司的</p><p>[08:27] 其实他就跟大陆的</p><p>[08:28] 中国连通中国电信一样</p><p>[08:30] 中国移动中国联通</p><p>[08:32] att和tmobu</p><p>[08:33] 是美国两个大运营商</p><p>[08:35] 如果说你买红包卡的时候</p><p>[08:37] 你选择的是GSMA网络</p><p>[08:38] 那么你卖由的运营商给你服务的</p><p>[08:40] 就是att美国电话电报</p><p>[08:42] 在这家服务上的情况下</p><p>[08:44] 那你的套餐内你的流量</p><p>[08:46] 现在是升了100兆</p><p>[08:48] 刚开始这个季现在有100兆</p><p>[08:50] 通话短信在wifi calling状态下</p><p>[08:52] 都是无线的</p><p>[08:54] 在卖由状态下</p><p>[08:55] 是100条通话100盘短信</p><p>[08:57] 在wifi calling状态下是无线的</p><p>[09:00] 但是如果说你选择GSMA</p><p>[09:02] 很少人选GSMA</p><p>[09:04] GSMA网络了</p><p>[09:06] 那么他的上游服务上就是tmobu</p><p>[09:09] 大家都知道tmobu</p><p>[09:11] 国内很多人用美国水卡</p><p>[09:13] 用紫卡</p><p>[09:14] LXMobile</p><p>[09:16] 就那三刀卡</p><p>[09:18] 他的上游也是tmobu</p><p>[09:20] 但是呢</p><p>[09:21] 如果你</p><p>[09:22] 在RedPocket</p><p>[09:25] 你选择了GSMA的网络</p><p>[09:27] 那么你在中国</p><p>[09:28] 他是没有卖由全线的</p><p>[09:30] 就是他没有卖由</p><p>[09:34] 卖由是没有的</p><p>[09:36] 他没有卖由</p><p>[09:37] 只能开始wifi calling</p><p>[09:39] 他是不能连接机站的</p><p>[09:40] 连接站会没有信号</p><p>[09:42] 只能在wifi calling</p><p>[09:43] 而且呢</p><p>[09:44] 他有什么区别</p><p>[09:45] 就是你没有流量了</p><p>[09:47] GSMA还有一个100兆的流量</p><p>[09:49] 你注册一些</p><p>[09:51] 就这个流量是很纯净的流量</p><p>[09:53] 是很有用的</p><p>[09:54] 很多跨境的很有用的</p><p>[09:56] 如果说你对流量不感兴趣</p><p>[09:58] 那么你可以考虑才用这个</p><p>[10:00] 而且呢</p><p>[10:00] 这个GSMAT Tmobu这个网络呢</p><p>[10:03] 你就算开始了wifi calling</p><p>[10:06] 你的通话</p><p>[10:08] 你的通话也是要扣除你的</p><p>[10:10] 这个这个</p><p>[10:11] 从套餐内进来扣除的</p><p>[10:15] 所以这两种一对比呢</p><p>[10:16] 我觉得还是这个</p><p>[10:19] 这个GSMA也好更好一点</p><p>[10:22] 我现在用的就是GSMA网络</p><p>[10:24] 为什么呢</p><p>[10:25] 因为它本身这个套餐内就有100分钟的通话</p><p>[10:28] 就卖油状态下有100分钟的</p><p>[10:30] 通话还有短信</p><p>[10:34] 而且呢</p><p>[10:35] 多数人是没有那么多的通话需求的</p><p>[10:39] 如果说你就是</p><p>[10:42] 就是已经选了etc</p><p>[10:44] 通话时长不够</p><p>[10:45] 那么你可以</p><p>[10:46] 你可以在GSMA网络下通过这种软路由的形式</p><p>[10:51] 要么18一下系统</p><p>[10:52] 要么26以上系统用这种方法</p><p>[10:54] 去开始wifi calling</p><p>[10:56] 也能解决</p><p>[10:57] 临时解决一下通话问题</p><p>[10:59] 这个GSMT呢</p><p>[11:02] GSMT很多人就问了</p><p>[11:04] 为什么这个紫卡</p><p>[11:05] 就是这个这个这个在中国呢</p><p>[11:08] 在大陆是可以在卖油状态下</p><p>[11:10] 卖油状态下使用了</p><p>[11:11] 但是这个红包卡就不行了</p><p>[11:14] 因为这个紫卡还是T-Mobile的</p><p>[11:16] 他说他亲儿子可以这么讲</p><p>[11:20] 然后呢这个</p><p>[11:21] Round Pocket它属于一个MVL一个虚拟命商</p><p>[11:25] 对待不同的下属的这个服务商的</p><p>[11:29] 这个政策是不一样的</p><p>[11:30] 这个咱也没有没有办法去</p><p>[11:32] 因为它是美国自己的政策</p><p>[11:34] 美国自己的运营商政策</p><p>[11:35] 咱也没办法去去提什么</p><p>[11:37] 提什么药</p><p>[11:38] 咱只能说是</p><p>[11:40] 选择</p><p>[11:41] 只能选择</p><p>[11:44] 而且而且说很多人说</p><p>[11:45] 那我现在已经用了GSMA的网络了</p><p>[11:48] 那我在想转成这个GSMT能不能转呢</p><p>[11:51] 这个我也研究了</p><p>[11:52] 就是转的话很困难</p><p>[11:54] 因为我们大陆用户</p><p>[11:55] 大部分都是买的30美元的</p><p>[11:58] 30美元一年这个套餐</p><p>[11:59] 这个套餐几乎是不可能转的</p><p>[12:02] 你想转的话</p><p>[12:03] 可能就是你在红包卡的这个Round Pocket的官网</p><p>[12:06] 你买的其他的正常的</p><p>[12:08] 就是60多美元</p><p>[12:09] 60到100美元以上那种套餐</p><p>[12:11] 你有可能可以通过官方客服的APP</p><p>[12:15] 去跟客服沟通</p><p>[12:16] 去转换成GSMT的这个网络</p><p>[12:19] 但是比较麻烦</p><p>[12:19] 而且我我认为呢也没有什么意义啊</p><p>[12:23] 只能说你这个</p><p>[12:25] 你这个</p><p>[12:26] 你这个高系统</p><p>[12:28] 你这个R16以上系统</p><p>[12:30] 你不需要通过改进会</p><p>[12:32] 也能开启外国考虑</p><p>[12:33] 它就这么一个优势</p><p>[12:34] 而且呢它还会扣除</p><p>[12:36] 从套餐那一扣除</p><p>[12:38] 就我认为如果说</p><p>[12:40] 你要是选择这个话</p><p>[12:41] 你就不如直接去买个紫卡了</p><p>[12:44] 你也不需要那么麻烦了</p><p>[12:45] 这些紫卡是3美元</p><p>[12:46] 3美金一个月</p><p>[12:49] 一年36美金</p><p>[12:50] 比这个就贵了6块钱</p><p>[12:52] 你就没有必要去</p><p>[12:54] 这么复杂了这次的网</p><p>[12:56] 好不好</p><p>[12:56] 以上呢就是这个</p><p>[13:01] 红包卡</p><p>[13:02] 开始外国考虑的两种方法</p><p>[13:04] 总结下来</p><p>[13:05] 第一个就是</p><p>[13:07] 网路由</p><p>[13:09] 在网路由的状态下</p><p>[13:10] 如果你手机系统是18一下</p><p>[13:13] 你直接就是</p><p>[13:14] 关闭GPS定位</p><p>[13:16] 就可以开始外国考虑</p><p>[13:17] 正常打电话</p><p>[13:19] 如果是R16以上系统</p><p>[13:20] 没办法</p><p>[13:20] 你只能通过这种</p><p>[13:21] 插网有反馈的</p><p>[13:22] 对了</p><p>[13:23] 这两种方法去尝试</p><p>[13:24] 一个是软件层面</p><p>[13:25] 一个是硬件层面</p><p>[13:26] 这两个都比较麻烦</p><p>[13:29] 我不建议大家这么去搞</p><p>[13:30] 挺麻烦的</p><p>[13:31] 但是这两种方法是可以</p><p>[13:34] 插网明确反馈的</p><p>[13:35] 这两种方法是可以成功的</p><p>[13:38] 再一个就是说你</p><p>[13:40] 买这卡的时候</p><p>[13:41] 就是你刚开始买的时候</p><p>[13:42] 选到网络的时候</p><p>[13:45] 你直接选择GSMT的</p><p>[13:48] 但是问题就来了</p><p>[13:49] GSMT</p><p>[13:50] 如果说你直接选的GSMT的</p><p>[13:52] 它扣套餐</p><p>[13:53] 而且没有卖油</p><p>[13:55] 没有流量</p><p>[13:55] 那就不如直接用自卡了</p><p>[13:59] 就是Tmbo的亲儿子自卡</p><p>[14:02] 这个就没有什么意义了</p><p>[14:06] 好不好</p><p>[14:08] 我是开吻</p><p>[14:09] 今天就给大家分享到这里</p><p>[14:10] 如果您觉得我的视频有用呢</p><p>[14:13] 先给我一个关注</p><p>[14:13] 好不好</p><p>[14:14] 这个PBT呢</p><p>[14:16] 写的比较复杂</p><p>[14:17] 但是我觉得我该讲的</p><p>[14:18] 应该都给大家讲明白了</p><p>[14:21] 好的</p><p>[14:21] 谢谢大家</p><p>[14:22] 再见</p></div></details>
+</article>
+<div class="pager"><a href="003-AI大战-谁会笑到最后.html">← AI大战，谁会笑到最后</a><a href="005-改密码也没用-OpenWrt-潜伏-13-年的-9-8-分漏洞-教你自查和应急-iOS曝高危证书漏洞.html">改密码也没用！OpenWrt 潜伏 13 年的 9.8 分漏 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
