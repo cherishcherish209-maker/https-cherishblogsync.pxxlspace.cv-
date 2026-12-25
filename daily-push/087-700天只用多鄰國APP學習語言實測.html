@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>700天只用多鄰國APP學習語言實測 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>700天只用多鄰國APP學習語言實測</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-18</span><span>语言学习</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/QXcHZMyveYI" title="700天只用多鄰國APP學習語言實測" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=QXcHZMyveYI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>只用多邻国学 700 天后当地实测效果。</p>
+<p>推送日期：2026-12-18 第 44 条</p>
+<h2>要点</h2>
+<details class="grp"><summary>全文转写稿<span class="cnt">9225 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（QXcHZMyveYI.zh.json3），第1次尝试成功】</p><p>[00:00] 各位還記得在這部影片中</p><p>[00:01] 就是不碰文法</p><p>[00:02] 直接學習語言的多語達人Jeff嗎</p><p>[00:05] 事實上在這部影片當中</p><p>[00:06] 我沒有放進去的部分</p><p>[00:07] 還包含著</p><p>[00:08] 他對多鄰國這語言軟體的評價</p><p>[00:10] 他是這麼說的</p><p>[00:11] 多鄰國最大的問题是...</p><p>[00:14] 它是背誦</p><p>[00:15] 它99%是單純背誦</p><p>[00:18] 背誦不是「可理解的輸入」</p><p>[00:21] 我相信十個語學言的人裡面</p><p>[00:23] 都有9個用過或聽過多鄰國這款軟體</p><p>[00:26] 剩下那一個準備開始學</p><p>[00:28] 國外就有一個Youtuber</p><p>[00:29] 使用多鄰國學習俄語將近700天</p><p>[00:32] 他想知道</p><p>[00:32] 多鄰國這款軟體</p><p>[00:34] 真的有如網友說的這麼廢嗎</p><p>[00:36] 然後他就決定用一個很貴的方式測試</p><p>[00:38] 直接飛到俄羅斯</p><p>[00:40] 問路、點餐、聊天、採訪</p><p>[00:42] 等等 不要未看先猜結果喔</p><p>[00:50] 大家好，我是青茶</p><p>[00:51] 多鄰國這款遊戲化語言學習軟體</p><p>[00:53] 都快變成語言學習APP的代名詞了</p><p>[00:56] 但越多人使用就代表越好嗎</p><p>[00:58] 今天為了這一集</p><p>[00:59] 我又重新下載了多鄰國</p><p>[01:01] 因為很久以前我用過一次</p><p>[01:02] 然後..</p><p>[01:03] 就沒有然後了</p><p>[01:04] 如果這樣說還被懷疑是業配</p><p>[01:05] 那就太不講理了</p><p>[01:07] 然而這名母語是阿拉伯語</p><p>[01:08] 英文又流利的百萬Youtuber</p><p>[01:10] Ra...Ramiroy</p><p>[01:13] 他用了兩部影片</p><p>[01:14] 想要打臉國外網友的留言</p><p>[01:16] 說自己使用多鄰國</p><p>[01:17] 學習了將近700天的俄語</p><p>[01:19] 算起來總共學習了將近兩年的時間</p><p>[01:22] 而且每天只花5-10分鐘的學習時間</p><p>[01:24] 所以我可能不是俄語最好的</p><p>[01:26] 尤其是每天只花5-10分鐘學習</p><p>[01:28] 如此是不是真的可以在俄羅斯</p><p>[01:30] 只用俄語就可以暢行無阻呢</p><p>[01:34] 影片一開始</p><p>[01:35] 他來到莫斯科市中心著名的紅場</p><p>[01:37] 還沒隨機開始抓路人之前</p><p>[01:39] 他就先提升實測難度</p><p>[01:41] 制定一些規則</p><p>[01:42] 不能用英文</p><p>[01:43] 不能使用網路</p><p>[01:43] 也不能使用Google翻譯</p><p>[01:45] 更不能展示圖片</p><p>[01:46] 他首先抓了兩個年輕男子</p><p>[01:48] 要求幫自己錄影</p><p>[01:49] 在這個初級難度的對話下</p><p>[01:51] 拉米認為自己還算成功</p><p>[01:53] 雖然過程中掌鏡的小哥 手非常誠實就是了</p><p>[01:56] 接著 拉米來到一條有很多咖啡廳的街道</p><p>[01:58] 因為有網友留言說</p><p>[02:00] 他用多鄰國學習西班牙文</p><p>[02:02] 到馬德里點咖啡時</p><p>[02:03] 不小心要求「熱的冰塊」</p><p>[02:05] 結果迎來服務生的困惑</p><p>[02:06] 和一抹冷笑</p><p>[02:07] 拉米二話不說</p><p>[02:08] 隨機進了一家咖啡廳開始展開對話</p><p>[02:11] 結果馬上就遇到服務生引誘他</p><p>[02:13] 破壞規則的狀況</p><p>[02:14] 這時他會怎麼做呢</p><p>[02:15] 哈囉</p><p>[02:16] 不好意思</p><p>[02:16] 我的俄語不太好</p><p>[02:18] 喔 OK</p><p>[02:20] 我的英語也不好</p><p>[02:23] 我說阿拉伯語</p><p>[02:25] 對</p><p>[02:25] 但我想要</p><p>[02:26] 拿鐵加巧克力</p><p>[02:29] 你們有嗎?</p><p>[02:30] 然後 他透過比手畫腳和一些基礎的俄語</p><p>[02:33] 拉米順利點到一杯</p><p>[02:34] 沒有咖啡因的巧克力拿鐵</p><p>[02:36] 他對自己必須撒謊感到超級尷尬</p><p>[02:39] 好吧，剛才真的無敵尷尬</p><p>[02:40] 為了這次挑戰 我不得不撒謊</p><p>[02:42] 而我非得說 我不會英文</p><p>[02:44] 拉米喝完咖啡後接著就繼續挑戰</p><p>[02:47] 詢問剛才的服務生</p><p>[02:49] 附近有什麼很棒的景點</p><p>[02:50] 小哥一開始以為拉米俄語很好</p><p>[02:53] 以至於後期的字幕</p><p>[02:54] 有很多都是聽不懂的問號</p><p>[02:55] 結果拉米不得已才說</p><p>[02:57] 你說太快了</p><p>[02:59] 這是個問題</p><p>[03:05] 對, 六...一週</p><p>[03:08] 對 對</p><p>[03:13] 最後簡單交換一下名字</p><p>[03:15] 拉米就離開了</p><p>[03:16] 但此時服務生小哥不知道</p><p>[03:18] 這段對話</p><p>[03:19] 將對他的人生帶來重大的轉變</p><p>[03:21] 拉米一離開之後呢</p><p>[03:22] 才發現他剛剛太緊張了</p><p>[03:24] 根本就沒有問服務生要怎麼去</p><p>[03:26] 我問了服務員</p><p>[03:26] 他知道有什麼好地方</p><p>[03:28] 在這附近 我可以去看看</p><p>[03:30] 他告訴我</p><p>[03:31] 趴趴哥哥...!&amp;@#!$@#.. 公園</p><p>[03:35] 我不知道怎麼說</p><p>[03:36] 然後我很笨</p><p>[03:37] 因為我沒有問他怎麼去那裡</p><p>[03:39] 所以 拉米決定還是繼續問人</p><p>[03:41] 那個很難發音的公園要怎麼走</p><p>[03:43] 前面剛好有一對母女</p><p>[03:44] 結果女兒突然又引誘 拉米破壞規則</p><p>[03:48] 嗯...</p><p>[03:48] 我的英文不太好</p><p>[03:51] 我是阿拉伯人</p><p>[03:53] 我聽不懂  她說啥</p><p>[03:59] 多少公尺遠?</p><p>[04:01] 到地鐵</p><p>[04:03] 那站地鐵是什麼名字</p><p>[04:07] OK 了解</p><p>[04:11] 好 好 我明白了</p><p>[04:12] 謝謝你</p><p>[04:13] 目前為止的對話都不算難</p><p>[04:15] 問號也出現得很少</p><p>[04:17] 拉米順利找到紅色的M</p><p>[04:18] 又轉向去問兩個美女</p><p>[04:20] 並表示自己不太會英文後</p><p>[04:22] 結果意外</p><p>[04:23] 其中一位美女正在學阿拉伯語</p><p>[04:25] 然後拉米還莫名的被告白</p><p>[04:26] 你學過阿拉伯語?</p><p>[04:30] 真的?</p><p>[04:34] 哇啊~~~~</p><p>[04:35] 很棒</p><p>[04:38] 我需要搭地鐵，對吧?</p><p>[04:48] 我明白了，謝謝</p><p>[04:49] 做得好</p><p>[04:50] 我真沒料到會這樣</p><p>[04:52] 最後 經過這兩位美女的指引</p><p>[04:54] 拉米順利搭地鐵抵達</p><p>[04:55] 你們看 我終於到了車站</p><p>[04:58] 看 我找到了什麼</p><p>[05:00] 高爾基公園</p><p>[05:03] 我想 就是那個公園了</p><p>[05:06] 我不太確定 有可能我笨 又搞錯了</p><p>[05:08] 我們去看看</p><p>[05:09] 不好意思</p><p>[05:10] 這地方叫什麼?</p><p>[05:13] 趴趴哥哥....  *是中風逆*</p><p>[05:18] 這時 拉米對自己能夠用他的破俄文</p><p>[05:21] 順利抵達目的地</p><p>[05:22] 也是感到有點小驚訝</p><p>[05:24] 我想是因為</p><p>[05:25] 我能和那個服務員溝通</p><p>[05:27] 並在俄羅斯順利獲得景點的推薦</p><p>[05:30] 然後能到達目的地</p><p>[05:32] 因為我用那個女孩給我的指示</p><p>[05:35] 只用到 多鄰國學的俄語</p><p>[05:37] 最後 拉米結束這次實測的旅程</p><p>[05:39] 和友人告別</p><p>[05:40] 這部6個月前的影片</p><p>[05:42] 截至目前為止有341萬點閱(更正)</p><p>[05:44] 結果拉米收到許多負評</p><p>[05:46] 燃起他再次踏上打臉之旅</p><p>[05:48] 決定再挑戰更深入的聊天</p><p>[05:52] 一開始他決定驗證一則網友的評論說</p><p>[05:55] 因為學了多鄰國</p><p>[05:56] 在北京把「車站」唸成「吃站」</p><p>[05:58] 我想問問去公車站的路</p><p>[06:01] 但是把「車站」和「吃車站」混在一起了</p><p>[06:05] 那傢伙看著我說:「我認為這不可能」</p><p>[06:08] 「但祝你好運」</p><p>[06:09] 確定不是「痴漢」嗎?</p><p>[06:11] 所以拉米一開始</p><p>[06:12] 就要挑戰俄羅斯複雜的地鐵路線</p><p>[06:14] 問人怎麼去紅場</p><p>[06:15] 當然啦 也要遵守老規矩</p><p>[06:17] 接著馬上就抓了一位女路人詢問</p><p>[06:20] 並表示自己俄語不好</p><p>[06:21] 也故意說自己英文不行</p><p>[06:23] 結果女路人卻下意識還是使用英文</p><p>[06:26] 抱歉 我的英文不太好</p><p>[06:31] 我說阿拉伯語</p><p>[06:33] 抱歉</p><p>[06:38] 好</p><p>[06:40] 謝謝</p><p>[06:44] 不過拉米依然能夠通過她的手勢</p><p>[06:46] 指引地圖去搭地鐵</p><p>[06:48] 轉了幾次車後</p><p>[06:49] 中途還是簡單問了一個路人</p><p>[06:51] 最後到達了紅場</p><p>[06:52] 我在紅場</p><p>[06:53] 在三個陌生人的幫助下</p><p>[06:55] 只使用多鄰國學的俄語</p><p>[06:57] 另外 這不是多鄰國的業配</p><p>[06:59] 他這一次要驗證</p><p>[07:00] 另一個用多鄰國學習的負面留言</p><p>[07:03] 該留言指出  找別人幫忙拍照</p><p>[07:05] 結果說錯話的窘境</p><p>[07:06] 但不同的是</p><p>[07:07] 拉米這次要挑戰</p><p>[07:08] 說服別人讓他幫忙拍照</p><p>[07:10] 這一次呢</p><p>[07:11] 拉米真正迎來第一次的挑戰</p><p>[07:13] 但在那之前</p><p>[07:14] 他因為口渴</p><p>[07:14] 所以他先去攤販買水</p><p>[07:16] 謝謝</p><p>[07:17] 多少錢?</p><p>[07:19] *給出5俄幣*</p><p>[07:24] 了解</p><p>[07:27] 謝謝</p><p>[07:28] 好 現在我知道100元 叫做「史逗」</p><p>[07:33] 好吧 抱歉 看太多 TikTok 了</p><p>[07:36] 在被賣水的大嬸嗆完之後</p><p>[07:38] 他找到了兩個小姐姐要幫她們拍照</p><p>[07:40] 結果剛好已經有人幫她們拍了</p><p>[07:42] 所以拉米一過去表示要幫忙</p><p>[07:44] 就被拒絕了</p><p>[07:45] 他馬上又改口問</p><p>[07:46] 這附近有沒有什麼知名的咖啡廳</p><p>[07:48] 你們知道附近有什麼好地方嗎?</p><p>[07:51] 抱歉 我的俄文不好</p><p>[07:53] 但</p><p>[07:54] 我學了兩年俄語</p><p>[07:57] 咖啡廳</p><p>[07:57] 右邊眼鏡女 開始描述她向拉米推薦的景點</p><p>[08:01] 然後對話逐漸母湯(=脫軌)</p><p>[08:02] 隨著問號越來越多</p><p>[08:04] 拉米最後寄出絕招</p><p>[08:05] 直接確認地點的名字</p><p>[08:07] 然後話題居然迎來反轉</p><p>[08:10] 喔 非常謝謝</p><p>[08:11] 我用 多鄰國學的</p><p>[08:13] 學2年了</p><p>[08:14] 我用 多鄰國學的</p><p>[08:14] 但</p><p>[08:15] 每天只學10分鐘</p><p>[08:20] 不過拉米還是表示 自己聽得懂</p><p>[08:22] 大多是因為小姐姐的手勢</p><p>[08:24] 道別後 拉米覺得自己的俄語 真的不好</p><p>[08:27] 這只是表明</p><p>[08:28] 無論你在多鄰國上學了多少</p><p>[08:30] 你必須真正與人交談，看電視節目</p><p>[08:33] 聽聽音樂</p><p>[08:34] 如果你想維持語言能力</p><p>[08:35] 我就是這樣學英語的</p><p>[08:36] 由於</p><p>[08:36] 拉米實際上沒有聽得懂小姐姐的指引</p><p>[08:39] 只好再度問人</p><p>[08:40] 前往那家咖啡廳</p><p>[08:41] 路上偶遇一位街頭藝人的表演</p><p>[08:43] 迎來他第二個挑戰</p><p>[08:44] 同樣是為了驗證留言</p><p>[08:46] 拉米就過去和小哥攀談</p><p>[08:48] 好棒</p><p>[08:49] 你叫什麼名字</p><p>[08:50] 亞歷山大?</p><p>[08:51] 很高興認識你</p><p>[08:52] 我可以</p><p>[08:54] (問)你</p><p>[08:55] 痾...</p><p>[08:59] 我學了2年俄語</p><p>[09:01] 但我沒有說得很好</p><p>[09:03] 但 嗯...</p><p>[09:03] 你學音樂多久了?</p><p>[09:15] 嗯...(先裝懂)</p><p>[09:18] 很厲害!</p><p>[09:19] 你在這裡</p><p>[09:20] 整天嗎? 還是說..</p><p>[09:24] 雖然</p><p>[09:24] 拉米基本上還是有一兩句不懂裝懂</p><p>[09:26] 但還是和小哥有一點深度的交流</p><p>[09:29] 最後兩個互相祝福道別</p><p>[09:31] 接著 拉米繼續透過一些簡單的俄語詢問</p><p>[09:33] 找到了那間咖啡店</p><p>[09:35] 並且他這時候說出  來到這並非偶然</p><p>[09:38] 還記得我問 紅場那個女孩</p><p>[09:39] 哪裡有不錯的咖啡廳嗎?</p><p>[09:41] 那其實不是巧合</p><p>[09:43] 上次我們遇到那個服務生</p><p>[09:45] 他是個很好的人</p><p>[09:46] 我們來看看 今天能否再重現那一幕?</p><p>[09:48] 然後拉米 一樣進去準備點餐</p><p>[09:51] 和上次一樣</p><p>[09:51] 他試著詢問哪裡有不錯的景點</p><p>[09:53] 服務生問他去過克里姆林宮嗎</p><p>[09:56] 事實上 那建築就在紅場</p><p>[09:57] 因為拉米聽不懂</p><p>[09:58] 他不小心回答</p><p>[09:59] 我沒去看過克里姆林宮</p><p>[10:04] 我沒去看過克里姆林宮</p><p>[10:08] 用走嗎?</p><p>[10:11] 謝謝你</p><p>[10:13] 謝謝你</p><p>[10:18] 看來這次拉米真的踢到鐵板了</p><p>[10:21] 但即使如此</p><p>[10:21] 拉米還是覺得</p><p>[10:23] 我的俄語比之前更爛</p><p>[10:25] 這就是不練習的後果</p><p>[10:27] 但我認為足以反駁那些負評</p><p>[10:29] 我不知道 留給你們判斷</p><p>[10:30] 下一站拉米選擇去莫斯科</p><p>[10:32] 當地的不夜城 Patriki Street</p><p>[10:35] 但在路途中他遇到了兩位女大生</p><p>[10:37] 他決定過去攀談</p><p>[10:38] 看看自己的俄語有多爛</p><p>[10:40] 拉米自我介紹後就問金髮女生</p><p>[10:42] 俄羅斯人是如何看待阿拉伯人</p><p>[10:44] 接著就是迎來母語者無情的碾壓</p><p>[10:47] 你不喜歡他們嗎?</p><p>[10:53] 你說得太快 我聽不懂</p><p>[10:57] 就在問到女大生讀什麼科系時</p><p>[10:59] 拉米敗下陣來</p><p>[11:01] (俄語)</p><p>[11:02] 那是什麼?</p><p>[11:11] 不懂</p><p>[11:13] 抱歉 我的俄語不太好</p><p>[11:16] 拉米突然覺得自己的俄語超爛</p><p>[11:18] 還一度懷疑怎麼突然間身邊的俄羅斯人</p><p>[11:20] 講話變快了</p><p>[11:21] 下一秒 拉米到達了Patriki Street</p><p>[11:24] 他決定以採訪的方式站在街頭</p><p>[11:26] 等待有人和他攀談</p><p>[11:27] 然後下一秒</p><p>[11:28] 不好意思</p><p>[11:30] 我可以問你</p><p>[11:32] 掰掰</p><p>[11:33] 謝謝</p><p>[11:36] 不好意思</p><p>[11:37] 我可以問你</p><p>[11:39] 一個問題嗎?</p><p>[11:40] 拉米開始進入採訪模式</p><p>[11:42] 一樣自我介紹 + 一陣寒暄後</p><p>[11:44] 知道了小哥在這裡</p><p>[11:45] 🔪時間晃晃 認識新朋友</p><p>[11:47] 接著拉米問</p><p>[11:48] 我今天和很多人搭話</p><p>[11:53] 但只有這裡的人</p><p>[11:54] 不太想搭理我</p><p>[12:07] 我懂</p><p>[12:08] 在村莊的人比較好客</p><p>[12:17] 和阿拉伯人一樣</p><p>[12:20] 然後兩人交換了一些</p><p>[12:21] 對於這裡美女的想法</p><p>[12:23] 拉米接著問小哥</p><p>[12:24] 覺得他的俄語如何</p><p>[12:25] 你覺得我的俄語如何?</p><p>[12:31] 一天學10分鐘</p><p>[12:37] 啊 謝謝</p><p>[12:44] 非常謝謝</p><p>[12:45] 接著話題就轉到兩人想做的事</p><p>[12:47] 我爸爸是醫生</p><p>[12:50] 他想要我當醫生 但...</p><p>[12:53] 我現在是 Youtuber</p><p>[12:57] 但我讀過建築</p><p>[12:59] 你現在讀什麼?</p><p>[13:07] 真的?</p><p>[13:08] 我可以在IG</p><p>[13:10] 我可以幫你</p><p>[13:12] 可以吧?</p><p>[13:13] 因為只有你一人</p><p>[13:15] 願意協助我</p><p>[13:17] 在這個地方</p><p>[13:19] 後面 小哥居然指導 拉米要怎麼向他人攀談</p><p>[13:22] 太有趣了吧 這位小哥</p><p>[13:24] 影片到了末尾</p><p>[13:24] 拉米感謝在這兩趟旅程當中</p><p>[13:27] 和他對話的每一個人</p><p>[13:28] 如果不是因為這兩次的挑戰</p><p>[13:30] 他也從不知道</p><p>[13:30] 自己可以和隨機的陌生人</p><p>[13:32] 有這麼深入的對談</p><p>[13:33] 這一切讓他想到一個人</p><p>[13:38] (人名)</p><p>[13:40] 你好嗎?</p><p>[13:42] 你好嗎? 兄弟</p><p>[13:43] 對? 你看到了?</p><p>[13:44] 那部影片?</p><p>[13:47] 真的嗎?</p><p>[13:48] 你喜歡嗎?</p><p>[13:50] 太好了!</p><p>[13:51] 對啊</p><p>[13:52] 在 Telegram(社交軟體)上有很多點閱</p><p>[13:54] 但很高興每個人都說</p><p>[13:56] 「喔 Timofey 是個好人」</p><p>[13:57] 你有想對人們說什麼嗎?</p><p>[14:11] 影片到這裡也差不多結尾了</p><p>[14:12] 要我說拉米的學習真的有點特別</p><p>[14:15] 我在想</p><p>[14:15] 或許是因為他會英文和阿拉伯文</p><p>[14:18] 多少讓他學習俄文的發音會相對容易</p><p>[14:20] 根據美國外交學院的語言難度分類</p><p>[14:23] 母語為英文的人</p><p>[14:24] 比起學中文或阿拉伯文的2,200個小時</p><p>[14:27] 俄語只需要一半的時間</p><p>[14:29] 1,100個小時而已</p><p>[14:30] 有一種向下兼容的感覺</p><p>[14:32] 那麼至於多鄰國是不是好的學習工具</p><p>[14:34] 我覺得至少對初學者來說很友善</p><p>[14:37] 跟拉米說的一樣</p><p>[14:38] 就讓影片前的你們來決定吧</p><p>[14:40] 然後我做完這部影片後</p><p>[14:41] 我學到一個俄文</p><p>[14:42] 是的  叫做 「打」</p><p>[14:47] 果然是戰鬥民族</p><p>[14:48] 肯定 也要那麼兇</p><p>[14:49] 你說打不打(是不是)啊</p><p>[14:51] 最後青茶想要預告一下</p><p>[14:53] 這個月我會上一部影片</p><p>[14:54] 分享這位超級多語達人</p><p>[14:56] Kazu的語言學習方法</p><p>[14:57] 他的語言能力幾乎快要是家喻戶曉了</p><p>[15:00] 如果想知道他的祕訣</p><p>[15:01] 就趕快手刀訂閱吧</p><p>[15:03] 那我們下部影片見囉</p><p>[02:17] 我會說英文</p><p>[02:19] (不能用英文)</p><p>[02:24] 喔 我明白了</p><p>[03:03] 你會在俄羅斯待很久嗎?</p><p>[03:07] 一週?</p><p>[03:09] 已經 ??????? 這裡的地方</p><p>[03:12] 或是目前還沒有</p><p>[03:46] 直走</p><p>[03:55] 地鐵</p><p>[03:57] 你要先去 %^[#</p><p>[04:06] (車站名)</p><p>[04:09] 直走就對</p><p>[04:10] 紅色的&quot;M&quot;</p><p>[04:28] 對 我正在學阿拉伯語</p><p>[04:31] 對</p><p>[04:31] 我</p><p>[04:32] 愛</p><p>[04:33] 你</p><p>[04:37] (公園名)</p><p>[04:41] 對</p><p>[04:43] 就在那裡</p><p>[05:12] (地名)</p><p>[05:17] 就在這裡</p><p>[06:25] 你可以</p><p>[06:28] 我的英文</p><p>[06:34] 轉車</p><p>[06:35] 這裡到這裡</p><p>[06:37] 然後到</p><p>[06:39] (站名)</p><p>[06:41] 然後你就看到了</p><p>[07:21] 100俄幣</p><p>[07:23] 壹</p><p>[07:23] 零</p><p>[07:23] 零</p><p>[08:08] 你的俄語講得很好</p><p>[08:14] 多鄰國有用耶!</p><p>[08:48] 謝謝</p><p>[08:48] 謝謝 兄弟</p><p>[08:50] 亞歷山大</p><p>[10:14] *重述餐點*</p><p>[11:35] 突然間</p><p>[12:27] 我覺得  如果你是用多鄰國學的</p><p>[12:33] 一天學10分鐘</p><p>[12:34] 我認為</p><p>[12:35] 以2年來說 這成果很好</p><p>[12:39] 我們現在對話</p><p>[12:41] 我可以懂 你所有的話</p><p>[12:43] 我覺得是很好的成果</p><p>[13:42] 我現在是名人了</p><p>[13:45] 當然看了</p><p>[13:46] 我所有的朋友</p><p>[13:46] 和我的父母都看了</p><p>[13:49] 當然喜歡</p><p>[13:50] 那有5百萬次點閱</p><p>[14:01] 我非常</p><p>[14:03] 你們真的很好</p><p>[14:04] 謝謝大家不嫌棄</p><p>[14:06] 我的「好英文」</p><p>[14:08] 謝謝你們</p><p>[08:56] 你想問 我怎麼在這?</p><p>[08:59] 或 我怎麼在這演奏?</p><p>[09:06] 我拉小提琴 26年了</p><p>[09:07] 現在我做音樂</p><p>[09:09] 我在這裡演奏</p><p>[09:10] ????? 曲子</p><p>[09:12] 那些人們</p><p>[09:16] 那似乎就莫名可以了</p><p>[09:22] 不會整天在這裡</p><p>[10:04] 那裡非常近 ????? 走路</p><p>[10:06] 10-15分鐘就可以到了</p><p>[10:09] 對 用走的</p><p>[10:48] 我喜歡他們 只是..</p><p>[10:50] 因為 ???? 不同 ????</p><p>[11:01] 對</p><p>[11:03] 如何</p><p>[11:10] 你聽得懂嗎?</p><p>[11:15] 沒關係</p><p>[11:32] 謝謝</p><p>[11:59] 莫斯科是一個大城市</p><p>[12:02] 所以很多人</p><p>[12:03] 他們????互相</p><p>[12:12] 對</p><p>[12:14] 如果你到村莊去</p><p>[12:16] 家家戶戶都歡迎你</p><p>[12:19] 對</p><p>[07:55] 你對什麼感興趣?</p><p>[07:56] 哪類的地方?</p><p>[08:17] 為什麼它對學英文沒用?</p><p>[03:47] (不能用英文)</p><p>[04:42] 就在那裡</p><p>[05:16] 高爾基公園?</p><p>[13:00] 我讀一個課程</p><p>[13:02] 經濟學的</p><p>[13:04] 但後來我退掉了</p><p>[13:05] 我也很想要當一名</p><p>[13:06] Youtuber</p><p>[13:08] 對啊</p></div></details>
+</article>
+<div class="pager"><a href="086-律師費多少-律師都是怎麼收費的.html">← 律師費多少？律師都是怎麼收費的？</a><a href="088-五個必學的高情商溝通技巧.html">五個必學的高情商溝通技巧！ →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
