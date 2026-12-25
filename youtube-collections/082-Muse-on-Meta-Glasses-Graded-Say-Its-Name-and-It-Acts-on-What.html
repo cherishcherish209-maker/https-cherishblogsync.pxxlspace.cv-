@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse on Meta Glasses, Graded: Say Its Name and It Acts on What You See · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Muse on Meta Glasses, Graded: Say Its Name and It Acts on What You See</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-04</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/jpRf8eIGZtc" title="Muse on Meta Glasses, Graded: Say Its Name and It Acts on What You See" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=jpRf8eIGZtc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这期节目给 Muse 上 Meta AI 眼镜这件事逐条「打分」：说出智能体名字即可免手唤醒、看着眼前的东西交办差事，机制已由 Meta 在 Connect 宣布，时间从「未来几个月」收紧到 2026 年 11 月起。节目同时标明尚未公布的三件事（确切日期、首发型号、眼镜端订阅价），对比带摄像头与纯音频两类眼镜，并说明早期访问只需对自己的 Muse 说一句话报名。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>眼镜上的现有 AI 多是回答型助手；Muse 是智能体：交办差事、后台推进，在发邮件或付款等节点请你批准</li>
+<li>唤醒方式：看着需要帮忙的东西说出智能体名字，无需掏手机解锁；例子包括指导锻炼、记录餐食、货架前购物、管日历</li>
+<li>时间线：9月23日 Connect 宣布「未来几个月」，10月21日财报电话确认 2026 年 11 月起；Essilor Luxottica 称覆盖其全部 AI 眼镜、仅限美国</li>
+<li>未公布：11 月确切日期、哪个型号首发、眼镜端是否另收订阅费——谁现在断言谁在猜</li>
+<li>选购区分：Ray-Ban Meta Gen 3（$449 起，带摄像头）能看能做；Ray-Ban Meta Audio（$349 起，无摄像头）只能听和做；全家族 100 多款、$249 起</li>
+<li>早期访问没有表格：对自己的 Muse 说「Can you let the Muse team know I want to be part of the Muse early access program?」即可登记，但不保证获选、不能指定功能</li>
+<li>信任边界不变：眼镜改变入口不改变围栏，权限清单仍由你控制；作业是写下三件差事——看着做的、纯语音的、后台完成的及所需批准</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8803 字</span></summary><div class="transcript"><p>[music] [music] [bell] &gt;&gt; Class, before we start, yes, I am wearing them. Ray-Ban Meta over my regular glasses, which my students will tell you is exactly how a teacher wears new technology, carefully and a little bit wrong. And mine are where sunglasses go when the face underneath them is a visor on the helmet, worn with total confidence. We are dressed like this for a reason, and it is not fashion. In November, Muse, the personal AI agent these two channels exist to explain and degrade, starts moving onto Meta&#x27;s AI glasses, onto faces, including, eventually, faces like yours. So today is a crossover, and a teach will tell you what it means in plain language. I will grade what Meta has actually said and separate it from what it has not. Same glasses, two jobs. And stick around because near the end, we will show you the one sentence that asks Muse to put you on the early access list, and Deacon will grade that, too. Start with the difference that matters. The AI on glasses today mostly answers. You ask what a building is, it tells you. You ask for a translation, it translates. That is an assistant, and it is useful, and it stops the moment the answer ends. Muse is built to be something else, an agent. You give it a job, not just a question. It plans the steps, works through them in the background, and comes back when the job is done or when it reaches a step that needs your approval, like sending an email or paying for something. On your phone, that already exists. More than 10 million people in the United States and Canada had set up Muse by October 21st, and that figure is Meta&#x27;s own from its earnings call. Now move that agent to your glasses. Meta&#x27;s Connect announcement put it in one sentence. In the coming months, Muse comes to the AI glasses for hands-free access, activated saying your agent&#x27;s name. No phone out of the pocket, no screen unlocked. You say the name while you are looking at the thing you need help with, and the job starts from there. Meta&#x27;s own examples are everyday ones, and that is the point. Guide a workout, log a meal, help you shop for the product on the shelf in front of you. Keep a busy calendar straight. Build healthy habits. These are not demos built for a stage. They are the small jobs that happen while your hands are full and your phone is in another room. Grade the shape of that claim before we go further. The mechanism, say the name and the agent acts, is confirmed as announced by Meta at Connect. The date got firmer three weeks later, and firmer is where we go next. Here is the ledger, claim by claim. On September 23rd at Connect 2026, Meta announced Muse for its AI glasses and gave the timing as the coming months. Vague and graded that way at the time. On October 21st on Meta&#x27;s earnings call, Mark Zuckerberg replaced vague with a month. Muse comes to Meta glasses starting in November 2026. And he also said Meta expects Muse to become the most important part of the glasses experience ahead of the features people already use them for, like music, calling, and capturing moments. Grade both lines confirmed as announced by Meta on the record. The partner receipt agrees. Essilor Luxottica, the company that makes the frames with Meta, said in its own Connect release that Muse is coming to all of the company&#x27;s AI glasses and marked it United States only. All of them is a big phrase, and it is theirs, not ours. And now the empty box on the board because this channel leaves it empty until Meta fills in. As of today, November 4th, Meta has not published an exact launch day in November. It is not said which model gets Muse first. And it has not announced any separate subscription price for using Muse on glasses. Anyone who tells you those three things today is guessing. We do not guess here. We label the box not announced and we wait for the receipt. which translated into teacher language means the field trip is scheduled, the month is on the calendar, and nobody is handed out the exact morning yet. A quick tour of the faces this could land on with prices because glasses are a purchase and purchases deserve numbers. The Ray-Ban Meta Generation 3 is the flagship camera pair from $449 on sale since Connect. A 12 megapixel camera, 3K video, up to 9 hours of battery, and a 6 microphone array that Meta says cuts more than 90% of background noise so your voice commands survive a windy street. The Ray-Ban Meta audio is the new camera-free pair from $349, 43 grams up to 12 hours of listening and talking, shipped October 13th. It no camera at all, built for people who want the sound and the assistant without recording the world. And the wider family, Oakley Meta and Meta glasses styles included, runs to more than 100 options by the end of the year, starting as low as $249. Now the lesson inside the lineup, and this part is our analysis labeled as such. Muse&#x27;s best glasses trick is acting on what you are looking at, the product, the flyer, the shelf. That trick needs a camera. On the audio frames, Muse can still talk, plan, remind, and run background jobs by voice. It just cannot see. So the honest way to shop this is simple. If you want Muse to act on the world in front of you, you want a camera pair. If you want a voice agent and light frames and nothing more, the audio pair is built for exactly that. That distinction is the whole chapter, so it gets the stamp. Camera pair sees and acts. Audio pair hears and acts. Choose by the job, not by the logo. Now the part where this episode folds in on itself in a good way. 2 days after Connect on September 25th, Meta opened an early access program for the new Muse features it had just previewed, the video chat avatar, the expanded shopping connectors, the Mac app that can work in your other apps and Muse on the AI glasses. That list is reported by TechCrunch from Meta&#x27;s own post, and we grade it reported because Meta described the program in a post on X rather than in its help center. Here&#x27;s how you join it, and it is the most Muse thing about this entire story. There&#x27;s no form, there&#x27;s no waitlist page. You ask Muse. The sentence Meta shared is this one. Can you let the Muse team know I want to be part of the Muse early access program? You send that to your Muse, and your interest is logged with the team. Two honest caveats, because a request is not a result. Asking does not promise access, and you cannot choose which feature you get to test first. The program is one list for all of those features, glasses included. And a receipt from this very desk, a request exactly like that one is how people watching this show have already raised a hand from inside a Muse conversation, no form involved. The agent you are watching is the sign-up sheet. Grade that mechanism reported with a confirmed receipt that asking is the documented route. So if you finish this episode wanting Muse on your glasses first, your homework is already started because the first step is one sentence long. One short chapter on trust because an agent on your face lives closer to your life than an app does. The design you already know from the phone carries over. Muse works across the services you connect, and it checks with you before the steps that matter, like sending an email or making a payment. The glasses change the doorway, not the fences. Your permissions are still the list you control, and reviewing that list is still the most useful 5 minutes you can spend on any agent on any device. And one forward note from the partner release. SLR Luxotica said Meta will bring private processing to the AI glasses later this year. What that covers in practice Meta has not detailed yet. When it does, it gets graded here on the receipts. Your homework is one page, three lines, and it takes 10 minutes. Line one. Write down one thing you would ask Muse to do through glasses while looking at it. A shelf, a sign, a plate of food, a poster. Line two. Write down one thing you would ask by voice alone. No looking required. A reminder, a message, a calendar fix, a meal logged while your hands are busy. Line three. Write down one job you would let Muse finish in the background after you set it going from your glasses and what approval you would want before it acts. That third line is the important one. It is your fence written in your words before the feature ever reaches your face. Done looks like this. Three honest lines written before November does its work. When Muse lands on your glasses, you will not be learning the agent and the device on the same day. You will already know your three jobs. That is the show. The agent is leaving the phone. The month is November. The exact day is still an empty box and the sign-up sheet is a sentence you say to the agent itself. We will grade the launch when the receipt lands. Stay gold. Bang.</p></div></details>
+</article>
+<div class="pager"><a href="081-Meet-Teach-Learn-Muse.html">← Meet Teach | Learn Muse</a><a href="083-70-Years-Old-33-Hubs-A-Spreadsheet-Life-in-Muse-Spaces-Learn.html">70 Years Old, 33 Hubs: A Sprea →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

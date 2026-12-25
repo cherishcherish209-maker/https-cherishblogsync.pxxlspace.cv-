@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse at Work: Meetings, Notes, and Follow-Ups | Beginning with Muse Ep. 21 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Muse at Work: Meetings, Notes, and Follow-Ups | Beginning with Muse Ep. 21</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-31</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/NOXcjlCUKyY" title="Muse at Work: Meetings, Notes, and Follow-Ups | Beginning with Muse Ep. 21" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=NOXcjlCUKyY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Ep.21 讲会议前后的「loop」：会前一页 prep page、会中留完整记录、会后一小时内整理成 decisions / action items / open 三张清单，再发一封经人工逐字批准的 follow-up。核心观点是会议本身只是工作的中间段，谈过不等于办成，未定事项必须公开标 open 而不能被摘要抹平。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>会议三段 loop：before prep page、during 完整记录（乱没关系、全才重要）、after 三清单+follow-up；缺任何一段会议就漏</li>
+<li>Prep page 一页四部分：为什么开、必须产出什么、state of play、你自己的部分；由 Muse 基于已有材料起草，人重点核查易过期的现状部分</li>
+<li>铁律：prep 必须建在真实记录上，喂空材料只会得到漂亮的泛泛之谈</li>
+<li>会后三清单且只用记录里的内容：decisions（一句一条）、action items（owner+动词任务+日期，缺一即愿望）、open（未定/含糊/缺 owner 或日期的全部）</li>
+<li>Open 清单是产品不是失败：抹平 maybe 成 yes 会埋下没人承诺过的地雷，诚实标 open 一条短消息就能定</li>
+<li>Follow-up 是唯一离开会议室的产物，必须人工逐字批准后同日发出，open 项保持可见以邀请能定的人回复</li>
+<li>分工：Muse 扛 paperwork（起草、分类、保持格式），人扛判断（选哪些会值得 loop、纠正记录、定 open、批准发送）</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11823 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Here&#x27;s the result first. Picture the meeting ending the way meetings are supposed to end and almost never do. Within the hour, everyone who is there has the same short page. What was decided in plain sentences. Who owns each next step with a name and a date next to each one. And the two things that were not settled marked openly as not settled with a named next move for each. Nobody is reconstructing the meeting from memory in a hallway 3 days later. Nobody is asking in a thread that goes quiet. Wait, did we actually agree to that? And picture the hour before the meeting, too. You walked in having read one page. Why this meeting exists, what it has to produce. What you personally need to bring. Instead of walking in cold and spending the first 10 minutes remembering what the meeting is for. None of that requires a better meeting. It requires a loop around the meeting. One page before it. An honest record after it. And a follow-up a human has actually read. That loop is today&#x27;s episode and Muse runs the paperwork of it. The part that was always supposed to happen and almost never survives a busy week. Chapter one. The meeting is not the work. The loop around it is. Start with the belief to correct because it is the one that makes meetings feel simultaneously busy and weightless. If we talked about it, it got handled. Not exactly. Talking about it is the middle of the work. And on its own, it decays. A conversation has a half-life measured in hours and what survives the decay is whatever each person happened to write down. Which is usually the part that concerned them. Phrased the way they hoped it went. A week later, there are five versions of the meeting. One per attendee. And the disagreements nobody notices are the expensive ones. Because everyone leaves believing the question is closed. It&#x27;s not a preparation problem or notes problem. It&#x27;s a third thing. The meeting needs a loop, not a moment. Three parts, and the meeting itself is only the middle one. Before, a prep page that says why this meeting exists, what it must produce, and what each person, starting with you, needs to bring. During, a record, notes or transcript, messy is fine, complete is what matters. After, that record turned into decisions and owned action items, and a follow-up that carries them to the people who need them. When any third of the loop is missing, the meeting leaks. No prep and the first 10 minutes are archaeology. No record and the decisions are folklore. No follow-up and the action items are private intentions that compete with everything else in a person&#x27;s week. The loop is not bureaucracy. It is the smallest structure that makes an hour of several people&#x27;s time turn into something that still exists on Friday. Chapter 2, the prep page. One page that does the first 10 minutes in advance. The prep page is one page, and it has four parts in this order. First, why this meeting exists in one or two sentences. Not the recurring calendar title, the actual reason this instance of it is happening. Second, what it must produce, the decisions to leave with, the questions to leave answered. A meeting that must produce nothing is a meeting to question, and the prep page is where that gets noticed before the hour is spent. Third, the state of play. Where things stood last time, what has changed since, the numbers or facts the discussion will actually turn on, pulled from the record you already have. Fourth, your part. What you need to bring, decide, or be ready to answer, stated plainly. Here&#x27;s how Muse earns its place in this part. You hand it what already exists, the last meeting&#x27;s page if there is one, the thread, the document under discussion, your own rough notes about what is unresolved, and ask for the four parts drafted from that material and nothing else. What comes back is a draft, and you read it like one. The state of play section is the one to check hardest because it is where an old status can sit looking current. Correct it where it is stale. That correction is not overhead. It is you actually preparing at the speed of editing instead of the speed of blank page writing. 5 to 10 minutes the night before or the morning of. The page then does double duty. It is also the skeleton the after meeting record will hang on. Same decisions list, same names, same open questions, which is why the whole loop stays cheap. One honest limit stated now because it governs everything after. This won&#x27;t work unless the prep is built from a real record. Feed it nothing and Muse will hand you a handsome page of generalities, plausible, tidy, and about a meeting that exists nowhere. The loop runs on your material or it does not run at all. Chapter three, the record. Decisions, owners, dates, and the word open. After the meeting, the loop&#x27;s most valuable hour is the one right after it while the record is fresh. And this is the step the whole episode exists to protect because it is where meetings either become work or evaporate. Take the record, your notes, a transcript, whatever was captured in whatever shape it is in, and give it to Muse with one job stated as a rule. Turn this into three lists and use nothing that is not in the record. List one, decisions. What was actually agreed, each in one plain sentence with a number, date, or name it carries exactly as the record carries it. List two, action items. Each with an owner, a task stated as a verb and an object, and a date. All three or it is not an action item yet, it is a wish. List three, open. Everything that was raised and not settled, every place the record is ambiguous about whether something was decided or merely discussed, every action item missing its owner or its date. The open list is the part to understand because it feels like failure and is actually the product. The natural move for a busy human and left uninstructed for an AI is to smooth, to write the summary the way the meeting felt like it went, assign the obvious owner, round the maybe into a yes. Every smoothed item becomes a small landmine, a commitment somebody never made, discovered on the day it comes due. A summary with an honest, open list can be fixed in one short message confirming, &quot;This one is yours, due Thursday.&quot; While a smoothed summary cannot be fixed at all because nobody can see where it bent. So, the rule stands and it is not negotiable inside the method. If the record does not settle it, it is marked open in the open. Miro is genuinely good at this pass precisely because it has no stake in the meeting having gone well. It&#x27;ll sort of messy transcript into the three lists without protecting anyone&#x27;s version, yours included. Your job is the readback. Check the decisions against your own memory of the room and where your memory and the record disagree, trust neither silently. That disagreement goes on the open list, too, until a person settles it. Chapter four, the follow-up. A draft a human approves, then it carries the loop. Now, the follow-up because a perfect page that stays in your folder changes nothing. The loop only closes when the decisions and the action items reach the people who own them in writing while the meeting is still recent enough to correct. The follow-up is short by construction because its material already exists. A line of thanks and purpose, the decisions list, the action items with owners and dates, and the open items phrased as the questions they are. Still open, the launch date. Sam to confirm by Wednesday. Exactly as open as they actually are. Ask Miro to draft it from the three lists and nothing else. The draft should be assemblable in minutes because there&#x27;s nothing left to compose, only to carry. But, here&#x27;s the better way to think about this step and it is the reason the method is safe to use on real work. The follow-up is the one artifact that leaves the room, so it is the one artifact with a human gate on it. Yours. Read the exact words before anything sends. Check the names against the owners, the dates against the record, and the tone against the actual relationships because a follow-up also does social work. It is how people learn whether being in your meetings means their commitments get represented fairly. Anything that was marked open stays visibly open in the follow-up. That visibility is a feature, not an embarrassment. It invites the one reply that settles it from the person who can. And keep the rhythm boring. Same shape every time, soon after every meeting that produced decisions. Predictability is what makes people read it, trust it, and quietly the largest benefit, start showing up to the next meeting having done the thing with their name on it because they know it will be written down accurately, neither inflated nor forgotten. Chapter five, the division of labor. What Muse carries and what stays yours. Close with the standing division of labor because the loop only works when both sides keep their own half. Muse carries the paperwork of the loop. It drafts the prep page from your material, sorts the messy record into decisions, action items, and open without smoothing. Holds the format steady week after week and assembles the follow-up draft. It is tireless at exactly the steps that busy weeks delete first, the writing it down steps. And that is not a small thing. Those steps are where meetings go to be forgotten. You carry the judgment. You decide which meetings deserve the loop, the ones with decisions and other people&#x27;s work riding on them, not every call on the calendar. You supply and correct the record because Muse knows only what it was given. You settle what open means in the room or in the reply because only the people involved can turn an open question into a decision. And you approve every follow-up before it sends, word for word, because it goes out under your name into your relationships. So, the pocket version, the lines to keep. Before, one page. Why it exists, what it must produce, where things stand, your part. After, three lists from the record and nothing but the record. Decisions, action items with an owner and a date each, and everything unsettled marked open where everyone can can it. Then, a follow-up drafted from those lists, read by a human, sent [clears throat] while the meeting is still correctable. Run that loop and the meeting stops being the work&#x27;s leaky middle and becomes what it was supposed to be. An hour that still exists accurately on Friday. Your homework here is this episode&#x27;s homework. Pick one real meeting on your calendar this week, one where decisions will be made and other people&#x27;s work will ride on them, and run the full loop on it once end to end. It has three parts and done is specific. One, the night before or the morning of, build the prep page. Why it exists, what it must produce, the state of play, your part. Drafted by Muse for material that already exists. The last meeting&#x27;s page, the thread, the document. Read it and correct the stale parts before the meeting starts. Two, within an hour after it ends, hand Muse the record. Your notes or transcript, as messy as they are. And get the three lists back. Decisions, action items each with an owner and a date. And an open list you do not let anything escape from. Check. The decisions against your own memory and put every disagreement on open two. Three, have Muse draft the follow-up from those three lists only. Read the exact words yourself, fix what needs fixing, and send it the same day. Done looks like this. One meeting, three artifacts. A prep page you actually used, a three list record with its soft spots marked instead of smoothed, and a follow-up in people&#x27;s inboxes that you approved word for word. That is one meeting that will still exist on Friday. Everything else in this episode was just learning how to make it happen on purpose.</p></div></details>
+</article>
+<div class="pager"><a href="074-The-2-Question-Test-Does-Your-Project-Deserve-a-Space-Beginn.html">← The 2-Question Test: Does Your</a><a href="076-The-Sunday-Reset-Plan-Your-Week-With-Muse-Beginning-with-Mus.html">The Sunday Reset: Plan Your We →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
