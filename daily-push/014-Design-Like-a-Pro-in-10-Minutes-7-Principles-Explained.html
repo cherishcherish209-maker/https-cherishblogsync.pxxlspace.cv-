@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design Like a Pro in 10 Minutes: 7 Principles Explained · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Design Like a Pro in 10 Minutes: 7 Principles Explained</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-24</span><span>设计入门</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/JP-zK16lnVo" title="Design Like a Pro in 10 Minutes: 7 Principles Explained" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=JP-zK16lnVo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>破圈新领域设计入门：10分钟讲清7个设计原则——强调（眯眼测试）、平衡与对齐（8pt网格）、对比（4.5:1）、重复、比例、动线（F/Z型）、留白，并附作者在客户项目里实际用的小技巧。做PPT、封面、空间排版都能直接套。</p>
+<p>推送日期：2026-12-24 第 7 条</p>
+<h2>要点</h2>
+<ul>
+<li>眯眼看：还突出的就是层级</li>
+<li>间距用8的倍数</li>
+<li>正文对比度至少4.5:1</li>
+<li>觉得挤就把内边距翻倍</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10946 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（JP-zK16lnVo.hi-orig.json3），第1次尝试成功】</p><p>[00:00] Okay. So let me ask you [संगीत]</p><p>[00:02] something. Have you ever looked at a</p><p>[00:03] design and just gone wow? And then you</p><p>[00:06] look at another one, same kind of thing,</p><p>[00:10] same [संगीत] colors almost, and it&#x27;s</p><p>[00:12] just meh.</p><p>[00:13] I don&#x27;t like it. What&#x27;s the actual</p><p>[00:16] difference there? Because [संगीत]</p><p>[00:17] honestly, it&#x27;s not talent. It&#x27;s not that</p><p>[00:20] one person has a better laptop or a</p><p>[00:22] fancier version of Figma.</p><p>[00:24] Most of the time it comes down to seven</p><p>[00:27] really simple principles. And the funny</p><p>[00:29] thing is a lot of us never really get</p><p>[00:32] taught these [संगीत] properly before we</p><p>[00:35] start doing design for money.</p><p>[00:37] And that&#x27;s what I want to talk about</p><p>[00:39] [संगीत] today. The seven principles, the</p><p>[00:42] little hacks I actually use on my client</p><p>[00:44] work and what each [संगीत] one needs</p><p>[00:47] once you are in a job or you got a real</p><p>[00:49] client paying you. And look, why does</p><p>[00:52] this even matter? Because [संगीत] here&#x27;s</p><p>[00:54] the thing nobody tells you. Client don&#x27;t</p><p>[00:56] say, hey, your hierarchy [संगीत] is off.</p><p>[00:59] Or your manager won&#x27;t say the visual</p><p>[01:01] weight is unbalanced.</p><p>[01:03] They say stuff like, it feels a bit busy</p><p>[01:06] or can you make it pop? Or my favorite</p><p>[01:09] is, something is not working right. If</p><p>[01:12] you know these principles, you can hear</p><p>[01:14] that [संगीत] and go, oh, I know exactly</p><p>[01:17] what&#x27;s wrong. Five minute fix instead of</p><p>[01:20] five rounds of revisions. And [संगीत]</p><p>[01:22] fewer revision means more projects and</p><p>[01:25] more project means well, more money. So</p><p>[01:29] yeah, it actually matters.</p><p>[01:31] All right, so let&#x27;s get into it. The</p><p>[01:34] first one is emphasis. Emphasis is</p><p>[01:37] basically what sticks out. What&#x27;s the</p><p>[01:39] thing that grabs you and hold your</p><p>[01:42] attention? And when you control</p><p>[01:44] emphasis, you are really controlling</p><p>[01:46] hierarchy because what everything in</p><p>[01:48] your design can be the star. If</p><p>[01:51] everything is shouting, nothing gets</p><p>[01:54] heard, right?</p><p>[01:55] [संगीत]</p><p>[01:55] So before I even open the canvas, I ask</p><p>[01:59] myself two things. do I want people to</p><p>[02:02] see first? And then in what order do I</p><p>[02:05] want them to see everything else?</p><p>[02:07] [संगीत] A little trick I use all the</p><p>[02:10] time, the squint test.</p><p>[02:12] Just lean back and squint at your</p><p>[02:14] screen. Whatever can still make out,</p><p>[02:17] that&#x27;s your [संगीत] emphasis. And if you</p><p>[02:20] see three things fighting with each</p><p>[02:22] other, two of them need to calm down.</p><p>[02:25] And here&#x27;s the real world gate. When a</p><p>[02:27] client says, make the logo bigger, most</p><p>[02:30] of the time they don&#x27;t actually care</p><p>[02:32] about the logo. [संगीत] They are just</p><p>[02:34] telling you they can&#x27;t figure out what&#x27;s</p><p>[02:38] important.</p><p>[02:39] So fix the hierarchy, not just the logo.</p><p>[02:42] Next up, balance [संगीत] and alignment.</p><p>[02:45] And these are pretty much what they</p><p>[02:47] sound like. It&#x27;s how you space things</p><p>[02:50] [संगीत] out and where you place them. So</p><p>[02:52] everything feels organized and it</p><p>[02:55] belongs together. Now, every element has</p><p>[02:58] a kind of weight to it. Think about it.</p><p>[03:01] A [संगीत] huge circle in a bright red is</p><p>[03:03] going to feel way heavier than a tiny</p><p>[03:06] little dot in soft pastel pink.</p><p>[03:09] Balance [संगीत] is just spreading the</p><p>[03:11] weight around so the whole thing doesn&#x27;t</p><p>[03:14] feel like it&#x27;s tipping over. Now, my</p><p>[03:17] pack here, and please [संगीत] just do</p><p>[03:20] this.</p><p>[03:21] Stop placing things by eye. Use a grid,</p><p>[03:24] 12 column for web, four for mobile. Snap</p><p>[03:28] everything to it. [संगीत] And the</p><p>[03:29] another one is spacing in multiply of</p><p>[03:32] eight.</p><p>[03:33] 8, 16, 24, 32. Honestly, [संगीत]</p><p>[03:37] just doing that makes your work look so</p><p>[03:40] much senior and your developer will</p><p>[03:42] generally [संगीत] thank you because I&#x27;ll</p><p>[03:45] be honest with you. Misalignment is the</p><p>[03:47] number one thing that [संगीत] makes the</p><p>[03:49] portfolio look junior. A recruiter will</p><p>[03:52] spot it in like two seconds, [संगीत]</p><p>[03:54] even if they can&#x27;t tell you why.</p><p>[03:57] Number three is contrast. Contrast is</p><p>[04:00] putting [संगीत] different things side by</p><p>[04:03] side so they stand out from [संगीत] each</p><p>[04:06] other. Light and dark, big and small,</p><p>[04:09] bold and thin. But it&#x27;s not just about</p><p>[04:12] looking cool. [संगीत]</p><p>[04:13] Contrast is really about accessibility</p><p>[04:16] and when things are clear, people</p><p>[04:18] [संगीत] can actually read them and find</p><p>[04:21] their way around. So, quick hack for</p><p>[04:24] normal body [संगीत] text.</p><p>[04:26] You want a contrast ratio of at least</p><p>[04:29] 4.5</p><p>[04:30] to 1 against the background. That&#x27;s</p><p>[04:33] [संगीत] the accessibility standard.</p><p>[04:35] There are plugins at Figma that check</p><p>[04:37] [संगीत] it in like 10 seconds. So there</p><p>[04:40] is no excuse. And don&#x27;t rely on color</p><p>[04:44] alone. Mix it with size and weight too.</p><p>[04:48] That way it still work for someone who</p><p>[04:50] [संगीत] is color blind or even if it&#x27;s</p><p>[04:53] printed in black and white. And trust</p><p>[04:55] me, if you mention accessibility in an</p><p>[04:58] interview, you are already ahead of most</p><p>[05:01] of the candidates. Big companies</p><p>[05:04] actually get audited on this stuff.</p><p>[05:07] Okay, number [संगीत] four is repetition.</p><p>[05:10] Repetition, repetition, repeat. [संगीत]</p><p>[05:13] Yeah, you get it. Repetition kind of</p><p>[05:16] gets a bad name, right? But in design,</p><p>[05:19] it&#x27;s literally what builds a brand.</p><p>[05:22] [संगीत] Think about it. One shape on its</p><p>[05:24] own, you might think it&#x27;s a logo, but</p><p>[05:27] you see that the same shape three times,</p><p>[05:30] now it has [संगीत] theme. Whatever gets</p><p>[05:33] repeated is what people remember. And</p><p>[05:36] it&#x27;s also [संगीत]</p><p>[05:37] just about being consistent. Same color,</p><p>[05:40] same fonts, and same tone of voice</p><p>[05:43] across everything you make.</p><p>[05:46] So what I do is I don&#x27;t design [संगीत]</p><p>[05:48] screens. I design pieces. One button,</p><p>[05:52] one card, one input field, and then I</p><p>[05:56] reuse them everywhere.</p><p>[05:57] [संगीत]</p><p>[05:57] That&#x27;s honestly how a design system</p><p>[06:00] starts. And this is [संगीत] huge for</p><p>[06:02] your career because when you join</p><p>[06:05] company, you are almost never designing</p><p>[06:07] from scratch. You are walking inside a</p><p>[06:10] design [संगीत] system. People who think</p><p>[06:13] in components get hired faster and they</p><p>[06:16] grow faster.</p><p>[06:17] Simple as that. Number five is</p><p>[06:20] proportion. Proportion [संगीत]</p><p>[06:22] is just how big things are compared to</p><p>[06:25] each other and it kind of come naturally</p><p>[06:29] after you [संगीत] have sorted out</p><p>[06:31] emphasis, balance and contrast.</p><p>[06:34] The basic rule is things [संगीत] that</p><p>[06:36] are similar should be similar in size.</p><p>[06:40] If two cars are doing the same job, why</p><p>[06:43] would one be bigger? It just [संगीत]</p><p>[06:45] looks off. A really easy hack here is to</p><p>[06:48] use a typeface. Don&#x27;t just pick random</p><p>[06:51] fault sizes. Pick a ratio something like</p><p>[06:54] 1.25</p><p>[06:56] and build from there.</p><p>[06:57] 16, [संगीत]</p><p>[06:58] 20, 25, 31. Your typography just feels</p><p>[07:03] like it&#x27;s fit together and keep it to</p><p>[07:07] like four or five text sizes. [संगीत]</p><p>[07:09] If you have got 11 different font sizes</p><p>[07:12] in one project, that&#x27;s not a design,</p><p>[07:15] that&#x27;s chaos. Number six [संगीत] is</p><p>[07:18] movement.</p><p>[07:19] And no, movement doesn&#x27;t really mean</p><p>[07:22] animation. [संगीत]</p><p>[07:23] It&#x27;s about how your eyes travel across a</p><p>[07:27] design. Good movement kind of tells a</p><p>[07:30] little story.</p><p>[07:31] [संगीत]</p><p>[07:31] There is a clear start and a clear end.</p><p>[07:34] You know where to look first and you</p><p>[07:36] know where you are supposed to end up.</p><p>[07:39] And you can guide that with color really</p><p>[07:42] subtly. Curve shape do it too. Even the</p><p>[07:45] direction someone&#x27;s looking in a photo,</p><p>[07:47] [संगीत] your eye just follows it. So one</p><p>[07:51] thing to know, people usually scan text</p><p>[07:53] heavy [संगीत] pages in a F shape and</p><p>[07:56] simpler pages in a Z shape. So put your</p><p>[08:00] main message and your button along those</p><p>[08:03] paths and always, always end on an</p><p>[08:07] action, a button, a form, a [संगीत] next</p><p>[08:10] step because in UX, where the eye goes</p><p>[08:14] is where the click goes [संगीत] and that</p><p>[08:16] click is literally what the business is</p><p>[08:18] paying you for.</p><p>[08:19] And finally, the last one, which [संगीत]</p><p>[08:22] funny enough is all about that&#x27;s left,</p><p>[08:26] white space. White space is the</p><p>[08:29] so-called empty [संगीत] bits in your</p><p>[08:31] design and when you adjust it, you are</p><p>[08:34] really fine tuning your balance and your</p><p>[08:36] [संगीत] emphasis.</p><p>[08:37] Now, I get it. When you are starting</p><p>[08:40] out, you want to fill every [संगीत] gap</p><p>[08:43] with something. I did that too, but when</p><p>[08:46] you actually use an empty space with, it</p><p>[08:49] makes [संगीत] your other principle</p><p>[08:51] stronger.</p><p>[08:52] My hack, if something feels cram, double</p><p>[08:55] the padding. Before you change anything</p><p>[08:57] else, you just double it. It&#x27;s almost</p><p>[09:00] never too much. And before you send</p><p>[09:03] anything to a client, ask yourself,</p><p>[09:06] okay, what can I take away? [संगीत]</p><p>[09:08] Seriously, try removing one thing from</p><p>[09:11] every design before you hit send. And</p><p>[09:13] here&#x27;s why it matters. White space</p><p>[09:16] [संगीत]</p><p>[09:16] is what makes stuff look premium. And</p><p>[09:19] when your work looks premium, [संगीत]</p><p>[09:22] you can charge premium.</p><p>[09:24] So yeah, those are the seven, but here&#x27;s</p><p>[09:27] a thing I really want you to take away.</p><p>[09:30] These are not rules, they are the</p><p>[09:32] foundation.</p><p>[09:33] Once you really [संगीत] get how each one</p><p>[09:35] works and what it does to the person</p><p>[09:37] looking at it, you can actually bend</p><p>[09:40] them. You can [संगीत] break them and it</p><p>[09:42] can look amazing.</p><p>[09:44] The difference between [संगीत] a</p><p>[09:46] beginner and a pro designer isn&#x27;t that</p><p>[09:49] the pro follows all the rules. It&#x27;s that</p><p>[09:52] when the pro breaks one, they can tell</p><p>[09:54] [संगीत] you exactly why. And that why is</p><p>[09:58] what wins you client meetings and design</p><p>[10:00] reviews. So a quick [संगीत] recap.</p><p>[10:03] Emphasis decide what&#x27;s first. Balance is</p><p>[10:06] alignment.</p><p>[10:07] Grid and spacing, eight. Contrast, 4.5</p><p>[10:10] [संगीत]</p><p>[10:11] to 1 and not just colors repetition</p><p>[10:14] think in component proportion use a time</p><p>[10:17] scale movement guide the eye end on an</p><p>[10:20] [संगीत] action and whitespace double it</p><p>[10:23] then take something away. If you want to</p><p>[10:26] see how I actually use all this on a</p><p>[10:28] real client projects from the first</p><p>[10:31] rough wireframe to the final screen,</p><p>[10:33] it&#x27;s all on my website which is</p><p>[10:35] saurabhyadav.design</p><p>[10:37] and if you run a business and you want a</p><p>[10:39] design that makes [संगीत] people go wow,</p><p>[10:41] you can reach me out there too.</p><p>[10:44] Thank you.</p></div></details>
+</article>
+<div class="pager"><a href="013-成本不到-Claude-四分之一-ChatGPT-Astra-6-3-正式上线-20-美元-Plus-值不值实测.html">← 成本不到 Claude 四分之一，ChatGPT Astra</a><a href="015-Steven-R-Williams-Celebrate-Christmas-2026-Reimagined-Offici.html">Steven R. Williams – Celebrate →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
