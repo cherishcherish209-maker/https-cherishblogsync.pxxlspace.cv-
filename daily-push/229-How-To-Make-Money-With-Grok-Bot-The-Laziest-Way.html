@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How To Make Money With Grok Bot (The Laziest Way) · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>How To Make Money With Grok Bot (The Laziest Way)</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-08</span><span>AI副业赚钱</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/bTJs1YtjdJo" title="How To Make Money With Grok Bot (The Laziest Way)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=bTJs1YtjdJo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>博主讲用 Grockbot 做白标 AI 客服代理赚钱：Grockbot 是个 AI 客服代理工具，能嵌进商家网站右下角替商家接客服，ChatGPT 驱动；不用会写代码，填上商家信息就能生成一个，还能改颜色、Logo 和名字贴自己的品牌，一行代码嵌进网站。先拿 Lovable 当例子免费测了一遍，确认能按网站内容回答问题。收费是每月 79 美元，而 Grockbot 本身也是每月 79 美元、不限代理数量，所以利润来自多接客户：发 500 封冷邮件、前 7 天免费试用，拿到 3 个客户，每月收 237 美元、扣 79 美元成本赚 158 美元；10 个客户赚 711 美元，20 个客户赚 1501 美元。想放大还能外包发邮件和搭建。提醒：这些收入数字都是博主自己的说法，不是收入保证。</p>
+<p>推送日期：2026-12-08 第 2 条</p>
+<h2>要点</h2>
+<ul>
+<li>Grockbot 是白标 AI 客服代理：给商家网站加个 AI 聊天客服，24 小时接电话、答问题</li>
+<li>不用会写代码：填商家信息就能生成客服代理，ChatGPT 驱动，一行代码嵌进网站，还能改颜色、Logo 和名字贴自己的牌</li>
+<li>先免费试：用 Lovable 当例子测了一遍，确认能按网站内容回答问题再去卖</li>
+<li>收费每月 79 美元：Grockbot 本身也是每月 79 美元、不限代理数量，利润来自多接客户</li>
+<li>冷邮件获客：发 500 封冷邮件，前 7 天免费试用，拿到 3 个付费客户</li>
+<li>算账：3 个客户收 237 美元、扣 79 美元成本赚 158 美元；10 个客户赚 711 美元；20 个客户赚 1501 美元</li>
+<li>能外包放大：找人代发邮件、代搭建，自己只收钱</li>
+<li>提醒：这些收入数字都是博主自己的说法，不是收入保证</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">12120 字</span></summary><div class="transcript"><p>[0:00] Okay, so in this video I&#x27;m going to show you exactly how you can make money, but the lazy way by using Grockbot. Now, I don&#x27;t blame you for being lazy, to be</p><p>[0:08] honest. You clicked on this video, so I&#x27;m I&#x27;m assuming you&#x27;re lazy. So am I.</p><p>[0:13] And the way I&#x27;m going to show you to make money is actually by using an AI customer service agent. Now I found this</p><p>[0:20] website online. It&#x27;s called Grockbot.</p><p>[0:23] It&#x27;s a white label AI customer service agent.</p><p>[0:28] Now if you don&#x27;t know what that is, it&#x27;s pretty simple.</p><p>[0:31] It&#x27;s basically, you know, the websites that have those chat bots in the bottom right hand corner, they&#x27;re like, &quot;Hey, how can I help you?&quot; That&#x27;s what this is.</p><p>[0:38] But it&#x27;s AI powered. It basically does the customer service for a business.</p><p>[0:43] There&#x27;s a lot of businesses that don&#x27;t have one of these on their website yet, and they&#x27;re missing out on a lot of sales. So</p><p>[0:49] what I&#x27;m going to show you is how you can go to a business, tell them about Grockbot, charge them a monthly fee, and you can essentially sit back and do absolutely nothing.</p><p>[0:57] The only thing you actually have to do is get some kind of results.</p><p>[1:01] If you get them results and they keep paying you that monthly fee, you&#x27;re not actually doing anything. So you can kind of live that life, that lifestyle.</p><p>[1:08] You know, all that stuff. I don&#x27;t want to be one of those people. But let&#x27;s dive in. So first off, this is Grockbot.</p><p>[1:16] I&#x27;m going to put a link in the description so you can sign up for it.</p><p>[1:19] Now, this looks like a pretty normal website, pretty normal looking, you know, white label, but essentially you can make your own AI agent here.</p><p>[1:26] Click on this button. There we go. So you can create your own AI agent, and basically it&#x27;ll create an AI customer service agent for you to sell.</p><p>[1:33] You can just put their business information in, business name, your contact details.</p><p>[1:38] And then essentially you can embed it into a business&#x27;s website with one line of code. It&#x27;s super simple to use. It&#x27;s</p><p>[1:45] pretty easy. And what I actually really like about it is that you can actually set this up with no money.</p><p>[1:52] You can start completely for free and not only that, but the actual AI agent itself is powered by ChatGPT.</p><p>[2:00] So it kind of gives you some credibility behind it. You can sign up completely for free.</p><p>[2:05] Now, the cool thing is with this AI agent, you can actually test it out before you sell it to anybody, which is super super useful. So let&#x27;s do that.</p><p>[2:11] Let&#x27;s make one for a random business. So, I&#x27;m going to use Lovable as the business that I&#x27;m going to test it out on.</p><p>[2:18] Lovable is a website that creates websites. So that&#x27;s what we&#x27;re going to use.</p><p>[2:23] Go and create a new AI agent. Boom. And then what we&#x27;re going to do is we&#x27;re going to put Lovable in here.</p><p>[2:29] Now the business name, it&#x27;s Lovable. And then we&#x27;re going to put in the URL. It&#x27;s Lovable.dev. So put that in there. And then</p><p>[2:35] click this button right here, this generate button. And then what that will do is it will create an AI agent based off of the information it scraped off of the website. So</p><p>[2:43] essentially what it&#x27;s going to do is it&#x27;s going to scan the entire website, scrape all the information, and then make an AI customer service agent based off of that information.</p><p>[2:51] And it takes about 20 seconds. So let&#x27;s just wait.</p><p>[2:57] There we go. It&#x27;s done. Boom. Now, there&#x27;s an AI agent here.</p><p>[3:01] This is a customer service agent. It&#x27;s AI powered and it&#x27;s powered by ChatGPT. And it&#x27;s going to take your business to the next level. I&#x27;m sure you will get a lot of new sign ups.</p><p>[3:08] No, I asked the wrong question. Let&#x27;s ask it, &quot;What does Lovable do?&quot;</p><p>[3:14] Good. There we go. So this is what Lovable does. And it answers based on the information it scraped from their website, which is</p><p>[3:21] a pretty useful tool. Obviously you don&#x27;t need it just for Lovable, but you can use this for any business, any website, any niche.</p><p>[3:28] Lovable is just an example because it&#x27;s actually a pretty easy website to understand. Now, you can actually put it into a website as well.</p><p>[3:35] Let me show you. So go to the settings and essentially you click on this, and then you get your code, and you put it into your website, which is super simple. You don&#x27;t need to be a</p><p>[3:42] developer to do it. If you look at the video, the video showed you how to do it. And then you can actually customize the customer service agent as well. So you can</p><p>[3:49] customize the widget that pops up. You can customize the color, the logo, you can customize the color of the text, all sorts of stuff. You can customize</p><p>[3:56] the colors, fonts, the name, all sorts of stuff like that, which is actually super useful if you&#x27;re trying to sell it to a business and then kind of match their branding.</p><p>[4:05] So yeah, it&#x27;s super useful. Now, let me show you how you can actually make money from this, which is the main thing. So what I would do is I would charge $79 a month for this.</p><p>[4:14] Now, $79 a month is a pretty low monthly fee. And the reason I would charge so low is because you can sell a bunch of these and it takes you literally no time to set it up.</p><p>[4:21] And to prove that, let me show you what I did. I actually did this method. So what I did was I sent 500 cold emails.</p><p>[4:28] I sent 500 cold emails to different businesses telling them about this product and this service.</p><p>[4:35] And I said, &quot;Hey, I can set this up for you. I can set up a customer service agent for you, and I will do it for free for the first seven days.&quot; And then after that, it costs $79 a month.</p><p>[4:44] And they can cancel any time. So, it&#x27;s a pretty low risk offer for them.</p><p>[4:49] And from that, I got three clients. Three clients that are paying me $79 a month.</p><p>[4:55] Now, the cool thing is you can set this up, right? And then you can essentially leave it and you can kind of forget about it because once you&#x27;ve set it up, you don&#x27;t really have to do much.</p><p>[5:02] You can actually set it up so it sends you an email when a customer interacts with the agent, so you can just sit back and do absolutely nothing.</p><p>[5:08] And I can actually show you. So I went to one of these clients, and I got them, and I set it up for them, and the customer service agent answered a question that someone was asking them. And they were like,</p><p>[5:17] &quot;Yeah, that&#x27;s actually pretty cool.&quot; And that&#x27;s why they started paying me.</p><p>[5:21] So, how would you actually get those clients? The way I would do it is by sending cold emails. It&#x27;s the simplest way. Just send cold emails to businesses.</p><p>[5:28] And then once you have those clients, you basically don&#x27;t have to do anything. That&#x27;s the whole point of this video, is that you can actually make money with very little work. And I think this is</p><p>[5:36] the easiest way that I&#x27;ve found so far to make money online. And the cool thing is you can set it up for completely free. You can start with zero dollars.</p><p>[5:42] Now, if you want to scale this up even further, you can actually, um, outsource this. You can go on Fiverr and you can hire someone to send cold emails for you, or you can hire someone to</p><p>[5:49] set it up for you. So essentially you can outsource the whole thing. You can hire people to do everything for you, and you can just sit back and collect money. So that&#x27;s</p><p>[5:56] another way to make money with this. And by the way, I&#x27;ve actually made a bunch of videos on how you can make money with AI agents. So, if you want to make money with AI agents, then</p><p>[6:04] definitely check those videos out. I have a lot of videos on how to make money with AI agents.</p><p>[6:08] Now, there&#x27;s one more thing I want to mention as well, which is the fact that these AI agents are white label, which means that you can actually put your own name on it, right? You can put your own</p><p>[6:16] branding on it, and you can sell it as your own product, so to speak. That&#x27;s the power of a white label AI agent. You can just put your own branding on it. And Grockbot,</p><p>[6:24] they&#x27;re actually going to be adding a lot of cool things in the future. There&#x27;s going to be a lot of, um, additions to Grockbot in the future.</p><p>[6:30] So, this is a good time to get involved, especially if you want to get into it early, because it&#x27;s just going to keep getting better and better.</p><p>[6:36] So, in terms of pricing, let me show you the pricing because that&#x27;s a really important part of this, which is how you can make money from this. So, if you go to the pricing page, you can see that it&#x27;s $79 a month, so</p><p>[6:45] it actually matches what I charge my clients. So I charge $79 a month, and Grockbot charges $79 a month.</p><p>[6:52] Now, the thing is, if you&#x27;re charging $79 a month, and Grockbot charges $79 a month, then you&#x27;re not actually making any money, right?</p><p>[6:58] Well, you&#x27;re making $79 a month, but you&#x27;re paying $79 a month. So, you&#x27;re not actually making any money.</p><p>[7:04] Now, the thing is, the pricing is actually really good for this because you can make a lot of money from this. Let me explain. So, if you go to the pricing, you can see that the</p><p>[7:11] pricing is $79 a month, and it includes unlimited agents. So, unlimited agents for $79 a month. So, if you get three clients paying you $79 a month, that&#x27;s $237 a month, and you&#x27;re only</p><p>[7:19] paying $79 a month, so you&#x27;re making $158 a month profit. And if you get 10 clients, you&#x27;re making $790 a month and paying $79 a month, so you&#x27;re making $711 a month profit.</p><p>[7:28] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit.</p><p>[7:36] So, that&#x27;s the kind of money you can make with this. So, that&#x27;s the math behind it. And by the way, the pricing is actually really good because you can get unlimited agents for $79 a month.</p><p>[7:44] So, that&#x27;s the math. And by the way, you can actually use the pricing to your advantage. So, if you go to the pricing page, you can see that it&#x27;s $79 a month and it includes</p><p>[7:51] unlimited agents. So, if you get three clients paying you $79 a month, that&#x27;s $237 a month, and you&#x27;re only paying $79 a month, so you&#x27;re making $158 a month profit. And if you get 10 clients, you&#x27;re making $790 a month and paying $79 a month, so you&#x27;re making $711 a month profit.</p><p>[8:00] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit. So, that&#x27;s the kind of money you can make with this.</p><p>[8:07] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit. So, that&#x27;s the kind of money you can make with this.</p><p>[8:16] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit. So, that&#x27;s the kind of money you can make with this.</p><p>[8:23] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit.</p><p>[8:31] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit.</p><p>[8:40] Now, the thing is, the pricing is actually really good for this because you can make a lot of money from this. Let me explain. So, if you go to the pricing, you can see that the pricing is $79 a month, and it includes unlimited agents. So, unlimited agents for $79 a month.</p><p>[8:48] So, if you get three clients paying you $79 a month, that&#x27;s $237 a month, and you&#x27;re only paying $79 a month, so you&#x27;re making $158 a month profit. And if you get 10 clients, you&#x27;re making $790 a month and paying $79 a month, so you&#x27;re making $711 a month profit.</p><p>[8:56] So, that&#x27;s the math. So, if you get 10 clients, you&#x27;re making $711 a month profit. And if you get 20 clients, you&#x27;re making $1,501 a month profit. So, that&#x27;s the kind of money you can make with this.</p><p>[9:01] be be sure but be sure I can&#x27;t talk tonight. Be sure to check the channel out because I&#x27;ve got those videos already</p></div></details>
+</article>
+<div class="pager"><a href="228-How-To-Learn-Anything-Faster-With-Science-Backed-Techniques.html">← How To Learn Anything Faster W</a><a href="230-Add-a-Decade-to-Your-Life-with-This-Simple-Morning-Routine-D.html">Add a Decade to Your Life with →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

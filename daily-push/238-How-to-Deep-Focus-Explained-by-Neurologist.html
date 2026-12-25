@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Deep Focus | Explained by Neurologist · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>How to Deep Focus | Explained by Neurologist</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-07</span><span>学习成长</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/n2OFMpk2H-o" title="How to Deep Focus | Explained by Neurologist" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=n2OFMpk2H-o" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>神经科医生 Sid Warrier 讲深度工作：成长不是直线而是台阶，每上一级都要解决一个难题，而大脑里负责解题的是前额叶皮层，它能把复杂问题拆简单、找规律、想出办法，但需要两个条件——时间和注意力，两者合起来就是深度工作。时间的敌人是多任务并行，注意力的敌人是分心，分心不只来自手机、邮件等外部干扰，也来自挫败感、“为什么是我做”这类内心杂音。两个实用提醒：前额叶会累，专注 10–20 分钟感到累就休息一下再回来；想出办法后必须行动，思考加行动的循环才是成长。结尾提到这和《薄伽梵歌》讲的“尽本分、不被干扰、然后行动”是一回事。</p>
+<p>推送日期：2026-12-07 第 3 条</p>
+<h2>要点</h2>
+<ul>
+<li>成长像台阶：每级都有一个难题，解开才能上到下一级</li>
+<li>解题靠前额叶皮层：它能把复杂问题拆简单、找规律</li>
+<li>深度工作 = 时间 + 注意力，缺一不可</li>
+<li>时间的敌人是多任务并行，注意力的敌人是分心</li>
+<li>分心也有内在的：挫败感、“为什么是我”这类杂念</li>
+<li>专注 10–20 分钟感到累就休息，前额叶需要恢复</li>
+<li>想出办法后必须行动：思考加行动的循环才是成长</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6735 字</span></summary><div class="transcript"><p>[0:00] you want to grow in life you want to succeed but you keep running into</p><p>[0:04] problems which is okay because that&#x27;s how you grow by solving problems but</p><p>[0:09] what if your brain is not able to solve the problem and what can you do to help</p><p>[0:14] your brain solve the problems better the answer lies in deep work and that is</p><p>[0:19] what we&#x27;re going to talk about in today&#x27;s video let&#x27;s do it hi everyone</p><p>[0:23] I&#x27;m DR sidat warrior I&#x27;m a neurologist and welcome to my YouTube channel where</p><p>[0:27] we talk about the brain and health if you haven&#x27;t subscribed to the channel do</p><p>[0:31] so it means a lot to me and you&#x27;ll see more such videos on your timeline and</p><p>[0:35] there&#x27;s something special in today&#x27;s video I&#x27;m bringing back the iPad let&#x27;s</p><p>[0:39] go when we look at people growing we usually think of growth like this we</p><p>[0:44] think of it as a straight line and we think that people start off and they</p><p>[0:48] just shoot off in a trajectory but if you look more closely growth looks</p><p>[0:54] something more like this it&#x27;s it&#x27;s like a staircase where you move forward and</p><p>[1:00] then you come across an obstacle that stops you each of that obstacle you can</p><p>[1:04] think of as a problem now unless your brain figures out how to solve this</p><p>[1:09] problem or how to surmount this problem you cannot get to the next stage this is</p><p>[1:14] very evident when we play video games and just like in a game only after</p><p>[1:18] you&#x27;ve gained some experience and killed some monsters can you get on to the next</p><p>[1:22] level in The Game of Life for you to get to the next level you have to solve the</p><p>[1:27] big problem that you are facing at this level now in your brain there is a part</p><p>[1:32] that is dedicated to solving problems and that part is your pre frontal cortex</p><p>[1:40] the prefrontal cortex is the most evolved part of your brain and it is</p><p>[1:44] wired to solve the problems that are bothering you isn&#x27;t that amazing that</p><p>[1:49] you have a part of the brain dedicated to solving your problems so then why are</p><p>[1:53] you stuck so let&#x27;s look at how does the prefrontal cortex solve a problem</p><p>[1:57] initially when you first see a problem it might might look something like this</p><p>[2:02] it might seem complex distorted confusing but after a while the PFC is</p><p>[2:07] able to make sense of it and it starts to look something like this it can look</p><p>[2:12] simple clean and understandable this is what the prefrontal cortex does it can</p><p>[2:18] recognize patterns it can pull things apart and make it simple for yourself</p><p>[2:23] and it can also find Solutions but in order for the PFC to do this it requires</p><p>[2:29] two things one it needs time and two it needs</p><p>[2:35] attention and these two things put together is what we call Deep</p><p>[2:43] work and this my friends is the solution to solving problems so let&#x27;s think about</p><p>[2:50] this for a second whatever problem is facing you if you are able to give that</p><p>[2:54] problem time and attention your prefrontal cortex will now be able to</p><p>[2:59] solve that problem eventually which means that any problem that you are not</p><p>[3:05] able to solve you are not giving it enough time and attention so why does</p><p>[3:11] that happen why are we not able to give a problem time and attention the enemy</p><p>[3:15] of time is multitasking when you multitask you are effectively giving</p><p>[3:21] less time to each problem and that means that you can&#x27;t do deep work the enemy of</p><p>[3:27] attention is distraction the more distractions you have around you like</p><p>[3:33] your phone calls your social media scrolling the amount of screens that you</p><p>[3:38] have around you the emails you have to answer all of them take attention away</p><p>[3:43] from the problem you&#x27;re trying to solve put these two things together and you</p><p>[3:46] realize that deep work is impossible if you&#x27;re multitasking and distracted an</p><p>[3:51] important Point here is that distractions are not always external you</p><p>[3:55] can also have emotional distraction how many times have you been trying to solve</p><p>[4:00] a problem thinking about it and you stopped because you got frustrated or</p><p>[4:05] you thought why am I doing this why can&#x27;t I do something else why can&#x27;t</p><p>[4:09] somebody else do this for me all of these thoughts also take away your</p><p>[4:13] attention away from the problem so if you look back at your life and think of</p><p>[4:17] the times when you were actually able to solve a problem you would realize that</p><p>[4:21] they got solved because you gave that problem time and attention now two</p><p>[4:25] important points to be mentioned here number one is even if you give time and</p><p>[4:30] attention to a problem very often you may not solve it in one sitting this is</p><p>[4:36] because your PFC needs rest when your PFC is trying to solve a problem it is</p><p>[4:42] called cognitive effort and cognitive effort as the word says takes effort it</p><p>[4:48] is exhausting and your PFC cannot put in cognitive effort for an infinite amount</p><p>[4:53] of time so if you able to do deep work for 10 15 or 20 minutes you might feel</p><p>[4:58] that your mind is getting exhausted respect that feeling give it some rest</p><p>[5:04] and then come back and try again and you&#x27;ll find that your efforts are</p><p>[5:08] rewarded in a much better way and the second point I want to make is that the</p><p>[5:12] solution to any problem even after you figured it out invariably requires some</p><p>[5:17] action so the way that the brain is structured is that while your prefrontal</p><p>[5:22] cortex is able to think of solutions an important part of your PFC is also the</p><p>[5:28] motor cortex which is where action comes from so remember that whatever problem</p><p>[5:33] you&#x27;ve been trying to solve now that you have solved it you now have to act on it</p><p>[5:39] and this Loop of doing deep work spending time with a problem long enough</p><p>[5:44] that you can find a solution and then acting on that solution is the way to</p><p>[5:51] grow because this is the only way that problems can get solved and you can</p><p>[5:55] climb that ladder of success while I Was preparing for this video one interesting</p><p>[6:00] thought that I got was this is exactly what bhagat Gita talks about which is</p><p>[6:05] you see a problem in front of you you give it time and attention because that</p><p>[6:09] is your duty and then you act upon it you don&#x27;t let external distractions take</p><p>[6:14] you away you don&#x27;t let internal conflict take you away and for me that&#x27;s a</p><p>[6:18] beautiful thing whenever neuroscience and bhagat Gita tells us to do the same</p><p>[6:22] thing you feel more confident that this seems to be the right approach I hope</p><p>[6:25] this video helps you in case you want to know how to concentrate for a longer per</p><p>[6:30] of time there&#x27;s a video that I put out recently check it out in the link below</p><p>[6:34] and I will see you guys in the next one bye everyone take care</p></div></details>
+</article>
+<div class="pager"><a href="237-21-Million-People-s-AI-Chats-Went-Up-for-Auction.html">← 21 Million People&#x27;s AI Chats W</a><a href="239-7-simple-morning-habits-that-help-you-feel-good-all-day.html">7 simple morning habits that h →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
