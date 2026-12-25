@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budgeting for Beginners: 5 Numbers From Paycheck to $0 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Budgeting for Beginners: 5 Numbers From Paycheck to $0</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-14</span><span>财经理财</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Dls3QrnYIug" title="Budgeting for Beginners: 5 Numbers From Paycheck to $0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Dls3QrnYIug" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>用5个数字把预算算到0：年薪5.2万美元双周发薪每张2000美元，扣税费后到手假设1500美元，预算只能按到账数做；双周薪一年26张不是24张，典型月3000美元、另有2个月多一张；6美元咖啡一周3次是936美元/年、78美元/月，小额要按年化看；半年480美元的账单要每月存80美元（沉没基金），不是40美元；最后零基预算把3000美元每元都分配出去，剩0不等于没存钱。提醒：这是一般理财教育，不是投资建议，例子为美国税制假设。</p>
+<p>推送日期：2026-12-14 第 3 条</p>
+<h2>要点</h2>
+<ul>
+<li>预算按到手收入，不按税前年薪/12</li>
+<li>双周薪一年26张，典型月2张，2个月有第3张要预先安排</li>
+<li>小额年化：单价×年次数，6美元×每周3次=936美元/年</li>
+<li>非月度账单每月切片：账单×年次数÷12</li>
+<li>零基预算：收入-全部分配=0，每元都有任务</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6981 字</span></summary><div class="transcript"><p>[0:00] $52,000 a year looks like $4,333 a month. Budgeting for beginners starts with why the real number is $3,000. And by the end of this video, that $3,000 lands on exactly zero. On purpose. Quick note: AI voice. Edited and fact-checked by Ariel Marine. Math, not advice. No judgment, just a calculator. The Five-Number Countdown gets us to zero, and the last number sounds broke but isn&#x27;t.</p><p>[0:32] Number one: the paycheck. $52,000 a year, paid every two weeks, is $2,000 a check. Budgeting 101: a $2,000 paycheck is not $2,000 to budget. The formula: take-home income, minus planned spending, equals what&#x27;s left. In our hypothetical, Social Security and Medicare alone take 7.65 percent of the $2,000. That&#x27;s $153, before income tax or other deductions. Take-home lands at $1,500. Where did the other $347 go? In our example, income tax withholding plus a retirement plan contribution. Those vary a lot from person to person, so the $1,500 is illustrative, not typical. The CFPB&#x27;s budgeting toolkit works from net income, gross pay minus taxes and other deductions, because that&#x27;s the money actually available for living expenses.</p><p>[1:29] Second example: $18 an hour, 80 hours per two-week paycheck, is $1,440 gross. About $1,330 after Social Security and Medicare, before income tax. And an easy slip: multiplying an hourly wage by 2,080 hours, dividing by 12, and budgeting that. That&#x27;s a gross number. It describes the job, not the bank account. A budget built on the top line plans on $500 a paycheck that never arrives. Over 26 paychecks, that&#x27;s $13,000. Budgets run on the deposit, not the offer letter. Subscribe for more financial math made simple. Running total: $1,500 per paycheck.</p><p>[2:12] Number two: how many paychecks fit in a month. Trick question. 26 paychecks, not 24. Budgeting on biweekly pay: most months get two, but the year gets 26. The formula: paycheck, times paychecks per year, divided by 12. In our hypothetical, $1,500 times 26 is $39,000. Divided by 12, $3,250 a month on average. But a typical month holds two paychecks: $3,000. Why 26? A year has 52 weeks, so every-other-week pay gives 26 paydays. Two a month would be 24. Twenty-six is two more than 24, and some years squeeze in a 27th. This isn&#x27;t a rare setup. In the Bureau of Labor Statistics&#x27; February 2023 snapshot, every two weeks was the most common pay schedule, used by about 43 percent of private-sector worksites. Weekly was next, at 27 percent.</p><p>[3:18] Second example: the same $39,000 a year, paid weekly, is $750 a check. Most months hold four, so $3,000, and in most years, four months hold five. Twice a month, called semimonthly, is the tidy one: 24 checks of $1,625, the same every month. Same yearly money, three different calendars. So two months a year bring a third paycheck. A $3,000-a-month budget with no plan for them has $3,000 a year arriving with no job. Running total: $3,000 to budget in a typical month, plus two extra paychecks parked until number five.</p><p>[4:01] Number three is small. That&#x27;s the problem. Budgeting math: a $6 coffee, three times a week, is a $936 line in a yearly budget. The formula: price per charge, times charges per year. Example numbers: $6 times 3 is $18 a week. Times 52 weeks, $936 a year. Divided by 12, $78 a month. The CFPB&#x27;s budgeting blog points at the same kind of thing: small expenses, like buying breakfast or lunch instead of bringing it, that add up over time. Its way to start small: look at spending one week at a time, from receipts or a checking account. Second example: a $15 monthly streaming plan. Times 12, it&#x27;s $180 a year. Third, and this is where the math gets sneaky: a $4.99 app that bills weekly. Same price tag as a $4.99 monthly plan, but 52 charges a year instead of 12. About 4.33 times the cost. One more slip: turning weekly into monthly by multiplying by 4. $18 times 4 is $72, but a year has 52 weeks, not 48, so the real monthly average is $78. And no, this isn&#x27;t a stop-buying-coffee video. The calculator has no opinion on coffee. $78 a month can be a perfectly good line in a budget. It just has to be on the page. Six dollars doesn&#x27;t look like $936. And $4.99 a week isn&#x27;t $59.88 a year. It&#x27;s $259.48. That&#x27;s not a willpower problem. It&#x27;s a units problem. Quick recap: $1,500 a paycheck. 26 paychecks a year. $78 a month for a $6 coffee habit, and with streaming, $93 has a job.</p><p>[6:07] Number four is the bill that waits. Budgeting for beginners: a $480 bill, twice a year, is $80 a month. Not $40. The formula: bill, times bills per year, divided by 12. In our example, car insurance: $480 times 2 is $960. Divided by 12, $80. One $480 bill divided by 12 is just $40, so each bill arrives half-funded. Setting aside a monthly slice for a known bill is often called a sinking fund. Check the math: starting right after a bill, six $80 slices stack to $480 just as the next one shows up. Add a $60 yearly registration, $5 a month, and $120 a year for holiday gifts, $10 a month, and the total is $95 a month for bills that don&#x27;t come monthly. Then there are the costs nobody can schedule. In the Federal Reserve&#x27;s household survey for 2025, 59 percent of adults had at least one major unexpected expense in the prior 12 months. The most common: a major vehicle repair or replacement, for 30 percent of adults. Known bills get a monthly slice. Unknown ones are what emergency savings are for. A $480 bill isn&#x27;t a surprise. It&#x27;s on the calendar. It just never became $80 a month. Now $188 has a job.</p><p>[7:42] Last number. It&#x27;s the smallest one in the video. Zero. Zero-based budgeting: $3,000 comes in, $3,000 gets assigned, and $0 is left. That zero isn&#x27;t broke. The formula: take-home income, minus every assigned dollar, equals zero. In our hypothetical month: $2,100 for needs, $300 for savings, $600 for everything else. That&#x27;s all $3,000. Nothing left over, because nothing was left out. University of Florida Extension puts it this way: a zero-based budget assigns every dollar earned a purpose, whether it is for expenses or savings, so your ending balance always equals zero. Here&#x27;s our $3,000 in full. Needs: rent $1,050, utilities and phone $230, groceries $420, transportation $280, and a $120 minimum debt payment. That&#x27;s $2,100. Then the $600: $95 for the bills that aren&#x27;t monthly, $93 for the small regular charges, and $412 of flexible spending. And those two third-paycheck months? Each one gets the same treatment: $1,500 in, $1,500 assigned. And if groceries come in $20 under, that $20 gets a new job, so the month still lands on zero. And zero-based doesn&#x27;t care whether the plan lives in a notebook, a spreadsheet, or the back of a receipt. Zero left doesn&#x27;t mean zero saved. It means every dollar got a job before the month started. Five numbers: $1,500 take-home. 26 paychecks. $78 a month for a $6 coffee habit. $95 a month for bills that aren&#x27;t monthly. And zero, with every dollar assigned. Zero advice, though. Just a calculator. Subscribe for more financial math made simple.</p></div></details>
+</article>
+<div class="pager"><a href="167-5-Steps-to-Build-Memory-Retention-How-to-Learn-Once-and-Reme.html">← 5 Steps to Build Memory Retent</a><a href="169-Tech-News-Today-Dec-13-2026-GPT-6-3-Astra-Nvidia-Rents-Rubin.html">Tech News Today (Dec 13, 2026) →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
