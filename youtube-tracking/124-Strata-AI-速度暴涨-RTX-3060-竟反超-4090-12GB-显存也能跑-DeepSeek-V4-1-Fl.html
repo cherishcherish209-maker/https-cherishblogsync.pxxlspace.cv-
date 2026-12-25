@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strata AI 速度暴涨，RTX 3060 竟反超 4090？12GB 显存也能跑 DeepSeek-V4.1-Flash-1214，实测效果如何？| 零度解说 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Strata AI 速度暴涨，RTX 3060 竟反超 4090？12GB 显存也能跑 DeepSeek-V4.1-Flash-1214，实测效果如何？| 零度解说</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·零度解说</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ypnovfFX_As" title="Strata AI 速度暴涨，RTX 3060 竟反超 4090？12GB 显存也能跑 DeepSeek-V4.1-Flash-1214，实测效果如何？| 零度解说" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ypnovfFX_As" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期《零度解说》聚焦 Strata AI 的速度表现，实测 RTX 3060 是否真能反超 RTX 4090，以及 12GB 显存运行 DeepSeek-V4.1-Flash-1214 的实际效果。简介主要提供 Strata 与模型下载、Locmodel 一键部署工具等链接，未披露具体速度或测试结论，想确认表现需观看视频实测。</p>
+<h2>要点</h2>
+<ul>
+<li>主题为 Strata AI 速度提升及本地运行实测</li>
+<li>核心悬念：RTX 3060 是否能反超 RTX 4090</li>
+<li>测试场景：12GB 显存运行 DeepSeek-V4.1-Flash-1214</li>
+<li>简介附 Strata 及模型下载链接和 Locmodel 一键部署工具入口</li>
+<li>简介未给出具体帧率、生成速度或效果数据</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7812 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）；官方字幕3次失败：无官方字幕轨道 | 无官方字幕轨道 | 无官方字幕轨道】</p><p>[00:00] 大家好</p><p>[00:01] 这里是人度解说</p><p>[00:02] 就在昨晚</p><p>[00:03] 主角的最新版本正式发布</p><p>[00:05] 这次更新带来一个相当炸力的信息</p><p>[00:08] 就紧续12级显存</p><p>[00:10] 就来运行DPC的V4.1 Flash</p><p>[00:12] 幽黄幽石开源大模型</p><p>[00:13] 但真正让我感到不可思议的还不是这个</p><p>[00:16] 而是官方公布了这场性能对比票</p><p>[00:18] 估计很多人都不敢相信</p><p>[00:20] 一张12级显存的RT-2060</p><p>[00:23] 特地速度竟然达到了每秒37的头盖</p><p>[00:25] 而4090居然只有25的头盖</p><p>[00:28] 也就是说</p><p>[00:29] 一张基本美元的RT-3060</p><p>[00:31] 速度竟然比4090快了将近一半左右</p><p>[00:34] 这到底是怎么做的</p><p>[00:35] 是RT-203060真的逆袭了</p><p>[00:37] 还得说这份信能绑到背后另有玄机</p><p>[00:40] 今天我们竟然安装下最新版本的Gigade</p><p>[00:42] 来实际部署下这个DPC的V4.1 Flash</p><p>[00:44] 1114</p><p>[00:45] 亲自测试下</p><p>[00:47] 看看这场性能对比图</p><p>[00:48] 到底有多少可信度</p><p>[00:50] 现在我们需要切换到这台3060的地毯上</p><p>[00:52] 来进行本地部署实测试</p><p>[00:54] 好 在开始之前</p><p>[00:55] 首先我们需要打到0的膜上这边的软件</p><p>[00:58] 链接我放在视频下方</p><p>[00:59] 打开以后叫我下拉</p><p>[01:01] 上面用不接所需的群幕资料</p><p>[01:02] 首先第一步</p><p>[01:03] 如果你之前没安装过这个Street的这款软件的话</p><p>[01:06] 那么你可以第一切往打开它</p><p>[01:08] 打开以后</p><p>[01:09] 拿下它最新版本</p><p>[01:11] 目前最新版本是0.2.411的版本</p><p>[01:13] 打开它</p><p>[01:14] 打开以后来叫我下拉</p><p>[01:15] 按底部</p><p>[01:16] 在下方这边看到</p><p>[01:17] 它上面有着Windows版本</p><p>[01:19] 还有Minecraft 0.6版本都是有的</p><p>[01:21] 都是根子情况选择就可以了</p><p>[01:23] 如果是Windows的地囊的话</p><p>[01:24] 那选择这个就可以了</p><p>[01:26] 我们给偷下来</p><p>[01:29] 下载好以后</p><p>[01:30] 让这打开来进行安装</p><p>[01:31] 因为我之前已经安装过了</p><p>[01:32] 所以这我就不再重复安装了</p><p>[01:34] 但如果你这些是通过这款Local Model</p><p>[01:36] 来加载这个Street的推力引擎的话</p><p>[01:38] 那么同样建议给它升级安装一下</p><p>[01:40] 给它升级的最新版本</p><p>[01:41] 目前只有Way3.9这个版本</p><p>[01:43] 它是支持最新版本有一个推力引擎的</p><p>[01:45] 我们先拿官方版来做测试</p><p>[01:47] 因为我之前已经安装过这款</p><p>[01:49] Street的推力引擎了</p><p>[01:50] 然后现在我只需要给它进行升级下就可以了</p><p>[01:53] 如果你这些已经安装过旧版本的话</p><p>[01:54] 那么也是一样的</p><p>[01:55] 下面有更多</p><p>[01:57] 打开以后</p><p>[01:58] 第三方有个设置</p><p>[02:00] 进入以后第三方有个关于</p><p>[02:02] 就这一了</p><p>[02:02] 我们目前安装的是旧版本</p><p>[02:04] 拿下来进行升级下</p><p>[02:05] 我们地下方有个减渣更新</p><p>[02:07] 之后它上方会显示有可不更新了</p><p>[02:10] 让我们进行升级下</p><p>[02:11] 点击更新就可以了</p><p>[02:13] 它这种会把这个推力引擎升级的最新版本</p><p>[02:15] 下载更新以后</p><p>[02:16] 它会重新开始重新安装</p><p>[02:18] 我们稍等一会</p><p>[02:19] 更新完成以后没看的</p><p>[02:21] 目前最新版本是这个Wayi.411的版本</p><p>[02:24] 就这版本了</p><p>[02:25] 拿下来先按着下模型</p><p>[02:26] 下面有一个位加载模型</p><p>[02:29] 打开以后</p><p>[02:30] 然后再上方选择模型</p><p>[02:32] 目前它已经识别到我单线调的硬件了</p><p>[02:34] 是3060 12G显示</p><p>[02:35] 然后内存是64GB</p><p>[02:37] 拿下来先在上方这里选择适合的模型</p><p>[02:39] 打开它</p><p>[02:40] 这里面找到最新的这个</p><p>[02:41] DBC的Wayi 4.1 Flash</p><p>[02:42] 1124是可云大模型</p><p>[02:44] 那么打开它</p><p>[02:45] 打开以后</p><p>[02:46] 我们点击里面的运气引导配置</p><p>[02:48] 进入以后</p><p>[02:49] 这里又发现一个非常大的问题</p><p>[02:51] 虽然它支持12G的显示</p><p>[02:53] 但是对于内存要求非常高</p><p>[02:54] 内存要求至少是96G的</p><p>[02:56] 我这台3060电脑根本就跑不动</p><p>[02:58] 哪怕我切换更少的上下文</p><p>[03:00] 也没有任何的改变</p><p>[03:01] 所以这就有一个非常大的硬伤</p><p>[03:03] 显存是够了</p><p>[03:04] 但是内存就在拖大腿了</p><p>[03:06] 所以下面只能使用另外一块软件</p><p>[03:08] 就通过Logo Modo已经加载</p><p>[03:09] 它的自制显存内存和硬盘加载的</p><p>[03:12] 肯定可以放进去</p><p>[03:13] 拿下来打开它</p><p>[03:14] 关往下载下</p><p>[03:15] 连接为放到视频下方</p><p>[03:16] 我再选择温度是版本</p><p>[03:17] 然后下个当中下来</p><p>[03:18] 好 下载好以后</p><p>[03:20] 拿下来打开去安装一下</p><p>[03:21] 把这个最新版本的Logo Modo</p><p>[03:23] 就这V3.9的版本来进行安装一下</p><p>[03:25] 这里没没没没安装就可以了</p><p>[03:28] 好 安装好以后</p><p>[03:29] 然后先打开左上方有个域形的学校</p><p>[03:31] 打开以后在底部这一边看它</p><p>[03:33] 它下方有个加速引擎</p><p>[03:34] 第二就是开源的直轿载推力引擎</p><p>[03:36] 然后下面给它进行安装一下</p><p>[03:38] 这个安装过程改变了时间</p><p>[03:39] 到时候之间那些等待下</p><p>[03:40] 好 安装好以后</p><p>[03:42] 这什么看它在下方有个下载</p><p>[03:43] 直轿载作用模型</p><p>[03:45] 这什么看它里面有个最新的</p><p>[03:47] DBS的V4.1 Flash模型</p><p>[03:48] 第一是QE S亮滑板</p><p>[03:50] 它总共是200x4G</p><p>[03:52] 需要显存的话12G起</p><p>[03:54] 但它需要内窗是96G以上</p><p>[03:56] 然后第二是QEM</p><p>[03:57] 总共是241G</p><p>[03:59] 这里需要16G显存</p><p>[04:00] 内存的话需要128G</p><p>[04:02] 第三个是Qi的</p><p>[04:03] 这个整体会更好</p><p>[04:04] 当然显存至少是14G比它</p><p>[04:06] 进行是128G以上的内窗</p><p>[04:08] 所以如果你不在乎速度的话</p><p>[04:10] 那么你上面有个下载比运行</p><p>[04:11] 来进行强行运行</p><p>[04:12] 这个下载过程关键需要点时间了</p><p>[04:14] 到时候之间那些等待下</p><p>[04:16] 好 当它下载完成以后</p><p>[04:17] 就可以使用了</p><p>[04:18] 然后下面点击运行</p><p>[04:20] 接着启动一下模型</p><p>[04:21] 在上方这里选择DBS的V4.1 Flash</p><p>[04:23] QE亮滑板本</p><p>[04:24] 总共是97G</p><p>[04:26] 在落后以后你们先来试一下</p><p>[04:28] 先来测试一下速度怎么样</p><p>[04:29] 我先让它自我介绍一下</p><p>[04:31] 大家看一下没问题的</p><p>[04:32] 确实实在解写的时候也可以跑</p><p>[04:34] 目前的速度大概是每秒7个TOKER</p><p>[04:36] 我当前的内窗是不够的</p><p>[04:37] 是在路上硬盘里的</p><p>[04:39] 现在我们先来测试一个比较简单的</p><p>[04:41] 就通过还是危机动画</p><p>[04:42] 来掩饰一只提虎在旗子形式</p><p>[04:45] 它现在开始了</p><p>[04:46] 目前的TOKER的速度大概是</p><p>[04:48] 每秒17个左右</p><p>[04:49] 它已经开始写单了</p><p>[04:50] 这个过程就快速跳过了</p><p>[04:52] 否则它浪费时间了</p><p>[04:53] 当它完成以后</p><p>[04:55] 先来打看一下</p><p>[04:56] 来看效果怎么样</p><p>[04:57] 我们先做点画像</p><p>[04:58] 我们一看的</p><p>[04:59] 像这个提虎的身体</p><p>[05:00] 翅膀和双腿都在协调运动</p><p>[05:03] 自行车的链子</p><p>[05:04] 车轮也在同步撞动</p><p>[05:06] 像这关节处的鞋接也是比较流畅的</p><p>[05:09] 没有明显的机械感</p><p>[05:10] 整个画面是通文还是危机来实现的</p><p>[05:12] 一事情搞定</p><p>[05:13] 还是可以的</p><p>[05:14] 并没有出错</p><p>[05:15] 当然12G显存的速度比较慢</p><p>[05:17] 如果想获得更快的速度的话</p><p>[05:18] 那些我们可以更换硬件</p><p>[05:20] 把显存的内存都加上去</p><p>[05:21] 那现在我换一台电脑</p><p>[05:23] 现在我让它执行更复杂的任务</p><p>[05:24] 就通过更详细的提词</p><p>[05:26] 让它帮我编写一个</p><p>[05:27] 高质量的直升机设计游戏</p><p>[05:29] 因为对本地科学大模型来说</p><p>[05:31] 如果想要输出效果好的话</p><p>[05:33] 那么这个提词必须打磨好</p><p>[05:35] 好在它输出的过程中</p><p>[05:36] 如果你需要外出离开</p><p>[05:38] 那么你可以在手机上</p><p>[05:39] 进行实试查看过程</p><p>[05:40] 现地左侧有一个手机按钮</p><p>[05:42] 打开以后</p><p>[05:43] 就可以通过手机</p><p>[05:44] 来进遥控家里的这台电脑</p><p>[05:47] 我们先客气它</p><p>[05:48] 打开以后</p><p>[05:49] 它上方会重生成一个对极的二维码</p><p>[05:51] 先不只通过手机</p><p>[05:53] 来扯一下二维码</p><p>[05:54] 就能直接对极上</p><p>[05:55] 这样即使我们在外面或者离开</p><p>[05:57] 也都可以实读查看这个任务过程</p><p>[05:59] 或者是遥控家里的这台电脑</p><p>[06:01] 也就意味着即使我们在外面</p><p>[06:03] 通过手机</p><p>[06:04] 就可以以为真调入家里的</p><p>[06:05] 这个Logan Modo里上的模型</p><p>[06:07] 来进行直升任务</p><p>[06:08] 这样就比较方便了</p><p>[06:09] 好当它完成以后</p><p>[06:10] 来先来看效果</p><p>[06:11] 叫什么黄火烈音</p><p>[06:13] 我们先来试一下</p><p>[06:16] 可以</p><p>[06:18] 这个设计反过来的语触</p><p>[06:22] 对方直接在哪里</p><p>[06:23] 在这里</p><p>[06:37] 这个游戏是可以正常玩的</p><p>[06:50] 当然肯定有人会问</p><p>[06:51] 能不能通过这个世界的跑着粤粤模型</p><p>[06:54] 因为这个世界它只能跑</p><p>[06:55] 特定的装俗模型</p><p>[06:57] 所以说如果想跑着粤粤模型的话</p><p>[06:59] 那肯定是不行的</p><p>[07:00] 但是也可以通过Logan Modo</p><p>[07:01] 来加载粤粤模型</p><p>[07:02] 就要加载粤粤的DPC的Waysting Flash</p><p>[07:05] 要有使粤粤模型也是可以的</p><p>[07:07] 倒身打在铁子</p><p>[07:08] 来把这上方的粤粤模型倒下来就可以了</p><p>[07:10] 倒身把这个地址盖出来</p><p>[07:12] 盖好以后</p><p>[07:13] 来回到Logan Modo里</p><p>[07:14] 拿下底组上方有个模型</p><p>[07:16] 打开以后</p><p>[07:17] 那边的上方有个Hacking Faze</p><p>[07:18] 把负责Hacking Home丢进来</p><p>[07:19] 接收组下载就可以了</p><p>[07:21] 只要能内存是6月4季或更高的</p><p>[07:23] 就可以本地跑起来</p><p>[07:25] 到时候你至于下载安装就可以了</p><p>[07:26] 当然这里需要注意一下的是</p><p>[07:28] 如果你不在海外的话</p><p>[07:29] 能不能之前解决外往环境</p><p>[07:31] 或者你可以在Hacking Faze下载好模型以后</p><p>[07:33] 通过上方导入按钮</p><p>[07:34] 来导入本地模型就可以了</p><p>[07:36] 接下来测试一下</p><p>[07:37] 现在我们就通过Logan Modo上这个Agent</p><p>[07:39] 来调用这个DBC的V4.1 Flash</p><p>[07:41] URI-124模型</p><p>[07:42] 接下来我们创建一个工作文件夹</p><p>[07:44] 打开以后</p><p>[07:45] 然后再在桌面上</p><p>[07:46] 来先建一个工作文件夹</p><p>[07:48] 选择命名一下</p><p>[07:49] 选择命名好以后</p><p>[07:50] 选择它</p><p>[07:51] 选择以后</p><p>[07:52] 拿下把速度更详细的提示</p><p>[07:54] 让它重新生成一个</p><p>[07:55] 超逼真的FPS设计游戏</p><p>[07:57] 这个提示我也会放到联络博士</p><p>[07:59] 需要花开自己的货取</p><p>[08:01] 它先开始了</p><p>[08:02] 稍等一会</p><p>[08:03] 这个过程我就快速跳过了</p><p>[08:05] 因为这个提示非常详细</p><p>[08:06] 这个游戏代码过程</p><p>[08:08] 应该需要半个小时</p><p>[08:09] 好过了将近半个小时</p><p>[08:11] 它相应终于完成了</p><p>[08:12] 来先打开看一下</p><p>[08:13] 先不直接打开它</p><p>[08:14] 好进入以后也没看到</p><p>[08:15] 这个就是它当前写入</p><p>[08:17] 工作文件哪里的一个游戏代码了</p><p>[08:18] 然后先打开启动文件</p><p>[08:20] 打开也没看到</p><p>[08:21] 它是可以正常打开的</p><p>[08:22] 然后先不最大画一下</p><p>[08:23] 先不要试一下</p><p>[08:25] 打开以后是可以正常打开的</p><p>[08:26] 打开这个游戏</p><p>[08:28] 说句实在话</p><p>[08:29] 打开游戏那一刻</p><p>[08:30] 我真的有点怀疑</p><p>[08:31] 是不是搞错了</p><p>[08:32] 这真的是Demons X写出来了吗</p><p>[08:34] 这整个游戏场景</p><p>[08:35] 无论是建筑的纹理</p><p>[08:37] 玩具的观音</p><p>[08:38] 还是枪械的建模</p><p>[08:39] 都比我预想的要精致很多</p><p>[08:41] 不过最大我惊喜的是</p><p>[08:43] 还是它的设计手感</p><p>[08:44] 这种开枪时的震动</p><p>[08:46] 枪口的火光</p><p>[08:47] 还要只当机动物体以后</p><p>[08:48] 进击的效果</p><p>[08:49] 再配合战队音效</p><p>[08:50] 打击感相当道理</p><p>[08:52] 我现在切换把武器</p><p>[08:53] 来试一下这个效果</p><p>[08:54] 也是相当可以啊</p><p>[08:56] 设计手感非常不错</p><p>[08:57] 几乎可以媲美</p><p>[08:58] 三月级的效果了</p><p>[08:59] 还先不再试一下手的效果</p><p>[09:01] 这效果可以啊</p><p>[09:03] 这火焰</p><p>[09:04] 浓液</p><p>[09:05] 碎片</p><p>[09:06] 还整个画面的震动</p><p>[09:07] 细节出力的非常不错</p><p>[09:09] 而且里面敌人还会</p><p>[09:10] 主动追击和攻击</p><p>[09:11] 也许也有完整的生命值</p><p>[09:13] 大药</p><p>[09:14] 和纪分系统</p><p>[09:15] 要知道这节奖是通过</p><p>[09:16] 一段几百字的提示词</p><p>[09:17] 就可以让这个Deep SIG</p><p>[09:18] 升成一个非常精美的</p><p>[09:20] 玩游戏</p><p>[09:21] 就这次词彻表现了</p><p>[09:23] 它的编程能力</p><p>[09:24] 确实有点让我</p><p>[09:25] 光目相看了</p><p>[09:26] 当然测试游戏代码</p><p>[09:27] 只是其中的一个部分</p><p>[09:28] 我们还可以测试</p><p>[09:29] 更复杂的项目</p><p>[09:30] 比如现在我让它帮我编写一个</p><p>[09:32] 全自动的视频音频编辑器</p><p>[09:34] 这个对于口播视频的博主来说</p><p>[09:36] 是非常实用的</p><p>[09:37] 因为我们平时录制视频的时候</p><p>[09:38] 口播内容不是一式性就搞定的</p><p>[09:40] 很多时候我们会说错</p><p>[09:42] 或者出现仿佛的音频内容</p><p>[09:44] 这在后期剪辑视频的时候</p><p>[09:46] 这些我们是全手动编辑的</p><p>[09:47] 非常消耗时间</p><p>[09:48] 但是现在</p><p>[09:49] 我让这个AI帮我编写一个</p><p>[09:51] 根据音频内容</p><p>[09:52] 进行全自动出现视频的工具</p><p>[09:54] 它也来一式性搞定</p><p>[09:55] 直接帮我编写</p><p>[09:56] 生成出一个</p><p>[09:57] 全自动的视频出现工具</p><p>[09:59] 等到视频以后</p><p>[10:00] 就可以自动剪辑</p><p>[10:01] 自动删除出错</p><p>[10:02] 重复的口播内容</p><p>[10:03] 这样可以大大减少</p><p>[10:04] 我们后期视频的剪辑时间</p><p>[10:06] 所以说有了AI以后</p><p>[10:07] 很多软件都可以直接</p><p>[10:08] 让它帮你编写</p><p>[10:09] 当然晚上也有很多用户</p><p>[10:11] 通过使用这个最新的</p><p>[10:12] Deep City V4.1 Flash</p><p>[10:14] 要按钥匙来做测试</p><p>[10:15] 尤其是使用极其模糊的极致词</p><p>[10:17] 直接用出的GS手搓一座</p><p>[10:19] 3D海岛</p><p>[10:20] 但周园循环</p><p>[10:21] 6个机位</p><p>[10:22] 还有自打海辣</p><p>[10:23] 还有欧洲音效</p><p>[10:24] 效果相当不错</p><p>[10:25] 命中宝座力高达99%</p><p>[10:27] 还有像这个</p><p>[10:28] 这个也是有Deep City V4.1 Flash</p><p>[10:30] 1214生成的3D提湖旗子型车动画</p><p>[10:33] 效果相当可以</p><p>[10:34] 感觉至少有GPT6.1说的水平</p><p>[10:36] 还有这个时辈案例更有</p><p>[10:38] 没有水平MCP</p><p>[10:39] 没有外部3D支撑</p><p>[10:41] 零喻式配置</p><p>[10:42] 只去通过一条提示</p><p>[10:43] 存单把生成一个</p><p>[10:44] 完整的Blend工程文件</p><p>[10:46] 重灵手搓出</p><p>[10:47] 指环网里的经典场景</p><p>[10:49] 当然晚上也有失败的案例</p><p>[10:51] 这个就需要大家自局判断</p><p>[10:52] 去实测</p><p>[10:53] 到底是螺子是马</p><p>[10:54] 拉出来666变质</p><p>[10:56] 今天视频所用的全部资料</p><p>[10:58] 他们下载链接</p><p>[10:59] 我都放在视频下方的摩扎</p></div></details>
+</article>
+<div class="pager"><a href="123-圣诞抽奖-5个海外虚拟卡免费开卡名额-欧洲万事达卡支持ChatGPT-Apple-Pay-美元手续费仅1-MuseWal.html">← 🎄圣诞抽奖！5个海外虚拟卡免费开卡名额！欧洲万事达卡支持Ch</a><a href="125-racknerd-VPS流量翻倍与ipv6地址申请2026年双十二美国VPS包年仅-12-88大带宽1Gbps带宽超高性.html">racknerd VPS流量翻倍与ipv6地址申请2026年 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

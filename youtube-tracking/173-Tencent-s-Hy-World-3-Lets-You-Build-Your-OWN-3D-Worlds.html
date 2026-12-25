@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tencent’s Hy World 3 Lets You Build Your OWN 3D Worlds! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Tencent’s Hy World 3 Lets You Build Your OWN 3D Worlds!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/BNoODbx9pzY" title="Tencent’s Hy World 3 Lets You Build Your OWN 3D Worlds!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=BNoODbx9pzY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍腾讯 Hy World 3：输入文字、单图、多图或全景图，即可生成可探索、可编辑的完整 3D 空间，而非只能看一个角度的平面图或单个物体，并拆解了其生成、重建和物件编辑流程。看点包括腾讯用它制作的 5 个可玩演示，以及其自测评分虽领先、但 3D 形体仍未达到“可用线”的提醒，因此作者认为它目前更适合创意探索、初步草稿和学习。</p>
+<h2>要点</h2>
+<ul>
+<li>四种输入方式为文字描述、单张图片、多张图片和全景图；生成后可移动相机从不同角度查看同一空间，避免重新生成图片时房间布局发生变化。</li>
+<li>系统分为三部分：生成器先制作 8K 环绕图，并通过追踪相机位置保持场景一致性，腾讯称数百帧后仍能识别原位置；重建器用 Gaussian splatting 将多视角画面转为 3D 并减少模糊与阴影问题；Composer 则分离物件，经 HY3D 建立带表面纹理的 mesh，再由代码代理从多角度校准位置，物件可在 Blender 中单独移动。</li>
+<li>还支持用简单方块进行 white box 布局规划、由 AI 代理协助规划，以及将多个场景合并成更大的世界；作者认为可用于游戏关卡雏形、视频运镜规划和 3D 设计学习。</li>
+<li>腾讯展示了 5 个可玩演示，包括石质地牢探索开箱、大型 Boss 战、第一人称射击、魔法战斗和策略角色扮演游戏；其中 Hy World 3 负责场所、HY3D 负责物件、HY4 负责编写移动、战斗和使用工具的代码。</li>
+<li>腾讯邀请有游戏美术经验者按 1–5 分评测，Hy World 3 总分约 3.1，高于其 2.1 版和 World Labs 的 Marble 1.1 plus（均约 2.7）及 Lyra 2.0（1.5），但作者提醒这是厂商自测，需等待外部验证；其外观、探索和指令遵循超过 3 分“可用线”，3D 形体本身却只有约 2.7，可能出现扭曲。试用需登录且次数有限，作者也无法确认报告中的全部功能都已在网页版上线，且未找到该模型下载链接。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8333 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（BNoODbx9pzY.ar-orig.json3），第1次尝试成功】</p><p>[00:00] تتيح لك أداة HiWorld 3 من شركة Tencent</p><p>[00:02] بناء عوالمك ثلاثية الأبعاد الخاصة. كل</p><p>[00:04] صورة يتم إنشاؤها بالذكاء الاصطناعي لغرفة</p><p>[00:06] ما بها نفس المشكلة. لا يمكنك تحريك</p><p>[00:09] الكرسي. لا يمكنك المشي خلف الأريكة. إنها</p><p>[00:11] مجرد صورة مسطحة. إذًا ماذا يحدث عندما</p><p>[00:14] تتحول تلك الصورة إلى مكان حقيقي؟ اليوم،</p><p>[00:17] نستعرض HiWorld 3 من Tencent. أنت تقدم</p><p>[00:19] لها كلمات أو صورة. وهي تمنحك عالماً</p><p>[00:21] ثلاثي الأبعاد يمكنك استكشافه وتعديله.</p><p>[00:24] سأريك كيف تعمل، وكيف يتحرك ذلك الكرسي</p><p>[00:27] فعلياً، وما بنته Tencent باستخدامها.</p><p>[00:29] ابقَ معنا لمعرفة نتائج الاختبار، لأن</p><p>[00:32] إحداها بمثابة تحذير، وقد جاءت من فريق</p><p>[00:34] Tencent نفسه. لنبدأ ببساطة. ما هذا الشيء</p><p>[00:37] ؟ معظم أدوات الصور بالذكاء الاصطناعي</p><p>[00:39] تمنحك زاوية رؤية واحدة فقط. أنت ترى</p><p>[00:41] واجهة الغرفة، وهذا كل شيء. لا يوجد شيء</p><p>[00:44] خلف الكاميرا. أدوات ذكاء اصطناعي أخرى</p><p>[00:46] تصنع جسماً واحداً ثلاثي الأبعاد، مثل</p><p>[00:49] أريكة أو مصباح أو سيف. هذا مفيد، لكن</p><p>[00:52] الأريكة وحدها لا تشكل غرفة. تقوم HiWorld</p><p>[00:55] 3 ببناء المساحة بأكملها، الغرفة والأريكة</p><p>[00:58] والجزء الذي يقع خلف الأريكة. لديك أربع</p><p>[01:01] طرق للبدء. يمكنك كتابة وصف نصي. يمكنك</p><p>[01:04] استخدام صورة واحدة. يمكنك استخدام بضع</p><p>[01:07] صور، أو استخدام صورة بانورامية، وهي</p><p>[01:10] الصور التي تحيط بك من كل جانب. تتضمن</p><p>[01:12] أمثلة Tencent قرية خيالية، ومنزلاً</p><p>[01:15] جبلياً عند الغسق، وأطلالاً قديمة في وادٍ</p><p>[01:18] . في العروض التوضيحية، تمشي شخصية عبر</p><p>[01:20] المشهد، وتراه من زوايا جديدة أثناء</p><p>[01:23] تحركها. وهنا يكمن سبب أهمية ذلك. مع صورة</p><p>[01:26] ذكاء اصطناعي عادية، تختار زاوية واحدة</p><p>[01:28] وتنتهي المهمة. إذا أردت زاوية أخرى، عليك</p><p>[01:30] الطلب مجدداً، وغالباً ما تحصل على غرفة</p><p>[01:33] مختلفة. المصباح يتحرك. النافذة تختفي. مع</p><p>[01:36] مشهد ثلاثي الأبعاد، تبقى الغرفة هي نفس</p><p>[01:39] الغرفة. أنت فقط تقوم بتحريك الكاميرا.</p><p>[01:41] لذا يمكنك تجربة 10 زوايا لمكان واحد</p><p>[01:44] بدلاً من الحصول على 10 أماكن مختلفة.</p><p>[01:47] هذا هو الإصدار الثالث. تقول Tencent إن</p><p>[01:50] هناك ثلاثة أشياء تحسنت. التفاصيل أكثر</p><p>[01:53] دقة، والمساحات أكبر، والتحرير أكثر مرونة</p><p>[01:56] . النقطة الأخيرة هي الأهم. إذا لم تتمكن</p><p>[01:59] من تغيير عالمك، فأنت عالق بما قدمه لك</p><p>[02:01] الذكاء الاصطناعي. أما إذا تمكنت من</p><p>[02:04] تغييره، فلديك نقطة انطلاق. حسناً، لنلقِ</p><p>[02:06] نظرة على ما تحت الغطاء. هناك ثلاثة أجزاء</p><p>[02:09] . جزء يتخيل العالم، وجزء يبنيه، وجزء</p><p>[02:13] يعدله.</p><p>[02:14] الجزء الأول يسمى المُوَلِّد. يبدأ بصنع</p><p>[02:17] صورة عملاقة تحيط بك من جميع الجهات. تلك</p><p>[02:20] الصورة بدقة 8K، لذا فهي مليئة بالتفاصيل</p><p>[02:24] . لكن هذا حجم الصورة فقط، وليس كل ما</p><p>[02:26] تراه لاحقاً. ثم تقوم بإنشاء مشاهد جديدة</p><p>[02:29] . وهنا غالباً ما تواجه الذكاء الاصطناعي</p><p>[02:31] مشكلة. تنظر إلى باب، تلتفت بعيداً، تعود</p><p>[02:34] لتنظر إليه، فتجد الباب قد تغير. لدى &quot;</p><p>[02:37] تنسنت&quot; حل لهذه المشكلة. عادةً ما تتبع</p><p>[02:40] نماذج الفيديو مسار الزمن. بينما يتتبع &quot;</p><p>[02:43] HiWorld 3&quot; مكان الكاميرا بدلاً من ذلك.</p><p>[02:45] لذا عندما تعود الكاميرا إلى نقطة ما،</p><p>[02:47] يمكن للنموذج التعرف عليها. تقول &quot;تنسنت&quot;</p><p>[02:50] إن ذلك يعمل حتى بعد مئات الإطارات. الجزء</p><p>[02:53] الثاني هو المُعيد للبناء. إنه يأخذ كل</p><p>[02:56] تلك المشاهد ويحولها إلى ثلاثية أبعاد</p><p>[02:58] حقيقية. يستخدم تقنية تسمى &quot;التناثر</p><p>[03:01] الغاوسي&quot;(Gaussian splatting). تخيل</p><p>[03:03] مشهداً مكوناً من الكثير من بقع الألوان</p><p>[03:05] الناعمة الصغيرة.</p><p>[03:07] تظهر النسخة الأولى من المشهد في تمريرة</p><p>[03:09] واحدة فقط. توقف سريع قبل أن أريكم الجزء</p><p>[03:12] التالي. إذا كنت ترغب في إتقان أدوات</p><p>[03:14] الذكاء الاصطناعي مثل هذه، انضم إلينا في</p><p>[03:17] AI Profit Boardroom. لدينا خارطة طريق</p><p>[03:19] لمدة 30 يوماً تأخذك في تعلم الذكاء</p><p>[03:21] الاصطناعي خطوة بخطوة، حتى لا تضطر لتخمين</p><p>[03:23] الخطوة التالية. تحصل أيضاً على أربع</p><p>[03:26] مكالمات تدريبية كل أسبوع. لنفترض أنك</p><p>[03:29] تجرب &quot;HiWorld 3&quot; وظهر مشهدك بشكل خاطئ.</p><p>[03:31] اطرح المشكلة في مكالمة، واسأل سؤالك،</p><p>[03:34] واحصل على المساعدة لمعرفة الخطوة التالية</p><p>[03:36] . لقد رأيت للتو ما يمكن لهذه الأداة</p><p>[03:38] القيام به. الآن تعال وتعلم كيفية</p><p>[03:40] استخدامها. الرابط في الوصف أو اذهب إلى</p><p>[03:43] aiprofitboardroom.com. بعد ذلك، تقوم &quot;</p><p>[03:45] تنسنت&quot; بتنقيته. إنه يتحقق من المشهد</p><p>[03:48] مقابل صور بانورامية مستعادة، مما يساعد</p><p>[03:50] في تقليل الضبابية والظلال. الآن أصبح</p><p>[03:53] لديك عالم، لكن تلك البقع كلها متداخلة</p><p>[03:55] معاً. فكيف يمكنك الحصول على الكرسي فقط؟</p><p>[03:58] هذا هو الجزء الثالث. يُسمى &quot;المُركِّب&quot;(</p><p>[04:01] Composer). أولاً، يقوم بفصل الكائنات عن</p><p>[04:04] الخلفية. بعد ذلك، تتدخل أداة HY3D. هذه</p><p>[04:08] أداة &quot;تنسنت&quot; لصناعة كائنات ثلاثية</p><p>[04:10] الأبعاد. إنها تبني نسخة صلبة ومناسبة لكل</p><p>[04:13] كائن مع سطحه وملمسه الخاص. يُسمى ذلك</p><p>[04:17] بالشبكة (Mesh). ثم يتولى الأمر وكيل</p><p>[04:19] برمجي. هذا ذكاء اصطناعي ينجز المهام عن</p><p>[04:22] طريق كتابة وتشغيل الأكواد. إنه يتحقق من</p><p>[04:25] مكان كل كائن من زوايا متعددة ويعدل موضعه</p><p>[04:28] . وبعد ذلك يمكنك فتحه في برنامج &quot;</p><p>[04:31] Blender&quot;. إنه برنامج ثلاثي أبعاد مجاني.</p><p>[04:34] أصبح الكرسي الآن كائناً مستقلاً، لذا</p><p>[04:36] يمكنك النقر عليه وتحريكه، بينما يبقى</p><p>[04:38] باقي الغرفة في مكانه. يمكنك أيضاً تخطيط</p><p>[04:41] التصميم مسبقاً. يُسمى ذلك الصندوق الأبيض</p><p>[04:44] (White box). تأخذ أشكالاً بسيطة وعادية</p><p>[04:46] وتستخدمها لتحديد المساحة. هذا الصندوق هو</p><p>[04:50] السرير. هذا الصندوق هو الطاولة. ثم</p><p>[04:52] يستخدم النموذج تصميمك لتوجيه المشهد الذي</p><p>[04:55] ينشئه. تقول Tencent إن بإمكان وكيل ذكاء</p><p>[04:58] اصطناعي مساعدتك في التخطيط، ويمكنك دمج</p><p>[05:00] عدة مشاهد في عالم أكبر. إذًا، من يمكنه</p><p>[05:03] استخدام هذا؟ إذا كنت تصمم ألعاباً، يمكنك</p><p>[05:06] تخطيط مستوى مبدئي واستكشافه في وقت مبكر</p><p>[05:08] . إذا كنت تصنع مقاطع فيديو، يمكنك</p><p>[05:10] التخطيط لحركات الكاميرا داخل المشهد.</p><p>[05:12] وإذا كنت تتعلم التصميم ثلاثي الأبعاد،</p><p>[05:15] يمكنك البدء بغرفة كاملة وتفكيكها. ما</p><p>[05:17] الذي بنته Tencent باستخدام هذه التقنية؟</p><p>[05:19] خمسة عروض توضيحية قابلة للعب. صمم</p><p>[05:22] Highworld 3 الأماكن. وصمم HY3D الأشياء</p><p>[05:25] لملء هذه الأماكن. بينما كتب نموذج HY4،</p><p>[05:28] وهو نموذج ذكاء اصطناعي آخر من Tencent،</p><p>[05:31] كود الحركة والقتال واستخدام الأدوات.</p><p>[05:34] تضعك إحدى التجارب في زنزانة حجرية حيث</p><p>[05:37] تستكشف وتفتح الصناديق. وهناك أيضاً معركة</p><p>[05:40] زعيم كبيرة، ولعبة تصويب من منظور الشخص</p><p>[05:43] الأول، ولعبة قتال سحري، ولعبة تقمص أدوار</p><p>[05:46] استراتيجية. تحتوي صفحة المشروع على رابط</p><p>[05:48] يمكنك من خلاله تجربتها بنفسك. حسناً، لقد</p><p>[05:51] وعدتكم بالنتائج والتحذير. طلبت Tencent</p><p>[05:54] من أشخاص لديهم خبرة في فنون الألعاب</p><p>[05:56] تقييم هذه العوالم من واحد إلى خمسة. حصل</p><p>[05:58] Highworld 3 على حوالي 3.1 كتقييم إجمالي</p><p>[06:02] . الإصدار السابق له، 2.1، حصل على 2.7.</p><p>[06:06] حصل Marble 1.1 plus من World Labs أيضاً</p><p>[06:09] على حوالي 2.7. بينما حصل Lyra 2.0 على</p><p>[06:13] 1.5. لذا جاء Highworld 3 في المركز الأول</p><p>[06:16] . لكن تذكروا، هذا اختبار أجرته Tencent</p><p>[06:18] على منتجها الخاص. أفضل انتظار اختبارات</p><p>[06:21] خارجية قبل اعتباره الأفضل. وإليكم</p><p>[06:23] التحذير. يحتوي مخطط Tencent على خط عند</p><p>[06:26] الرقم ثلاثة، ويسمونه خط &quot;القابلية</p><p>[06:28] للاستخدام&quot;. يتجاوز Highworld 3 هذا الخط</p><p>[06:31] من حيث المظهر، والاستكشاف، واتباع أوامرك</p><p>[06:34] . لكن بالنسبة للأشكال ثلاثية الأبعاد</p><p>[06:36] نفسها، فقد حصل على حوالي 2.7. وهذا تحت</p><p>[06:39] الخط. لذا، يمكن للمشهد أن يبدو رائعاً</p><p>[06:42] بينما يحتوي على أشكال مشوهة في جوهره.</p><p>[06:44] استخدمه للأفكار، والمسودات الأولية،</p><p>[06:47] والتعلم. لتجربته، اذهب إلى</p><p>[06:50] 3d.hunyuan.tencent.com/scene to 3D.</p><p>[06:53] ستحتاج إلى تسجيل الدخول أولاً. يشير</p><p>[06:56] الموقع أيضاً إلى أنك ستحصل على عدد محدود</p><p>[06:58] من المحاولات فقط. لا أستطيع أن أؤكد أن</p><p>[07:00] كل ميزة في التقرير موجودة في نسخة الويب</p><p>[07:02] اليوم. ولم أتمكن من العثور على رابط</p><p>[07:05] لتحميل نموذج Highworld 3 حتى الآن. لقد</p><p>[07:07] وفرت Tencent الإصدار 2.0 كمصدر مفتوح في</p><p>[07:09] أبريل الماضي. إليك كيف سأبدأ. اختر غرفة</p><p>[07:13] واحدة صغيرة. حدد نوع المكان. حدد أماكن</p><p>[07:16] وضع الأشياء الكبيرة. ثم تجول في المكان</p><p>[07:18] وتفحص الزوايا وخلفيات الأشياء. هذا مكان</p><p>[07:21] جيد للبحث عن الأخطاء. هناك فرصة متاحة</p><p>[07:24] الآن بينما لم يكتشف معظم أصحاب الأعمال</p><p>[07:27] هذا الأمر بعد. وهذه الفرصة لن تبقى متاحة</p><p>[07:30] إلى الأبد. لذا، إذا كنت ترغب في التفوق</p><p>[07:32] في تعلم أدوات مثل Highworld 3، انضم إلى</p><p>[07:35] AI Profit Boardroom. ستحصل على دروس</p><p>[07:37] يومية لتتمكن من المواكبة. ستحصل على أربع</p><p>[07:40] مكالمات تدريبية أسبوعياً لتتمكن من طرح</p><p>[07:42] الأسئلة عند مواجهة أي عائق. ستحصل على</p><p>[07:45] مكتبة أوامر برمجية لتبدأ منها بدلاً من</p><p>[07:47] صندوق فارغ. وستحصل على خريطة الأعضاء</p><p>[07:50] لتتمكن من العثور على أشخاص آخرين يتعلمون</p><p>[07:52] أيضاً. الرابط موجود في الوصف أو قم</p><p>[07:55] بزيارة aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="172-Epiture-官方定论-续费同价-12-年-首尔-1GB-KVM-跟进核实-VPS好价速递-EP-28.html">← Epiture 官方定论：续费同价 $12/年，首尔 1GB</a><a href="174-Claude-Opus-5-6-Sonnet-5-6-Build-and-Automate-Anything.html">Claude Opus 5.6 + Sonnet 5.6:  →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

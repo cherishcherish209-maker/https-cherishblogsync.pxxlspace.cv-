@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Opus 5.6 + Sonnet 5.6: Build and Automate Anything! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Claude Opus 5.6 + Sonnet 5.6: Build and Automate Anything!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/d_AF7ePBAS8" title="Claude Opus 5.6 + Sonnet 5.6: Build and Automate Anything!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=d_AF7ePBAS8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍同日发布的 Claude Opus 5.6 与 Sonnet 5.6，对比两者定位，帮助观众判断哪一款更适合自己的工作。视频还演示如何用普通文字生成可打印的 3D 模型，并介绍自动化用法，以及 Opus 5.6 在一项测试中落败的情况。</p>
+<h2>要点</h2>
+<ul>
+<li>Opus 5.6 主打更深入的阅读与更好的自我检查；Sonnet 5.6 被定位为日常工作的主力模型</li>
+<li>3D 演示包括文字生成可打印模型，以及 3D 益智游戏和城市建造示例</li>
+<li>实操部分讲解如何选择合适的模型与 effort 设置</li>
+<li>自动化部分涉及 computer use 与 Claude Duet</li>
+<li>包含 Opus 5.6 落败之处的现实检验，并说明谁可以使用这些模型</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9952 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（d_AF7ePBAS8.ar-orig.json3），第1次尝试成功】</p><p>[00:00] كلود أوبس 5.6 بلس سونيت 5.6. قم بالبناء</p><p>[00:04] والأتمتة لأي شيء. هل ما زلت تتحقق من كل</p><p>[00:07] تفصيلة صغيرة ينتجها ذكاؤك الاصطناعي؟</p><p>[00:09] ماذا لو أصبح أفضل في اكتشاف الأخطاء؟</p><p>[00:11] وليس نموذج ذكاء اصطناعي واحد، بل اثنان.</p><p>[00:14] لقد صدرا في نفس اليوم. إذا فاتك هذا،</p><p>[00:17] فأنت تعمل بالطريقة القديمة. اليوم، سأعرض</p><p>[00:19] لك ما الجديد، وكيف يعمل، ومن يمكنه</p><p>[00:22] استخدامه. هناك طريقة لتحويل كلماتك إلى</p><p>[00:24] كائن ثلاثي الأبعاد، وهناك اختبار واحد</p><p>[00:26] تفوق فيه النموذج الجديد الكبير. سأخبرك</p><p>[00:29] من الذي هزمه. إليك ما حدث. في 21 ديسمبر</p><p>[00:33] 2026، أطلقت أنثروبيك نموذجين جديدين في</p><p>[00:36] وقت واحد. أنثروبيك هي الشركة التي تصنع</p><p>[00:39] كلود. النموذج هو العقل الموجود داخل</p><p>[00:42] التطبيق. أنت تكتب، والنموذج يفكر، ثم</p><p>[00:45] يجيب. الأول هو كلود أوبس 5.6. هذا هو</p><p>[00:49] المفكر العميق. تستخدمه للمهام الكبيرة</p><p>[00:52] والصعبة ذات الخطوات الكثيرة. الثاني هو</p><p>[00:56] كلود سونيت 5.6. هذا هو عامل المهام</p><p>[00:59] اليومية. تستخدمه للأشياء التي تقوم بها</p><p>[01:01] مراراً وتكراراً. فكر في الأمر وكأنه مطبخ</p><p>[01:04] . أوبس مخصص لكعكة الزفاف العملاقة. سونيت</p><p>[01:07] مخصص لإعداد الغداء كل يوم. أنت بحاجة</p><p>[01:09] لكليهما. عليك فقط معرفة أيهما تختار. إذن</p><p>[01:11] ، ما الذي يمكن أن تتوقعه؟ لنبدأ مع أوبس</p><p>[01:14] . تقول أنثروبيك إن أوبس 5.6 يقرأ مصادرك</p><p>[01:17] بشكل أعمق. كما أنه يقوم بالمزيد للتحقق</p><p>[01:20] من عمله الخاص. هذا مهم لأن أسوأ أنواع</p><p>[01:23] الإجابات هي التي تبدو صحيحة وهي ليست</p><p>[01:25] كذلك. كما أصبح أفضل في الرؤية. فكر في</p><p>[01:28] المخططات المزدحمة، والمستندات المكتظة،</p><p>[01:31] والأشكال، والمساحات. لذا إذا سلمته صفحة</p><p>[01:34] مليئة بالأرقام الصغيرة والمربعات، فيجب</p><p>[01:36] أن يقرأها بشكل أفضل من الإصدار السابق.</p><p>[01:38] وأصبح أقوى في بناء واجهات المواقع</p><p>[01:40] الإلكترونية. هذا هو الجزء الذي يراه</p><p>[01:42] الناس وينقرون عليه. إذن كيف قد يبدو ذلك</p><p>[01:45] بالنسبة لك؟ افترض أنك تريد صفحة بسيطة</p><p>[01:48] لعملك. تصفها، فيقوم كلود ببنائها. ثم</p><p>[01:50] تنظر إليها وتحدد ما تريد تغييره. اجعل</p><p>[01:53] الزر أكبر. انقل هذا الجزء إلى الأعلى.</p><p>[01:55] تستمر في ذلك حتى يبدو الأمر صحيحاً.</p><p>[01:58] حسناً، الآن سونيت 5.6. لا تتجاهل هذا</p><p>[02:01] النموذج. في معظم يومك، قد يكون هذا هو</p><p>[02:03] الذي تستخدمه أكثر. تقول أنثروبيك إنه</p><p>[02:06] أذكى بكثير من سونيت 5.5. كما أنه أكثر</p><p>[02:09] اعتمادية عندما يكون هناك كومة كبيرة من</p><p>[02:11] العمل. ووجد المختبرون الأوائل أن إجاباته</p><p>[02:14] اليومية أكثر وضوحاً وأسهل في القراءة.</p><p>[02:16] إذن، أين يتناسب سونيت؟ فكر في التحقق من</p><p>[02:19] صناديق البريد، ومراجعة جداول البيانات،</p><p>[02:22] وكتابة التقارير، ومراجعة المستندات،</p><p>[02:24] وإصلاح الأخطاء البرمجية. هذه هي المهام</p><p>[02:27] التي تستهلك وقت ظهيرتك. كما أصبح أفضل في</p><p>[02:30] إصلاحات التصميم. في اختبارات Anthropic</p><p>[02:33] الخاصة، قام بإصلاح أخطاء تصميم أكثر</p><p>[02:36] بنسبة 34%من Sonnet 5.5. الآن، لنتحدث عن</p><p>[02:39] بناء الأشياء. Opus 5.6 جيد في المحاكاة.</p><p>[02:43] وهي نسخة تقريبية لشيء حقيقي حتى تتمكن من</p><p>[02:46] رؤية كيفية عمله. وهو جيد أيضاً في تحويل</p><p>[02:48] البيانات إلى مرئيات. يمكنه حتى إنشاء صور</p><p>[02:51] ومقاطع فيديو. ولكن إليك المفاجأة. إنه</p><p>[02:53] ليس نموذجاً للصور أو الفيديو. بل يقوم</p><p>[02:56] بإنشائها عن طريق كتابة الكود. لذا فهو</p><p>[02:58] يشبه فناناً يرسم بناءً على تعليمات. توقف</p><p>[03:01] سريع قبل أن أريك الجزء التالي. إذا كنت</p><p>[03:03] تريد تعلم ذلك خطوة بخطوة، انضم إلينا</p><p>[03:05] داخل مجلس إدارة أرباح الذكاء الاصطناعي.</p><p>[03:08] لدينا خارطة طريق لـ Claude لمدة 30 يوماً</p><p>[03:10] . توضح لك ما يجب تعلمه وبالترتيب، حتى لا</p><p>[03:13] تضطر لتخمين ما يجب تجربته تالياً. كما</p><p>[03:15] نجري أربع مكالمات توجيهية كل أسبوع. لذا</p><p>[03:18] إذا لم تستطع معرفة ما إذا كانت المهمة</p><p>[03:20] تتطلب Opus أو Sonnet، أو إذا كانت مهمتك</p><p>[03:22] تظهر بشكل خاطئ باستمرار، فاطرحها في</p><p>[03:24] المكالمة. يمكنك العمل على حلها بمساعدة</p><p>[03:26] حقيقية. الرابط في الوصف أو اذهب إلى</p><p>[03:29] aiprofitboardroom.com. وهذا هو الجزء</p><p>[03:31] ثلاثي الأبعاد الذي أخبرتك عنه. يُطلق</p><p>[03:33] عليه اسم Claude 3D builds. تصف شيئاً ما</p><p>[03:36] بكلمات بسيطة. يقوم Claude ببناء نموذج</p><p>[03:39] ثلاثي الأبعاد له. ثم تطلب إجراء</p><p>[03:41] التغييرات. عندما يعجبك، يمكنك تصديره،</p><p>[03:43] حتى للطباعة ثلاثية الأبعاد. الآن، إليك</p><p>[03:46] اختبار قمت بإعداده. أعطيت Opus 5.6 و</p><p>[03:49] Sonnet 5.6 نفس التوجيه، كلاهما بجهد</p><p>[03:52] متوسط. يطلب لعبة ألغاز ثلاثية الأبعاد</p><p>[03:55] قابلة للعب في المتصفح تسمى &quot;مدينة الساعة</p><p>[03:58] المفقودة&quot;. تجد الاختلافات المخفية، وتصلح</p><p>[04:01] الآلات، وتعيد مدينة عائمة إلى الحياة.</p><p>[04:04] إليك مثال لما قمت بتوليده. الشاشة مقسمة</p><p>[04:07] إلى نصفين. على جانب واحد تظهر المدينة</p><p>[04:10] الأصلية، متوهجة بألوان غروب دافئة. وعلى</p><p>[04:13] الجانب الآخر تظهر المدينة المتضررة، تبدو</p><p>[04:16] باهتة وكئيبة. هناك برج ساعة طويل، وقطار</p><p>[04:19] على جسر دائري، ومناطيد، ومنارة، وعجلة</p><p>[04:22] فيريس، وتروس عملاقة، وروبوت ذهبي. في</p><p>[04:25] الأعلى، يوجد مؤقت تنازلي، ونتيجة، وعداد</p><p>[04:29] إصلاح يظهر صفراً من أصل 15. في الأسفل،</p><p>[04:32] تحصل على تلميحات وعدسة مكبرة. انظر عن</p><p>[04:35] كثب وسترى أن الجانب المتضرر يفتقر إلى</p><p>[04:38] شلال كبير. ثم قمت بإعداد اختبار ثانٍ</p><p>[04:40] يسمى &quot;من لا شيء إلى مدينة ضخمة&quot;. أعطيت</p><p>[04:44] Opus 5.6 و Sonnet 5.6 نفس التوجيه مجدداً</p><p>[04:47] ، كلاهما بجهد متوسط. يطلب بناء مدينة</p><p>[04:51] ثلاثي الأبعاد يعمل في المتصفح يبدأ بأرض</p><p>[04:54] فارغة، ونهر متعرج، وأشجار. ثم تراها تنمو</p><p>[04:58] لتصبح مدينة ضخمة بطرق ومبانٍ ومتنزهات</p><p>[05:01] وأضواء. وهذا ما بناه نموذج سونيت 5.6.</p><p>[05:05] تفتح اللعبة على أرض خضراء ونهر متعرج وزر</p><p>[05:08] واحد مكتوب عليه &quot;ابدأ البناء&quot;. اضغط عليه</p><p>[05:11] لتظهر طرق ترابية، ثم منازل صغيرة، ثم</p><p>[05:14] يمتد جسر عبر النهر. تنمو المدينة عبر خمس</p><p>[05:17] مراحل من الاستيطان الأول إلى مدينة</p><p>[05:20] عملاقة. ترتفع الرافعات وتصعد الأبراج. في</p><p>[05:23] الليل، تضيء النوافذ وتنطلق الألعاب</p><p>[05:26] النارية. في النهاية، تظهر على الشاشة</p><p>[05:28] عبارة أن مدينتك أصبحت حية. يظهر العدد</p><p>[05:32] النهائي 57,009 نسمة و 827 مبنى داخل</p><p>[05:35] اللعبة. هناك أيضاً أزرار للنهار والليل</p><p>[05:38] والسرعة ووضع المحاكاة الحر (sandbox).</p><p>[05:40] والآن، كيف يعمل كل هذا في الحياة اليومية</p><p>[05:43] ؟ الخطوة الأولى، اختر النموذج الخاص بك.</p><p>[05:45] للمهام الكبيرة والمعقدة، جرب أوبوس.</p><p>[05:47] للمهام الروتينية، جرب سونيت. الخطوة</p><p>[05:50] الثانية، أخبره بالهدف. لا تكتفِ بقول &quot;</p><p>[05:53] أعد تقريراً&quot;، بل حدد لمن هو، وما الغرض</p><p>[05:56] منه، وكيف يبدو التقرير الجيد. الخطوة</p><p>[05:58] الثالثة، زوده بموادك، ملاحظاتك، ملفاتك،</p><p>[06:02] وأمثلتك. لا يمكنه العمل إلا بما يمكنه</p><p>[06:05] رؤيته. الخطوة الرابعة، حدد مستوى الجهد.</p><p>[06:08] الجهد هو مدى تكريس النموذج لمجهوده في</p><p>[06:11] مهمتك. الجهد الأعلى يمنحه مساحة أكبر لحل</p><p>[06:14] المشكلات الصعبة. الجهد الأقل يناسب</p><p>[06:16] المهام البسيطة. خاصية التفكير مفعلة</p><p>[06:19] دائماً لكلا النموذجين. ثم هناك ميزة</p><p>[06:21] استخدام الحاسوب. هذا يعني أن &quot;كلود&quot;</p><p>[06:23] يمكنه النظر إلى الشاشة، والنقر، والكتابة</p><p>[06:25] ، تماماً كما تفعل أنت. وإذا كنت تريد</p><p>[06:28] المزيد من الأتمتة، فهناك &quot;كلود دويت&quot;.</p><p>[06:30] الأتمتة تعني إنجاز العمل دون الحاجة</p><p>[06:33] للقيام بكل خطوة يدوياً. &quot;دويت&quot; هو ما</p><p>[06:35] يسمى بالعميل الاستباقي. العميل هو الذي</p><p>[06:38] ينفذ المهام نيابة عنك. الاستباقي يعني</p><p>[06:41] أنه لا ينتظر دائماً أن يُطلب منه ذلك.</p><p>[06:43] يمكنه التحقق من الأدوات التي تربطها به،</p><p>[06:45] مثل بريدك الإلكتروني وتقويمك، والتقاط</p><p>[06:47] المهام. هذه النماذج الجديدة يتم طرحها</p><p>[06:49] داخل &quot;دويت&quot; أيضاً. لذا يمكنك جعله يساعد</p><p>[06:52] في إعداد ملخصك الصباحي أو صياغة الردود.</p><p>[06:54] فقط اقرأ ما ينتجه قبل الاعتماد عليه.</p><p>[06:56] والآن، إليك المزيد مما يجب أن تعرفه.</p><p>[06:59] أتذكر عندما قلت إن النموذج الكبير قد</p><p>[07:01] هُزم؟ شاركت &quot;أنثروبيك&quot; جدولاً لنتائج</p><p>[07:03] الاختبارات. أحد الاختبارات يتعلق بسير</p><p>[07:05] عمل الأعمال. يسمى هذا الاختبار &quot;أتمتة</p><p>[07:08] بنش&quot;. حقق أوبوس 5.6 نسبة 63%. وحقق نموذج</p><p>[07:12] جيمناي 4 نيون من جوجل نسبة 71%. إذن لا،</p><p>[07:16] أوبوس لا يفوز في كل شيء. لقد تفوق في</p><p>[07:18] العديد من الاختبارات الأخرى في ذلك</p><p>[07:20] الجدول، لكن مهامك الخاصة هي الاختبار</p><p>[07:22] الذي يهم حقاً. جربه في عمل حقيقي وسترى.</p><p>[07:25] هناك أيضاً تدابير أمان. بعض المواضيع</p><p>[07:28] الحساسة، مثل أسئلة معينة في البيولوجيا</p><p>[07:31] أو الأمن السيبراني، قد تُحال إلى نموذج</p><p>[07:33] أقدم. تقول Anthropic إن هذه الضوابط</p><p>[07:35] دقيقة، لذا قد تحجب أحياناً أعمالاً</p><p>[07:37] طبيعية أيضاً. هناك أيضاً تعزيز بمناسبة</p><p>[07:40] العطلة. في الخطط المدفوعة المؤهلة، يمكنك</p><p>[07:42] الحصول على ضعف الاستخدام تقريباً. يسري</p><p>[07:44] هذا العرض حتى 3 يناير في الساعة 4:00</p><p>[07:46] مساءً بتوقيت المحيط الهادئ. لذا تحقق من</p><p>[07:48] حسابك. إنها فرصة جيدة للممارسة. إذن، من</p><p>[07:51] يمكنه استخدام هذا؟ في تطبيقات Claude،</p><p>[07:53] يتوفر كلا النموذجين في جميع الخطط</p><p>[07:55] المدفوعة. يمكن للمطورين استخدامها على</p><p>[07:58] منصة Claude، و Amazon Web Services، و</p><p>[08:00] Google Cloud، و Microsoft Foundry.</p><p>[08:02] استخدام الكمبيوتر له قواعده الخاصة. إنه</p><p>[08:05] متاح في إصدارات Pro و Max و Ultra في</p><p>[08:07] تطبيق سطح المكتب و Claude code. بالنسبة</p><p>[08:09] لخطط Team و Enterprise، فهو في مرحلة</p><p>[08:11] تجريبية، مما يعني أنه لا يزال قيد</p><p>[08:13] الاختبار. يجب على المالك تفعيله. Claude</p><p>[08:15] Duet متاح لخطط Pro و Max و Ultra و Team</p><p>[08:18] . إنه متوفر في العديد من الدول، ولكن ليس</p><p>[08:21] كلها. تم استبعاد المملكة المتحدة وسويسرا</p><p>[08:24] والمنطقة الاقتصادية الأوروبية عند إطلاقه</p><p>[08:26] هذا الشهر. ولمن هذا مخصص حقاً؟ إذا كنت</p><p>[08:29] تمتلك عملاً تجارياً، فيمكنه المساعدة في</p><p>[08:31] التقارير، وصناديق البريد، والمستندات.</p><p>[08:33] إذا كنت تصنع الأشياء، فيمكنه المساعدة في</p><p>[08:35] الصفحات، والمرئيات، والأفكار ثلاثية</p><p>[08:37] الأبعاد. إذا كنت تكتب البرمجيات، فيمكنه</p><p>[08:39] مساعدتك في البناء والإصلاح. وإذا كنت</p><p>[08:42] مبتدئاً، ابدأ بمهمة صغيرة واحدة تعرفها</p><p>[08:44] جيداً بالفعل. بهذه الطريقة، يمكنك تمييز</p><p>[08:46] الإجابة الجيدة بسرعة. ثم افعل ذلك مجدداً</p><p>[08:49] غداً. هكذا تصبح بارعاً في هذا الأمر. قبل</p><p>[08:52] أن تذهب، هناك فرصة سانحة حالياً حيث لم</p><p>[08:54] يدرك معظم أصحاب الأعمال هذا بعد، وهذه</p><p>[08:56] الفرصة لن تبقى متاحة للأبد. لذا ابدأ في</p><p>[08:59] تعلمه مبكراً. داخل AI Profit Boardroom،</p><p>[09:02] توجد دروس يومية حتى تتمكن من تعلم شيء</p><p>[09:05] جديد في كل مرة. هناك أربع مكالمات</p><p>[09:07] تدريبية كل أسبوع حيث يمكنك السؤال عن</p><p>[09:09] النقطة المحددة التي تواجه فيها صعوبة.</p><p>[09:11] توجد مكتبة مطالبات تمنحك تعليمات جاهزة</p><p>[09:15] للبدء بها عند تجربة Opus أو Sonnet.</p><p>[09:17] وهناك خريطة للأعضاء حتى تتمكن من رؤية</p><p>[09:19] أماكن الأعضاء الآخرين والتواصل معهم.</p><p>[09:21] الرابط في الوصف أو اذهب إلى</p><p>[09:24] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="173-Tencent-s-Hy-World-3-Lets-You-Build-Your-OWN-3D-Worlds.html">← Tencent’s Hy World 3 Lets You </a><a href="175-Perplexity-Claude-Code-Codex-is-INSANE.html">Perplexity + Claude Code + Cod →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

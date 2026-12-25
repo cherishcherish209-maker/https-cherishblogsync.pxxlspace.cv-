@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google AI Studio Just Got New Updates! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Google AI Studio Just Got New Updates!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Mbd4RsDqYZs" title="Google AI Studio Just Got New Updates!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Mbd4RsDqYZs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Google AI Studio 的新更新，重点包括可发布 10 个免费应用、内置 Cloud Firestore 数据库查看功能，以及已发布应用的数据分析。视频还讲解如何利用这些工具构建、测试和增长 AI 项目，并以一个简单的“构建—学习”循环收尾。</p>
+<h2>要点</h2>
+<ul>
+<li>更新一（00:55）：可发布 10 个免费的实时应用</li>
+<li>更新二（03:21）：内置 Cloud Firestore 数据库查看器</li>
+<li>更新三（05:44）：提供已发布应用的数据分析</li>
+<li>结尾（07:33）：介绍简单的构建与学习循环，用于构建、测试和增长 AI 项目</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9981 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（Mbd4RsDqYZs.ar-orig.json3），第1次尝试成功】</p><p>[00:00] حصل Google AI Studio للتو على تحديثات</p><p>[00:02] جديدة وهي مذهلة. يمكنك الآن الاحتفاظ بـ</p><p>[00:06] 10 تطبيقات مباشرة ومجانية. يمكنك الاطلاع</p><p>[00:08] على بيانات تطبيقك. يمكنك معرفة من يزور</p><p>[00:11] تطبيقك. والرقم 10 ليس هو الجزء المفضل</p><p>[00:14] لدي. ابقَ معي. تطبيقك التجريبي الصغير</p><p>[00:17] على وشك الحصول على وظيفة حقيقية. إليك ما</p><p>[00:20] حدث. في 15 ديسمبر 2026، شاركت Google</p><p>[00:23] ثلاثة تحديثات لـ AI Studio. أولاً، يمكنك</p><p>[00:27] نشر المزيد من التطبيقات. ثانياً، يمكنك</p><p>[00:30] رؤية وتغيير بيانات تطبيقك. ثالثاً، يمكنك</p><p>[00:34] تتبع زوارك. ولاحقاً، سأقدم لك حلقة بسيطة</p><p>[00:37] تربط الثلاثة معاً. معظم الناس سيتخطون</p><p>[00:40] ذلك الجزء. أرجوك لا تكن مثل معظم الناس.</p><p>[00:43] Google AI Studio هو المكان الذي تكتب فيه</p><p>[00:45] ما تريد ويساعدك الذكاء الاصطناعي في</p><p>[00:47] بنائه. لكن البناء هو نصف المهمة فقط.</p><p>[00:50] التطبيق الذي لا يستطيع أحد فتحه يشبه</p><p>[00:52] متجراً بلا باب. قد يبدو رائعاً من الداخل</p><p>[00:55] . لكن لا أحد يهتم. فلنتحدث عن التحديث</p><p>[00:58] الأول. يمكنك الآن نشر ما يصل إلى 10</p><p>[01:00] تطبيقات مباشرة دون أي تكلفة. سابقاً، كان</p><p>[01:03] العدد اثنين فقط. لا حاجة لحساب فوترة.</p><p>[01:06] النشر يعني أن تطبيقك أصبح على الإنترنت.</p><p>[01:08] تضغط على نشر، وتحصل على رابط مباشر. ترسل</p><p>[01:11] ذلك الرابط لشخص حقيقي. بوم. الآن، هناك</p><p>[01:15] عائق وأريدك أن تسمعه. هذا مخصص لحسابات</p><p>[01:18] مستوى البداية المؤهلة في Google Cloud.</p><p>[01:21] مؤهل يعني أن ليس كل حساب قد يحصل عليها.</p><p>[01:24] لذا تحقق من حسابك قبل وضع خطط كبيرة.</p><p>[01:26] لماذا يهم الرقم 10؟ لأنه مع خانتين فقط،</p><p>[01:29] يجب أن تكون انتقائياً. لديك فكرة جيدة</p><p>[01:32] واحدة. لديك فكرة غريبة واحدة. وبعد ذلك</p><p>[01:35] تمتلئ الخانات. آسف، أيتها الفكرة الغريبة</p><p>[01:38] . دعني أعطيك مثالاً حقيقياً. قل إنني</p><p>[01:41] أريد تنمية &quot;غرفة اجتماعات أرباح الذكاء</p><p>[01:43] الاصطناعي&quot;. هذا مجتمع حول أتمتة الذكاء</p><p>[01:45] الاصطناعي. إليك مطالبتي الأولى. صمم صفحة</p><p>[01:48] هبوط جديدة لـ &quot;غرفة اجتماعات أرباح الذكاء</p><p>[01:50] الاصطناعي&quot;. أظهر قيمة أتمتة الذكاء</p><p>[01:52] الاصطناعي بكلمات بسيطة جداً. اشرح</p><p>[01:55] فوائد الانضمام إلى مجتمع أتمتة الذكاء</p><p>[01:58] الاصطناعي. أضف زر انضمام كبيراً واحداً.</p><p>[02:01] اجعلها تبدو رائعة على الهاتف. لا تبتكر</p><p>[02:04] مراجعات، أو أرقاماً، أو نتائج. هذا السطر</p><p>[02:07] الأخير مهم جداً. يحب الذكاء الاصطناعي</p><p>[02:10] ملء الفراغات. أنت لا تريد مراجعة مزيفة</p><p>[02:13] من شخص يدعى بوب غير موجود. الآن لديك</p><p>[02:16] تطبيق واحد. لديك تسع خانات متبقية.</p><p>[02:19] التطبيق الثاني قد يكون اختباراً بعنوان</p><p>[02:21] ماذا يجب أن تؤتمت أولاً؟ التطبيق الثالث</p><p>[02:24] قد يكون مكتبة مطالبات لكتابة المنشورات.</p><p>[02:27] التطبيق الرابع قد يكون قائمة مرجعية لسير</p><p>[02:29] عملك الأول بالذكاء الاصطناعي. التطبيق</p><p>[02:31] الخامس قد يكون لوحة أفكار حيث يطلب الناس</p><p>[02:34] دروساً تعليمية. تساعد كل واحدة شخصًا ما</p><p>[02:37] في مشكلة صغيرة واحدة. ثم توجههم إلى غرفة</p><p>[02:40] الاجتماعات. ساعد أولاً، وادعُ ثانيًا.</p><p>[02:43] لكن إليك الأمر، الصفحة الجميلة ليست</p><p>[02:46] كافية. عندما يملأ شخص ما نموذجك، أين</p><p>[02:49] تذهب البيانات؟ احتفظ بهذا السؤال في ذهنك</p><p>[02:51] . أولاً، كلمة سريعة. هل تريد تعلم كيفية</p><p>[02:55] توفير الوقت وأتمتة عملك بأدوات الذكاء</p><p>[02:57] الاصطناعي مثل Google AI Studio؟ انضم إلى</p><p>[03:00] غرفة اجتماعات أرباح الذكاء الاصطناعي.</p><p>[03:02] إنه مجتمعنا الذي يهتم بأتمتة الذكاء</p><p>[03:04] الاصطناعي. يمكنك تعلم كيفية تحويل المهام</p><p>[03:07] المملة إلى أنظمة بسيطة. يمكنك تعلم كيفية</p><p>[03:10] استخدام أدوات كهذه لصفحات الهبوط،</p><p>[03:12] ومحتواك، ومتابعة العملاء المحتملين. لذا</p><p>[03:15] إذا سئمت من القيام بكل شيء يدويًا، تحقق</p><p>[03:17] من غرفة اجتماعات أرباح الذكاء الاصطناعي</p><p>[03:20] . الرابط موجود في التعليقات والوصف.</p><p>[03:22] حسنًا، بالعودة إلى هذا النموذج. هذا هو</p><p>[03:25] التحديث الثاني. يحتوي AI Studio الآن على</p><p>[03:28] عارض قاعدة بيانات Cloud Firestore مدمج.</p><p>[03:31] قاعدة البيانات هي صندوق يحتفظ فيه تطبيقك</p><p>[03:34] بالأشياء، والأسماء، والإجابات، والأفكار</p><p>[03:37] . Firestore هو نوع Google من الصناديق.</p><p>[03:40] العارض هو نافذة تطل على ذلك الصندوق وهي</p><p>[03:42] موجودة مباشرة داخل منطقة البناء. لذا</p><p>[03:45] يمكنك النظر إلى بياناتك بجوار الكود</p><p>[03:47] الخاص بك. لا داعي للبحث عبر 10 علامات</p><p>[03:50] تبويب وكأنك فقدت مفاتيحك. توضع البيانات</p><p>[03:53] في مجموعات. المجموعة تشبه المجلد.</p><p>[03:56] وبداخلها توجد المستندات. المستند يشبه</p><p>[03:58] بطاقة واحدة تحتوي على حقائق. بعض</p><p>[04:01] البطاقات يمكنها الاحتفاظ بمزيد من</p><p>[04:03] المجلدات. تسمى تلك بالمجموعات الفرعية.</p><p>[04:05] يمكنك النقر عبر كل ذلك. يعمل هذا مع</p><p>[04:08] التطبيقات التي تستخدم Cloud Firestore.</p><p>[04:10] لذا أخبر AI Studio أن هذا ما تريده. إليك</p><p>[04:13] المطالبة. أضف نموذجًا إلى صفحة غرفة</p><p>[04:15] اجتماعات أرباح الذكاء الاصطناعي الخاصة</p><p>[04:17] بي. اطلب الاسم الأول، والبريد الإلكتروني</p><p>[04:19] ، والمهمة الواحدة التي ترغب في أتمتتها</p><p>[04:22] أكثر من غيرها. احفظ كل إجابة في Cloud</p><p>[04:24] Firestore. أضف ملاحظة واضحة توضح سبب</p><p>[04:26] طلبنا لهذه البيانات. حافظ على خصوصية</p><p>[04:29] إجابات الأشخاص الآخرين. ثم اختبر ذلك</p><p>[04:31] بنفسك. اكتب اسمًا وهميًا مثل &quot;تينا</p><p>[04:34] الاختبارية&quot;. اضغط على إرسال. افتح عرض</p><p>[04:37] قاعدة البيانات. هل تينا موجودة هناك؟</p><p>[04:39] عظيم. نموذجك يعمل. هل تينا مفقودة؟ هذا</p><p>[04:43] رائع أيضًا. لقد اكتشفت الخطأ قبل أن</p><p>[04:45] يكتشفه شخص حقيقي. إليك جزء رائع آخر.</p><p>[04:48] تفتح مستنداتك في وضع العرض فقط أولاً،</p><p>[04:50] لذا يمكنك إلقاء نظرة دون كسر الأشياء عن</p><p>[04:53] طريق الخطأ. عندما تريد تغيير شيء ما،</p><p>[04:55] تنقر على الحقل وتقوم بتحريره. لنفترض أن</p><p>[04:57] تينا اختارت رسائل البريد الإلكتروني</p><p>[04:59] ولكنها كانت تقصد منشورات التواصل</p><p>[05:00] الاجتماعي. يمكنك إصلاح ذلك مباشرة هناك.</p><p>[05:03] لكن كن حذرًا. هذه بيانات حية. عندما</p><p>[05:06] تغيرها، فأنت تغيرها حقًا. لذا تدرب على</p><p>[05:08] تينا. تينا يمكنها تحمل ذلك. ونصيحة أخيرة</p><p>[05:11] واحدة. اطلب فقط ما تحتاجه. لست بحاجة</p><p>[05:14] لمعرفة مقاس حذاء شخص ما لتعليمه الذكاء</p><p>[05:16] الاصطناعي. تحقق من قواعد الخصوصية لديك</p><p>[05:18] وحافظ على أمان معلومات الناس. والآن، هنا</p><p>[05:21] تكمن المتعة. اقرأ المهام التي كتبها</p><p>[05:24] الناس. افترض أن الكثيرين يكتبون رسائل</p><p>[05:26] متابعة بالبريد الإلكتروني. هذا دليل مهم</p><p>[05:29] . اصنع مقطع فيديو حول متابعة البريد</p><p>[05:30] الإلكتروني. ابنِ أداة صغيرة لمتابعة</p><p>[05:33] البريد الإلكتروني. أضف قسماً عنها في</p><p>[05:35] صفحتك. ليس عليك تخمين ما يريده الناس.</p><p>[05:38] لقد سألتهم. وقد أخبروك. لكن ماذا عن</p><p>[05:41] الأشخاص الذين يزورون صفحتك ولا يملؤون</p><p>[05:44] النموذج؟ إنهم يشبهون النينجا. يدخلون،</p><p>[05:47] يلقون نظرة، ثم يختفون. وهنا يأتي دور</p><p>[05:50] التحديث الثالث. يسمى تحليلات التطبيق</p><p>[05:53] المنشور. كل تطبيق تشاركه أو تنشره من AI</p><p>[05:56] Studio لديه الآن تبويب للتحليلات. يبدأ</p><p>[05:59] التتبع تلقائياً عند إطلاق تطبيقك. لا</p><p>[06:02] تحتاج لإعداده بنفسك. يمكنك رؤية آخر 24</p><p>[06:05] ساعة، أو 7 أيام، أو 14 يوماً، أو 30</p><p>[06:08] يوماً. يمكنك رؤية عدد الزيارات. يمكنك</p><p>[06:11] مقارنتها بالفترة السابقة. يمكنك معرفة</p><p>[06:14] أكثر فترات نشاطك. يمكنك رؤية مصادر</p><p>[06:16] الإحالة الرئيسية. مصدر الإحالة هو المكان</p><p>[06:19] الذي جاء منه الزائر. اعتبره بمثابة سؤال</p><p>[06:22] : من أرسلك؟ يمكنك معرفة ما إذا كان الناس</p><p>[06:24] يستخدمون هاتفاً أو حاسوباً أو جهازاً</p><p>[06:26] لوحياً. يمكنك معرفة بلدانهم، ومعدلات</p><p>[06:29] الأخطاء. هذا يخبرك متى يتعثر تطبيقك في</p><p>[06:32] أدائه. لنستخدم هذا على صفحة غرفة</p><p>[06:34] الاجتماعات الخاصة بنا. افترض أنك نشرت</p><p>[06:36] مقطع فيديو على يوتيوب. أضفت الرابط إلى</p><p>[06:39] صفحتك. ثم شاركت نفس الصفحة في مكان آخر.</p><p>[06:42] الآن تحقق من مصادر الإحالة. أي مكان يرسل</p><p>[06:45] الزوار؟ افعل المزيد مما ينجح. بعد ذلك،</p><p>[06:48] تحقق من الأجهزة المستخدمة. إذا كان</p><p>[06:50] الكثيرون يستخدمون الهواتف، افتح صفحتك</p><p>[06:53] على هاتفك. هل النص صغير جداً؟ هل زر</p><p>[06:55] الانضمام مختفٍ؟ إليك أمرك البرمجي. اجعل</p><p>[06:58] صفحة أرباح الذكاء الاصطناعي الخاصة بي</p><p>[07:00] أسهل استخداماً على الهاتف. استخدم نصاً</p><p>[07:03] أكبر. ضع زر الانضمام بالقرب من الأعلى.</p><p>[07:06] اجعل النموذج قصيراً. ثم تحقق من الأخطاء</p><p>[07:09] . إذا قفزت الأخطاء بعد إجراء تغيير، فقد</p><p>[07:11] يكون هناك شيء معطل. اذهب واختبر نموذجك.</p><p>[07:14] أعد إرسال &quot;تينا&quot; للاختبار. ليس لديها شيء</p><p>[07:17] آخر تفعله. الآن، تحذير صادق واحد.</p><p>[07:20] الزيارات ليست مثل انضمام الأشخاص.</p><p>[07:22] الزيارة تعني فقط أن شخصاً ما قد حضر. لذا</p><p>[07:25] انظر إلى زياراتك، ثم انظر إلى إجابات</p><p>[07:28] النموذج. إحداهما تخبرك بمن مرّ، والأخرى</p><p>[07:30] تخبرك بمن رفع يده للمشاركة. حسناً.</p><p>[07:33] أتتذكر تلك الحلقة البسيطة التي أخبرتك</p><p>[07:35] عنها؟ ها هي. ابنِ شيئاً صغيراً واحداً.</p><p>[07:39] انشره. شاركه. اقرأ البيانات. أصلح شيئاً</p><p>[07:42] واحداً. ثم افعل ذلك مجدداً. في اليوم</p><p>[07:45] الأول، قم ببناء الاختبار. أنشئ اختباراً</p><p>[07:48] من خمسة أسئلة لمجلس إدارة أرباح الذكاء</p><p>[07:50] الاصطناعي. ساعد أصحاب الأعمال في العثور</p><p>[07:52] على أول مهمة لأتمتتها. استخدم كلمات</p><p>[07:55] بسيطة للغاية. احفظ الإجابات في Firestore</p><p>[07:58] . اختتم بدعوة قصيرة للانضمام. ثم انشره.</p><p>[08:01] قم بإجراء الاختبار بنفسك وتحقق من قاعدة</p><p>[08:04] البيانات. بعد ذلك، شارك الرابط. ضعه في</p><p>[08:07] وصف فيديو، أو في منشور، أو أرسله لصديق</p><p>[08:10] سيقول لك الحقيقة. أنت تعرف من أقصد. بعد</p><p>[08:14] أسبوع، افتح التحليلات. من أين جاء الناس</p><p>[08:17] ؟ ما الذي استخدموه؟ هل تعطل أي شيء؟ ثم</p><p>[08:20] افتح قاعدة البيانات. ما الذي قالوا إنهم</p><p>[08:23] بحاجة إليه؟ اختر شيئاً واحداً لإصلاحه.</p><p>[08:25] شيئاً واحداً فقط. إذا غيرت 10 أشياء دفعة</p><p>[08:28] واحدة، فلن تعرف أيها الذي ساعد. الأمر</p><p>[08:31] يشبه إضافة 10 توابل للحساء وتسأل أيها</p><p>[08:34] جعل طعمه غريباً. ولهذا قلت إن الرقم 10</p><p>[08:36] ليس الجزء المفضل لدي. جزءي المفضل هو أنه</p><p>[08:40] يمكنك البناء والمراقبة والتعلم في مكان</p><p>[08:43] واحد. التطبيقات رائعة. التعلم هو الجزء</p><p>[08:46] الأهم. قالت جوجل إن هذه التحديثات بدأت</p><p>[08:49] في الظهور في 15 ديسمبر. لذا افتح AI</p><p>[08:51] Studio وابحث عن عرض قاعدة البيانات</p><p>[08:54] وعلامة تبويب التحليلات. لا تحاول بناء</p><p>[08:56] التطبيقات العشرة كلها اليوم. ابنِ</p><p>[08:58] تطبيقاً واحداً. اجعله مفيداً. اجعله</p><p>[09:01] بسيطاً. اجعله متاحاً للعمل. ثم أخبرني</p><p>[09:04] بما صنعته. اكتبه في التعليقات. جوليان</p><p>[09:07] يقرأها جميعاً. وإذا كنت تريد المساعدة في</p><p>[09:09] تحويل أدوات مثل Google AI Studio إلى</p><p>[09:11] أنظمة حقيقية، انضم إلينا في مجلس إدارة</p><p>[09:13] أرباح الذكاء الاصطناعي. إنه المكان الذي</p><p>[09:16] يمكنك فيه تعلم أتمتة الذكاء الاصطناعي</p><p>[09:18] بطريقة بسيطة. عمل أقل، مهام متكررة أقل،</p><p>[09:20] والمزيد من الوقت للأشياء التي لا يمكن</p><p>[09:23] لأحد غيرك القيام بها. لست بحاجة لأن تكون</p><p>[09:25] خبيراً في التكنولوجيا. تحتاج فقط لأن</p><p>[09:28] تكون مستعداً للمحاولة. تحقق من الرابط في</p><p>[09:30] التعليقات والوصف وانضم إلينا في مجلس</p><p>[09:32] إدارة أرباح الذكاء الاصطناعي.</p></div></details>
+</article>
+<div class="pager"><a href="158-New-Gemini-Updates-are-CRAZY.html">← New Gemini Updates are CRAZY! </a><a href="160-每天免费5GB-晚高峰还能连-Roxi免费VPN实测-Roxi-免费VPN-Shorts.html">每天免费5GB，晚高峰还能连｜Roxi免费VPN实测 #Ro →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

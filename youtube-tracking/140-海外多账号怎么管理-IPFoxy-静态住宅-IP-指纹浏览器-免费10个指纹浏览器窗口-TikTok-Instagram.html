@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海外多账号怎么管理？ IPFoxy 静态住宅 IP＋指纹浏览器｜免费10个指纹浏览器窗口｜TikTok、Instagram、YouTube多账号管理｜IPFoxy 静态住宅 IP 配置与检测教程 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>海外多账号怎么管理？ IPFoxy 静态住宅 IP＋指纹浏览器｜免费10个指纹浏览器窗口｜TikTok、Instagram、YouTube多账号管理｜IPFoxy 静态住宅 IP 配置与检测教程</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小白研究所</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/PIetmlpNC5U" title="海外多账号怎么管理？ IPFoxy 静态住宅 IP＋指纹浏览器｜免费10个指纹浏览器窗口｜TikTok、Instagram、YouTube多账号管理｜IPFoxy 静态住宅 IP 配置与检测教程" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=PIetmlpNC5U" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>小白研究所这期讲海外多账号怎么管理，方案是 IPFoxy 静态住宅 IP 配合指纹浏览器，涉及 TikTok、Instagram、YouTube 等平台。视频包含 IPFoxy 静态住宅 IP 的配置与检测教程，并介绍可免费使用 10 个窗口的指纹浏览器，适合正在寻找多账号管理工具组合的读者参考。</p>
+<h2>要点</h2>
+<ul>
+<li>主题：TikTok、Instagram、YouTube 等海外平台的多账号管理</li>
+<li>工具组合：IPFoxy 静态住宅 IP＋指纹浏览器</li>
+<li>教程内容：IPFoxy 静态住宅 IP 的配置与检测</li>
+<li>指纹浏览器提供免费 10 个窗口，简介附相关链接</li>
+<li>章节安排：00:00 多账号管理、01:23 IPFoxy 静态住宅 IP、04:01 指纹浏览器，简介另附本期资料链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4692 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）；官方字幕3次失败：无官方字幕轨道 | 无官方字幕轨道 | 无官方字幕轨道】</p><p>[00:00] 大家好 我是小白</p><p>[00:01] 今天分享一下</p><p>[00:03] 我平常是怎么管理多个海外社交媒体账号的</p><p>[00:06] 我拿Instagram给大家举个例子</p><p>[00:08] 两个项目各有一个Instagram账号</p><p>[00:10] 我自己不会把这两个账号放在同一个瀏覽器环境里</p><p>[00:14] 平时发视频回消息 容易用错账号</p><p>[00:16] 那窗口分开以后 IP地址会不会跟着变</p><p>[00:19] 比如这两个窗口都用我家里的网络</p><p>[00:22] 没有单独设置代理的情况下</p><p>[00:24] 网站看到的出口IP可能还是一样的</p><p>[00:27] 如果我想让其中一个项目长期用美国的IP</p><p>[00:30] 就可以给这个窗口单独设置一个代理</p><p>[00:32] 另一个项目还是照常用原来的网络</p><p>[00:35] 那为什么我这里选的是静态住宅IP</p><p>[00:38] 住宅IP通常归在当地的宽带运营商名下</p><p>[00:41] 静态就是在使用期内出口IP保持固定</p><p>[00:44] 比如今天我用这个窗口打开网站</p><p>[00:47] 明天再打开还是用的同一个IP</p><p>[00:49] 其他窗口可以继续用原来的网络</p><p>[00:51] 如果两个项目都需要独立的网络出口</p><p>[00:54] 就给他们分别配一条代理</p><p>[00:56] 比如一个项目做美国市场</p><p>[00:58] 另一个做日本市场</p><p>[00:59] 两个窗口就分别用美国和日本的IP</p><p>[01:02] 那两个项目都做美国市场怎么办</p><p>[01:05] 也可以在同一个地区选两个不同的IP</p><p>[01:07] 每个窗口固定用其中一个</p><p>[01:09] 下面我先拿其中一个项目做演示</p><p>[01:12] 这次我用的是IPFOXY的静态住宅IP</p><p>[01:15] 下面就从注册开始给大家操作一遍</p><p>[01:17] 最后再来测一下</p><p>[01:19] 这个窗口用的到底是哪个IP</p><p>[01:21] 打开IPFOXY注册一个账号</p><p>[01:24] 这里也可以用谷歌账号直接登录</p><p>[01:28] 登录后台点击左边的购买代理</p><p>[01:30] 上面这几种类型大家注意区分一下</p><p>[01:33] 默认选中的是静态数据中心代理</p><p>[01:35] 这次我们要选的是第二个静态住宅代理</p><p>[01:39] 选好以后再往下看目标地区</p><p>[01:41] 比如你做美国市场</p><p>[01:42] 想看美国当地的页面</p><p>[01:44] 就可以在这个列表里选择美国</p><p>[01:47] 美国这里又分了两种</p><p>[01:49] 一个是原生住宅A区</p><p>[01:50] 一个是标准住宅C区</p><p>[01:52] 如果你刚开始养号</p><p>[01:54] 我建议先选A区的IP</p><p>[01:56] 我自己的账号已经养了几个月了</p><p>[01:58] 现在用C区的IP也没什么问题</p><p>[02:00] 先买一个用30天看看效果</p><p>[02:03] 下面还有一个高级网络定制</p><p>[02:05] 这里可以自定义待宽</p><p>[02:07] 从10兆到50兆都可以选</p><p>[02:09] 如果你对网速的要求比较高</p><p>[02:11] 可以根据自己的需求把划块往右拖</p><p>[02:13] 我只是用浏览器打开网页</p><p>[02:15] 这里就直接关掉了</p><p>[02:17] 再看一下右边的订单摘要</p><p>[02:19] 我这次买一个月是7.99美元</p><p>[02:22] 下面是支付方式</p><p>[02:24] 点击右边的展开更多</p><p>[02:25] 这里还可以选择支付宝和微信支付</p><p>[02:28] 我这里用的是帐户余额</p><p>[02:30] 合对好地区和时长点击确认订单</p><p>[02:33] 接着打开左边的静态代理管理</p><p>[02:36] 这里还在分配</p><p>[02:37] 稍微等一下</p><p>[02:38] 现在已经分配好了</p><p>[02:40] 点击这一行最右边的提取</p><p>[02:42] 这里的代理类型是SoX5</p><p>[02:44] 下面是代理主机端口账号和密码</p><p>[02:47] 点左下角的一键复制</p><p>[02:49] 等一下要用</p><p>[02:50] 这几项信息大家自己保存好</p><p>[02:52] 代理已经拿到了</p><p>[02:54] 指纹浏览器加静态住宅IP</p><p>[02:56] 这两个东西搭配起来有什么用</p><p>[02:58] 指纹浏览器能把每个窗口的登录环境分开</p><p>[03:01] 再给每个窗口配上静态住宅IP</p><p>[03:03] 每个窗口就有了固定的住宅网络出口</p><p>[03:06] 那用它来管理海外账号</p><p>[03:08] 免费版的10个窗口到底够不够用</p><p>[03:10] 就拿我自己来说</p><p>[03:12] 我现在同时在运营两个项目的海外账号</p><p>[03:15] 这两个项目用的都是同样的5个平台</p><p>[03:17] 分别是TikTok、X YouTube</p><p>[03:19] 还有Instagram和Facebook</p><p>[03:21] 每个平台两个账号</p><p>[03:23] 加起来就是10个账号</p><p>[03:24] 那我是不是要开10个浏览器窗口</p><p>[03:27] 其实我只用了两个</p><p>[03:29] 一个窗口放一个项目的5个账号</p><p>[03:31] 还有一点是我比较在意账号的疯控</p><p>[03:34] 同一个窗口切换账号</p><p>[03:36] 用的还是同一套浏览器指纹</p><p>[03:38] 不同平台对多账号的规定也不一样</p><p>[03:40] 我担心操作不当</p><p>[03:41] 账号被降权甚至被封</p><p>[03:43] 所以这两个项目我会分开来管理</p><p>[03:46] 当然分开窗口也要遵守各个平台的规则</p><p>[03:49] 比特浏览器可以给每个窗口</p><p>[03:51] 单独配置浏览器指纹</p><p>[03:52] 像操作系统</p><p>[03:53] 屏幕分辨率还有字体这些</p><p>[03:55] 后面我会给大家演示怎么一件生成</p><p>[03:58] 两个窗口的Cookie和登录状态也是分开保存的</p><p>[04:01] 比特浏览器免费版一共可以创建10个窗口</p><p>[04:04] 像我这两个项目</p><p>[04:06] 10个账号只占两个窗口</p><p>[04:07] 咱们个人用这个免费额度基本上就够了</p><p>[04:10] 以后窗口不够用了</p><p>[04:12] 再付费增加就可以了</p><p>[04:13] 这里要注意</p><p>[04:14] 免费的是10个浏览器窗口</p><p>[04:16] 并不会送你10个静态住宅IP</p><p>[04:18] 如果只是想把账号分开用</p><p>[04:20] 先建窗口就行了</p><p>[04:22] 好我们先打开比特浏览器的官网</p><p>[04:24] 点左边的利级注册</p><p>[04:26] 手机号和邮箱都可以用来注册</p><p>[04:28] 也可以直接用下面的谷歌账号登录</p><p>[04:31] 登录以后</p><p>[04:32] 看一下浏览器窗口的总额度</p><p>[04:34] 我这个账号目前一共用了三个窗口</p><p>[04:37] 还可以再创建7个</p><p>[04:39] 接着回到首页点击下载</p><p>[04:41] 选择自己电脑对应的版本</p><p>[04:43] 我用的是苹果芯片的Mac</p><p>[04:45] 所以就选中间这个</p><p>[04:47] 浏览器装好以后</p><p>[04:48] 我们来配置刚才的住宅IP</p><p>[04:50] 接着打开比特浏览器</p><p>[04:52] 登录刚才的账号</p><p>[04:53] 左边点代理IP</p><p>[04:54] 再选代理IP管理</p><p>[04:55] 再点击添加代理</p><p>[04:57] 代理类型跟刚才提取的保持一致</p><p>[05:00] 这里选择Sox5和IPV4</p><p>[05:02] 把刚才复制的内容</p><p>[05:04] 粘贴到代理主机这一栏</p><p>[05:06] 它会自动识别里面的几项信息</p><p>[05:08] 主机和端口在上面</p><p>[05:10] 账号密码在下面</p><p>[05:11] 核对一下</p><p>[05:12] 然后点右边的代理检测</p><p>[05:14] 大家看这里已经显示美国纽约了</p><p>[05:17] 右边还能看到对应的时趋</p><p>[05:19] 检测通过以后</p><p>[05:20] 点击右下角的确定</p><p>[05:21] 刚才听见的这条代理</p><p>[05:23] 就保存在列表里了</p><p>[05:25] 接下来回到浏览器窗口</p><p>[05:27] 点击上面的创建窗口</p><p>[05:29] 这里我单独建一个窗口做演示</p><p>[05:31] 窗口名称我就直接填Instagram</p><p>[05:34] 右边的平台选择Instagram</p><p>[05:36] 同一项目的其他平台</p><p>[05:38] 也可以在这个窗口打开</p><p>[05:40] 账号和密码这里我先不填</p><p>[05:42] 往下拉找到代理设置</p><p>[05:44] 代理方式选择代理IP管理</p><p>[05:46] 再从下拉列表里</p><p>[05:48] 选中刚才保存的那一条</p><p>[05:50] 点旁边的代理检测</p><p>[05:52] 这里显示的也是美国纽约</p><p>[05:54] 再对一下出口IP跟刚才的是一样的</p><p>[05:57] 再往下是浏览器和操作系统</p><p>[05:59] 浏览器选BitBrowse设备选电脑</p><p>[06:02] 操作系统我选的是Windows</p><p>[06:04] 版本这里我选Windows11</p><p>[06:06] 区域与网络</p><p>[06:07] 这里大家看一下</p><p>[06:08] 时趋和语言我都选了跟随IP</p><p>[06:11] 下面这个是浏览器的界面语言</p><p>[06:13] 大家可以按自己的习惯来选</p><p>[06:16] 再往下还有窗口大小</p><p>[06:17] 分辨率和字体</p><p>[06:19] 这些参数都可以单独调整</p><p>[06:21] 这里还可以设置内存和CPU核心数</p><p>[06:23] 如果不想一项一项的去设置</p><p>[06:26] 直接点左下角这个按钮</p><p>[06:27] 就能一键随即生成一套指纹配置</p><p>[06:30] 大家看内存和CPU核心数都变了</p><p>[06:33] 检查一下最后点击右下角的确定</p><p>[06:36] 现在列表里就多了一个Instagram窗口</p><p>[06:39] 点右边的打开</p><p>[06:40] 我们进去看一下</p><p>[06:41] 打开以后先看一下工作台</p><p>[06:43] 这里可以看到当前窗口的出口IP</p><p>[06:46] 地区是美国纽约时期也对应上了</p><p>[06:49] 再点右边的To Detect检测一下</p><p>[06:51] 这是网站实际看到的IP地址</p><p>[06:53] 跟我们刚才在工作台看到的是同一个</p><p>[06:56] 地区和时期也都对得上</p><p>[06:58] 上面的质量平分是97%</p><p>[07:01] 再看右边的代理服务器这一栏</p><p>[07:03] 这里的否表示这次为检测出代理</p><p>[07:06] 以后再登录这个账号</p><p>[07:07] 打开这个窗口就可以了</p><p>[07:09] 要用其他窗口可以按需单独设置代理</p><p>[07:12] 确认出口以后打开Instagram</p><p>[07:14] 这里是登录页面</p><p>[07:16] 登录前再看一眼</p><p>[07:17] 是不是对应项目的窗口</p><p>[07:19] 比如我今天要给项目A发一条视频</p><p>[07:21] 我就直接打开项目A这个窗口</p><p>[07:23] 发完YouTube再打开TikTok</p><p>[07:25] 用的还是项目A对应的账号</p><p>[07:27] 这时候项目B的Facebook有人来咨询</p><p>[07:30] 我就切到项目B的窗口去回复</p><p>[07:32] 项目A这边的账号也不用挨个退出</p><p>[07:34] 以后再增加一个项目也很简单</p><p>[07:37] 直接新建一个指纹浏览器窗口</p><p>[07:39] 把窗口名称改成新项目的名字</p><p>[07:41] 再把这个项目用到的平台账号</p><p>[07:43] 登录进去就可以了</p><p>[07:45] 那么今天的视频就到这里</p><p>[07:47] 关注小白还有更多干货分享</p><p>[07:49] 再见</p></div></details>
+</article>
+<div class="pager"><a href="139-Google-Search-Console-MCP-is-INSANE.html">← Google Search Console MCP is I</a><a href="141-GitHub-23万星-OpenCode-2-0-彻底杀疯了-0元白嫖-Code-Mode省钱90.html">GitHub 23万星！OpenCode 2.0 彻底杀疯了 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

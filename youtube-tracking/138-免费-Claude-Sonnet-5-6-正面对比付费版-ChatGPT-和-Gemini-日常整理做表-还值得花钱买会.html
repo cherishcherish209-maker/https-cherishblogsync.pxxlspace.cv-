@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费 Claude Sonnet 5.6 正面对比付费版 ChatGPT 和 Gemini，日常整理做表，还值得花钱买会员吗？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>免费 Claude Sonnet 5.6 正面对比付费版 ChatGPT 和 Gemini，日常整理做表，还值得花钱买会员吗？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·墨染</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/PJ8A9x_s52k" title="免费 Claude Sonnet 5.6 正面对比付费版 ChatGPT 和 Gemini，日常整理做表，还值得花钱买会员吗？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=PJ8A9x_s52k" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染将免费版 Claude Sonnet 5.6 与付费版 ChatGPT、Gemini 放在日常整理做表的场景中正面对比，关注三者算对之后在交付形式和后续修改等方面的实际差异。视频最后落到偶尔做表的人是否值得支付 20 美元会员费，适合正在纠结要不要订阅付费 AI 的读者参考。</p>
+<h2>要点</h2>
+<ul>
+<li>对比对象为免费 Claude Sonnet 5.6 与付费版 ChatGPT、Gemini，测试场景是日常整理做表</li>
+<li>三家都算对了，重点比较最终拿到手的东西有什么不同</li>
+<li>测试补一笔付款时能否直接在原表上修改，以及往下多填一笔后合计是否会跟着变</li>
+<li>比较给同事看和自己留着查两种用途下，哪份表格更顺手</li>
+<li>讨论偶尔做表时，20 美元的会员费是否值得、能否省下</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6130 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（PJ8A9x_s52k.zh.json3），第1次尝试成功】</p><p>[00:00] 哈喽，大家好</p><p>[00:00] 我是墨染</p><p>[00:01] 同样让 AI 整理一份报销表</p><p>[00:03] 再补一笔费用</p><p>[00:05] 结果免费的 Claude 直接把</p><p>[00:07] 更新好的 Excel 交给我了</p><p>[00:09] 而付费的 Gemini 反而问我要原表的链接</p><p>[00:12] 可是这张表，我在上一条消息里</p><p>[00:14] 刚刚让它做完</p><p>[00:16] 付费的 ChatGPT 也顺利交了表</p><p>[00:18] 而且排版上有个细节我还挺喜欢</p><p>[00:21] 上一期</p><p>[00:21] 聊到我的 Claude 订阅到期</p><p>[00:23] 没有续费</p><p>[00:24] 正好 Anthropic 把免费版的默认模型</p><p>[00:27] 升级到了 Sonnet 5.6</p><p>[00:29] 所以我就拿手头的免费号</p><p>[00:32] 跟我付费使用的 ChatGPT 6.3 Astra</p><p>[00:35] 还有 Gemini Neon 跑了一次同题实测</p><p>[00:38] 先把结论放在前面</p><p>[00:39] 平时如果只是偶尔</p><p>[00:41] 整理一些零散的票据</p><p>[00:43] 做日常办公表格</p><p>[00:45] 我发现这一次，免费的</p><p>[00:47] Claude 5.6 已经完全够用了</p><p>[00:49] 甚至在替人多想一步这件事上</p><p>[00:52] 比两家付费的还要细心</p><p>[00:54] 我拿几张截图和文字收据混在一起</p><p>[00:58] 故意埋了几个平时最容易出错的小坑</p><p>[01:01] 还有一笔费用</p><p>[01:02] 我故意没写付款状态</p><p>[01:03] 留着等第二轮再补充</p><p>[01:05] 但是第一轮整理下来</p><p>[01:07] 去重、分类、双币种汇总</p><p>[01:09] 三家一分钱都没算错</p><p>[01:11] 账面的数字完全一致</p><p>[01:13] 但真正拉开差距的</p><p>[01:16] 是我准备要文件的那一刻</p><p>[01:18] 因为我在提示词最后写得非常清楚</p><p>[01:21] 请直接</p><p>[01:21] 交付一份可以下载</p><p>[01:23] 可以编辑的 Excel 文件</p><p>[01:25] 结果免费的 Claude 给了</p><p>[01:27] 一个现成的 Excel 文件</p><p>[01:28] 点一下就能下载</p><p>[01:30] 付费的 ChatGPT 同样也直接</p><p>[01:32] 把文件交到了我手里</p><p>[01:34] 轮到付费的 Gemini 时</p><p>[01:36] 画风就变了</p><p>[01:37] 它在对话框里把表格排得整整齐齐</p><p>[01:40] 下面连汇总的公式都列好了</p><p>[01:42] 还标了一行「一键导入 Excel」</p><p>[01:45] 结果一看具体步骤，需要我自己</p><p>[01:47] 打开 Excel，选中第一个单元格</p><p>[01:50] 把下面框里的内容复制进去</p><p>[01:52] 再手动另存为表格</p><p>[01:54] 右上角虽然有个下载图标</p><p>[01:56] 写的是「下载代码」</p><p>[01:58] 但并不是一份直接能用的 Excel 文件</p><p>[02:00] 这个差别对普通人日常</p><p>[02:02] 干活的影响还挺大的</p><p>[02:03] 因为如果只是随手算一笔账</p><p>[02:06] 看完总金额就直接把网页关了</p><p>[02:08] Gemini 列在对话框里</p><p>[02:10] 看着确实很清楚</p><p>[02:12] 但是现实里要做表格</p><p>[02:15] 十有八九是要发给同事</p><p>[02:16] 发给财务</p><p>[02:17] 或者过两天</p><p>[02:18] 自己接着修改</p><p>[02:19] 两家直接把整理好的</p><p>[02:21] 文件夹递到手里</p><p>[02:22] 另一家递过来一套半成品的零件</p><p>[02:25] 还需要自己复制、粘贴、组装</p><p>[02:28] 每次多绕这么一步</p><p>[02:29] 用久了体感差距就出来了</p><p>[02:32] 平时</p><p>[02:32] 用表格的各位小伙伴们肯定有体会</p><p>[02:34] 很少有一次就能定稿的表格</p><p>[02:37] 往往隔半天就会多一张收据</p><p>[02:39] 补一笔付款</p><p>[02:40] 需要让 AI 在原表上接着修改</p><p>[02:43] 第二轮</p><p>[02:43] 我给三家发了同一段文字</p><p>[02:45] 告诉它们，前面那笔</p><p>[02:47] 没写状态的费用已经付了</p><p>[02:49] 请直接在原表上更新状态</p><p>[02:51] 保留原来的出处</p><p>[02:53] 顺便重算合计</p><p>[02:54] 但需要注意</p><p>[02:55] 这一轮我只发了一段文字</p><p>[02:57] 没有再上传图片</p><p>[02:59] 免费的 Claude</p><p>[03:00] 接得非常丝滑</p><p>[03:01] 它直接在原先的表里</p><p>[03:03] 把状态改成已支付</p><p>[03:05] 合计同步更新</p><p>[03:06] 也没有多插重复的行</p><p>[03:08] 直接把新版 Excel 交了出来</p><p>[03:10] 顺带提个小插曲</p><p>[03:12] 给 ChatGPT 发第二轮的时候</p><p>[03:15] 我手误在末尾多带了两个数字</p><p>[03:18] 于是退回第一轮，重开分支再发了一遍</p><p>[03:20] 所以这期咱们就不比它们的速度</p><p>[03:23] 只看交出来的成品</p><p>[03:24] ChatGPT 同样改好了之前那一行</p><p>[03:27] 总金额完全对得上</p><p>[03:29] 结果切回付费的 Gemini</p><p>[03:31] 看到回复的时候</p><p>[03:32] 我确实愣了一下</p><p>[03:33] 因为它非常客气地告诉我</p><p>[03:35] 在 Google Drive 和近期文件里</p><p>[03:37] 没有找到这张表</p><p>[03:39] 让我提供原表链接</p><p>[03:41] 或是完整的文件名</p><p>[03:43] 如果表在本地</p><p>[03:44] 也可以上传</p><p>[03:45] 或者把内容粘贴回来</p><p>[03:47] 这就有点尴尬了</p><p>[03:48] 往上一翻</p><p>[03:49] 刚才那几条明明就在这个</p><p>[03:51] 对话框的上一条消息里</p><p>[03:53] 两边就直接错频了</p><p>[03:55] 当然，网页端换个入口</p><p>[03:57] 或者换一种问法</p><p>[03:58] 结果可能也不一样</p><p>[04:00] 第二轮真正交出成品文件的</p><p>[04:02] 就只剩免费的 Claude 和付费的 ChatGPT</p><p>[04:05] 我们把两份表打开一对比</p><p>[04:07] 其实还挺有意思的</p><p>[04:08] 同样算对了账</p><p>[04:09] 两家的表格结构完全反映了</p><p>[04:11] 它们截然不同的脾气</p><p>[04:14] 先看付费的 ChatGPT</p><p>[04:16] 它建了两个工作表</p><p>[04:17] 一张放报销明细</p><p>[04:19] 一张放凭证原件</p><p>[04:20] 我挺喜欢它的一个排法</p><p>[04:22] 把两种币种的汇总</p><p>[04:24] 直接放在明细表的最上面</p><p>[04:27] 下面哪一笔从待确认改成已支付</p><p>[04:29] 往上一扫</p><p>[04:30] 顶部合计就跟着变了</p><p>[04:32] 在一页里就能一眼看完</p><p>[04:34] 非常清爽</p><p>[04:35] 哪一笔来自最早的申报单</p><p>[04:37] 哪一笔来自后来补的付款记录</p><p>[04:39] 也在第二张原件表里列得清清楚楚</p><p>[04:43] 如果表格是拿去给老板</p><p>[04:44] 或者给同事快速过一眼</p><p>[04:47] 我个人反而更偏爱</p><p>[04:48] ChatGPT 这种直奔主题的排法</p><p>[04:50] 然后再看一下免费的 Claude</p><p>[04:52] 它分了四个工作表</p><p>[04:54] 乍一看有点多</p><p>[04:55] 但点开它的原件记录表</p><p>[04:57] 反而还挺让人惊喜的</p><p>[04:59] 因为它把所有的原始线索</p><p>[05:01] 不管是重复被剔掉的车票</p><p>[05:03] 用来确认已支付的文字收据</p><p>[05:05] 还是第二轮临时补的付款说明</p><p>[05:08] 全都一条条保留了下来</p><p>[05:11] 拿最后那笔</p><p>[05:12] 补了付款说明的费用来说</p><p>[05:14] 最早截图里没写付款状态</p><p>[05:16] 原始记录也保留着</p><p>[05:18] 后来补进去的已支付说明</p><p>[05:20] 也单列了一行</p><p>[05:21] 再用同一个编号把两条线索</p><p>[05:24] 归到明细里的同一笔费用下</p><p>[05:26] 汇总的时候只算一次</p><p>[05:28] 大家可以想象一下这个场景</p><p>[05:30] 过了一个礼拜</p><p>[05:31] 如果有人拿着最早那张截图来问</p><p>[05:33] 上面明明没写已付款</p><p>[05:35] 为什么就报销了呢</p><p>[05:36] 我们这时候就可以</p><p>[05:37] 翻开 Claude 这张表格</p><p>[05:39] 哪一条是当初申报的</p><p>[05:41] 哪一条是后来补证的</p><p>[05:43] 来龙去脉清清楚楚</p><p>[05:45] ChatGPT 像个利落的执行助理</p><p>[05:48] 怎么一眼看明白怎么排</p><p>[05:49] 免费的 Claude 5.6 竟然自带</p><p>[05:52] 一套财务审计的留痕思维</p><p>[05:54] 连以后可能扯皮的后路</p><p>[05:55] 都替我们想好了</p><p>[05:57] 聊到这里</p><p>[05:58] 可能不少小伙伴都</p><p>[05:59] 觉得两份表格都挺好</p><p>[06:00] 只是排版喜好不一样</p><p>[06:02] 但拿到文件之后</p><p>[06:03] 我又顺手多测了一个平时容易忽略</p><p>[06:05] 但实际上很重要的细节</p><p>[06:08] 第一关，先验基础的公式</p><p>[06:10] 两份文件下载之后</p><p>[06:12] 原文件我没有动</p><p>[06:13] 自己在本地拿副本改了一笔金额</p><p>[06:15] 又试着把一笔状态改成全额退款</p><p>[06:19] 重新计算一遍公式</p><p>[06:20] 这一关</p><p>[06:21] 免费的 Claude 和付费的</p><p>[06:22] ChatGPT 全都稳稳通过</p><p>[06:24] 改哪一种币种</p><p>[06:25] 只有对应的合计联动变化</p><p>[06:27] 另一种币种一分钱都不受影响</p><p>[06:30] 但是重点来了</p><p>[06:31] 平时让 AI 做一张表</p><p>[06:33] 大家往往希望留着当模板</p><p>[06:35] 下个月</p><p>[06:36] 有新的账单</p><p>[06:37] 就可以直接顺着往下填了</p><p>[06:39] 所以我又多做了一项</p><p>[06:42] 提示词里压根没提的测试</p><p>[06:44] 不插入新行</p><p>[06:45] 也不手动拖公式</p><p>[06:47] 直接在最后一条明细</p><p>[06:49] 紧挨着的下一行空白处</p><p>[06:51] 多填了一笔 10 美元的已支付记录</p><p>[06:54] 这个时候</p><p>[06:55] 结果差距就拉开了</p><p>[06:57] 免费的 Claude 这份表的总金额</p><p>[06:59] 立马就跟着加上了 10 美元</p><p>[07:01] 而付费的 ChatGPT 这份表</p><p>[07:03] 总金额纹丝不动</p><p>[07:05] 新填进去的 10 美元</p><p>[07:07] 压根就没算进去</p><p>[07:08] 这时候点开两家的</p><p>[07:10] 汇总公式一看就知道原因了</p><p>[07:12] ChatGPT 的汇总公式把范围卡死了</p><p>[07:15] 刚好只算到当前最后</p><p>[07:16] 一条明细的那一行</p><p>[07:18] 下面再多填一行</p><p>[07:20] 就落到统计范围外面去了</p><p>[07:22] 而免费的 Claude 不光提前把公式</p><p>[07:25] 范围延展到了下面的空白行</p><p>[07:27] 甚至还在汇总页专门留了句提示</p><p>[07:30] 告诉我们在明细表里</p><p>[07:32] 继续往下填新记录时</p><p>[07:34] 汇总会自动更新</p><p>[07:35] 这一项我事先根本没要求</p><p>[07:37] 不算 ChatGPT 做错了</p><p>[07:39] 只能说免费版的 Claude 5.6</p><p>[07:41] 确实又多想了半步</p><p>[07:43] 各位小伙伴们以后如果让 AI 做</p><p>[07:45] 长期复用的 Excel 模板</p><p>[07:47] 不管用哪一家</p><p>[07:48] 都可以直接抄走这句经验</p><p>[07:50] 在提示词里多补一句</p><p>[07:52] 后面还要继续往下追加新记录</p><p>[07:55] 请预留空白行</p><p>[07:57] 填完合计自动更新</p><p>[07:58] 拿到表之后也别急着用</p><p>[08:01] 先在最下面顺手填个测试数字</p><p>[08:03] 验一下公式</p><p>[08:04] 就可以省掉后面大把</p><p>[08:06] 对不上账的麻烦</p><p>[08:07] 所以在视频最后</p><p>[08:08] 简单总结一下今天的要点</p><p>[08:10] 第一，平时如果只是偶尔</p><p>[08:12] 整理一些零散的票据</p><p>[08:14] 想快速拿出一份能直接发给别人</p><p>[08:16] 后面还能接着修改的 Excel</p><p>[08:18] 我会优先试试</p><p>[08:19] 这次刚升级的免费版</p><p>[08:22] Claude Sonnet 5.6</p><p>[08:23] 因为这次从传资料到二次补录</p><p>[08:26] 再到预留公式的空白行</p><p>[08:28] 免费号完成了这里面所有要求</p><p>[08:31] 边界也说得非常清楚</p><p>[08:32] 这次只测了两轮连续干活</p><p>[08:35] 这次没有测试极限次数</p><p>[08:37] 但反过来想</p><p>[08:38] 用免费版，零月费成本</p><p>[08:40] 偶尔用一用</p><p>[08:41] 其实完全不心疼</p><p>[08:43] 第二，已经在付 20 美元</p><p>[08:45] 用 ChatGPT Plus 的各位小伙伴们</p><p>[08:47] 完全没有必要为了做表格</p><p>[08:49] 去开一个 Claude 会员</p><p>[08:51] ChatGPT 做出来的表格</p><p>[08:52] 本身就已经很在线了</p><p>[08:54] 排版甚至更加直观</p><p>[08:56] 平时记得顺手核一眼</p><p>[08:57] 公式范围就可以了</p><p>[08:59] 第三，至于付费的 Gemini</p><p>[09:01] 这次算账和信息整理</p><p>[09:02] 本身没有太多问题</p><p>[09:05] 它自己的生态和电脑自动化</p><p>[09:06] 也各有长处</p><p>[09:08] 但如果最核心的刚需</p><p>[09:10] 是直接导出可以编辑的表格</p><p>[09:12] 而且多轮连续修改</p><p>[09:14] 那么这次的网页端体验</p><p>[09:16] 确实多绕了很多弯路</p><p>[09:18] 为了这件事</p><p>[09:19] 我可能暂时</p><p>[09:20] 就不会去花这笔会员费</p><p>[09:22] 所以</p><p>[09:23] 我自己接下来可能打算这么配比</p><p>[09:25] 真金白银的月费</p><p>[09:26] 留给每天高频干活的主力模型</p><p>[09:29] 偶尔需要精细整理票据</p><p>[09:31] 出规范表格</p><p>[09:32] 或者自己正好在外面</p><p>[09:34] 没有一个趁手的好工具</p><p>[09:37] 就可以白嫖一下刚升级的</p><p>[09:39] 免费 Claude 5.6</p><p>[09:41] 既省下一笔月费</p><p>[09:42] 也不用整天担心账号封号</p><p>[09:44] 或者受限，心疼钱了</p><p>[09:46] 当然，这仅是我个人的一个小建议</p><p>[09:47] 仅供参考</p><p>[09:48] 本期视频内容就这些</p><p>[09:50] 谢谢大家</p></div></details>
+</article>
+<div class="pager"><a href="137-2027最强4K机场推荐-不限速不限时-赠送100TB-流量-独家Emby影视库-Netflix-Disney-HBO-.html">← 2027最强4K机场推荐！不限速不限时，赠送100TB+流量</a><a href="139-Google-Search-Console-MCP-is-INSANE.html">Google Search Console MCP is I →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

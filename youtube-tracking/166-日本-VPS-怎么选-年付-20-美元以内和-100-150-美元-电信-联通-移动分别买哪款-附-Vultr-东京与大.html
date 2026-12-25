@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本 VPS 怎么选？年付 20 美元以内和 100–150 美元，电信、联通、移动分别买哪款？附 Vultr 东京与大阪实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>日本 VPS 怎么选？年付 20 美元以内和 100–150 美元，电信、联通、移动分别买哪款？附 Vultr 东京与大阪实测</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·赛博情报站</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/LbI9-PdKc5M" title="日本 VPS 怎么选？年付 20 美元以内和 100–150 美元，电信、联通、移动分别买哪款？附 Vultr 东京与大阪实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=LbI9-PdKc5M" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本视频按年付20美元以内与100–150美元两档预算讨论日本VPS怎么选，并结合电信、联通、移动三网的不同使用情况给出选购思路。内容还涵盖建站年付套餐中东京与大阪的区别、退款时限与测速流量上限等注意事项，以及每台5美元/月的Vultr东京与大阪机型的融合怪跑分和三网回程实测。</p>
+<h2>要点</h2>
+<ul>
+<li>低预算档：年付20美元以内对比ByteVirt和HaloCloud怎么选，并介绍BitsFlow年末款与RAKsmart圣诞优惠；简介中RAKsmart日本TY国际BGP标价59.90美元/年。</li>
+<li>100–150美元档：重点讨论电信和联通先试哪条线路，移动宽带则区分远程登录与看视频的需求；简介中HostDare东京JSSD2九折后约142.19美元/年。</li>
+<li>其他提及选项包括ZoroCloud东京JP-TRI-Mini（29.90元/月），以及待补货的DMIT东京。</li>
+<li>建站与购买注意：比较东京和大阪年付套餐的差异，并提醒留意退款时限和测速流量上限。</li>
+<li>Vultr实测：东京与大阪机型均为5美元/月，测试内容包括融合怪跑分、三网回程，以及SSH临时节点、服务识别和文件传输。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7028 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（LbI9-PdKc5M.zh.json3），第1次尝试成功】</p><p>[00:00] 评论区有两位朋友想买日本 VPS</p><p>[00:02] 一位希望一年别超过 20 美元</p><p>[00:04] 另一位的年预算是 100 到 150 美元</p><p>[00:07] 我们平时选题的时候</p><p>[00:08] 经常会翻翻大家的留言</p><p>[00:10] 估计有类似需求的朋友也不少</p><p>[00:12] 我们就专门做了这期视频</p><p>[00:13] 咱们就按这两档预算</p><p>[00:15] 聊聊电信、联通和移动的朋友</p><p>[00:16] 分别买哪款更合适</p><p>[00:18] 就拿这两台东京的 VPS 来说</p><p>[00:20] 年费只差 1.12 美元</p><p>[00:22] 用电信 便宜的那台反倒更香</p><p>[00:24] 可要是用移动宽带</p><p>[00:25] 这 1.12 美元还真值得加</p><p>[00:28] 便宜的这台是 ByteVirt 东京标准版</p><p>[00:30] 选 512 MB 内存的那款</p><p>[00:32] 一年只要 16.88 美元</p><p>[00:34] 再看旁边的 Premium</p><p>[00:35] 走的还是优化线路</p><p>[00:36] 居然也只要 16.88 美元</p><p>[00:38] 再看一眼付款周期</p><p>[00:40] 好嘛 这台卖的是半年</p><p>[00:41] 算下来一年要 33.76 美元</p><p>[00:44] 查价的时候还没货</p><p>[00:45] 预算卡在 20 美元以内</p><p>[00:47] 就认准标准版的年付选项</p><p>[00:49] 还有一款 一年只要 8.8 美元</p><p>[00:51] 它和标准版最大的区别</p><p>[00:52] 是好几台机器共用一个公网地址</p><p>[00:55] 分给你的 20 个端口里</p><p>[00:56] 不一定有网站常用的 80 和 443</p><p>[00:59] 第一次搭网站</p><p>[01:00] 选个能独享公网地址的标准版</p><p>[01:02] 能省不少事</p><p>[01:03] 再看 HaloCloud 东京标准版</p><p>[01:05] 年费是 18 美元</p><p>[01:06] 用移动的朋友 先看它</p><p>[01:08] 我们翻了 PickMyVPS 上的两份报告</p><p>[01:10] 每家运营商都测了七个地方</p><p>[01:12] 从电脑发出请求</p><p>[01:13] 到收到日本服务器的回应</p><p>[01:15] 这一来一回花的时间就叫延迟</p><p>[01:17] 用电信连 HaloCloud</p><p>[01:19] 最快的点也要 286 毫秒</p><p>[01:21] 换成 ByteVirt 的三号机房</p><p>[01:23] 最慢的点才 185 毫秒</p><p>[01:25] 换到移动 结果正好反过来</p><p>[01:27] 连 ByteVirt 最快也要 238 毫秒</p><p>[01:29] 连 HaloCloud 最慢才 102 毫秒</p><p>[01:32] 换成联通宽带</p><p>[01:33] 这两家在不同地方测出来的延迟</p><p>[01:35] 有的只有几十毫秒</p><p>[01:36] 有的却超过了 200 毫秒</p><p>[01:38] 如果你用联通宽带 想搭个个人博客</p><p>[01:40] 我们会先看 ByteVirt</p><p>[01:42] 它有 8 GB 硬盘</p><p>[01:43] 比另一款多出 3 GB</p><p>[01:44] 能多存不少图片</p><p>[01:46] 不过 三号机房测的是同系列高配</p><p>[01:48] 下单前先问客服</p><p>[01:49] 你买的这款会开在哪个机房</p><p>[01:52] 再去官网找对应的测试地址</p><p>[01:53] 晚上用平时那条宽带试一试</p><p>[01:56] 如果你每个月的流量超过 500 GB</p><p>[01:58] 可以再看看 HaloCloud</p><p>[01:59] 它每个月有 1 TB 流量</p><p>[02:01] 按监测站的记录</p><p>[02:02] 12 月 23 日上午补了 36 台</p><p>[02:04] 12 月 20 日那批更夸张</p><p>[02:06] 三分钟就卖完了</p><p>[02:07] 真碰上补货 也别急着付款</p><p>[02:09] 先问清楚公网地址能不能独用</p><p>[02:11] 还有 什么情况下能退钱</p><p>[02:14] 刚才这两台 内存都只有 512 MB</p><p>[02:16] 放几页图文还行</p><p>[02:17] 可要是想在上面搭个博客</p><p>[02:19] 再装上数据库和管理面板</p><p>[02:21] 这点内存就有些吃紧了</p><p>[02:22] 20 美元的预算再加 8.32 美元</p><p>[02:25] 就能买到 BitsFlow 东京的 S 款</p><p>[02:27] 年末特价 28.32 美元一年</p><p>[02:29] 内存就有 2 GB 了</p><p>[02:30] 还有一笔钱 建议你先别加</p><p>[02:32] RAKsmart 的圣诞活动</p><p>[02:34] 按美国时间到 12 月 31 日结束</p><p>[02:36] 日本这两款年付机</p><p>[02:38] 都有两核 CPU 和 4 GB 内存</p><p>[02:40] 国际线路一年 59.9 美元</p><p>[02:42] 多花 20 美元就能选大陆优化</p><p>[02:44] 可你看这儿 带宽上限只有 3 兆</p><p>[02:46] 传个 100 MB 的文件</p><p>[02:48] 就算跑满也要四分半左右</p><p>[02:50] 经常传视频的朋友</p><p>[02:51] 这 20 美元咱就省了吧</p><p>[02:53] 如果你是个博主</p><p>[02:54] 需要自己运营网站</p><p>[02:56] 一年的预算在 100 到 150 美元之间</p><p>[02:59] 咱们先别急着付年费</p><p>[03:00] 先花 29 块 9 买一个月试试</p><p>[03:02] 2026 年 12 月 1 日晚上八点多</p><p>[03:05] NodeSeek 有位网友</p><p>[03:06] 接连测了两台日本 VPS</p><p>[03:08] 两次测试就差了六分钟</p><p>[03:10] 这 29 块 9 买到的</p><p>[03:11] 是 ZoroCloud 的东京 Mini</p><p>[03:13] 另一台是 Evoxt 的大阪入门款</p><p>[03:16] 月租 2.99 美元</p><p>[03:17] 每家运营商都有 31 个测试点</p><p>[03:20] 我们把延迟从低到高排好</p><p>[03:22] 就看排在第 16 位的那个数</p><p>[03:24] 这就是延迟的中位数</p><p>[03:25] 用电信连东京 延迟 64 毫秒</p><p>[03:28] 连大阪要 124 毫秒</p><p>[03:30] 可你再看回程这一栏</p><p>[03:31] 两台大多都写着电信 163</p><p>[03:33] 服务器把数据发回电脑</p><p>[03:35] 走的这段路就叫回程</p><p>[03:36] 光看名字 还以为差不多呢</p><p>[03:38] 一测延迟 差了快一倍</p><p>[03:40] 在博客后台改个错别字</p><p>[03:42] 点一下保存 还要等半天</p><p>[03:43] 这就挺烦的</p><p>[03:44] 所以 用电信宽带的朋友</p><p>[03:46] 可以先试试东京 Mini</p><p>[03:47] 如果经常从服务器下载大文件</p><p>[03:49] 最好多测几次</p><p>[03:50] 东京这台在传大数据包的时候</p><p>[03:53] 有些数据需要重新发送</p><p>[03:55] 联通这边 差距就更明显了</p><p>[03:57] 连东京只要 61 毫秒</p><p>[03:58] 连大阪要 303 毫秒</p><p>[04:00] 从大阪下载文件时</p><p>[04:01] 三个联通测试点里</p><p>[04:03] 最快的也只有每秒 1.1 兆比特</p><p>[04:05] 12 月 17 日 另一位网友</p><p>[04:07] 又测了一次大阪同款</p><p>[04:08] 联通的延迟还有 269 毫秒</p><p>[04:10] 所以 联通用户也可以先试东京 Mini</p><p>[04:13] 不过 别一次充太多钱</p><p>[04:15] 这款就算能退</p><p>[04:16] 钱也只能退到你的账户余额里</p><p>[04:18] 要是晚上用着挺顺</p><p>[04:19] 只是每月 500 GB 流量不够用</p><p>[04:21] 可以看看月租 39.8 元的 Plus</p><p>[04:23] 每个月有 1 TB 流量</p><p>[04:25] 每个月能用到 2 TB</p><p>[04:26] 再看月租 79 元的 Pro</p><p>[04:28] 按月付满一年是 948 元人民币</p><p>[04:31] 算上汇率和手续费</p><p>[04:32] 别超了 150 美元的预算</p><p>[04:34] 这里特别容易多花钱</p><p>[04:36] 从 Plus 升到 Pro</p><p>[04:37] 月租差不多翻了一倍</p><p>[04:39] 带宽上限却还是 100 兆</p><p>[04:41] 光想让下载快一点 没必要升</p><p>[04:43] 用移动宽带的朋友</p><p>[04:44] 如果你经常用 SSH 工具</p><p>[04:46] 远程登录服务器</p><p>[04:47] 比如查查网站的访问记录</p><p>[04:49] 也可以先试试东京 Mini</p><p>[04:50] 这组测试里 东京的延迟是 75 毫秒</p><p>[04:53] 大阪是 98 毫秒</p><p>[04:54] 如果你想搭个节点看视频</p><p>[04:56] 光看延迟就不够了</p><p>[04:58] 你把进度条往后一拖</p><p>[04:59] 画面能不能马上跟上来</p><p>[05:00] 还要看视频数据能传多快</p><p>[05:02] 同样是移动宽带</p><p>[05:03] 东京有个测试点能跑到 44.6 兆</p><p>[05:06] 另一个却连一兆都没跑到</p><p>[05:08] 换到大阪 最快能跑到 115.5 兆</p><p>[05:11] 最慢的也只有 4.5 兆</p><p>[05:12] 所以用移动看视频</p><p>[05:14] 我们会先试 Evoxt 大阪的 VM-0.5</p><p>[05:17] 晚上找一段你常看的视频</p><p>[05:19] 调到平时看的清晰度</p><p>[05:20] 来回拖几次 看看要等多久</p><p>[05:22] 线路合适 又用得上 4 GB 内存</p><p>[05:24] 再考虑同机房的 VM-2</p><p>[05:26] 它每月 11.99 美元</p><p>[05:28] 按月付满一年是 143.88 美元</p><p>[05:31] 不用一口气把钱交齐</p><p>[05:33] 网友测的都是小套餐</p><p>[05:34] 升级前 问清楚能不能保留原线路</p><p>[05:36] 换完机器 再测一遍</p><p>[05:38] 如果你打算搭个博客</p><p>[05:39] 读者又大多在海外</p><p>[05:41] 我们更愿意把这笔钱花在内存上</p><p>[05:43] BitsFlow 东京的 L 款</p><p>[05:45] 一年 113.72 美元</p><p>[05:46] 有 8 GB 内存和 80 GB 硬盘</p><p>[05:49] 要是 4 GB 内存就够用</p><p>[05:50] 硬盘也用不了那么多</p><p>[05:51] 回头看一眼它的 M 款</p><p>[05:53] 一年 56.79 美元 直接省了一半</p><p>[05:56] 同样是 80 GB 硬盘</p><p>[05:57] ZgoCloud 的大阪 Pro 要 128 美元</p><p>[06:00] 内存反倒只有 4 GB</p><p>[06:01] 多花这 14.28 美元</p><p>[06:03] 图的是日本运营商 IIJ 的线路</p><p>[06:05] 用你的宽带测下来确实更顺</p><p>[06:07] 这笔钱才花得值</p><p>[06:08] 商家在下单页写得很清楚</p><p>[06:11] 这款没做大陆优化</p><p>[06:12] 不能拿这个理由申请退款</p><p>[06:13] 用电信或者联通宽带的朋友</p><p>[06:15] 如果试过东京的软银线路</p><p>[06:17] 觉得速度不错</p><p>[06:18] 还可以看看 HostDare 的 JSSD2</p><p>[06:21] 它原价一年 157.99 美元</p><p>[06:23] 九折码能用才到 142 美元左右</p><p>[06:26] 先别忙着点付款</p><p>[06:27] 用了优惠码 这单就不能退了</p><p>[06:29] 还有个更容易忽略的细节</p><p>[06:31] 有的机器 你一秒钟都没用</p><p>[06:33] 退款期可能就过了</p><p>[06:34] 比如 ByteVirt 标准版</p><p>[06:36] 新用户第一单的七天退款期</p><p>[06:38] 从你注册账号那天就开始算</p><p>[06:40] 提前一个星期注册好等补货</p><p>[06:42] 等你抢到 七天刚好用完</p><p>[06:43] 就算还在期限里</p><p>[06:44] 流量用到 20 GB 也不能退</p><p>[06:46] BitsFlow 的东京年末款</p><p>[06:48] 新用户想把钱退回原账户</p><p>[06:50] 从付款算起只有 24 小时</p><p>[06:52] 上传下载加起来还要小于 10 GB</p><p>[06:55] 想试晚高峰 就挑个有空的傍晚买</p><p>[06:57] 测速脚本一打开</p><p>[06:58] 可别手快选了全部测试</p><p>[07:00] 跑完一看 可能连退款资格都没了</p><p>[07:03] 拿到机器以后 咱们来验个货</p><p>[07:05] 12 月 23 日下午</p><p>[07:06] 我们用 Vultr 账户里的余额</p><p>[07:07] 在东京和大阪各开了一台</p><p>[07:10] 明明选的是每月 5 美元</p><p>[07:11] 右边一结算 变成 6 美元了</p><p>[07:13] 你看 它默认勾上了自动备份</p><p>[07:15] 这两台测完就销毁</p><p>[07:16] 我们就把这个勾去掉了</p><p>[07:18] 我们先用 SSH 工具远程登录服务器</p><p>[07:20] 对照订单检查配置</p><p>[07:22] 明明买了 1 GB 内存</p><p>[07:23] 怎么只剩几百兆了？</p><p>[07:24] 先别急着找客服</p><p>[07:26] 你看到的可能是空闲内存</p><p>[07:28] 内存总量要看这一栏</p><p>[07:29] 接下来 我们用融合怪测试性能</p><p>[07:32] 这个工具可以单独选测试项目</p><p>[07:34] 我们先把公共测速关掉</p><p>[07:36] 具体的操作步骤都放在博客里了</p><p>[07:38] 处理器和硬盘 大阪这台都赢了</p><p>[07:40] 比如写入大块数据</p><p>[07:41] 东京每秒能写 184 MB</p><p>[07:44] 大阪每秒能写到 1.8 GB</p><p>[07:46] 光看跑分 大阪这台稳赢</p><p>[07:48] 可我们用电脑分别连上这两台机器</p><p>[07:50] 结果反过来了</p><p>[07:51] 我们查了两台服务器的三网回程</p><p>[07:53] 都能看到联通 4837</p><p>[07:55] 接着 把电脑上的代理关掉</p><p>[07:57] 直接用联通宽带测试</p><p>[07:58] 我们在电脑上运行这条命令</p><p>[08:00] 分别向东京和大阪发出 60 次请求</p><p>[08:03] 两边都收到了 59 次回应</p><p>[08:05] 再看延迟的中位数</p><p>[08:06] 东京是 120 毫秒 大阪是 209 毫秒</p><p>[08:09] 两台服务器上都放了同一个小网页</p><p>[08:12] 我们用电脑分别打开十次</p><p>[08:14] 从发出请求到收到第一个字节</p><p>[08:16] 看这十次的中位数</p><p>[08:17] 东京这台要等 469 毫秒</p><p>[08:20] 大阪要等 844 毫秒</p><p>[08:22] 想自己搭节点的朋友</p><p>[08:23] 先不用急着往服务器上装软件</p><p>[08:25] 刚才用来远程登录的 SSH 工具</p><p>[08:28] 就能在电脑上开个临时代理</p><p>[08:30] 运行这条命令以后 先别关窗口</p><p>[08:32] 再开一个窗口</p><p>[08:33] 通过刚才的代理查一下出口地址</p><p>[08:35] 如果和服务器的公网地址一致</p><p>[08:37] 就可以试试你平时用的服务了</p><p>[08:39] 最容易让人白高兴的</p><p>[08:41] 就是这两个 YES</p><p>[08:42] 脚本说两台都能用 Claude</p><p>[08:44] 可我们通过节点打开它的首页</p><p>[08:46] 两边都返回了 403</p><p>[08:48] 这两次请求都被拒绝了</p><p>[08:50] 要拿它跟 AI 聊天</p><p>[08:51] 自己登录 发条消息看看能不能回</p><p>[08:53] 至于 Netflix 和 Disney+</p><p>[08:55] 这两台连脚本检测都没过</p><p>[08:57] 要测下载速度</p><p>[08:58] 就用同一个十来兆的文件</p><p>[09:00] 连续下载三次</p><p>[09:01] 把三次的速度从快到慢排好</p><p>[09:03] 拿中间那次来比</p><p>[09:05] 我们头一轮测下来</p><p>[09:06] 东京的下载速度是大阪的七倍多</p><p>[09:08] 换成两台轮流测</p><p>[09:09] 差距就缩到了两倍左右</p><p>[09:11] 再把刚才那个文件传回服务器</p><p>[09:13] 上传速度也测三次</p><p>[09:15] 有一次往大阪这台上传文件</p><p>[09:16] 我们没收到服务器的确认</p><p>[09:18] 这次就留空 别把它记成零</p><p>[09:20] 比如你有段 100 MB 的视频</p><p>[09:22] 想在一分钟之内传完</p><p>[09:23] 平均每秒要传 13.3 兆比特</p><p>[09:26] 这两台上传最快的那一次</p><p>[09:28] 每秒都没到 10 兆比特</p><p>[09:30] 就拿这次的联通宽带来说</p><p>[09:31] 如果你白天主要在博客后台更新文章</p><p>[09:34] 我们会选东京</p><p>[09:35] 可要是你赶着交视频</p><p>[09:37] 这 100 MB 必须在一分钟内传完</p><p>[09:39] 那这两台我们都不会留</p><p>[09:41] 你要是准备退款</p><p>[09:42] 先备份数据 把测试结果截个图</p><p>[09:44] 赶在截止前给客服提工单</p><p>[09:46] 问清楚要不要留着机器复查</p><p>[09:48] Vultr 这两台按小时计费</p><p>[09:50] 只关机还会继续扣钱</p><p>[09:52] 我们测完就把两台都销毁了</p><p>[09:54] 账单上一共花了 0.02 美元</p><p>[09:56] 你用的是哪家宽带？</p><p>[09:57] 晚上连日本 哪个套餐最顺？</p><p>[09:59] 欢迎在评论区聊一聊</p><p>[10:01] 我是赛博情报站</p><p>[10:02] 我们下期见</p></div></details>
+</article>
+<div class="pager"><a href="165-HostDime-CEO被捕次日获释-一场拖欠软件费纠纷的极端升级.html">← HostDime CEO被捕次日获释：一场拖欠软件费纠纷的极</a><a href="167-NEW-Claude-AI-Builds-Changes-EVERYTHING.html">NEW Claude AI Builds Changes E →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perplexity + Claude Code + Codex is INSANE! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Perplexity + Claude Code + Codex is INSANE!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/cGhhbdJJZEY" title="Perplexity + Claude Code + Codex is INSANE!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=cGhhbdJJZEY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这期视频演示如何将 Claude Code 或 Codex 的工程配置迁移到 Perplexity，重点看一条 import 命令能搬走什么、又会遗漏什么。看点在于迁移前的隐私提醒，以及 Skills、MCP 服务器和 CLAUDE.md 规则文件等需要手动检查或修复的环节，适合正在考虑切换工具的开发者快速避坑。</p>
+<h2>要点</h2>
+<ul>
+<li>先用 import 命令做 dry run 预演，再正式迁移</li>
+<li>隐私警告：聊天记录会被上传，迁移前需先确认</li>
+<li>Skills 的工具限制不会完整带过去，部分 MCP 服务器也会被遗漏</li>
+<li>CLAUDE.md 项目规则可能需要手动修复；Mac App 不支持导入聊天历史</li>
+<li>正式投入真实工作前，先做最终检查和测试</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8793 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（cGhhbdJJZEY.ar-orig.json3），第1次尝试成功】</p><p>[00:00] الجمع بين Perplexity و Claude Code و</p><p>[00:02] Codex أمر مذهل. لماذا يبدو تجربة أداة</p><p>[00:05] برمجة جديدة كالانتقال إلى منزل جديد؟</p><p>[00:07] محادثاتك تُترك في الخلف. وإعداداتك تظل</p><p>[00:10] عالقة في الصناديق. ليس هذه المرة. أمر</p><p>[00:12] واحد غيّر طريقة الانتقال، لكنه لا يحزم</p><p>[00:15] كل شيء. اليوم، سأوضح لك ما يتم نقله، وما</p><p>[00:18] يبقى، وكيف تتأكد من نجاح العملية. وهناك</p><p>[00:21] ملف واحد قد تحتاج للتعامل معه يدوياً.</p><p>[00:24] إذا تجاهلته، فقد يفتقر إعدادك الجديد</p><p>[00:26] لقواعدك الخاصة. إليك الخبر إذن. يمكنك</p><p>[00:29] الآن نقل إعدادات Claude Code و Codex إلى</p><p>[00:32] Perplexity for Engineering. دعنا نتريث</p><p>[00:34] قليلاً لأن الأسماء كثيرة. Claude Code هو</p><p>[00:37] وكيل برمجي من شركة Anthropic. Codex هو</p><p>[00:39] وكيل برمجي من شركة OpenAI. الوكيل</p><p>[00:42] البرمجي هو مساعد ذكاء اصطناعي يمكنه</p><p>[00:44] قراءة مشروعك، وتعديل الملفات، وتنفيذ</p><p>[00:46] الأوامر نيابة عنك. Perplexity for</p><p>[00:48] Engineering هو الوكيل البرمجي الخاص بـ</p><p>[00:51] Perplexity. تم إطلاقه في السابع عشر من</p><p>[00:53] ديسمبر. يمكنك استخدامه في تطبيق</p><p>[00:55] Perplexity على أجهزة Mac. يمكنك أيضاً</p><p>[00:57] استخدامه في الطرفية (terminal)، وهي</p><p>[00:59] النافذة التي تكتب فيها الأوامر. التطبيق</p><p>[01:01] مخصص لأجهزة Mac. أداة سطر الأوامر تعمل</p><p>[01:04] على Mac و Linux، وهي متوفرة في باقات Pro</p><p>[01:06] و Max. إذاً، لماذا قد تهتم بذلك؟ لأنك</p><p>[01:09] لست مقيداً بنموذج شركة واحدة. النموذج هو</p><p>[01:12] العقل المدبر خلف الذكاء الاصطناعي. داخل</p><p>[01:15] Perplexity، يمكنك اختيار نماذج من</p><p>[01:16] مختبرات ذكاء اصطناعي مختلفة. يمكنك حتى</p><p>[01:19] التبديل بينها في منتصف المهمة، وسجلّك</p><p>[01:21] يبقى معك. فكّر فيما يعنيه ذلك. تبدأ مهمة</p><p>[01:25] باستخدام نموذج واحد. يتعثر النموذج،</p><p>[01:27] فتسند المهمة نفسها لنموذج آخر. ليس عليك</p><p>[01:30] شرح الأمر برمته مجدداً. يمكنك أيضاً دمج</p><p>[01:33] نموذجين معاً. أحدهما يكتب الكود، والآخر</p><p>[01:36] يراجعه. الأمر أشبه بامتلاك كاتب ومحرر.</p><p>[01:39] يبدو هذا رائعاً، لكن هناك عقبة مع أي</p><p>[01:41] أداة جديدة. لقد قضيت وقتاً بالفعل في ضبط</p><p>[01:43] أداتك القديمة بشكل مثالي. من يرغب في فعل</p><p>[01:46] ذلك مرتين؟ هنا يأتي دور خاصية الاستيراد</p><p>[01:48] . هناك بوابتان للدخول إلى Perplexity.</p><p>[01:51] الأولى هي سطر الأوامر. والثانية هي تطبيق</p><p>[01:54] Mac. هما لا تنقلان نفس الأشياء، لذا</p><p>[01:57] استمع جيداً. ابدأ بسطر الأوامر. أولاً،</p><p>[02:00] ثبّت أداة سطر أوامر Perplexity من صفحة</p><p>[02:03] Perplexity الرسمية. ثم شغّل هذا الأمر:</p><p>[02:07] perplexity computer import. سيبحث على</p><p>[02:09] جهازك عن ملفات Claude Code و Codex</p><p>[02:12] الخاصة بك. ثم سيعرض لك قائمة تحقق. اختر</p><p>[02:16] ما تريد نقله منها. قبل اختيار أي شيء،</p><p>[02:18] شغّله مع إضافة dash dash dry run في</p><p>[02:21] النهاية. تلك تجربة عملية. ستعرض لك ما</p><p>[02:24] سيتم نقله دون تحريك أي شيء فعلياً. يمكنك</p><p>[02:27] جلب المحادثات والمهارات وخوادم MCP.</p><p>[02:30] لنستعرضها واحدة تلو الأخرى. أولاً،</p><p>[02:33] المحادثات. هذه هي جلسات البرمجة السابقة</p><p>[02:36] الخاصة بك. تصل كل منها كجلسة جديدة مع</p><p>[02:39] نسخة مكتوبة من المحادثة. يمكنك استئنافها</p><p>[02:42] والمتابعة من حيث توقفت. بشكل افتراضي،</p><p>[02:44] تحصل على المحادثات من آخر 30 يوماً. هل</p><p>[02:47] تحتاج إلى محادثات أقدم؟ هناك خيار يسمى &quot;</p><p>[02:50] منذ&quot;(since). هل تريد المحادثات من كل</p><p>[02:52] مجلد؟ هناك خيار يسمى &quot;الكل&quot;(all). توقف</p><p>[02:55] سريع قبل أن أعرض لك الجزء التالي. لدينا</p><p>[02:57] خارطة طريق لمدة 30 يوماً داخل مجلس إدارة</p><p>[03:00] AI Profit. تأخذك خطوة بخطوة في البناء</p><p>[03:02] باستخدام الذكاء الاصطناعي، حتى لا تضطر</p><p>[03:03] لتخمين ما يجب تعلمه لاحقاً. وموضوع اليوم</p><p>[03:06] يوضح لماذا يساعد ذلك. هناك الكثير لتعلمه</p><p>[03:09] . توجد أيضاً أربع مكالمات تدريبية كل</p><p>[03:12] أسبوع. لذا إذا بدا استيرادك غريباً أو لم</p><p>[03:14] تعمل مهارة ما أو لم تعرف أي نموذج تختار</p><p>[03:17] ، يمكنك طرح ذلك السؤال في مكالمة وتجاوز</p><p>[03:19] العقبة. لقد رأيت للتو مدى سرعة تغير هذه</p><p>[03:22] الأدوات. هذا هو المكان المناسب لمواكبة</p><p>[03:24] التطور ومواصلة التدريب. الرابط في الوصف</p><p>[03:27] أو توجه إلى aiprofitboardroom.com. الآن</p><p>[03:30] ، تحذير. يتم رفع محادثاتك إلى حسابك في</p><p>[03:34] Perplexity. تحاول الأداة إزالة كلمات</p><p>[03:36] المرور والمفاتيح ومحتويات الملفات السرية</p><p>[03:39] قبل حدوث ذلك، لكن لا تعتبر ذلك مثالياً.</p><p>[03:42] إذا كانت المحادثة تحتوي على تفاصيل عملاء</p><p>[03:45] خاصة أو أسرار شركة، فكر مرتين. وإذا كان</p><p>[03:47] جهاز كمبيوتر للعمل، تحقق من قواعد شركتك</p><p>[03:50] أولاً. ثانياً، المهارات. المهارة هي</p><p>[03:53] مجموعة تعليمات محفوظة لمهمة تقوم بها</p><p>[03:56] كثيراً، مثل مراجعة الكود. يمكن نقل</p><p>[03:59] مهارات وأوامر Claude code الخاصة بك،</p><p>[04:02] وكذلك مهارات ومطالبات codex. تصبح مهارات</p><p>[04:05] شخصية في حسابك على Perplexity. لكن لا</p><p>[04:08] تفترض أنها ستعمل بنفس الطريقة. بعض</p><p>[04:10] المهارات لها إعدادات إضافية. على سبيل</p><p>[04:13] المثال، قائمة بالأدوات المسموح للذكاء</p><p>[04:15] الاصطناعي باستخدامها. لا تفرض Perplexity</p><p>[04:18] تلك القائمة. لذا إذا كنت تعتمد على مهارة</p><p>[04:21] لتقييد الذكاء الاصطناعي، تحقق منها مرة</p><p>[04:23] أخرى. تكتشف Perplexity المهارات من تلقاء</p><p>[04:26] نفسها أيضاً. لذا امنح كل مهارة وصفاً</p><p>[04:28] واضحاً يحدد متى يجب استخدامها. إذا كان</p><p>[04:31] الوصف غامضاً، فقد لا تظهر المهارة في</p><p>[04:34] الوقت المناسب. المهارات المحفوظة داخل</p><p>[04:37] مجلد مشروع يتم سردها، ولكن لا يتم نقلها</p><p>[04:40] إلا إذا طلبت ذلك. الخيار المخصص لذلك</p><p>[04:42] يسمى &quot;من التحقق&quot;(from checkout). ثالثاً</p><p>[04:45] ، خوادم MCP. MCP هي طريقة قياسية لربط</p><p>[04:49] ذكائك الاصطناعي بأدوات وبيانات أخرى.</p><p>[04:52] يمكن نقل خوادم MCP البعيدة. &quot;بعيدة&quot; تعني</p><p>[04:55] أنها موجودة على الإنترنت، وليس على جهاز</p><p>[04:57] الكمبيوتر الخاص بك. سيطلب منك البعض</p><p>[05:00] تسجيل الدخول مرة أخرى، ويخبرك الاستيراد</p><p>[05:02] بأيها. لا يتم نقل الخوادم المحلية. إذا</p><p>[05:05] كان الخادم يعمل على جهازك الخاص، فهو غير</p><p>[05:08] مدعوم. وإذا كان الخادم يحتاج إلى رمز سري</p><p>[05:11] في إعداداته، فإنه يبقى على حاسوبك. يخبرك</p><p>[05:13] الاستيراد بما تم تخطيه وسببه، لذا اقرأ</p><p>[05:16] تلك القائمة. والآن بخصوص الملف الذي</p><p>[05:19] حذرتك منه. إنه ملف التعليمات الخاص بك.</p><p>[05:22] في Claude code، قد يكون لديك ملف يسمى</p><p>[05:25] claude.md. إنه يحتوي على قواعد مشروعك،</p><p>[05:28] مثل كيفية تسمية الملفات، وكيفية تشغيل</p><p>[05:31] الاختبارات، وما لا يجب لمسه أبداً. عملية</p><p>[05:34] الاستيراد لا تنقل تعليماتك. ولا تنقل</p><p>[05:37] الذاكرة أيضاً. على جهازك الخاص، يمكن لـ</p><p>[05:40] Perplexity قراءة بعض ملفات التعليمات من</p><p>[05:42] مكانها الحالي. لكن بالنسبة لقواعد مشروعك</p><p>[05:46] ، يوصي دليل Perplexity بنقلها إلى ملف</p><p>[05:49] يسمى agents.md. قم بذلك قبل بدء العمل</p><p>[05:52] الفعلي، وإلا فقد لا يعرف مساعدك الجديد</p><p>[05:55] قواعدك. تبقى بعض الأشياء الأخرى في الخلف</p><p>[05:57] أيضاً. لا يتم نقل الخطافات (Hooks).</p><p>[06:00] الخطافات هي إجراءات صغيرة تعمل تلقائياً</p><p>[06:03] ، مثل تشغيل فحص بعد كل تعديل. لا يتم نقل</p><p>[06:05] الوكلاء الفرعيين المخصصين أيضاً. هؤلاء</p><p>[06:08] هم المساعدون الإضافيون الذين أعددتهم</p><p>[06:10] للمهام الجانبية، ولا يتم نقل ملفات</p><p>[06:12] إعداداتك القديمة مباشرة. الآن الباب</p><p>[06:15] الثاني، تطبيق الماك (Mac app). افتح</p><p>[06:17] Perplexity، اذهب إلى الإعدادات، ثم</p><p>[06:20] الاستيراد. اختر التطبيق الذي تنتقل منه،</p><p>[06:23] وقم بمسحه ضوئياً، واختر ما تريد. يمكن</p><p>[06:25] لتطبيق الماك جلب مشاريعك المحلية، وملفات</p><p>[06:28] التعليمات الخاصة بها، ومهاراتك،</p><p>[06:30] والموصلات التي تطابق تلك الموجودة بالفعل</p><p>[06:33] في Perplexity. الموصل هو رابط لتطبيق آخر</p><p>[06:36] . ستحتاج إلى تسجيل الدخول إلى كل واحد</p><p>[06:38] منها. ولكن إليك المفاجأة. استيراد تطبيق</p><p>[06:41] الماك لا ينقل سجل محادثاتك. لذا إذا كنت</p><p>[06:44] تريد محادثاتك القديمة، استخدم سطر</p><p>[06:46] الأوامر. بمجرد الانتهاء من الاستيراد،</p><p>[06:48] تحقق من عملك. لا تثق بالأمر فحسب. شغل</p><p>[06:51] مهارات حاسوب Perplexity لرؤية مهاراتك.</p><p>[06:54] شغل قائمة موصلات حاسوب Perplexity لرؤية</p><p>[06:57] اتصالاتك. ثم افتح جلسة في مشروعك وابحث</p><p>[07:00] عن السطر الذي يشير إلى التعليمات التي</p><p>[07:03] يستخدمها. إذا لم يكن ملف قواعدك موجوداً</p><p>[07:06] ، أصلح ذلك أولاً. ثم امنحه مهمة واحدة</p><p>[07:09] صغيرة وآمنة، مثل تصحيح خطأ مطبعي. راقب</p><p>[07:12] ما يفعله أولاً. توجد ميزة تسمى الأجهزة</p><p>[07:16] المتصلة. تقوم بربط حاسوبك المحمول، أو</p><p>[07:19] محطة العمل، أو خادم بعيد. يفكر الذكاء</p><p>[07:22] الاصطناعي في سحابة Perplexity، ويتم</p><p>[07:24] تنفيذ عمل الملفات على الجهاز الذي تختاره</p><p>[07:26] . هناك أيضاً زملاء الفريق. هؤلاء هم</p><p>[07:29] وكلاء ذوو وظيفة ثابتة، مثل مراجعة الكود</p><p>[07:32] . يستمرون في العمل بعد إغلاق حاسوبك</p><p>[07:35] المحمول، ويطلبون موافقتك قبل الإجراءات</p><p>[07:37] الكبيرة. تحقق من أن خطتك تشملهم. خطتي</p><p>[07:41] البسيطة لك هي هذه. قم بإجراء تجربة أولية</p><p>[07:45] ، وانقل مهاراتك، وأصلح ملف القواعد الخاص</p><p>[07:48] بك، وجرب مهمة صغيرة، ثم قرر. في الوقت</p><p>[07:51] الحالي، هناك فرصة سانحة حيث لم يكتشف</p><p>[07:53] معظم أصحاب الأعمال وكلاء البرمجة هؤلاء</p><p>[07:56] بعد. لن تظل هذه الفرصة متاحة للأبد، لذا</p><p>[07:58] فهذا وقت مناسب لتسبق الآخرين في تعلمها.</p><p>[08:01] داخل &quot;غرفة إدارة أرباح الذكاء الاصطناعي</p><p>[08:04] &quot;، تحصل على دروس يومية تعرض لك أدوات</p><p>[08:06] ذكاء اصطناعي جديدة بخطوات بسيطة. تحصل</p><p>[08:09] على أربع مكالمات تدريبية كل أسبوع حيث</p><p>[08:11] يمكنك الاستفسار عن إعداداتك الخاصة. تحصل</p><p>[08:13] على مكتبة أوامر برمجية حتى لا تقف حائراً</p><p>[08:16] أمام مربع فارغ عند تكليف وكيلك بمهمة.</p><p>[08:18] وتحصل على خريطة الأعضاء حتى تتمكن من</p><p>[08:21] العثور على أعضاء آخرين والتعلم معاً.</p><p>[08:23] الرابط موجود في الوصف أو انتقل إلى</p><p>[08:27] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="174-Claude-Opus-5-6-Sonnet-5-6-Build-and-Automate-Anything.html">← Claude Opus 5.6 + Sonnet 5.6: </a><a href="176-Claude-Video-Agent-is-SCARY-GOOD.html">Claude Video Agent is SCARY GO →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

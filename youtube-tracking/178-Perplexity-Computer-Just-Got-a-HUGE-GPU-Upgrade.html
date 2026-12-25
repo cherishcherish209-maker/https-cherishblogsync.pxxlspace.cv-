@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perplexity Computer Just Got a HUGE GPU Upgrade! 🤯 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Perplexity Computer Just Got a HUGE GPU Upgrade! 🤯</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RIjmtxVBtmE" title="Perplexity Computer Just Got a HUGE GPU Upgrade! 🤯" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RIjmtxVBtmE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Perplexity Computer 现在可以在任务中途添加云 GPU，让笔记本不用承担繁重计算。视频演示训练 AI 模型、3D 渲染和游戏原型等用途，并提醒使用前先核对套餐要求与积分成本。</p>
+<h2>要点</h2>
+<ul>
+<li>云 GPU 可在任务中途添加，无需升级笔记本即可获得 GPU 算力</li>
+<li>应用场景包括训练 AI、3D 渲染和制作游戏原型，添加 GPU 只需几次点击</li>
+<li>使用门槛：需要 Max 套餐和 20,000 积分</li>
+<li>成本风险：用量可能超过支出上限，存储文件也会持续消耗积分</li>
+<li>团队风险：需注意共享文件与密钥的安全</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8194 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（RIjmtxVBtmE.ar-orig.json3），第1次尝试成功】</p><p>[00:00] حصل Perplexity Computer للتو على ترقية</p><p>[00:01] هائلة في وحدة معالجة الرسومات (GPU). هل</p><p>[00:04] جهاز الكمبيوتر المحمول الخاص بك هو السبب</p><p>[00:06] وراء عدم تجربتك لهذا؟ تصبح المروحة صاخبة</p><p>[00:08] . تبدأ الشاشة في التباطؤ. لذا تكتفي</p><p>[00:11] بالقول، هذا ليس لي. ماذا لو لم تكن</p><p>[00:14] المهام الثقيلة بحاجة للمس جهازك أبداً؟</p><p>[00:17] لقد فتح Perplexity ذلك الباب للتو. ولكن</p><p>[00:20] هناك مشكلة يجب أن تعرفها أولاً. اليوم،</p><p>[00:22] سأوضح لك ما يفعله هذا التحديث الجديد،</p><p>[00:25] وكيفية تشغيله، ومن يمكنه استخدامه فعلياً</p><p>[00:27] . وفي النهاية، سأريك إعداداً واحداً</p><p>[00:30] يمكنه الاستمرار في استهلاك رصيدك بصمت</p><p>[00:32] بعد انتهاء العمل. لذا ابقَ معنا من أجل</p><p>[00:35] ذلك. إليك الخبر الكبير. يمكنك الآن إضافة</p><p>[00:38] وحدة معالجة رسومات (GPU) داخل Perplexity</p><p>[00:40] Computer عند حاجتك إليها. دعني أوضح ذلك</p><p>[00:43] . Perplexity Computer هو جزء من</p><p>[00:45] Perplexity الذي ينفذ المهام نيابةً عنك.</p><p>[00:48] أنت لا تطرح عليه سؤالاً فحسب. بل تعطه</p><p>[00:50] مهمة وهو يعمل على إنجاز خطواتها. وحدة</p><p>[00:53] معالجة الرسومات (GPU) هي شريحة خاصة.</p><p>[00:55] إنها بارعة جداً في إجراء الكثير من</p><p>[00:57] العمليات الحسابية في وقت واحد. هذا مهم</p><p>[00:59] لأن بعض المهام ثقيلة جداً بالنسبة</p><p>[01:02] للمعالج العادي. تدريب نموذج ذكاء اصطناعي</p><p>[01:04] هو أحد هذه المهام. بناء مشهد ثلاثي</p><p>[01:07] الأبعاد كبير هو مهمة أخرى. قبل هذا</p><p>[01:09] التحديث، ربما كان عليك تدبير هذه القوة</p><p>[01:12] من مكان آخر. كنت ستضطر لإعداد جهاز منفصل</p><p>[01:15] ، والاتصال به، وتثبيت البرامج، وتأمل أن</p><p>[01:18] يعمل كل شيء. الآن يمكنك طلبه من نفس</p><p>[01:20] المحادثة التي تعمل عليها بالفعل. تعمل</p><p>[01:23] وحدة معالجة الرسومات في السحابة، لذا فهي</p><p>[01:25] لا تستخدم الشريحة الموجودة داخل حاسوبك</p><p>[01:27] المحمول. توفر شركة تسمى Modal هذه الخدمة</p><p>[01:29] خلف الكواليس. يشير Perplexity إلى ثلاثة</p><p>[01:32] أشياء رئيسية يمكنك القيام بها باستخدامها</p><p>[01:34] . يمكنك تدريب نماذج مخصصة على بياناتك</p><p>[01:36] الخاصة. يمكنك معالجة مشاهد ثلاثية</p><p>[01:39] الأبعاد عالية الدقة، ويمكنك إنشاء نماذج</p><p>[01:41] أولية لألعاب الفيديو. إليك طريقة بسيطة</p><p>[01:44] لتصور الأمر. الكمبيوتر هو العامل الذي</p><p>[01:47] ينفذ مهمتك. ووحدة معالجة الرسومات هي</p><p>[01:49] الأداة القوية التي يلتقطها لإنجاز الجزء</p><p>[01:52] الصعب. لا تزال أنت من يشرح ما تريده،</p><p>[01:54] وأنت من يقرر ما إذا كانت النتيجة جيدة</p><p>[01:56] بما يكفي. لذا، كلما كنت أكثر وضوحاً بشأن</p><p>[01:59] الهدف، كانت نقطة البداية أفضل. سأشرح لك</p><p>[02:02] الثلاثة جميعاً بلغة بسيطة. ثم سأريك</p><p>[02:04] النقرات الدقيقة للقيام بذلك. حسناً، نبدأ</p><p>[02:08] بالتدريب. النموذج المخصص هو ذكاء اصطناعي</p><p>[02:11] حصل على تدريب إضافي على نوع عملك. فكر في</p><p>[02:15] مساعد جديد يعرف بالفعل كيفية القراءة</p><p>[02:18] والكتابة. ثم تطلعه على الكثير من أمثلتك</p><p>[02:20] الخاصة حتى يتعلم كيف تحب أن تنجز الأشياء</p><p>[02:23] . هذا التدريب الإضافي يسمى الضبط الدقيق</p><p>[02:26] (fine tuning). مع إضافة وحدة معالجة</p><p>[02:28] الرسومات، يمكن للكمبيوتر إجراء الضبط</p><p>[02:30] الدقيق لنماذج لغوية مفتوحة. يعني مصطلح &quot;</p><p>[02:32] مفتوح&quot; أن النموذج تمت مشاركته ليتمكن</p><p>[02:34] الآخرون من البناء عليه. كما يمكنه تدريب</p><p>[02:37] نماذج التنبؤ. وهي نماذج أصغر تبحث عن</p><p>[02:40] الأنماط لاتخاذ قرار. على سبيل المثال،</p><p>[02:44] توقع ما قد يحدث لاحقاً، أو رصد شيء يبدو</p><p>[02:47] كاحتيال، أو تخمين العملاء المحتمل</p><p>[02:50] مغادرتهم، أو ترتيب قائمة لتكون العناصر</p><p>[02:53] الأكثر فائدة في الأعلى. كما يمكنه حفظ</p><p>[02:56] نقاط التحقق. نقطة التحقق تشبه نقطة الحفظ</p><p>[02:59] في لعبة فيديو. يتم الاحتفاظ بتقدمك حتى</p><p>[03:02] تتمكن من العودة إليه في محادثة أخرى.</p><p>[03:04] توقف سريع قبل أن أعرض لك الجزء التالي.</p><p>[03:07] إذا أردت إتقان أدوات مثل Perplexity</p><p>[03:10] Computer، تعال وتعلم معنا داخل AI Profit</p><p>[03:13] boardroom. هناك خارطة طريق لمدة 30 يوماً</p><p>[03:15] تمنحك ترتيباً واضحاً للمتابعة حتى لا</p><p>[03:18] تضطر لتخمين ما ستتعلمه تالياً. ستبني</p><p>[03:20] مهاراتك خطوة بخطوة من الأساسيات إلى مهام</p><p>[03:23] سير العمل الأكثر تطوراً. هناك أيضاً أربع</p><p>[03:26] مكالمات تدريبية كل أسبوع. لذا إذا واجهت</p><p>[03:29] مشكلة في إعداد أو توجيه أو مهمة كالتي</p><p>[03:32] نغطيها اليوم، يمكنك طرحها في المكالمة</p><p>[03:35] والسؤال عنها. الرابط في الوصف أو توجه</p><p>[03:38] إلى AIprofitboardroom.com. التالي هو</p><p>[03:41] الثلاثي الأبعاد (3D). التصيير يعني تحويل</p><p>[03:44] مشهد ثلاثي الأبعاد إلى صورة نهائية يمكنك</p><p>[03:46] رؤيتها بالفعل. يتطلب ذلك الكثير من</p><p>[03:49] العمليات الحسابية، ولهذا السبب تساعد</p><p>[03:51] وحدة معالجة الرسوميات (GPU) كثيراً.</p><p>[03:53] يمكنك استخدام هذا لبناء مشهد لمنتج، أو</p><p>[03:56] تصميم غرفة، أو مرئيات لدرس ما. يمكنه</p><p>[03:58] أيضاً التعامل مع مشاهد ثلاثية الأبعاد</p><p>[04:01] تعمل في متصفح الويب وعمليات المحاكاة</p><p>[04:03] الثقيلة. المحاكاة هي عندما يقوم</p><p>[04:05] الكمبيوتر بتمثيل كيفية تصرف شيء ما حتى</p><p>[04:08] تتمكن من مشاهدته والتعلم منه. ثم هناك</p><p>[04:11] النماذج الأولية للألعاب. النموذج الأولي</p><p>[04:14] هو نسخة أولية تقريبية. وهو موجود للإجابة</p><p>[04:17] على سؤال واحد. هل هذه الفكرة ممتعة؟ مع</p><p>[04:20] هذا التحديث، يمكن لـ Computer المساعدة</p><p>[04:23] في بناء نموذج أولي قابل للعب وإنشاء</p><p>[04:25] عناصر ثلاثية الأبعاد لوضعها بداخله.</p><p>[04:28] يمكنه تدريب خصوم من الكمبيوتر للعب ضدهم</p><p>[04:30] ، ويمكنه تشغيل اختبارات لعب تلقائية، مما</p><p>[04:33] يعني تجربة اللعبة بالكامل للمساعدة في</p><p>[04:35] العثور على المشكلات. الآن، إليك كيفية</p><p>[04:38] تفعيله. وهذه هي العقبة التي ذكرتها في</p><p>[04:41] البداية. إضافة GPU متاحة فقط في خطط</p><p>[04:45] Perplexity Max و Enterprise Max. هي ليست</p><p>[04:47] متاحة في الخطط المجانية أو Pro أو</p><p>[04:50] Enterprise Pro. وهي نسخة تجريبية بحثية،</p><p>[04:52] مما يعني أنها في مراحل مبكرة وقد تتغير</p><p>[04:55] الأمور. تحتاج أيضاً إلى ما لا يقل عن</p><p>[04:58] 20,000 رصيد Perplexity في حسابك لتشغيلها</p><p>[05:00] . لا يتم خصمها بالكامل مقدماً. يتم</p><p>[05:02] استخدامها أثناء تشغيل عمل وحدة معالجة</p><p>[05:05] الرسوميات. إذا كان لديك صلاحية الوصول،</p><p>[05:07] افتح مهمة Computer على الويب أو في تطبيق</p><p>[05:10] Mac أو Windows. افتح قائمة الإضافة. اختر</p><p>[05:13] إضافة وحدة معالجة رسومات (GPU). حدد سقف</p><p>[05:15] الإنفاق الخاص بك، وهو حدك الأقصى لعمل</p><p>[05:18] وحدة المعالجة. ثم اختر تفعيل الحوسبة</p><p>[05:21] الموسعة. امنحها بضع دقائق للإعداد. أنت</p><p>[05:24] لا تختار الأجهزة بنفسك. يختار الكمبيوتر</p><p>[05:27] أنسب وحدة معالجة تناسب المهمة. إذا تطلبت</p><p>[05:30] وحدة أكبر أو أكثر من واحدة، فسيطلب إذنك</p><p>[05:33] أولاً. يعجبني ذلك لأنك تظل على اطلاع.</p><p>[05:36] بخصوص سقف الإنفاق، يرجى عدم تجاوزه دون</p><p>[05:39] تفكير. انظر إلى الرقم الافتراضي وقم</p><p>[05:41] بخفضه إذا كان أكثر مما ترغب فيه. يتم</p><p>[05:44] التحقق من ذلك كل بضع دقائق، وليس كل</p><p>[05:47] ثانية، لذا قد يتجاوز استخدامك الحد</p><p>[05:49] قليلاً. هناك حد زمني أيضاً. يستمر الوصول</p><p>[05:53] إلى وحدة المعالجة لمدة 24 ساعة. عند</p><p>[05:56] انتهاء ذلك، تحصل مهمة وحدة المعالجة</p><p>[05:58] التالية على 24 ساعة جديدة. إذا وصلت إلى</p><p>[06:01] سقف إنفاقك، سيتوقف عمل وحدة المعالجة.</p><p>[06:03] وإذا نفد رصيدك، سيتوقف العمل تماماً. في</p><p>[06:07] كلتا الحالتين، يتم الاحتفاظ بإعداداتك</p><p>[06:09] وملفاتك. وها هي المعلومة الهادئة التي</p><p>[06:12] وعدتك بها. الملفات المخزنة قد تستهلك</p><p>[06:15] أرصدة حتى عندما لا تقوم بالتدريب أو</p><p>[06:17] المعالجة. لذا عند إنهاء مشروع، احفظ ما</p><p>[06:20] تحتاجه، ثم احذف الملفات الكبيرة التي لا</p><p>[06:23] تحتاجها. إليك بعض الحدود الإضافية التي</p><p>[06:25] يجب معرفتها. تعمل فقط على مهام الكمبيوتر</p><p>[06:28] التي تُنفذ في السحابة، وليس على أجهزتك</p><p>[06:31] الخاصة. لا تعمل في الأبحاث العميقة، ولا</p><p>[06:34] يمكنك استخدامها لجعل إعدادات وحدة</p><p>[06:36] المعالجة متاحة للجمهور. إذا كنت تستخدم</p><p>[06:39] Enterprise Max، فاستمع جيداً. يجب على</p><p>[06:42] المسؤول تفعيلها واختيار الأدوار التي</p><p>[06:45] يمكنها استخدامها. يتشارك الجميع في</p><p>[06:47] مؤسستك نفس بيئة وحدة معالجة الرسومات.</p><p>[06:51] هذا يعني أن الزملاء يمكنهم رؤية أو تغيير</p><p>[06:54] أو حذف مهام وملفات ومفاتيح بعضهم البعض.</p><p>[06:57] لذا اتفقوا على قواعد للفريق قبل أن يضع</p><p>[07:00] أي شخص شيئاً خاصاً. إذن، ما الذي يجب</p><p>[07:03] عليك فعله أولاً؟ لا تبدأ بأكبر فكرة لديك</p><p>[07:07] . اختر مهمة صغيرة واحدة تحتاج حقاً إلى</p><p>[07:09] وحدة معالجة رسومات. دوّن ما تبدو عليه</p><p>[07:12] النتيجة الجيدة. حدد سقف إنفاق منخفضاً.</p><p>[07:15] قم بتشغيلها. ثم تحقق من العمل بنفسك. في</p><p>[07:18] الوقت الحالي، هناك فرصة لم يكتشفها معظم</p><p>[07:21] أصحاب الأعمال بعد، وهذه الفرصة لن تبقى</p><p>[07:24] متاحة للأبد. كن سباقاً في تعلمها داخل &quot;</p><p>[07:28] AI Profit Boardroom&quot;. تحصل على دروس</p><p>[07:30] يومية، لتتعلم التحديثات مثل هذه في خطوات</p><p>[07:34] صغيرة. تحصل على أربع مكالمات تدريبية</p><p>[07:37] أسبوعية حيث يمكنك طرح الأسئلة وتجاوز</p><p>[07:40] العقبات. هناك مكتبة أوامر توفر لك نقاط</p><p>[07:43] انطلاق حتى لا تظل تحدق في مربع فارغ،</p><p>[07:45] وهناك خريطة الأعضاء التي تساعدك في</p><p>[07:48] العثور على أعضاء آخرين والتعلم بجانبهم.</p><p>[07:51] الرابط في الوصف أو توجه إلى</p><p>[07:54] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="177-256GB-SSD-VPS-28-99-yr-Same-Price-Renewal-DediRock-4K-Write-.html">← 256GB SSD VPS $28.99/yr, Same-</a><a href="179-NEW-Claude-Opus-5-6-is-WILD.html">NEW Claude Opus 5.6 is WILD! 🔥 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

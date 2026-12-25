@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grok Bot just got 10X better · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Grok Bot just got 10X better</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ywgu76QD_gg" title="Grok Bot just got 10X better" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ywgu76QD_gg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Grok Bot 的新用法，强调别再只把它当聊天框，因为它现在能构建并发布 Web 应用。视频按三个层级推进：从单个机器人专注做一件事，到打造自己的“Jarvis”处理其余事务，再到完整的 Agent OS，并穿插 Grok 劝阻一条令人不适的跟进消息的片段。</p>
+<h2>要点</h2>
+<ul>
+<li>新变化：可构建、发布 Web 应用，例行任务处理更快</li>
+<li>Level 1：今天就可以交出去的 6 项工作</li>
+<li>现实检验：Grok 明确建议不要发送的那条消息</li>
+<li>Level 2–3：打造自己的“Jarvis”，再进阶到带独立标签页的 Agent OS</li>
+<li>结尾警告：在输入“Yes”之前务必先仔细阅读</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8738 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（ywgu76QD_gg.ar-orig.json3），第1次尝试成功】</p><p>[00:00] أصبح Grokbot أفضل بعشر مرات. تغير</p><p>[00:02] Grokbot الخاص بك للتو. هل لاحظت ذلك حتى</p><p>[00:05] ؟ هل لا تزال تستخدمه كمجرد صندوق دردشة؟</p><p>[00:07] الآن يمكنه بناء أشياء ونشرها على</p><p>[00:09] الإنترنت. وداخل نظام Agent OS، يحصل على</p><p>[00:12] فريق كامل حوله. إذن، في أي مستوى أنت</p><p>[00:15] عالق؟ اليوم، سأعرض لك ما هو جديد. ثم</p><p>[00:18] سأصعد بك عبر مستويات Grokbot الثلاثة.</p><p>[00:20] ابقَ معنا، فهناك لحظة يحذرني فيها Grok</p><p>[00:23] من رسالة كانت ستبدو مزعجة حقاً. ولاحقاً</p><p>[00:26] ، ستقوم لوحة تحكم بإضافة علامة تبويب</p><p>[00:28] جديدة لنفسها. فما الجديد إذاً؟ الأهم هو</p><p>[00:31] التطبيقات. يمكنك الآن أن تطلب من البوت</p><p>[00:34] بناء تطبيق ويب في الدردشة ونشره. فكر في</p><p>[00:36] أداة تتبع بسيطة أو لوحة تحكم صغيرة. يخضع</p><p>[00:39] كل تطبيق لفحص أمني قبل أن يصبح متاحاً.</p><p>[00:42] ما يمكنك نشره يعتمد على خطة اشتراكك.</p><p>[00:45] التالي، الروتين. الروتين هو مهمة تعمل</p><p>[00:48] تلقائياً، حسب جدول زمني أو عند حدوث شيء</p><p>[00:51] ما. يقول فريق Grokbot إن وضع التعليمات</p><p>[00:53] البرمجية الجديد يجعل الروتين أسرع بمرتين</p><p>[00:56] . كما يقولون إنه يستخدم رموزاً أقل بنسبة</p><p>[00:59] 30%في المهام المعقدة. هناك المزيد. يحصل</p><p>[01:02] مشتركو X Premium الآن على حاسوب بوت</p><p>[01:04] وروتين بحد أسبوعي. على جهاز Mac، يمكنك</p><p>[01:07] الإشارة إلى شيء ما على شاشتك والسؤال عنه</p><p>[01:10] . هناك تطبيق لساعة Apple، ويمكن للبوت</p><p>[01:13] قراءة ردوده بصوت عالٍ. إذن ما هو Grokbot</p><p>[01:16] ؟ إنه تطبيق تدردش فيه مع البوتات، ولكل</p><p>[01:19] بوت مهمته الخاصة. تعمل هذه البوتات على</p><p>[01:21] حاسوب سحابي، لذا تستمر في العمل حتى عند</p><p>[01:24] إغلاق حاسوبك. يمكنك استخدام Grokbot داخل</p><p>[01:27] نظام Agent OS. نظام Agent OS هو شاشة</p><p>[01:29] واحدة تعمل فيها وكلاء الذكاء الاصطناعي</p><p>[01:31] لديك معاً. Grokbot موجود هناك ونحن</p><p>[01:33] نستخدمه في هذا الفيديو. إليك المستويات</p><p>[01:35] الثلاثة. المستوى الأول هو بوت واحد يقوم</p><p>[01:38] بمهمة واحدة. المستوى الثاني هو Jarvis</p><p>[01:41] الخاص بك، بوت قائد يدير بقية البوتات.</p><p>[01:44] المستوى الثالث هو نظام Agent OS. لنبدأ</p><p>[01:46] بالمستوى الأول. افتح Grokbot وأنشئ بوت</p><p>[01:49] جديداً. امنحه اسماً. ثم امنحه مهمة دائمة</p><p>[01:52] ، لا مهمة لمرة واحدة. لذا لا تطلب منه</p><p>[01:55] رسالة بريد إلكتروني واحدة. اصنع بوت</p><p>[01:57] صندوق وارد يتولى إدارة بريدك. الآن، مهام</p><p>[02:00] يمكنك تسليمها اليوم. المهمة الأولى هي</p><p>[02:03] صندوق الوارد الخاص بك. قل له: اقرأ صندوق</p><p>[02:05] الوارد الخاص بي. أخبرني بأهم ثلاث رسائل</p><p>[02:08] بريد إلكتروني اليوم ولماذا. اكتب رداً</p><p>[02:11] قصيراً لكل منها بصوت دافئ وبسيط. أخبرني</p><p>[02:13] بعدد الرسائل التي تجاهلتها. لا ترسل أي</p><p>[02:16] شيء. هذا السطر الأخير مهم. أنت تريد</p><p>[02:19] مسودات يمكنك مراجعتها. قد لا يعرف</p><p>[02:21] الروبوت الخاص بك جدول مواعيدك أو أسعارك</p><p>[02:23] ، لذا اقرأ كل رد قبل إرساله. إذا كانت</p><p>[02:26] النبرة غير مناسبة، اطلب منه أن يكون أكثر</p><p>[02:28] اختصاراً أو دفئاً أو أقل رسمية وتحقق</p><p>[02:30] مجدداً. المهمة الثانية هي المتابعات.</p><p>[02:33] هؤلاء هم الأشخاص الذين استفسروا عن عملك</p><p>[02:35] ثم انقطع تواصلهم. قل له: اقرأ استفساراتي</p><p>[02:39] . من الذي انقطع تواصله ويستحق رسالة</p><p>[02:41] اليوم؟ اذكر السبب في سطر واحد. اكتب لكل</p><p>[02:44] شخص رسالة قصيرة تبدو بشرية حول وضعهم</p><p>[02:47] الفعلي. إذا كان هناك شيء يبدو محرجاً أو</p><p>[02:49] خاصاً لا ينبغي ذكره، فقم بالإشارة إليه.</p><p>[02:52] إليك ما حدث عندما طبقت ذلك على عيادة</p><p>[02:54] علاج طبيعي وهمية باستخدام أداة سطر</p><p>[02:56] الأوامر في Grok. إحدى السيدات، وتدعى بيث</p><p>[02:58] ، كانت قد سألت عن آلام الظهر أثناء الحمل</p><p>[03:00] ، ولاحقاً ظهر منشور على فيسبوك يفيد</p><p>[03:02] بأنها وضعت مولودها. قال Grok بتركها</p><p>[03:04] وشأنها وعدم ذكر المولود أو المنشور لأن</p><p>[03:07] ذلك سيبدو وكأنك تراقب حياتها. المهمة</p><p>[03:10] الثالثة هي ملاحظات الاجتماعات. اطلب</p><p>[03:13] القرارات، والمسؤولين عن التنفيذ،</p><p>[03:14] والمواعيد النهائية، والأسئلة التي لم</p><p>[03:16] تُجب. أي شيء لم يُذكر يتم اعتباره غير</p><p>[03:19] متفق عليه. استراحة سريعة قبل أن أطلعك</p><p>[03:21] على الجزء التالي. لدينا خارطة طريق لمدة</p><p>[03:23] 30 يوماً لنظام تشغيل الوكلاء داخل غرفة</p><p>[03:25] إدارة أرباح الذكاء الاصطناعي. تأخذك من</p><p>[03:28] أول روبوت خاص بك إلى نظام تشغيل الوكلاء</p><p>[03:30] الخاص بك، مستوى تلو الآخر. ملف نظام</p><p>[03:32] تشغيل الوكلاء الكامل موجود هناك أيضاً،</p><p>[03:35] جاهز للتثبيت. تحصل أيضاً على حزمة رسائل</p><p>[03:37] المستوى الأول ونظام جارفيس. وهناك أربع</p><p>[03:40] مكالمات تدريبية كل أسبوع. لذا إذا قام</p><p>[03:43] روبوت البريد الوارد الخاص بك بشيء غريب</p><p>[03:45] أو لم يعمل روتينك، أحضر إعداداتك واحصل</p><p>[03:47] على المساعدة. الرابط في الوصف أو اذهب</p><p>[03:50] إلى aiprofitboardroom.com. المهمة</p><p>[03:52] الرابعة هي النصوص القانونية الدقيقة.</p><p>[03:54] انسخ عقد إيجار وضعه هناك. اطلب تبسيطه</p><p>[03:57] بلغة واضحة وسؤالاً واحداً للمحامي. هذه</p><p>[03:59] ليست استشارة قانونية. المهمة الخامسة هي</p><p>[04:02] المراجعات. اطلب ردوداً قصيرة ودافئة دون</p><p>[04:05] وعود جديدة. ثم اطلب النمط الوحيد الذي</p><p>[04:08] يجب عليك إصلاحه. المهمة السادسة هي البحث</p><p>[04:11] . اطلب منه البحث في المنشورات العامة على</p><p>[04:14] منصة X عن الشكاوى الشائعة في مجالك. لا</p><p>[04:16] منشورات أو أرقام مختلقة. لتشغيله يومياً</p><p>[04:19] ، قل: في أيام العمل الساعة 7:00، أرسل لي</p><p>[04:21] خطة. قريباً سيكون لديك 10 محادثات وستجد</p><p>[04:24] نفسك تتنقل بينها. هنا يأتي دور المستوى</p><p>[04:27] الثاني. الخطوة الأولى: أنشئ روبوتاً يسمى</p><p>[04:30] جارفيس. عندما تقول &quot;صباح الخير&quot;، يجب أن</p><p>[04:32] يقرر ما تم إنجازه، وما هو معلق، وما هي</p><p>[04:35] الأولوية. أخبره بحفظ ذلك. الخطوة الثانية</p><p>[04:38] : اطلب صفحة لجارفيس تعرض روبوتاتك</p><p>[04:40] والمهام المعلقة. أضف أزرار اعتماد تقوم</p><p>[04:43] فقط بتحديد المهام المكتملة على الشاشة.</p><p>[04:45] الخطوة الثالثة: امنحه مهمة حقيقية مثل</p><p>[04:47] قراءة مواقع الشركات المحلية. للقراءة فقط</p><p>[04:50] ، بدون تواصل وبدون نماذج. باستخدام</p><p>[04:53] جارفيس، يمكنك بناء مصنع للتسويق. بوت</p><p>[04:55] واحد يخطط، وآخرون يكتبون، ومفتش يدقق كل</p><p>[04:59] سطر مقابل حقائق عملك. يمكنك أيضًا بناء</p><p>[05:02] غرفة اجتماعات ذكاء اصطناعي حيث تتجادل</p><p>[05:04] خمسة بوتات حول مسألة صعبة قبل أن تقرر</p><p>[05:06] أنت. الآن، المستوى الثالث. يتكون من</p><p>[05:09] جزأين. الأول هو نظام تشغيل الوكلاء</p><p>[05:11] الكامل على جهاز الكمبيوتر الخاص بك. يجلس</p><p>[05:13] جروك بجانب كلود وهيرميس وكودكس وأوبن كلو</p><p>[05:16] وغيرهم، جميعًا على شاشة واحدة. إليك لوحة</p><p>[05:19] التحكم هذه. لقد قمت بنسخ نظام تشغيل</p><p>[05:21] الوكلاء للحفاظ على النظام الفعلي آمنًا،</p><p>[05:24] ثم طلبت من أداة سطر أوامر جروك إضافة</p><p>[05:25] متتبع للعملاء المحتملين. في 6 دقائق و 43</p><p>[05:28] ثانية، قام بتغيير الكود وفتحت علامة</p><p>[05:30] تبويب جديدة بداخلها ثلاثة عملاء محتملين</p><p>[05:33] تجريبيين. كما أنهم يتشاركون ذاكرة واحدة</p><p>[05:36] مبنية من ملاحظاتك في أوبسيديان حتى يتمكن</p><p>[05:38] وكلاؤك من معرفة عروضك وعملائك وقواعدك.</p><p>[05:41] إنهم يعملون كفريق أيضًا. في نظام كانبان</p><p>[05:43] للوكلاء، وكيل واحد يخطط، وواحد ينفذ،</p><p>[05:46] وواحد يراجع. هناك أيضًا علامات تبويب</p><p>[05:48] للإعلانات، والتصميم، والمواقع</p><p>[05:50] الإلكترونية، والفيديو، وتحسين محركات</p><p>[05:52] البحث. الجزء الثاني هو المجرة، والتي</p><p>[05:54] تعيش داخل جروك بوت. يظهر كل بوت كنجم</p><p>[05:57] ويمكنك متابعة مهمة واحدة من بوت إلى آخر</p><p>[06:00] . تظهر القرارات على شكل بطاقات. اسحب</p><p>[06:03] لليمين للموافقة أو لليسار للتأجيل. إذًا</p><p>[06:06] ، لماذا نظام تشغيل الوكلاء؟ فكر في</p><p>[06:08] الطريقة القديمة. أنت تبدأ من الصفر في كل</p><p>[06:10] محادثة. أنت تنسخ وتلصق بين علامات</p><p>[06:13] التبويب. أنت تقرأ كل تقرير بنفسك، وتتابع</p><p>[06:16] كل مهمة. مع نظام تشغيل الوكلاء، يتشارك</p><p>[06:19] وكلاؤك ما يعرفونه. ينتقل العمل عبر لوحة</p><p>[06:22] واحدة. يمكنك استخدام الوكيل المناسب لكل</p><p>[06:25] مهمة دون التنقل بين النوافذ، وعندما ينقص</p><p>[06:28] شيء ما، يمكنك طلب بنائه. الآن، قد تفكر،</p><p>[06:31] أنا لست تقنيًا. المستويان الأول والثاني</p><p>[06:34] هما في الغالب مجرد رسائل. المستوى الثالث</p><p>[06:37] يتطلب إعدادًا أكبر، لذا اجعله الأخير. قد</p><p>[06:40] تقلق أيضًا من أنه قد يرسل شيئًا سخيفًا.</p><p>[06:42] تم تصميم جروك بوت لصياغة الأشياء وانتظار</p><p>[06:45] موافقتك قبل الإرسال أو النشر. شيء جديد</p><p>[06:48] واحد يجب الانتباه إليه. إذا كانت بطاقة</p><p>[06:50] موافقة واحدة مفتوحة وكتبت نعم، فهذا يعني</p><p>[06:52] الموافقة عليها. لذا اقرأ البطاقة أولًا.</p><p>[06:55] وهل سينجح هذا مع عملك؟ رسائل البريد</p><p>[06:57] الإلكتروني، والملاحظات، والمراجعات،</p><p>[06:59] والنصوص الدقيقة تظهر في كل مكان تقريبًا</p><p>[07:01] . فقط استبدلها بتفاصيلك الخاصة. إليك</p><p>[07:03] خطتك لهذا الأسبوع. اليوم، أنشئ بوتًا</p><p>[07:06] واحدًا وأرسل إليه رسالة البريد الوارد.</p><p>[07:08] غدًا، جرب رسالة المتابعة واقرأ ما يحدده</p><p>[07:11] . ثم قم بإعداد روتين واحد. عندما يكون</p><p>[07:14] لديك بضعة بوتات وتبدأ في الضياع، ابنِ</p><p>[07:16] جارفيس. وعندما ترغب في جمع كل وكلائك في</p><p>[07:19] مكان واحد، انتقل إلى نظام تشغيل الوكلاء</p><p>[07:21] Agent OS. في الوقت الحالي، هناك فرصة</p><p>[07:23] سانحة لم يدركها معظم أصحاب الأعمال بعد.</p><p>[07:26] هذه الفرصة لن تدوم للأبد، لذا ابدأ</p><p>[07:28] بتعلمها مبكراً في قاعة اجتماعات أرباح</p><p>[07:30] الذكاء الاصطناعي. هناك دروس تعليمية</p><p>[07:32] يومية لتتعلم خطوة صغيرة في كل مرة. هناك</p><p>[07:35] أربع مكالمات توجيهية كل أسبوع لتتمكن من</p><p>[07:37] طرح أسئلة حول إعداداتك الخاصة. هناك</p><p>[07:39] مكتبة للأوامر البرمجية حتى لا تضطر</p><p>[07:41] للتحديق في مربع فارغ. هناك خريطة للأعضاء</p><p>[07:44] لتجد أشخاصاً بالقرب منك يتعلمون أيضاً.</p><p>[07:46] ستحصل أيضاً على ملف Agent OS الكامل</p><p>[07:49] جاهزاً للتثبيت مع خارطة طريق لمدة 30</p><p>[07:52] يوماً. الرابط في الوصف أو توجه إلى موقع</p><p>[07:55] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="161-用-muse-打造私人英语家教-完整上手教程.html">← 用 muse 打造私人英语家教，完整上手教程</a><a href="163-10-18美元包年VPS-双十二最低年付10美元1Gbps带宽1TB每月流量支持流量翻倍-中国大陆地区IPv4和IPv6.html">【10.18美元包年VPS】双十二最低年付10美元1Gbps →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

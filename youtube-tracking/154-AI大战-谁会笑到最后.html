@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI大战，谁会笑到最后 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>AI大战，谁会笑到最后</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·HAIRU 网络教室</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/L_TuDMa-EFk" title="AI大战，谁会笑到最后" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=L_TuDMa-EFk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这期视频借《资治通鉴》和北宋前后的历史兴衰规律，类比拆解当下 AI 巨头的竞争格局，试图看清各家的基因、命脉与可能结局。看点在于把马斯克、黄仁勋、苹果、Anthropic、OpenAI、谷歌、Kimi 以及字节、阿里、DeepSeek 放进三大战场对照，并以企业生命周期五句法则收尾。</p>
+<h2>要点</h2>
+<ul>
+<li>第一局“强人治国 vs 防弊立国”：SpaceX 马斯克、英伟达黄仁勋，对照苹果与 Anthropic</li>
+<li>第二局“秦汉对决与引狼入室”：OpenAI 类比秦，谷歌类比汉朝加北宋，月之暗面 Kimi 类比五代武将</li>
+<li>第三局聚焦国内三强：字节豆包、阿里与被称为“AI 界的瑞士”的 DeepSeek 的生存哲学</li>
+<li>结尾提炼五句底层法则：创业靠人心，洗牌熬内耗，换代看实政，守业靠纠错，鼎盛怕不能克终</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5663 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）；官方字幕3次失败：无官方字幕轨道 | 无官方字幕轨道 | 无官方字幕轨道】</p><p>[00:00] 今天的AI大战打得热闹非凡</p><p>[00:02] 有人天天发新模型</p><p>[00:04] 有人疯狂融资</p><p>[00:06] 有人在旁边暗冰不动</p><p>[00:08] 如果你也看得眼花辽乱</p><p>[00:10] 我换个视角带你跳出来看</p><p>[00:12] 用一本1000年前的书</p><p>[00:14] 《资质通鉴》</p><p>[00:15] 司马光花19年写了294卷</p><p>[00:18] 从战国纪到武带就干了一件事</p><p>[00:21] 把决定新摔的关键局</p><p>[00:23] 好做法和坏教训摆出来</p><p>[00:26] 我把整部资质通鉴</p><p>[00:28] 加上北宋前后的历史拆完之后</p><p>[00:30] 发现今天AI巨头的每一部</p><p>[00:33] 司马光1000年前早就写过了</p><p>[00:36] 今天我们不被概念</p><p>[00:37] 直接拉开三大战场</p><p>[00:39] 看看这群现代巨头</p><p>[00:41] 到底在重演哪些古代剧本</p><p>[00:43] 先看最极端的两派</p><p>[00:45] 左边这派叫强人治国</p><p>[00:48] 意思很简单</p><p>[00:49] 公司靠一个人压着转</p><p>[00:51] 方向它指</p><p>[00:52] 内耗它压</p><p>[00:53] 代表是谁</p><p>[00:54] SpaceX和英伟达</p><p>[00:56] 马斯克是典型的周世宗士强人</p><p>[00:58] 目标只有一个</p><p>[01:00] 火星</p><p>[01:01] 赏罚分明</p><p>[01:02] 亲自定技术细节</p><p>[01:04] 他把所有可能的内耗</p><p>[01:05] 派系斗争全都压死了</p><p>[01:08] 但你仔细想</p><p>[01:09] 这是人质的巅峰</p><p>[01:10] 不是制度的胜利</p><p>[01:12] 新建那种烧钱十年的豪赌</p><p>[01:15] 换一个职业经理人上台</p><p>[01:17] 第一件事一定是砍掉保利润</p><p>[01:19] 所以SPXI的进攻性有多久</p><p>[01:22] 完全取决于马斯克能干多久</p><p>[01:25] 他今年54岁</p><p>[01:26] 就算活到80</p><p>[01:28] 也只有26年窗口期</p><p>[01:30] 英伟达的黄仁勋也是同一个结构</p><p>[01:33] 他搞扁平化管理</p><p>[01:34] 直接管几十个副总裁</p><p>[01:36] 谁想搞山头</p><p>[01:37] 他一眼就看见</p><p>[01:39] Quda那套生态是他20年死磕出来的</p><p>[01:42] 换别人早砍了</p><p>[01:44] 但问题在于</p><p>[01:45] 英伟达是上市公司</p><p>[01:46] 黄仁勋今年63岁</p><p>[01:48] 一旦他离开</p><p>[01:49] 华尔街推上来的首成CEO</p><p>[01:52] 第一要务是保股价</p><p>[01:54] 到时候游戏数据中心</p><p>[01:56] 汽车机器人几条线抢资源</p><p>[01:59] 就是古代的五人费力</p><p>[02:00] 谁手里有兵谁就说了算</p><p>[02:03] 这就是上书里说的克中难题</p><p>[02:05] 开局风神不难</p><p>[02:07] 难的是善始善终</p><p>[02:09] 强人离开后</p><p>[02:10] 公司还能不能活下去</p><p>[02:12] 英伟达的克中时钟</p><p>[02:14] 走得比SPX还要快</p><p>[02:16] 再看右边这派</p><p>[02:17] 刚好反过来</p><p>[02:18] 叫防避立国</p><p>[02:20] 宋太祖赵邝印建国时</p><p>[02:22] 第一件事不是想着怎么打仗</p><p>[02:24] 而是怎么防止五代五将造反重演</p><p>[02:27] 所以他悲久士兵权</p><p>[02:29] 重用文官</p><p>[02:30] 设制度互相制衡</p><p>[02:32] 结果呢</p><p>[02:33] 防住了内乱</p><p>[02:34] 代价是官僚主义</p><p>[02:36] 效率低下</p><p>[02:37] 养出了一堆贤官</p><p>[02:38] 贤兵和无底洞一样的开销</p><p>[02:40] 这就是北宋的三荣三费</p><p>[02:43] 今天AI界把这套玩的</p><p>[02:45] 最彻底的是苹果</p><p>[02:47] 苹果在AI大战里</p><p>[02:48] 几乎没什么声响</p><p>[02:49] 原因很简单</p><p>[02:51] 它是典型的首页期</p><p>[02:52] 大一统王朝</p><p>[02:53] 防避防过头了</p><p>[02:55] iPhone就是它的严铁专营</p><p>[02:57] 现金流无敌</p><p>[02:58] 库克则是宽人少爵的宋人宗</p><p>[03:01] 首页一流</p><p>[03:02] 进攻性为0</p><p>[03:03] AI竞赛需要开放数据</p><p>[03:05] 烧钱买算力</p><p>[03:06] 快速示错</p><p>[03:08] 苹果的每一条规矩都反着来</p><p>[03:10] 隐私政策不让用用户数据训练</p><p>[03:12] 封闭生态不让接外部模型</p><p>[03:15] 财务纪律不让瞎烧钱</p><p>[03:17] Siri机避十年</p><p>[03:18] 好不容易喊着要变法救币</p><p>[03:20] 推个Apple intelligence</p><p>[03:22] 却跳票缩水</p><p>[03:23] 活脱脱北宋的庆利新政腰折</p><p>[03:26] 但苹果不会死</p><p>[03:27] 家底太后</p><p>[03:28] 它大概率会变成AI时代的北宋</p><p>[03:31] 制度完善</p><p>[03:32] 产品优雅</p><p>[03:33] 但打仗不行</p><p>[03:34] 最后花钱接入Gemini或Chat GPT</p><p>[03:37] 相当于交税币买和平</p><p>[03:39] 一句话</p><p>[03:40] 苹果防币防住了乱</p><p>[03:41] 也防住了AI</p><p>[03:43] 和苹果一样信奉防币的</p><p>[03:45] 还有如今风头最胜的Anthropic</p><p>[03:48] 它还没称霸</p><p>[03:49] 就先把防币写进了DNA</p><p>[03:51] 用公益信托控股防独裁</p><p>[03:53] 安全优先</p><p>[03:55] 更觉得是</p><p>[03:56] 它把防币完成了古代的</p><p>[03:58] 闭关海境</p><p>[03:59] 2016年11月</p><p>[04:00] 刚生效的新规</p><p>[04:02] 直接搞起川透式封杀</p><p>[04:04] 人 公司注册地</p><p>[04:06] 甚至海外公司背后</p><p>[04:07] 有中资控股</p><p>[04:08] 都一刀切封号</p><p>[04:09] 还得配合实名认证查录影</p><p>[04:12] 它这么防着华人开发者</p><p>[04:14] 表面看是反感</p><p>[04:15] 撥开看就三层算计</p><p>[04:17] 一是怕模型争流</p><p>[04:19] 被人偷师</p><p>[04:20] 二是借绝对安全合规</p><p>[04:22] 向华盛顿交投名状</p><p>[04:23] 三是典型的北宋心态</p><p>[04:25] 染外必先防内</p><p>[04:27] 结果呢</p><p>[04:28] 它虽然现在编程</p><p>[04:29] 和长文本很火</p><p>[04:31] 但钱靠亚马逊</p><p>[04:32] 和谷歌书雪借鲁自残</p><p>[04:34] 又亲手把最活跃的</p><p>[04:36] 华人开发者推向对手</p><p>[04:38] 它的未来很像北宋</p><p>[04:39] 受人尊敬 规矩极严</p><p>[04:41] 产品优雅</p><p>[04:42] 但在乱世肉搏里</p><p>[04:44] 愤而被残食</p><p>[04:45] 最终划向第二梯队</p><p>[04:47] 如果说第一局拼的是</p><p>[04:49] 基因 第二局拼的</p><p>[04:50] 就是命和家底</p><p>[04:51] 先看OpenAI</p><p>[04:53] 它就是AI界的情</p><p>[04:55] 锋利 但脆</p><p>[04:57] 奥特曼是情使皇室人物</p><p>[04:59] 进攻性全行业最强</p><p>[05:01] 但情的毛病它全占了</p><p>[05:03] 内部清洗</p><p>[05:04] 向极了服输和胡骇之争</p><p>[05:06] 烧钱无底动</p><p>[05:08] 全靠微软书雪</p><p>[05:09] 外面还树敌太多</p><p>[05:11] 这就触碰了</p><p>[05:12] 资质通鉴里</p><p>[05:12] 两个非常凶险的词</p><p>[05:14] 借鲁自残和连金灭疗</p><p>[05:17] 当年石镜堂</p><p>[05:18] 歌让烟云十六周</p><p>[05:19] 借气丹兵当皇帝</p><p>[05:21] 短期是旧了极</p><p>[05:22] 长期是自残</p><p>[05:24] 北宋联合金国去灭疗国</p><p>[05:26] 结果金灭了疗</p><p>[05:27] 回头就把北宋给灭了</p><p>[05:29] 今天的OpenAI靠微软</p><p>[05:31] Anthrope靠亚马逊和谷歌书雪</p><p>[05:34] 本质上都是在用短期联盟</p><p>[05:36] 换生存空间</p><p>[05:37] 背后都藏着隐狼入世的影子</p><p>[05:39] 秦统一天下十五年就亡了</p><p>[05:42] OpenAI能不能熬过</p><p>[05:43] 内部折腾和盟友撤走</p><p>[05:45] 是最大的问号</p><p>[05:46] 再看他的死对头谷歌</p><p>[05:48] 谷歌是汉朝和北宋的合体</p><p>[05:51] 搜索广告是他的掩铁专营</p><p>[05:53] 躺着就把钱挣了</p><p>[05:54] 但钱来的太容易</p><p>[05:56] 并就来了</p><p>[05:57] 典型的三戎三费</p><p>[05:58] 十几万员工</p><p>[05:59] 层层审批是戎官</p><p>[06:01] 养着一堆不赚钱的项目是戎兵</p><p>[06:03] 烧钱搞各种副业是戎费</p><p>[06:06] 而CEO皮查一</p><p>[06:07] 同样是个宽人少爵的宋人宗</p><p>[06:09] 当年chatgpt横空出世</p><p>[06:12] 逼着谷歌变法就毙</p><p>[06:14] 他合并deepmind紧急推出jamini</p><p>[06:17] 就是一场现代版的庆丽新政</p><p>[06:19] 好在谷歌家底实在太厚了</p><p>[06:22] tpu芯片是冰泉</p><p>[06:24] youtube和安卓是江山</p><p>[06:26] 海量数据是明星</p><p>[06:27] 所以他的走向很明确</p><p>[06:29] 赢不了乱世</p><p>[06:31] 但也绝不会死</p><p>[06:32] 稳稳当成ai时代的汉朝</p><p>[06:34] 唯一要注意的风险是反垄断拆分</p><p>[06:37] 那就像汉末周末歌剧一样</p><p>[06:39] 但官司能打十年</p><p>[06:41] 他耗得起</p><p>[06:42] 至于国内那些靠融资冲刺</p><p>[06:45] 主打单点技术突袭的创业公司</p><p>[06:47] 比如月之暗面</p><p>[06:48] 更像是五代五将</p><p>[06:50] kimi长文本曾经经验一时</p><p>[06:52] 但没家底没现金流</p><p>[06:54] 全靠融资输血</p><p>[06:56] 在没有绝对互成合的ai乱世</p><p>[06:59] 技术优势半年就被超平</p><p>[07:01] 要么被巨头收编</p><p>[07:02] 要么慢慢掉队</p><p>[07:04] 最后我们拉回国内战场</p><p>[07:05] 看看三家很有意思的玩家</p><p>[07:08] 字节豆包是国内的情</p><p>[07:10] 算法是商严变法</p><p>[07:12] 豆英是虎狼之师</p><p>[07:14] 流量就是他的道义明星</p><p>[07:16] 豆包不靠模型本身做到全球第一</p><p>[07:19] 靠的是分发碾压</p><p>[07:21] 豆英 头条 番茄全是他的疆域</p><p>[07:25] 更重要的是</p><p>[07:26] 张一鸣今年才43岁</p><p>[07:28] 比马斯克小11岁</p><p>[07:30] 比黄仁勋小20岁</p><p>[07:31] 年龄本身就是最大的互成合</p><p>[07:34] 钱是自己的</p><p>[07:35] 不用借鲁自残</p><p>[07:37] 未来20年</p><p>[07:38] 豆包在国内称王的概率很高</p><p>[07:40] 真正的难点在于出海受阻</p><p>[07:43] 就像秦国暂时还出不了韩古关</p><p>[07:45] 阿里是汉朝加北宋的合体</p><p>[07:48] 云计算是严铁专营</p><p>[07:50] 电商是江山</p><p>[07:51] 通易是他的军队</p><p>[07:53] 他同样有大公司的三荣病</p><p>[07:55] 前几年换帅也向五代走马登</p><p>[07:58] 但AI对他来说是首业工具</p><p>[08:00] 他不需要拼命也不会死</p><p>[08:03] 他笑到最后是首成之笑</p><p>[08:05] 最让我佩服的是Deep Seek</p><p>[08:07] 如果说别人都在争当秦皇汉武</p><p>[08:10] Deep Seek活成了AI界的瑞士</p><p>[08:12] 他的钱是换方自己的</p><p>[08:14] 不用看资本脸色</p><p>[08:15] 不用借鲁自残</p><p>[08:17] 他的开源路线</p><p>[08:18] 赢下了最难得的道义民心</p><p>[08:20] 和生态互成合</p><p>[08:22] 把成本压到别人的十分之一</p><p>[08:24] 这是顶级的用兵之数</p><p>[08:26] 他的风险当然有</p><p>[08:27] 芯片被卡</p><p>[08:29] 人才被挖</p><p>[08:29] 商业化弱</p><p>[08:31] 但他抓住了课中最核心的密码</p><p>[08:33] 不追求称霸</p><p>[08:34] 所以不会胜及而衰</p><p>[08:36] 秦朝亡于统一后的瞎折腾</p><p>[08:39] Deep Seek</p><p>[08:40] 不追求统一不瞎折腾</p><p>[08:42] 只做技术上的活菩萨</p><p>[08:44] 十年后OpenAI</p><p>[08:45] 可能已经换了三任CEO</p><p>[08:47] 谷歌还在无聊的手城</p><p>[08:49] 而Deep Seek可能还在安静的</p><p>[08:51] 发着开源模型</p><p>[08:52] 把这盘棋下完</p><p>[08:53] 如果你问我未来十年</p><p>[08:55] 谁能一统江湖</p><p>[08:56] 我的判断是谁也统一不了</p><p>[08:59] 算力 数据 生态</p><p>[09:01] 没有任何一家能全占</p><p>[09:03] 全球大概率是OpenAI</p><p>[09:04] 秦和谷歌 汉 双级对峙</p><p>[09:07] 洗牌至少还要再打五年</p><p>[09:09] 资质通见里关于企业生命周期的</p><p>[09:11] 底层法则其实就五句话</p><p>[09:14] 创业靠人心 洗牌熬内耗</p><p>[09:16] 换代看时政 首业靠纠错</p><p>[09:19] 鼎盛怕不能克中</p><p>[09:21] 今天这场AI大战</p><p>[09:22] 正处在最残酷的乱世洗牌期</p><p>[09:25] 活到最后的未必是此刻</p><p>[09:27] 嗓门最大 模型最丰利的那一个</p><p>[09:29] 而是内耗最小</p><p>[09:31] 纠错机制没被亲手拆毁</p><p>[09:33] 真正懂得克中的那一个</p><p>[09:35] 当然 还有一种最聪明的活法</p><p>[09:37] 就像Deep Seek一样</p><p>[09:39] 压根不去抢那个王座</p><p>[09:40] 反而最有可能笑到最后</p></div></details>
+</article>
+<div class="pager"><a href="153-Google-Antigravity-Updates-are-GAME-CHANGER.html">← Google Antigravity Updates are</a><a href="155-外区苹果-ID-怎么选-美区-港区-土耳其区对比-ChatGPT-下载与订阅价格-App-Store-登录教程-2026.html">外区苹果 ID 怎么选？美区、港区、土耳其区对比｜ChatG →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
