@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stay on Track With a Health Routine | Muse Use Cases Lesson 26 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Stay on Track With a Health Routine | Muse Use Cases Lesson 26</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-21</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/t56Jo9wyTvA" title="Stay on Track With a Health Routine | Muse Use Cases Lesson 26" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=t56Jo9wyTvA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Learn Muse 第26课讲如何用 Muse 守住健康 routine：多数计划不是崩掉的，而是在「说不清这周到底好不好」的雾里淡掉的，解法是让 Muse 记日志、跑周复盘。用一个4周样例（每周3练、多数早晨称重、每次训练后一句感受）演示：只看周平均体重、每周只改一处，系统小到能长期坚持。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>记录规则极简：每次训练后发一条短消息——完成了什么 + 一个诚实感受词（strong/flat/rushed/cut short）；漏练当天也记原因（如晚会），复盘看到的就不是失败而是可修的排期问题</li>
+<li>体重只看周平均、不看单日：单日是天气、周平均是气候；样例四周平均212.4→211.6→210.9→209.8磅，单日却在208–214间跳，28天称了24次已足够看趋势</li>
+<li>每周固定一天5分钟复盘：计划 vs 完成（样例9/12=75%）、周平均对比、笔记归组找模式——漏掉的全是晚间场，flat/rushed 也集中在晚上</li>
+<li>每周只做一个由证据决定的调整：样例把两场晚间训练挪到早晨，其余不变；改五处学不到东西，改一处日志就成了可读结果的实验</li>
+<li>复盘结尾要排好下周并留一个待答问题（如「早晨场发生了吗」），把各周串成一条证据链；坏周也照样记、照样复盘、只改一处</li>
+<li>边界意识：日志只能说明练没练、何时练、感受如何和趋势走向，不能解释身体为何变化，更不替代专业建议</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8859 字</span></summary><div class="transcript"><p>Learn Muse. &gt;&gt; Most health routines do not fall apart in a dramatic moment. They fade in a fog. You worked out some days, you skipped some days. The scale said one thing on Tuesday and something ruder on Thursday. By Sunday, you cannot honestly say whether the week went well, so you do what most of us do. You either change everything at once or you change nothing and hope next week feels different. Neither one is a plan. Tonight, we build the missing piece. One place where the week gets reviewed plainly. Workouts planned, workouts done, weigh-ins averaged instead of worshipped, progress stated in one honest paragraph, and exactly one adjustment chosen for next week. Not five, one. Muse keeps the log and runs the review. You just tell the truth for seven days. Our example is a sample built for this lesson. One person, four weeks of a simple routine. Three workouts a week, a weigh-in most mornings, and a short note after each session about how it went. That is the whole raw material. 12 workouts planned across the month, nine completed. Weigh-ins on 24 of the 28 mornings. Nothing fancy, nothing tracked to the gram, and that is deliberate. A log you will actually keep beats a perfect log you abandon by Wednesday. Notice what is not in here. No meal plans, no medical anything, no advice from the internet. Just the two signals this lesson is about. Did the sessions happen and what is the trend underneath the daily noise? Everything Muse does in the next few minutes comes from those two signals and the notes attached to them. The first instruction to Muse is about what counts as a log entry. After workout, one short message. Done, what it was, and one honest word about how it felt. Strong, flat, rushed. Cut short. That one word matters more than it looks because four weeks later, it is the difference between a calendar and an explanation. Watch the sample. Week one, three sessions, all done. Notes say strong, strong, flat. Week two, two done, one missed, and the missed one carries a note from the day itself. Late meeting, session never started. That note is gold. Without it, the review sees a failure. With it, the review sees a scheduling problem, and scheduling problems have fixes. Muse files every entry the same way. Date, session, note. So the review never has to reconstruct the week from memory. Memory is where routines go to get graded on a curve. The log grades on evidence. Now, the scale and the rule that saves people from quitting in week two. A single morning weigh-in is weather. The weekly average is climate. Water, salt, a late dinner, a hard session the day before, all of it moves the daily number by pounds that have nothing to do with progress. So Muse never reports a single weigh-in as a verdict. It averages the week. Look at the sample. Week one averages 212.4 pounds. Week two, 211.6. Week three, 210.9. Week four, 209.8. Inside those weeks, individual mornings bounced as high as 214 and as low as 208. And if our sample person had judged the routine by any one of those mornings, they would have celebrated twice and quit once, all over noise. The averages tell the calmer story. Down 2.6 pounds across four weeks in the same direction every week. Slow, boring, and exactly what real progress usually looks like. The review states it that plainly. No confetti, no alarm. And notice the missing mornings because they teach the other half of this step. Four weigh-ins never happened, and the average did not care. 24 entries out of 28 is more than enough to see a trend, which means a skipped morning is a skipped morning, not a broken streak. The system is built to survive ordinary life because ordinary life is the environment it has to work in. A routine that only functions during a perfect month is not a routine. It is a performance, and performances end. Here is where the routine either becomes a system or stays a mood. Once a week, same day, Muse pulls the whole picture into one short review. Sessions planned against sessions done. The weekly average against the weeks before it. The notes grouped so patterns stop hiding. Run it on the sample month and three facts stand up. First, adherence is nine of 12, 75%, and every single missed session was an evening session after a long day. Not one morning session was missed. Second, the flat and rushed notes cluster on the same evenings, which says the sessions that did happen late were the worst ones. Third, the trend is moving the right way at a pace nobody needs to fix. That is the whole review. Three facts, each one traceable to an entry, none of them a feeling. A review like that takes Muse a minute to assemble and takes you five minutes to read, and it replaces the Sunday night fog with something you can actually act on. Now, the discipline that makes this work, one adjustment for next week, chosen by the evidence, not by frustration. The sample practically chooses it for us. Evening sessions are where the routine leaks. So next week, the two evening sessions move to the morning before the day can eat them. Same workouts, same three sessions, same everything else. Only the time changes because the time is what the log indicted. Notice what we did not do. We did not add a fourth workout to punish the misses. We did not slash anything because of one heavy Tuesday morning. We did not redesign the routine in a burst of Sunday motivation that Monday would not recognize. One change aimed at the proven leak, small enough that next week&#x27;s review can tell us whether it worked. That last part is the point most people miss. If you change five things and the week improves, you learned nothing. Change one thing and the log becomes an experiment with a readable result. The review ends by setting up the week it just judged. Muse lays out the three sessions on their new mornings, puts the weigh-in reminder where the sample person already kept it, and writes the one question next Sunday&#x27;s review has to answer. Did the morning sessions happen? That question is the thread that ties the weeks together. Without it, each week is a fresh start, and fresh starts are exhausting. With it, the routine is one long conversation with evidence, and every week either confirms the last adjustment or sends you back to the log for a better one. And when a week goes sideways, because some week will, the system has a rule for that, too. A bad week gets logged exactly like a good one, reviewed exactly like a good one, and answered with exactly one adjustment. The routine does not need your best week. It needs your honest one, repeated. One honest boundary before we put this together, because a good system knows its edges. The log can tell you whether the sessions happened, when they happened, and how they felt. It can show you the trend under the noise. It cannot tell you why the trend moved, and it should never pretend to. The moment the review starts explaining your body to you, it has left its job. Its job is narrower and more useful. Keep the records straight, state the facts plainly, and you choose the next small adjustment to the routine itself. The schedule, the timing, the number of sessions, the question for next week, those are the levers this system owns. Everything beyond them belongs to you and to people qualified to advise you, not to a log, however tidy. Keeping that boundary is not a weakness in the design. It is what makes the review trustworthy. A review that only claims what its entries can prove is a review you can believe on the weeks when the news is not what you hoped. And those are precisely the weeks when believing it matters most. Put it together and the system is almost embarrassingly small. One short message after each session with one honest word attached. Weigh-ins averaged by the week, never judged by the morning. A five-minute Sunday review that states three facts and chooses one adjustment. Then the next week starts with a question instead of a resolution. That is the entire machine. It will not make a routine exciting, and it is not supposed to. Excitement is what week one runs on. Evidence is what month six runs on. And evidence is just a log you kept, reviewed in one place by something that remembers every entry exactly as you wrote it. Stay on track stops being a personality trait and becomes a Sunday habit. Your homework is to log one full week before changing anything. Pick your sessions for the week, send Muse one short message after each one with one honest word about how it felt, and weigh in on the mornings you can without judging any single number. At the end of the week, ask Muse for the review. Sessions planned against done, the weekly average, the pattern in your notes, and one adjustment for next week. Only one. Then tell us in the comments, what did your log catch that your memory would have missed? The most honest log wins the week.</p></div></details>
+</article>
+<div class="pager"><a href="236-Muse-Is-Live-on-Windows-It-Can-Run-Your-PC-If-You-Let-It-Lea.html">← Muse Is Live on Windows. It Ca</a><a href="238-Plan-a-Day-Out-Without-20-Tabs-Muse-Use-Cases-Lesson-24.html">Plan a Day Out Without 20 Tabs →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

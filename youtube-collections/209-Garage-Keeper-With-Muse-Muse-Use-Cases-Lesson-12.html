@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garage Keeper, With Muse | Muse Use Cases Lesson 12 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Garage Keeper, With Muse | Muse Use Cases Lesson 12</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-07</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Ik9XOrijIoE" title="Garage Keeper, With Muse | Muse Use Cases Lesson 12" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Ik9XOrijIoE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Muse Use Cases Lesson 12：把上一课的「保留清单」变成一份会自己维护的车库记录。核心是每件保留物同时写清存放位置和上次保养，交给 Muse 按车位/墙面整理并列出缺口，再靠实地查看（贴纸、收据、刀片、梯档）补齐而非靠猜。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>核心规则：位置与上次保养写在同一条记录里才算保管好；只有位置会剩整齐架子+没电电池，只有保养史会找不到工具</li>
+<li>位置要能向陌生人描述（车位→墙→抽屉→架子）；保养按诚实记忆写，不确定就标 not sure，猜测的记录不如诚实的记录</li>
+<li>示例指令：一条一行（是什么/在哪/上次保养原文/不确定保留），再列缺口（无位置、无保养行），缺口转成周六查看清单</li>
+<li>三个陷阱：位置含糊、记忆被悄悄升级成确定日期、记录建好后不再更新；对策：陌生人测试、诚实标签、一分钟即时更新习惯</li>
+<li>边界：Muse 不能检查设备、判断安全或替代说明书/技师；保养间隔以说明书和维修记录为准，未检查的梯子先别爬</li>
+<li>作业：今天生成车库记录+缺口表、本周逐区核对、接下来三晚每晚口头复盘2分钟，为 Lesson 13 语音日记铺垫</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8317 字</span></summary><div class="transcript"><p>[music and bell] [bell] &gt;&gt; Welcome back to Muse Use Cases Lesson 12. Last lesson you sold the thing you no longer use. Honestly and at a price the evidence supported and your homework ended with a slower walk through the same garage. The keeper list, everything you are not selling. What stays, where it lives and what each bay is for. And next to the vehicles, the tools and the gear, the last maintenance you could honestly remember for each one. Get that list out now. Today the list becomes a garage that keeps itself. Muse helps you give everything a place, attach its last service to it in writing and build the one record you check before a project, a trip or a repair. This lesson works because a garage was never really about storage. It is about starting the next job from order instead of a dig and order is exactly what a careful record gives you. Think about how a garage usually fails a man. It can look tidy and still cost him an hour. The wrench set is in a drawer, but which drawer changed last spring? The truck&#x27;s oil was changed he is fairly sure in the fall or was that the other vehicle? The mower blade is either new or two seasons old and the only way to know is to tip the mower and look. Nothing is lost [clears throat] exactly. It is just all held in one place, memory. And memory is a fine tool until the week gets busy, the season changes or a son, a neighbor or a shop asks a plain question and the answer starts with I think. Underneath the dig there are only two questions and they are the same two every time. Where does this live and when was it last looked after? A garage record that answers both for everything that stays in one place is the whole lesson. Everything else is just writing it down once properly. Here is the rule this whole lesson runs on. A thing is kept properly only when its place and its last service are written down in the same record. Place without service gives you a neat shelf and a dead battery. Service without place gives you a perfect history for a tool nobody can find. Together they are the difference between owning your gear and merely storing it. The rule holds two lines at once. Every keeper gets a home you could describe to a stranger, not in the garage, but the bay, the wall, the drawer, the shelf. In words a man who has never seen your garage could follow. And every keeper that needs looking after gets its last service written the way you honestly know it. The date if you have it, the season if that is the truth. And the words not sure where not sure is what is real. A record that marks what it does not know is worth more than a confident one that guesses. Because the guess is what sends you out on a battery that was never replaced. Everything Muse does in the next section is just those two lines applied without skipping. Watch one pass on a written keeper list. A man has written down what stays in a two bay garage. Bay one is the truck and the workbench. Bay two is the mower, the ladder, and the seasonal gear. On the pegboard the hand tools, in the red cabinet the drill kit that stayed, the charger and the spare batteries. His maintenance memory is honest and ragged, the way real memory is. Truck oil changed in the fall, he thinks October. Mower blade sharpened last spring. Drill batteries charged, no date. They just get swapped. A ladder with a rung he meant to check. He hands Muse the list exactly as written with a plain instruction. Turn this into one garage record. One line per keeper. What it is, where it lives, its last service exactly as I wrote it, and what I said I am not sure about kept as not sure. Then list the gaps, the keepers with no place and the keepers with no service line at all. The record comes back in his own facts, ordered the way he walks the garage, bay by bay, wall by wall. Nothing has been tidied into a lie. October still says he thinks and the ladder&#x27;s rung sits in the gaps list where it belongs at the top. Then the past does its one piece of real work. It turns the gaps into a short checklist for Saturday morning. Confirm the truck&#x27;s oil date against the sticker or the receipt, tip the mower and look at the blade instead of remembering it, put a date on the battery charger the next time it runs, and check the ladder rung before anyone climbs it. Notice what the past did not do. It did not inspect anything, invent a date, or declare a vehicle due for service. It turned a ragged list into a record that knows what it knows and a Saturday list that closes the gaps by looking, not by guessing. The looking is still his and it takes an hour because the record is already written. If this lesson saved you time, subscribe. The lessons run in order and there is no noise. The rule covers most of it, but three traps account for nearly every garage that slides back into a dig. So here is what to watch for in each. The first is the vague home, in the garage, on a shelf somewhere, a place no stranger could follow. The check is the stranger test, bay, wall, drawer, shelf in that order or it is not a home yet. The second trap is the upgraded memory, the I think October that quietly becomes October the second time the record gets copied. The check is the honesty rule. A remembered date keeps its label every time it is written, and only a sticker, a receipt, or a service record gets to remove it. The third trap is the record that never gets touched again. Built once, framed in January, wrong by June because the oil change in March never got written down. The check is the one minute habit. When a keeper gets serviced, moved, or lent out, the record changes that day. In the same minute, the tool goes back on its hook. Three traps, three checks, and every one of them is a thing Muse can hold for you as long as the change gets told to it. The record is only ever as honest as the last thing you said out loud. Say it and it stays true. This lesson ends by drawing the line it has walked the whole way. Muse keeps a record well. It holds every keeper, its home, and its service line in one place, keeps the not sure labels honest, and hands you the gaps list whenever you ask. What it cannot do is look after the gear itself. It cannot hear the bearing going, smell the fuel that has sat too long, judge whether a blade, a chain, a tire, or a battery is safe, or stand in for the manual that came with the machine or the mechanic who services it. The intervals that matter live in your owners manuals and your service records, not in a general list. And this lesson does not hand you one. When the record raises a question, the manual or the shop answers it. The safety calls stay plain and stay yours. Fuel gets stored and handled by its own rules. Blades and anything sharp, pressurized, or wired get treated the way their manuals say, with the power off and the battery out before hands go near them. And a thing the gaps list flags as unchecked, like that ladder rung, stays on the ground until a person has actually checked it. Keep the record where the garage work starts, on the phone or on the bench, the same way you kept the listing and the final price together last lesson. And it becomes the first thing you open instead of the last place you dig. You stay the keeper who decides. Muse just makes sure the deciding rests on a record that tells the truth. Your homework, and it sets up lesson 13. First, run the pass on your keeper list today while this lesson is fresh. Hand Muse the list exactly as written. Have the garage record built bay by bay with every home and every service line in it, and have the gaps list written out. The keepers with no place and the keepers with no service line at all. Second, close the gaps by looking this week. Check the record against the real garage, one bay at a time. The sticker, the receipt, the blade, the rung. Correct the record where the looking proves it wrong, and let the not sure labels stand wherever looking cannot settle it. Third, and this is the one to keep. For the next three nights, end the day the way this record ends a job, out loud. Two minutes, no writing, just talk. What got done today, what the garage record showed you, and what tomorrow asks for first. Keep your phone nearby while you do it. Lesson 13, voice journaling, begins there. Two minutes a night, a record that builds itself.</p></div></details>
+</article>
+<div class="pager"><a href="208-Find-It-Fast-With-Muse-Muse-Use-Cases-Lesson-12.html">← Find It Fast, With Muse | Muse</a><a href="210-Learn-Muse---AI-Basics-Privacy-and-Safety-Without-the-Panic.html">Learn Muse - AI Basics: Privac →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
