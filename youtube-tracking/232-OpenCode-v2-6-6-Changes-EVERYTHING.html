@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenCode v2.6.6 Changes EVERYTHING! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>OpenCode v2.6.6 Changes EVERYTHING!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/02_NrOm0q1Y" title="OpenCode v2.6.6 Changes EVERYTHING!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=02_NrOm0q1Y" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 OpenCode v2.6.6 的更新，称其旨在改善杂乱的 AI 编程工作流。视频重点展示新的项目文件夹、媒体连续滚动和远程插件支持，并说明如何更高效地组织 AI 项目。</p>
+<h2>要点</h2>
+<ul>
+<li>新增侧边栏与项目文件夹，帮助整理 AI 项目</li>
+<li>媒体面板升级，支持连续滚动浏览</li>
+<li>介绍远程服务器上的 Guey 插件支持</li>
+<li>包含性能提升与底层修复</li>
+<li>后段讨论实际应用案例及 AI 工作流的未来；简介附有相关系统、提示词、技能与项目文件夹配置的链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9401 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（02_NrOm0q1Y.ar-orig.json3），第1次尝试成功】</p><p>[00:00] تُغير OpenCode الإصدار 2.6.6 كل شيء.</p><p>[00:04] وأنا لا أقول ذلك لمجرد الحماس. أقول ذلك</p><p>[00:07] لأن هذا التحديث قد صدر للتو، وهو يعالج</p><p>[00:10] تماماً ما جعل أدوات البرمجة بالذكاء</p><p>[00:12] الاصطناعي تبدو فوضوية وصعبة الاستخدام.</p><p>[00:15] إليك الخبر الرئيسي. أطلقت OpenCode للتو</p><p>[00:19] الإصدار 2.6.6 في 20 ديسمبر. في أربعة</p><p>[00:23] أيام، أصدروا ستة تحديثات. ستة. هذا ليس</p><p>[00:27] خطأ مطبعياً. قبل عام، كانت أداة كهذه</p><p>[00:30] تصدر تحديثاً كبيراً واحداً كل بضعة أشهر</p><p>[00:33] . الآن، تصل التحديثات كل يوم. دعوني</p><p>[00:37] أتراجع خطوة للوراء، لأنني أريد لكل من</p><p>[00:40] يشاهد هذا أن يفهم ما هي OpenCode حقاً،</p><p>[00:42] حتى لو لم تلمس سطراً برمجياً في حياتك.</p><p>[00:46] OpenCode هي وكيل برمجة يعمل بالذكاء</p><p>[00:49] الاصطناعي. فكر فيها كمساعد ذكي يعيش داخل</p><p>[00:52] حاسوبك ويساعدك على بناء الأشياء. مواقع</p><p>[00:55] إلكترونية، صفحات هبوط، أدوات عمل بسيطة،</p><p>[00:59] وأتمتة توفر عليك ساعات كل أسبوع. لست</p><p>[01:02] مضطراً لأن تكون مطوراً محترفاً</p><p>[01:04] لاستخدامها. تحتاج فقط إلى مشكلة حقيقية</p><p>[01:07] تريد حلها. وهذا التحديث يتمحور حول شيء</p><p>[01:10] واحد: جعل ذلك المساعد أسهل في الإدارة</p><p>[01:12] عندما يكون لديك الكثير من المهام. تخيل</p><p>[01:15] هذا. أنت تدير مشاريع متعددة في وقت واحد</p><p>[01:18] . ربما تبني موقعاً إلكترونياً لشيء ما،</p><p>[01:21] وتؤتمت مهمة لآخر، وتختبر أداة جديدة على</p><p>[01:24] الجانب. قبل هذا التحديث، كان كل ذلك</p><p>[01:27] موجوداً في قائمة واحدة طويلة وفوضوية. لا</p><p>[01:30] هيكل، لا تصنيف، مجرد جدار من الجلسات</p><p>[01:33] التي كان عليك التمرير عبرها للعثور على</p><p>[01:36] ما تريده. تلك هي المشكلة التي حلتها</p><p>[01:39] OpenCode للتو. الشريط الجانبي الجديد</p><p>[01:42] يحتوي الآن على قسم للمثبتات وقسم</p><p>[01:44] للمشاريع، وكلاهما يمكن طيه وتوسيعه. لذا</p><p>[01:47] ، يمكنك تجميع عملك حسب المشروع، وإخفاء</p><p>[01:50] ما لا تستخدمه الآن، واستعادته بنقرة</p><p>[01:53] واحدة. هناك أيضاً دليل توجيهي خفي على</p><p>[01:56] الجانب. لذا، عندما تنظر إلى مجموعة</p><p>[01:59] مترابطة، يمكن لعينك تتبعها فعلياً بدلاً</p><p>[02:02] من فقدان المسار في منتصف الشاشة. إليك</p><p>[02:05] التشبيه الذي يوضح الفكرة تماماً. فكر في</p><p>[02:08] قائمة جلساتك القديمة كخزانة ملفات بلا</p><p>[02:11] مجلدات. كل ورقة يتم حشوها فوق الأخرى.</p><p>[02:15] تجد ما تحتاجه عن طريق الحفر والبحث.</p><p>[02:18] الشريط الجانبي الجديد هو نفس الخزانة،</p><p>[02:20] لكنها الآن تحتوي على مجلدات مصنفة،</p><p>[02:23] مجلدات للمشاريع، ومجلدات للمثبتات. تفتح</p><p>[02:26] ما تحتاجه وكل شيء بداخله مرتب بالفعل.</p><p>[02:29] الآن، لنربط هذا بشيء واقعي. داخل مجتمع &quot;</p><p>[02:33] AI Profit Boardroom&quot;، لا يبني الأشخاص</p><p>[02:36] شيئاً واحداً فقط. إنهم يديرون عدة مشاريع</p><p>[02:39] في نفس الوقت. قد يعمل أحدهم على إنشاء</p><p>[02:42] صفحة هبوط جديدة للمجتمع، واختبار أتمتة</p><p>[02:45] لاستقبال الأعضاء الجدد، وكتابة المحتوى،</p><p>[02:48] كل ذلك في نفس الأسبوع. مع هذا التحديث،</p><p>[02:51] ستكون تلك الأمور الثلاثة في ثلاث مجموعات</p><p>[02:55] منفصلة ومصنفة. لا مزيد من البحث المتعب.</p><p>[02:57] لا مزيد من فقدان مكان عملك. هذا هو جوهر</p><p>[03:00] التغيير. وقت أقل في إدارة أدواتك، ووقت</p><p>[03:04] أكثر في استخدامها فعلياً. أريد التوقف</p><p>[03:07] هنا للحظة لأنني وعدتكم بشيء مفيد، وليس</p><p>[03:10] مجرد قائمة ميزات. لدينا خارطة طريق لمدة</p><p>[03:13] 30 يوماً داخل &quot;AI Profit Boardroom&quot;</p><p>[03:15] مصممة خصيصاً لاستخدام أدوات مثل OpenCode</p><p>[03:19] لتنمية الأعمال. اليوم الأول هو إعداد</p><p>[03:22] مساحة مشروعك الأولى حتى يكون عملك منظماً</p><p>[03:25] منذ البداية بدلاً من تحوله إلى فوضى بعد</p><p>[03:28] ستة أسابيع. اليوم الثاني هو بناء أول</p><p>[03:31] أتمتة حقيقية لك، شيء صغير يوفر عليك</p><p>[03:34] الوقت فعلياً. اليوم الثالث هو ربط تلك</p><p>[03:37] الأتمتة ببقية سير عملك لتبقى قيد التشغيل</p><p>[03:41] في الخلفية دون تدخل منك. لدينا أربع</p><p>[03:43] مكالمات توجيهية كل أسبوع، والأعضاء</p><p>[03:46] موجودون بالفعل هناك الآن ويستخدمون هذا</p><p>[03:49] التحديث بالضبط. إذا كنت تريد خارطة</p><p>[03:52] الطريق، فالرابط موجود في الوصف أو ببساطة</p><p>[03:54] توجه إلى aiprofitboardroom.com. حسناً،</p><p>[03:57] دعونا نواصل لأن الشريط الجانبي ليس الشيء</p><p>[03:59] الوحيد الذي تغير. حصلت لوحة الوسائط على</p><p>[04:02] ترقية أيضاً. سابقاً، إذا كنت تتصفح لقطات</p><p>[04:06] الشاشة أو الملفات التي تم إنشاؤها داخل</p><p>[04:08] الجلسة، كان عليك النقر على &quot;الأقدم&quot; و &quot;</p><p>[04:11] الأحدث&quot; وكأنك تقلب صفحات ألبوم صور واحدة</p><p>[04:14] تلو الأخرى. الآن، التمرير مستمر وسلس.</p><p>[04:18] يتم تحميل ملفاتك في مجموعات من 48 ملفاً</p><p>[04:21] أثناء التمرير، ويتم الاحتفاظ بما تصفحته</p><p>[04:23] مؤقتاً، لذا فإن العودة للأعلى لا تتطلب</p><p>[04:26] إعادة تحميل كل شيء من الصفر. تفصيل صغير</p><p>[04:29] ، لكنه يصنع فرقاً كبيراً. إذا كنت تبني</p><p>[04:32] شيئاً مرئياً، صفحة هبوط، تصميماً، أو</p><p>[04:35] مجموعة نماذج، فلن تضطر لمصارعة الأداة</p><p>[04:38] للعثور على الملف الذي أنشأته قبل 10</p><p>[04:40] دقائق. الآن، إليك الجزء الأكثر أهمية لأي</p><p>[04:43] شخص يفكر على المدى الطويل في هذه الأداة</p><p>[04:46] . تعمل إضافات الواجهة الرسومية (GUI)</p><p>[04:49] الآن داخل OpenCode Web وداخل إصدار سطح</p><p>[04:51] المكتب عند اتصاله بخادم بعيد. دعني أشرح</p><p>[04:54] ذلك بكلمات بسيطة لأنه يبدو تقنياً وهو</p><p>[04:57] ليس كذلك في الواقع. فكر في جهاز</p><p>[04:59] الكمبيوتر الرئيسي الخاص بك كقاعدة أساسية</p><p>[05:02] لك. الآن تخيل أن لديك أيضاً خوادم أخرى،</p><p>[05:05] وأجهزة كمبيوتر أخرى تشغل مشاريعك عن بُعد</p><p>[05:08] . قبل هذا التحديث، كانت الإضافات، وهي</p><p>[05:11] أدوات مساعدة صغيرة توسع قدرات OpenCode،</p><p>[05:13] تعمل فقط على قاعدتك الأساسية. الآن</p><p>[05:16] يمكنها العمل على تلك الخوادم البعيدة</p><p>[05:18] أيضاً. ويحتفظ كل خادم بإضافاته الخاصة</p><p>[05:22] بشكل منفصل. لا شيء يتداخل عن طريق الخطأ</p><p>[05:25] . لماذا يهم هذا إذا لم تكن مطوراً؟ لأن</p><p>[05:28] هذا يعني أن بإمكان الفرق بناء أدوات</p><p>[05:30] وواجهات مخصصة لسير عمل الذكاء الاصطناعي</p><p>[05:33] الخاص بهم. ويمكن لهذه الأدوات أن تعمل</p><p>[05:36] حيثما يتم العمل فعلياً، وليس فقط على</p><p>[05:38] جهاز واحد. لا يزال هذا تجريبياً، لذا لن</p><p>[05:41] أقول إنه مصقول بالكامل بعد، لكنه أوضح</p><p>[05:44] مؤشر على المسار الذي نتجه إليه. تتوقف</p><p>[05:47] أدوات الذكاء الاصطناعي عن الارتباط بجهاز</p><p>[05:49] كمبيوتر واحد وتبدأ بالعمل حيثما تحتاج</p><p>[05:52] إليها. بالإضافة إلى كل ذلك، قامت</p><p>[05:54] OpenCode بهدوء بإصلاح مجموعة من مشكلات</p><p>[05:57] الأداء. بدء التشغيل أسرع، والتبديل بين</p><p>[06:00] المشاريع يتطلب جهداً أقل، والتمرير عبر</p><p>[06:03] جلساتك أصبح أكثر سلاسة. يستخدم التطبيق</p><p>[06:06] موارد أقل عندما يكون خاملاً في الخلفية</p><p>[06:09] ولا يقوم بأي شيء. وعندما يستجيب الذكاء</p><p>[06:12] الاصطناعي لك بنشاط، يكون هناك تأخير أقل</p><p>[06:15] ومعالجة زائدة أقل تحدث في الخلفية. لن</p><p>[06:18] ألقي عليك أرقاماً وهمية مثل أسرع بثلاث</p><p>[06:21] مرات أو نصف الذاكرة لأن هذا ليس ما نشروه</p><p>[06:25] . ما نشروه هو عمل هندسي حقيقي تحت الغطاء</p><p>[06:28] . أشياء مثل معالجة أفضل لوحدة معالجة</p><p>[06:31] الرسومات وعرض أكثر سلاسة بأحجام شاشات</p><p>[06:34] مختلفة. إنه ليس براقاً، لكنه نوع التحديث</p><p>[06:37] الذي يجعل الأداة تبدو أفضل في كل مرة</p><p>[06:40] تفتحها، حتى لو لم تستطع تحديد السبب بدقة</p><p>[06:43] . الآن، دعونا نتحدث عما يبدو عليه هذا في</p><p>[06:46] الواقع، لأن الميزات تكون مفيدة فقط إذا</p><p>[06:49] استطعت تخيل نفسك تستخدمها. السيناريو</p><p>[06:52] الأول. شخص يدير مشاريع لمجتمع AI Profit</p><p>[06:55] boardroom يريد إبقاء عمل صفحات الهبوط،</p><p>[06:58] وعمل الأتمتة، وعمل المحتوى منفصلة تماماً</p><p>[07:02] حتى لا تختلط الأمور. مع قسم المشاريع</p><p>[07:05] الجديد، يحصل كل مشروع على مجلده الخاص،</p><p>[07:08] والتبديل بينها يتطلب نقرة واحدة بدلاً من</p><p>[07:12] البحث. السيناريو الثاني. عضو في الفريق</p><p>[07:15] يقوم ببناء دروس تعليمية للمجتمع يحتاج</p><p>[07:17] إلى استرجاع لقطات شاشة من ثلاث جلسات</p><p>[07:20] مختلفة أثناء كتابة دليل. بدلاً من التنقل</p><p>[07:22] بين الصفحات، يقومون بالتمرير فقط. تستمر</p><p>[07:25] لوحة الوسائط في التحميل، وتحتفظ بكل شيء</p><p>[07:28] في الذاكرة المؤقتة، ولا يتباطأ أي شيء.</p><p>[07:30] السيناريو الثالث. شخص يقوم ببناء لوحة</p><p>[07:33] تحكم داخلية لتتبع الأعضاء الجدد المنضمين</p><p>[07:36] إلى AI Profit boardroom. مع تجميع الشريط</p><p>[07:39] الجانبي، يظل مشروع لوحة التحكم مثبتاً في</p><p>[07:41] الأعلى، منفصلاً عن أي شيء آخر، لذا فهو</p><p>[07:44] على بعد نقرة واحدة كلما احتاجوا للتحقق</p><p>[07:46] منه. هل ترى كيف أن أياً من هذه الأمثلة</p><p>[07:49] ليس عشوائياً؟ إنها كلها أشياء يقوم بها</p><p>[07:51] الأشخاص داخل المجتمع بالفعل الآن</p><p>[07:53] باستخدام هذا التحديث بالضبط. هنا أريدك</p><p>[07:56] أن تنظر إلى الصورة الأكبر للحظة. قبل عام</p><p>[07:59] ، كانت إدارة جلسات برمجة الذكاء</p><p>[08:01] الاصطناعي المتعددة تعني الفوضى. لا هيكل</p><p>[08:04] ، ولا طريقة لتجميع عملك. كنت تتعايش فقط</p><p>[08:08] مع الفوضى. الآن، في غضون أيام، انتقلت</p><p>[08:11] OpenCode من نظام تنقل مُعاد تصميمه إلى</p><p>[08:14] عودة كاملة للشريط الجانبي، وأقسام قابلة</p><p>[08:17] للطي، ودعم إضافات عبر خوادم بعيدة. هذه</p><p>[08:21] ليست خارطة طريق بطيئة. بل هي أداة تسابق</p><p>[08:24] الزمن لمواكبة سرعة استخدام الناس الفعلية</p><p>[08:27] لها. وإذا كانت وتيرة الأيام الأربعة</p><p>[08:30] الماضية تخبرك بشيء، فهي هذا. ستستمر</p><p>[08:32] الأدوات في أن تصبح أكثر تنظيمًا، لا أقل</p><p>[08:36] . الفجوة بين &quot;لدي فكرة&quot; و &quot;لقد نفذتها&quot;</p><p>[08:39] تتقلص باستمرار. الشيء الوحيد الذي يحدد</p><p>[08:42] ما إذا كنت ستستفيد من ذلك هو ما إذا كنت</p><p>[08:45] تستخدم هذه الأدوات بالفعل أم تكتفي</p><p>[08:47] بالمشاهدة من بعيد بينما يكتشفها الآخرون</p><p>[08:50] أولاً. هناك فرصة سانحة الآن، حيث لم يدرك</p><p>[08:53] معظم أصحاب الأعمال أيًا من هذا بعد. لا</p><p>[08:55] يزالون يقومون يدويًا بما يمكن لسير عمل</p><p>[08:58] مُعد جيدًا بالذكاء الاصطناعي أن يتولاه</p><p>[09:00] نيابة عنهم. هذه الفرصة لن تظل متاحة إلى</p><p>[09:03] الأبد. الأشخاص الذين يبنون أنظمة حقيقية</p><p>[09:06] منظمة اليوم سيكونون هم السباقون عندما</p><p>[09:09] يلحق بهم الآخرون في النهاية. داخل &quot;مجلس</p><p>[09:12] إدارة أرباح الذكاء الاصطناعي&quot;(AI Profit</p><p>[09:14] Boardroom)، هذا هو بالضبط ما نركز عليه.</p><p>[09:16] دروس تعليمية يومية ترشدك خلال أدوات مثل</p><p>[09:20] OpenCode خطوة بخطوة فور صدورها. أربع</p><p>[09:22] مكالمات تدريبية كل أسبوع حيث يمكنك طرح</p><p>[09:25] أسئلة حول إعداداتك الخاصة. مكتبة أوامر (</p><p>[09:28] Prompt) مبنية خصيصًا حول سير العمل هذه،</p><p>[09:31] وخريطة للأعضاء لتتمكن من التواصل مع</p><p>[09:33] أشخاص آخرين يستخدمون نفس الأدوات بالقرب</p><p>[09:36] منك في أي وقت، لأن هناك دائمًا شخص متصل</p><p>[09:39] بالإنترنت. إذا أردت الانضمام، الرابط</p><p>[09:42] موجود في الوصف أو قم بزيارة</p><p>[09:44] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="231-What-Is-Claude-Duet-and-How-to-Use-It.html">← What Is Claude Duet and How to</a><a href="233-Hermes-Agent-Just-Got-3X-FASTER.html">Hermes Agent Just Got 3X FASTE →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

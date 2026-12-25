@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Opus 5.6 + Blender 实测 硬刚GPT-Ada | 一小时角色建模 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Claude Opus 5.6 + Blender 实测 硬刚GPT-Ada | 一小时角色建模</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·氪學家</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ir0gf7lutg4" title="Claude Opus 5.6 + Blender 实测 硬刚GPT-Ada | 一小时角色建模" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ir0gf7lutg4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>OpenAI 放出 GPT-Ada 雨林拉力赛 demo、Claude Opus 5.6 同一天正式上线之际，因 GPT-Ada 仍为邀请制，作者改用 Opus 5.6 配合 Blender 实测两个案例。一是复现 GPT-Ada 的赛车截图，做成真正能开的 3D 网页赛车游戏；二是用银发赛亚人三视图从零建模并进行四边面拓扑重构，视频也保留了做得好与翻车之处，并分享学过 Blender 的作者的真实感受。</p>
+<h2>要点</h2>
+<ul>
+<li>案例一：两轮对话、共 50 分钟复现 GPT-Ada 赛车截图，做成可玩的 3D 网页赛车游戏，含 2.3 公里赛道、六种视角和三种天气，并与 GPT-Ada 对比</li>
+<li>案例二：用一套银发赛亚人三视图从零建模，再把 54 万面模型重构成约 5 万面、能绑骨骼、能做表情的四边面角色</li>
+<li>使用工具：Claude Code 桌面端（Opus 5.6）、Blender 5.3 + MCP、Google Flow（角色参考图）</li>
+<li>视频同时展示做得好的和翻车的地方，最后有作者的总结与真实感受</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9326 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（ir0gf7lutg4.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] 好兄弟们 Opus 5.6来了</p><p>[00:02] 而且这把Claude放出这个5.6的时间点非常的暧昧</p><p>[00:06] 那就在昨天 12月21号</p><p>[00:08] OpenAI那边发布了一个新模型</p><p>[00:10] 叫GPT Ada 不过说是放出这个新模型</p><p>[00:13] 更准确的说应该是放出了许多这个GPT Ada做的demo</p><p>[00:18] 因为这个模型现在还是邀请制</p><p>[00:20] 但是光这些demo其实也足以让我们眼前一亮了</p><p>[00:23] 比较有代表性的就是这个视频</p><p>[00:25] 通过GPT Ada加这个Blender</p><p>[00:27] 做出了一个雨林拉力赛车3D的场景</p><p>[00:30] 那面对这个GPT Ada炸裂的效果</p><p>[00:32] Anthropic这边直接选择正面硬刚</p><p>[00:35] 就在GPT Ada发布的同一天</p><p>[00:37] 新一代旗舰模型Opus 5.6也正式上线</p><p>[00:40] 这波Anthropic真的是追着OpenAI杀</p><p>[00:42] 那我们先来快速的介绍一下今天的主角</p><p>[00:44] Claude Opus 5.6 那相比上一代Opus 5.5</p><p>[00:48] 这次官方重点升级了视觉理解空间感知以及</p><p>[00:51] 长任务自主执行能力</p><p>[00:52] 那看一下跑分啊它在专门测空间</p><p>[00:55] 和3D工程能力的BenchCAD 2.1榜单上</p><p>[00:58] 直接从上一代的65分</p><p>[00:59] 飙到了91分价格方面呢</p><p>[01:01] 加量不加价 API呢还是每百万输入4美元</p><p>[01:05] 输出20美元而且现在赶上这个官方节日活动啊</p><p>[01:08] 到1月3号之前付费套餐还有这个双倍的使用额度</p><p>[01:11] 不过众所周知啊官方宣传和跑分呢只是一方面</p><p>[01:15] 我们频道的宗旨就是</p><p>[01:16] 是骡子是马拉出来溜一溜</p><p>[01:18] 那OpenAI的GPT Ada呢</p><p>[01:19] 现在还是纯邀请制</p><p>[01:21] 咱们普通人啊根本摸不到</p><p>[01:22] 但Claude Opus 5.6是实打实已经全量上线</p><p>[01:25] 咱们现在就能上手用的</p><p>[01:27] 所以今天这期视频我们就来测试一下</p><p>[01:29] 让Opus 5.6配合Blender直接干两件硬核的事情</p><p>[01:33] 第一件呢是正面硬刚OpenAI</p><p>[01:35] 拿GPT Ada那段雨林拉力赛的截图去复现</p><p>[01:38] 而且我们不光要做画面啊</p><p>[01:39] 我们直接让它做成一个真正能开的3D赛车游戏</p><p>[01:43] 第二件事是测试它的角色建模的真本事</p><p>[01:45] 拿一张我用Google Flow生成的七龙珠的</p><p>[01:48] 银发赛亚人的三视图</p><p>[01:49] 让它从零开始在Blender里建模</p><p>[01:51] 并且进一步升级成能绑定骨骼</p><p>[01:54] 能做表情的模型咱们通过这两个实战案例</p><p>[01:56] 来看一下现在</p><p>[01:57] 这个Opus 5.6配合Blender到底已经进化到了</p><p>[02:00] 一个什么水平好那我们直接进入第一个案例</p><p>[02:03] 复现这个雨林拉力赛</p><p>[02:04] 那我这里呢用的是这个Claude Code的桌面端</p><p>[02:07] 模型开的是Opus 5.6的高档</p><p>[02:09] 通过MCP连上了我本地的Blender 5.3</p><p>[02:12] 在正式开工之前</p><p>[02:13] 我先截了一下这个GPT Ada的</p><p>[02:15] 那张赛车原视频的画面发给它</p><p>[02:17] 问它能不能在Blender里做出这种质感的赛车游戏</p><p>[02:20] 耗时和体积大概是多少</p><p>[02:22] 那Opus 5.6的回复呢</p><p>[02:23] 是单靠Blender不行</p><p>[02:25] 因为这个Blender呢</p><p>[02:26] 从2.8以后就没有内置这个游戏引擎了</p><p>[02:29] 它可以负责建模材质</p><p>[02:30] 光照烘焙但游戏本体呢</p><p>[02:32] 得放到网页里跑并且说这个截图实际上接近实拍啊</p><p>[02:36] 实时的网页游戏呢</p><p>[02:37] 最多能做到它的六七成质感</p><p>[02:39] 那我们直接开干提示词这里呢</p><p>[02:40] 我就说两个重点</p><p>[02:41] 第一就是不要让它去参考现有的任何经验和skill</p><p>[02:45] 因为我使用Claude已经有一段时间啊</p><p>[02:47] 肯定会累积许多之前的技能和记忆</p><p>[02:49] 但是随着这个模型的更新</p><p>[02:51] 之前的很多记忆和技能呢</p><p>[02:52] 就不一定适合新的模型</p><p>[02:54] 反而有的时候可能会干扰</p><p>[02:56] 或者限制模型的思考方式</p><p>[02:57] 所以为了避免这样的干扰</p><p>[02:59] 就直接让这个5.6不要参考</p><p>[03:01] 从零开始其次呢就是为了避免Opus 5.6无限的思考</p><p>[03:04] 或者说反复打磨细节</p><p>[03:06] 我们给它规定了一个小时的时间</p><p>[03:08] 这样哪怕就是一个小时之后</p><p>[03:10] 它做出来的只是一个半成品</p><p>[03:11] 我们也可以在基础上</p><p>[03:13] 有针对性的提出修改要求</p><p>[03:15] 而不是让它去不断的去自查</p><p>[03:16] 因为那样会非常的耗时</p><p>[03:18] 其他部分的提示词呢</p><p>[03:19] 大家也可以暂停看一下</p><p>[03:21] 就是对项目的一些要求吧</p><p>[03:22] 其实不是很具体啊</p><p>[03:23] 而且我这里除了开头第一句话</p><p>[03:25] 给它看了一张参考图</p><p>[03:27] 并没有给它其他的参考图片</p><p>[03:29] 给这张图的目的也只是为了让它做出这种效果</p><p>[03:32] 好那我们快速的看一下它的执行过程</p><p>[03:34] 大概4分钟左右呢它搭好了这个项目环境</p><p>[03:37] 后台开始拉取这个贴图</p><p>[03:39] 并且正式在Blender里建车</p><p>[03:40] 到了第7分钟这台27号拉力赛车的外壳的</p><p>[03:43] 第一版就已经做出来了</p><p>[03:45] 它还会自己渲染两个角度去检查细节</p><p>[03:47] 发现轮眉太大污泥太重</p><p>[03:49] 又主动返工修了一遍</p><p>[03:51] 第10分钟驾驶舱防滚架</p><p>[03:53] 绒面仪表台和开关面板的基本完工</p><p>[03:55] 开始往场景里去铺树木</p><p>[03:57] 草丛和围栏到了第30分钟左右</p><p>[03:59] 它不仅把2.3公里的雨林赛道和物理碰撞写完了</p><p>[04:03] 还给自己启动游戏</p><p>[04:04] 以85公里的时速实测跑车</p><p>[04:06] 连截了18张图自我审查</p><p>[04:08] 自己发现仪表屏被壳体挡住</p><p>[04:10] 布料有摩尔纹又顺手给修掉了</p><p>[04:12] 还专门针对我本机这个3050的显卡</p><p>[04:15] 做了1080p帧率优化</p><p>[04:17] 大概在42分钟的时候</p><p>[04:18] 第一版正式交稿好</p><p>[04:20] 那我们直接来看一下第一版的实际运行效果</p><p>[04:22] 可以看到这不是一段写死的动画</p><p>[04:24] 而是一个完整的能直接上手玩的游戏</p><p>[04:27] 左侧菜单里自带大雨</p><p>[04:29] 雨后阴天雨后放晴三种天气</p><p>[04:31] 流畅到极度四档画质</p><p>[04:33] 自动挡和手动挡切换</p><p>[04:34] 甚至还有语音路书和自动驾驶的演示</p><p>[04:37] 视角上给到了副驾座舱</p><p>[04:38] 车手视角引擎盖第三人称</p><p>[04:41] 赛道转播和自由相机整整六种</p><p>[04:43] 单圈2.3公里跑下来</p><p>[04:44] 雨刷联动车尾卷起的水雾</p><p>[04:46] 湿地的路面反光入弯漂移的体感也都做出来了</p><p>[04:50] 但是说句实话第一版实际上手玩一玩</p><p>[04:52] 问题也很明显主要有两个槽点</p><p>[04:55] 第一就是这个键盘操控太灵敏了</p><p>[04:57] 轻轻按一下这个方向键</p><p>[04:58] 车头就猛甩普通人根本开不住</p><p>[05:00] 动不动就冲进这个树林里</p><p>[05:02] 第二就是对比GPT Ada的原视频截图</p><p>[05:04] 第一版的副驾驶视角</p><p>[05:06] 看不到左侧戴头盔的车手</p><p>[05:08] 汽车内饰的细节也做得比较单一</p><p>[05:10] 不过我个人觉得就我这种毫无游戏制作经验</p><p>[05:13] 没有给到任何技术术语的提示词</p><p>[05:15] 能在40分钟内做成这样</p><p>[05:16] 已经非常强了那因为我们说的是一个小时</p><p>[05:19] 结果5.6 40分钟就交稿了</p><p>[05:21] 所以我们再给它20分钟的修改时间</p><p>[05:23] 这一次我还是把这个GPT那版的截图发给它</p><p>[05:26] 优化主要有三点第一就是操作太灵敏了</p><p>[05:29] 第二就是副驾驶的视角没有出现这个戴头盔的主驾</p><p>[05:33] 而且内饰的细节太简单</p><p>[05:34] 第三就是修复已知的bug</p><p>[05:36] 但其实我也不知道有啥bug</p><p>[05:38] 然后我们限时20分钟</p><p>[05:39] 好来提交一下 OK这次5.6又提前交卷了</p><p>[05:43] 只用了10分钟那操作过程上</p><p>[05:45] 它为了验证这个操控性到底有没有改好</p><p>[05:47] 自己写了一个模拟真人0.2秒反应延时的按键测试程序</p><p>[05:51] 拿旧版和新版各跑了一圈</p><p>[05:53] 旧版冲出赛道26次</p><p>[05:55] 用时191.8秒改完之后的新版标准档和新手档</p><p>[05:59] 直接降到了零次冲出赛道</p><p>[06:00] 圈速缩短到114秒左右</p><p>[06:03] 同时它还新增了新手标准专业三档驾驶辅助</p><p>[06:06] 并在Blender里重新细化了头盔赛车服和开关面板</p><p>[06:10] 那我们来直接看一下第二版的实机画面</p><p>[06:12] 副驾驶的视角没问题</p><p>[06:14] 左侧戴头盔的驾驶员也做出来了</p><p>[06:16] 头盔和面罩上能看到窗外的树影和光线实时的反射</p><p>[06:20] 中控台的按键标签拉环缝线也都补齐了</p><p>[06:23] 我们再切几个角度去检查细节</p><p>[06:25] 引擎盖第三人称拉远</p><p>[06:27] 赛道转播镜头整体的流畅度和观感比上一版好了很多</p><p>[06:30] 那在制作成本上这个赛车游戏两版做下来</p><p>[06:34] 第一版40分钟消耗了这个Max套餐的5小时额度的5%</p><p>[06:38] 第二版10分钟只消耗了1%</p><p>[06:40] 合计6% 当然因为现在官方有这个两倍节日额度活动</p><p>[06:44] 按照平时的正常量算</p><p>[06:45] 两版加起来也就消耗Claude Max 5小时的12%左右</p><p>[06:49] 那接下来呢我们把这个Opus 5.6的</p><p>[06:51] 第二版和OpenAI GPT Ada的原视频放在一起做一个对比</p><p>[06:55] 看一下谁强谁弱那先说不如这个GPT Ada的地方</p><p>[06:58] 非常明显啊主要有两点</p><p>[07:00] 第一就是画面的绝对写实质感</p><p>[07:02] GPT Ada的原视频是Blender离线渲染出来的</p><p>[07:05] 你暂停看它这个挡风玻璃上的雨滴折射</p><p>[07:07] 雨刷刮过的水痕路边植被的层次</p><p>[07:10] 还有手套和仪表台的材质</p><p>[07:12] 几乎都是指着这个电影级实拍去的</p><p>[07:14] 而我们这边跑的是这个实时网页游戏</p><p>[07:16] 画面受限于实时渲染和我这个3050的显卡</p><p>[07:19] 整体还是偏游戏感</p><p>[07:20] 就像Opus 5.6自己一开始评估的那样</p><p>[07:23] 写实度大概只有原版的六七成</p><p>[07:25] 第二是底盘物理和机械拆解深度</p><p>[07:28] GPT Ada原视频的后半段展示了完整的</p><p>[07:30] 防滚架车架和独立弹簧减震</p><p>[07:32] 而且按官方介绍</p><p>[07:34] 它底层还写了每秒480次的轮胎路面物理采样模拟</p><p>[07:37] 从单镜头的物理仿真精度来说</p><p>[07:39] 官方版的确实更加细腻</p><p>[07:41] 反馈到观感上就是车身晃动的真实感和临场感更强</p><p>[07:45] 那Opus 5.6这边就做得太平常了</p><p>[07:47] 但反过来</p><p>[07:48] 说一下这个5.6强于GPT Ada的地方</p><p>[07:51] 我觉得含金量同样很高</p><p>[07:53] 第一就是本质维度不同</p><p>[07:54] GPT Ada放出来的只是一段</p><p>[07:56] 这个45秒不能碰的离线渲染视频</p><p>[07:59] 而这个Opus 5.6交出来的是一段2.3公里长</p><p>[08:02] 六种视角三种天气</p><p>[08:04] 带物理碰撞和语音路书</p><p>[08:06] 随时能拿键盘开一圈的真游戏</p><p>[08:08] 第二也是最关键的一点</p><p>[08:09] 就是这个透明度和可复现性</p><p>[08:11] GPT官方那个demo 背后到底抽了多少次卡</p><p>[08:14] 工程师介入改了多少轮</p><p>[08:16] 我们无从考证但是我们现在这个版本</p><p>[08:18] 是我从零开始一镜到底录出来的</p><p>[08:20] 提示词就那么简单的几句话</p><p>[08:22] 几乎是许愿式生成</p><p>[08:23] 总共也就花了50分钟</p><p>[08:25] 两轮对话 6%的额度</p><p>[08:27] 任何有账号的兄弟今天回去都能照着复现出来</p><p>[08:30] 那么你觉得这两个版本哪个更好</p><p>[08:32] 各位大佬也可以在评论区讨论</p><p>[08:34] 好那做完这个赛车游戏</p><p>[08:35] 我们马不停蹄地来看第二个更有含金量的测试</p><p>[08:38] Blender角色建模那这一次呢</p><p>[08:40] 我先用Google Flow</p><p>[08:41] 生成了一套七龙珠风格的银发超级赛亚人的三视图</p><p>[08:45] 外加一张面部的特写图</p><p>[08:46] 直接丢给Opus 5.6 还是一样啊</p><p>[08:49] 要求它不借助任何现成的skill</p><p>[08:51] 限时30分钟在Blender里从零开始建模还原</p><p>[08:54] 那大概过了24分钟</p><p>[08:55] Opus 5.6呢交了第一稿</p><p>[08:57] 整整225个部件 54万面</p><p>[08:59] 但是不用说大家也能看到啊</p><p>[09:01] 这个结果完全不及格</p><p>[09:02] 护甲肌肉块和整体的轮廓还算有模有样</p><p>[09:05] 但是这个脸做得实在太抽象了</p><p>[09:07] 偏写实又怪异眉毛像贴上去的一样</p><p>[09:10] 好像让这个魔人布欧打得连老妈都不认识了</p><p>[09:13] 那我们再给它半个小时</p><p>[09:14] 按参考图呢把细节给我还原出来</p><p>[09:17] 这里我直接把这个5.6开到最高</p><p>[09:19] 直接5倍用量顶上</p><p>[09:20] 看一下所谓的当前最强的到底能做到什么水平</p><p>[09:23] 那又过了大概34分钟</p><p>[09:25] 第二稿出炉那这一版就比刚才好太多了</p><p>[09:28] 尤其是这个面部的细节</p><p>[09:29] 我觉得能做到图片的这个七八成左右</p><p>[09:32] 但是说实话这个七八成我已经非常满意了</p><p>[09:34] 但是现在的问题是</p><p>[09:36] 这一版呢其实是不能直接进这个游戏或者实际应用的</p><p>[09:39] 因为这个模型是用体素网格</p><p>[09:41] 肌肉块拼出来的全身几十万个面</p><p>[09:43] 你可以把它理解成拿橡皮泥捏出来一个手办雕塑</p><p>[09:47] 摆在桌上呢确实能看</p><p>[09:48] 但是因为表面的布线乱七八糟</p><p>[09:50] 面数呢又爆炸你根本没法给它装这个骨架</p><p>[09:53] 只要一抬胳膊一弯膝盖或者张嘴说话</p><p>[09:56] 模型就会像拉扯橡皮泥一样扭曲撕裂</p><p>[09:59] 所以接下来呢就是第二步</p><p>[10:00] 真正考验模型硬实力的环节</p><p>[10:02] 工业级四边面拓扑重构</p><p>[10:04] 这里就需要稍微给这个5.6专业一些的提示词</p><p>[10:07] 提示词我放在这里</p><p>[10:08] 其实核心就四条</p><p>[10:10] 第一放弃之前的体素网格</p><p>[10:12] 全部重做成标准的全四边面</p><p>[10:14] 而且明确禁止它用自动重拓扑偷懒</p><p>[10:16] 第二护甲护腕靴子</p><p>[10:18] 要按照硬表面来做</p><p>[10:20] 用低模加卡线或者倒角再配表面细分</p><p>[10:22] 每一块呢都要单独成件</p><p>[10:24] 有真实的厚度第三</p><p>[10:26] 人脸和身体呢要有规范的角色布线</p><p>[10:28] 眼睛和嘴巴周围必须是环形布线</p><p>[10:31] 肩肘腕胯膝这些关节处</p><p>[10:33] 至少要有三圈循环边</p><p>[10:35] 眼球牙齿眉毛的环形布线</p><p>[10:39] 第四全身细分前严格控制在三到五万面</p><p>[10:42] 零破面零翻转法线</p><p>[10:44] 并且要能绑定骨骼</p><p>[10:45] 做表情那我简单的来翻译一下上面那些专业词汇啊</p><p>[10:48] 什么是四边面你可以把模型表面呢想象成是一张渔网</p><p>[10:52] 体素网格就像是给橡皮泥硬硬了</p><p>[10:55] 一层密密麻麻的死格子</p><p>[10:57] 看着挺规整其实完全不顺着肌肉和关节的方向走</p><p>[11:00] 一弯就拉扯变形而标准的四边面</p><p>[11:03] 就是顺着身体结构</p><p>[11:04] 专门织出来的整齐的渔网</p><p>[11:06] 拉扯的时候受力均匀</p><p>[11:07] 不会起皱崩坏什么是关节循环边和眼口环形布线</p><p>[11:11] 就像咱们衣服手肘处的褶皱纹路</p><p>[11:13] 提前一圈一圈排好线</p><p>[11:15] 角色弯胳膊眨眼张嘴才不会塌陷</p><p>[11:17] 什么是硬表面加卡线</p><p>[11:19] 铠甲和靴子不能像肉一样软趴趴的</p><p>[11:21] 在棱角边缘多加几条线撑住</p><p>[11:23] 渲染出来才会有硬朗的几何轮廓和棱角</p><p>[11:26] 那我们来看一下制作过程</p><p>[11:28] Opus 5.6在第二版外形的基础上</p><p>[11:30] 大概花了一个小时</p><p>[11:31] 跑完了第一遍完整的四边面重构演示</p><p>[11:34] 我们来看一下它最后在这个Blender里分步重现的演示</p><p>[11:37] 从身体和手部纯四边面布线开始</p><p>[11:40] 到眼球牙齿眉毛的环形布线</p><p>[11:42] 再到硬表面护甲带有厚度的破洞裤子</p><p>[11:45] 飘带逐缕建模的头发</p><p>[11:47] 最后直接亮出全身骨架和十根手指独立的骨骼</p><p>[11:50] 甚至还演示了手掌从张开到握拳</p><p>[11:53] 自动触发修正形态键不穿模的效果</p><p>[11:55] 而且在跑完第一轮演示后</p><p>[11:57] 它自己放大检视成品图</p><p>[11:59] 揪出了掌心咬牙下颌线和发际线三处小瑕疵</p><p>[12:02] 又主动花了大概15分钟</p><p>[12:04] 修了一遍重新跑完存盘</p><p>[12:06] 第二步总计耗时约1小时17分钟</p><p>[12:08] 我们直接看它最终的网格体检数据</p><p>[12:10] 全身123个部件总面数从原来的54万面</p><p>[12:14] 直接瘦身10倍细分前精准卡在49986面</p><p>[12:18] 刚好在3到5万面的红线之间</p><p>[12:20] 独立检查结果完美</p><p>[12:21] 三角面0 破面0 非流形0</p><p>[12:24] 翻转法线0 重叠面0</p><p>[12:26] 自穿插0 并且骨骼和咬牙怒视</p><p>[12:28] 闭眼张嘴这几套表情形态键全都绑好了</p><p>[12:31] 当然这一版的四边面模型也并不是完美无缺的</p><p>[12:34] 首先在还原度上耳朵</p><p>[12:36] 发际线以及部分发束的形状</p><p>[12:38] 跟原图还是有一定的差距</p><p>[12:40] 第二张特写图里的双侧刘海和闪电特效也没做出来</p><p>[12:44] 其次就是手臂肌肉</p><p>[12:45] 看起来比原画偏瘦</p><p>[12:47] 尤其是大臂布料破边和尾巴毛的层次还是偏简单</p><p>[12:50] 最后就是这个下巴和脖子做得不够分明</p><p>[12:53] 这个下巴的线条实际上是画出来的</p><p>[12:56] 建模的时候可以看到这里做得很糙</p><p>[12:58] 那总体来说如果要直接拿这个版本去当</p><p>[13:01] 这个3A大作的主角</p><p>[13:02] 肯定还需要继续精修</p><p>[13:04] 但是一个多小时能做到这样的效果</p><p>[13:06] 我觉得已经非常厉害了</p><p>[13:07] 好那我们视频最后来简单的总结一下</p><p>[13:09] 通过今天这两个实打实的案例</p><p>[13:11] 我觉得Claude Opus 5.6配合Blender</p><p>[13:14] 展现出来的能力</p><p>[13:15] 已经不再是以前那种写个小脚本画个立方体</p><p>[13:18] 糊弄一下当玩具的阶段了</p><p>[13:20] 不管是50分钟从零做出一个能玩的</p><p>[13:22] 能改手感还带自我测试闭环的3D赛车游戏</p><p>[13:25] 还是按照工业拓扑的规范</p><p>[13:27] 把一个54万面的死雕塑重构成4.9万面零缺陷</p><p>[13:31] 能绑骨骼动手指的四边面角色模型</p><p>[13:33] 我认为现在它的水平</p><p>[13:35] 完全可以取代现实中很大一部分重复性的</p><p>[13:38] 建模和设计工作我自己是学过Blender的</p><p>[13:40] 那当年光是这个建模和拓扑</p><p>[13:42] 就硬生生的啃了快两个月</p><p>[13:44] 最后的水平也就只能落在做一个汽车模型上</p><p>[13:47] 骨骼绑定和刷权重</p><p>[13:48] 也只是刚刚入了个门</p><p>[13:50] 而且我已经最少有5年没有碰Blender了</p><p>[13:52] 之前学的也差不多都还回去了</p><p>[13:54] 但是说实话我看到今天Opus 5.6</p><p>[13:56] 能在两个小时内做出这样的效果</p><p>[13:58] 我真的觉得之前我学的那几个月就和笑话一样</p><p>[14:01] 别说三年之后我都不敢想象就等到这个Opus 6.0的时候</p><p>[14:05] 大语言模型配合3D软件</p><p>[14:07] 能达到一个什么样的水平</p><p>[14:08] 但就目前的这个时间点而言</p><p>[14:10] 我觉得如果真的要用Opus去建模</p><p>[14:12] 还是需要有一些建模的基础的</p><p>[14:14] 不然可能在和它的交流上</p><p>[14:16] 会受限于一些专业词汇</p><p>[14:17] 做不到这个信息的对齐</p><p>[14:19] 但我相信这也是暂时的</p><p>[14:21] 在不久的将来这些专业的词汇和建模的基础</p><p>[14:24] 也不一定是必须的</p><p>[14:25] 随着大语言模型内部的流程越来越标准化</p><p>[14:28] 达到言出法随也只是时间问题</p><p>[14:30] 那么你觉得今天Opus 5.6这两个实战表现</p><p>[14:33] 满分十分能打几分</p><p>[14:35] 在赛车游戏和这个角色拓扑两个方向上</p><p>[14:37] 它有没有刷新你对这个AI做3D的认知</p><p>[14:40] 欢迎在评论区聊聊你的看法</p><p>[14:42] 如果这期视频对你有帮助</p><p>[14:44] 也别忘了点赞订阅</p><p>[14:45] 好我们下期再见</p></div></details>
+</article>
+<div class="pager"><a href="217-This-NEW-Perplexity-Feature-Is-CRAZY.html">← This NEW Perplexity Feature Is</a><a href="219-This-NEW-ChatGPT-Dots-Update-Is-CRAZY.html">This NEW ChatGPT Dots Update I →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

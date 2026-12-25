@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenBot Just DESTROYED Claude and ChatGPT! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>OpenBot Just DESTROYED Claude and ChatGPT!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/bSqiuuLcWs8" title="OpenBot Just DESTROYED Claude and ChatGPT!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=bSqiuuLcWs8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 这期视频介绍 OpenBot，并宣称它凭借独特的模型 harness 在复杂任务上胜过 Claude 与 ChatGPT。视频还会讲解 1.3 版更新、如何组建 AI 同事团队来自动化业务工作流，以及 AGUI 与 MCP 等底层机制。最后会讨论是否值得使用 OpenBot，适合想评估这类 AI 工作空间的人快速参考。</p>
+<h2>要点</h2>
+<ul>
+<li>什么是 OpenBot，以及视频为何认为它胜过 Claude 和 ChatGPT</li>
+<li>OpenBot 1.3 版更新内容</li>
+<li>如何搭建 AI 同事团队，自动化业务工作流</li>
+<li>底层机制：AGUI 与 MCP</li>
+<li>是否应该使用 OpenBot 的判断讨论</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10389 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（bSqiuuLcWs8.ar-orig.json3），第1次尝试成功】</p><p>[00:00] لقد سحقت OpenPipe كلاً من Claude و</p><p>[00:03] ChatGPT للتو. تخيل الحصول على إجابات</p><p>[00:06] أفضل من Claude و ChatGPT دون تغيير أي</p><p>[00:09] منهما على الإطلاق. يبدو الأمر مستحيلاً،</p><p>[00:12] لكن هذا ما حدث للتو. أداة جديدة تسمى</p><p>[00:16] OpenPipe وضعت Claude و ChatGPT في اختبار</p><p>[00:19] مباشر، والأرقام مذهلة. مقابل أحدث نموذج</p><p>[00:23] من Claude، سجلت OpenPipe الفوز في 42 من</p><p>[00:26] أصل 47 مهمة. بينما سجل Claude 35 نقطة</p><p>[00:30] فقط. ومقابل أحدث نموذج من ChatGPT، سجلت</p><p>[00:33] OpenPipe الفوز في 38 من أصل 49 مهمة.</p><p>[00:36] وسجل ChatGPT 37 نقطة. نفس نماذج الذكاء</p><p>[00:40] الاصطناعي، ونتائج مختلفة. وهذه الفجوة هي</p><p>[00:43] ما سنتعمق فيه اليوم. إليك الجزء الأكثر</p><p>[00:46] أهمية. لم تقم OpenPipe ببناء نموذج ذكاء</p><p>[00:49] اصطناعي أكثر ذكاءً. بل بنت طريقة أكثر</p><p>[00:51] ذكاءً لاستخدام النماذج الموجودة لدينا</p><p>[00:53] بالفعل. ابق معي لأنك بنهاية هذا المقطع،</p><p>[00:56] ستعرف بالضبط كيف تستخدم هذه الأدوات</p><p>[00:59] لتنمية عملك الخاص. لنبدأ في ذلك. إذاً،</p><p>[01:02] ما هي OpenPipe في الأساس؟ فكر فيها</p><p>[01:05] كمساحة عمل، وليست مجرد مربع دردشة، بل</p><p>[01:07] مساحة عمل متكاملة. بداخلها، يمكنك إنشاء</p><p>[01:10] زملائك من الذكاء الاصطناعي. تحدد لكل</p><p>[01:12] واحد منهم وظيفة معينة. وتزود كلاً منهم</p><p>[01:15] بالأدوات اللازمة. ويمكنك حتى دمج نماذج</p><p>[01:17] ذكاء اصطناعي مختلفة جنباً إلى جنب.</p><p>[01:20] Claude لوظيفة، و ChatGPT لأخرى، ونموذج</p><p>[01:23] جوجل لمهمة ثالثة. إنها لا تحاول استبدال</p><p>[01:26] الذكاء الاصطناعي المفضل لديك. بل تحاول</p><p>[01:29] تنظيمها جميعاً في مكان واحد لكي يتمكن</p><p>[01:32] عملك من استخدامها كفريق عمل فعلي. هذه</p><p>[01:35] فكرة مختلفة عن معظم أدوات الذكاء</p><p>[01:37] الاصطناعي الموجودة. معظم الأدوات مبنية</p><p>[01:40] للإجابة على سؤال واحد في كل مرة. أما</p><p>[01:43] OpenPipe فهي مبنية لتنفيذ المهام مراراً</p><p>[01:46] وتكراراً دون الحاجة لمراقبة كل خطوة.</p><p>[01:49] دعنا نتحدث عن سبب حصول OpenPipe على</p><p>[01:51] درجات أعلى في ذلك الاختبار. هذا هو الجزء</p><p>[01:54] الذي يسيء الناس فهمه. لا تدعي OpenPipe</p><p>[01:57] أن Claude سيء أو أن ChatGPT سيء، بل</p><p>[01:59] تستخدم نظام تحكم مختلفاً حول كل منهما.</p><p>[02:03] نظام التحكم هو ببساطة الأدوات التي تحيط</p><p>[02:05] بنموذج الذكاء الاصطناعي. فكر في الأمر</p><p>[02:08] كمحرك سيارة مقابل السيارة بأكملها.</p><p>[02:10] المحرك هو نموذج الذكاء الاصطناعي. نظام</p><p>[02:13] التحكم هو المقود، والمكابح، ولوحة</p><p>[02:16] القيادة، وكل ما يحدد كيفية استخدام ذلك</p><p>[02:19] المحرك فعلياً. لقد صممت OpenPipe نظام</p><p>[02:22] تحكم مضبوطاً لـ Claude، ونظاماً آخر</p><p>[02:25] مضبوطاً لـ ChatGPT. تعليمات أفضل، ذاكرة</p><p>[02:29] أفضل، ومعالجة أفضل للأدوات. لذا عندما</p><p>[02:33] يعمل نفس النموذج داخل نظام OpenPipe،</p><p>[02:36] فإنه ينجز مهاماً أكثر وبسرعة أكبر. أريد</p><p>[02:40] أن أكون منصفاً هنا لأن الكثير من أخبار</p><p>[02:42] الذكاء الاصطناعي تتجاهل هذا الجزء. هذه</p><p>[02:45] أرقام أعلنتها OpenPipe عن منتجها الخاص،</p><p>[02:48] وليس مختبراً خارجياً أو حكماً محايداً.</p><p>[02:51] لذا خذ العنوان الرئيسي، ولكن لا تأخذه</p><p>[02:53] كحقيقة مطلقة. لكن الأمر المؤكد في كلتا</p><p>[02:55] الحالتين هو هذا. إن الإطار المحيط بنموذج</p><p>[02:58] الذكاء الاصطناعي يغير ما يمكن لهذا</p><p>[03:00] النموذج إنجازه فعلياً لعملك. هذا الجزء</p><p>[03:03] ليس تسويقاً. هذا الجزء حقيقي. دعني أتوقف</p><p>[03:06] هنا للحظة، فهذا مكان مناسب لأريك شيئاً</p><p>[03:09] قبل أن نستمر. إذا كنت تشاهد هذا وتفكر: &quot;</p><p>[03:12] حسناً، هذا يبدو رائعاً، ولكن كيف أعدّ</p><p>[03:15] هذا فعلياً لعملي الخاص؟&quot; هذا بالضبط ما</p><p>[03:18] نوضحه داخل غرفة إدارة أرباح الذكاء</p><p>[03:20] الاصطناعي (AI Profit Boardroom). لدينا</p><p>[03:22] خارطة طريق OpenBot لمدة 30 يوماً مخصصة</p><p>[03:24] للأعضاء حالياً. في اليوم الأول، تقوم</p><p>[03:27] بإعداد أول زميل عمل لك من الذكاء</p><p>[03:29] الاصطناعي وتربطه بنموذج. في اليوم الثاني</p><p>[03:31] ، تبني زميل العمل المسؤول عن الأبحاث</p><p>[03:33] وتختبره على عملاء محتملين حقيقيين. في</p><p>[03:35] اليوم الثالث، تضيف زميل العمل المسؤول عن</p><p>[03:38] التواصل وتبدأ في تشغيل السلسلة بأكملها</p><p>[03:40] معاً. أربع مكالمات تدريبية مباشرة كل</p><p>[03:43] أسبوع نتعمق فيها في هذه المجموعة تحديداً</p><p>[03:46] . والأعضاء يقومون بالفعل بتشغيلها لأغراض</p><p>[03:48] البحث والتواصل الخاصة بهم. الرابط في</p><p>[03:51] الوصف أو اذهب إلى aiprofitboardroom.com</p><p>[03:54] . حسناً، دعنا ندخل في ما تم إصداره</p><p>[03:57] بالفعل. هناك تحديث رئيسي يسمى الإصدار</p><p>[04:01] 1.3 ثم تحديث أصغر وصل بعد يوم واحد. جاءت</p><p>[04:05] خمسة أشياء كبيرة مع التحديث الرئيسي.</p><p>[04:08] أولاً، السرعة. الإطار المُعدل يعني إنجاز</p><p>[04:11] المهام بشكل أسرع باستخدام نفس نماذج</p><p>[04:14] الذكاء الاصطناعي التي تعرفها بالفعل.</p><p>[04:16] ثانياً، يمكنك الآن مراسلة زميل عمل واحد</p><p>[04:19] مباشرة بالاسم بدلاً من التحدث إلى مساعد</p><p>[04:23] واحد ضخم يحاول القيام بكل شيء. إذا كان</p><p>[04:26] لديك زميل عمل يتعامل فقط مع أسئلة</p><p>[04:28] العملاء وآخر يتعامل فقط مع أبحاث الموقع</p><p>[04:31] الإلكتروني، يمكنك التحدث إلى كل واحد</p><p>[04:34] منهما مباشرة بدلاً من شرح الموقف بأكمله</p><p>[04:37] في كل مرة. ثالثاً، رسائل خطأ أفضل. إذا</p><p>[04:41] فشل تحميل جزء من المهمة، سيتم إخطارك</p><p>[04:44] بذلك. لن تفترض فقط أن كل شيء سار على ما</p><p>[04:47] يرام بينما لم يحدث ذلك. رابعاً، دعم</p><p>[04:50] لنموذج جوجل جديد يسمى Gemini Helium.</p><p>[04:53] تقول جوجل إن هذا النموذج يستخدم رموزاً</p><p>[04:56] أقل بكثير للقيام بنفس العمل، مما يعني</p><p>[04:58] عادةً تكلفة أقل وردوداً أسرع، خاصة</p><p>[05:01] للأعمال المتكررة ذات الحجم الكبير.</p><p>[05:03] خامساً، شاشة إعداد أكثر وضوحاً</p><p>[05:06] للمستخدمين الجدد. أقل حيرة، وأسهل في</p><p>[05:09] تشغيل أول زميل عمل لك من الذكاء</p><p>[05:11] الاصطناعي دون الشعور بالضياع. ثم، بعد</p><p>[05:13] يوم واحد، أضاف تحديث أصغر بعض الأشياء</p><p>[05:16] الهادئة ولكن المفيدة. أدوات (Widgets)</p><p>[05:19] حتى تتمكن من متابعة زملائك من الذكاء</p><p>[05:21] الاصطناعي من هاتفك. تصحيحات أمنية، عدد</p><p>[05:24] أقل من النوافذ المنبثقة غير المجدية</p><p>[05:26] للموافقة على أشياء آمنة بالفعل مثل</p><p>[05:29] عمليات القراءة فقط، ودعم أفضل لتخزين</p><p>[05:31] العمل المنجز. لا شيء من ذلك مبهر، لكنه</p><p>[05:34] يخبرك بشيء ما. OpenBot لا يطارد مجرد</p><p>[05:37] لوحة نتائج. إنه يحاول أيضاً جعل التجربة</p><p>[05:41] اليومية أكثر سلاسة. والآن، إليك الجزء</p><p>[05:43] الذي أريدك حقاً أن تتخيله لأن هذا هو</p><p>[05:46] المكان الذي يصبح فيه مفيداً لعملك الخاص</p><p>[05:48] . لنفترض أنك تحاول تنمية مجتمع مثل &quot;AI</p><p>[05:52] Profit Boardroom&quot;. بدلاً من قيام شخص</p><p>[05:54] واحد بكل شيء يدويًا، يمكنك بناء فريق</p><p>[05:56] صغير من زملاء العمل المعتمدين على الذكاء</p><p>[05:59] الاصطناعي داخل &quot;Openbot&quot;. مهمة أحد</p><p>[06:01] الزملاء هي فقط العثور على أصحاب الأعمال</p><p>[06:04] الذين سيستفيدون فعليًا من تعلم أتمتة</p><p>[06:06] الذكاء الاصطناعي. زميل آخر يفحص مواقعهم</p><p>[06:09] الإلكترونية ويلاحظ ما ينقصها، مثل عدم</p><p>[06:12] وجود أتمتة أو أدوات ذكاء اصطناعي، أو أي</p><p>[06:15] شيء يوفر وقتهم. زميل ثالث يكتب رسالة</p><p>[06:18] شخصية قصيرة تشرح كيف يمكن لـ &quot;AI Profit</p><p>[06:22] Boardroom&quot; مساعدتهم تحديدًا. وزميل رابع</p><p>[06:25] يجهز تلك الرسالة ليراجعها شخص حقيقي قبل</p><p>[06:29] إرسال أي شيء. هذه هي الفكرة بأكملها. ليس</p><p>[06:32] مساعداً واحداً يقوم بكل شيء بشكل سيئ.</p><p>[06:35] فريق صغير، لكل فرد فيه وظيفة واضحة،</p><p>[06:38] ويعملون معاً. إليك أمر بسيط يمكنك تسليمه</p><p>[06:41] لزميل العمل المسؤول عن البحث. اعثر على</p><p>[06:44] 10 أصحاب أعمال لا يبدو أنهم يستخدمون أي</p><p>[06:46] أتمتة ذكاء اصطناعي بعد. ألقِ نظرة على</p><p>[06:49] مواقعهم الإلكترونية. دوّن أمرين أو ثلاثة</p><p>[06:51] محددة يمكن لأتمتة الذكاء الاصطناعي</p><p>[06:54] إصلاحها لكل منهم. ثم صغ رسالة شخصية</p><p>[06:57] قصيرة تشرح كيف يمكن لـ &quot;AI Profit</p><p>[07:00] Boardroom&quot; مساعدتهم تحديداً. لا تتواصل</p><p>[07:03] مع أحد. فقط جهز القائمة للمراجعة. انظر</p><p>[07:06] ما الذي سيحدث. إنه يحول ساعات من البحث</p><p>[07:09] اليدوي إلى مهمة واحدة يمكنك مراجعتها في</p><p>[07:12] خمس دقائق. يمكنك بناء هذا النوع من الفرق</p><p>[07:15] لأجزاء أخرى من تنمية المجتمع أيضاً. زميل</p><p>[07:18] يبحث عن المواضيع التي يسأل عنها الناس</p><p>[07:20] بالفعل حول أتمتة الذكاء الاصطناعي. زميل</p><p>[07:23] آخر يحول ذلك إلى نص فيديو قصير. زميل</p><p>[07:26] ثالث يكتب التعليقات التوضيحية المصاحبة</p><p>[07:29] له. لا يزال الإنسان هو من يعطي الموافقة</p><p>[07:31] النهائية قبل نشر أي شيء. هذا هو النموذج</p><p>[07:34] بأكمله. البشر هم من يقررون. زملاء الذكاء</p><p>[07:37] الاصطناعي يقومون بالبحث المتكرر. لنتحدث</p><p>[07:40] سريعاً عن كيفية بناء هذا الشيء فعلياً</p><p>[07:42] لأنه يفسر سبب قدرته على الاتصال بالعديد</p><p>[07:45] من نماذج الذكاء الاصطناعي في وقت واحد.</p><p>[07:48] يرتبط &quot;OpenDevin&quot; بوكلاء الذكاء</p><p>[07:50] الاصطناعي الخارجيين باستخدام شيء يسمى</p><p>[07:53] AGI. هذه مجرد لغة مشتركة تتيح لأنظمة</p><p>[07:56] الذكاء الاصطناعي المختلفة التحدث إلى نفس</p><p>[07:58] مساحة العمل، حتى لو تم بناؤها بواسطة فرق</p><p>[08:01] مختلفة تماماً. كما يستخدم شيئاً يسمى MCP</p><p>[08:04] ، والذي يرمز إلى بروتوكول سياق النموذج (</p><p>[08:07] Model Context Protocol). فكر في MCP</p><p>[08:09] كقابس عالمي. بدلاً من حاجة كل أداة</p><p>[08:12] لموصلها الخاص، يوفر MCP لأنظمة الذكاء</p><p>[08:15] الاصطناعي طريقة قياسية للاتصال بالأدوات</p><p>[08:19] والبيانات الخارجية. لماذا يهمك ذلك؟ لأنه</p><p>[08:22] إذا كان لديك بالفعل وكيل ذكاء اصطناعي في</p><p>[08:25] مكان آخر يقوم بمهمة محددة، فلن تضطر</p><p>[08:28] للتخلي عنه وإعادة بنائه من الصفر. يمكنك</p><p>[08:31] غالباً توصيله مباشرة بمساحة عمل كهذه</p><p>[08:34] وإدارته بجانب كل شيء آخر. هذا أمر أكثر</p><p>[08:37] أهمية مما يدركه الناس. إنه يعني أن</p><p>[08:40] الأدوات التي بنيتها بالفعل لا تذهب سدى.</p><p>[08:42] إذن، هل يجب أن تستخدم هذا فعلياً؟ إليك</p><p>[08:45] رأيي الصريح. إذا كنت ممن يقومون بالفعل</p><p>[08:48] بأتمتة أجزاء من عملهم، أو تدير وكالة، أو</p><p>[08:51] كنت من النوع الذي يفضل بناء الأنظمة</p><p>[08:53] بدلاً من القيام بنفس المهام يدوياً كل</p><p>[08:56] يوم، فهذا الأمر يستحق التجربة. أما إذا</p><p>[08:59] كنت تبحث فقط عن مساعد بسيط للإجابة على</p><p>[09:01] أسئلة سريعة، فغالباً أنت لا تحتاج لهذا</p><p>[09:04] بعد. تكمن قوة هذا النظام في وجود مهام</p><p>[09:07] متكررة؛ كإجراء نفس الأبحاث، أو التواصل</p><p>[09:09] المتكرر، أو إنتاج نفس النوع من المحتوى</p><p>[09:12] مراراً وتكراراً. هنا بالضبط يثبت فريق</p><p>[09:15] الذكاء الاصطناعي الصغير كفاءته وجدارته.</p><p>[09:17] إليك الصورة الأكبر قبل أن نختتم حديثنا.</p><p>[09:20] إنجاز OpenBot الحقيقي ليس في تفوقه على</p><p>[09:23] Claude و ChatGPT في لوحات التقييم. بل في</p><p>[09:26] قدرته على جمع نماذج ذكاء اصطناعي وأدوات</p><p>[09:29] مختلفة وسير عمل تجاري حقيقي في مكان واحد</p><p>[09:32] ، حيث يمكن لصاحب العمل العادي إدارتها</p><p>[09:35] بالكامل دون الحاجة للبرمجة. في الوقت</p><p>[09:37] الحالي، هناك فرصة سانحة لا يزال فيها</p><p>[09:40] معظم أصحاب الأعمال يجهلون كيفية التعامل</p><p>[09:43] مع كل هذا. فهم ما زالوا يجرون الأبحاث</p><p>[09:45] يدوياً، ويكتبون رسائل التواصل واحدة تلو</p><p>[09:47] الأخرى، ويديرون كل شيء بمفردهم. هذه</p><p>[09:50] الفرصة لن تبقى متاحة إلى الأبد. أصحاب</p><p>[09:53] الأعمال الذين يبادرون الآن هم من سيديرون</p><p>[09:56] فرقاً صغيرة ومؤتمتة، بينما لا يزال</p><p>[09:58] الآخرون يحاولون اللحاق بهم. داخل AI</p><p>[10:01] Profit Boardroom، نحن نقوم بالفعل ببناء</p><p>[10:04] هذه المجموعة لـ OpenBot و Gemini و</p><p>[10:06] Helium، ولكل إصدار رئيسي بمجرد طرحه.</p><p>[10:10] دروس يومية ترشدك بالتفصيل لكيفية إعداد</p><p>[10:13] كل شيء. أربع جلسات تدريبية مباشرة كل</p><p>[10:16] أسبوع. مكتبة مطالبات (Prompts) مصممة</p><p>[10:18] لسير العمل الذي عرضته عليك للتو. وخريطة</p><p>[10:21] للأعضاء تمكنك من التواصل مع غيرك ممن</p><p>[10:23] يستخدمون نفس الأدوات بالقرب منك. الرابط</p><p>[10:26] في الوصف أو قم بزيارة</p><p>[10:28] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="240-超级福利-Google-免费云电脑-最高4核15GB内存-还能装图形桌面-赶快领取.html">← 超级福利！Google 免费云电脑，最高4核15GB内存，还</a><a href="242-claude-opus-5-6-发布一天后-盘点-30-个网友作品-到底有多强.html">claude opus 5.6 发布一天后，盘点 30 个网 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

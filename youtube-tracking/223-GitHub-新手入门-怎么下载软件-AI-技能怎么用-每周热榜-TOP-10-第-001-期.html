@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 新手入门：怎么下载软件？AI 技能怎么用？每周热榜 TOP 10（第 001 期） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>GitHub 新手入门：怎么下载软件？AI 技能怎么用？每周热榜 TOP 10（第 001 期）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·小白研究所</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/rhQSMcj8yhg" title="GitHub 新手入门：怎么下载软件？AI 技能怎么用？每周热榜 TOP 10（第 001 期）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=rhQSMcj8yhg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是《小白研究所》GitHub 每周热榜第 001 期，先面向新手讲解普通人能用 GitHub 做什么、找不到安装程序怎么办，以及如何查看 Trending 周榜。随后倒序盘点本周热门项目 TOP 10，涵盖 AI 技能与插件、本地大模型、视频动画、企业安全评估和电脑卡顿排查，适合想快速入门 GitHub 并了解热门工具的观众。</p>
+<h2>要点</h2>
+<ul>
+<li>新手入门：介绍 GitHub 的实际用途、软件下载时找不到安装程序的处理思路，以及 Trending 周榜的查看方法。</li>
+<li>AI 技能与插件：第 9 名 mattpocock/skills 用 grill-me 让 AI 先问清需求再写代码；第 7 名 Gemini Skills 让编程助手参考新版 Gemini API 文档；第 4 名 Claude Code Best Practice 区分命令、技能和项目规则；第 3 名 OpenAI Plugins 展示 Codex 插件如何组合技能与外部工具。</li>
+<li>创作与本地模型：第 2 名 Cinetic 可用 AI 和代码制作视频动画、宣传片和片头；第 10 名 Magnitude 在显存不足时借助内存和固态硬盘运行更大的本地模型。</li>
+<li>系统、基础设施与安全：第 1 名 Decepticon 用于在授权环境中评估企业安全防护；第 8 名 DeepSeek 3FS 支持多台服务器在 AI 训练时同时读取大量数据；第 6 名 Argus 可回看电脑卡顿时占用 CPU 和内存较多的程序。</li>
+<li>第 5 名 Hentai-Park 是面向成年用户的跨平台内容聚合工具；视频简介还附有本期项目地址及 AI 提示词示例。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9696 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 大家好 我是小白</p><p>[00:01] 今天跟大家介绍一下GitHub</p><p>[00:03] 经常使用AI工具的朋友应该都听说过GitHub</p><p>[00:06] 现在很多开源的AI工具都可以在GitHub上找到</p><p>[00:10] 即使你不会写代码</p><p>[00:11] 也可以利用这些工具来提高自己的工作效率</p><p>[00:14] 那么GitHub到底是什么</p><p>[00:16] 上面的这些项目又该怎么使用</p><p>[00:19] 今天就来给大家详细介绍一下</p><p>[00:21] 另外从这期视频开始</p><p>[00:22] 我每周都会从GitHub热榜里面给大家挑选10个项目</p><p>[00:26] 今天这期视频的后半部分</p><p>[00:28] 就来给大家介绍一下</p><p>[00:30] 本周的前10名</p><p>[00:31] 这10个项目的GitHub</p><p>[00:32] 地址我都整理在本期博文里面</p><p>[00:35] 大家点击视频下方的播客链接</p><p>[00:37] 就可以直接找到</p><p>[00:40] 首先我们来看一下GitHub</p><p>[00:42] 简单来讲</p><p>[00:43] 它是一个托管代码的平台</p><p>[00:45] 开发者可以把自己写的程序放到上面</p><p>[00:47] 也可以几个人一起开发一款软件</p><p>[00:50] 我们平时下载软件</p><p>[00:51] 有时候点击官网的下载链接</p><p>[00:53] 就会跳转到这样一个页面</p><p>[00:55] 这个就是我们经常说的GitHub仓库</p><p>[00:58] 这里除了代码以外</p><p>[01:00] 还可以看到软件的介绍和使用说明</p><p>[01:02] 那么Git和Git Hub又有什么区别</p><p>[01:05] 比如一款软件</p><p>[01:06] 昨天用起来还好好的</p><p>[01:07] 今天更新以后一打开就散退</p><p>[01:10] 如果开发者使用Git管理这款软件</p><p>[01:12] 就可以把这两个版本调出来对比一下</p><p>[01:15] 看一下这次更新具体改了哪些地方</p><p>[01:18] 代码放到Git Hub上以后</p><p>[01:20] 其他人也可以在这里反馈问题</p><p>[01:22] 或者把自己修改的内容提交给作者</p><p>[01:25] 下面我就用本周排名第6的阿格斯给大家介绍一下</p><p>[01:28] 怎么在Git Hub上</p><p>[01:30] 找到软件的安装包</p><p>[01:31] 打开以后先看一下左上角</p><p>[01:34] 斜杠前面是作者的账号</p><p>[01:36] 后面这个阿格斯就是项目名称</p><p>[01:38] 有时候我们搜索同一个名字</p><p>[01:39] 会出来好几个项目</p><p>[01:41] 这个时候大家可以合对一下作者</p><p>[01:44] 然后看一下右边的Balt</p><p>[01:46] 这里有一个简单的介绍</p><p>[01:47] 可以看到这是一款Windows任务管理器</p><p>[01:50] 再来往下拉找到Readme</p><p>[01:52] 一般软件支持哪些系统怎么安装和使用</p><p>[01:55] 作者都会在这里说明</p><p>[01:57] 比如这款软件</p><p>[01:58] 我们还可以直接看到它的</p><p>[02:00] 大家再看一下这两个项目</p><p>[02:02] 右边的阿格斯有Windows三装包</p><p>[02:04] 左边这个Kinetic是用来制作视频的</p><p>[02:07] 这个项目下载下来以后</p><p>[02:09] 能不能像剪辑软件一样</p><p>[02:11] 双击打开就开始剪视频呢</p><p>[02:13] 这个是不行的</p><p>[02:14] 因为它是给AI变成助手用的一项技能</p><p>[02:17] 还要看你用的助手支不支持</p><p>[02:19] 这种AI技能怎么用呢</p><p>[02:21] 比如你平时用的AI助手能打开网页</p><p>[02:23] 就可以把博克里的项目地址复制下来</p><p>[02:25] 直接把这个链接喂给AI</p><p>[02:28] 你可以这样问他</p><p>[02:29] 报Kinetic</p><p>[02:30] 我现在用的编程助手支不支持</p><p>[02:33] 如果支持的话把作者写的安装方法找出来</p><p>[02:36] 先给我看一下</p><p>[02:37] 如果AI打不开这个链接</p><p>[02:39] 就把RAM的相关说明复制给它</p><p>[02:42] 这里大家要注意一下</p><p>[02:43] 把链接发过去</p><p>[02:44] 只是让AI看一下说明</p><p>[02:46] 还需要按照作者提供的方法添加技能</p><p>[02:49] 然后再到助手里面确认有没有添加成功</p><p>[02:52] 如果只是想了解一个项目</p><p>[02:54] 也可以直接把英文介绍</p><p>[02:55] 位给AI</p><p>[02:56] 再把自己的情况告诉它</p><p>[02:58] 比如我这里用的</p><p>[03:00] 可能是Windows电脑</p><p>[03:01] 也不会写代码</p><p>[03:02] 这个项目能不能直接安装到电脑上</p><p>[03:04] 还需要用到哪些工具</p><p>[03:06] 最后再加上一句</p><p>[03:08] 把作者提到这些要求的原文找出来</p><p>[03:10] 如果没有写就告诉我没有写</p><p>[03:13] 这样我们就可以把这段原文复制下来</p><p>[03:15] 回到项目页面搜索一下</p><p>[03:17] 看一下作者具体是怎么说的</p><p>[03:20] 下面我们回到阿格斯</p><p>[03:21] 很多朋友下载软件</p><p>[03:23] 会直接点击这个绿色的code</p><p>[03:24] 然后点击下载压缩包</p><p>[03:26] 下载好以后解压</p><p>[03:28] 发现里面有一大堆文件</p><p>[03:30] 就是找不到安装程序</p><p>[03:31] 因为这里下载的是项目的原代码</p><p>[03:33] 那么安装包在哪里下载呢</p><p>[03:35] 回到页面右边找到ReleaseEase</p><p>[03:38] 点击下面的版本号</p><p>[03:39] 然后往下拉展开这里的Assets</p><p>[03:42] 大家看一下</p><p>[03:43] 这里就有作者上传的安装包了</p><p>[03:45] 一个是X64</p><p>[03:46] 另外一个是AM64</p><p>[03:48] 这两个应该下载哪一个呢</p><p>[03:50] 打开Windows设置点击系统</p><p>[03:52] 找到下面的关于</p><p>[03:53] 看一下这里的系统类型</p><p>[03:55] 比如这里显示的是基于X64的处理器</p><p>[03:58] 我们就回到刚才的页面</p><p>[04:00] 找到文件名里</p><p>[04:01] 带有X64和Setup的这一项</p><p>[04:03] 点击下载就可以了</p><p>[04:05] 如果你打开其他项目发现没有</p><p>[04:07] Release</p><p>[04:08] 可以看一下作者在使用说明里面</p><p>[04:10] 有没有另外提供下载链接</p><p>[04:12] 有的项目只提供原代码</p><p>[04:14] 软件使用过程中</p><p>[04:15] 如果遇到问题</p><p>[04:17] 可以点击上面的议题</p><p>[04:18] 把抱错的内容复制进来</p><p>[04:20] 搜索一下</p><p>[04:21] 如果其他人也遇到过同样的问题</p><p>[04:23] 可以看一下作者是怎么回复的</p><p>[04:25] 觉得这个项目以后还会用到</p><p>[04:27] 登录github账号</p><p>[04:29] 点击右上</p><p>[04:30] 上脚的Star就可以把它收藏起来</p><p>[04:32] 旁边这个Fork</p><p>[04:33] 是把项目复制一份到自己的账号下面</p><p>[04:36] 只想收藏的话点一下星星就可以了</p><p>[04:38] 还有一点大家要注意一下</p><p>[04:40] GitHub上能看到原代马则项目</p><p>[04:43] 如果想修改以后再发布</p><p>[04:45] 先看一下这里的许可证</p><p>[04:46] 了解一下作者允许怎么使用</p><p>[04:48] 另外软件本身可能是免费的</p><p>[04:51] 但是使用的时候</p><p>[04:52] 如果需要调用第三方的AF物</p><p>[04:54] 这部分费用还要另外计算</p><p>[04:56] 了解了GitHub的基本用法以后</p><p>[04:58] 下面来看一下本周的</p><p>[05:00] 打开GTAB trending</p><p>[05:02] 时间这里选择本周</p><p>[05:03] 编程语言不做限制</p><p>[05:05] 大家看一下第三名和第四名</p><p>[05:07] 第三名这周增加了3891个新标</p><p>[05:10] 第四名反而增加了4857个</p><p>[05:13] 所以这里我们直接按照页面上的顺序</p><p>[05:16] 从第十名开始给大家介绍</p><p>[05:18] 每个项目旁边金色星星后面的数字</p><p>[05:21] 就是这一周新增的新标数</p><p>[05:24] 第十名</p><p>[05:25] Magnitude</p><p>[05:30] 想在自己电脑上运行大模型的朋友</p><p>[05:32] 可以看一下这个项目</p><p>[05:33] 比如你的显卡只有8个级显存</p><p>[05:36] 现在想用的这个模型</p><p>[05:37] 光是模型文件就有几十个级</p><p>[05:39] 显存放不下怎么办</p><p>[05:41] 我们来看一下作者的介绍</p><p>[05:43] Magnitude是一个本地推理引擎</p><p>[05:45] 它可以把模型的一部分放在显存里面</p><p>[05:48] 另外一部分放到电脑内存里</p><p>[05:50] 还可以用到固态硬盘</p><p>[05:52] 这样一来</p><p>[05:53] 显存比较小的电脑</p><p>[05:54] 也有机会运行更大的模型</p><p>[05:56] 比如我们看书</p><p>[05:57] 书放在桌子上随手就能拿到</p><p>[05:59] Magnitude</p><p>[06:00] 放在资料室就得跑一趟</p><p>[06:02] 从硬盘读取数据也要慢一些</p><p>[06:04] 如果经常需要从硬盘里面调取数据</p><p>[06:07] 生成内容的速度就会受到影响</p><p>[06:09] 所以大家看这些测试结果的时候</p><p>[06:11] 先看一下作者用的是什么显卡</p><p>[06:13] 多大的内存 运行的是哪一个模型</p><p>[06:16] 再看每秒能生成多少个词源</p><p>[06:18] 想在自己电脑上用这个项目</p><p>[06:20] 先打开Bokeh里面第10名的链接</p><p>[06:23] 对照作者的说明</p><p>[06:24] 看自己的显卡和系统支不支持</p><p>[06:27] 配置好以后再拿一篇自己的文案试一下</p><p>[06:30] 看一下要等多久才能出结果</p><p>[06:32] 第九名是MAT的Skills项目</p><p>[06:34] 平时用AI做网站</p><p>[06:35] 或者写小工具的朋友</p><p>[06:37] 可以看一下里面的这一项</p><p>[06:39] 比如我想在小白的Bokeh里面</p><p>[06:40] 加一个网期视频的目录</p><p>[06:42] 如果我只告诉AI这么一句话</p><p>[06:45] 他可能就把以前的视频</p><p>[06:46] 按发布日期给我排了一遍</p><p>[06:48] 但是过了两个月</p><p>[06:50] 有的朋友只记得软件的名字</p><p>[06:52] 根本不记得是哪一期视频</p><p>[06:54] 那还是要一页一页的往下找</p><p>[06:56] 这里有一项技能叫Grueme</p><p>[06:58] 用上这项技能以后</p><p>[07:00] AI会先反过来问你一些问题</p><p>[07:02] 把需求了解清楚以后再接着做</p><p>[07:04] 比如在刚才这个项目里面</p><p>[07:06] 找到Grealme这项技能</p><p>[07:08] 添加到支持它的编程助手以后</p><p>[07:10] 就可以直接告诉它</p><p>[07:12] 我要给博客加一个网期目录</p><p>[07:14] 先用这个技能问我几个问题</p><p>[07:16] 暂时不要写代码</p><p>[07:18] 比如你想按项目名称搜索</p><p>[07:20] 还是想按每一期的日期来查找</p><p>[07:22] 点击以后是打开视频</p><p>[07:24] 还是直接进入项目的介绍页面</p><p>[07:26] 这样我就可以告诉它</p><p>[07:28] 我都需要记得名字的直接搜索</p><p>[07:30] 不记得的可以按七数来浏览</p><p>[07:32] 如果你用的AI不支持安装技能</p><p>[07:35] 也可以直接把这几个要求发给它</p><p>[07:37] 让它先提问</p><p>[07:38] 等你确认好需求再开始做</p><p>[07:40] 第八名是DeepSeek的3FS</p><p>[07:42] 主要用在大模型讯链当中</p><p>[07:44] 比如我们剪辑视频</p><p>[07:46] 一个人从硬盘上读取素材</p><p>[07:48] 速度可能非常快</p><p>[07:49] 如果几十个人同时读取这块硬盘</p><p>[07:51] 大家就有可能要等了</p><p>[07:53] 讯链大模型也是一样的</p><p>[07:55] 很多台服务器同时读取讯链数据</p><p>[07:57] 如果数据跟不上</p><p>[07:59] 显卡就</p><p>[08:00] 只能等着</p><p>[08:00] 大家看一下这张图</p><p>[08:02] 下面这些存储设备</p><p>[08:03] 分别装在不同的机器上</p><p>[08:05] CFS通过高速网络</p><p>[08:07] 把它们连接起来</p><p>[08:08] 上面的程序</p><p>[08:09] 就可以统一读取这些数据</p><p>[08:11] 所以这里显示的读写速度</p><p>[08:13] 是整个集群一起工作测出来的</p><p>[08:15] 大家拿自己的固态硬盘去对比</p><p>[08:17] 就没有什么参考意义了</p><p>[08:19] 所以平时在自己电脑上运行模型</p><p>[08:22] 可以先看第10名的Magnitude</p><p>[08:24] 如果是负责维护服务器的朋友</p><p>[08:26] 想了解多台机器怎么共享数据</p><p>[08:28] 可以打开第8名</p><p>[08:30] 的架构图 看一下</p><p>[08:31] 第7名是谷歌的 Gemini Skills</p><p>[08:34] 如果你正在用 AI 变成助手</p><p>[08:36] 给自己的软件接入 Gemini</p><p>[08:38] 可以看一下这个项目</p><p>[08:39] 有时候 AI 帮你写好了一段代码</p><p>[08:41] 复制过去一运行就爆错</p><p>[08:43] 提示其中一个参数根本不存在</p><p>[08:45] 打开官方文档一看</p><p>[08:47] 这个参数在信版本里面已经改了</p><p>[08:49] AI 给你的还是以前的写法</p><p>[08:51] Google 在这里整理了不同的技能</p><p>[08:53] 比如你要做连续对话</p><p>[08:55] 或者想在软件里面生成图片</p><p>[08:57] 就可以找对应的说明</p><p>[08:59] 给变成助手</p><p>[09:00] 这里我用整理视频留言来举个例子</p><p>[09:02] 我们先找到</p><p>[09:04] Gemini API开发这项技能</p><p>[09:06] 按说明添加到编程助手里面</p><p>[09:08] 再告诉它你用的开发工具包版本</p><p>[09:10] 比如我这里有几条视频留言</p><p>[09:12] 有的朋友说软件打不开</p><p>[09:14] 有的朋友说找不到按装包</p><p>[09:16] 我想把这些留言整理到表格里面</p><p>[09:18] 就可以让助手参考结构化输出的说明</p><p>[09:21] 第一列田项目名称</p><p>[09:23] 第二列田遇到的问题</p><p>[09:25] 第三列田操作系统</p><p>[09:27] 留言里面没有提到的内容就田未提供</p><p>[09:30] 大家可以先拿两三条留言试一下</p><p>[09:32] 看一下这三列的内容对不对</p><p>[09:34] 再去处理剩下的留言</p><p>[09:35] 第六名就是刚才给大家介绍的阿格斯</p><p>[09:39] Windows自带的任务管理器</p><p>[09:40] 大家应该都用过</p><p>[09:42] 那为什么还要另外装一个呢</p><p>[09:44] 比如昨天下午三点</p><p>[09:45] 我正在导出一条视频</p><p>[09:47] 电脑突然卡了两分钟</p><p>[09:48] 等我把任务管理器打开以后</p><p>[09:51] 电脑又恢复正常了</p><p>[09:52] 那我想知道刚才是哪个软件占用了资源</p><p>[09:55] 就可以用到阿格斯</p><p>[09:57] 想用这款软件的朋友</p><p>[09:59] 直接打开播客</p><p>[10:00] 里面第6名的链接</p><p>[10:01] 按前面介绍的方法</p><p>[10:02] 下载适合自己电脑的版本就可以了</p><p>[10:05] 大家看一下作者提供的这张截图</p><p>[10:07] 上面可以看到处理器和内存的占用</p><p>[10:10] 还有磁盘和网络</p><p>[10:11] 下面就是每个程序占用的资源</p><p>[10:14] 按照作者的介绍</p><p>[10:15] 默认可以保留30天的历史记录</p><p>[10:18] 我们把时间调到昨天下午3点</p><p>[10:20] 看一下当时是哪一项突然升高了</p><p>[10:22] 比如这里是磁盘</p><p>[10:24] 再看下面哪个程序正在大量读写文件</p><p>[10:27] 如果一边在导出视频</p><p>[10:29] 另外一个人在</p><p>[10:30] 又在同步文件</p><p>[10:31] 下次就可以先暂停一下同步</p><p>[10:33] 看看还会不会出现同样的情况</p><p>[10:35] 当然这个软件要提前运行</p><p>[10:37] 有记录才能查得到</p><p>[10:39] 你今天才安装</p><p>[10:40] 昨天的数据是看不到的</p><p>[10:42] 第五名是Hantepark</p><p>[10:44] 这是一款面向成年人的内容聚合客户端</p><p>[10:46] 支持在不同的操作系统上使用</p><p>[10:49] 按照项目介绍</p><p>[10:50] 图文音频和视频都可以统一管理</p><p>[10:52] 也可以搜索订阅更新</p><p>[10:54] 或者把内容保存到本地</p><p>[10:56] 这里说到跨平台</p><p>[10:57] 指的是多个系统</p><p>[10:58] 都有对应的客户端</p><p>[11:00] 如果你在电脑上收藏了一个内容</p><p>[11:02] 手机上能不能同步看到</p><p>[11:04] 还要看它有没有提供同步功能</p><p>[11:06] 第四名是一份Cloud Code使用指南</p><p>[11:09] 平时使用Cloud Code的朋友</p><p>[11:11] 可以先看一下里面的这张表格</p><p>[11:13] 左边是功能名称</p><p>[11:15] 中间是对应的存放目录</p><p>[11:16] 右边有具体的说明</p><p>[11:17] 比如我要用Cloud Code</p><p>[11:20] 每周帮我整理一次Gate Hub 热榜</p><p>[11:22] 有些要求每一期都是一样的</p><p>[11:24] 总不能每个星期都重新说一遍</p><p>[11:26] 比如按照原榜单的顺序来排列</p><p>[11:29] 每一张截图</p><p>[11:30] 都要保留项目的来源</p><p>[11:31] 这些固定的要求</p><p>[11:33] 就可以写到项目说明里面</p><p>[11:35] 然后每周提取项目名称</p><p>[11:36] 核对信标数量</p><p>[11:38] 把截图和介绍整理成一篇博文</p><p>[11:40] 这些每周都要重复做的事情</p><p>[11:42] 就可以整理成一项技能</p><p>[11:44] 皆这份指南大家可以直接收藏</p><p>[11:46] 不用把整个项目下载下来</p><p>[11:48] 如果哪一段没看懂</p><p>[11:49] 把这一段复制给AI</p><p>[11:51] 让它结合你现在做的事情举个例子</p><p>[11:53] 第三名是OpenAI的Plugins</p><p>[11:55] 想了解一个插件里面都有哪些内容</p><p>[11:58] 可以直接看一下这里的例子</p><p>[12:00] 打开这个项目点击中间的plugin是文件夹</p><p>[12:03] 我们可以看到里面每一个插件都有一个单独的目录</p><p>[12:07] 先看一下这个清单文件</p><p>[12:09] 插件叫什么名字是用来做什么的</p><p>[12:12] 都可以在这里了解一下</p><p>[12:13] 同一个插件里面还可以放上完成任务需要的技能</p><p>[12:17] 以及连接其他工具的配置</p><p>[12:19] 这里有做设计的</p><p>[12:21] 有整理会议记录和研究资料的</p><p>[12:23] 还有开发苹果应用的例子</p><p>[12:25] 比如每次开完会</p><p>[12:27] 我都要把会议记录整理成代办事项</p><p>[12:29] 准备</p><p>[12:30] 先打开文档类的例子</p><p>[12:31] 看一下它是怎么处理这些内容的</p><p>[12:34] 还需要连接哪些服务</p><p>[12:35] 大家可以打开对应的插件目录</p><p>[12:37] 对照它的清单文件看一下</p><p>[12:40] 用到了哪些技能和外部服务</p><p>[12:41] 能不能直接使用这个插件</p><p>[12:43] 还要看你的客户端和账号权限</p><p>[12:46] 第九名叫AI怎么把需求问清楚</p><p>[12:48] 第四名介绍了Club Code的用法</p><p>[12:50] 这个项目可以让大家看到</p><p>[12:52] 这些功能怎么组合到一个插件里面</p><p>[12:55] 第二名是Kinetic</p><p>[12:56] 平时需要做产品宣传片</p><p>[12:58] 或者经常给视频做片头的</p><p>[13:00] 可以看一下这个项目</p><p>[13:02] 大家先看一下作者放在这里的样片</p><p>[13:04] 前面介绍GateHub的时候也提到了</p><p>[13:06] 这是给AI编程助手用的一项技能</p><p>[13:09] 它可以让编程助手用代码来制作动画</p><p>[13:12] 我们现在按作者的说明</p><p>[13:14] 把Kinetic添加到支持它的编程助手里面</p><p>[13:16] 然后把准备好的文案</p><p>[13:18] 还有画面比例和视频时长一起为给AI</p><p>[13:21] 比如我就可以这样告诉他</p><p>[13:23] 用Kinetic给GateHub每周热榜</p><p>[13:25] 做一个5秒钟的横平片头</p><p>[13:27] 第一秒快速显示10个项目的名称</p><p>[13:29] 接下来两秒</p><p>[13:30] 把数字10放到画面中间</p><p>[13:31] 这10个项目的名称</p><p>[13:33] 接下来两秒</p><p>[13:34] 把数字10放到画面中间</p><p>[13:35] 最后两秒显示小白研究所</p><p>[13:37] 还有这一期的期数</p><p>[13:38] 这样每一段显示什么内容</p><p>[13:40] 在什么时候出现</p><p>[13:42] 需要停留多长时间</p><p>[13:44] 都交代清楚了</p><p>[13:46] 如果做完以后想换一个颜色</p><p>[13:48] 大家看一下作者这里举的例子</p><p>[13:50] 这条样片的第46秒</p><p>[13:52] 把代码里面的Cobalt改成Coral</p><p>[13:54] 原来的蓝色就换成了右边这个珊瑚色</p><p>[13:57] 可以先生成一张图片</p><p>[13:59] 看一下效果</p><p>[14:00] 颜色合适了</p><p>[14:02] 再生成整段视频</p><p>[14:04] 制作视频的代码还可以保留</p><p>[14:06] 下个星期再做这个片头</p><p>[14:08] 只要把项目名称和技术换一下</p><p>[14:10] 就可以接着使用了</p><p>[14:13] 最后来看一下第一名 Decepticon</p><p>[14:15] 这是一个面向专业安全团队的项目</p><p>[14:17] 主要用来辅助开展安全评估</p><p>[14:19] 比如公司出现异常情况</p><p>[14:21] 负责值班的人员有没有受到提醒</p><p>[14:23] 受到以后有没有人及时跟进</p><p>[14:25] 这些人有没有人及时跟进</p><p>[14:27] 这里评估里面有一些重复的工作</p><p>[14:30] 可以让AI来协助完成</p><p>[14:32] 具体允许评估哪些范围</p><p>[14:34] 结果是否准确</p><p>[14:37] 还需要专业人员来确认</p><p>[14:39] 发现问题以后</p><p>[14:40] 公司做了相应的调整</p><p>[14:42] 还要再检查一下问题有没有解决</p><p>[14:44] 好了 以上就是本周的10个热门项目</p><p>[14:46] 比如你平时用的是Windows电脑</p><p>[14:49] 想查一下电脑为什么会卡</p><p>[14:51] 直接看第6名的阿格斯就可以了</p><p>[14:53] 所以大家打开播客以后</p><p>[14:55] 想下载软件就看有没有安装包</p><p>[14:57] 如果是AI技能</p><p>[14:59] 先确认一下</p><p>[15:00] 自己的编程助手支不支持</p><p>[15:02] 向使用指南和势力找到自己需要的那一段</p><p>[15:05] 直接拿来参考就可以了</p><p>[15:07] 从这期开始</p><p>[15:08] 我每周都会在YouTube更新一期视频</p><p>[15:11] 这10个项目的截图或介绍</p><p>[15:13] 也会同步更新到小白的博客</p><p>[15:15] 所有的项目地址都放在本期博文里面</p><p>[15:17] 大家点击视频下方的博客链接</p><p>[15:19] 找到对应的编号</p><p>[15:21] 点击项目地址就可以直接打开GitHub</p><p>[15:24] 刚才给AI的那几段话</p><p>[15:26] 我也放在了对应的项目下面</p><p>[15:27] 需要的朋友可以直接复制</p><p>[15:29] 那么今天的视频就到这里</p><p>[15:31] 关注小白</p><p>[15:32] 还有更多干货分享</p><p>[15:34] 再见</p></div></details>
+</article>
+<div class="pager"><a href="222-比特币还会跌到3-5万美元吗-我为什么一直没停定投-BiyaPay-熊市加仓计划.html">← 比特币还会跌到3.5万美元吗？我为什么一直没停定投｜Biya</a><a href="224-This-NEW-Google-Antigravity-update-is-WILD.html">This NEW Google Antigravity up →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
