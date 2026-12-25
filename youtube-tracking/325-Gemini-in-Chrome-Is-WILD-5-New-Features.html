@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini in Chrome Is WILD! (5 New Features) · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Gemini in Chrome Is WILD! (5 New Features)</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/EdZCHfdN0Qw" title="Gemini in Chrome Is WILD! (5 New Features)" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=EdZCHfdN0Qw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本视频介绍 Google Chrome 中 Gemini 的五项新功能，涵盖屏幕选取、图像编辑、自定义提示词、互动测验与自动浏览代理。视频主打让 AI 能看屏幕、作图、教学并代为点击操作，以自动化繁琐任务；对想把浏览器变成工作助手的人值得一看。</p>
+<h2>要点</h2>
+<ul>
+<li>屏幕选取（Select From Screen，00:37）：从屏幕中选取内容。</li>
+<li>Nano Banana 图像编辑（01:44）：在 Chrome 中使用 Gemini 相关功能编辑图像。</li>
+<li>自定义提示词技能（Custom Prompt Skills，03:15）：介绍可自定义的提示词技能。</li>
+<li>互动测验（Interactive Quizzes，04:17）：用互动测验方式辅助学习。</li>
+<li>自动浏览 AI 代理（Auto Browse AI Agent，05:13）：由 AI 代理执行浏览与点击等操作。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6789 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（en-orig）】</p><p>Gemini in Chrome is wild. Five new features. Google Chrome updates are crazy. Today, I&#x27;m going to show you five wild things Gemini can do inside Chrome. Chrome just became an AI agent. Your browser can now see, draw, teach, and click buttons for you. It&#x27;s new. It&#x27;s big. It checks with you before the big moves, so stick around. Number five does your boring jobs for you. Number three means you never have to type the same prompt twice. And near the end, I&#x27;ll show you how all five work together because that&#x27;s where it gets really good. Let&#x27;s start with number one. It&#x27;s called Select from screen. You know when you can see a thing, but you can&#x27;t explain it? You type, the lamp. The beige one. No, the other beige one. Painful. Now you just draw a box around it. That&#x27;s it. Gemini knows what you mean. Google shows this with a bedroom photo. They draw a box around a lamp. Then they ask, where can I buy this? No long prompt. Just point and ask. Now, finding a lamp is cute, but let&#x27;s use this to grow a business. Say I open the landing page for the AI profit boardroom. I draw a box around the headline. Then I ask Gemini, would a busy business owner get this in 3 seconds? Give me five simpler ones. Show how AI automation helps them get more customers, leads, and traffic. Now I&#x27;ve got five new headlines to test. I didn&#x27;t copy anything. I didn&#x27;t switch apps. I just drew a box. You can do the same with a button, a photo, or a whole chunk of text. If a part of your page feels wrong, box it and ask why. But what if the words are fine and the picture is the problem? That&#x27;s number two. It&#x27;s called Nano banana. Yes, that&#x27;s the real name. No, I don&#x27;t know who let that happen. It changes pictures right there from the page. Google&#x27;s demo starts with a bed with tan sheets. Then they type, show me what this looks like with a blue rug underneath it. Boom. Blue rug. Same bed, same room. So let&#x27;s go back to our landing page. Say the main picture is a bit dull. I ask Gemini, change this image. Show a calm business owner at a clean desk with AI doing the busy work on the screen. Now I can see the new idea before I change a thing on the real page. I can&#x27;t draw at all, by the way. My stick men look ill. So this one is for me. Quick pause before I show you the next part. If you want to learn how to save time and automate your business with AI tools like this, come join the AI Profit boardroom. It&#x27;s our community for people who want to put AI to work in a real business. You&#x27;ll learn how to hand off the boring tasks, set up smart workflows, and bring in more leads and customers with AI automation. Inside, we show you how to use AI tools to automate research, content, and documents. We help you actually build these systems out, save time, and set up AI automation that works for you around the clock. No guessing. You get simple systems you can copy and use. Check the link in the comments and description. Right. Number three. This one is my favorite. It&#x27;s called skills. Do you type the same prompt over and over and over? Stop it. You&#x27;re not a parrot. You write a good prompt once. You save it as a skill. Next time, you type a forward slash and pick it from the list. Done. Google [clears throat] shows skills like vegan for three and easy grocery list. Nice. But I want one that helps us grow. So here&#x27;s the one I&#x27;d make. I&#x27;d call it boardroom ideas. The prompt says, read this page. Give me three video ideas for the AI profit boardroom. Each one must help a business owner save time with AI automation. Use simple words. Now I open an AI news page. I hit a slash. I pick boardroom ideas. And I got three ideas from that page. You can even run a skill on more than one tab. So, open a few news pages and go wild. Just so you know, skills need Chrome set to US English. If you can&#x27;t see them, check that first. Number four sounds like school, but don&#x27;t run away. It&#x27;s quizzes. Gemini can make a quiz from your open tabs. Google shows it with a page about plants. It asks which part of the plant grows above the ground. You pick an answer. It tells you if you&#x27;re right, and it tells you why. So, why should a business care? Because people forget stuff. I forget why I walked into the kitchen. Here&#x27;s how I&#x27;d use it. I open a guide for new AI Profit boardroom members. Let&#x27;s say it shows them how to set up their first AI automation. Then I say, make a five question quiz from this page. Now I can see what a new member should know by the end. And if a question is hard to answer, maybe the guide isn&#x27;t clear. So I fix the guide. You can do this with your own training or use it on yourself when you learn a new tool. Okay, number five, the one I told you to wait for. It&#x27;s called autobrowse. This is where Chrome stops talking and starts doing. You give it a job, it makes a plan, you check the plan and click start. Then it clicks, scrolls, and types for you. Google&#x27;s demo is a pet shop. They type, set up monthly autoship for these dental treats starting on July 7th, and Gemini sets it up. That pet is living better than me. Now, let&#x27;s use it for work. I&#x27;d open the page with our coaching call times. Then I&#x27;d say, add this week&#x27;s four AI profit boardroom calls to my calendar. Put a short note in each one. Chrome does the clicking. I make tea. But let me be straight with you. Autobrowse can make mistakes, so watch what it does. It&#x27;s built to check with you before big steps like sending a message, and you can stop it at any time. Right now, it&#x27;s for people in the US and India with a Google AI plan. It&#x27;s still rolling out, so you might not have it yet. Now, here&#x27;s the part I promised you. Put them [clears throat] all together. Selecting from screen fixes your words. Nano banana fixes your pictures. Skills find your next idea. Quizzes check your training, and autobrowse does the boring clicks. That&#x27;s a lot of your week, and it all happens in one browser. So where should you start? Start with skills. Pick one prompt you use every day. Save it. That&#x27;s your first win. And there&#x27;s a window right now where most business owners haven&#x27;t figured this out. That window won&#x27;t stay open forever. If you want to learn how to save time and automate your business with AI tools like this, come join the AI Profit Boardroom. It&#x27;s our community for people who want to put AI to work in a real business. You&#x27;ll learn how to hand off the boring tasks, set up smart workflows, and bring in more leads and customers with AI automation. Inside, we show you how to use AI tools to automate research, content, and documents. We help you actually build these systems out, save time, and set up AI automation that works for you around the clock. No guessing. You get simple systems you can copy and use. Check the link in the comments and description.</p></div></details>
+</article>
+<div class="pager"><a href="324-海外-U-卡不好申-英国海妖保姆级注册开卡实测-同时拿下橙卡-银卡-附避坑全流程.html">← 海外 U 卡不好申？英国海妖保姆级注册开卡实测！同时拿下橙卡</a><a href="326-营收涨了10-费用却暴涨30-用WorkBuddy-Astra-6-3-一句话揪出问题-shorts.html">营收涨了10%，费用却暴涨30%？用WorkBuddy +  →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

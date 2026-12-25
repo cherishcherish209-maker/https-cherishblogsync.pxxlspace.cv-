@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不用买企业邮箱！用 Cloudflare 免费搭建自己的域名邮箱，能收信能发信，还带网盘（Mailflare 完整教程） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>不用买企业邮箱！用 Cloudflare 免费搭建自己的域名邮箱，能收信能发信，还带网盘（Mailflare 完整教程）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·科技自习室</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/eSI96SUYY10" title="不用买企业邮箱！用 Cloudflare 免费搭建自己的域名邮箱，能收信能发信，还带网盘（Mailflare 完整教程）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=eSI96SUYY10" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>科技自习室带来 Mailflare 完整教程，演示如何用 Cloudflare 免费搭建自己的域名邮箱，不必购买企业邮箱。所搭建的邮箱能收信、能发信，还带网盘功能，简介中还附有配套文字教程链接。</p>
+<h2>要点</h2>
+<ul>
+<li>核心方案：通过 Cloudflare 免费搭建自有域名邮箱，替代购买企业邮箱</li>
+<li>功能看点：邮箱可收信、可发信，并附带网盘</li>
+<li>配套资源：简介提供文字教程链接 https://www.kxzxs.com/archives/mailflare-email</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5024 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 人工字幕（zh-Hans）】</p><p>大家好欢迎来到我的频道今天呢给大家介绍一个超级牛的项目就是这个mailflare 这个项目呢可以利用我们这个CloudFlare搭建域名邮箱可以这个收邮件也可以发邮件并且呢还给我们搭建了一个网盘我们可以像使用这个谷歌网盘一样使用它非常的这个方便我们可以看一下它搭建出来这个效果就是这样一个界面这里面呢可以这个收邮件然后呢还可以这个发送邮件我都进行了这个测试是没有问题的然后呢我们可以看一下右上角的这个九宫格它支持这个邮箱还有支持这个网盘联系人呀电话呀日历呀它都是支持的它其实呢就是模仿这个谷歌Workspace进行开发的这个界面和布局呢也和这个谷歌Workspace非常的这个相似我们可以点开这个drive看一下它就是一个网盘然后呢可以往里面上传文件我昨天呢测试了一整天发现它这个项目呢还是非常好用的操作非常的这个丝滑现在呢这个作者这个更新速度也非常快基本上呢每天都有更新甚至呢一天更新好几次我们可以看到它这个项目呢已经达到这个9000多星了证明呢这个项目也非常的这个受欢迎好了今天呢我们就从头到尾搭建一下这个项目我提前呢写了一个博客大家呢可以参用这个博客和我这个视频教程一起来进行操作首先呢我们需要做一些准备工作准备一个托管到CloudFlare上面的域名然后呢还需要开通这个R2这个存储这个R2存储呢它会赠同我们10G的这个免费空间如果超过这个空间呢它会进行这个收费这一点大家要注意然后呢还需要准备一个github账号还有一个这个resend的这个账号这个mailflare它这个项目呢需要一个专门的token 来管理这个DNS还有这个邮件路由所以说呢我们现在需要去创建一个CloudFlare这个token 我们来到我们的一个CloudFlare 然后呢点击这个右上角有一个头像然后点击设置点击API凭据 API令牌点击创建定牌然后呢我们就给它起这样一个名字就可以了给它起个名称接下来呢我们点击这里面有一个custom 从头开始这里面然后点击这个从这个账号策略先开始然后这里面呢我们选择这个包括所有账户呢我们选择一个我们自己的账户然后呢我们就在这里面搜索这个权限这个权限呢我们来这个博客里面然后首先搜索一下这个权限 email sending 搜索一下然后呢我们把这个编辑权限给它打开接下来呢我们再搜索这个DNS这个权限还是在这里面进行搜索然后这个DNS设置这里面呢我们把这个编辑权限给它打开接下来呢我们搜索这个email routing这个邮件路由权限在这里面进行搜索然后把这个编辑权限给它打开接下来呢我们需要添加这个区域的这个权限我们首先给它复制一下然后呢我们点击底下的这一个添加新策略选择这一个添加新的这个区域策略这里面呢这个区域呢我们选择我们特定区域然后呢选择一个域名就是这次你用于这个项目的域名这里面呢我们选择这一个kxdd.de 大家随意选择一个自己的域名就可以了然后呢我们搜索一下这个权限还是把这个编辑权限给它打开接下来呢我们搜索这一个邮件路由权限编辑然后呢搜索这一个区域设置这个权限编辑然后呢搜索这个dns 这里面呢有一个区域我们把这个编辑给它打开然后呢搜索这一个 zone权限这个zone权限呢我们给它打开这个读取就可以了这个编辑呢不用打开然后呢把这个dns这个权限我们也给它打开编辑一下好你就根据这个博客里面写这个权限进行添加就可以了添加完成之后呢我们就点击这个底下的一个另排过期时间当然了你可以选择无过期时间也可以选择这个其他的这个7天30天都可以然后我们选择这个继续显示摘要在这里面呢我们再确定一下这个权限该开的权限有没有开大家呢自己核对一下根据这个博客里面好了确认没有问题呢我们就点击这个创建令牌令牌呢已经创建成功这个令牌呢我们需要保存到我们这个记事本里面因为它只出现一次这个令牌创建成功之后呢我们就开始去部署这个项目我们首先呢打开这个项目地址然后呢我们往下拉找到这个部署这里面然后呢选择这个部署到这个CloudFlare 然后我们点击底下一个一键部署的按钮接下来呢我们需要连接一下这个GitHub账户我们点击这个新建GitHub连接然后呢我们点击这个安装然后我们选择这个第二项通过GitUIL克隆这个公共存储库然后呢我们来到我们这个博客这里面把这个地址呢给它复制一下在这里面呢进行粘贴接下来呢我们点击下一步然后选择这个我们这个账户这里面呢有一个创建专用Git存储库我们勾选一下勾选这个选项之后呢就会把我们这个仓库变成私有的一个仓库这样呢比较安全然后这个项目名称呢我们不用管就保持默认就可以这里面有一个CF Token 我们这里面需要换成我们自己的一个Token 刚才申请的然后其他的选项呢我们也不用动我们点击部署好了他现在呢正在构建我们还需要稍微等一会我们主要看呢这个构建过程中会不会出现这个错误如果出现错误呢我们需要相应的这个措施去解决一下好了大约等待了两三分钟我们可以发现他这个项目呢已经这个构建并且部署成功了这里面呢都是这个绿色的没有这个报错的这个提示大家如果在这个构建或部署的过程中出错了呢就可以看我这个博客这个博客里面呢有许多这个常见的一个错误告诉大家呢怎么解决大家呢可以自己看一下好了现在呢我们需要给这个项目呢绑定一个域名我们点击这个域然后呢我们点击添加域名我们就用这个kxdd.de 然后呢给它来个子域名就叫这个mail就可以了然后我们点击这个添加我们可以稍等个一二分钟等它这个解析完成之后呢我们可以访问一下这个域名现在呢我们已经可以通过这个域名来访问它的一个项目了接下来呢我们看一下我们这个博客这个博客之中呢告诉我们绑定这个资金域名刚才我们已经做了因为我们如果不绑定这个域名呢这个大陆地区呢它可能无法访问接下来呢我们就需要这个去初始化一下我们这个项目它告诉我们的初始化的时候最好用这个无痕窗口进行打开后边呢加上这个setup进行初始化我们把这一个给它复制一下吧然后我们来到这个无痕窗口输入这个setup 现在呢我们就开始对它进行这个初始化它现在呢正在给我们这个检查我们这个部署这个环境有没有错误如果没有错误呢就是都是绿色的这个对勾我们点击这个继续接下来呢我们需要输入我们这个主域名这个主域名呢就是这个kxdd.de这个域名我们复制一下然后在这里面输入一下接下来呢底下这两个选项我们不用管它然后我们点击继续然后点击这个继续这里面呢我们需要注册一个账号这个账号的这个名称大家呢可以随意的这个命名比如说我这里面就叫这个克里然后呢我们在这里面创建我们这个域名邮箱这个域名邮箱呢大家可以这个选择一个合适的这个前缀当然了这也是自己自定义命名的我这里面呢就叫这个admin 到时候呢我们就用这个域名邮箱进行这个登录底下呢这个选项有这个passkey我们不用管它然后呢我们在这里面设计一个密码底下呢还需要输入我们这个恢复邮箱这个恢复邮箱呢你选择一个这个常用的邮箱就可以了因为这个邮箱呢到时候如果你忘记这个密码它可以用这个邮箱呢进行这个重置密码好了我们点击这个创建现在呢它就来到我们这个登录页面了我们就可以进行登录了我们就输入我们刚才创建的这个邮箱然后呢我们点击这个登录好了现在呢我们已经这个登录成功了可以看到我们这个账号里面呢可以使用这些个应用比如说这个邮箱还有这一个网盘日历都是可以使用的我们选择我们这一个邮箱接下来呢我们就可以测试一下能不能够收到这个邮箱我们点击这个inbox 然后呢我们给它发一个邮箱接下来呢我们给它发一个邮箱这个邮箱地址呢就是admin@kxdd.de 然后我们给它起个标题发送好了大家等待了十几秒吧我们就收到这封邮件我们可以点下看一下是由这个kjzxstest这个邮箱发来的测试邮件好了现在呢我们这个域名邮箱已经可以这个收到这个邮件了接下来呢我们去设置发送邮件的这个功能发送邮件呢我们需要去这个网站 resend去创建一个账号来到这个网站之后呢我们可以去创建一个账号大家应该听说过这个resend它就是一个发邮件的一个网站可以用它这个API呢发送这个邮件我们点击这个注册就可以了 Sign up点击注册就行了我这个账号呢已经提前创建好了我这里面呢就直接登录来到这个网站之后呢我们可以看到这里面呢是我之前发送测试的这个邮件我们不用管它我们直接点击这个左侧边有一个API key 然后呢点击创建一个API key 在这里面呢我们需要创建一个API 然后呢我给它起个名字吧然后底下呢就保持这个默认就可以了默认这个全部的这个权限然后呢底下这个domain不用管然后点击这个添加接下来呢我们需要把这一个key呢给它复制一下然后呢我们来到这个mailflare这个平台接下来呢我们点击这个右上角有一个头像点开然后点击这个第二项Admin 然后呢我们点击这里面有一个Domains 点开可以看到这里面呢就是我们创建域名邮箱的这个域名我们需要对这个域名进行管理然后我们点击这个后边有一个展示详情然后呢我们可以看到这里面有一个sending email 然后呢我们点一下这个后边选择这个发送邮件这个方式呢我们选择这个resend 接下来呢我们就需要在这里面呢填写我们刚才在这个resend的平台申请这个key 我们在这里面粘贴就可以了然后呢我们点击后方的有一个对勾接下来呢我们需要对这个域名呢填下这个解析进行这个设置我们点击后边有一个setup 这些这个解析内容呢它会自动给我们填下到我们这个CloudFlare上面然后呢这里面我们稍等个一两分钟就可以了大约等待了五分钟左右我们现在呢再给它这个验证一下点击一下好了它这里面呢都提示这个绿色了证明呢我们已经这个解析成功了接下来呢我们就去测试一下能不能够这个发邮件我们点击这个左上角这个图标然后呢我们在这里面选择这个上方的有一个发送这个邮件我们发送给我们这个kjzxstest这个邮箱然后我们点击发送这里面呢它提示在12秒之内发送我们点击这个立即发送好了现在呢它这个邮箱已经收到这封邮件了我们可以看到是发件测试的一个邮件我们点开可以看到是由这个admin@kxdd.de这个邮箱发过来的没有问题也就是说呢到现在为止我们可以这个收邮件也可以发邮件了这个收件箱呢就在这里面我们可以点开刚才我们收到这个邮件然后发件下呢我们就点击这个Send 可以看到这里面呢就是刚才发送这个邮件都是没有问题的它这个resend的这个邮件呢每个月可以发送3000封邮件对于一般的人来说呢应该是足够使用了好了接下来呢我们再看一下它这个项目的这个网盘功能我们点击这个右上角有一个九宫格然后呢我们点击一下这一个drive 接下来呢我们就给它上传一个图片试一下我们在这里面点击new 然后file upload 然后呢我们选择几张图片吧比如说我们选择三张图片然后打开它这里面呢上传速度是非常快的没有问题然后呢我们还可以这个在这里面打开这个图片进行查看也是没有问题的这里面有这个复件这个功能还有这一个分享的一个功能还有这个垃圾箱大家都可以看一下基本上呢跟这个谷歌网盘的这个操作这个逻辑是差不多的因为呢它就是模仿这个谷歌网盘进行这个构建的只不过呢它把这个谷歌网盘这个功能都搬到这个CloudFlare上面来了我们可以看到底下呢还有这个使用量是这个已经用了6.9M的这个使用量了它这个总的这个用量呢没有写明因为它这个我们用这个存储呢是用的这个CloudFlare它这个R2存储它这个免费额度呢是10G的一个空间超过这个10G的这个空间呢就会收费所以说呢它这里面没写这个上线没写这个硬盘的这个上限另外呢它这个项目还有这个其他的功能比如说这里面这个旧工格里面它有这个打电话的一个功能还有这个日历的一个功能大家都可以去使用一下因为这个日历还有电话功能呢我用的比较少我们用的最多的应该就是这个邮箱还有这个网盘了以前呢有很多这个优秀的项目比如说利用这个CloudFlare搭建这个临时邮箱还有这个搭建网盘它这些功能呢都比较零散这个Mailflare它这个项目呢就把这些功能都给我们这个综合起来了并且呢它模仿的是这个谷歌的WorkerSpace它这一个组件让我们在这个日常工作的时候会更方便好了今天呢就给大家讲这么多大家呢可以参照我这个博客还有我这个视频教程一起来搭建一下这个项目今天的课程就到这里希望大家呢能够喜欢我的频道多多的点赞订阅感谢大家的收看</p></div></details>
+</article>
+<div class="pager"><a href="311-兩性情感答疑-撩妹約會聊天搭訕泡妞實戰-瑞恩456期.html">← 兩性情感答疑 | 撩妹約會聊天搭訕泡妞實戰 | 瑞恩456期</a><a href="313-NEW-Gemini-Agent-System-is-INSANE.html">NEW Gemini Agent System is INS →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>375,000 Lines in 2 Days, Locked Away: Meet GPT-Ada | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>375,000 Lines in 2 Days, Locked Away: Meet GPT-Ada | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Learn Muse</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/PxsIQh4DRCs" title="375,000 Lines in 2 Days, Locked Away: Meet GPT-Ada | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=PxsIQh4DRCs" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>OpenAI 通过新计划 Voyager 向少数企业和研究机构提前开放 GPT-Ada，约 70 个智能体两天写出逾 37.5 万行代码、近乎从零建成 JavaScript 引擎。视频逐项核对芯片设计、GPU 内核优化、游戏与机器人等成绩的出处，强调无公开价格与发布日期，且部分头条结果来自未点名的「候选模型」而非 GPT-Ada 本身。</p>
+<h2>要点</h2>
+<ul>
+<li>Voyager 仅向选定的企业和研究机构开放，GPT-Ada 为首个模型；无公开价格、开放注册和普遍发布日期，按具体用例授予访问权。</li>
+<li>芯片设计：最高推理强度下 90% 的 64 位 RISC-V 核心设计满足全部三项标准，通过者估计吞吐平均为参考核心 5 倍（GPT 6.3 Astra 为 2.1 倍）；仅为仿真验证，未实际流片。</li>
+<li>GPU 内核优化使 GPT 6.3 Astra 吞吐提升逾 30% 且延迟相当；对 Moonshot AI 模型的优化据基准推算可把 1 亿美元硬件成本降至最低 2800 万美元，属投影而非实际账单。</li>
+<li>游戏与机器人：小团队约两周做出两款游戏，单件精细资产由约一周缩短到约 4 小时；机器人 20 分钟内从 59 个音符错 12 个到全部弹对。</li>
+<li>标签提醒：拉力赛场景、马自达 CX-5 风阻降低 9.3%、预测误差降低 14.5% 等来自「候选模型」，不能直接算作 GPT-Ada；所有基准均由 OpenAI 发布，部分比较推理模式不一致。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9475 字</span></summary><div class="transcript"><p>Learn Muse. One engineer gave a new model a goal, a set of constraints, and 2,130 words of guidance. Two days later, a fleet of about 70 agents running that model had written more than 375,000 lines of code and tests and built a working JavaScript engine almost from scratch. The model is called GPT ADA and almost nobody watching this can use it. OpenAI announced it on December 21 through a new program called Voyager, open only to a small group of companies and research organizations. This special covers what GPT ADA did, which numbers are OpenAI&#x27;s own, and which results belong to a different candidate model. Here is what happened from OpenAI&#x27;s own announcement. Introducing OpenAI Voyager, published December 21, 2026. Voyager is a program that gives select companies and research organizations earlier access to OpenAI&#x27;s most advanced AI capabilities. GPT ADA is the first model made available through it. OpenAI says partners will sometimes use the models directly and sometimes OpenAI researchers will run experiments on their behalf using models still in development. Customers in the program will be able to use GPT- ADA in codecs through the OpenAI API and through partner platforms. What the announcement does not contain matters just as much. No public price, no open sign up and no date for general release. Organizations can register their interest and OpenAI says access is granted for specific use cases based on the problem a partner wants to solve. The model is named after Ada Love Lace, the 19th century mathematician who imagined that a machine built for arithmetic could one day compose music. Start with the result that is hardest to wave away because it comes with a test attached. OpenAI asked GPT ADA to design a complex high-performance 64-bit risk V processor core from a written specification inside a fixed limit on chip area and to beat a reference out of order core. The model chose the micro architecture and wrote the register transfer level code the language real chips are designed in. OpenAI checked the designs with electronic design automation tools and compared behavior and simulation against Spike, the RiskV reference simulator. At maximum reasoning effort, 90% of the models designs met all three criteria, and the passing designs averaged an estimated throughput of five times the reference core. For comparison, GPT 6.3 Astra, OpenAI&#x27;s most capable, broadly available model, averaged 2.1 times. The simulated core boots Linux and passes a memory test. Hold the label steady, though. This is a design proven in simulation. No physical GPT ADA chip rolled off a line. On a second test, the chip design portion of GDPX, a benchmark built by Semi analysis, GPT ADA scored 37.1, more than double the 15.6 Open AI lists for Claude Fable 5.2. Same label applies. That is OpenAI&#x27;s published table, and the models were not all run in the same reasoning mode. The second receipt is about making existing hardware cheaper to run. Optimizing GPU kernels, the small programs that do the actual math on a graphics processor, is slow expert work. Open AAI says a team of agents using GPT- ADA increased throughput for GPT 6.3 Astra in codecs by more than 30% at comparable latency with far less guidance from engineers than before. Then OpenAI pointed the same workflow at another company&#x27;s model, Moonshot AI&#x27;s Kimmy K3.1 Pro on Nvidia and AMD hardware. The model coordinated agents running experiments in parallel, rewriting kernels, and rescheduling work across processors. The benchmarks, which OpenAI says semi analysis validated, suggest the optimized code could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target speed. That is a projection from benchmark runs, not an invoice anyone has paid yet. even discounted a model that improves the economics of running other models compounds. Now, the creative side from OpenAI&#x27;s companion post on the next generation of game development. OpenAI says GPT ADA can create increasingly realistic, fully editable 3D worlds. And to test that claim, small teams used it to build two games in about 2 weeks. With the filmmakers behind the animated film Critters, the model took footage and concept art and rebuilt the film&#x27;s island as a playable game in Unreal Engine. Characters, geometry, textures, materials, and animations, including movements the film never showed, generated in a style the filmmakers recognized as their own. The second game, Byte-Size Town, started from nothing. With lessons from experts at Epic Games, a small team prototyped dozens of ideas in days, then built a game about growing from a tiny stapler to something that can bite a house in half. The hard part was destruction. about 600 distinct objects, each modeled to break apart convincingly with wood grain continuing across fragments. OpenAI says one detailed asset that might take an artist a week took about 4 hours with the model. The robotics results may be the most surprising section of the announcement. OpenAI tests one model across 50 tasks common in homes and factories. From opening a padlock with a key to sorting blocks on a moving conveyor belt in simulation and with a real robot in its lab, OpenAI says GPT ADA outperformed its earlier models on both sides and handled tasks and objects it had never encountered, which has historically been where robots fail first. In another experiment, a researcher coached a robot through a piano piece the way a teacher coaches a student with feedback between takes. The model rehearsed hand movements in simulation, then tried them on the real piano, and went from missing 12 of 59 notes to playing all 59 correctly in under 20 minutes. Open AAI is careful here, and this script will be too. It says the field is in its early days and that physical work demands higher standards of safety and reliability than software does. One section of OpenAI&#x27;s post needs a different label, and an honest special has to say so out loud. Several headline results come from what OpenAI calls a candidate model for Voyager, which is not the same as naming GPT ADA. A candidate model designed a rally car scene in Blender, writing a physics simulation that checks the road under each tire 480 times a second and generated all 12 audio tracks in code. A candidate model working with Mazda found a design that cut simulated drag on the CX-5 by 9.3%. And a candidate model cut forecast error by 14.5% against prediction markets and forecasting communities across 824 forecast bench questions asked after the model&#x27;s knowledge cutoffs. Those results are real parts of the Voyager story and they may well describe GPT ADA or a close relative, but OpenAI chose the word candidate, so this channel keeps that word attached. When a maker changes the label, the label is part of the news. So what should you actually believe today? Believe the structure because it is checkable. Voyager exists. GPT ADA is its first model. Access is limited to a small vetted group and there is no public price or release date. Believe the receipts that carry their own tests. A processor design checked against a reference simulator. a JavaScript engine measured against a standard test suite and kernel results. OpenAI says an outside firm validated. Treat the superlatives as claims awaiting independent hands. Every benchmark in this story was published by OpenAI. Some comparisons mix reasoning modes. The chip is simulated rather than manufactured. The hardware savings are projected rather than invoiced. And nobody outside the program can run GPT ADA today to check any of it. The safety framing deserves the same plain reading. OpenAI says GPT ADA passed its full safety and alignment testing, including third party evaluation and that it meets the critical threshold for cyber security and the high thresholds for biological and chemical capabilities and AI self-improvement under its preparedness framework. In plain terms, OpenAI itself rates this model powerful enough in sensitive areas to require exactly the careful limited roll out it is doing. That is not a footnote. That is a reason the gate exists. Step back and Voyager is a new shape for a model launch. The familiar pattern is simple. A model is announced. Everyone gets it the same week. And skill means learning it faster than the next person. Voyager breaks that pattern. This model goes first to chip firms, game studios, robotics labs, and research organizations with problems OpenAI wants to study. And OpenAI says the lessons will flow back into the models everyone else eventually gets and shape the research it pursues next. For learners, the skill that matters in a gated era is reading launches like an auditor. Who can use it? What was actually tested? and which label sits on which result. That skill transfers to every launch from every maker, gated or not. Your homework. Take one claim from this special and audit it yourself using only the two official OpenAI posts linked in the description. Pick the five times processor claim, the 375,000 lines claim, or the $28 million projection. Write down three lines. the exact claim, the test or measurement behind it, and the label that limits it, like simulation, projection, or candidate model. Then write one sentence on what evidence would make you upgrade the claim from maker reported to settled. Post your three lines in the comments and name the claim you picked first. The sharpest audit wins the week.</p></div></details>
+</article>
+<div class="pager"><a href="355-NEW-GPT-Live-1-2-is-INSANE.html">← NEW GPT‑Live‑1.2 is INSANE</a><a href="357-Google-Gemma-4-Just-Got-a-HUGE-Upgrade.html">Google Gemma 4 Just Got a HUGE →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

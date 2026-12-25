@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>claude opus 5.6 发布，AA 综合指数第一， 一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>claude opus 5.6 发布，AA 综合指数第一， 一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/QndfLJquDoA" title="claude opus 5.6 发布，AA 综合指数第一， 一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=QndfLJquDoA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技本期聚焦新发布的 Claude Opus 5.6，标题称其在 AA 综合指数中排名第一。视频以“一期看懂”为定位，适合想快速了解这次发布与排名看点的读者。简介未披露具体分数、功能变化或对比细节，详细内容需看视频本身确认。</p>
+<h2>要点</h2>
+<ul>
+<li>主题是 Claude Opus 5.6 的发布</li>
+<li>标题称其 AA 综合指数排名第一</li>
+<li>采用“一期看懂”的集中解读形式</li>
+<li>简介未提供具体分数、功能或对比细节，仅附作者推特与推荐视频链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10149 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（en-orig）】</p><p>Let&#x27;s start with a 20-second pancake commercial. No filming, no raw image or video models were used; Claude Opus 3.5 wrote its own fluid simulator and light renderer to calculate it frame by frame. Hello everyone, and welcome to Shan Shao Tech. At 3:36 AM Beijing time today, Anthropic released Claude Opus 3.5 and Sonnet 3.5. This episode covers five things: what was released? Where do the benchmarks excel? What have the officials and users created with it? Why is the comment section full of complaints? And finally, how should the average person use it? First, the most practical part: the price hasn&#x27;t increased by a cent. Opus 3.5 is $ 4 per million input tokens and $ 20 for output. Sonnet 3.5 is $ 2 and $ 10, both the same as the previous generation. Free users get a share too. The default model for the free version of Claude has now been updated to Sonnet 3.5. Paid users get a holiday gift: usage limits for Pro, Max, Ultra, and Team plans are effectively doubled. This lasts until 8:00 AM Beijing time on January 4th. A new feature was also added, called Claude 3D Builds. You describe what you want to build, it generates a 3D model, simulates stress, and exports files for 3D printing. It is currently in beta and available only for Pro plans and above. Let&#x27;s look at third-party tests. In the Artificial Analysis comprehensive intelligence index, Opus 3.5 took first place with 65 points. Claude 3 Opus scored 62, while GPT-4o and Astra scored 61. The free Sonnet 3.5 also scored 59, which is higher than the previous flagship Opus 3.0&#x27;s 55 points. The company also made a bold claim: Opus 3.5 at high settings matches Astra&#x27;s best results at about one-third the cost. We calculated the numbers on the page: 61.2 vs 61.5, basically tied. $ 2.20 per task versus $ 8—not even one-third, closer to one-quarter. In the company&#x27;s own tables for Frontier Code, Opus 3.5 scored 57.6, while Astra scored 44.1. The previous Opus 3.0 scored 47.3. For mechanical CAD design in BenchCAD, it jumped from 65.3 to 91.4. There is one number I care about: the hallucination rate measured by AA, which dropped from 50%in the previous generation to 31%. But not every metric is up. In AA&#x27;s testing of reasoning tasks, the AA Briefcase. Both new models scored lower than the previous generation. Opus 3.5 scored 1758, while 3.0 was 1789. AA specifically noted that it is very slow and wordy when solving problems. At the highest setting, it takes over 20 minutes on average per question. Within Claude Code, the company admits that Sonnet 3.5 takes about 10%longer with default settings. Because it calls tools more often to verify its own work. The official announcement says the biggest progress this time is in visual and spatial understanding. These slow-motion shots—a needle popping a water balloon, milk splashing, a match lighting, popcorn exploding—were all calculated by its own simulations. This sequence, starting from a redwood forest, zooming into a pine needle, then a cell, and finally an atom, all in one continuous shot, was also generated by code. Creating the Golden Gate Bridge in Blender: 5.5 on the left, 5.6 on the right. The details of the bridge and the city behind it are on a different level. It can even control the mouse to operate the computer and complete a 144 -piece puzzle. The official test ran five times; Opus 5.6 finished in 13 to 17 minutes each time, while 5.5 never finished, getting stuck at 24 pieces. There’s also this one, using a robotic arm to play dots and boxes on a whiteboard. Opus 5.6 against 5.5, winning 24 out of 30 games. Sonnet 5.6 has one too. For 60 pages of slides with 1,048 handwritten red-ink edits, 5.6 corrected them all, while 5.5 missed 44. After the official demos, let’s look at the users. Less than a day since the release, X is already flooded with projects. I&#x27;ve picked out four sets. First set, 3D builds. A user with early access wanted a laptop stand that could hold three devices, with a company logo engraved on the side. He designed it first, simulated placing the three devices, realized it tipped over, and added a counterweighted base. Finally, he used the computer to send the file directly to the 3D printer. Now, this stand is sitting right on his desk. This one was made by an Anthropic employee. They uploaded blueprints for a family business property, and it created a 3D model that could be taken apart to view the layout and printed for assembly. It doesn&#x27;t stop there; it demonstrates the fabrication process step-by-step and provides a STEP file and a materials list. Second set, writing code for simulations. This is the direction the company is highlighting. Someone gave Opus 5.6 one hour to design the longest-flying paper airplane using only a standard piece of US letter paper. Without being told, it wrote its own physics simulator, a virtual wind tunnel, and an evolutionary search algorithm. The most interesting part is that its first winning design actually exploited a bug in its own simulator. After fixing the bug, the predicted distance dropped from 10.6 meters to 6 meters, so it started over, evaluated nearly 14,000 designs, and the final result predicts a 37%further flight than a standard paper plane. Another person used it to study stubbing a toe on a bed leg at night, running 25,600 simulations and redesigning 48 types of bed legs, with the best one being 69%softer upon impact. This one is a 3 D-printed carousel lamp. Each reindeer moves one step further than the last; as the platform spins, it looks like a single deer running. Third category: games and environments. A North Sea oil rig in a hurricane, where you can walk around in first-person view. The creator said it took 18 minutes and used only 1%of the monthly quota. A Japanese seaside town where you have 47 seconds to catch the last tram, with the whole town explorable along the way. It took 39 minutes from writing the code to testing. The free version of Sonnet 3.5 can do it too. An abandoned 80s airport that you can walk through right in your browser. Fourth category: head-to-head comparisons. The conclusions in this group weren&#x27;t as one-sided. With the same 100-point budget, you have to write your own driving and firing code to build a battle bot. 3.5 puts a cannon at the rear and fires while retreating. 3.5 Sonnet puts flamethrowers on the front and right, resulting in a 10-0 win. When compared to Astra, some people aren&#x27;t buying it. For the same surfing scene, Opus 3.5 took over three hours and cost 15 dollars, while Astra took 50 minutes and cost under 7 dollars. The creator felt Astra was still better. There are exceptions; for the rescue boat task, Opus was the fastest and cheapest at ten and a half minutes for over 3 dollars, but the creator said you could tell it cut corners at a glance. So, there&#x27;s no verdict on the head-to-head comparisons yet; the general consensus is that 3.5 loves to double-check itself, often making it slower. But if you look at the comments section, the criticism outweighs the praise. The post on Hacker News got over 900 points and 1,000 comments, with the top reply being just one sentence: &quot;Don&#x27;t bother, the newcomer has already cracked it.&quot; The problem lies in the two new guardrails. The first one: Opus 3.5 won&#x27;t help you with LLM pre-training research; if it involves pre-training data, tokenizers, model architecture, optimizers, or scaling, it routes the request to the previous-gen Opus 3.0 to answer. The interface displays a prompt, and the company estimates less than one in a thousand conversations are affected; Sonnet 3.5 doesn&#x27;t have this gate, though both new models were intentionally taught less about pre-training and kernel writing during training. Users immediately made this parody; there&#x27;s another post on Hacker News with 780 points titled &quot;Opus 3.5 can&#x27;t write a tokenizer.&quot; Anthropic&#x27;s reasoning is that AI helping develop stronger AI could accelerate too fast for safety measures to keep up, and they fear others using Claude to train models without safety guardrails. They also stated that the company&#x27;s next large-scale pre-training run has been delayed by at least six weeks. But the CEO of Hugging Face said bluntly that this is a very bad decision that will make the world less safe. The second gate has a broader scope: cryptography and advanced mathematics. Officials say that while testing unreleased models, researchers at Anthropic and OpenAI discovered weaknesses in encryption algorithms protecting internet data and reported them to the US government months ago. Therefore, most research on cryptography, number theory, complexity theory, and quantum algorithms is now delegated to the previous generation by Opus 5.6 and Sonnet 5.6. Algebraic geometry and combinatorics also trigger this behavior to some extent. In practice, there are quite a few false positives. A math professor’s very first question was on probability theory, and it was blocked by the cryptanalysis protection. By the way, to clear up a common misconception, the official reason for delaying Opus 5.6 was biosafety. Without safeguards, it reached the threshold where it could potentially help create new bioweapons, regardless of pre-training filters. The official stance is to be strict at the start and gradually ease up as false positives decrease. So, how should the average person use it? Free users can just use Sonnet 5.6; its overall score already surpasses the previous flagship. For paid users, the usage limit is doubled until 8:00 AM Beijing time on January 4th. A 3D build costs more than a standard chat; if you want to try it, now is the time. If your work involves math, cryptography, or training large models, don&#x27;t rush to switch yet. Opus 5.5 and Sonnet 5.5 are still available and unchanged. The pancake ad at the beginning features fluid simulations written by that same model. Yet, if you ask that same model to write a tokenizer, it will pass the task to the previous generation. Which type of user are you? After upgrading, has it been more useful or have you been blocked? Let me know in the comments section. Copycat Tech, see you next time.</p></div></details>
+</article>
+<div class="pager"><a href="329-USDT直接出金到银行-还能买真实美股港股-BiyaPay必亚完整教程-身份证开户-0佣金-最高10-22-活期理财-一.html">← USDT直接出金到银行！还能买真实美股港股？BiyaPay必</a><a href="331-Account-Payee-Cheque-Kisi-Aur-Ke-Account-Mein-Kyun-Nahi-Jama.html">Account Payee Cheque Kisi Aur  →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

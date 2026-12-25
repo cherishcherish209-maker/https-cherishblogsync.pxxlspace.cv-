@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW Claude Code Skill is WILD! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>NEW Claude Code Skill is WILD!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/x7aJF1wIlQk" title="NEW Claude Code Skill is WILD!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=x7aJF1wIlQk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频讲解 Claude Code 的 Skills：一个包含 skill.md 的小文件夹，把重复任务的步骤、规则、风格和要避开的错误写一次，之后 Claude 就能自动匹配并按此执行，不必每天重复解释。作者在 Agent OS 里运行技能，举了只读的关键词研究技能和从社群真实提问写每日邮件的技能为例，并给出本周做出第一个技能的五步做法。</p>
+<h2>要点</h2>
+<ul>
+<li>Skill 是一个文件夹，核心文件 skill.md 顶部是名称和描述、下方是步骤/规则/成品标准/禁忌，还可放模板、示例和脚本，但只有 skill.md 是必需的。</li>
+<li>Claude 用“渐进式披露”选技能：先只看每个技能的名称和描述，请求匹配时才打开完整指令，额外文件需要时才读；所以描述要写清做什么、何时用。</li>
+<li>个人技能放在主目录 .claude/skills（所有项目可用），项目技能放在项目内 .claude/skills（团队共享）；可用自然请求自动触发，也可用 /文件夹名 直接调用，内置技能如 /code review、/debug。</li>
+<li>技能不只是步骤更是护栏，如“先存草稿”“上线前先问我”“永不删除已发布页”“只读不改”；关键词研究技能只读 Google Search Console，找排名 11-12 位及高曝光低点击的页面并排序给出下一篇选题。</li>
+<li>好技能五要素：何时用、按序步骤、必做/禁做规则、成品长什么样、一个优秀示例；做第一个技能先挑最常重复的任务，让 Claude 帮忙成型，保持主文件精简，出错就往技能里加一条规则而非手动改。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10071 字</span></summary><div class="transcript"><p>New Claude code skill is wild. Why are you still explaining the same job to Claude every single day? What if it already knew your steps, your rules, your style, the mistakes to skip? There&#x27;s one tiny folder that does all of that, and most people have never even opened it. Today, we&#x27;re talking about Claude code skills, and I&#x27;m running them inside Agent OS, which is exactly where we&#x27;re using this tool in this video. By the end, you&#x27;ll know what a skill actually is, how Claude picks the right one all by itself, and how to build your first one this week. And stay with me, because near the end, I&#x27;ll show you a skill that writes from something most people never think to use. That one changes how you look at your own inbox. Let&#x27;s start simple. What is a skill? A skill is a folder. Inside that folder, there&#x27;s one main file called skill.md. That file has two parts. At the top, there&#x27;s a name and a short description. Underneath, there are the instructions, the steps, the rules, what a good result looks like, what to avoid. You can drop extra things in the folder too, templates, example files, even small scripts Claude can run. But the only file you must have is skill.md. Here&#x27;s why this matters. Without a skill, every chat starts from zero. You explain your style again. You explain your rules again. You fix the same mistakes again. With a skill, all of that lives in the folder. You write it once. After that, you just ask for the job. Now, here&#x27;s the clever part. How does Claude know which skill to open? Anthropic calls it progressive disclosure. Big phrase, simple idea. At the start, Claude only looks at the name and description of each skill. That&#x27;s tiny, so you can have lots of skills and they don&#x27;t clog anything up. When your request matches a description, Claude opens that skill and reads the full instructions. And if those instructions point to extra files, it only opens them when it actually needs them. So the description is doing work. It&#x27;s the label on the folder. Write it clearly and Claude grabs the right skill at the right time. Okay, so where do skills actually live in Claude Code? There are two main spots. Personal skills go in a folder in your home directory called.claude/skills. Those work in every project you open. Project skills go in.claude/skills inside one project. Those only work in that project. That&#x27;s great for a team because everyone working on that project gets the same skill. And there are two ways to use one. First, Claude can pick it up on its own when your request matches the description. Second, you can call it directly. The folder name becomes the command. So if your folder is called weekly report, you type slash, then the name, and it runs. Claude Code also comes with some skills already built in, things like slash code review and slash debug. Those are skills, too. They&#x27;re instructions that tell Claude how to do the job, and then Claude uses its tools to get it done. Quick pause before I show you the next part. If you want to go deeper on Claude Code skills, we&#x27;ve got a 30-day roadmap inside the AI Profit boardroom. It walks you through setting up your first skill, then your first three, then the full set. The full Agent OS zip file is in there too, ready to install so you can run these skills the same way I&#x27;m running them in this video. There are four coaching calls every week where you can bring the exact task you want to turn into a skill and get help building it. And members are already using this exact stack every day. Link in the description or go to aiprofitboardroom.com. Here&#x27;s something most people miss. Skills aren&#x27;t stuck in one place. Anthropic says agent skills work across claude.ai, Claude Code, the Claude Agent SDK, and the Claude developer platform. And Claude Code skills follow an open standard called agent skills, which works across multiple AI tools. So the time you put into writing a good skill isn&#x27;t wasted. And you can use these skills inside Agent OS. That&#x27;s how I&#x27;m running them in this video. Agent OS runs the skills together with the exact prompts for each one, so you&#x27;re not juggling them one at a time. Now, let me show you what this looks like on a real job, because there&#x27;s one line inside this next skill that makes it safe to run. And once you see it, you&#x27;ll want it in every skill you build. Julian has a keyword research skill. It reads Google Search Console and looks for pages sitting just off page one, like position 11 or 12, plus pages that show up a lot but get very few clicks. Then it hands back a list of the next pages to write, in order. And it only reads. It never changes anything in Search Console, so running it can&#x27;t break anything. Notice that last part. That&#x27;s a rule written inside the skill. And this is the bit I want you to steal. A skill isn&#x27;t just steps. It&#x27;s also guardrails. Plain English lines like, save it as a draft first. Ask me before anything goes live. Never delete a page that&#x27;s already published. Only read, never change. You write those once and Claude follows them every single time. That&#x27;s why skills feel so different from normal prompting. A prompt is a one-off. A skill is a habit. And every time something comes out wrong, you don&#x27;t fix it by hand. You add one line to the folder. Next time, it doesn&#x27;t make that mistake. So the 10th time you run it, it&#x27;s as good as the best time. Usually better, because you kept adding rules. Let me give you a simple checklist for what goes inside a good skill. Five things. One, when to use it. That&#x27;s your description. Say what the job is and when Claude should reach for it. Two, the steps, in order. First do this, then this, then this. Short and clear. Three, the rules. What it must always do, what it must never do. Four, what finished looks like. The length, the format, where it gets saved. If you don&#x27;t say what done looks like, you&#x27;ll get something that&#x27;s almost right. Five. One great example. Paste in a time you did this job really well. Examples teach faster than any rule. That&#x27;s it. If your skill has those five things, it&#x27;s already better than most prompts people paste in every day. Now, you might be thinking, won&#x27;t it all sound like AI? It only sounds like AI if you never tell it how you sound. That&#x27;s exactly what the skill is for. Put your style in there, the words you use, the words you never use, how long your sentences are. Real examples of your best work. Then let the skill carry it, which brings me to the one I promised you at the start. Julian&#x27;s daily email skill doesn&#x27;t start from a blank page. It reads real questions members ask inside the AI Profit boardroom, picks the best ones, and writes an email that answers one of them clearly, in his voice, with one idea per email. Then it loads that email into his email tool as a draft, not sent, so he can read it and change anything before it goes out. That&#x27;s the secret. It starts from a real person&#x27;s real problem. If one person asked it, plenty more are wondering the same thing. And if you have customers, you have this too. Your support inbox, your comment section, the questions people ask you on calls. That&#x27;s a list of topics sitting right in front of you. A skill can turn it into something useful every day. So let&#x27;s get you building. Here&#x27;s how to make your first skill this week. Step one, write down the one task you do most often that follows the same steps every time. Just one. A weekly report, a follow-up email after a sales call, answering the same five support questions. If you do it often and you do it the same way, it can be a skill. Step two, open Claude and ask it to help you turn that task into a skill. Tell it the steps, tell it the rules, tell it what a great result looks like, and show it one example of a time you did it really well. Anthropic actually suggests this. As you work on a task with Claude, ask it to capture what worked and the common mistakes into a skill. You don&#x27;t have to write it from scratch. Step three, check the description at the top of the skill.md file. Remember, that&#x27;s the label Claude reads first. It should say what the skill does and when to use it. If the description is fuzzy, Claude won&#x27;t know when to grab it. Step four, keep the main file lean. Put the core steps and rules in skill.md. If you&#x27;ve got long examples or reference notes, put them in separate files in the same folder. Claude will open them only when it needs them. Step five, run the skill on a real job and check what comes out. Every time something&#x27;s off, add a rule to the skill instead of fixing it by hand. That&#x27;s the whole loop. And once that one skill works, pick the next task, then the next. That&#x27;s how you end up with a full set. Not all at once, one skill at a time. Now, two quick doubts I hear a lot. First, do I need to know how to code? No. A skill is written in plain English. It&#x27;s a list of steps and rules, like the notes you&#x27;d give a new assistant on their first day. If you can write an email explaining how you like something done, you can write a skill. Scripts are optional. Most skills don&#x27;t need one. Second, will this work for my kind of business? If you do something more than once a week, the same way each time, yes, it&#x27;s a candidate. Writing quotes, checking a report every Monday, turning call notes into a follow-up. Content is just one example. Here&#x27;s the thing. There&#x27;s a window right now where most business owners haven&#x27;t figured this out yet, and that window won&#x27;t stay open forever. If you want to get ahead on learning Claude code skills, join the AI Profit Boardroom. You get the full agent OS zip file ready to install, plus the complete 30-day roadmap we built to go with it. There are daily tutorials, so when Claude adds something new to skills, you see how to use it straight away. There are four coaching calls every week where you bring your own task and build the skill with help. There&#x27;s a prompts library with the prompts for running each skill. And there&#x27;s the member map so you can connect with other people learning this alongside you. Link in the description or go to aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="350-谷歌免费-AI-写歌实测-Google-Flow-Music-Lyria-4-1-分钟生成中文神曲-免费四轨分轨.html">← 谷歌免费 AI 写歌实测！Google Flow Music</a><a href="352-BitBoo-实测体验-美国独享-IP-低风险台湾节点-用-ChatGPT-Gemini-4K-到底稳不稳.html">BitBoo 实测体验：美国独享 IP + 低风险台湾节点， →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

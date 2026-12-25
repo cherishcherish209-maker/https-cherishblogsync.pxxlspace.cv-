@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimi K3.2 Flash 发布，性价比之王要换人？一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Kimi K3.2 Flash 发布，性价比之王要换人？一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/KsMDj_Mppoc" title="Kimi K3.2 Flash 发布，性价比之王要换人？一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=KsMDj_Mppoc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技本期围绕 Kimi K3.2 Flash 的发布展开，试图用一期内容讲清这款新品值得关注之处。视频的核心看点是它能否撼动现有“性价比之王”的位置，但标题与简介未给出具体参数或结论，适合想快速跟进该发布动态的读者观看。</p>
+<h2>要点</h2>
+<ul>
+<li>聚焦 Kimi K3.2 Flash 的发布</li>
+<li>核心议题：性价比之王是否要换人</li>
+<li>以“一期看懂”为定位，适合想快速了解该新品的读者</li>
+<li>现有标题与简介未披露具体数据或最终结论</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9561 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（en-orig）】</p><p>First, look at this fox, wearing a sailor hat and a striped shirt, riding a bike past a small seaside port with seagulls flying overhead. This is a 3D scene built by a netizen using the new model Kimi just released today, all through coding. And this one: a circle transforms from a pupil into a record, the moon, a coffee, a space station, and finally a black hole. It was entirely pure code, without using a single image. The creator said it ran for 6 minutes, costing about 0.4 yuan based on API prices. Hello everyone, welcome to Shen Shao Tech. At 10:09 AM Beijing time today, Moonshot AI released Kimi K 3.2 Flash. This is Kimi’s first small &quot; Flash&quot; model. In this episode, we&#x27;ll cover five things: What was released? Where are the benchmarks strong? What have the company and users created with it? What are the downsides? And finally, how should the average person use it? &quot;Flash&quot; simply means a smaller, faster, and cheaper version. It has a context window of 1 million tokens and can natively view images and videos. Starting today, it&#x27;s available on the Kimi web version, App, Kimi Work, and Kimi Code. The company says the rollout will be completed in at most 12 hours. As for the API and open-source weights, they only mentioned &quot;in the coming weeks &quot; without a specific date. The price is 2 yuan per million input tokens, 8 yuan for output, and just 0.04 yuan for cache hits. Their flagship K 3.1 Pro is 13 yuan and 68 yuan, so Flash is over 80% cheaper. Coincidentally, this pricing is identical to the peak price of DeepSeek V 4.1 Flash 1214. The difference is that DeepSeek offers a 50%discount during off-peak hours, while Kimi does not. Also, the company claims it has been adapted for domestic chips like Huawei Ascend 950DT, T-Head, Zhenwu, and M890 without loss of quality. Bloomberg specifically noted that this is the first model Moonshot AI has released since the U.S. restricted China&#x27;s remote access to Nvidia chips. Let&#x27;s look at third-party sources first. In the Artificial Analysis comprehensive intelligence index, K 3.2 Flash scored 43 points. That&#x27;s on par with its flagship K 3.1 Pro and MiniMax M4, and 5 points higher than DeepSeek 1214, but still far from the top tier. Claude Opus 3.5 is at 65, GPT-4o is 63, and Gemini 1.5 Pro is 61. Compared to its own Pro model, its success rate on research-level physics problems doubled, coding improved by 5 points, and the hallucination rate is lower. However, for intermediate-level operations, the score dropped significantly from 68 to 57 points. The biggest difference from DeepSeek 1214 is the hallucination rate: Kimi is at 31%, while DeepSeek is at 64%—a twofold difference. Looking at the company&#x27;s own table, it won 29 out of 33 benchmark categories compared to DeepSeek 1214. However, seven of these were Kimi&#x27;s own internal tests, where it actually lagged slightly behind in intermediate tasks and computer operation. On the Arena agent leaderboard, it scored 1245, which is 88 points higher than K 3.1 Pro, while costing 78%less per task. The company is also quite honest about the fact that for more difficult tasks, K 3.1 Pro remains stronger. There is still a gap compared to other frontier models. What the company really wants to showcase is having Flash act as the worker: reconstructing a winter amusement park in Blender, with K 3.1 Pro acting as the commander, deploying 10 Flash units simultaneously to create 10 themed areas and 72 scenes. Compared to using Pro alone, the time was reduced from 3.5 hours to 1.8 hours, and token usage was cut by about 65%. This segment shows three versions during the training process, using the same prompt to create an interactive mini garden with Gaussians, with all assets generated by code. As training progressed, the glass refraction, lighting, and particle effects became increasingly realistic. In terms of office tasks, it took 50 sales leads from business cards, registration forms, and meeting recordings, removed duplicates, filled in missing info, and entered them into the CRM one by one. Another example is video production; Moonshot&#x27;s marketing team wrote a skill that lets it break scripts into storyboards, plan shots, and generate assets for each scene to automatically create tutorial videos. Next, let&#x27;s look at works from internet users. Many creators participated in the closed beta earlier and only released their work after the official launch, as marked on the screen. First set: a teapot riding a bicycle—a standard test for models in the AI community. The teapot was a model it built itself in Blender, then modified with two wheels, allowing the teapot to ride down a coastal road, through a tunnel, and across a stone bridge. This beta user had it switch between styles—ukiyo-e, 8 -bit pixel, origami, thermal imaging, film noir—more than 20 styles at once, and even made the teapot dance on stage. The creator said that if something wasn&#x27;t right, a quick prompt could fix it perfectly, but the level of detail can&#x27;t compare to Astra. Some even used the exact same prompt from testing DeepSeek1214: &quot;Reiwa stole the Tennyo pearl and escaped on a bicycle.&quot; This one was the fastest, generating the video in just 55 seconds. The average speed measured by the author was about 240 tokens per second. Second set: 3D scenes. This is a Japanese alley at dusk; the utility poles, reflections in the puddles, and bicycles by the wall were all built with code. Let&#x27;s look at a head-to-head comparison: using Three.js to make two sports cars racing on a track. On the left is it, and on the right is GPT-6.3-Extra. The Extra version&#x27;s car is more refined, but its track, grandstands, and woods are all quite complete as well. The author&#x27;s own words were that it&#x27;s hard to believe this is a Flash model; compared to the GT-6.1 Terra, it is clearly much better. &quot;Eriti,&quot; two fictional boxers fighting; the author specifically emphasized that this is Flash, not Pro. The third group, the approach that best embodies the positioning of Flash, is having a group of Flash models work together. This 60-second, single-take Three.js animation, with no external images or model assets, took one hour and 24 minutes to create. Claude Opus 5.6 acts as the director, managing design, camera angles, and lighting, while K 3.2 Flash works as the artisan, with up to 29 instances working simultaneously. The author did the math: 95%of the output tokens were written by Claude, but they only accounted for 27%of the cost. However, the author also noted that the design and camera work were all determined by Opus, so it can&#x27;t be said that Claude did it alone. The fourth group, animation and real-world work. For this mechanical gear-meshing animation, the author used a $ 19 subscription plan; converted to API pricing based on usage, it cost about 37 cents. An open-source developer used their own Rust project to run three real engineering tasks across three settings and two tools, totaling 18 runs. On the &quot;High&quot; setting, completing all three tasks cost only about 38 cents at official pricing. The &quot;Low&quot; setting is fast but prone to missing branches; the &quot;Max&quot; setting is slower and pricier, yet the token results weren&#x27;t significantly better. Another beta tester compared it against DeepSeek Flash in an 8-hour long-range task involving an information security range, with a cumulative score of 87.28 for Claude and 81.36 for DeepSeek. The author also noted that this only represents this single test. First, the biggest gripe: it talks too much. In AA testing, it output an average of 277,000 tokens per task, 3.4 times that of K 3.1 Pro, ranking 106th out of 110 models in terms of verbosity. The unit price is cheap, but with all that talking, the total cost isn&#x27;t necessarily lower. The company itself listed three known issues at the end of their blog: ask a single question, and it might write you an entire essay. The &quot;Max&quot; setting tends to overthink things and may even go rummaging through files and directories outside the scope of the task. However, some people have specifically praised this section. It&#x27;s rare to see Silicon Valley companies proactively writing about their own shortcomings in release posts. Second gripe: the price. Someone on Hacker News did the math: with the same peak pricing, DeepSeek is half-price during off-peak hours, and since Kimi charges extra for cache writing and only scores slightly higher, why not just use DeepSeek? Third, open source. One of the most upvoted replies under the official announcement was: please don&#x27;t promise open source if you&#x27;re never going to release it. Finally, how should the average person use it? If you want to try it out, just open the Kimi website or app. Can free users select it? The official info isn&#x27;t clear; just check your own account. For coding, type &quot;/model&quot; in Kimi Code to switch, but you need a Plus membership or higher for 99 a month. Those needing the API will have to wait a few more weeks. Here are three extra tips: for daily use, Kimi-flash is enough. Save Max for the toughest tasks, add &quot;answer concisely&quot; to your prompts, and set strict directory permissions for code edits, preferably in a sandbox. Back to the fox at the start: a small flash model creating visuals like this for mere cents is truly impressive. But it&#x27;s also true that for complex tasks, you still need to leave the heavy lifting to Pro. We also tested the similarly priced DeepSeek R1 14B in our previous episode. Do you think DeepSeek&#x27;s crown as the king of value is about to be taken? Let me know in the comments.</p></div></details>
+</article>
+<div class="pager"><a href="313-NEW-Gemini-Agent-System-is-INSANE.html">← NEW Gemini Agent System is INS</a><a href="315-众安银行开户教程-内地赴港实测-跨境支付通入金-绑微信-支付宝香港钱包刷卡返现.html">众安银行开户教程｜内地赴港实测、跨境支付通入金、绑微信 支付 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
