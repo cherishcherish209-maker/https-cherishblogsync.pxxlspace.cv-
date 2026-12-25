@@ -1,48 +1,48 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-23 11:21 CST
+更新时间：2026-12-25 11:08 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（333 条）
+## [YouTube 收集](youtube-collections/index.md)（366 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [2027最新！中国银行×B站2233万事达借记卡保姆级教程｜免年费免征信、线上自选6位靓号、人民币直付海外AI订阅](youtube-collections/001-2027最新-中国银行-B站2233万事达借记卡保姆级教程-免年费免征信-线上自选6位靓号-人民币直付海外AI订阅.md)（2026-12-22）
-- [独立站5｜不用写一行代码！AI + Hostinger 搭建跨境独立站保姆级教程（选套餐避坑 / 0%抽佣收美元 / 测试下单全跑通）](youtube-collections/002-独立站5-不用写一行代码-AI-Hostinger-搭建跨境独立站保姆级教程-选套餐避坑-0-抽佣收美元-测试下单全跑通.md)（2026-12-22）
-- [英国CTExcel手机卡保姆级教程：已激活直邮到家，插卡即用！无需代理，国内直连访问全球网络，合规长期保号全攻略](youtube-collections/003-英国CTExcel手机卡保姆级教程-已激活直邮到家-插卡即用-无需代理-国内直连访问全球网络-合规长期保号全攻略.md)（2026-12-22）
-- [Muse Video 2 越狱去限制！AI 视频生成、复刻效果逼真到离谱！每周10亿Tokens接着送，最新开源替代方案来了！| 零度解说](youtube-collections/004-Muse-Video-2-越狱去限制-AI-视频生成-复刻效果逼真到离谱-每周10亿Tokens接着送-最新开源替代方案.md)（2026-12-22）
-- [谷歌反重力原生手机App首发！躺着看diff+免费云端Agent，3分钟上手体验](youtube-collections/005-谷歌反重力原生手机App首发-躺着看diff-免费云端Agent-3分钟上手体验.md)（2026-12-22）
+- [Mobile Number Ke Pehle Digits Se Operator Kaise Pata Karein?](youtube-collections/001-Mobile-Number-Ke-Pehle-Digits-Se-Operator-Kaise-Pata-Karein.md)（2026-12-23）
+- [Your Savings Earn $39. They Could Earn $470](youtube-collections/002-Your-Savings-Earn-39-They-Could-Earn-470.md)（2026-12-23）
+- [AI大战，谁会笑到最后](youtube-collections/003-AI大战-谁会笑到最后.md)（2026-12-24）
+- [RedPocket红包卡Wi-FiCalling一打电话就断?从网络底层拆解原因与2 种解决思路！GSMA vs GSMT深度对比 通话掉线原因与iOS系统机制解析软路由/网络层级原理与运营商策略分析](youtube-collections/004-RedPocket红包卡Wi-FiCalling一打电话就断-从网络底层拆解原因与2-种解决思路-GSMA-vs-GSM.md)（2026-12-24）
+- [改密码也没用！OpenWrt 潜伏 13 年的 9.8 分漏洞，教你自查和应急｜ iOS曝高危证书漏洞](youtube-collections/005-改密码也没用-OpenWrt-潜伏-13-年的-9-8-分漏洞-教你自查和应急-iOS曝高危证书漏洞.md)（2026-12-24）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（387 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（395 条）
 
-追踪 87 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 95 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [Anqiqii（@anqiqii9879）](youtube-tracking/001-Anqiqii-anqiqii9879.md)（2026-12-23）
-- [Sir Kyun（@sirkyun）](youtube-tracking/002-Sir-Kyun-sirkyun.md)（2026-12-23）
-- [ZAIHOUSE（@zaihouse-com）](youtube-tracking/003-ZAIHOUSE-zaihouse-com.md)（2026-12-23）
-- [Julian Goldie SEO（@juliangoldieseo）](youtube-tracking/004-Julian-Goldie-SEO-juliangoldieseo.md)（2026-12-23）
-- [赛博情报站（@cyberdogge-edison）](youtube-tracking/005-赛博情报站-cyberdogge-edison.md)（2026-12-23）
+- [Julian Goldie SEO（@juliangoldieseo）](youtube-tracking/001-Julian-Goldie-SEO-juliangoldieseo.md)（2026-12-25）
+- [Anqiqii（@anqiqii9879）](youtube-tracking/002-Anqiqii-anqiqii9879.md)（2026-12-25）
+- [科技奶茶（@techbobatea）](youtube-tracking/003-科技奶茶-techbobatea.md)（2026-12-25）
+- [三少科技（@san-shao）](youtube-tracking/004-三少科技-san-shao.md)（2026-12-25）
+- [赛博情报站（@cyberdogge-edison）](youtube-tracking/005-赛博情报站-cyberdogge-edison.md)（2026-12-25）
 
-## [每日 YouTube 推送](daily-push/index.md)（359 条）
+## [每日 YouTube 推送](daily-push/index.md)（379 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [国内怎么用海外 eSIM？国行 iPhone 解锁内置 eSIM + 外置 eSIM 卡选购指南（2026）](daily-push/001-国内怎么用海外-eSIM-国行-iPhone-解锁内置-eSIM-外置-eSIM-卡选购指南-2026.md)（2026-12-23）
-- [拿下首张日本 Visa 预付卡！全日空旗下ANA Pay 开户保姆级全攻略 | 仅需日本手机号 | 支持港卡/国内JCB充值 | 消费里程兑换 | 可绑定苹果钱包 |  手把手实操演示一个视频讲清楚！](daily-push/002-拿下首张日本-Visa-预付卡-全日空旗下ANA-Pay-开户保姆级全攻略-仅需日本手机号-支持港卡-国内JCB充值-消.md)（2026-12-23）
-- [12 简单2步学会微信秒收谷歌邮箱验证码](daily-push/003-12-简单2步学会微信秒收谷歌邮箱验证码.md)（2026-12-23）
-- [Why the World's Longest River Flows Backwards](daily-push/004-Why-the-World-s-Longest-River-Flows-Backwards.md)（2026-12-23）
-- [Mary Karnehl – What a Beautiful Day (Official Audio) | New Christmas Song 2026 🎄](daily-push/005-Mary-Karnehl-What-a-Beautiful-Day-Official-Audio-New-Christm.md)（2026-12-23）
+- [Anthropic踩煞車、OpenAI虛擬婚禮：AI正在進化，你該如何避免被淘汰？](daily-push/001-Anthropic踩煞車-OpenAI虛擬婚禮-AI正在進化-你該如何避免被淘汰.md)（2026-12-25）
+- [【彻底解禁】无审查AI + 真·渗透逆向 + 任何任务一键干爆！全网最低价无限制神器实测，打破大模型底层枷锁！](daily-push/002-彻底解禁-无审查AI-真-渗透逆向-任何任务一键干爆-全网最低价无限制神器实测-打破大模型底层枷锁.md)（2026-12-25）
+- [1萬個熱門AI插件中毒！Meta Muse 怎麼擋？](daily-push/003-1萬個熱門AI插件中毒-Meta-Muse-怎麼擋.md)（2026-12-25）
+- [Pythagoras Theorem Made Easy! Visual Proof & Examples in 5 Minutes](daily-push/004-Pythagoras-Theorem-Made-Easy-Visual-Proof-Examples-in-5-Minu.md)（2026-12-25）
+- [Diet vs. Exercise vs. Sleep: What Matters Most for Mental Fitness and Longevity?](daily-push/005-Diet-vs-Exercise-vs-Sleep-What-Matters-Most-for-Mental-Fitne.md)（2026-12-25）
 
-## [Instagram 追踪](instagram/index.md)（271 条）
+## [Instagram 追踪](instagram/index.md)（314 条）
 
-追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（189/271 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（227/314 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-- [Comment “Stack” and I’ll send you my full AI stack 👇](instagram/001-Comment-Stack-and-I-ll-send-you-my-full-AI-stack.md)（2026-12-22）
-- [Comment “Tools” and I’ll send you my full list 👇](instagram/002-Comment-Tools-and-I-ll-send-you-my-full-list.md)（2026-12-22）
-- [Comment “Meta” and I’ll send you the full guide 👇](instagram/003-Comment-Meta-and-I-ll-send-you-the-full-guide.md)（2026-12-22）
-- [Comment “Erase” and I’ll send you the prompts 👇](instagram/004-Comment-Erase-and-I-ll-send-you-the-prompts.md)（2026-12-22）
-- [Comment “Marketing” and I’ll send you the setup 👇](instagram/005-Comment-Marketing-and-I-ll-send-you-the-setup.md)（2026-12-22）
+- [You’re grown up now; you should learn how to quietly take revenge on people.](instagram/001-You-re-grown-up-now-you-should-learn-how-to-quietly-take-rev.md)（2026-12-24）
+- [Wishes will definitely come true!](instagram/002-Wishes-will-definitely-come-true.md)（2026-12-24）
+- [400 台機器人，在同一棟房子裡，日夜不停練習把碗放進洗碗機 🍽️](instagram/003-400-台機器人-在同一棟房子裡-日夜不停練習把碗放進洗碗機.md)（2026-12-24）
+- [Comment “Job” and I’ll send you all of them 👇](instagram/004-Comment-Job-and-I-ll-send-you-all-of-them.md)（2026-12-24）
+- [Comment “Job” and I’ll send you all the links 👇](instagram/005-Comment-Job-and-I-ll-send-you-all-the-links.md)（2026-12-24）
 
 ## [抖音追踪](douyin/index.md)（18 条）
 

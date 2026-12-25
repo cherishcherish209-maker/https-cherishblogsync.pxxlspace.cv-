@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不要错过！SiteArche Host 免费主机，5GB 空间、每月 100GB 流量，还能搭建自己的图床，赶快领取！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>不要错过！SiteArche Host 免费主机，5GB 空间、每月 100GB 流量，还能搭建自己的图床，赶快领取！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·科技自习室</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/eS3P49-UR0w" title="不要错过！SiteArche Host 免费主机，5GB 空间、每月 100GB 流量，还能搭建自己的图床，赶快领取！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=eS3P49-UR0w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍免费虚拟主机 SiteArche：提供 5G 硬盘空间，官网称流量无限、但注册后面板显示每月 100G，并演示在其上搭建 EasyImages 图床的完整过程。看点是从注册、创建主机到上传图床程序、处理安装检测报错，再到登录上传图片并获取直链等多种链接形式的全流程实操。</p>
+<h2>要点</h2>
+<ul>
+<li>SiteArche 免费主机提供 5G 空间，面板显示每月 100G 流量，账号可创建三个主机，创建后约等一分多钟由 pending 变为激活。</li>
+<li>在控制面板的在线文件管理器中，把从 GitHub 下载的 EasyImages ZIP 包上传到 htdocs 根目录并解压，再将文件全选移动到 htdocs 下。</li>
+<li>访问域名时环境检测有一项未通过，按演示将 install 目录重命名为 install_bak 后再访问域名即安装成功。</li>
+<li>用默认账号 admin / admin123 登录图床，上传图片后可得到直链，并可切换论坛代码、Markdown、HTML、缩略图等链接形式。</li>
+<li>图床广场可按日期和图片格式筛选最近上传的图片；其余主机名额还可用来搭建其他 PHP 程序。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2941 字</span></summary><div class="transcript"><p>大家好欢迎来到我的频道今天呢给大家介绍一个免费的虚拟主机就是这个SiteArchehe 它这个主机呢提供5G的硬盘空间这里说呢它这个流量是无限的实际上呢我们注册成功之后它这个面板上显示的流量是每个月100G 今天呢我准备在上面搭建一个图床来给大家演示一下好了现在呢我们就一起来注册一下首先呢我们来到这个网站然后点击这个StartFree 然后我们点击底下的这个Register 在这里面输入你的用户名邮箱还有密码好了我们点击注册现在呢我们就来到它这个登录页面我们点击登录就可以了好了现在呢已经来到它这个面板接下来呢我们就需要创建一个主机它这里面提示你可以创建三个这个主机我们点击这个Create进行创建这里面呢需要我们选择一个域名它有两个后置的这个域名我们选择这个稍微简短一点的这个后置然后呢我们在这里面写上这个kjzxs 这个前缀然后我们在底下点击这个检查好了接下来呢我们就给这个账户起个名字这里面呢你随意的起名字就可以然后呢我们点击这个创建好了它这里面提示你呢所有的已经这个设置正确了所有的这个事情我们点击这个浏览可以看到这里面呢有一个主机已经创建出来了它这里面呢还是pending的一个状态我们稍微等待一下等待它这个激活好了大约呢等待了一分多钟我们发现它这个状态呢已经变为激活的一个状态了接下来呢我们就可以进入这个主机进行管理了我们点击这一个管理在这里面呢我们可以看到我们这个主机的这个用户名还有这个密码另外呢这里面还有这个主机的这个面板地址当然呢还包括这个数据库还有这个ftp这个账号和密码好了现在呢我们就点击这一个 Control Panel去它这个控制面板里面安装这个网站然后我们点击这个同意好了现在呢我们已经来了它这个面板其实这个面板呢我们应该也非常熟悉我们之前呢接受过很多回这种面板了我们可以来到这个侧边来然后看一下它这一个软件安装在这里面呢我们可以安装这个Wordpress还有其他的一些它这个自带的这些个软件今天呢我们不安装这个Wordpress我给大家安装一个图床安装图床呢我们就需要来到它这个在线的这个文件管理器里面进行安装我们点开然后呢我们可以找到这个根目录就是这个htdocs 我们可以把这个图床的这些文件呢上传到这个目录上来我提前呢也已经写好了一个博客这个博客里面呢有告诉大家怎么安装这个图床今天安装这个图床呢是这个EasyImages这个图床这里面呢告诉你去这个Github这里面去下载我们来到它这个Github这个项目地址然后呢往下拉拉到这里面呢它有一个这个ZIP的这个文件你下载下载就可以了下载到你的这个Windows电脑上面当然呢我提前已经给它下载好了可以看到这里面呢是一个ZIP的压缩包现在呢我们回到这个在线的这个文件管理器就是这个SiteArche这个文件管理器这里面然后呢大家一定要确定是在这个htdocs这个目录下然后我们给它上传这个我们这个安装包点击这个Upload 然后我们选择这个第三项选择这个ZIP并且解压然后呢我们选择文件我们找到我们刚才下载的这一个安装包然后呢点击打开然后呢我们点击这里面有一个上传并解压可以看到我们已经把这个文件呢给它上传上来了并且呢给我们这个解压成了一个文件夹接下来呢我们来到这个文件夹然后呢我们把这个文件给它全选现在呢我们要把这些文件呢都移动到这个根目录下也就是移动到这个htdocs这个目录下我们选中之后呢我们就点击这里面有一个move移动的意思点击一下然后呢我们选择这个上级目录parent directory 点击一下然后呢我们再点击这个选中这个栏框里面有这个move files here 就是htdocs的这个目录下点击一下选中之后呢我们就往下拉然后呢点击这个移动好了现在呢显示它这个目录呢已经是空目录了然后这里面呢9个项目移动成功10个失败我们确定一下先然后呢我们先不用管它我们这个刷新一下这个目录我们就看这个目录下呢还有没有东西就是这一个easyImages它这个目录下如果没有东西呢基本上就移动成功了我们回到这个htdocs这个目录然后呢我们可以看到很多这个文件呢都已经移动过来了接下来呢我们就去尝试一下我们访问我们刚才这个注册的这个域名这个域名呢应该是在这个子域名这里面subdomins 然后呢我们刚才注册的是这一个域名我们复制一下接下来呢我们就是访问一下这个域名这里面呢它提示我们这个环境要求呢有一项没有检测过去就是这个upload.php 它这个没有检测过去这个官网呢告诉我们几个方法就是把这个install它这个目录给它删除了或者是给它改名大家呢看我的操作我们来到它这个目录然后呢找到这一个install这个目录然后呢我们点击右键接下来呢我们给它命名rename重命名给它改个名就行了改成这个install_bak 改名之后呢我们再来这个域名这里面刷信一下然后呢它这里面提示我们是404 它这个因此造这个目录没有找到我们不用管它了我们把这个后队给它删除掉然后呢还是访问这个域名确定现在呢其实就已经这个安装成功了这里面呢它提示我们当前的这个版本还有这个最大上传这里面都是绿色的没有什么问题基本上我们点击这个关闭就可以了现在呢我们这个土床就已经这个搭建成功了接下来呢我们就登录一下我们点击登录然后它这里面这个用户名呢是admin 然后这个密码呢是这个我在这个博客里面也有写这个密码呢是这个admin123 然后我们复制一下好了现在呢就已经这个登录成功了我们可以看到这里面有个你好然后呢我们就点击一下这个首页已经登录成功了没有问题接下来呢我们就上传一个文件然后呢我们在这里面点击一下选择我们这个资源吧随便选择一张图片然后呢点击开始上传好了已经上传成功了接下来呢我们就可以看到这里面呢就把这个图片的这个直链给我们了我们然后复制一下这个这个链接然后呢在这里面跟这个域名的拼接上就行了粘贴一下这个地址呢就拼接好了我们访问一下这个图片呢是可以正常访问的没有问题然后呢我们返回一下大家呢可以看到上传图片之后呢它这里面还可以这个选择你这个图片的链接形式比如说这个图片的质量论坛代码还有这个markdown这个形式还有这个html链接它都是可以选择的我再给大家上传一下然后呢我们上传一张图片开始上传然后这个图片已经上传成功了它默认的给我们是这个质量然后呢我们点击这一个论坛代码它又会给我们这个在论坛中可以使用这个图片形式图片格式然后呢还有这个markdown这种形式 html这种形式当然呢还有这个缩略图还可以删除链接然后呢我们还可以在这个广场里面找到我们这个最近上传这个图片这个广场之中呢然后可以这个它会根据这个日期来显示你这个图片你还可以这个选择相应的日期它就会给你展示还有这个图片的格式你进行点选它也会给你这个选择的选择这个jpg什么的我们上传这两张图片都是jpg格式的你可以根据这个图片这个格式进行选择好了今天呢就给大家讲这么多大家呢可以按照我这种思路来在这个主机上搭建一个图床如果你想申请各个主机呢你可以回到它这个面板然后呢这里面可以申请三台这个主机你可以再申请两台然后同样呢还可以搭建一些个其他的这个PHP程序好了今天的课程就到这里希望大家呢能够喜欢我的频道多多点赞订阅感谢大家的收看</p></div></details>
+</article>
+<div class="pager"><a href="371-NEW-Skydive-Update-is-INSANE.html">← NEW Skydive Update is INSANE!</a><a href="373-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.html">【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

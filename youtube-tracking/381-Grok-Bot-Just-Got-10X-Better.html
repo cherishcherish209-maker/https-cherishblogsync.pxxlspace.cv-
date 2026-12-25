@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grok Bot Just Got 10X Better! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Grok Bot Just Got 10X Better!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-21</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wn7B8cPVvB8" title="Grok Bot Just Got 10X Better!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=wn7B8cPVvB8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 Grok Bot（与 Grok 聊天 App 不同，是有自己云端电脑、可操作浏览器和文件的 AI 助手）12 月 11-12 日的两项大更新：Point and Chat 可直接指向屏幕上任意内容提问、无需截图和长篇解释；以及实时餐厅空位查询与一键订位。作者还汇总了同周的 Google Slides 编辑、Pages 地图、听写、团队分享、Apple Watch 等更新，并说明订阅门槛（Premium/Super/Ultra）与上手四步。</p>
+<h2>要点</h2>
+<ul>
+<li>Grok Bot ≠ Grok 聊天 App：它有自己的云端电脑，可用浏览器、文件和连接的工具，关掉笔记本也能继续干活；敏感操作会停下来等确认，多个 bot 共享同一云端电脑的文件与登录态</li>
+<li>更新一 Point and Chat：Mac 上从菜单栏或快捷键唤起，直接指向 Slack 线程、表格、日历等屏幕内容提问，不用截图、不用切换 App；官方称 Mac/Windows/Linux 都有，但有 Windows 用户反馈找不到</li>
+<li>更新二：可查餐厅实时空位，看照片、评价、营业时间并一键订位，官方演示为旧金山纪念日晚餐；覆盖城市与订位服务未公布，需本地实测并核对确认信息</li>
+<li>同周其他更新：直接编辑指定 Google Slides 并按 PDF/图片/网页仿样式建 deck、Pages 可交互地图、听写实时上屏、团队 bot 分享、主动消息的常驻指令、注册前查已有账号、上线 Apple Watch</li>
+<li>可用范围：X 订阅 Premium/Super/Ultra 含 Grok Bot，Free/Plus 不含，SuperGrok Lite 不能关联，企业版需管理员开启；桌面 Mac/Windows/Linux，手机 iOS 18+/Android 9+</li>
+<li>上手建议：先更新 App，挑一个自己熟悉的小任务，讲清目标/素材/完成标准，检查结果再迭代指令</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8610 字</span></summary><div class="transcript"><p>[00:00] Grokbot just got 10 times better. Why are you still explaining your screen to AI? You copy, you paste, you describe? What if you could skip all that? Something new just landed? And you might be doing it the slow way right now. Grokbot just got a big upgrade. Actually, more than one. I&#x27;ll show you a new way to ask for help without leaving your work. Then an update that could change how you plan a night out. And stick around, because one has a catch. First, what is Grokbot?</p><p>[00:30] It&#x27;s not the same thing as the Grok Chat app. They&#x27;re two different apps. With a normal chat tool, you ask, it talks back, and then you go and do the job. Grokbot is built to help do the job. It gets its own computer in the cloud. That just means a computer that runs somewhere else, not on your desk. On that computer, it can use a web browser. It can work with files. It can use tools you connect to it. So you can close your laptop, and it can keep going. And then you can use the app to help you. And you can use the app to help you.</p><p>[01:00] The work doesn&#x27;t live on your device. Now, you might be thinking, can it just do whatever it wants? Sensitive or important actions can stop and wait for you to say yes. And it only runs things on your own computer if you allow that in settings. By default, it asks you each time. It also remembers things. It keeps your preferences, what each bot&#x27;s job is, and short notes on past work. So you don&#x27;t have to start from zero every single day. You can have more than one bot too.</p><p>[01:29] And each one can have its own job. But here&#x27;s something to know. Your bots share that cloud computer. That means they share files and logins. So only sign into things you&#x27;re happy for all your bots to use. So that&#x27;s the base. Now here&#x27;s where it gets good.</p><p>[01:44] The newest two updates landed just days ago, one on December the 11th and one the very next day. Okay. So what should you expect from this update?</p><p>[01:53] First, you need the latest version of the app. If yours is old, you may not see the new stuff. So update it before you do anything else. Second, expect less explaining, less copying, less jumping between windows. It&#x27;s a bit like tapping a coworker on the shoulder and saying, look at this. But don&#x27;t expect magic. AI can still get things wrong. So check the work just like you would with a new person on your team.</p><p>[02:18] And here&#x27;s why the first update matters. A lot of the effort with AI happens before you even get an answer. You have to tell it what you&#x27;re looking at. You have to give it the background. That&#x27;s the part this update goes after. Here it is. You can now point Groc bot at anything on your screen. Select a slack thread or a table in a sheet or a day on your calendar. Then ask Groc bot about it without switching apps. Those are the team&#x27;s own examples. So how does it work?</p><p>[02:45] In the release notes, it&#x27;s called point and chat. On a Mac, you open it from the menu bar or with a keyboard shortcut. You point at the thing. Then you ask your question or give it a task right there. No screenshot to save. No long message trying to explain which part you mean. Quick pause before I show you the next part. If you want hell-blerning tools like Groc bot, come and check out the AI profit boardroom. We&#x27;ve got a 30-day roadmap inside.</p><p>[03:11] It gives you a clear path. So you know what to learn first, what to try next, and how to build it into your daily work. There are also four coaching calls every week, so if you get stuck or you&#x27;re not sure how to give your bot a job, you can bring your question to a call and work through it with help. Link in the description or go to AIprofitbordroom.com.</p><p>[03:32] Now here&#x27;s the catch I promised. The release notes only describe it on Mac, but the Groc bot team replied to their own post and said it&#x27;s on Mac, Windows, and Linux. Then some people replied that they couldn&#x27;t find it on Windows. So if you&#x27;re on Windows or Linux, update the app, then check. If it&#x27;s not there yet, it may not be just you. Start small. Ask something you can check with your own eyes and think before you point at anything private.</p><p>[03:57] Now for the second update. Groc bot can now see live restaurant availability. That means it can check which places have a table. You can see photos, reviews, and open times. And you can book in one click. In the official demo, someone asks for good restaurants in San Francisco for their anniversary.</p><p>[04:16] Groc bot comes back with three spots that have a table for two at around half past seven and says which one it would pick. Each one shows up as a card with photos, the type of food, the area, and the rating, plus buttons to reserve or get directions.</p><p>[04:31] One honest note, I couldn&#x27;t find a list of which cities or booking services this covers. The example shown is San Francisco. So try it where you live before you count on it and check your confirmation before you head out.</p><p>[04:44] And there&#x27;s more from the same week. Google slides. You can name a deck and your bot can edit that deck directly. It can duplicate slides. It can also style a new deck using a PDF, an image, a web page file, or another deck as the guide.</p><p>[04:59] Pages. These are documents your bot makes that you can share. They can now show street maps you can move around for places and routes, dictation. When you talk instead of type, your words now show up as you speak.</p><p>[05:12] Teams. You can share a team bot with another team or with your whole organization. Messages. You can give standing instructions for when your bot messages you on its own. What it talks about, how often, and in what tone.</p><p>[05:25] Accounts. Before a bot signs up to a website, it now checks for an account that already exists. And GROGBOT is now on Apple Watch 2. Now there&#x27;s one more part of how GROGBOT works that ties all of this together. It&#x27;s called routines.</p><p>[05:40] A routine is a job that runs on a schedule or after something happens where that&#x27;s supported. There are also skills. A skill is just a set of instructions for how to do a task. So the skill is the how and the routine is the when.</p><p>[05:56] So who can actually use all this? GROGBOT comes with the premium, super, and ultra plans on the X subscription. The free and plus plans don&#x27;t include it. Some older plans and linked accounts work too, but super-grock light can&#x27;t be linked. Some accounts can also try with a limited amount of use inside a 7-day window. And if your company is on enterprise, your admin has to switch it on. For devices, there&#x27;s a desktop app for Mac, Windows, and Linux.</p><p>[06:23] There&#x27;s a phone app for iPhone on iOS 18 or later, which also covers iPad, and for Android, 9 or later. You can chat with your bots in X Chat 2, or tag at bot on X. Just remember that not every feature works the same on every device.</p><p>[06:39] If you manage a team, build slides, or live in Slack and spreadsheets all day, this is worth a look. If you want to start, here&#x27;s how I&#x27;d do it. Step 1. Update the app.</p><p>[06:49] Step 2. Pick one small task you already know well. That way you can tell if the answer is right. Step 3. Explain the job clearly. Say what you want, what to use, and what done looks like. Step 4. Check the work. If it&#x27;s off, fix your instructions, and try again. That&#x27;s the real skill to build here. Giving clear jobs.</p><p>[07:10] There&#x27;s a window right now where most business owners haven&#x27;t figured this out yet, and that window won&#x27;t stay open forever.</p><p>[07:17] Now is a good time to get ahead on learning GROC bot. Inside the AI Profit Boardroom, there are daily tutorials, so you can keep up when tools change this fast.</p><p>[07:27] There are four coaching calls every week, where you can ask your questions and get unstuck. There&#x27;s a prompt library, which gives you starting points for telling your bot exactly what you want.</p><p>[07:37] And there&#x27;s a member map, so you can see where other members are and connect with people learning the same things.</p><p>[07:43] Link in the description or go to AIProfitBordroom.com. If you want the full process, the SOPs, and over 100 AI use cases like this one, join the AI Success Lab. It&#x27;s our free community.</p><p>[07:56] Links in the comments and description. You&#x27;ll get all the video notes from this episode, plus access to 97,000 members.</p><p>[08:03] An SOP is just a simple step-by-step guide you can follow. The AI Success Lab is where you can learn to use AI tools in your daily work, alongside other people who are learning too. And it&#x27;s free to join.</p><p>[08:16] The video notes keep today&#x27;s points in one place, so you don&#x27;t have to rewind to remember what&#x27;s new in GROC Bot. Come and join us inside.</p></div></details>
+</article>
+<div class="pager"><a href="380-VishwaKit-JEE-Main-2027-Rank-Se-College-Tak-Bina-Sign-Up.html">← VishwaKit: JEE Main 2027 Rank </a><a href="382-Codex-接码收不到短信别白花钱-30秒自助退款-换美国实卡1秒收码-Shorts.html">Codex 接码收不到短信别白花钱！30秒自助退款+换美国实 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
