@@ -1,0 +1,27 @@
+# Hidden Features Most People Miss | Beginning with Muse Ep. 4
+
+- 原链接：https://www.youtube.com/watch?v=IQ10muuqJyQ
+- 时间：2026-10-14
+- 分类：Muse/自动化
+- 板块：YouTube 收集
+
+## 概括
+
+本集介绍 Muse 里多数人没打开过的五个「隐藏功能」：side chats、睡着时运行的定时任务、带记忆的目标、artifacts、双向语音，并给出每个功能确切该说的话。贯穿全部的一个习惯是：用大白话纠正 Muse，它会记住修正、越用越准。
+
+频道：Learn Muse（@learn_muse）
+
+收集日期：2026-12-22
+
+## 要点
+
+- Side chats：主聊是餐桌、side chat 是单间，值得单独建文件夹的话题就值得单独开聊，结论可一句话带回主线
+- 定时任务不只是提醒：可以是整件自动运行并汇报的工作，配方三要素——何时跑、做什么、带回什么
+- 目标带记忆：待办是一瞬、目标是一场战役，Muse 跨周保存目标、进度与挫折，问进度给的是真实数字加历史
+- Artifacts：聊天会滚走、成果物留得住；别只向 Muse 要答案，要可打开、可分享、可继续迭代的成品
+- 语音双向：用说的代替打字倾倒杂乱想法，也让 Muse 把简报读出来，散步时听胜过桌前读墙
+- 串联习惯：错了就用大白话纠正一次，Muse 会记住；用得最好的人不是提示词最巧，而是悄悄训练了几周的人
+
+## 全文转写稿
+
+Last episode, you put Muse on watch duty. 10 jobs it can own for you, from price watches to the Sunday reset. This episode, we go under the hood. Everything so far has been the front door of Muse. Ask, schedule, delegate. But some of the most useful parts of this app are sitting one layer down in places most people never open. No hacks, no secret menus, just features that were there the whole time. Five of them today, plus one habit that ties them together. For each one, I'll tell you exactly what to say or tap, because a feature you can't find twice isn't a feature, it's trivia. Hidden feature one, side chats. Your main chat with Muse is the kitchen table. Everything lands there. Side chats are the side rooms, separate conversations, each with their own topic, that don't pollute the main thread or each other. Say you're planning a birthday in the main chat, and halfway through you need to thrash out a work email. Don't derail the party planning. Open a side chat, handle the email, close it. The main thread never saw it. Say, "Open a side chat for this." Then give the topic. When you're done, anything worth keeping can be brought back in one line. "Summarize what we decided in there and add it here." Rule of thumb, if a topic deserves its own folder, it deserves its own side chat. Hidden feature two, scheduled tasks that run while you sleep. You met scheduled tasks in episode two with the morning briefing, and again in the Sunday reset. Here's the part people miss. A scheduled task isn't just a reminder that pings you. It can be a whole job that runs on its own and reports back. Say, "Every weekday at 7:00 a.m., check my inbox for anything from my top five contacts, draft replies to the routine ones, and send me one summary of what needs my eyes." The recipe is always the same three ingredients: when it runs, what it does, and what it brings back to you. Nail those three and you've built a machine that works the night shift. Hidden feature three, goals with memory attached. A to-do is a moment. A goal is a campaign. Muse can hold a goal for you, the target, where you are now, what's already happened, and keep that state across weeks of conversations. Say, create a goal. Save $3,000 for a family trip by June. Check in with me every Friday on progress. Then just report life as it happens. Put another $200 toward the trip. Muse updates the running total, remembers the setbacks as well as the wins, and when you ask, "How's the trip fund doing?" you get the real number with the history behind it, not a guess. Hidden feature four, artifacts. Work that lives somewhere chats scroll away. Artifacts stay. When Muse builds you something real, a plan, a document, a tracker, a page you can open, that's an artifact, a thing with its own home, not a paragraph buried in a thread. Say, "Turn this itinerary into an artifact I can open." Or, "Build that comparison as a document I can come back to." The shift sounds small and changes everything. Stop asking Muse for answers and start asking it for finished things you can revisit, share, and build on next week. Hidden feature five, voice, both directions. Most people type everything. Two upgrades here. First, talk instead of typing. The brain dump from last episode for anything messy, long, or while your hands are busy. Second, the direction nobody tries. Make Muse talk back. Say, "Read me today's briefing out loud." Or have a recurring briefing delivered as audio. A summary you listen to on a walk beats a wall of text you were never going to read at your desk. The habit that ties them together, correct Muse in plain words. Every feature above gets better the same way. When Muse gets something wrong, say so, plainly, once. That's not right. My seminar is Thursday, not Wednesday. Muse doesn't just fix the answer. It remembers the correction, so the same mistake doesn't come back next month. That's the real hidden feature of this whole app. It compounds. The people getting the most out of Muse aren't the ones with the cleverest prompts. They're the ones who've been quietly training theirs for a few weeks. Your 5-minute homework, pick one feature from this episode, just one, and use it today. Open a side chat for the topic cluttering your main thread. Put one recurring job on a schedule. State one goal out loud. An episode from now, this is the stuff that separates I have Muse from Muse runs my week. Next episode, Muse for small business. Inbox triage, customer follow-up, and content for owners who are the entire staff. If you haven't tried Muse yet, the link is in the description, and the invitation code 7b3yau gets us both bonus tokens. More tasks, more automation, more time back. See you next time. Go open a side room.

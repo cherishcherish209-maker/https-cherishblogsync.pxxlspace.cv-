@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>【保姆级教学】如何制作伪装、微型、隐藏摄像头 | 艾先生科技说 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>【保姆级教学】如何制作伪装、微型、隐藏摄像头 | 艾先生科技说</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-03-28</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/9qvRAdPHecg" title="【保姆级教学】如何制作伪装、微型、隐藏摄像头 | 艾先生科技说" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=9qvRAdPHecg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是一期保姆级教学视频，主题是如何制作伪装、微型、隐藏摄像头。简介强调教程仅限用于取证等合法目的、须遵守法律，并建议所需素材在国内购买，主要是便宜。</p>
+<p>频道：艾先生科技说（）</p>
+<p>收集日期：2026-12-24</p>
+<h2>要点</h2>
+<ul>
+<li>定位为保姆级教学，聚焦伪装、微型、隐藏摄像头的制作</li>
+<li>明确限定用途：仅限取证等合法目的，请遵守法律</li>
+<li>素材采购建议：在国内购买，理由是便宜</li>
+<li>简介未提供具体材料清单、成本或制作步骤等细节</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8904 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（9qvRAdPHecg.en.json3），第1次尝试成功】</p><p>[00:00] Hello everyone</p><p>[00:02] I am Mr. Ai</p><p>[00:04] I&#x27;m going to talk to you today.</p><p>[00:06] Hidden cameras</p><p>[00:08] Because we&#x27;re on YouTube.</p><p>[00:09] Often see some</p><p>[00:11] Some footage captured by hidden camera?</p><p>[00:15] Photography in China</p><p>[00:17] Everyone knows that hidden cameras cannot be purchased.</p><p>[00:21] For example, you are on Pinduoduo Taobao</p><p>[00:23] You go search for hidden cameras</p><p>[00:25] Basically nothing.</p><p>[00:27] And what about Chinese law?</p><p>[00:29] It is also not allowed to buy hidden cameras.</p><p>[00:32] But actually, yeah.</p><p>[00:34] That&#x27;s the law.</p><p>[00:36] But in fact, if you want to buy it</p><p>[00:39] It&#x27;s still very convenient.</p><p>[00:40] Of course, after purchase, it is just some spare parts.</p><p>[00:42] Then come to assemble</p><p>[00:44] For example, today I carry a fanny pack in my hand</p><p>[00:47] Actually.</p><p>[00:48] This fanny pack is a hidden camera.</p><p>[00:51] If you say so close</p><p>[00:53] It shouldn&#x27;t be visible.</p><p>[00:54] If you say closer</p><p>[00:56] Even you can&#x27;t see it.</p><p>[00:59] I&#x27;ll take it apart later.</p><p>[01:00] how</p><p>[01:01] How can we buy materials through?</p><p>[01:06] Then assemble a hidden camera</p><p>[01:09] But what about the topic of this video?</p><p>[01:12] It is to let everyone know more about</p><p>[01:14] And at the same time?</p><p>[01:15] What about when you need to hide the camera for forensics?</p><p>[01:19] Can be helpful to you</p><p>[01:21] Rather than asking you to do something illegal</p><p>[01:24] Thank you very much.</p><p>[01:25] I&#x27;m going to take it apart.</p><p>[01:30] You should be able to see it now</p><p>[01:32] Where is this camera hidden?</p><p>[01:35] It&#x27;s actually hidden here</p><p>[01:40] That is to say, we open this medicine bag</p><p>[01:41] Let&#x27;s see what&#x27;s available.</p><p>[01:49] A battery</p><p>[01:51] Then a camera will do.</p><p>[01:58] To put it bluntly</p><p>[01:58] The two items we want to buy are one.</p><p>[02:03] It&#x27;s actually a battery pack.</p><p>[02:06] To power this camera</p><p>[02:08] So first of all, let&#x27;s shoot this</p><p>[02:11] Where can I buy a head?</p><p>[02:13] We are in a treasure</p><p>[02:14] You can buy it at a lot.</p><p>[02:16] As soon as we search for drone camera modules</p><p>[02:21] You can find it.</p><p>[02:22] There are many places to sell.</p><p>[02:24] They&#x27;re usually in Guangdong, China.</p><p>[02:26] Shenzhen, what about after we bought it?</p><p>[02:29] One of them is type c.</p><p>[02:33] An entrance to a charging port</p><p>[02:36] Then, what about a memory card?</p><p>[02:39] Of course, you also need to buy a memory card.</p><p>[02:41] But this is the little thing</p><p>[02:43] I won&#x27;t go into that.</p><p>[02:45] What about after buying it?</p><p>[02:46] Because we still need to charge it.</p><p>[02:49] So what?</p><p>[02:49] We still need to buy</p><p>[02:51] Such a battery pack module</p><p>[02:54] Well, this camera</p><p>[02:56] Uh, what about its pixels?</p><p>[02:57] Not too high.</p><p>[02:59] Uh, after I explain</p><p>[03:00] I will send out a sample of it for everyone to see.</p><p>[03:03] Feel it</p><p>[03:05] This camera is about 40 yuan.</p><p>[03:08] Of course, the price doesn&#x27;t wait.</p><p>[03:10] There are also more than 100</p><p>[03:10] But I suggest you all come and play</p><p>[03:12] More than 40 yuan is completely enough.</p><p>[03:14] It can uh</p><p>[03:16] Shoot a 10880P video?</p><p>[03:19] There are also 720P videos.</p><p>[03:21] It&#x27;s about the equipment you buy.</p><p>[03:23] Well at the same time</p><p>[03:24] It also has a function of this recording</p><p>[03:27] Meanwhile, uh</p><p>[03:29] What about after buying this?</p><p>[03:30] And?</p><p>[03:32] Uh, what about the merchant?</p><p>[03:32] Will you also send us an APP?</p><p>[03:35] Is this a free app?</p><p>[03:36] What about after we log in?</p><p>[03:38] You can uh</p><p>[03:39] By networking</p><p>[03:41] Combine the camera with the phone.</p><p>[03:43] It can be controlled with a cell phone.</p><p>[03:45] Settings of some parameters of the camera?</p><p>[03:47] View an effect of live recording</p><p>[03:49] Well, what about the module for this battery?</p><p>[03:52] That means I bought two batteries.</p><p>[03:55] This battery is um</p><p>[03:57] 4,000 mAh</p><p>[03:59] In fact, buying 2,000 mAh is enough.</p><p>[04:01] That is to say, this battery.</p><p>[04:02] The price should be around 20 yuan.</p><p>[04:05] So you assemble these two.</p><p>[04:06] Add all 60 or 70 yuan, which is completely enough.</p><p>[04:09] Actually buy this</p><p>[04:10] A set of batteries will do.</p><p>[04:12] I once tried to record the two of them together</p><p>[04:16] Basically 24 hours of recording</p><p>[04:20] This electricity is completely sufficient.</p><p>[04:21] There&#x27;s always electricity.</p><p>[04:23] I think it could last three days.</p><p>[04:26] He won&#x27;t run out of power.</p><p>[04:28] So this power consumption is very small.</p><p>[04:31] Hmm, what about the purebred card?</p><p>[04:32] If you use 16G, you can record it for a day.</p><p>[04:35] Basically, yeah.</p><p>[04:36] Then he also supports loop recording</p><p>[04:38] Then you can also set the date.</p><p>[04:41] So how do you use it?</p><p>[04:42] We use it.</p><p>[04:44] OK</p><p>[04:45] Ah this battery</p><p>[04:46] Here, you can charge the battery.</p><p>[04:48] This is powered.</p><p>[04:49] It&#x27;s powered, just connect them together.</p><p>[04:52] Plug it in here.</p><p>[04:56] So it starts to work automatically</p><p>[04:59] What about the first time?</p><p>[05:00] We will, er, on the APP given by the merchant.</p><p>[05:03] We also need to connect to the Internet.</p><p>[05:04] If you connect to the Internet, the blue light will flash.</p><p>[05:06] Yeah, and?</p><p>[05:07] We pass something similar to buying a Xiaomi camera.</p><p>[05:11] Find this camera sign</p><p>[05:13] Then click Connect to control it.</p><p>[05:16] I won&#x27;t demonstrate this piece</p><p>[05:17] Because it&#x27;s more common.</p><p>[05:19] At present, smart home appliances are all a set.</p><p>[05:21] This, uh, a model of Internet and mobile phone connection</p><p>[05:25] So what happens when we have this thing?</p><p>[05:27] Actually.</p><p>[05:28] Then we can use various packets.</p><p>[05:30] To assemble it</p><p>[05:32] For example, a small handbag like mine.</p><p>[05:34] So what about before?</p><p>[05:35] It comes with a headphone jack.</p><p>[05:37] I cut it a little bit.</p><p>[05:38] Just exposed a small hole</p><p>[05:40] This camera is actually very small.</p><p>[05:45] OK</p><p>[05:46] Not even a centimeter</p><p>[05:48] Then put it here directly through this hole</p><p>[05:52] Let it blend together perfectly</p><p>[05:54] It&#x27;s kind of hard to tell.</p><p>[05:56] So what about behind us?</p><p>[05:57] I can easily paste it with one paste.</p><p>[06:00] What if it&#x27;s commonly used by people?</p><p>[06:02] You can even</p><p>[06:03] Said to sew a little with thread</p><p>[06:07] This glue is made of idle glue I found at home.</p><p>[06:10] It is original without glue.</p><p>[06:12] This glue is easy to find.</p><p>[06:16] You see it&#x27;s perfect</p><p>[06:17] Then you just pass it in.</p><p>[06:19] This is us moving the hidden camera and doing it.</p><p>[06:24] So are there some fixed cameras?</p><p>[06:26] Like something illegal</p><p>[06:29] Hmm, doing a frangipani or something</p><p>[06:30] It&#x27;s even easier.</p><p>[06:31] Get one of these uh</p><p>[06:33] Stuff the paper towel box inside.</p><p>[06:36] And some sensors or something</p><p>[06:38] It&#x27;s all very simple</p><p>[06:40] Like there are some satchels like this</p><p>[06:44] After digging a hole in the backpack?</p><p>[06:48] It&#x27;s the same to set it up.</p><p>[06:50] Also very</p><p>[06:54] Concealed, you can see.</p><p>[06:56] Basically can&#x27;t see anything</p><p>[07:07] So although this kind of camera is not allowed in the country.</p><p>[07:12] But actually do it</p><p>[07:14] It&#x27;s actually pretty simple.</p><p>[07:16] What about the major platforms?</p><p>[07:17] It&#x27;s for sale.</p><p>[07:18] It&#x27;s just that no one sells this assembled one.</p><p>[07:23] Assembled together is one</p><p>[07:25] This one.</p><p>[07:27] Well, it&#x27;s best to buy them all in China.</p><p>[07:30] Because at the beginning.</p><p>[07:31] That is, when I&#x27;m interested in it</p><p>[07:32] Also in that uh</p><p>[07:34] Amazon Prime Search</p><p>[07:36] I&#x27;m doing electronics.</p><p>[07:37] Or are we too powerful in China?</p><p>[07:40] This stuff is cheap.</p><p>[07:41] On Amazon.</p><p>[07:42] Some shopping malls abroad?</p><p>[07:44] It&#x27;s very expensive</p><p>[07:47] I just put how to buy camera footage</p><p>[07:51] How to assemble a hidden camera with some tips</p><p>[07:55] Well, that&#x27;s it.</p><p>[07:57] Actually?</p><p>[07:58] It&#x27;s very simple.</p><p>[08:00] Well, what about this camera?</p><p>[08:02] It has, if anything, shortcomings.</p><p>[08:05] That&#x27;s it.</p><p>[08:06] Most of the pixels are relatively low.</p><p>[08:10] Of course, there are also some high-end ones</p><p>[08:11] Everyone can buy it carefully.</p><p>[08:13] High-end ones are more expensive if they cost a few hundred dollars.</p><p>[08:16] This thing is not necessary</p><p>[08:17] Everyone is forensics</p><p>[08:19] Pixel lows are completely enough</p><p>[08:21] Second, what about when it&#x27;s walking?</p><p>[08:23] Because it doesn&#x27;t have anti-shake.</p><p>[08:24] The shaking is also very serious.</p><p>[08:28] So let me show you.</p><p>[08:30] This is an effect of a sample I shot</p><p>[08:32] Ah, you can take a look.</p><p>[08:38] You see the effect is that the pixels are very blurry</p><p>[08:43] The screen shake is terrible</p><p>[08:45] But the sound is pretty good.</p><p>[08:48] Well, if everyone is interested</p><p>[08:50] You can try to assemble it.</p><p>[08:51] In some cases where evidence needs to be collected?</p><p>[08:55] Then it is inconvenient to shoot</p><p>[08:57] Then it is very suitable for using this kind of camera.</p><p>[09:01] Thank you very much.</p><p>[09:02] If you like it</p><p>[09:03] Welcome to like and follow.</p><p>[09:05] We communicate together in the comment area.</p><p>[09:07] See you.</p></div></details>
+</article>
+<div class="pager"><a href="025-彻底解禁-无审查AI-真-渗透逆向-任何任务一键干爆-全网最低价无限制神器实测-打破大模型底层枷锁.html">← 【彻底解禁】无审查AI + 真·渗透逆向 + 任何任务一键干</a><a href="027-日本-VPS-怎么选-年付-20-美元以内和-100-150-美元-电信-联通-移动分别买哪款-附-Vultr-东京与大.html">日本 VPS 怎么选？年付 20 美元以内和 100–150 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

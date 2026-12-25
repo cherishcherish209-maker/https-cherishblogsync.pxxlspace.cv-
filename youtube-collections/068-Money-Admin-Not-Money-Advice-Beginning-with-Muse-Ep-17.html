@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Money Admin, Not Money Advice | Beginning with Muse Ep. 17 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Money Admin, Not Money Advice | Beginning with Muse Ep. 17</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-27</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ycFJGoFE-38" title="Money Admin, Not Money Advice | Beginning with Muse Ep. 17" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ycFJGoFE-38" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Ep.17 讲用 Muse 做金钱行政而非金钱建议：从至少三个月账单、应用商店订阅页和邮件收据出发逐条建订阅清单，再把已知日期变成账单日历，最后统一命名归档票据并建索引。核心边界是 Muse 只读、分类、列单、排日历和记忆，不判断该取消什么、还哪笔债或投什么；清单中记录不能证明的金额和日期必须标 flagged，绝不补造。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>订阅靠行政疏漏存活：试用转正、邮件里悄悄涨价、年费续订、未自动化账单只靠记忆；对策是阅读、记忆、日历三件事</li>
+<li>猎订阅记录先行、记忆最后：每条固定字段为可识别的服务名、金额与周期、下次续费日、扣款卡/账户、verified 或 flagged</li>
+<li>清单后做两遍检查：按类别找重复付费，给认不出的 zombie 订阅在续费前几天设决策日，而非当场大清洗</li>
+<li>账单日历：月付/年付按节奏入历并写金额与扣款方式，大额年费提前设决策点，非自动账单提前数天提醒；每月5分钟对账维护</li>
+<li>票据统一存放、命名含是什么/谁的服务/日期（年份在前），建服务索引并诚实标注缺失，如无取消确认邮件</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">13380 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Here&#x27;s the result first. Imagine knowing, not roughly, not I think it&#x27;s about, exactly what leaves your accounts every month on autopilot. Every subscription, every renewal, every bill and its due date on one list you trust with the next three charges that deserve a decision. Already sitting on your calendar before they happen instead of after. No statement archaeology at midnight. No, wait, I&#x27;m still paying for that? No late fee for a bill you had the money for and simply forgot existed. That state is not a finance personality. It is an afternoon of administration done once with an assistant doing the reading and sorting. And today, I&#x27;ll give you the whole method. How to hunt down every recurring charge without guessing. How to turn the pile into a bill calendar that runs itself. And how to tame the paperwork so next year&#x27;s version of this job takes 20 minutes. And one boundary before anything else, because it is in the title and it governs every minute that follows. This is money admin, not money advice. Muse will not tell you what to cancel, buy, invest in, or pay off. And neither will I. We are building the list. What you do with a true list is your call, and it gets a lot easier to make once the list is true. Chapter one. Money leaks administratively before it leaks financially. Start with how recurring charges actually survive, because it is rarely a story about willpower. They survive on administration. A free trial converts on a Tuesday you were busy. A price rises by $2 inside an email with the subject line updates to your plan, which nobody alive has ever opened. An annual renewal, the big quiet kind, lands 11 months after the day you signed up on a card you have since replaced in your wallet, but not in their system. Or worse, on the card you did not replace. And the free-floating bills, the ones that are not automated, the invoice in an email, the statement in a portal, survive on a simpler fuel. They were due on a date that lived nowhere except your intention to remember it. Notice the shape of every one of those failures. None of them needed a financial genius to prevent. They needed reading, slow, complete reading of statements and inboxes. They needed memory, a list that does not forget what converted, what rose, and what renews in November. And they needed a calendar, due dates placed in the future where they can be met instead of discovered in the past where they can only be regretted. Reading, memory, and calendar are the three things Muse does on demand at any hour without getting bored at statement page nine. But here is the belief to correct before we start because it decides whether this method helps or quietly harms. The point is not to cancel everything. A hunt that ends in a purge feels productive and often deletes things you use weekly while sparing the one annual charge you forgot because it never appeared during the hunt. Not a purge or a lecture. It&#x27;s a list. A complete, dated, priced list. Judgments come after the list exists, one at a time, with the renewal date in front of you. Hold that. Part one builds the list. Chapter two, part one, the subscription hunt from records, not memory. Take the hunt in the only order that works. Records first, memory last. Ask anyone to list their subscriptions from memory, and you will get the famous ones, the streamers, the music, the storage, and miss exactly the charges this episode exists to find. The small ones, the annual ones, and the ones billed under a company name you do not recognize as the thing you bought. So begin where the truth lives. Bring the records you actually have, a few months of card and bank statements, the subscription or billing pages of the app stores you use, the receipts sitting in your email. Three months is the floor for monthly charges. Catching the annual ones is why the email receipts matter. An annual charge from 10 months ago is invisible in a 3-month statement window and perfectly visible in the receipt that announced it. Then work the pile with Muse in a fixed pattern, charge by charge. For each recurring item, build one line with the same fields every time. What it is in words you recognize, not the cryptic merchant string, the actual service. What it costs and how often. The next renewal or charge date, if the record states it. How it bills, which card or account. And the field that keeps this whole episode honest, verified or flagged. Verified means the record you supplied actually shows it. Flagged means it probably exists, you remember it or a partial record hints at it, but the documents in front of you do not prove the amount or the date. So nobody writes down a number as fact. And set the rule at the start in plain words because it governs everything. Work only from what I give you. If a line needs a fact the records don&#x27;t have, flag it. Never fill it in. An admin list with three honest flags beats a confident list with three invented renewal dates because the invented ones are the renewals you will miss while feeling prepared. Two passes finish the hunt and both are cheap because the list now exists. The duplicate pass, read the finished list back as categories, storage, entertainment, apps, memberships, software, and let the doubles stand up and identify themselves because almost every household is paying for the same twice somewhere. And seeing it on one page is the whole discovery. The zombie pass, anything on the list you did not recognize on site gets a date with a decision. Not a decision today, a date. The renewal itself minus a few days placed on the calendar from part two. So the question, do I still use this, gets asked while the answer can still change the outcome instead of in the comments under a charge that already happened. Chapter three, part 2. The bill calendar. So, due dates stop being surprises. Now, turn the list into time because a list tells you what exists, and only a calendar tells you what happens next. The bill is mechanical, and mechanical is a compliment here. Every recurring item with a known date becomes a calendar entry on its actual rhythm. Monthly on its day, annual on its date. With the amount and the billing method in the entry itself. So, the calendar answers what, when, how much, from where without opening anything else. Annual renewals get a second earlier entry, a decision point set days or weeks ahead of the charge size to the charge itself. A small monthly can share the charge day. A large annual deserves its warning while there is still time to act on whatever you decide. Bills that are not automated get the same treatment plus the one thing automation gives the others for free, a reminder placed early enough to pay them, which for most people means days ahead, not the evening of. Then, look at the calendar the way Muse can lay it out for you in words, as a month whole. This view is the part nobody has before they build it, and it routinely teaches more than the hunt did. Charges cluster. Three in the first week, nothing in the third. And a month read as a shape explains the where did it go feeling better than any single charge does because the answer is usually the first 9 days. Paydays and due dates sit in an order nobody chose. None of that is a problem to solve today, and this episode will not tell you to move a single date. Some can be moved with a phone call, some cannot. And whether to bother is your judgment, not an assistance. The calendar&#x27;s job is smaller and more valuable. Nothing on it is a surprise anymore. But, here&#x27;s the better way to keep it alive because a calendar built once and never maintained is a history document by spring. The 5-minute monthly pass. Once a month, same sitting as any other admin, read the new statements against the calendar with Muse and reconcile. New charge added. Price changed, corrected. Canceled something, deleted future. Five minutes a month is the entire maintenance cost of a system that means you never do the big hunt again. Chapter 4, part 3. Paperwork. Tamed once, findable forever. The third part is the one people postpone for years, and it is the simplest, the paperwork itself. Statements, receipts, confirmations, the cancellation email you will absolutely need. The day a service claims you never canceled. Taming it is not a filing aesthetic. It is one decision made once, applied forever. Every money document lives in one place, named so a stranger could find it, and Muse&#x27;s job is to build the index you will actually use. The naming pattern matters less than its consistency, but it must carry the three things future you will search by. What it is, whose or what services it is, and its date. Year first, so a folder sorts itself into order without help. The index is a single plain list, service by service, where its documents live, what the last document on file is, and what is missing. And missing gets the same treatment as the hunt. Flagged, never assumed. No cancellation confirmation on file is a useful honest line. A folder that pretends completeness is not. Do this once and two ordinary disasters quietly retire. The first, the dispute scramble. A wrong charge, a double bill, a renewal after cancellation. Where the person with the confirmation email wins in one message, and the person without it wins in one month, if ever. The second is subtler and costs more over a lifetime, the re-buy. The warranty in a drawer, the receipt for the thing that just broke, the proof of purchase for the thing being resold. Paperwork you own but cannot find is paperwork you effectively do not have. And it converts into replacement purchases at the worst possible moments. This won&#x27;t work unless the habit is smaller than your resistance to it, though. So, here&#x27;s the whole ongoing rule, and it is deliberately tiny. When a money document arrives, a receipt, a renewal notice, a confirmation, it gets its name and its place. The week it lands, a 10-second act, and the index gets its line in the monthly 5-minute pass from part two. Paperwork tamed is not a project. It is a byproduct of a calendar you already keep. Chapter five, the whole system in one afternoon in 5 minutes a month. Put the three parts together and look at the real size of what was built, because it is smaller than the dread that postponed it. One afternoon, the records gathered, half an hour of downloading statements and searching your own email for receipts. The hunt, an hour charge by charge, every line verified or honestly flagged. Duplicates and zombies standing in plain sight. The calendar, half an hour of entries, the monthly shape read once, whole, the filing pass, the remainder, one naming pattern, one index, gaps flagged. And after that afternoon, the system&#x27;s entire rent is the 5-minute monthly pass. Reconcile the new statement against the calendar, name and file the month&#x27;s few documents, read next month&#x27;s shape before it happens. Compare that honestly with the alternative most people run. No list, no calendar, paperwork distributed across an inbox, a drawer, and a hope, where every surprise charge costs its own small investigation, and every renewal is discovered at the speed of a bank notification. The administered version is not more work. It is the same work done once, in order, at a time of your choosing, instead of in fragments at times of the charges choosing. And a last word about the boundary, because keeping it straight is what makes this episode trustworthy enough to use. Muse reads, sorts, lists, calendars, and remembers. It does not advise. It will not rank your subscriptions by worthiness, tell you which debt to pay first, pick an investment, or call a charge wasteful. Those judgments need your life as context, and they belong to you, and where they are big, to a qualified human professional, whose job they actually are. What Muse hands you is the thing good decisions are made from, and bad surprises are prevented by. A true list, a working calendar, and paperwork you can find. The money stays yours. The admin stops being yours alone, and for most households, the admin was the expensive part all along. Your homework here is this episode&#x27;s homework. One complete subscription hunt in one sitting, records open. Gather what the hunt actually reads, the last 3 months of statements from the cards and accounts you use most, and your email, ready to search for receipts. Then build the list line by line, one fixed set of fields for every charge. The service in words you recognize, the cost and how often it bills, the next renewal or charge date if a record states it, which card or account it bills, and its status, verified from the records, or flagged as unproven. Work under the standing rule, set out loud at the start. Only from what I supplied, flag anything missing, invent nothing. When the list stands, read it back by category, and mark the duplicates and the ones you did not recognize on sight. Then place exactly one calendar entry, the next renewal on the list that deserves a decision, with its decision point set ahead of the charge. Done looks like this. One list you could defend line by line, with its gaps honestly flagged, the doubles and zombies named, not judged, and one decision already waiting on your calendar before its charge arrives. That is money admin running, and the 5-minute monthly pass is all it ever asks to stay that way.</p></div></details>
+</article>
+<div class="pager"><a href="067-Muse-for-Job-Hunting.html">← Muse for Job Hunting</a><a href="069-NVIDIA-Bets-3-Billion-on-Muse-What-It-Means-for-You.html">NVIDIA Bets $3 Billion on Muse →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
