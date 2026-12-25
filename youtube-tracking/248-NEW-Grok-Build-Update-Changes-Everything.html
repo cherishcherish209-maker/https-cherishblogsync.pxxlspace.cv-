@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW Grok Build Update Changes Everything! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>NEW Grok Build Update Changes Everything!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/tMzs7rgSi_U" title="NEW Grok Build Update Changes Everything!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=tMzs7rgSi_U" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Grok Build 的重大更新，称 AI 智能体如今可获得专属云端 Mac 与 Android 模拟器，自动构建、测试并演示应用。视频重点梳理多智能体团队同时协作、智能体自录演示等变化，并讨论其局限与 Beta 限制。适合关注 AI 编程智能体与应用开发自动化、并想了解其配套系统与提示词资源的读者。</p>
+<h2>要点</h2>
+<ul>
+<li>变化一：AI 智能体获得云端 Mac，可用于 Xcode 相关开发</li>
+<li>变化二：Android 模拟器与嵌套虚拟化支持</li>
+<li>变化三：多智能体团队可同时协作，视频称这正在改变应用开发方式</li>
+<li>变化四：智能体可自行录制视频演示</li>
+<li>视频还谈局限与 Beta 限制，并推广 AI Profit Boardroom 内的 Grok Build 设置、系统、提示词与技能资源</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10041 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（tMzs7rgSi_U.ar-orig.json3），第1次尝试成功】</p><p>[00:00] تحديث Groq build الجديد يغير كل شيء. حصل</p><p>[00:03] نظام Groq build للتو على جهاز Mac. نعم،</p><p>[00:05] ذكاء اصطناعي يمتلك جهاز Mac خاص به. إنه</p><p>[00:08] يبني تطبيقات آيفون. ويقوم باختبارها. حتى</p><p>[00:11] أنه يصور العرض التوضيحي. ويعمل مع فريق</p><p>[00:13] كامل من وكلاء الذكاء الاصطناعي في نفس</p><p>[00:16] الوقت. اليوم، سأريكم كيف يعمل تحديث Groq</p><p>[00:19] build الجديد. إنه جديد، إنه ضخم، وهو</p><p>[00:23] جنوني نوعاً ما. إليكم الأمر. أطلق Groq</p><p>[00:26] build تحديثاً ضخماً، ويعتقد معظم الناس</p><p>[00:29] أنه مجرد تحديث للآيفون. ليس كذلك. هناك</p><p>[00:33] أربعة تغييرات كبيرة هنا، وأحدها أذهلني.</p><p>[00:36] سأصل إليه بعد قليل. تخيل هذا. أنت تخبر</p><p>[00:40] ذكاءً اصطناعياً: ابنِ لي تطبيق آيفون.</p><p>[00:42] بالطريقة القديمة، تحصل على بعض الكود.</p><p>[00:45] حظاً موفقاً. بالطريقة الجديدة، يفتح جهاز</p><p>[00:48] Mac، يبني التطبيق، يشغله، ويصور فيديو</p><p>[00:51] لإثبات أنه يعمل. حسناً، التغيير رقم واحد</p><p>[00:54] . يحصل الذكاء الاصطناعي على جهاز Mac.</p><p>[00:56] إليكم المشكلة التي يحلها هذا. لبناء</p><p>[00:59] تطبيقات آيفون، تحتاج إلى أدوات أبل.</p><p>[01:02] الأداة الكبرى تسمى Xcode. و Xcode يعمل</p><p>[01:05] على جهاز Mac. لذا قبل هذا، كان وكيل</p><p>[01:07] الذكاء الاصطناعي على كمبيوتر Linux يمكنه</p><p>[01:10] كتابة كود الآيفون، لكنه لا يستطيع</p><p>[01:12] استخدام Xcode. لم يكن بإمكانه استخدام</p><p>[01:14] محاكي الآيفون. كان عالقاً. الآن، يمنح</p><p>[01:17] Groq build وكلاءه السحابيين أجهزة Mac</p><p>[01:20] حقيقية في السحابة. إنها تعمل على رقائق</p><p>[01:23] أبل سيليكون. تقول المستندات أنها تعمل</p><p>[01:26] بنظام macOS Tahoe 26. Xcode 27.2 هو</p><p>[01:28] الافتراضي، و Xcode 26.6 موجود أيضاً إذا</p><p>[01:32] كنت بحاجة إليه. إذاً ماذا يمكن للوكيل أن</p><p>[01:36] يفعل على ذلك الجهاز؟ يمكنه بناء تطبيقات</p><p>[01:38] آيفون باستخدام Xcode. يمكنه اختبارها في</p><p>[01:41] محاكي iOS. يمكنه التقاط صور للشاشة</p><p>[01:44] وتسجيل مقاطع فيديو. ويمكنه إضافة تلك</p><p>[01:46] الفيديوهات مباشرة إلى طلب السحب (pull</p><p>[01:49] request). طلب السحب هو ببساطة الطريقة</p><p>[01:51] التي يقول بها المبرمج: إليك تعديلي، يرجى</p><p>[01:54] فحصه. وهنا جزء رائع. بالنسبة لبناء</p><p>[01:57] المحاكيات، لا تحتاج إلى حساب أبل. لا</p><p>[01:59] تحتاج لتوقيع أي شيء. أنت فقط تبني وتختبر</p><p>[02:02] . يمكنك أن تكون على كمبيوتر محمول يعمل</p><p>[02:04] بنظام ويندوز ولا تلمس جهاز Mac أبداً.</p><p>[02:06] إليك كيف سأستخدمه. سأخبر GrokBuild: ابنِ</p><p>[02:09] تطبيق آيفون لقاعة اجتماعات AI Profit.</p><p>[02:12] اعرض نصيحة يومية عن أتمتة الذكاء</p><p>[02:14] الاصطناعي على الشاشة الرئيسية. أضف صفحة</p><p>[02:17] بأحدث فيديوهاتنا التدريبية. أضف زراً</p><p>[02:19] للانضمام إلى المجتمع. ابنه في Xcode،</p><p>[02:22] واختبره في محاكي iOS، وسجل عرضاً</p><p>[02:25] توضيحياً قصيراً لطلب السحب. أمر واحد فقط</p><p>[02:28] . يذهب الوكيل إلى جهاز Mac السحابي الخاص</p><p>[02:31] به، ويبني التطبيق، ويفتحه في المحاكي،</p><p>[02:34] ويعيد طلب سحب مع فيديو للتطبيق وهو يعمل</p><p>[02:36] . والآن، التغيير الثاني هو الذي يغفله</p><p>[02:39] معظم الناس، وهو ما يجعل هذا الأمر برمته</p><p>[02:42] أكبر بكثير. لكن توقف سريع قبل أن أريكم</p><p>[02:45] الجزء التالي. إذا كنت تريد حقًا استخدام</p><p>[02:48] أدوات مثل GrokBuild لأتمتة عملك، فراجع</p><p>[02:51] AI Profit boardroom. لدينا خارطة طريق</p><p>[02:54] لمدة 30 يومًا لـ GrokBuild. اليوم الأول</p><p>[02:56] هو إعداد أول وكيل سحابي لك. اليوم الثاني</p><p>[03:00] هو بناء واختبار تطبيقك الأول في السحابة</p><p>[03:02] . اليوم الثالث هو تشغيل الوكلاء جنبًا</p><p>[03:05] إلى جنب حتى يتم إنجاز العمل بشكل أسرع.</p><p>[03:07] ويستمر الأمر من هناك، خطوة بخطوة، حتى لا</p><p>[03:11] تضيع أبدًا. علاوة على ذلك، نجري أربع</p><p>[03:14] مكالمات تدريبية كل أسبوع. يمكنك طرح</p><p>[03:16] أسئلتك، ومشاركة شاشتك، والحصول على</p><p>[03:19] المساعدة مباشرة. والأعضاء يستخدمون</p><p>[03:22] بالفعل هذه الحزمة بالضبط في أعمالهم</p><p>[03:24] الخاصة، لذا فأنت تتعلم بجانب أشخاص</p><p>[03:27] يفعلون ذلك. إنه أفضل مكان لتوسيع نطاق</p><p>[03:29] عملك، والحصول على المزيد من العملاء،</p><p>[03:31] وتوفير الوقت باستخدام أتمتة الذكاء</p><p>[03:34] الاصطناعي. لذا إذا كنت تريد طريقًا</p><p>[03:36] واضحًا بدلاً من التخمين، فهذا هو المكان</p><p>[03:38] المناسب. الرابط في الوصف أو انتقل إلى</p><p>[03:41] aiprofitboardroom.com. حسنًا، التغيير</p><p>[03:44] رقم اثنين. يحصل Android على ترقية كبيرة</p><p>[03:47] أيضًا. أضاف GrokBuild شيئًا يسمى</p><p>[03:49] المحاكاة الافتراضية المتداخلة إلى وكلاء</p><p>[03:51] سحابة Linux الخاصة به. يبدو الأمر مخيفًا</p><p>[03:54] . إنه ليس كذلك. يعني فقط أن جهاز كمبيوتر</p><p>[03:57] يمكنه العمل داخل جهاز كمبيوتر آخر، مثل</p><p>[03:59] صندوق داخل صندوق. ومحاكي Android، وهو</p><p>[04:02] هاتف Android افتراضي، يحتاج إلى ذلك</p><p>[04:05] الصندوق داخل الصندوق ليعمل. لذا الآن</p><p>[04:08] يمكن لوكلاء Linux تشغيل محاكيات Android</p><p>[04:10] كاملة. يمكنهم بناء تطبيقات Android.</p><p>[04:13] يمكنهم العثور على الأخطاء داخل المحاكي.</p><p>[04:16] يمكنهم اختبار الإصلاحات قبل إرسال طلب</p><p>[04:18] السحب. ويمكنهم التقاط لقطات شاشة ومقاطع</p><p>[04:21] فيديو للتطبيق أثناء تشغيله. لذا الآن لدى</p><p>[04:24] Grokbuild إعداد سحابي لكلا النوعين</p><p>[04:26] الكبيرين من الهواتف. يعمل iPhone على Mac</p><p>[04:29] باستخدام Xcode. يعمل Android على Linux</p><p>[04:32] باستخدام محاكي Android. إليك طلبي. قم</p><p>[04:35] ببناء إصدار Android من تطبيق AI Profit</p><p>[04:38] Boardroom. نفس النصيحة اليومية، نفس صفحة</p><p>[04:41] التدريب، نفس زر الانضمام. قم بتشغيله في</p><p>[04:45] محاكي Android. إذا تعطل أي شيء، قم</p><p>[04:47] بإصلاحه، واختبره مرة أخرى، وأضف فيديو</p><p>[04:50] إلى طلب السحب. الآن لديك تطبيق iPhone</p><p>[04:53] وتطبيق Android، وكلاهما تم اختبارهما.</p><p>[04:56] لكن هل تذكر أنني قلت إن تغييرًا واحدًا</p><p>[04:58] أذهلني؟ ها هو ذا. التغيير رقم ثلاثة.</p><p>[05:01] الكثير من الوكلاء يعملون في نفس الوقت.</p><p>[05:04] سابقًا، كنت تطلب من وكيل ذكاء اصطناعي</p><p>[05:07] واحد بناء تطبيق كامل. خطوة بخطوة، شيئًا</p><p>[05:10] فشيئًا، ببطء. الآن لدى Grokbuild منسق.</p><p>[05:14] فكر في الأمر كأنه مدير فريق. تعطيه</p><p>[05:17] المشروع، فيقوم المدير بتقسيم العمل على</p><p>[05:19] العديد من الوكلاء السحابيين. يقول</p><p>[05:21] المنشور الرسمي إن هؤلاء الوكلاء يمكنهم</p><p>[05:24] العمل على أنظمة ماك، ولينكس، وويندوز في</p><p>[05:27] آن واحد. لذا أخبرت &quot;جروك بيلد&quot;(</p><p>[05:29] Grokbuild) أن تبني تطبيق &quot;مجلس إدارة</p><p>[05:31] أرباح الذكاء الاصطناعي&quot;. أريد نسخة</p><p>[05:33] للآيفون، ونسخة للأندرويد، ولوحة تحكم ويب</p><p>[05:36] حيث يمكن للأعضاء رؤية نصائح الذكاء</p><p>[05:39] الاصطناعي المحفوظة وتتبع الأتمتة التي</p><p>[05:42] أعدوها. وكيل ماك يبني تطبيق الآيفون.</p><p>[05:45] وكيل لينكس يبني ويختبر تطبيق الأندرويد.</p><p>[05:48] وكيل آخر يبني لوحة تحكم الويب، ويحافظ</p><p>[05:51] المنسق على مسار الجميع ويجمع كل شيء معاً</p><p>[05:54] . أنت لا تنتظر وكيلاً واحداً لإنهاء كل</p><p>[05:57] شيء. هذا لم يعد مجرد مساعد ذكاء اصطناعي</p><p>[06:00] . هذا فريق ذكاء اصطناعي. التغيير الرابع</p><p>[06:03] . يمكن للوكلاء تسجيل عروضهم التوضيحية</p><p>[06:06] الخاصة. فكر في كيفية عمل هذا سابقاً.</p><p>[06:09] تكتب الكود، تبني التطبيق، تفتح المحاكي،</p><p>[06:13] تختبره يدوياً، تسجل شاشتك، وترفع الفيديو</p><p>[06:17] . هذه خطوات مملة كثيرة. الآن، يمكن</p><p>[06:20] للوكيل أن يقدم لك لقطات شاشة وتسجيلات</p><p>[06:22] للتطبيق وهو يعمل. لذا فأنت لا تحصل فقط</p><p>[06:25] على الكود وتأمل أن يعمل، بل تحصل على</p><p>[06:27] دليل. إليك المطالبة التي سأستخدمها. أضف</p><p>[06:30] شاشة ترحيب جديدة لتطبيق &quot;مجلس إدارة</p><p>[06:32] أرباح الذكاء الاصطناعي&quot; على الآيفون.</p><p>[06:34] اشرح في ثلاث خطوات بسيطة كيف يمكن</p><p>[06:36] للأعضاء البدء في أتمتة أعمالهم باستخدام</p><p>[06:39] الذكاء الاصطناعي. اختبره في المحاكي</p><p>[06:41] وأرفق تسجيل شاشة بطلب السحب حتى أتمكن من</p><p>[06:44] رؤيته قبل الموافقة عليه. الآن، أنا فقط</p><p>[06:47] أشاهد الفيديو. يبدو جيداً. موافقة. تم.</p><p>[06:51] زاوية أخرى رائعة. تقول &quot;جروك بيلد&quot; إن</p><p>[06:54] العمل يمكن أن يبدأ من هاتفك، أو سلسلة</p><p>[06:56] محادثات &quot;سلاك&quot;، أو مشكلة &quot;ليينير&quot;، أو</p><p>[06:58] مشكلة &quot;غيت هاب&quot;. لذا يمكنك ترك ملاحظة في</p><p>[07:01] &quot;سلاك&quot; مثل &quot;اجعل زر الانضمام أكبر في</p><p>[07:04] تطبيق أندرويد&quot;، وهذا يمكن أن يبدأ العمل</p><p>[07:07] . أيضاً، يذكر الإعلان تطبيقات آيباد،</p><p>[07:10] وساعة أبل، وماك أيضاً. لكن بعضها ليس</p><p>[07:12] جاهزاً تماماً منذ البداية، لذا لا تتوقع</p><p>[07:15] أن يكون كل جهاز أبل مثالياً في اليوم</p><p>[07:18] الأول. إذن لماذا هذا الأمر مهم؟ قد لا</p><p>[07:21] تحتاج لامتلاك جهاز ماك لبناء تطبيقات</p><p>[07:23] آيفون. طلب واحد يمكن أن يبدأ فريقاً</p><p>[07:26] كاملاً، ويمكن للذكاء الاصطناعي الآن</p><p>[07:28] اختبار ما يبنيه. كتابة الكود شيء. فتح</p><p>[07:31] التطبيق واختباره وإظهار فيديو لك هو</p><p>[07:34] مستوى جديد تماماً. بالنسبة للفرق الصغيرة</p><p>[07:37] والمؤسسين المستقلين، هذا يعني وقتاً أقل</p><p>[07:39] في إعداد الأجهزة ووقتاً أكثر في اتخاذ</p><p>[07:42] قرار بشأن ما سيتم بناؤه. الآن، لنكن</p><p>[07:44] واقعيين. هناك بعض القيود. وكلاء سحابة</p><p>[07:47] نظام ماك في مرحلة تجريبية، لذا قد تتغير</p><p>[07:50] الأمور. لا تحتاج إصدارات المحاكي إلى</p><p>[07:53] توقيع، لكن وضع التطبيق على هاتف حقيقي أو</p><p>[07:55] عبر TestFlight أو متجر التطبيقات لا يزال</p><p>[07:58] يتطلب حساب مطور Apple وخطوات التوقيع</p><p>[08:00] المعتادة. بعض ميزات السحابة مثل Docker</p><p>[08:03] واللقطات وقوائم السماح بالشبكة لا تعمل</p><p>[08:06] على وكلاء Mac حتى الآن. هناك قيود على</p><p>[08:08] مزودي خدمة Git الذين يعملون مع إعدادات</p><p>[08:11] نظام Mac. قد تكون أجهزة Mac مشغولة، لذا</p><p>[08:13] قد يضطر الوكيل إلى الانتظار. كما تتطلب</p><p>[08:16] النسخة التجريبية وصولاً مفتوحاً للشبكة</p><p>[08:18] حالياً، لذا فكر مرتين قبل ربط أي شيء خاص</p><p>[08:21] . يشير الإعلان إلى أن ميزات الهاتف متاحة</p><p>[08:23] لجميع المستخدمين، ولكنك تحتاج بالتأكيد</p><p>[08:26] إلى الوصول إلى الوكلاء السحابيين. هذا هو</p><p>[08:29] رأيي. نحن نبتعد عن الذكاء الاصطناعي الذي</p><p>[08:31] يكتب الكود فقط، ونتجه نحو الذكاء</p><p>[08:33] الاصطناعي الذي يستخدم الأدوات الحقيقية</p><p>[08:35] التي يستخدمها المبرمجون يومياً. هل تثق</p><p>[08:37] في وكيل ذكاء اصطناعي لبناء واختبار تطبيق</p><p>[08:40] iPhone القادم الخاص بك؟ أخبرني في</p><p>[08:42] التعليقات. والأمر هنا هو. توجد فرصة</p><p>[08:45] حالياً حيث لم يدرك معظم أصحاب الأعمال</p><p>[08:47] هذا الأمر بعد. إنهم لا يعرفون أن وكلاء</p><p>[08:50] الذكاء الاصطناعي يمكنهم البناء والاختبار</p><p>[08:52] وعرض عملهم. الأشخاص الذين يتعلمون هذا</p><p>[08:54] الآن يحصلون على بداية قوية. لكن هذه</p><p>[08:57] النافذة لن تظل مفتوحة للأبد. لذا إذا كنت</p><p>[08:59] ترغب في تعلم كيفية استخدام GrokBuild</p><p>[09:02] ووكلاء الذكاء الاصطناعي المشابهين لتنمية</p><p>[09:05] عملك، انضم إلى AI Profit Boardroom. في</p><p>[09:07] الداخل، ستحصل على دروس يومية لتبقى على</p><p>[09:09] اطلاع دائم بما هو جديد وكيفية استخدامه.</p><p>[09:12] ستحصل على أربع مكالمات تدريبية كل أسبوع</p><p>[09:15] حيث يمكنك طرح أي أسئلة والحصول على</p><p>[09:17] مساعدة حقيقية. ستحصل على مكتبة الأوامر</p><p>[09:19] الخاصة بنا المليئة بالأوامر الجاهزة</p><p>[09:21] للاستخدام مثل تلك الموجودة في هذا</p><p>[09:22] الفيديو. وستحصل على خريطة الأعضاء حتى</p><p>[09:25] تتمكن من العثور على الأعضاء الآخرين</p><p>[09:27] بالقرب منك والتواصل معهم. إنه المكان</p><p>[09:29] الأفضل لتوسيع نطاق عملك، وجذب المزيد من</p><p>[09:31] العملاء، وتوفير الوقت باستخدام أتمتة</p><p>[09:34] الذكاء الاصطناعي. الرابط في الوصف أو</p><p>[09:37] انتقل إلى aiprofitboardroom.com. شكراً</p><p>[09:39] للمشاهدة، وأراكم في المرة القادمة.</p></div></details>
+</article>
+<div class="pager"><a href="247-英国CTExcel手机卡已激活-国内直邮到家-收到插卡就能用-无需代理访问世界-英国-44-手机号长期保号教程.html">← 英国CTExcel手机卡已激活！国内直邮到家，收到插卡就能用</a><a href="249-香港号码-香港新加坡双原生IP-实体SIM卡-eSIM双选择-国际畅联长效卡-长期保号-稳定接码-全球漫游完整实测教程.html">香港号码 + 香港新加坡双原生IP！实体SIM卡、eSIM双 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

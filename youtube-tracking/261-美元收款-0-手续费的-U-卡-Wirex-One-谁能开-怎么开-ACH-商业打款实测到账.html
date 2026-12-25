@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美元收款 0 手续费的 U 卡：Wirex One 谁能开、怎么开？ACH 商业打款实测到账 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>美元收款 0 手续费的 U 卡：Wirex One 谁能开、怎么开？ACH 商业打款实测到账</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·zynqorw无界科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/GWSq8kmBCuk" title="美元收款 0 手续费的 U 卡：Wirex One 谁能开、怎么开？ACH 商业打款实测到账" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=GWSq8kmBCuk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期拆解 Wirex One 这张 Visa 白金 U 卡，指出其返现普通，真正值得开的是附带的美元账户。作者实测收到一笔 198.24 美元的 ACH 商业打款且手续费为 0，并系统讲解谁能开、四步开卡、费用返现、美元账户激活与收款，以及避坑事项。</p>
+<h2>要点</h2>
+<ul>
+<li>谁能开与四步开卡：00:35 说明开卡资格，01:32 演示四步开卡流程。</li>
+<li>费用与返现：02:38 讲解相关费用和返现，简介评价其返现普通。</li>
+<li>美元账户是主要看点：03:47 介绍如何激活和收款，实测 198.24 美元 ACH 商业打款到账、手续费为 0。</li>
+<li>收款与避坑：05:13 讲解用手机号收款的方法和两个坑。</li>
+<li>邀请与时效提示：通过简介链接注册可免费获得 60 天 Premium，需在注册后 30 天内完成认证；费用和规则为 2026 年 12 月 23 日按官网、帮助中心和实测整理，以官网和 App 最新显示为准。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3823 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 一比198.24美元的商业打款</p><p>[00:03] 走ACH转进来</p><p>[00:05] 到账还是198.24美元</p><p>[00:07] 手续费是0</p><p>[00:08] 收下这笔钱的</p><p>[00:09] 是一张U卡附带的美元账户</p><p>[00:11] 这张卡就叫YRX1</p><p>[00:13] 论刷卡反线它很普通</p><p>[00:15] 真正值得开的是这个美元账户</p><p>[00:17] 入金和出金</p><p>[00:18] 实测都没有手续费</p><p>[00:20] 不过它有一个硬门卡</p><p>[00:21] 要有内地以外的地址证明</p><p>[00:23] 没有的话先别急着注册</p><p>[00:25] 后面会给你别的选择</p><p>[00:26] 下面先看谁能开</p><p>[00:28] 再讲私不开卡</p><p>[00:29] 费用和反应</p><p>[00:30] 美援账户 最后是手机号收款和两个坑</p><p>[00:34] 第一张先看资格 这一步不符合的话</p><p>[00:37] 后面的开卡和收款都用不上</p><p>[00:40] 官方有两份支持地区的名单</p><p>[00:42] 一份管卡片 一份管美援账户</p><p>[00:44] 主要看你的居住地</p><p>[00:46] 香港 台湾 马来西亚和泰国</p><p>[00:48] 两份名单里都有 卡片和美援账户可以一起开</p><p>[00:51] 日本 韩国和澳门只能开卡</p><p>[00:53] 没有美援账户</p><p>[00:54] 新加坡正好反过来有账户 但是开不了卡</p><p>[00:57] 中国内地两份名单都没有</p><p>[01:00] 手里只有内地地址的 目前开不了这张卡</p><p>[01:02] 材料准备两样 一本有效的护照</p><p>[01:05] 加一份6个月以内的地址证明</p><p>[01:07] 这里用的是香港地址 提交后很快就通过了</p><p>[01:10] 地址证明一定要真实有效</p><p>[01:13] 条款里写得很清楚 材料无效或者疑似造假</p><p>[01:16] 会直接拒绝注册</p><p>[01:17] 没有境外地址证明的</p><p>[01:19] 可以看我之前出过的这期U卡开卡门槛总来</p><p>[01:22] 34张卡按难度分成了4档</p><p>[01:25] 各家的开卡条件变化很快</p><p>[01:27] 挑好以后 先到对应的app里核对一遍最新腰</p><p>[01:30] 要求再去申请</p><p>[01:32] 第二章讲怎么开</p><p>[01:33] 准备好证件地址证明和50美元的余额</p><p>[01:36] 跟着四步走就行</p><p>[01:38] 这四步分别是下载注册身份认证</p><p>[01:41] 充值50美元</p><p>[01:42] 最后创建虚拟卡</p><p>[01:44] 先看下载内地区的App Store搜不到</p><p>[01:46] 要换成香港或者美国这类外区账号</p><p>[01:49] 注册之前先打开视频说明里的邀请链接</p><p>[01:52] 能拿到60天Premium体验</p><p>[01:54] 注册完再补就来不及了</p><p>[01:56] 登录不用设密码</p><p>[01:57] 绑定手机的面容或者指纹就行</p><p>[01:59] 官方叫他Pass</p><p>[02:00] 再加一个验证器当备用更稳</p><p>[02:03] 第二步是身份认证</p><p>[02:04] 按提示拍证件做人脸再交地址证明</p><p>[02:07] 注册后30天内完成体验才会生效</p><p>[02:10] 第三步 充值</p><p>[02:11] 钱包里至少要有等值50美元</p><p>[02:14] 这不是开卡费</p><p>[02:15] 开完卡可以花掉也可以转出来</p><p>[02:18] 第四步回到卡片页</p><p>[02:19] 点Create Virtual Card</p><p>[02:20] 虚拟卡建好就能用</p><p>[02:22] 不需要再激活</p><p>[02:23] 打开卡片页点详情看卡号</p><p>[02:26] 下面可以添加到Apple Pay查看限额</p><p>[02:28] 卡片不用的时候随时动</p><p>[02:30] 提醒一点 一个账户中身只有5张卡的名额</p><p>[02:33] 注销掉的也算在里面 所以别随手多开</p><p>[02:36] 第三张看卡片本身 先给结论</p><p>[02:39] 日常刷卡够用 但是不要冲着反线去开</p><p>[02:43] 这是一张Visa白金虚拟卡</p><p>[02:45] 没有开卡费和月费 每个月最多能刷3万欧元</p><p>[02:48] 钱包是非托馆的刷卡直接扣里面的鱼额</p><p>[02:51] 按官方的说法 Wirex动不了你的资产</p><p>[02:54] 反线一共分5档 基础当只有0.5%</p><p>[02:58] Premium是1%</p><p>[03:00] 最高档才有8%</p><p>[03:01] 想拿到8% 帐户里要有5万美元</p><p>[03:04] 还要把其中一成换成平台BWP</p><p>[03:07] B价会波动 我不建议为了反线去凑</p><p>[03:09] 每个月能兑换的反线也有上限</p><p>[03:12] 基础当时25美元超出的部分不会作废</p><p>[03:15] 留到下个月再对</p><p>[03:17] 通过邀请链接注册的前60天</p><p>[03:20] 按Premium反1% 体验7厘累计最多反100美元</p><p>[03:23] 体验里还有每月2500美元的免首需费额度</p><p>[03:27] 注意它指的是买卖加密货币不是说</p><p>[03:30] 刷卡消费</p><p>[03:31] 其他费用计两条</p><p>[03:33] 基础当每个月取现100美元以内免费</p><p>[03:35] 充值USDT会收0.08%</p><p>[03:38] 刷外币的话</p><p>[03:39] 官网写的是零货币转换费</p><p>[03:41] 帮助中心又说部分情况会收</p><p>[03:44] 第一笔先小额刷</p><p>[03:45] 看账单再决定</p><p>[03:47] 第四章是这期的重点</p><p>[03:48] 美元账户怎么激活怎么收款</p><p>[03:50] 怎么把钱转出去</p><p>[03:53] 认证通过以后</p><p>[03:54] 点Add选择Bank account</p><p>[03:56] 划到美元账户</p><p>[03:57] 再点Activate</p><p>[03:58] Bank account就生成好了</p><p>[04:00] 收款人就是你自己的名字</p><p>[04:01] 下面是帳號和路由號101019644</p><p>[04:04] 對應的是美國的Lead Bank</p><p>[04:07] 同一套帳號能收三種轉賬</p><p>[04:09] ACH要1到3個工作日</p><p>[04:11] 境內電匯當天到</p><p>[04:12] Fednau幾秒鐘就能到</p><p>[04:14] 這三種都是美國境內的轉賬</p><p>[04:16] 對方要是從海外走Swift的國際電匯</p><p>[04:18] 就不要填這套帳號</p><p>[04:20] 這裡實際收了一筆商業打款</p><p>[04:22] 走的是ACH</p><p>[04:23] 通知郵件裡流入和流出都是198.24美元</p><p>[04:27] 回到App裡看入賬同樣</p><p>[04:30] 是198.24美元</p><p>[04:31] 中间没有口费</p><p>[04:32] 到账以后自动换成稳定币</p><p>[04:35] 收款有两条限制</p><p>[04:36] 单笔不能低于1美元</p><p>[04:38] 否则可能会丢</p><p>[04:39] 别的个人打给你</p><p>[04:40] 没比要低于4000美元</p><p>[04:42] 往外转就点Send</p><p>[04:44] 选择Bank Account</p><p>[04:45] 填好对方的姓名</p><p>[04:46] 账号和路由号</p><p>[04:47] 一般1到3个工作日到账</p><p>[04:49] 入金免费是官方写明的</p><p>[04:51] 出金实测也免费</p><p>[04:52] 不过官方说</p><p>[04:53] 费用以确认业为准</p><p>[04:54] 提交之前看一眼</p><p>[04:56] 需要证明账户是你的</p><p>[04:58] 可以在个人资料的文件里</p><p>[05:00] 登城一份账户所有权证明</p><p>[05:02] 上面有姓名、地址和账号</p><p>[05:04] 没有境外地址证明</p><p>[05:06] 又想要美元账户的</p><p>[05:07] 可以看我之前出过的这期P-NOT教程</p><p>[05:10] 目前国内护照就能开</p><p>[05:12] 最后一张看一个新功能</p><p>[05:14] 用手机号收款</p><p>[05:15] 再讲两个用之前要知道的坑</p><p>[05:18] 这个功能叫关联支付</p><p>[05:20] 别人输入你的手机号或者邮箱</p><p>[05:22] 就能把钱转给你</p><p>[05:23] 不用知道你的卡号</p><p>[05:25] 进入个人资料</p><p>[05:26] 打开关联支付</p><p>[05:27] 先选手机号或者邮箱</p><p>[05:29] 用来收款的卡</p><p>[05:30] 前提是对方的银行或者支付APP也接入了Visa的这项服务</p><p>[05:34] 没接入的话还是用美元账户收款更稳</p><p>[05:37] 第一个坑是鱼鹅店付</p><p>[05:39] 比如住酒店 最后的账单比鱼鹅多</p><p>[05:41] 官方会先替你付 再让你把插鹅补上</p><p>[05:44] 补期之前 刷卡和银行转账都会暂停</p><p>[05:46] 而且要在同一个币种里凑购</p><p>[05:48] 几个鱼鹅加起来不算</p><p>[05:50] 第二个坑是链上充值 网络或者地址选错了</p><p>[05:54] 官方也找不回来</p><p>[05:55] 第一次先小鹅转一笔试试</p><p>[05:57] 最后总结一下有境外地质</p><p>[06:00] 证明又经常要收美元的</p><p>[06:01] 我建议开一张主要用它的美元账户</p><p>[06:04] 只想找一张高反线的卡</p><p>[06:06] 或者手里只有内地地址的</p><p>[06:07] 可以先放一放看看别的选择</p><p>[06:09] 决定要开的话记住顺序</p><p>[06:11] 先打开邀请链接在注册</p><p>[06:13] 认证通过先激活美元账户</p><p>[06:15] 然后再充值开卡</p><p>[06:16] 这期就到这里</p><p>[06:17] 有问题可以在评论区留言</p><p>[06:19] 觉得有用的话记得订阅我们下期见</p></div></details>
+</article>
+<div class="pager"><a href="260-中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路9929特别套餐汇总zgo云-VPS-方案介绍-中国优化网络.html">← 中国大陆优化CN2gia线路高速稳定VPS双十二中国优化线路</a><a href="262-PMJJBY-Kya-Hai-436-Rupaye-Saal-Ka-Cover-2-Lakh---Aur-30-Din-.html">PMJJBY Kya Hai? 436 Rupaye Saa →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

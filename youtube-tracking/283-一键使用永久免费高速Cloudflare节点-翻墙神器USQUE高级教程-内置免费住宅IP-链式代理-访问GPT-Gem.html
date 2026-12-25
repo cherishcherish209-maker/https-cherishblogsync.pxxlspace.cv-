@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一键使用永久免费高速Cloudflare节点，翻墙神器USQUE高级教程。内置免费住宅IP+链式代理，访问GPT，Gemini | 一键获取Cloudflare WARP节点 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>一键使用永久免费高速Cloudflare节点，翻墙神器USQUE高级教程。内置免费住宅IP+链式代理，访问GPT，Gemini | 一键获取Cloudflare WARP节点</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·阿尔忒弥斯实验室</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/CLQs2wEm2JM" title="一键使用永久免费高速Cloudflare节点，翻墙神器USQUE高级教程。内置免费住宅IP+链式代理，访问GPT，Gemini | 一键获取Cloudflare WARP节点" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=CLQs2wEm2JM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期是 USQUE 高级教程，演示如何一键获取并使用 Cloudflare WARP 免费节点，并结合内置免费住宅 IP 与链式代理访问 GPT、Gemini。视频还解答出口 IP 为中国的问题，适合正在使用 Cloudflare 节点或觉得现有节点速度慢、想寻找更合适线路的观众。</p>
+<h2>要点</h2>
+<ul>
+<li>依次介绍 USQUE 软件、下载安装和免费节点的使用（02:01 起）</li>
+<li>专门解答为什么出口 IP 是中国的（04:54）</li>
+<li>讲解什么是链式代理，并介绍免费住宅 IP 与高质量住宅 IP（05:56 起）</li>
+<li>简介附有 USQUE、住宅 IP 等资源链接，并包含机场推荐环节（00:58）</li>
+<li>简介还列出了 Cloudflare 免费代理节点系列的往期教程，可作延伸参考</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3501 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 人工字幕（zh）】</p><p>想要使用Cloudflare的免费节点</p><p>大部分朋友可能会选择折腾EDT项目</p><p>也就是edgetunnel</p><p>CFNEXT CFPilot等</p><p>相信大家肯定都有一个问题</p><p>想要用上Cloudflare的免费节点</p><p>非得这么麻烦吗</p><p>这些项目的学习</p><p>操作门槛也着实不低</p><p>经常稍微不注意就部署不成功</p><p>就算成功了</p><p>往后也需要长期优选IP</p><p>有没有一键使用Cloudflare</p><p>免费节点的办法呢</p><p>答案是当然有</p><p>我们今天就来看一款</p><p>免费节点软件usque</p><p>它完美融合了Cloudflare</p><p>最新的隧道协议MASQUE</p><p>开箱即用</p><p>速度飞快</p><p>简单好用</p><p>另外它还可以使用免费住宅IP</p><p>搭配链式代理</p><p>稳定访问Gemini GPT等服务</p><p>接下来让我们花10分钟的</p><p>时间来学会这个免费神器吧</p><p>使用usque我们必须访问GitHub</p><p>众所周知</p><p>国内网络大部分时候是屏蔽GitHub的</p><p>所以最好准备一个备用的机场</p><p>我平时科学上网一般准备三种节点</p><p>第一种是Cloudflare的免费节点</p><p>第二个是一个网速稳定</p><p>快速和性价比高的机场</p><p>熟悉我的朋友都知道</p><p>我一直使用九云机场</p><p>6块钱150G流量</p><p>性价比拉满</p><p>第三个是VPS的自建节点</p><p>平时看电影</p><p>推特使用Cloudflare免费节点</p><p>免费无限流量</p><p>用起来不烧心</p><p>在运营自媒体的时候</p><p>我使用机场节点</p><p>获得极致的速度保证</p><p>在使用Claude辅助开发的时候</p><p>需要固定IP</p><p>那么就使用VPS的自建节点</p><p>不同的节点搭配不同的需求</p><p>让我在任何时候都能</p><p>在世界互联网畅游</p><p>九阴机场目前有19块9的</p><p>500G和29块9的1000G套餐</p><p>感兴趣的朋友可以尝试一下</p><p>我们今天使用的是usque</p><p>是一款开源在GitHub上面的软件</p><p>细心的朋友可能会发现</p><p>它跟Cloudflare的新协议</p><p>Masque名字非常相似</p><p>usque是一款可以使用masque协议</p><p>免费节点的第三方代理软件</p><p>在Git Hub仓库的中文说明页面</p><p>也明确的标注了这一点</p><p>下方是几张截图</p><p>右边是安卓的运行截图</p><p>左边是Windows的软件截图</p><p>其实macos Linux的界面也长这个样子</p><p>点击中间的这个download</p><p>会跳转到下载页面</p><p>它目前支持Windows macos</p><p>Linux以及安卓和安卓TV</p><p>很遗憾的是还没有ios的客户端</p><p>大家可以根据自己的平台</p><p>来选择下载对应的版本</p><p>Windows下载后会得到一个exe文件</p><p>我们双击它</p><p>路径这里我建议大家改到非系统盘</p><p>因为我是虚拟机</p><p>只有一个c盘</p><p>然后勾选下方的同意许可协议</p><p>点击安装</p><p>稍等一小会就安装成功了</p><p>最后这个界面</p><p>我们勾选第一项</p><p>在桌面创建快捷方式</p><p>然后点击右下方的完成并打开</p><p>就进入了usque的初始化设置页面了</p><p>安卓下载APK文件</p><p>传到手机安装后</p><p>点击usque的图标即可运行</p><p>打开usque以后</p><p>第一步和第二步我们都点继续</p><p>第三步我们勾选这个选项</p><p>然后点击继续</p><p>第四步是选择WARP账号</p><p>我建议创建免费的WARP账号</p><p>最后点击右下角的完成设置按钮</p><p>接着我们就进入了usque主界面了</p><p>点击中间这个大大的连接按钮</p><p>稍等几秒钟</p><p>可以看到这里变成了已连接</p><p>下方的图标也出现了速度曲线</p><p>还有一个小细节</p><p>打开这个系统代理开关</p><p>我们在浏览器打开Google</p><p>发现已经可以访问了</p><p>再打开Youtube上任意的一个4K视频</p><p>选择最高分辨率</p><p>这个速度也是可以的</p><p>到这里其实我们已经实现</p><p>了基础的科学上网</p><p>我们回到usque</p><p>还需要注意的一点是虚拟网卡模式</p><p>如果打开它</p><p>国内国外的流量通通</p><p>都会走Cloudflare的节点</p><p>显然是不方便的</p><p>那如何让国内流量重新走回直连呢</p><p>我们点击设置</p><p>在代理与分流这里</p><p>点击分流设置</p><p>往下拉一点点</p><p>在这个搜索框输入中国</p><p>点击下载按钮</p><p>下载完成之后</p><p>我们再打开它</p><p>最后点击右下角的应用修改</p><p>这样就实现了国内流量走直连</p><p>国外流量走代理</p><p>回到USQUE的主界面</p><p>首先第一个需要注意</p><p>的地方就是出口IP</p><p>在已连接下方这里</p><p>出现的是中国国旗</p><p>用过代理软件的朋友应该都清楚</p><p>这里出现国旗通常代表</p><p>IP使用的是哪个国家</p><p>我们接着看连接详情</p><p>这里显示的是当前使用的出口IP</p><p>当然最直接的方法</p><p>就是通过IP pure来查询</p><p>在这里可以看到这个</p><p>IP是Cloudflare的CDN节点</p><p>可以这样简单的理解</p><p>我们通常购买机场</p><p>或者VPS来自建节点</p><p>这些节点的服务器都是在国外的</p><p>而Cloudflare的CDN节点都是在国内的</p><p>这样会有什么坏处呢</p><p>首先第一个就是所居的</p><p>服务我们就无法使用了</p><p>比如GPT Gemini等AI服务</p><p>奈飞迪士尼等流媒体</p><p>而usque集成了链式代理</p><p>我们只需要将落地IP改成住宅IP</p><p>就可以解决无法使用</p><p>所区服务的问题了</p><p>首先我还是简单的讲一讲原理</p><p>我们刚刚实现的科学上网</p><p>本机连接上Cloudflare的CDN节点</p><p>然后访问目标网站</p><p>而链式代理就是在CDN节点与</p><p>目标网站中又增加了一个节点</p><p>串起来像链条一样</p><p>所以叫链式代理</p><p>这样的好处就是目标</p><p>网站看到的IP就是住宅IP</p><p>而不再是CDN节点的IP</p><p>接下来我们看看如何在</p><p>usque上面使用链式代理</p><p>在usque的主界面</p><p>右侧有一个链式代理的小卡片</p><p>点击它可以进入详细的设置页面</p><p>我们需要重点关注出口来源这里</p><p>总共有7个来源</p><p>可以分为三个种类</p><p>第一种有两个</p><p>Openvpn Wireguard</p><p>需要去对应的网站申请</p><p>然后导入</p><p>第二种是付费住宅IP</p><p>HTTP socks5是需要去IP</p><p>运营商那里花钱购买</p><p>然后再导入</p><p>第三种有三个</p><p>protonvpn WAP和VPN gate</p><p>可以说是usque内置的</p><p>第三方免费住宅IP服务</p><p>也是最简单的</p><p>只需要点击几下鼠标就可以使用了</p><p>我们从最简单的开始</p><p>点击VPN gate</p><p>稍等十几秒</p><p>下方的可选服务器就会</p><p>出现可用的住宅IP列表了</p><p>我们勾选第一个</p><p>然后点击下方的应用修改</p><p>这个时候住宅IP已经应用成功</p><p>并且链式代理的开关也会自动打开</p><p>再次打开浏览器中的IP pure网站</p><p>刷新一下</p><p>可以看到目前显示的已经是</p><p>我们刚刚选择的住宅IP了</p><p>接下来试试AI网站</p><p>charge GDP可以打开了</p><p>Gemini也可以访问了</p><p>除了VPN gate的免费住宅IP</p><p>Proton VPN和WARP都是类似的操作方式</p><p>大家可以挨个尝试一下</p><p>而第二种Openvpn和</p><p>Wireguard并不是很方便</p><p>也需要花大量时间去筛选</p><p>我并不是很建议使用</p><p>住宅IP除了网速稳定</p><p>无限流量之外</p><p>最重要的特质就是纯净度</p><p>刚刚我们介绍的住宅IP都是</p><p>全世界的志愿者贡献的</p><p>因为免费公开</p><p>人多使用</p><p>纯净度必然下降</p><p>如果你的确有更高的需求</p><p>我建议还是付费购买精品住宅IP</p><p>因为我除了运营自媒体</p><p>还使用cloud来做开发</p><p>所以测试了不少的住宅IP商家</p><p>最推荐的就是这家Kilo proxy</p><p>它最大的特点是</p><p>不仅有普通的ISP</p><p>也有运营商的专供住宅IP</p><p>几乎可以满足各种需求</p><p>这里我做了一个表格</p><p>大家可以对照自己</p><p>的使用情况来选择</p><p>我这里准备了一条</p><p>美国运营商的住宅IP</p><p>回到Usque</p><p>选择SOCKS5</p><p>点击下方的添加代理</p><p>打开这个按钮</p><p>名称这里填写美国住宅IP</p><p>然后依次从Kilo proxy的后台将</p><p>对应的4个信息粘贴过来</p><p>点击保存并选用</p><p>最后我们点击应用并重新连接</p><p>美国住宅IP就使用成功了</p><p>再次打开IP pure</p><p>刷新一下</p><p>可以看到是原生住宅IP</p><p>并且是极度纯净的</p><p>Usque是一款兼容Cloudflare</p><p>Warp服务的第三方工具</p><p>首先说说它的优点</p><p>第一个当然就是可以</p><p>使用MASQUE免费节点</p><p>不用自己折腾任何EDT的部署类项目</p><p>软件自动化申请账号和连接节点</p><p>开箱即用</p><p>第二个就是MASQUE节点的一些优势</p><p>免费无限流量</p><p>并且在国内大部分</p><p>地区的网速是挺快的</p><p>咱们再来看看它的缺点</p><p>第一个MASQUE节点是</p><p>Cloudflare新推出的协议</p><p>可用的节点相对还是比较少的</p><p>甚至一些地区是筛选不出节点的</p><p>第二个是MASQUE节点的出口IP是国内</p><p>必须套用链式代理</p><p>才能访问所需的服务</p><p>而免费的住宅IP并不是很稳定</p><p>综合来说</p><p>USQUE这个软件可以作为</p><p>备用的科学上网方式</p><p>避免失联</p><p>同时无限流量速度快</p><p>刷油管推特等还是有不错的体验的</p><p>对IP要求更高的服务</p><p>我还是建议使用其他代理软件</p><p>加精品住宅IP的方式来使用</p><p>避免封号等损失</p><p>好了今天的视频就先到这里了</p><p>如果这期视频对你有帮助</p><p>别忘了点赞收藏和订阅</p><p>有任何问题</p><p>欢迎留言交流</p><p>我是阿尔特弥斯实验室</p><p>我们下期视频再见</p></div></details>
+</article>
+<div class="pager"><a href="282-OpenAI-推出Voyager-和-GPT-Ada-新模型-一期看懂.html">← OpenAI 推出Voyager 和 GPT-Ada 新模型</a><a href="284-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.html">【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务 →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

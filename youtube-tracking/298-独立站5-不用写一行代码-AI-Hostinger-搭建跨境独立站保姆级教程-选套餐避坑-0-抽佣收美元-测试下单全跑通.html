@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立站5｜不用写一行代码！AI + Hostinger 搭建跨境独立站保姆级教程（选套餐避坑 / 0%抽佣收美元 / 测试下单全跑通） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>独立站5｜不用写一行代码！AI + Hostinger 搭建跨境独立站保姆级教程（选套餐避坑 / 0%抽佣收美元 / 测试下单全跑通）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·站长三月</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/JWNwkeMo5HU" title="独立站5｜不用写一行代码！AI + Hostinger 搭建跨境独立站保姆级教程（选套餐避坑 / 0%抽佣收美元 / 测试下单全跑通）" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=JWNwkeMo5HU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>站长三月用 11 分 26 秒演示如何不用写一行代码，借助 AI 与 Hostinger 搭建跨境独立站。教程从选套餐、AI 一句话生成整站、页面精修与商品上架，讲到 Stripe／PayPal 收款、绑定域名、SEO 和测试下单上线，是一套完整的保姆级建站流程。</p>
+<h2>要点</h2>
+<ul>
+<li>选套餐避坑：先切到「电子商务」分类开通 Unlimited 档，别选错 Premium；简介称可叠加折上折，并送 1 年免费域名和 1 年免费电商功能，另有 30 天无理由退款保障。</li>
+<li>AI 建站与精修：拆解四要素英文 Prompt 一句话生成整站，随后拖放增删移区块、AI 换图并适配手机端。</li>
+<li>商品管理：用 Store Manager 上架商品，设置折扣与多规格 SKU。</li>
+<li>全球收款：通过 Stripe OAuth 授权和 PayPal 0% 抽佣收款，并设置运费、税率与发票；Stripe 新账号审核一般需 1–3 个工作日。</li>
+<li>上线收尾：绑定免费域名、做 SEO，并跑通测试单后正式上线。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6079 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 以現在看到的跨境獨立站從0到上線</p><p>[00:04] 能直接收美元</p><p>[00:06] 沒有寫過異行代碼</p><p>[00:07] 全是靠人工智能一步一步搭出來的</p><p>[00:10] 2026年建網站早就不是以前那樣套模板</p><p>[00:13] 找外包了</p><p>[00:14] 現在流行的是Wipe Coding</p><p>[00:17] 就是用自然語言跟AI說清楚</p><p>[00:19] 你賣</p><p>[00:20] 什么产品 面向哪国客户</p><p>[00:22] 想要什么风格点一下声称</p><p>[00:24] 一分钟就能跑出整套首页</p><p>[00:26] 商品页和英文卖点</p><p>[00:28] 而且不光是平常好看</p><p>[00:30] 页面支持直接托放</p><p>[00:32] 改版随时切手</p><p>[00:33] 西端检查排版后台</p><p>[00:35] 自带商品上架</p><p>[00:37] 运费 税率和stripe</p><p>[00:40] PayPal全球收款</p><p>[00:41] 平台本身還不抽一分錢交易用金</p><p>[00:44] 今天這期我不跳步不互動</p><p>[00:46] 帶你從選套餐必坑開始</p><p>[00:49] 一直做到配置 運費發票</p><p>[00:51] 跑通一筆 測試訂單</p><p>[00:53] 最後正式上線收款</p><p>[00:55] 新手照著點一遍就能直接開店</p><p>[01:00] 第一步先选对透餐</p><p>[01:02] 别一上来就花于往前</p><p>[01:03] 点开简介栏第一行的Hotinger专属入口</p><p>[01:07] 会拿到相应的折扣</p><p>[01:09] 进到定价页面之后</p><p>[01:10] 先别急着往下点</p><p>[01:12] 第一步一定要先看上面这个分类切换</p><p>[01:15] 把它切到电子商务</p><p>[01:17] 平手最容易踩的第一个坑就在</p><p>[01:20] 在左边这个技术档Premium</p><p>[01:22] 你看它每个月21块多</p><p>[01:24] 看着好像便宜几块钱</p><p>[01:26] 但你往下拉到功能清单</p><p>[01:27] 电子商务那一来</p><p>[01:29] 明明白白划着一道横杠</p><p>[01:31] 也就是说它不包含网店和收换功能</p><p>[01:34] 买完只能做个展示型博客</p><p>[01:36] 根本开不了独立站</p><p>[01:37] 做跨境独立站</p><p>[01:38] 直接选中间这个online</p><p>[01:40] 每个月27块多送一年免费域名 一年免费电商功能</p><p>[01:45] 能同时挂多个独立战</p><p>[01:47] 而且自带50级高速固态存储和每日自动备份</p><p>[01:51] 就算你后面把页面改乱了</p><p>[01:53] 也能在后台一键回推到昨天正常的版本</p><p>[01:56] 点选择套餐 进来之后</p><p>[01:58] 周期这里莫认识</p><p>[02:00] 48个月 折算下来 但越最便宜 还会额外多送几个月</p><p>[02:05] 如果你只是先跑同测试 选12个月也完全够用</p><p>[02:08] 而且它本身带30天5里由退房保障</p><p>[02:11] 通过简介里的专属链接 进来结账时会自动叠加折上折</p><p>[02:16] 填号邮箱 选号纸补宝或者银行卡</p><p>[02:19] 富罕款 我们</p><p>[02:20] 我们就直接进入HouseChinger的HPanel管理后台</p><p>[02:23] 进到后台之后选择新建网站</p><p>[02:28] 这里会让你挑是用Wattpress还是用HouseChinger自带的AI网站构建器</p><p>[02:34] 如果你不想折腾插件冲突和主题爆错</p><p>[02:37] 直接选右边这个AI网站构建器</p><p>[02:40] 接下来这一步最关键决定 AI出来的网站像不像大派</p><p>[02:45] 网站类型先选网上商店 品牌名填好</p><p>[02:49] 比如我这里演示用LumaGayer</p><p>[02:52] 重点看下面这个右描述框 千万别直显</p><p>[02:55] 我要做一个卖台灯的网站</p><p>[02:57] 这种干巴巴的一句话</p><p>[02:58] 那样深沉的页面</p><p>[03:00] 会特别像假模板</p><p>[03:01] 你可以直接超我这套私药素写法</p><p>[03:03] 第一 写清楚具体卖什么核心产品</p><p>[03:06] 第二 写清楚目标客户是美国还是欧洲</p><p>[03:09] 第三 写清楚视觉风格</p><p>[03:11] 比如 集解暗调 苹果风 或者温暖家具风</p><p>[03:15] 第四 明确要求包含首评主图</p><p>[03:18] 商品网格 买家评价</p><p>[03:20] 和美元结账</p><p>[03:21] 我把这套完整的英文体式词摩拜</p><p>[03:23] 也放在置顶评论里了</p><p>[03:24] 你可以直接复制</p><p>[03:26] 把柴密名换掉就行</p><p>[03:27] 填好之后点生成网站等大概一分钟</p><p>[03:30] AI就会把首页 商品列表 商品详情页</p><p>[03:33] 关于我们以及整套英文高转化</p><p>[03:36] 卖点文案全部排好</p><p>[03:38] 生成完先别急着发布</p><p>[03:40] 先带大家认一遍冰系的界面</p><p>[03:42] 左上角可以切换页面</p><p>[03:43] 左边这一排图标从上到下分别是添加元素</p><p>[03:47] 页面管理 全具样式 AI工具和商店管理</p><p>[03:50] 右上角是撤销重做 桌面端和手机端预览</p><p>[03:54] 以及最终的上线按钮</p><p>[03:55] 我们从头到尾滚一遍刚生成的页面</p><p>[03:58] 看看整体结构对不对</p><p>[04:00] 有沒有明顯錯位</p><p>[04:01] 或者不符合你產品調性的圖片</p><p>[04:03] 記下來</p><p>[04:04] 下一步</p><p>[04:05] 我們逐個進修</p><p>[04:09] 第三步</p><p>[04:09] 開始進修頁面細節</p><p>[04:11] 讓它徹底擺脫模板位</p><p>[04:13] 先換掉不合適的配圖</p><p>[04:15] 點下手頁大圖或者商品圖</p><p>[04:17] 再彈出的工具條理點替換圖片</p><p>[04:19] 如果</p><p>[04:20] 如果你手里已经有自己拍好的产品图直接本地上传</p><p>[04:23] 如果暂时没有</p><p>[04:24] 也可以直接点里面的AI图片生成器</p><p>[04:26] 输入英文场景描述</p><p>[04:28] 现场生成高清商业史拍图替换上去</p><p>[04:31] 接下来改完案</p><p>[04:32] 任何标题或者按钮文字双击就能直接改</p><p>[04:36] 如果觉得某一段英文</p><p>[04:37] 卖点写的不够有吸引力</p><p>[04:39] 选中文</p><p>[04:40] 按摩门框点旁边的AI写作助手</p><p>[04:42] 让它按更简洁或者更偏转化</p><p>[04:44] 一键重写</p><p>[04:45] 这里提醒一个新手特别好用的功能</p><p>[04:48] 如果刚才拖拽或者删错了某个毛块</p><p>[04:51] 不用慌</p><p>[04:52] 直接点顶部左上角的撤销箭头</p><p>[04:54] 或者按键盘Ctrl加Z</p><p>[04:57] 就能立刻退回上一步</p><p>[04:58] 想加新内容也不错</p><p>[05:00] 很简单点左侧的加号添加元素</p><p>[05:02] 或者直接把鼠标移到两个区块中间</p><p>[05:06] 点添加区块</p><p>[05:07] 比如我想在首页多加一个买家评价区</p><p>[05:11] 或者现实折扣横幅</p><p>[05:13] 点一下就能插进来</p><p>[05:14] 想调整顺序</p><p>[05:16] 直接点区块右上角的上下剑头移动</p><p>[05:19] 不需要的</p><p>[05:20] 用了一份用户的荣誉模块点垃圾桶图标直接删掉就行</p><p>[05:23] 别忘了检查底部的联系表单</p><p>[05:26] 点一下联系我们表单选编辑表单</p><p>[05:29] 把接收客户资讯的邮箱改成你自己的常用邮箱</p><p>[05:33] 自断只留细密邮箱和留言内容就行</p><p>[05:36] 越简洁老外越愿意填</p><p>[05:38] 页面改完之后一定要点</p><p>[05:40] 右上角这个手机图标</p><p>[05:41] 切到手机端预览</p><p>[05:42] 从头划到底</p><p>[05:43] 检查一遍</p><p>[05:45] 因为做跨境独立战七成以上的海外客户</p><p>[05:48] 都是手机刷设没点进来的</p><p>[05:50] 重点看大标题有没有换行太丑</p><p>[05:53] 按钮有没有太小</p><p>[05:54] 不好点</p><p>[05:55] 图片有没有被裁切</p><p>[05:56] 在手机预览里微调排版</p><p>[05:58] 完全不会影响</p><p>[06:00] 电脑端的布局</p><p>[06:01] 第四步</p><p>[06:04] 打开左侧的商店管理</p><p>[06:05] 点商品</p><p>[06:06] 再点右上角的添加商品</p><p>[06:08] 把你真正要卖的货架上去</p><p>[06:11] 这里支持四种商品内心</p><p>[06:13] 食物商品</p><p>[06:14] 数字下载资料</p><p>[06:15] 服务</p><p>[06:15] 以及预约课程</p><p>[06:16] 不管你是做跨境食物发货</p><p>[06:19] 还是</p><p>[06:20] 卖电子书、软件工具、提示词、合集都能直接用</p><p>[06:23] 我以食物商品为例,逐格带你填一遍</p><p>[06:26] 第一步,先传高清商品主图</p><p>[06:29] 建议用干净的浅色房拍图或者真实场景图</p><p>[06:32] 至少传三张不同角度</p><p>[06:34] 第二步,填商品标题右边点一下AiNU</p><p>[06:38] 还能自动帮你写出结构器</p><p>[06:40] 新西的英文商品详情和卖点列表</p><p>[06:42] 往下拉看定价区</p><p>[06:44] 先填原价比如79美元</p><p>[06:46] 再打开促销价开关填上49美元</p><p>[06:49] 前台商品卡片就会自动带上画现原价</p><p>[06:52] 和折扣标签紧接着把追踪库存打开</p><p>[06:56] 填上真实库存数量</p><p>[06:57] 卖完自动显示售倾</p><p>[06:59] 避免超</p><p>[07:00] 如果你的商品有不同颜色或者尺码往下滑到商品规格</p><p>[07:04] 点添加选项</p><p>[07:05] 比如颜色填雅光黑银灰</p><p>[07:07] 系统会自动生成对应的多个规格</p><p>[07:10] 每个规格都能单独设价格库存和对应配图</p><p>[07:14] 最后在右边选好商品分类</p><p>[07:17] 比如桌面照明或者热卖精选</p><p>[07:19] 点一</p><p>[07:20] 右上角保存刷新一下前台</p><p>[07:22] 这个商品就已经自动同步到你的独立站储窗里了</p><p>[07:29] 第五步最核心也是很多教程一大而过</p><p>[07:32] 但新手最容易卡壳的地方</p><p>[07:35] 把收款 运费 税率和发票一次性配权</p><p>[07:40] 现在商店管理左侧点 商店设置</p><p>[07:42] 进到收款方式</p><p>[07:43] HouseTiner后台直接支持Stripe、PayPal等上百种全球主流支付方式</p><p>[07:49] 而且重点再说一遍</p><p>[07:51] HouseTiner平台本身不抽一分钱交易佣金</p><p>[07:54] 只有支付通道方正常的基础手续费</p><p>[07:57] 单量越大比那些每单抽2%的建占</p><p>[08:00] 平台省得越多</p><p>[08:01] 我们以Strap为例</p><p>[08:03] 还没注册Strap的朋友</p><p>[08:04] 可以先看我主页之前发过的Strap跨境收款</p><p>[08:08] 开户叫省</p><p>[08:09] 注册完审核1到3个工作日</p><p>[08:11] 如果你已经有账号了</p><p>[08:13] 直接点连接</p><p>[08:14] 登住你的Strap账号</p><p>[08:15] 授权绑定</p><p>[08:16] 几秒钟开关就会变成绿色</p><p>[08:19] 一起用同时</p><p>[08:20] 建议把配牌也顺手绑上</p><p>[08:22] 欧美很多买家习惯</p><p>[08:24] 直接用配牌一键结账</p><p>[08:26] 多一个选项能明显拉高转化率</p><p>[08:28] 收款配好立刻切到左边的运费设置</p><p>[08:31] 点点添加配送区域</p><p>[08:33] 比如先把美国、加拿大和欧洲主要国家勾上</p><p>[08:36] 然后设置两条最实用的运费规则</p><p>[08:39] 第一条</p><p>[08:40] 标准运费 比如固定收6.99美元</p><p>[08:43] 第二条 满额包邮 设置订单满75美元免运费</p><p>[08:47] 这样能顺带拉高客单价</p><p>[08:49] 如果你卖的是数字资料或者虚拟工具</p><p>[08:51] 发货方式直接选无需物流就行</p><p>[08:54] 接着往下看</p><p>[08:55] 结账设置与条款和税率在结账业里把退款证字</p><p>[09:00] 隐私政策和服务条款勾选展示出来</p><p>[09:03] 老外付款前非常看重这些合规说明</p><p>[09:06] 税率这块按你实际注册主体所在地的规则</p><p>[09:09] 打开自动计税或者设置对应地区的税率</p><p>[09:13] 最后别露了公司信息与发票那一来</p><p>[09:16] 把店铺名称 联系邮箱 客户地址填完整</p><p>[09:20] 開啟自動發送電子發票</p><p>[09:22] 客戶下完單</p><p>[09:23] 郵箱裡會自動收到正規的美元訂單憑證</p><p>[09:26] 信任感一下就上來了</p><p>[09:28] 最後一步</p><p>[09:32] 綁定譽明跑通測試單</p><p>[09:34] 然後正式上線</p><p>[09:36] 回到網站編輯器頂部點連結譽明</p><p>[09:40] 把我们第一部套餐里送的那一年免费域名领出来</p><p>[09:43] 在搜索框里输入你想要的英文品牌域名</p><p>[09:47] 比如点com或者点store后坠</p><p>[09:49] 确认可注册点零取并绑定</p><p>[09:52] 系统会自动帮你做好域名解析</p><p>[09:55] 并免费签发HTPS安全所证书</p><p>[09:57] 完全不用手动去改那些</p><p>[10:00] 复杂的DNC路</p><p>[10:01] 上线前</p><p>[10:02] 顺手点左侧的搜索引擎优化</p><p>[10:04] 把首页和主力商品页的英文搜索</p><p>[10:07] 标题简介填好</p><p>[10:08] 右边还能实时预览</p><p>[10:10] 将来在Google搜索里长什么样</p><p>[10:12] 然后点右上角的发布网站</p><p>[10:15] 注意</p><p>[10:15] 发布网千万别直接就去投广告</p><p>[10:18] 或者发链接</p><p>[10:20] 先回商店后台的收款设置里</p><p>[10:22] 把stripe暂时切到测试模式</p><p>[10:25] 然后自己用浏览器打开你的正式域名</p><p>[10:28] 完整走一遍真实买家的下单流程</p><p>[10:30] 点商品 选颜色规格</p><p>[10:32] 加入购物车</p><p>[10:33] 填一个测试收获地址</p><p>[10:35] 用测试卡号走完结账</p><p>[10:37] 确认订单 成功提交</p><p>[10:40] 平台坛出感谢页 并且你自己的商店后台订单列表里</p><p>[10:43] 实实在在收到了这笔测试订单</p><p>[10:45] 邮箱也收到了自动订单确认信 证明整条链路彻底跑通了</p><p>[10:50] 最后一步 回到收款设置</p><p>[10:52] 把测试模式关掉切换为正式收款模式Live Mode</p><p>[10:56] 到这一步 你的跨境独立站就已经</p><p>[11:00] 已经完全具备全球收美元的能力了</p><p>[11:03] 专属的 Houseinger 折上折链接</p><p>[11:05] 还有整套英文 AI 舰站提示词模板</p><p>[11:09] 我都放在简介栏第一行和制定评论里了</p><p>[11:12] 你打算拿独立战卖食物产品</p><p>[11:15] 还是卖数字资料和虚拟工具</p><p>[11:17] 评论区告诉我下期我按大家学</p><p>[11:20] 选的最多的方向在专门拆一期</p><p>[11:23] 怎么给独立站搞海外免费流量</p></div></details>
+</article>
+<div class="pager"><a href="297-别再用机房IP了-免费全球家宽-纯净住宅IP节点自己搭-风控只剩8-零基础Reality-HY2双协议小白保姆级教程.html">← 别再用机房IP了！免费全球家宽，纯净住宅IP节点自己搭，风控</a><a href="299-Claude-Duet-Just-Became-Your-Chief-of-Staff.html">Claude Duet Just Became Your C →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

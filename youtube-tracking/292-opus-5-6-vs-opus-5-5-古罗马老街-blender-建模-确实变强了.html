@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>opus 5.6 vs opus 5.5，古罗马老街 ，blender 建模，确实变强了 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>opus 5.6 vs opus 5.5，古罗马老街 ，blender 建模，确实变强了</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/f5fAVsHZ8cY" title="opus 5.6 vs opus 5.5，古罗马老街 ，blender 建模，确实变强了" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=f5fAVsHZ8cY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技将 opus 5.6 与 opus 5.5 放在 Blender 古罗马老街建模场景中进行对比。作者在标题中给出明确判断：新版确实变强了。简介未提供具体测试过程或参数细节，主要附带 AI 订阅与相关链接。</p>
+<h2>要点</h2>
+<ul>
+<li>对比对象：opus 5.6 与 opus 5.5</li>
+<li>演示场景：用 Blender 建模古罗马老街</li>
+<li>作者结论：标题称新版“确实变强了”</li>
+<li>简介信息有限：主要为 AI 订阅、模型聚合服务及社交账号链接，无更多测试细节</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3763 字</span></summary><div class="transcript"><p>【字幕来源：YouTube 自动字幕（zh-Hant）】</p><p>大家好，歡迎來到三少</p><p>科技。 Claude Opus 5.6 已經發布，</p><p>官方聲稱其空間</p><p>推理能力有所提高，因此我們正在讓它</p><p>建造一個結構。在這一</p><p>集中，我們將讓它與</p><p>之前的 Opus 5.5 版本競爭，</p><p>在 Blender 中建造同一條古羅馬街道。我們從</p><p>三個方面進行評判：建造速度、</p><p>細節和視覺準確性。我們</p><p>先來看結果。這是</p><p>原始參考影像。這是</p><p>之前的 5.5 版本建構的內容。</p><p>這是 5.6 版本所建構的。 5.5 用時 1 小時</p><p>44 分鐘。 5.6 只用了 44 分</p><p>半鐘。不到一半的時間</p><p>，影像的準確性就更高了。</p><p>之前已有五位模特兒嘗試搭建這條街道，但</p><p>他們有一點都沒做好：那就是</p><p>原圖中金色的日落。這一次</p><p>，5.6 成功照亮了太陽。</p><p>它是怎麼做到的？我們從一片</p><p>空地開始；規則不變。相同的</p><p>圖像，相同的提示符，相同的計算機，</p><p>雙方的「思考」設定都設定為 XHigh</p><p>。它必須</p><p>像真正的建築一樣，一步一步地建造；無需編寫</p><p>一個龐大的腳本來一次生成所有內容</p><p>。最重要的規則是：</p><p>顏色和光線必須與</p><p>原圖相符。</p><p>上次5.5就是在這裡出了問題。第一步：架設</p><p>相機並將其對準</p><p>原始影像的角度。 5.5 的方法是將</p><p>攝影機向左傾斜 6 度。</p><p>5.6 並沒有使它傾斜；相機</p><p>保持水平，只稍微移動了鏡頭</p><p>。建築攝影師</p><p>喜歡用這個技巧來避免建築物</p><p>看起來歪斜。接下來是</p><p>用灰色立方體填滿空間，遮蓋住白色模型</p><p>。你看，5.6 版本正在一個接一個地建造</p><p>房屋、拱門、柱子和寺廟</p><p>。回到參考</p><p>圖，對比兩者，所有主要</p><p>部件都對齊了。上次，5.5 把</p><p>拱形建築建得太高了，只好</p><p>降低近三公尺。在</p><p>這一步驟中，5.5 耗時超過 13 分鐘，</p><p>而 5.6 耗時 4 分鐘。接下來，選擇</p><p>一家店鋪來製作原型機。牆壁</p><p>、門、窗戶、架子和屋頂</p><p>——5.6 在不到兩分鐘的時間內一次全部完成</p><p>。 5.5 花了超過八分鐘</p><p>；老觀眾應該還記得劇情節奏在哪裡</p><p>放緩了。它的攝影機</p><p>一頭栽進了鄰居的牆裡，結果只看到了一片</p><p>灰濛濛的牆。</p><p>後來它寫了一段專門的程式碼來</p><p>防止自己撞牆。</p><p>不過，5.6 版本也並非完美無缺。</p><p>你看，這個窗扇的方向</p><p>反了，其中一個</p><p>直接嵌入牆裡。幸運的是，它</p><p>發現了自己的錯誤，並</p><p>在下一步開始時立即重新製作了視窗</p><p>。然而，它仍然沒有解決</p><p>攝影機撞牆的問題。在</p><p>繪製街區佈局圖時，攝影機</p><p>徑直撞到了一根木製屋頂樑</p><p>。這種特徵似乎是遺傳的。</p><p>左側大拱門的石頭是</p><p>一塊一塊拼接起來的。 5.6 版本使用了 13 個</p><p>方塊，而 5.5 版本則使用了 15 個方塊，外加一個</p><p>基石。</p><p>5.6 中拱門兩側的牆壁也是用大</p><p>石頭建造的。右側柱廊的設計概念</p><p>在兩個版本中是相同的</p><p>：先精心製作一根柱子，</p><p>然後複製六次。這一步驟</p><p>耗時 5.5 分鐘，而 5.6 僅</p><p>耗時 1 分 13 秒。將</p><p>街道街區向遠處延伸出去</p><p>花了 5.5 又 6 分鐘，但 5.6</p><p>只用了一分半鐘。就在那短短的一分半鐘裡</p><p>，他還加建了一個</p><p>有小柱子的門廊，以及</p><p>從二樓延伸出來的陽台。</p><p>屋頂兩側都採用實心結構，</p><p>瓦片一張一張地鋪設，而不是</p><p>使用單一紋理。然而，5.6 在</p><p>這裡犯了一個錯誤；</p><p>二樓右側的一塊木板一直延伸</p><p>到地面，擋住了</p><p>柱廊後面的門窗。</p><p>他意識到自己的錯誤，把它們拆了下來</p><p>，重新安裝了門窗，使</p><p>它們重見天日。對於石路，5.6</p><p>首先放置一塊樣品，檢查</p><p>是否合適，然後分段鋪設其餘​​部分</p><p>。他在日誌中記錄道，他</p><p>放置了大約 700 塊碎片。我打開</p><p>項目並數了一下；路上有 589 個</p><p>零件，雖然有點偏差，</p><p>但仍然比 5.5 中的 461 個零件多。</p><p>主要區別在於邊緣。</p><p>5.5號石板的邊緣很清晰，</p><p>就像新舖的地磚一樣。</p><p>5.6 中的邊緣是圓潤的，不平整的，就像</p><p>馬車真的從上面碾過一樣</p><p>。鋪設它們花了 5.5 分 11 分半鐘</p><p>，而鋪設 5.6 分 1 分</p><p>半鐘。從</p><p>柱子上看去，兩側各有 10 根柱子，</p><p>每根柱子上都刻有凹槽。但如果你</p><p>仔細觀察，你會發現 5.6 中的柱子</p><p>頂部雕刻著一圈葉子。</p><p>在屋簷下的這個三角形空間裡，</p><p>有一排小人影，</p><p>旁邊種植柏樹，</p><p>背景是兩層山脈。</p><p>可惜的是，相機的變焦倍數不夠，所以</p><p>沒有人能看到這些</p><p>小人影。房子蓋好了，</p><p>道具也佈置好了，讓我們來看看數據吧</p><p>。從第一筆到這一步，</p><p>5.5 花了 65 分半鐘，而</p><p>5.6 用了 14 分半鐘——</p><p>時間不到四分之一，而且</p><p>細節更豐富。 5.5 版本中的整個場景有</p><p>56 萬個三角形，而 5.6 版本有 143</p><p>萬個三角形。如果你只看到這些，</p><p>你可能會認為 5.6 的運行速度更快。但後面還有一個步驟，實際上會花更多時間。 這一步是點亮燈光。在安裝照明設備之前，需要先為牆壁和石頭上色。</p><p>5.5 版本非常固執，不使用任何</p><p>預製紋理，完全依靠</p><p>自己的計算。 5.6 版本更有</p><p>彈性；他</p><p>從免費圖庫</p><p>網站下載了牆壁和石頭的真實照片。他以照片為基礎，</p><p>然後添加剝落的油漆、灰塵和</p><p>水漬。你看，這面牆</p><p>瞬間就顯得古舊了。 5.5 用了五分半</p><p>鐘，而 5.6 只用了一分鐘</p><p>。好了，重頭戲來了。我</p><p>花了五輪嘗試</p><p>在 5.5 版本中匹配原始圖像，但天空</p><p>仍然是</p><p>灰色的。 5.6 版本一開始也失敗了；霧太濃了，寺廟幾乎看不見。霧氣散去後，屋簷下的區域一片漆黑。柱子被照亮後，</p><p>看起來潔白閃亮。我們這樣來回走了將近 12 分鐘。 最終拯救</p><p>它的是這片天空。它</p><p>以一張真實的天空照片為基礎，將其調成</p><p>暖色調，並在上面繪製了一層日落雲彩。太陽也被放回了神廟的左側，就像原圖中一樣。整條街的溫暖都來自於</p><p>這片天空灑下的光芒。我打開了</p><p>工程視圖，關閉了太陽</p><p>燈；你可以看到牆壁仍然很</p><p>溫暖。還有一個我</p><p>覺得很巧妙的細節：它悄悄地增加了</p><p>第二個太陽。想想看——夕陽</p><p>略偏街道左側，正</p><p>照耀著我們。左側那排房子</p><p>是逆光照明的，所以看起來很</p><p>平。所以，它從右側增加了一束補光</p><p>。當我把這盞燈關掉再打開時</p><p>，你可以更清楚地看到牆上的影子</p><p>和石頭的邊緣</p><p>。而且，這種</p><p>光線只會照射到房屋上，不會照射到道路上。如果它撞到路上會怎麼樣？我</p><p>也測試過了。 突然間，一個額外的陰影出現，立刻暴露出雙太陽裝置。它的交付報告中甚至提到了這個人造太陽。它表示這在物理上是不準確的，添加它只是為了與原始圖片的外觀相匹配。 5.5 版本當時也嘗試過加裝路燈</p><p>，但街道仍然</p><p>沒有升溫。 最後，鏡頭拉近了 12 秒，兩個鏡頭都向前移動了大約 10 公尺。光是渲染這 12 秒就花了兩人八、九分鐘； 兩者都無法加快這一進程。</p><p>渲染完成後，它飛到更高的有利位置檢查一切</p><p>。 這時它發現了三個洞：山牆頂部是空的，屋頂的一部分不見了，地面邊緣裸露在外。從街面上是看不到這一切的。</p><p>提交</p><p>作品前，它已經把所有問題都修復了。在進行最終</p><p>比較之前，我需要坦誠地說明</p><p>幾件事。兩個版本都只運行了</p><p>一次；我沒有選擇“最佳”結果。</p><p>此外，5.6 版本還有一個優點——</p><p>先前版本的所有缺陷都記錄在</p><p>文件中，而它在</p><p>開始之前就已經閱讀了這些文件。它還回顧了我對 GPT-6.3 集的評論，知道我抱怨</p><p>天空太暗，</p><p>圖像模糊。這就像</p><p>聽到老師在批改你的</p><p>考卷之前，先把別人的考卷批得體無完膚一樣，</p><p>儘管老師並沒有看過 5.5 的專案</p><p>文件或錄影。</p><p>5.6 版本是在完成材料審查後才開始錄製的。所以，我們只從它踏出第一步的那一刻開始計算時間。 5.5 耗時 1 小時 32 分鐘，而 5.6 耗時不到 40</p><p>分鐘——仍然��到一半的時間。 好的，讓我們把這</p><p>三張圖片放在</p><p>一起，逐一進行比較。</p><p>左側的狗門</p><p>在兩張照片中都</p><p>清晰可見； 5.6 中的深紅色牆壁顯得更自然活潑。 5.6 版本對帳篷商店的處理不太好。原圖中，商店大門大開，露出一間</p><p>擠滿了逃亡者的房間。</p><p>5.6 中的門太窄了；從正面看，它就像一扇木門。 5.5 中的商店內部也是空的</p><p>，只有一面灰色的牆。 5.5 中右側的柱子看起來是灰色的，像水泥一樣</p><p>。 5.6 顏色還原得對</p><p>，但太新了－沒有還原出原件上的裂痕和</p><p>缺口。 5.6 版本中的鵝卵石路看起來更像原版了。最後，迎來了日落。在 5.5 中，</p><p>天空呈現出一輪灰白色的太陽，這是其他地方</p><p>找不到的。 5.6</p><p>節中，太陽就在神殿旁。左側的牆壁是溫暖的，路面上有倒影。當然，與原圖相比，天空顏色略顯蒼白；黃金含量不夠高。但在覆蓋這條街的六個模型中，它是距離最近的。所以，對於這一集，</p><p>我投給</p><p>5.6 分。它在速度、細節和準確性這三方面都勝出。上次我說，5.5就像一個固執的老大師。哇，每一塊石頭、每一塊磚都是他們親力親為──所有事情都是他們自己做的。</p><p>5.6 更像是電影美術指導，快速搭建場景，並將節省下來的精力集中在</p><p>美學上。它的 API 價格與 5.5 完全相同。最後，不加速，不剪輯——讓我們並排觀看</p><p>兩代產品的 12 秒跟踪鏡頭</p><p>。 如果滿分是 10 分，你會給這幅街景幾分？ 5.6 分？請在評論區留言告訴我。當下一款新車型上市時，我們將再次在這條街上進行測試。記得關注</p><p>山少科技，下次見。</p></div></details>
+</article>
+<div class="pager"><a href="291-英国CTExcel手机卡保姆级教程-已激活直邮到家-插卡即用-无需代理-国内直连访问全球网络-合规长期保号全攻略.html">← 英国CTExcel手机卡保姆级教程：已激活直邮到家，插卡即用</a><a href="293-Gemini-Notebook-Just-Got-HUGE-Upgrades.html">Gemini Notebook Just Got HUGE  →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

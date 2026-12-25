@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谷歌反重力原生手机App首发！躺着看diff+免费云端Agent，3分钟上手体验 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>谷歌反重力原生手机App首发！躺着看diff+免费云端Agent，3分钟上手体验</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-22</span><span>追踪视频·深空AI实测局</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/QJpKDDaImoU" title="谷歌反重力原生手机App首发！躺着看diff+免费云端Agent，3分钟上手体验" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=QJpKDDaImoU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>深空AI实测局上手 Google Antigravity 原生手机 App（iOS／安卓），演示用手机看任务看板、审批权限和滑动查看代码 diff。视频重点对比云端 Remote Agents 与遥控本机 Remote Control 两条路线，并梳理系统、账号、地区和模型档位的装机选档清单，适合想快速判断能否免费上手的用户。</p>
+<h2>要点</h2>
+<ul>
+<li>云端 Remote Agents 跑在 Google 云端隔离沙箱，已对所有个人 Gmail 免费开放，合盖不断线、可直连 GitHub 看预览。</li>
+<li>遥控本机 Remote Control 为加密 WebRTC 直连，默认锁屏验证，可接管本机实时浏览器画面；个人号主机最低需桌面版 2.11.0 或 CLI 1.1.18，工作号要求更高。</li>
+<li>手机版定位为随身控制台，文件树、交互终端、完整 Git 面板、改 Rules/MCP 与实时语音仍留在电脑端，手机端支持输入框听写。</li>
+<li>装机需 iOS/iPadOS 26 及以上或 Android 14 及以上，个人 Gmail 全档可登，Workspace 需管理员打开远程开关，Gemini Enterprise 暂不支持；支持美、日、中国港澳台、新、韩等，不含中国大陆，首发暂不含 EEA、英国和瑞士。</li>
+<li>免费版、Plus 和标准/促销 Pro 试用号可用 Gemini Helium 与 Hydrogen，旗舰 Gemini 4 Neon/Carbon 与云端定时任务需正式付费 Google AI Pro 或 Ultra 等符合条件档位；社区报告称部分跨区网络下 iOS App 连本机可能约每 14 秒中断，可改用 Safari 网页版兜底。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1711 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 谷歌终于把反中立的原声手机app端上来了</p><p>[00:04] iOS和安卓同步上线</p><p>[00:06] 刚好赶上前两天云端免费开放这波挺香的更新</p><p>[00:10] 官方演示画面真挺解禅的</p><p>[00:12] 地铁上或者税前掏出手机</p><p>[00:15] 就能翻任务看板 点全线审批</p><p>[00:17] 代码Dev直接铺在手机屏上划着看</p><p>[00:20] 还能顺手留批注</p><p>[00:22] 在云端和自己电脑之间一键来回切</p><p>[00:25] 咱们三分钟摸清玩法和装机条件</p><p>[00:28] 最有意思的是两种远程玩法</p><p>[00:30] 第一种叫Remote Agents</p><p>[00:32] 跑在谷歌云端隔离沙箱里</p><p>[00:35] 前两天刚对所有个人机架免费开放</p><p>[00:38] 电脑盒盖照样不断线</p><p>[00:40] 还能直连GitHub拉仓库</p><p>[00:42] 在手机里直接看页面预览</p><p>[00:44] 平时改点小页面特省心</p><p>[00:47] 第二种叫Remote Control</p><p>[00:48] 连的是你自己的电脑或服务器</p><p>[00:51] 走加密WebRTC直连</p><p>[00:53] 默认索平教验</p><p>[00:54] 出门也能接管本机浏览器画面</p><p>[00:57] 记得把本机版本升上去</p><p>[00:59] 个人号桌面版需2.11.0G以上</p><p>[01:02] CLI需要1.1.18G以上</p><p>[01:05] 工作号要求更高一点</p><p>[01:06] 对了 顺手留个小贴视</p><p>[01:08] 这是GitHub 2772号公单的社区报告</p><p>[01:11] 不是我们实体iPhone清测的</p><p>[01:13] 部分跨区网络下App连本机</p><p>[01:16] 若约每14秒循环终断</p><p>[01:18] 卡在Connecting</p><p>[01:19] 同一台手机改用Safari</p><p>[01:21] 打开AntiGravity.google.com</p><p>[01:24] 网页版反而能连上</p><p>[01:26] 上手前先订个位</p><p>[01:27] 它主打随身看进度</p><p>[01:29] 省DIF和P全线的控制台</p><p>[01:31] 文件数 交互中端</p><p>[01:33] 完整Git面板</p><p>[01:35] 改ROOS或MCP</p><p>[01:36] 还有实时语音留在电脑端</p><p>[01:38] 手机输入框支持语音听血</p><p>[01:41] 装机前对照看三条硬条件</p><p>[01:43] 系统要求IOS和iPadOS 26G以上</p><p>[01:47] 安卓14G以上</p><p>[01:49] 账号上个人机没有全当可能</p><p>[01:51] Workspace得找管理员</p><p>[01:53] 把远程开关打开</p><p>[01:54] Gemini Enterprise暂不支持</p><p>[01:57] 地区覆盖美日 中国港澳台</p><p>[01:59] 新加坡和韩国等</p><p>[02:01] 不含中国大陆</p><p>[02:02] 首发暂不含欧洲经济区</p><p>[02:04] 英国和瑞士</p><p>[02:05] 档位也挺透明</p><p>[02:07] 免费版</p><p>[02:07] Plus和标准或促销Pro试用号都能用</p><p>[02:11] 日常给的是Gemini Helium和Hydrogen</p><p>[02:14] 想要旗舰Gemini 4 Nihon和Carbon</p><p>[02:16] 定时任务和更高额度</p><p>[02:18] 得正式付费的Google AI Pro或Ultra</p><p>[02:21] 以及符合条件的设备随附试用</p><p>[02:24] 社区反馈非本轮实测</p><p>[02:26] 开鞋杠 Swarm 拉多助手周额度掉得快</p><p>[02:29] 小改动用Hydrogen更省</p><p>[02:32] 完整的装机清单</p><p>[02:33] 纯官方各区比价表</p><p>[02:35] 还有前几期登录和扫码的文字笔记</p><p>[02:38] 我都整理在主页博客里了</p><p>[02:40] 要是暂时不方便自己配外币卡</p><p>[02:42] 或者折腾账号环境</p><p>[02:43] 也可以顺手去里面看看</p><p>[02:45] 对应的省心参考方案</p><p>[02:47] 要是装好了</p><p>[02:48] 也会先拿它钉云端任务</p><p>[02:50] 还是连自己电脑随时看地址</p><p>[02:52] 评论区聊两句</p></div></details>
+</article>
+<div class="pager"><a href="285-NEW-ChatGPT-Dots-Update-Is-INSANE.html">← NEW ChatGPT Dots Update Is INS</a><a href="287-20-Marketing-Grok-Bots-Watch-Them-Work.html">20+ Marketing Grok Bots (Watch →</a></div>
+<footer>更新时间：2026-12-25 11:08 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
