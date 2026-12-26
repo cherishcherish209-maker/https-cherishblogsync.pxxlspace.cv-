@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apple Music 是什麼？iCloud+ 附的精選夠用嗎？方案價格怎麼選？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Apple Music 是什麼？iCloud+ 附的精選夠用嗎？方案價格怎麼選？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·科技兔</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fn0iACi5CbI" title="Apple Music 是什麼？iCloud+ 附的精選夠用嗎？方案價格怎麼選？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=fn0iACi5CbI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这期科技兔围绕 Apple Music 展开，依次探讨它是什么、iCloud+ 附带的精选是否够用，以及不同方案的价格该如何选择。简介中未披露具体价格、方案细节或最终推荐，适合正在考虑订阅、想先理清选择思路的读者点开查看。</p>
+<h2>要点</h2>
+<ul>
+<li>说明 Apple Music 是什么</li>
+<li>评估 iCloud+ 附带的精选是否够用</li>
+<li>讨论不同方案的价格与选择方法</li>
+<li>简介未提供具体数字或结论，需看视频确认细节</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1523 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）；官方字幕3次失败：限流/bot检查: ERROR: Unable to download video subtitles for &#x27;zh-Hant&#x27;: HTTP Error 429: Too Many Requests | 限流/bot检查: ERROR: Unable to download video subtitles for &#x27;zh-Hant&#x27;: HTTP Error 429: Too Many Requests | 限流/bot检查: ERROR: Unable to download video subtitles for &#x27;zh-Hant&#x27;: HTTP Error 429: Too Many Requests】</p><p>[00:00] 很多人以為每個月有付費iCloud Plus</p><p>[00:02] 就有Apple Music可以聽</p><p>[00:04] 從12月15號開始</p><p>[00:06] 台灣的iCloud Plus</p><p>[00:07] 確實多了一個東西</p><p>[00:09] 叫做Apple Music精選</p><p>[00:11] 名字很像</p><p>[00:12] 可是它不是完整的Apple Music</p><p>[00:14] 它是10個電台不能夠點歌</p><p>[00:16] 那麼這10個電台夠不夠擬用呢?</p><p>[00:18] 如果不夠的話</p><p>[00:19] 要再加多少錢?</p><p>[00:20] 那精選是什麼呢?</p><p>[00:21] 官方的說明是10個不間斷的音樂電台</p><p>[00:24] 沒有廣告</p><p>[00:25] 官方點名的有在地的流行音樂</p><p>[00:28] 熱門歌曲</p><p>[00:29] 80年代、90年代</p><p>[00:31] 打開音樂Apple的首頁就找得到</p><p>[00:34] 重點是它是電台</p><p>[00:35] 它放什麼呢?你就聽什麼?</p><p>[00:37] 你想聽某一首歌呢?點不了</p><p>[00:39] 想要指定哪一首歌</p><p>[00:40] 看歌詞</p><p>[00:41] 下載起來沒有網路也能夠聽</p><p>[00:43] 或者是聽杜比全景聲</p><p>[00:44] 在家裡自己唱歌</p><p>[00:46] 官方都寫在另外訂閱Apple Music的那邊</p><p>[00:49] 為了比較好分辨</p><p>[00:50] 我把它叫做完整版</p><p>[00:52] 好那麼誰用精選就夠了呢?</p><p>[00:54] 如果你本來就有在付費iCloud Plus</p><p>[00:56] 平常打掃、煮飯、工作的時候</p><p>[00:59] 放著當背景音樂不太挑歌</p><p>[01:01] 那麼精選就夠了</p><p>[01:03] 可是如果你會指定歌手</p><p>[01:05] 喜歡看歌詞跟著唱</p><p>[01:07] 或者是通勤的時候沒網路</p><p>[01:08] 要先把歌下載起來</p><p>[01:10] 那麼你就要訂閱完整版</p><p>[01:12] 好那如果要訂閱完整版應該怎麼選呢?</p><p>[01:14] Apple Music只有三種方案</p><p>[01:16] 個人方案每個月165塊</p><p>[01:18] 家庭方案295塊</p><p>[01:20] 大專學生90塊</p><p>[01:21] 沒有免費版</p><p>[01:22] 也沒有雙人方案</p><p>[01:24] 我個人的建議是如果你已經有iCloud Plus</p><p>[01:27] 就先打開音樂Apple的首頁</p><p>[01:29] 聽聽看精選</p><p>[01:30] 聽了一陣子發現自己一直想點某一首歌</p><p>[01:32] 再加165塊</p><p>[01:34] 定完整版</p><p>[01:35] 兩個人以上要聽的話</p><p>[01:36] 看家庭方案295塊</p><p>[01:38] 不用住在一起</p><p>[01:39] 大專學生選90塊的學生方案</p><p>[01:42] 如果一毛錢都不想付的話</p><p>[01:43] 那就用別家的免費版</p></div></details>
+</article>
+<div class="pager"><a href="432-OpenCode-v2-6-6-Changes-EVERYTHING.html">← OpenCode v2.6.6 Changes EVERYT</a><a href="434-Hermes-Agent-Just-Got-3X-FASTER.html">Hermes Agent Just Got 3X FASTE →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

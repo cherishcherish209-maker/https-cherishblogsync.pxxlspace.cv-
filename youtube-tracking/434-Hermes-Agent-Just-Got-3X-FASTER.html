@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hermes Agent Just Got 3X FASTER! 🤯 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Hermes Agent Just Got 3X FASTER! 🤯</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/oJ1MOw2Mxao" title="Hermes Agent Just Got 3X FASTER! 🤯" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=oJ1MOw2Mxao" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Hermes AI Agent 如何在不升级模型的情况下实现 3 倍提速，并带来成本改善，同时加入新的安全控制。视频还会结合真实业务案例、对速度的现实检验及版本发布时间，讨论这些更新对日常工作流和业务效率的潜在影响。</p>
+<h2>要点</h2>
+<ul>
+<li>Hermes 在未更换模型的情况下实现 3 倍提速，并改善成本表现</li>
+<li>新增安全控制与审批模式</li>
+<li>包含真实业务应用案例，并对提速效果做现实检验</li>
+<li>谈及发布时间、版本发布，以及 AI Agent 的更大格局</li>
+<li>简介提供 Hermes 系统、提示词、技能与相关工具链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9410 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（oJ1MOw2Mxao.ar-orig.json3），第1次尝试成功】</p><p>[00:00] أصبح وكيل Hermes أسرع بثلاث مرات الآن.</p><p>[00:02] والجزء المثير للدهشة هو هذا. لم يلمسوا</p><p>[00:05] نموذج الذكاء الاصطناعي حتى. دعوني أكرر</p><p>[00:07] ذلك مرة أخرى. نفس العقل، نفس نموذج</p><p>[00:09] الذكاء الاصطناعي. لكن الوكيل أصبح أسرع</p><p>[00:12] بثلاث مرات تقريباً في استخدام الكمبيوتر</p><p>[00:14] . وأصبح تشغيله أقل تكلفة أيضاً. أعلم أن</p><p>[00:17] هذا يبدو أمراً بسيطاً. لكنه ليس كذلك.</p><p>[00:20] هذا يغير مدى سرعة إنجاز العمل الحقيقي</p><p>[00:22] باستخدام الذكاء الاصطناعي على جهازك.</p><p>[00:24] الأبحاث، جداول البيانات، المهام المتكررة</p><p>[00:27] ، كل ذلك. إليكم ما حدث. في 20 ديسمبر،</p><p>[00:31] أعلن باحث يدعى Technium، يعمل على وكيل</p><p>[00:34] Hermes في Nous Research، عن تغيير كبير.</p><p>[00:37] لقد قاموا بتحسين ما يسمى باستخدام</p><p>[00:39] الكمبيوتر. هذا هو الجزء من وكيل الذكاء</p><p>[00:42] الاصطناعي الذي يتحكم فعلياً في الفأرة</p><p>[00:45] ولوحة المفاتيح، وينقر على الأزرار، ويكتب</p><p>[00:48] الكلمات، ويقرأ شاشتك. لقد أجروا اختباراً</p><p>[00:50] . طلبوا من Hermes فتح تطبيق رسم يسمى</p><p>[00:54] Excalidraw ورسم قطة. مهمة بسيطة، شيء</p><p>[00:57] يمكن لطفل القيام به في دقيقتين. استغرقت</p><p>[01:00] النسخة القديمة من Hermes 337 ثانية</p><p>[01:03] للانتهاء. أي أكثر من 5 دقائق ونصف لمجرد</p><p>[01:07] رسم قطة. النسخة الجديدة أنجزتها في 132</p><p>[01:10] ثانية. أي حوالي دقيقتين. وهذا أسرع</p><p>[01:14] بمرتين ونصف تقريباً. وهنا الجزء الذي</p><p>[01:17] ينبغي أن يثير اهتمامك حقاً. كلتا</p><p>[01:19] النسختين اتخذتا نفس عدد القرارات، 18</p><p>[01:22] قراراً. فكر الذكاء الاصطناعي بنفس القدر</p><p>[01:25] . لقد تحرك فقط بشكل أسرع بمجرد اتخاذ</p><p>[01:28] القرار. دعوني أشرح لماذا هذا مهم جداً.</p><p>[01:31] فكر في كيفية إعطاء توجيهات لشخص لم</p><p>[01:34] يستخدم الكمبيوتر من قبل. الطريقة القديمة</p><p>[01:37] تشبه إعطاء تعليمات واحدة، ثم الانتظار،</p><p>[01:39] ثم إعطاء التعليمات التالية، والانتظار</p><p>[01:42] مجدداً. انقر هنا، انتظر. الآن انقر هناك</p><p>[01:45] ، انتظر. الآن اكتب هذا، انتظر. كل خطوة</p><p>[01:49] تحتاج إلى وقفة للتحقق مما حدث. الطريقة</p><p>[01:52] الجديدة تشبه تسليم الشخص قائمة قصيرة.</p><p>[01:55] انقر هنا، ثم هنا، ثم اكتب هذا. قم بتنفيذ</p><p>[01:59] الثلاثة معاً، ثم عد وأرني النتيجة.</p><p>[02:02] انتظار أقل بكثير، وتفاعل متبادل أقل. هذا</p><p>[02:06] هو أساساً ما يفعله Hermes الآن. يمكنه</p><p>[02:09] تجميع مجموعة من الإجراءات المعروفة،</p><p>[02:11] وتشغيلها جميعاً على التوالي، والتوقف فقط</p><p>[02:14] للتحقق من الشاشة بمجرد الانتهاء من دفعة</p><p>[02:16] خطوات، بدلاً من إجراء واحد في كل مرة مع</p><p>[02:19] توقف بعد كل منها. نفس التفكير، انتظار</p><p>[02:23] أقل. هذا هو مصدر السرعة. والأمر لا يقتصر</p><p>[02:26] على السرعة فقط. يقول الفريق إن هذا يقلل</p><p>[02:28] تكلفة تشغيل هذه المهام بمقدار النصف</p><p>[02:31] أيضاً. تفاعل أقل بين الذكاء الاصطناعي</p><p>[02:34] والكمبيوتر يعني عملاً أقل إجمالاً. نفس</p><p>[02:36] الجودة، وتكلفة تشغيل أقل. حسناً، توقف</p><p>[02:40] سريع قبل أن أريكم الجزء التالي، لأني</p><p>[02:42] أريد أن أوضح لكم كيف يرتبط هذا</p><p>[02:44] بالاستخدام الفعلي. إذا كنت تشاهد هذا</p><p>[02:47] وتفكر، أداة رائعة، لكنني لا أعرف من أين</p><p>[02:50] أبدأ بدمجها في عملي، فهذا بالضبط ما نخطط</p><p>[02:54] له خطوة بخطوة داخل AI Profit Boardroom.</p><p>[02:57] لقد قمنا بالفعل ببناء خارطة طريق لمدة 30</p><p>[02:59] يوماً خصيصاً لأدوات الوكيل مثل هيرميس.</p><p>[03:02] اليوم الأول هو إعداده بأمان مع قواعد</p><p>[03:05] الموافقة الصحيحة. اليوم الثاني هو بناء</p><p>[03:08] أول مهمة بحث آلية لك. اليوم الثالث هو</p><p>[03:11] تحويل ذلك إلى قائمة عملاء محتملين فعالة</p><p>[03:13] يمكنك العمل عليها. نحن نجري أربع مكالمات</p><p>[03:16] تدريبية مباشرة كل أسبوع، ولدينا أعضاء</p><p>[03:19] يستخدمون هذه الأدوات بالفعل الآن</p><p>[03:21] لأعمالهم الخاصة. الرابط موجود في الوصف</p><p>[03:25] أو اذهب إلى aiprofitboardroom.com. حسناً</p><p>[03:28] ، لنعد إلى الموضوع. لأن السرعة ليست</p><p>[03:30] التحديث الوحيد هنا. حصل هيرميس أيضاً على</p><p>[03:33] مجموعة جديدة تماماً من ضوابط الأمان.</p><p>[03:35] وبصراحة، قد يكون هذا هو التحديث الأكثر</p><p>[03:38] أهمية لأي شخص يستخدم هذه الأشياء للعمل</p><p>[03:41] الحقيقي. إليك المشكلة التي يقومون بحلها</p><p>[03:44] . عندما تسمح لوكيل ذكاء اصطناعي بالتحكم</p><p>[03:46] في جهاز الكمبيوتر الخاص بك، فأنت تمنحه</p><p>[03:48] الكثير من الثقة. يمكنه النقر على أي شيء</p><p>[03:50] ، وكتابة أي شيء، والوصول إلى أي ملف.</p><p>[03:53] بالنسبة لبعض الناس، هذا مخيف، ولسبب وجيه</p><p>[03:56] . لذا الآن يمكنك وضع قواعد لأدوات فردية</p><p>[04:00] يستخدمها الوكيل. ثلاثة خيارات. السماح</p><p>[04:03] بها، السؤال أولاً، أو الرفض القاطع لها.</p><p>[04:06] تخيل الأمر كحارس عند الباب. بعض الناس</p><p>[04:09] يُسمح لهم بالدخول مباشرة. البعض يتم</p><p>[04:12] إيقافهم وسؤالهم أولاً. والبعض لا يُسمح</p><p>[04:14] لهم بالدخول إطلاقاً، مهما قالوا. لذا،</p><p>[04:17] إذا أراد هيرميس قراءة موقع ويب، فقد تسمح</p><p>[04:20] بحدوث ذلك تلقائياً. لا توجد مشكلة. لكن</p><p>[04:23] إذا أراد تغيير شيء في سجلات عملائك،</p><p>[04:25] يمكنك إجباره على التوقف وسؤالك أولاً.</p><p>[04:29] وإذا حاول حذف شيء مهم، يمكنك حظر ذلك</p><p>[04:32] تماماً. هناك المزيد. عندما يحتاج الوكيل</p><p>[04:35] إلى موافقتك على شيء ما، فإنه يعرض لك</p><p>[04:38] الآن بطاقة أكثر وضوحاً. ما هو الأمر الذي</p><p>[04:40] سيقوم بتنفيذه؟ ما هو الجهاز أو الحساب</p><p>[04:43] الذي يلمسه؟ ما الذي يمكن أن يصل إليه هذا</p><p>[04:46] الإجراء بالضبط؟ لذا فأنت لا تضغط على</p><p>[04:48] الموافقة بشكل أعمى. أنت تعرف فعلياً ما</p><p>[04:51] الذي توافق عليه. وهناك وضع جديد للموافقة</p><p>[04:54] المسبقة فقط. في هذا الوضع، يقوم الوكيل</p><p>[04:57] فقط بالأشياء التي سبق أن وافقت عليها.</p><p>[05:00] إذا واجه شيئاً خارج تلك القائمة، فإنه</p><p>[05:03] يتخطاه ويخبرك بما تخطاه بدلاً من مجرد</p><p>[05:05] التخمين أو المضي قدماً. هذا أمر هائل لأي</p><p>[05:09] شخص يريد تشغيل الأتمتة في الخلفية دون</p><p>[05:12] القلق من أنها قد تفعل شيئاً لم توافق</p><p>[05:14] عليه. لنناقش الآن كيف يبدو هذا الأمر في</p><p>[05:17] الواقع بالنسبة لعمل تجاري حقيقي. تخيل</p><p>[05:20] هذا. أنت ترغب في تنمية مجتمعك وجذب</p><p>[05:23] المزيد من الأعضاء لشيء مثل &quot;AI Profit</p><p>[05:26] Boardroom&quot;. بدلاً من البحث يدوياً عن</p><p>[05:28] أصحاب الأعمال الذين قد يرغبون في تعلم</p><p>[05:30] أتمتة الذكاء الاصطناعي، يمكنك إطلاق &quot;</p><p>[05:33] هيرميس&quot; بقواعد واضحة. اسمح له بتصفح</p><p>[05:35] صفحات الأعمال التجارية وبناء قائمة. اطلب</p><p>[05:38] منه أن يستأذنك قبل إرسال أي رسالة. امنع</p><p>[05:41] الوصول إلى أي شيء يتعلق بالجانب المالي.</p><p>[05:44] سينطلق، ويفحص 20 موقعاً إلكترونياً</p><p>[05:46] تجارياً، ويحدد تلك التي قد تستفيد من</p><p>[05:49] تعلم أدوات الذكاء الاصطناعي، ويضع كل شيء</p><p>[05:52] في جدول بيانات من أجلك. اسم الشركة،</p><p>[05:54] الموقع الإلكتروني، ما ينقصهم، وعمود</p><p>[05:57] للحالة لتعرف من هو الجديد ومن تواصلت معه</p><p>[05:58] بالفعل. ثم يقوم بصياغة ملاحظة شخصية لكل</p><p>[06:04] منهم. ليست عامة، بل مصممة خصيصاً لما رآه</p><p>[06:07] بالفعل على موقعهم. أنت تراجعها، وتوافق</p><p>[06:10] عليها، ثم يتم إرسالها. لم تقضِ يومك</p><p>[06:13] بالكامل في إجراء الأبحاث. لقد قام الوكيل</p><p>[06:16] بالجزء الممل. أنت فقط اتخذت القرار</p><p>[06:18] النهائي. هذا هو التحول الحقيقي الذي يحدث</p><p>[06:21] هنا. الأمر لا يتعلق باستبدالك. بل يتعلق</p><p>[06:24] بالتخلص من المهام البطيئة والمتكررة</p><p>[06:26] لتقضي وقتك في الأجزاء التي تحتاج فعلياً</p><p>[06:29] إلى تدخل بشري. الآن، أريد أن أكون صريحاً</p><p>[06:32] معك بشأن شيء ما لأنني لا أريد المبالغة</p><p>[06:34] في هذا الأمر. رقم &quot;أسرع بثلاث مرات&quot; جاء</p><p>[06:37] من اختبار محدد واحد، وهو رسم قطة. عندما</p><p>[06:41] جربوا مهمة في جدول بيانات بدلاً من ذلك،</p><p>[06:44] كان التحسن أقل. انخفض الوقت من حوالي 71</p><p>[06:47] ثانية إلى حوالي 58 ثانية. لا يزال أسرع،</p><p>[06:51] لكنه ليس أسرع بثلاث مرات. لذا لا تغادر</p><p>[06:54] معتقداً أن كل مهمة على جهاز الكمبيوتر</p><p>[06:57] الخاص بك ستتضاعف سرعتها ثلاث مرات. بعض</p><p>[07:00] المهام ستشهد قفزة كبيرة. والبعض الآخر</p><p>[07:03] سيشهد تحسناً بسيطاً. هذا هو حال معظم</p><p>[07:05] تحديثات الذكاء الاصطناعي بكل صدق. الرقم</p><p>[07:07] المذكور في العنوان حقيقي، لكنه ليس</p><p>[07:10] عالمياً. أريد أيضاً الإشارة إلى شيء ما</p><p>[07:12] يتعلق بالتوقيت. في الوقت الحالي، الإصدار</p><p>[07:15] المستقر من وكيل &quot;هيرميس&quot; هو الإصدار</p><p>[07:18] 1.0.8. صدر ذلك الإصدار في 19 ديسمبر. لكن</p><p>[07:21] على موقع &quot;GitHub&quot;، هناك بالفعل إصدار</p><p>[07:23] تجريبي أحدث يسمى &quot;إصدار كناري&quot; بتاريخ 21</p><p>[07:26] ديسمبر. هذا الإصدار يحتوي على مجموعة من</p><p>[07:29] هذه الميزات الجديدة التي تظهر مبكراً.</p><p>[07:31] قواعد الموافقة، بطاقات الموافقة، وضع</p><p>[07:33] الموافقة المسبقة فقط، والإجراءات المجمعة</p><p>[07:37] . لكن هذا الإصدار الأسرع والأرخص الذي</p><p>[07:39] تحدثنا عنه للتو، قال الفريق إنه سيأتي في</p><p>[07:41] الإصدار التالي. إنه لم يصدر بالكامل بعد</p><p>[07:44] في الإصدار المستقر الذي يستخدمه الجميع.</p><p>[07:46] لذا إذا جربت هذا اليوم، فلا تتفاجأ إذا</p><p>[07:49] لم يكن أسرع بثلاث مرات بشكل فوري. إنه</p><p>[07:52] قادم. إنه فقط ليس متوفراً في كل مكان بعد</p><p>[07:54] . أفضل إخبارك بذلك بوضوح بدلاً من</p><p>[07:56] المبالغة في الترويج لشيء ما ثم تصاب</p><p>[07:58] بخيبة أمل لاحقاً. توقف للحظة الآن، وفكر</p><p>[08:00] في المسار الذي تتجه إليه الأمور. منذ عام</p><p>[08:03] أو عامين، كان قيام وكيل ذكاء اصطناعي</p><p>[08:06] بالتحكم في حاسوب بمفرده أشبه بخدعة</p><p>[08:08] ترفيهية. بطيء، ومتعثر، ومجرد عرض توضيحي</p><p>[08:12] في الغالب. نحن نرى الآن هذه الوكلاء تصبح</p><p>[08:15] أسرع وأرخص وأكثر أماناً في الاستخدام، كل</p><p>[08:18] ذلك في نفس الوقت وخلال بضعة أسابيع فقط.</p><p>[08:21] تلك هي القصة الحقيقية هنا. الأمر لا</p><p>[08:23] يتعلق بتحديث مبهر واحد. بل يتعلق بالنمط</p><p>[08:26] المتكرر. كل بضعة أشهر، تصبح هذه الوكلاء</p><p>[08:30] أكثر فائدة وموثوقية، وأقرب إلى شيء يمكنك</p><p>[08:33] بالفعل تكليفه بمهام حقيقية. إذا كنت</p><p>[08:36] مبرمجاً، فقد يعني هذا اختباراً أسرع</p><p>[08:39] وبناءً أسرع للبرمجيات. وإذا لم تكن</p><p>[08:41] مبرمجاً، فهذا يعني أنه يمكنك إسناد</p><p>[08:44] الأبحاث، وإدخال البيانات، والتقارير،</p><p>[08:47] والمهام الحاسوبية المتكررة إلى وكيل بدأ</p><p>[08:50] يتقنها بالفعل. هناك فرصة متاحة الآن،</p><p>[08:53] ومعظم أصحاب الأعمال لم يلاحظوها بعد.</p><p>[08:56] أولئك الذين يتعلمون تشغيل أدوات مثل &quot;</p><p>[08:58] هيرميس&quot; اليوم سيكونون متقدمين بأميال على</p><p>[09:01] الآخرين خلال أشهر، بمجرد أن يصبح هذا</p><p>[09:03] الأمر معروفاً للجميع. هذه الفرصة لن تظل</p><p>[09:06] متاحة إلى الأبد. داخل &quot;AI Profit</p><p>[09:08] Boardroom&quot;، نقدم دروساً يومية حول أدوات</p><p>[09:11] كهذه، وأربع جلسات تدريبية مباشرة كل</p><p>[09:14] أسبوع، ومكتبة شاملة للأوامر البرمجية،</p><p>[09:17] وخريطة للأعضاء لتتمكن من التواصل مع</p><p>[09:20] أشخاص يبنون بنفس أسلوبك بالقرب منك.</p><p>[09:23] الرابط في الوصف أو قم بزيارة</p><p>[09:26] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="433-Apple-Music-是什麼-iCloud-附的精選夠用嗎-方案價格怎麼選.html">← Apple Music 是什麼？iCloud+ 附的精選夠用</a><a href="435-Claude-免费版升级-Sonnet-5-6-实测-谷歌邮箱直登-写工具读图出-PPT.html">Claude 免费版升级 Sonnet 5.6 实测：谷歌邮 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
