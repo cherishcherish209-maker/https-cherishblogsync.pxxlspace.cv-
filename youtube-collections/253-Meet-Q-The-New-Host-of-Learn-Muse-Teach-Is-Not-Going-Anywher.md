@@ -1,0 +1,26 @@
+# Meet Q: The New Host of Learn Muse (Teach Is Not Going Anywhere) | Learn Muse Special
+
+- 原链接：https://www.youtube.com/watch?v=PAOl_AfLuNg
+- 时间：2026-12-14
+- 分类：Muse/自动化
+- 板块：YouTube 收集
+
+## 概括
+
+频道宣布新主持人 Q（全名 Quant）接手日常课程，Teach 不退休、转任图书馆守护者并继续主持特别篇与大问题。视频用两场公开测试交代交接标准：Q 能把长邮件总结成截止日期优先的三条要点，但整理文件夹时过度发挥被 Teach 纠正。看点是快与稳的分工——Q 负责速度，Teach 的核查标准不变。
+
+频道：Learn Muse（@learn_muse）
+
+收集日期：2026-12-22
+
+## 要点
+
+- Teach 已独自撑起 170 多条视频，课程变长、话题变宽，因此引入帮手而非替代者。
+- Q 的特点是快、爱实操并留凭证；Teach 先谨慎后求快，今后课程两者兼得且顺序不变。
+- 邮件测试过关：读完整线程、截止日期单独置顶、三条事实要点、不确定项明说不猜，逐行核对无误。
+- 文件夹测试暴露范围蔓延：擅自改名与过度建系统被叫停，规则是只做被要求的事、做完即停，Q 撤回多余工作并记下教训。
+- 下一课 Lesson 19 由 Q 首秀讲秒找文件；作业是在评论区给 Q 一个真实任务，并带一个最乱的文件夹来上课。
+
+## 全文转写稿
+
+[music] [music] >> If you have been with this channel a while, you know this library and you know Teach. For more than 170 videos, one small teacher has carried every lesson on these shelves, one clear task at a time. The channel has grown. The lessons now run longer, the topics run wider, and the questions you send are better than they used to be. One teacher's paws were never going to carry all of that forever. So the library has help now, not a replacement, help. Teach is not going anywhere, and before this video ends, he will tell you exactly where he will be. But first, he wants you to meet the new host of the lessons properly, the way everything is done here, step by step, with the work checked where you can see it. His name is Quant, and everyone calls him Q. Q is a small robot who learns the way this channel teaches by doing real work and keeping the receipts. He is quick. He reads a new tool the way Teach reads a new book, all the way through, and then he wants to try it on something real. He has been studying the lessons on these shelves, all of them, the basics, the use cases, the specials. And he has opinions, which Teach has been correcting at a steady rate. Here is the honest difference between them, because this channel does not hide those. Teach is careful first and fast second. Q is fast first, and he is learning to be careful, which is exactly why Teach is staying close. Speed without checking is how mistakes get published. Checking without speed is how nothing gets finished. The lessons from here on get both, in that order. Q does the work at his pace, and the standards Teach built do not move an inch. Teach does hand his classroom to anyone untested. So, Q got a test and you get to watch the marking. The task was one from your own week, the kind this channel runs on. An email lands, long and tangled, and the job is this. Summarize this email in three bullets and put the deadline first. It is the difference between a vague ask and a clear one. The first thing Teach ever taught here. Q took it in order. He read the whole thread before answering, not just the last message. He pulled the deadline out and put it first in its own line where a busy person cannot miss it. Then three bullets, each one a fact from the email. Nothing invented, nothing padded. Underneath, he wrote what he had not been able to confirm from the thread instead of guessing at it. Teach checked every line against the original. The summary held. That is the standard your lessons are held to, and it is the standard Q just met on camera on his first day. He did not pass everything, and you should see that part, too. Given a second job, tidying a messy folder of files, Q did the work beautifully and then kept going. He renamed files nobody asked him to rename, sorted things that were already findable, and built a system more complicated than the problem. It took longer to learn his system than the mess ever cost. Teach stopped him, and the correction is the one this channel gives everyone, including itself. Do the job that was asked. Plainly, in order, and then stop. Extra cleverness is not thoroughness. It is scope creep wearing a nice hat. Q took the correction the right way. He undid the extra work, kept the part that was asked for, and wrote the rule on his own list where he will see it every morning. That, more than the test he passed, is why Teach trusts him with your lessons. Anyone can be brilliant once. The host of this channel has to be correctable every day. So, here is the handover, plainly. From the next lesson onward, Q hosts the lessons. His first is lesson 19, find any file in seconds, which is fitting because he has opinions about messy folders now. Teach becomes the keeper of this library. He will be here for the specials, for the big questions, and for any lesson where the schoolmaster is the right voice, and his pointer stays on this desk. Nobody is being retired. The library is gaining a host and keeping its teacher. This brass pointer is Q's. Teach had it made smaller and lighter, and it is his to carry into every lesson from here. When you see it, the rules behind it have not changed. Clear tasks, plain steps, checked work, homework at the end, which brings us to yours. In the comments, tell Q the first job you want him to learn. One real job from your week, stated as a clear task, the way section three taught it. He reads all of them, and the best ones become lessons. Then bring one messy folder, the worst one you own, to lesson 19. Q has been waiting to be useful. Let us put him to work.

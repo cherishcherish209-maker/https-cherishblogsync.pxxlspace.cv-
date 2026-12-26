@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini Is a Personal Agent Now. Muse Has Company. | Learn Muse Special · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Gemini Is a Personal Agent Now. Muse Has Company. | Learn Muse Special</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-15</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/qZFzo2GNr3s" title="Gemini Is a Personal Agent Now. Muse Has Company. | Learn Muse Special" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=qZFzo2GNr3s" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍 Google 新推出的 Gemini agent：从答问助手升级为可主动跟进日程、邮件和待办、跨 Google 应用办事的个人智能体，并与 Muse 对比。核心看点是主动性、Gmail/日历/Drive 等主场优势、Gemini Live 语音委派，以及审批、进度可见和隐私控制等信任设计。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>Gemini 应用新增 agent 标签页和一条持续对话，晨间问题、午间差事和晚间计划都在同一线程，先在美国、加拿大、澳大利亚和韩国等个人账号免费推出，原有专注聊天保留。</li>
+<li>主动性是卖点：早晨给出优先级、日程冲突和收件箱/日历要点，白天只在未付账单、双重预订、紧急邮件或未完成预订等值得打扰时提醒，判断标准可用平实语言调整。</li>
+<li>主场优势在 Google 生态：Personal Intelligence 跨 Gmail、日历、Drive、Photos 工作，可经许可通过密码管理器登录、监控优惠并用 Google Pay 结账、打电话给商家比价预约，Android 还可连接 Google Messages。</li>
+<li>Gemini Live 由 Gemini 4 Live 驱动，70 多种语言免费推出，可边说边拍边委派，把货架变愿望清单、库存写入 Sheet、对比存入文档，挂断后继续完成并通知。</li>
+<li>信任控制包括活动视图实时进度、可随时接管、发送或购买前确认、后台在 Google Cloud 硬件隔离虚拟机运行及历史/已连接应用分开控制；与 Muse 的差别在于 Muse 在消息与社交一侧，Gemini 在邮件日历文档一侧。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8215 字</span></summary><div class="transcript"><p>Learn Muse. Today, Google promoted Gemini. Not a new model number to memorize, not a benchmark chart, a promotion from the assistant that answers your questions to an agent that runs your errands, watches your calendar while you sleep, and speaks up on its own when something needs you. It is called the new Gemini agent. It started rolling out today and it is free. This is a Muse channel and we cover Muse. So, why are we here? Because the personal agent era just stopped being a one company story. And if you build your routines on an agent, and that is what this channel teaches, you need to see the whole board. Stay with me. What Google shipped today is genuinely good. Some of it is genuinely worth a hard look. And the comparison tells you a lot about where your own agent is strong and where it is exposed. Here is what arrived from Google&#x27;s own announcement.</p><p>The Gemini app now has a new agent tab and inside it, one continuous conversation, not a pile of separate chats you have to manage. One ongoing thread that remembers where you left off, where a quick question in the morning, an errand at lunch, and a plan in the evening all live together. You can ask what time a museum opens, hand off getting the tickets, and move on with your day while the work happens behind the scenes. It is rolling out starting today in the United States, Canada, Australia, and South Korea on Android, iOS, the web, Mac OS, and Windows for personal Google accounts at no cost. More countries come early next year. Your regular focus chats are not going away. Google is clear that the deep work threads stay right where they were. The agent is a new room in the house, not a remodel of the whole house. The word Google keeps using is proactive, and this is the part worth slowing down for. Every morning, the agent opens your thread with a tailored rundown.</p><p>Your top priorities, schedule clashes, and the key updates from your inbox and calendar pulled together before you ask. Then, through the day, it is designed to stay quiet unless something is worth the interruption. Google&#x27;s own examples, flagging an unpaid invoice before a late fee hits, catching a double booking. Surfacing an urgent email that needs a reply. Noticing the unfinished errand like the rental car you still have not booked for a hotel stay that is already on your calendar. And if it&#x27;s judgment about what counts as urgent does not match yours, you tell it in plain language and it adjusts. An assistant that only answers is a tool. An assistant that watches the board and taps your shoulder at the right moment is something else. That is the bet Google is making, and it is the same bet this channel has been teaching you to make with Muse. The value is not the answer, it is the follow through.</p><p>An agent is only as useful as what it can reach, and this is where Google&#x27;s home field advantage shows. Your Gmail, calendar, Drive, and Photos already live under one Google roof, so there is no complicated setup. Through what Google calls personal intelligence, the agent connects information across the Google apps you choose, and it works across them. Deadlines and household emails pulled onto your calendar, draft replies staged in Gmail, products and prices researched across the web without you juggling tabs. When an errand hits a login screen, with your permission, it can sign in through Google Password Manager without exposing your passwords and finish the job on its own. It can monitor a product for a deal and check out with Google Pay when a promo lands and Google says check out on eligible products will soon run on its universal commerce protocol. With your card rewards intact and receipts tracked in Wallet.</p><p>It can call businesses for you, comparing quotes from repair shops, checking whether a store has something in stock, booking a service appointment, then dropping a short summary in your chat. And rolling out in beta on Android, you can connect Google Messages so it can catch you up on your texts and help draft and send replies with your message history staying private to you. The second half of the announcement is about voice. Gemini Live, Google&#x27;s talk it through mode, got new agentic abilities today, powered by a new model Google calls Gemini 4 Live, rolling out free on Android and iOS in more than 70 languages. The change is simple to say and large in practice. You can now talk, show, and hand off in the same conversation. Point your camera at a store shelf and turn what you see into a holiday wish list. Scan a shelf of storage bins and have the inventory land in a Google Sheet. Compare products on screen and have the comparison saved to a doc.</p><p>Rattle off three errands in one breath, change your mind mid-sentence, and the work keeps moving in parallel across your apps and the web. And when you hang up or lock your phone or walk into a meeting, it keeps finishing what you started and notifies you when the draft, the sheet, or the research is ready to review. Voice used to be the fastest way to ask. Google is making it the fastest way to delegate. Handing an agent your inbox, your calendar, and your checkout only works if the controls are real. So let us look at what Google built. Because this is the part to compare against any agent, including Muse. You can watch live progress in an activity view and jump in to take over the screen yourself at any point. Important actions like sending a message or completing a purchase, pause for your confirmation, a quick voice approval or a single tap. The background web work does not run loose on your machine. It runs inside dedicated hardware-isolated virtual machines on Google Cloud.</p><p>And updated privacy controls give you separate say over your history and your connected apps. None of that makes the trust question disappear. An agent that can sign in as you and spend as you deserves your skepticism, and we will keep ours. But the design tells you Google knows exactly where the fear lives and built the approval step into the center of the product instead of bolting it on. Now, the honest comparison, because that is what you come here for. TechCrunch framed today&#x27;s launch as Google&#x27;s agent taking on Muse, and they are not wrong. Look at the shape of it. Muse lives where your social life and your messages live, inside Meta&#x27;s apps. Gemini now lives where your email, your calendar, your documents, and your photos live, inside Google&#x27;s. Neither agent sees your whole life. Each one sees the half its company already hosts. So, the question of the agent era is not really which assistant is smartest.</p><p>It is which house your day already lives in and what it costs you when the agent you chose cannot see the room where a task lives. There is a second race inside this one, and if you watched our Walmart special, you have seen it. The shopping rails. Walmart opened its shelves to Muse through its own gateway. Google is building checkout into Gemini through its universal commerce protocol. The agents are becoming the storefronts and the stores are choosing which agents get a key. What should a Muse user do with today&#x27;s news? Nothing dramatic. Note where Gemini is genuinely ahead. It wakes up proactive. It reaches the productivity apps most workdays actually run on, and it is free at a scale nobody else is matching today. Note your muse habits still hold. The agent that lives in your messages is the one that hears about your life first. And hold both companies to the same standard this channel always uses. Approvals before actions, progress you can watch, and work you can check.</p><p>Your homework tonight is a comparison you can run in 15 minutes, whichever agent you use. Take one real errand from your actual week, something small and safe, and hand it to your agent with the approvals turned on. Then write down three things: where it asked you before acting, where it went ahead on its own, and where it stalled or guessed. That little audit tells you more about whether an agent is ready for your life than any launch post, including this one. Tell us in the comments which errand you handed off and what your three notes say. The best ones will shape a future lesson on putting an agent on a leash you actually trust.</p></div></details>
+</article>
+<div class="pager"><a href="256-Muse-Can-Shop-Walmart-Now-Amazon-Said-No-Learn-Muse-Special.html">← Muse Can Shop Walmart Now. Ama</a><a href="258-Turn-Messages-Into-a-To-Do-List-Muse-Use-Cases-Lesson-20.html">Turn Messages Into a To Do Lis →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
