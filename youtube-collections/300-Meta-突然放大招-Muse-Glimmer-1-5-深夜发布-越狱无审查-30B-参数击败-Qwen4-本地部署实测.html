@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meta 突然放大招！Muse Glimmer 1.5 深夜发布，越狱无审查！30B 参数击败 Qwen4？本地部署实测来了！| 零度解说 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Meta 突然放大招！Muse Glimmer 1.5 深夜发布，越狱无审查！30B 参数击败 Qwen4？本地部署实测来了！| 零度解说</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-20</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/O3HlR8s3Gco" title="Meta 突然放大招！Muse Glimmer 1.5 深夜发布，越狱无审查！30B 参数击败 Qwen4？本地部署实测来了！| 零度解说" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=O3HlR8s3Gco" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>零度解说实测 Meta 深夜发布的开源模型 Muse Glimmer 1.5 30B 及其无审查越狱版，称其在 17 项基准中 16 项击败 Qwen 35B A3B，且可在消费级 GPU 上本地运行。视频完整演示了用 Locmodel 本地部署量化模型，并通过 3D 火山喷发、图片反推提示词、鹈鹕骑行山地动画和 Agent 复刻千千静听等测试，认为其编程、视觉与智能体能力表现突出，但不同场景下与 Qwen 各有优劣。</p>
+<p>频道：零度解说（@lingdujieshuo）</p>
+<p>收集日期：2026-12-20</p>
+<h2>要点</h2>
+<ul>
+<li>视频称 Muse Glimmer 1.5 30B 在 17 项基准测试中 16 项胜过 Qwen 35B A3B，包括全部编程与智能体基准；无审查越狱版相关评分仍为 87.7%，拒答从 949 次降到 5 次。</li>
+<li>本地部署：按显存选择 Q3–Q8 量化版本（如 12GB 显存可选 Q4，作者 24GB 显存下载约 15.7GB 的 Q4 版），需要看图功能时另下约 3.85GB 的 mmproj 视觉模型；不用视觉时关闭可省显存、提速。</li>
+<li>部署工具用 Locmodel：更新 llama.cpp 推理引擎后导入本地 GGUF 模型，可设置上下文长度、思考模式与 API 调用，局域网内其他设备也能调用。</li>
+<li>同提示词对比 Three.js 3D 火山喷发场景，作者认为 Muse Glimmer 的岩浆、蒸汽、光影与运镜细节明显优于 Qwen 35B A3B Q4 版，但也指出另一组对比中 Qwen 效果更好，需按场景具体分析。</li>
+<li>视觉测试可为三张图片反推生成提示词并生成高度相似的图片；复杂编程测试中约 17 分钟生成可交互的鹈鹕骑行山地公路小游戏，Agent 测试约 36 分钟近乎一比一复刻千千静听音乐播放器并可导入本地音乐播放。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4128 字</span></summary><div class="transcript"><p>（说明：该视频在 YouTube 上无官方字幕与自动字幕，以下为基于视频音频的语音识别转写整理，专有名词已按视频标题与简介校正。）</p><p>大家好，这里是零度解说。就在刚刚，Meta 突然放大招，深夜发布了最新的开源模型 Muse Glimmer 1.5 30B。这可能是目前 30B 参数以内最强的开源模型了。看到没有，在 17 项基准测试中，它有 16 项击败了最新的 Qwen 35B A3B 模型，包括所有的编程和智能体基准测试。最关键的是，本地部署门槛进一步降低，目前可以在 Windows、Mac 上简单使用，一款消费级的 GPU 就可以本地运行它。而且无审查的越狱模型已经同步发布，在单张 RTX 3060 上就能运行 Muse Glimmer 1.5 30B 模型，而且几乎没有掉分，相关评分还是 87.7%，拒答从 949 次降到 5 次。无论是用来写代码，还是跑 Agent 智能体，都是非常爽的，因为不用花一分钱，不需要 token，没有风控，在本地电脑上想干啥就干啥，没有任何限制。接下来就来本地部署测试，看它效果到底如何。</p><p>在开始之前，首先我们需要打开这篇文章，链接会放到视频下方。打开以后就可以下载上面所需的全部资料，包括越狱模型下载、本地部署工具、相关提示词等等。首先第一步，我们需要把这款开源越狱的 Muse Glimmer 1.5 30B 模型下载下来。上面第一个是官方版的，第二个是越狱的，第三个是其他量化模型。我们直接拿越狱模型来做测试。打开以后看到没有，它里面有多个量化模型，像 Q3、Q4、Q5、Q6、Q8 都是有的。那么这里该怎么选择呢？需要根据显存大小来选择：比如你的显存是 12GB，那么可以选择 Q4 量化版本；如果内存比较大，可以使用更大的模型，到时候可以通过内存加载。同时还需要注意另外一个点：因为它是一个多模态模型，下面还有一个视觉模型，总共 3.8GB 左右，这个大小也要计算进去。我的显存是 24GB，所以可以选择 Q4 量化版本或者 Q5 都可以；如果不在意速度，使用 Q6、Q8 也可以，到时候可以通过内存来加载。我先下载 Q4 量化版本，放在桌面上，总共 15.7GB 左右，我通过 TDM Fast 多线程下载器下载。</p><p>下载完成以后返回。如果你需要看图功能，也就是图片识别功能，那么需要把多模态视觉模型下载下来，就是 mmproj 开头的那个。上面有两个，一个是 BF16 的，第二个是 F16 的。如何选择？如果想兼容性更好，首选第一个 BF16 的，总共 3.85GB 左右，同样放在桌面上，通过 TDM Fast 多线程下载器下载。它下载大模型速度非常快，不仅可以下载大文件，还可以下载几乎所有主流视频平台只要在网页里播放的视频，一键下载，非常方便，下载链接会放到视频下方。</p><p>全部下载完成以后，你可以把这两个模型放到同一个文件夹里，先新建一个文件夹，重命名一下，把这两个模型放进去。这个文件夹可以放到任何目录，我为了方便放在桌面上，你也可以放到 C 盘、D 盘或者其他盘。下载好越狱的开源模型以后，返回文章，执行第二步：下载本地模型加载工具。一键部署开源模型的工具非常多，比如 llama.cpp、Ollama，或者选择我们今天使用的 Locmodel。先打开下载，目前最新版本是 V3.8.5，它支持视觉模型分别加载；如果你不需要看图功能，可以把视觉模型关闭，这样编码速度会更快，因为关闭以后可以节省显存。先把最新版本下载下来，同样放到桌面上，下载好以后安装一下；如果你之前安装过旧版本，同样覆盖安装，默认设置就可以了。</p><p>启动以后，如果是第一次安装，需要根据提示把推理引擎安装一下，它支持 N 卡、A 卡、I 卡，Mac 系统也是可以的；如果之前安装过旧版本，同样升级一下。在设置里打开第三方推理引擎，把开源的 llama.cpp 推理引擎更新到最新版本。更新以后，上方的外观可以自由选择，比如浅色或其他，根据需要切换。接下来把刚才下载好的开源越狱模型载入进去：左上方有一个「模型」选项，打开以后上方有「导入本地 GGUF 格式的模型」，打开后找到刚才下载好的模型，我放在桌面上，把主模型选进去，打开，它就会加载进去，这是一个多模态模型。导入完成以后，上方有个「运行」。到这一步要注意：如果你不需要看图功能，建议把这个功能关闭，这样可以省下显存，速度更快；当然如果你需要模型识别图片，可以把它打开，自由切换。我先关闭。右侧有上下文长度，最高可以设置到 100 万，但硬件必须支持才行，一般新手默认就可以了。下方思考模式关闭或者开启都可以自由选择。推理加速建议选第一个，通过 GPU 加速速度会更快。其实这里它已经自动帮你优化好了，不需要额外设置。下方还有开启 API 调用，如果你需要在其他设备调用模型，可以把 API 打开，打开以后可以在手机或其他设备上通过局域网调用这个模型；如果不需要可以关闭。最后点击启动模型，启动以后点击开始对话。</p><p>现在来测试一下：让它用 Three.js 通过 CDN 加载，编写一个高质量且逼真的 3D 火山喷发场景。输入提示词以后发送，一会儿看它制作出来的效果怎么样。同时我会使用相同的提示词，在 Qwen 35B A3B Q4 量化模型上进行同样的测试，看两者做出的效果谁更好。大家先猜一猜谁会更胜一筹。代码生成过程快速跳过。几分钟以后它完成了，先看效果。点击运行预览，这是它一次性搞定的，最大化看一下，效果还是可以的：火山正在喷发，炽热的岩浆从火山口喷涌而出，沿着漆黑的山体向下流淌，最后直接涌入大海。细节感还是可以的，像火山灰柱内部还有橙色的闪烁效果，岩浆入海以后还会产生大量的高温蒸汽，海面上也能看到岩浆映射出来的橙色光影，同时它还加入了粒子特效以及电影级的自动运镜效果。</p><p>接下来用相同提示词让 Qwen 35B A3B 模型也来挑战一下，看它能不能达到刚才的效果。它完成了，打开看一下：非常明显，对比刚才的 Muse Glimmer 1.5，差距还是非常大的。首先画面的细节感明显减少，熔岩的质感、火山喷发的层次感，以及岩浆入海时的蒸汽和光影几乎都没有，尤其在一些复杂动态细节上表现稍微差一些。要知道 Qwen 35B A3B 模型 Q4 量化版大小是 30 多 GB，比 Muse Glimmer 1.5 模型大一两倍，国产模型还得加油。再看一个别人测试的对比：左边是 Muse Glimmer 1.5 30B 生成的效果，右边是 Qwen 35B A3B Q4 量化模型，最终效果很明显 Muse Glimmer 的效果会更好一点；但在另一组里 Muse Glimmer 1.5 做出的效果就没有 Qwen 35B A3B 那么好了。所以具体情况要具体分析，在不同的场景下两者各有优点。</p><p>现在测试它的视觉多模态能力。我先上传三张图片，因为刚才关闭了视觉模型，要先把它打开，然后问它看到了什么，并让它提供这些图片的生成提示词。大家看，它立马就可以搞定，分别提供这三张图片的生成提示词。我用它提供的信息来生成类似图片：左侧有一个画图功能，打开以后把提示词填进去生成。生成这种图片速度非常快，因为我是 24GB 显存，大概只需要 10 秒就可以搞定。生成完成以后打开看一下，无论风格还是人物都非常相似。再试另外一个，复制提示词进去生成图片，大家看都是 OK 的，它反推出的提示词非常精准，生成的图片跟原图片非常相像，这确实可以。</p><p>接下来测试这个模型的复杂编程和动画生成能力。这次还是选择大家比较熟悉的鹈鹕骑自行车，不过这次增加难度：不再让鹈鹕简单在平地上骑车，而是让它骑着自行车环绕一座风景优美的大山，沿着蜿蜒曲折的山间公路一路前进，不仅要有精美的鹈鹕角色、自行车结构，以及上下坡时不同的运动状态。这次要求可不低，看看 Muse Glimmer 1.5 能不能一次性搞定。过了 17 分钟以后它生成完成了，打开看效果：整个山地场景相当丰富，鹈鹕骑着自行车在山间公路上前行，同时我们可以自由控制让鹈鹕在山间公路上前进。这边还有山地的森林、山脉和湖泊，整体环境氛围还是可以的。仔细看鹈鹕本身，长嘴、大喉囊这些标志性特征都还原出来了；自行车双轮在交替踩踏，整个骑行动作看起来比较连贯。再控制它转弯、加速，看看实际交互效果：没问题，尤其是镜头跟随效果，能够随着鹈鹕的移动切换观察角度，让整个场景看起来更有游戏感觉。当然也要看看细节瑕疵，比如鹈鹕和自行车有没有穿模、转弯时动作是否自然、各种交互功能能否正常工作，几乎都没什么问题。总的来说，它已经不只是生成一段简单动画了，而是让模型编写代码，做出一个包括山地场景、角色动画和交互控制的小游戏。对于一个开源模型来说，这样的表现非常不错。</p><p>但我们再切换一个其他尺寸的模型：左上方模型里搜索 Hugging Face，搜索模型名称，里面都是这个模型的不同量化版，第一个是官方原版，第二个是量化模型，第三个是无审查的越狱模型。打开以后里面有多个版本，比如 Q5 量化版本，我把它下载下来，运行切换过去。切换以后上方有一个 Agent。现在来一个更接近实战的测试：通过 Agent 调用这个本地开源模型，让它帮我制作一个音乐播放器。先选择工作区域，新建一个工作文件夹，命名好以后选择它，输入要求：让它复刻以前的千千静听音乐播放器。发送以后，一会儿看它最终做出来的效果怎么样。这个过程比较久，可能需要半个多小时，我快速跳过。过了将近 36 分钟它完成了，大家看这个界面，就是非常经典的千千静听音乐播放器，几乎是一比一还原了。下面还可以导入本地音乐，我来试一下，可以的，播放试一下，没问题。它几乎一比一复刻了千千静听音乐播放器，效果非常不错。</p><p>再测试另外一个：让它制作一个精美的自动化智能工厂动画。完成以后点击运行预览看一下，可以哦，放大看一下，这样一个提示词就可以生成我们需要的动画，用途非常广。更多有趣好玩的大家可以自己去尝试。今天视频所用的全部资料和下载链接，我都分享在视频下方的播放列表里了。</p></div></details>
+</article>
+<div class="pager"><a href="299-9美元包年-十二月白菜价包年VPS超高性价比VPS云服务器超高性价比VPS特价黑五包年仅需美国高速VPS2026年十二月.html">← 【🔥9美元包年】十二月白菜价包年VPS超高性价比VPS云服务</a><a href="301-无审查大模型有多猛-我让它和-GPT-同题写小说-再让它自己写爬虫-TMS-本地部署教程.html">无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

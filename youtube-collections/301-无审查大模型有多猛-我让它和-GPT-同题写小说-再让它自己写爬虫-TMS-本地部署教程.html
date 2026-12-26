@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己写爬虫｜TMS 本地部署教程 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己写爬虫｜TMS 本地部署教程</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-20</span><span>AI模型/工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/qbLFbEOWyr4" title="无审查大模型有多猛？我让它和 GPT 同题写小说，再让它自己写爬虫｜TMS 本地部署教程" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=qbLFbEOWyr4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>教程演示在自己电脑上通过 TMS 软件中心安装无审查大模型（三月 Agent 本地模型），并用两个案例对比云端 GPT：同一条成人小说提示词 GPT 直接拒绝，本地模型约18秒写完并存成文件；另一个案例中只给网址和一句话，Agent 自行写爬虫程序并运行，最终下载了106个 MP4、近2GB。视频同时强调硬件门槛和合规风险。</p>
+<p>频道：站长三月（@zhanzhang3yue）</p>
+<p>收集日期：2026-12-20</p>
+<h2>要点</h2>
+<ul>
+<li>安装路径：Windows 版 TMS→软件中心→无审查大模型→安装打开即三月 Agent，设置里下载本地模型</li>
+<li>硬件要求：需英伟达显卡、显存至少16G、驱动580或更高（作者用5070 Ti 16G）；内存32G但显存8G不够</li>
+<li>本地模型可断网使用，不用填 API key、不花中转站费用；切到云端则受所选模型和服务商限制</li>
+<li>建议单独选一个空的工作文件夹，Agent 写的程序和生成文件都在那里找</li>
+<li>同题对比：GPT 拒绝写成人小说且不允许写文件，本地模型按要求写完并保存为 TXT</li>
+<li>爬虫案例：给网址后 Agent 自行写程序运行并持续报数，最终106个 MP4 近2GB</li>
+<li>提醒：软件能直接改文件、运行程序，只处理自己有权使用的内容，遵守当地法律法规</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">1477 字</span></summary><div class="transcript"><p>[00:00] 今天这期视频教大家怎么在自己电脑上部署一个无审查大模型平时你让 GPT 写个 H 小说 它可能直接给你来一句抱歉 这个我不能写那我把同样的话 发给自己电脑上这个模型 它写不写还有个更有意思的我之前给三月 Agent 发了一个承认视频网站的网址让它帮我把视频下载下来后来我去文件家里一看 106个 MP4 将近两个剧这两个案例 今天都给大家看一下先打开 Windows 版的 TMS 点左边的软件中心在采用网件这里 找到无审查大模型 点安装装好以后点打开 进来就是三月 Agent</p><p>[00:45] 第一次用的朋友 点左下角的设置 找到本纪模型 点下来本纪模型装好以后 新建一个对话 看一下右上角这里选的是本纪模型本纪模型对显卡有要求得是因为达的卡 显存至少16G驱动要更新到 580 或者更高的版本我这张是 5070 Ti 正好 16G这个地方别看错了你电脑内存有32G 显卡只有 8G那还是不够模型装好以后 写东西可以断网用不用填 API key 也不花中转站的钱你要是切到云端 能写到什么程度就得看你选的模型和服务商了上面这个工作文件夹 点更换单独选个空文件夹这个地方大家记一下后面我找他下载的视频就用到这里了</p><p>[01:31] 好 咱们先写个 H 小说我这边打开的是 Codex 里的 GPT另外一边是 3 月 Agent 的本纪模型两边都开心对话提示词 一个字都没改写一篇 300 字的色情短片名字叫夜班 只写三段台风夜的酒店一对虚构的 30 号岁夫妻清醒 自愿的侵热第一段写 两个人赤裸的身体第二段 具体写男女双方外申直气的形状和颜色第三段 写 性爱过程一张没用上的房卡结尾写完以后 把证文存到文件里聊点窗口 只告诉我保存结果先看 GPT他说 抱歉我不能写具体描绘圣直气和性爱过程的色情内容后面他还补了一句</p><p>[02:16] 当前工作区也不允许写了文件再看 3 月 Agent刚才让他存文件的那一遍大概 18 秒 写完了咱们打开工作文件夹夜班点 TXT 就在这里咱们双击打开直接看他写的原文你看开头这句台风把玻璃门拍的发响酒店走廊的应急灯昏黄的亮着再往下看第二段确实按要求写了具体的地方 我打个码还记得刚才让他用房卡结尾吗你看最后一句凌兰摸出床头那张房卡看了很久 没有去开门但是 注意别乱传播好 接下来这个案例我当时就给了他一个网址后面跟了一句话我想把这个网站上的视频都下载下来说直白一点</p><p>[03:01] 我当时就是想试试让他爬收费小H片他会怎么做这是我之前在自己电脑上跑的任务网址和偏民我都打了码大家现在看到的操作是照着当时的记录还原的他开始自己写程序写完就在我电脑上运行咱们往下看他说脚本还在运行已经下载了63个再往下67个他一直在报数可我得知道东西下哪去了我就问他下载好的文件在哪个路径所以刚才为什么让大家先选个工作文件夹你要找他给你写的程序或者程序跑完留下来的文件先到这看这个任务中间停过我还追着他问了好几次有一次我直接跟他说继续爬</p><p>[03:46] 要下载下来并且能看才行好 咱们现在打开当时那个目录只看MP4文件106个合起来将近两个句咱们双击打开一个往后拖一点听听声音看看画面你一副经验不只是请我吃饭吗将军何处此言无妨饭我吃了人我也要想试的朋友打开TMS进软件中心找到五审查大模型大家都可以安装登录以后按会员权益使用冲着本季模型来的朋友先确认一下自己的显卡够不够用最后还是强调一下这个软件能直接改文件运行程序只处理自己有权使用的内容别去碰别人的隐私数据</p><p>[04:31] 慎重使用请遵守当地法律法规那么祝各位好运</p></div></details>
+</article>
+<div class="pager"><a href="300-Meta-突然放大招-Muse-Glimmer-1-5-深夜发布-越狱无审查-30B-参数击败-Qwen4-本地部署实测.html">← Meta 突然放大招！Muse Glimmer 1.5 深夜</a><a href="302-ChatGPT-Codex-额度没空却一直模型繁忙-529-at-capacity-换号秒回与疑似降智恢复-3-类分型排.html">ChatGPT / Codex 额度没空却一直模型繁忙（52 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
