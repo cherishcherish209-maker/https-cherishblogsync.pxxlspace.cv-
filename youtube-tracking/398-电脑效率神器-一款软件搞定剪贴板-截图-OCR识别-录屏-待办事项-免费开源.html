@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>电脑效率神器！ 一款软件搞定剪贴板、截图、OCR识别、录屏、待办事项，免费开源！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>电脑效率神器！ 一款软件搞定剪贴板、截图、OCR识别、录屏、待办事项，免费开源！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·艾先生软件库</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/p9pHnGIZ-zA" title="电脑效率神器！ 一款软件搞定剪贴板、截图、OCR识别、录屏、待办事项，免费开源！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=p9pHnGIZ-zA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频推荐免费开源的桌面效率工具 PastePlus，支持 Windows 和 macOS，将剪贴板管理、截图标注、OCR识别、录屏、长截图和图片拼图等功能整合在一起。它主打纯本地运行、无需注册账号，适合经常办公、写作、设计、编程或制作视频的用户。</p>
+<h2>要点</h2>
+<ul>
+<li>剪贴板历史可保存文字、图片、链接和文件路径，支持搜索、收藏与快速粘贴</li>
+<li>截图功能包括区域截图标注、长截图、贴图和屏幕取色，OCR可提取图片与屏幕文字并支持中英文翻译</li>
+<li>屏幕录制支持 MP4 和 GIF、系统声音与麦克风混音及自动运镜，还可进行多布局图片拼图</li>
+<li>内置待办事项、二维码生成和多套主题</li>
+<li>免费开源、纯本地运行、无需注册，支持 Windows 10/11（64位）和 macOS 14 及以上</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5000 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（p9pHnGIZ-zA.zh.json3），第1次尝试成功】</p><p>[00:00] 今天要分享的这个工具非常的强大</p><p>[00:03] 它不光是截图啊录屏啊</p><p>[00:05] 还能够长截图</p><p>[00:07] 而且还有待办事项啊</p><p>[00:09] 还有我们所有剪贴板的历史啊</p><p>[00:11] 它都给咱保留</p><p>[00:12] 非常的强</p><p>[00:13] 我们来看一下这个效果啊</p><p>[00:16] 他第一个呢</p><p>[00:17] 就是说他所有的这个剪贴记录呢</p><p>[00:20] 都会在这里留存下来</p><p>[00:22] 而且他是分门别类的</p><p>[00:23] 大家能看见啊</p><p>[00:25] 包括我们还能够把</p><p>[00:26] 一些记录给给收藏起来</p><p>[00:28] 包括还有这个文本的记录</p><p>[00:30] 链接的图片的</p><p>[00:32] 非常的方便</p><p>[00:33] 这是我们剪贴的记录都存在</p><p>[00:36] 然后接下来的功能呢</p><p>[00:37] 它就是这个框选的功能</p><p>[00:39] 大家看这些框选的功能非常的全面啊</p><p>[00:42] 比如说画框的</p><p>[00:44] 然后画箭头的</p><p>[00:46] 等等等等</p><p>[00:47] 包括文字的表格的等等</p><p>[00:49] 所有的功能都有</p><p>[00:50] 这都是最基础的功能</p><p>[00:52] 甚至呢能画这种弧度的线看没有</p><p>[00:55] 非常的漂亮</p><p>[00:56] 这个效果非常的好</p><p>[00:57] 而且呢还能够把这个</p><p>[01:00] 钉到屏幕上</p><p>[01:02] 钉到屏幕上之后呢</p><p>[01:03] 那我们随时呢可以在做其他事情呢</p><p>[01:05] 能够去看</p><p>[01:06] 钉到屏幕上的功能也非常的强</p><p>[01:09] 然后呢还有很多的细节</p><p>[01:11] 这个就逐个呢就不叙说了</p><p>[01:14] 然后我们接下来看下一个功能啊</p><p>[01:16] 也就说我们看见的字啊</p><p>[01:17] 都是能够复制的</p><p>[01:19] 比如说这个示例文字</p><p>[01:20] 它实际上是一张图片</p><p>[01:22] 那么圈选之后呢</p><p>[01:23] 这个图片呢</p><p>[01:24] 就能够给转成文字了</p><p>[01:26] 转成文字之后呢</p><p>[01:27] 它还能有翻译的功能</p><p>[01:28] 我们点击这个</p><p>[01:29] 它就会给翻译过来</p><p>[01:31] 然后随时呢</p><p>[01:31] 还能给它复制译文或复制原文都可以</p><p>[01:36] 同时呢有时候我们做设计呢</p><p>[01:37] 可能要一个颜色呢</p><p>[01:39] 我们要取这个色值</p><p>[01:41] 那么取色值的话呢</p><p>[01:43] 这款软件也支持</p><p>[01:44] 你看我们鼠标滑动到哪里</p><p>[01:46] 它就会给出相应的色值来</p><p>[01:48] 这个也是非常的方便</p><p>[01:50] 我们就不需要把图片呢</p><p>[01:51] 放到这种</p><p>[01:52] Photoshop里啊去取这个设值了</p><p>[01:55] 这一点也是非常的好</p><p>[01:57] 然后这是钉在最前面的功能</p><p>[02:00] 也就是说我们截图截的文字啊图片呐</p><p>[02:03] 都可以给它钉到屏幕上</p><p>[02:05] 刚刚呢我也给大家展示过这个效果</p><p>[02:07] 看是非常强的</p><p>[02:10] 然后接下来功能呢</p><p>[02:11] 就是说是长截图的功能</p><p>[02:13] 比如说这个聊天记录</p><p>[02:15] 我们截到这里</p><p>[02:16] 那我们滚动的话</p><p>[02:18] 看就是这个长截图就都出来了</p><p>[02:22] 然后呢我们要截错了</p><p>[02:23] 还能重来</p><p>[02:24] 这个长截图功能呢</p><p>[02:26] 也非常的强</p><p>[02:27] 也是我们经常要用到的</p><p>[02:30] 然后接下来就是这个录屏的功能</p><p>[02:33] 这一点非常强</p><p>[02:35] 因为截图的工具很多</p><p>[02:36] 但是支持录屏的是非常少的</p><p>[02:39] 而且它这个录录屏的这个</p><p>[02:41] 设置的功能也非常多啊</p><p>[02:42] 大家能看见啊</p><p>[02:43] 我们可以设置啊我们</p><p>[02:45] 取不取系统的声音</p><p>[02:46] 取不取这个麦克风</p><p>[02:48] 包括按键的显示</p><p>[02:49] 包括点击效果的显示</p><p>[02:51] 都可以去设置</p><p>[02:52] 而且最强的呢</p><p>[02:53] 它有一个自动运镜的功能</p><p>[02:55] 这个自动运镜功能开启之后呢</p><p>[02:58] 它会实现一个什么样的效果</p><p>[03:00] 比如说这块区域我们是录屏的</p><p>[03:02] 当我点击这一块的时候</p><p>[03:04] 它自动呢就会把这个局部放大</p><p>[03:06] 然后它再缩回去</p><p>[03:07] 比如说点击这里</p><p>[03:09] 看这个效果非常的酷</p><p>[03:11] 我们在网上看见的</p><p>[03:13] 很多那种炫酷的效果</p><p>[03:15] 实际上都是这个功能来实现的</p><p>[03:17] 也就说我们实现了之后</p><p>[03:19] 那我们的录屏效果就非常的帅气了</p><p>[03:22] 而且呢这个录屏运镜这一块</p><p>[03:24] 我这是自动运镜嘛</p><p>[03:26] 我们还可以把这个镜头啊调一下</p><p>[03:28] 比如说调成近的镜头</p><p>[03:30] 那么它放大的时候就会放得很大</p><p>[03:32] 我们来再试一下效果看</p><p>[03:34] 放得很大了</p><p>[03:35] 如果说远一些</p><p>[03:37] 我们来看一下</p><p>[03:38] 看就比较</p><p>[03:39] 稍微放大一些</p><p>[03:41] 所以说这个效果呢</p><p>[03:42] 都是非常好的</p><p>[03:43] 包括灵敏度呢</p><p>[03:44] 我们能够调整</p><p>[03:45] 同时呢它这个录屏啊</p><p>[03:47] 不光支持录成这个MP4文件的</p><p>[03:50] 还支持啊这个GIF文件</p><p>[03:52] 第一个文件的话就生成这个GIF图了</p><p>[03:54] 那这一点呢也非常好</p><p>[03:56] 就生成一个动态的图片</p><p>[03:58] 这个录屏的功能非常的强</p><p>[04:00] 也是这款软件的一个独有的一个特色</p><p>[04:04] 然后接下来就是还有</p><p>[04:06] 几张图的一个拼图的功能</p><p>[04:08] 也就说我们截了好多图</p><p>[04:10] 那么它支持啊把这个</p><p>[04:11] 图片呢去拼在一起</p><p>[04:13] 比如说这个左侧啊都是我拼的图啊</p><p>[04:16] 大家能看见啊</p><p>[04:17] 这有三张图</p><p>[04:18] 那么拼图之后呢</p><p>[04:19] 我们可以支持这个画布的一个比例</p><p>[04:22] 比如现在比例是1:1</p><p>[04:24] 那我们可以调节成4:39:16</p><p>[04:27] 我们可以随意去调整</p><p>[04:29] 然后同时呢</p><p>[04:30] 这个九宫格呢</p><p>[04:31] 我们可以变成这个四宫格</p><p>[04:33] 三张竖排</p><p>[04:35] 单张都可以</p><p>[04:36] 比如说我调整成九宫格</p><p>[04:38] 变成这样子</p><p>[04:40] 我们可以随意的进行调整</p><p>[04:42] 在点选呢</p><p>[04:42] 就给它删除掉</p><p>[04:44] 非常的方便</p><p>[04:45] 可以随意的进行各种各样的调整</p><p>[04:48] 简直是特别帅了</p><p>[04:51] 也就是说这个软件融合</p><p>[04:52] 的功能简直是太多了</p><p>[04:55] 然后呢它还有一个待办事项</p><p>[04:58] 待办事项是什么意思</p><p>[04:59] 也就是说</p><p>[04:59] 当我们截图截了一个东西</p><p>[05:01] 这个东西是需要我们做的</p><p>[05:03] 我们可以一键呢把它转成待办事项</p><p>[05:05] 那在待办事项里呢</p><p>[05:07] 我们就能够看见啊</p><p>[05:08] 我们哪天要做什么</p><p>[05:11] 我们可以随时呢再记一条待办</p><p>[05:13] 也就是说这款工具连待办的功能呢</p><p>[05:15] 都给集成进来了</p><p>[05:17] 然后呢</p><p>[05:18] 它还提供了很多这个软件的主题啊</p><p>[05:22] 比如说这个是黑色的主题</p><p>[05:24] 然后也支持这个白色的粉色的</p><p>[05:28] 这种像素形式的</p><p>[05:29] 也就说任何的主题都是支持的</p><p>[05:32] 包括这个背包的感觉</p><p>[05:34] 看非常的棒</p><p>[05:37] 各种主题样式</p><p>[05:38] 也就是说适合你这个</p><p>[05:40] 对美啊有要求的人</p><p>[05:42] 这款软件的功能呢</p><p>[05:43] 也非常的多啊</p><p>[05:44] 它还有很多的这种快捷键</p><p>[05:46] 我们随时可以点开啊这个剪切板</p><p>[05:49] 这都是我剪切过的东西</p><p>[05:51] 比如这是剪切的图片呐</p><p>[05:53] 剪切的文本啊</p><p>[05:54] 还有剪切的这个链接啊等等</p><p>[05:57] 也就说非常的方便</p><p>[05:58] 然后呢这个待办事项里呢</p><p>[06:00] 也有我们这个待办事项</p><p>[06:02] 随时在这里</p><p>[06:03] 包括呢我们还有这个二维码</p><p>[06:05] 我们可以把二维码转换成链接</p><p>[06:07] 把链接转换成二维码</p><p>[06:09] 它这功能呢</p><p>[06:09] 都集成到这个里面去了</p><p>[06:13] 然后呢它这一块呢</p><p>[06:14] 有它的这个功能的一个特点啊</p><p>[06:17] 它是原生轻巧</p><p>[06:18] 就是启动的时候呢</p><p>[06:20] 是秒开的</p><p>[06:21] 占的内存呢</p><p>[06:21] 也非常的少</p><p>[06:23] 基本上呢</p><p>[06:23] 不会对电脑呢</p><p>[06:24] 有任何的这个影响</p><p>[06:26] 然后我们所有的剪切呢</p><p>[06:28] 它都是本地存储的</p><p>[06:30] 隐私是优先的</p><p>[06:31] 它不会上传到</p><p>[06:32] 上面去而且呢</p><p>[06:34] 它内存占用非常少</p><p>[06:36] 然后这个是简繁英双语的啊</p><p>[06:39] 双端是一致的</p><p>[06:41] 也就说语言支持的也非常多</p><p>[06:43] 然后文文件的保存位置呢</p><p>[06:45] 它可以随意的进行去设置</p><p>[06:48] 也就是说即使软件删除了</p><p>[06:50] 它这个保存位置的文件呢</p><p>[06:51] 也一直都保留着</p><p>[06:53] 然后我们操作上的音效呢</p><p>[06:55] 也都可以随意的进行设置</p><p>[06:57] 包括呢我们可以把一些剪切的东西啊</p><p>[06:59] 做成这个收藏夹</p><p>[07:01] 那我们把收藏夹的东西呢</p><p>[07:03] 它它会单独独立出来</p><p>[07:05] 会形成一个Markdown的一个文档</p><p>[07:07] 也是非常方便</p><p>[07:09] 然后更新上呢</p><p>[07:10] 它是有这个安全签名的</p><p>[07:12] 也不会出现那种说非法运行等等</p><p>[07:16] 然后它有各种各样的快捷键</p><p>[07:18] 全部都是支持这个自定义的</p><p>[07:20] 另外呢这款软件不需要这个登录啊</p><p>[07:23] 免账号它也是在Git上开源的</p><p>[07:26] 不做任何的这个云端追踪</p><p>[07:28] 在Git Hub上呢也能看见</p><p>[07:30] 而且这款软件呢是</p><p>[07:31] 支持Windows端和苹果端的</p><p>[07:33] 这个也非常的方便</p><p>[07:35] 然后下载前呢</p><p>[07:36] 我们能够看见啊</p><p>[07:38] 这个苹果端呢</p><p>[07:39] 只有3.4兆</p><p>[07:40] 这个Windows端呢</p><p>[07:41] 就是大一点啊 15.3兆</p><p>[07:44] 因为它是原生运行的</p><p>[07:46] 它把整个一些这个模型啊</p><p>[07:48] 都在这里面</p><p>[07:49] 它已经就是说抛弃了这个联网这块</p><p>[07:52] 也就是说能够离线去运行</p><p>[07:54] 剩下的都是一些基础</p><p>[07:56] 的这个技术架构啊</p><p>[07:57] 我就不多说了</p><p>[07:58] 还有一些默认快捷键啊</p><p>[07:59] 我们随意的可以在设置里啊进行更改</p><p>[08:03] 也就说这款软件真的是非常的强大啊</p><p>[08:06] 我建议大家呢都下载下来</p><p>[08:08] 因为我们经常会截屏</p><p>[08:10] 做自媒体的可能还需要录屏</p><p>[08:13] 所以说这款功能真是有</p><p>[08:15] 了它就什么都不需要了</p><p>[08:17] 像我们最常用的都是微信截图啊</p><p>[08:19] 那跟它比起来功能少了非常多</p><p>[08:23] 微信截图有的它都有</p><p>[08:25] 但是比微信截图多的功能也非常的多</p></div></details>
+</article>
+<div class="pager"><a href="397-她回來了-缺一半的老照片AI神還原-連眼神都一模一樣-iMini-Nano-Banana-3實測-EP41.html">← 她回來了！缺一半的老照片AI神還原，連眼神都一模一樣｜iMi</a><a href="399-全网首发-软路由固件安装器-改写固件刷写新方向-全网最简单的固件刷写方案-一键刷写OpenWrt-iStoreOS-im.html">【全网首发】软路由固件安装器，改写固件刷写新方向，全网最简单 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

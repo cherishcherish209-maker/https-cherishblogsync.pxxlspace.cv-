@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谷歌反重力手机版搜不到？下载、登录、远程控制，一次讲清 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>谷歌反重力手机版搜不到？下载、登录、远程控制，一次讲清</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·极客指南</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/9fSh-5ni9hQ" title="谷歌反重力手机版搜不到？下载、登录、远程控制，一次讲清" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=9fSh-5ni9hQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>极客指南介绍刚上线的 Google Antigravity（谷歌反重力）手机原生版，针对搜不到、下载与登录问题，从一次 App Store 中国区网页搜索入手排查。视频分开检查商店地区、系统版本和 Google 账号权限，并讲清 Remote Agents 与 Remote Control 两种远程模式的差别。</p>
+<h2>要点</h2>
+<ul>
+<li>Antigravity 手机原生版据简介称昨天刚上线，附官方安装指南及安卓、iPhone/iPad 下载链接</li>
+<li>搜不到时从 App Store 中国区网页搜索开始排查</li>
+<li>分别检查商店地区、系统版本和 Google 账号权限等要求</li>
+<li>对比说明 Remote Agents 和 Remote Control 的差别，并附远程模式对照链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2347 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 搜谷歌反中立 先别点第一条</p><p>[00:02] 这两个彩册的标志 你能分清吗</p><p>[00:04] 名字里也有反中立 可后面还跟着一个词</p><p>[00:07] 指南 你想装的是工具</p><p>[00:10] 搜出来确实教你用工具的应用</p><p>[00:12] 还有一个问题 装好以后在手机上发个任务</p><p>[00:16] 电脑一合盖 它还会继续干活吗</p><p>[00:19] 大家好 这里是极客指南</p><p>[00:20] 今天从下载 登陆 一路讲到远程控制</p><p>[00:24] 先看苹果商店网页版</p><p>[00:26] 我在中国去搜的是完整英文名</p><p>[00:28] 大家看第一条 仔细读一下 名字里有个guide</p><p>[00:32] 再看谷歌官方给出的应用名</p><p>[00:35] Google Anti-Gravity</p><p>[00:37] 两个名字不一样 别只认那个彩色的图标</p><p>[00:40] 这次打开中国去的官方应用职列</p><p>[00:43] 页面提示找不到</p><p>[00:45] 所以如果您也搜不到</p><p>[00:47] 第一步 先从视频简介打开谷歌的官方下载指南</p><p>[00:51] 苹果用户选苹果商店 安卓用户选谷歌商店</p><p>[00:55] 打开后 先和对名称和开发者</p><p>[00:58] 如果提示当前地区不可用</p><p>[01:00] 先和对商店账号所在的国家货地区</p><p>[01:03] 再看谷歌列出的手机版支持范围</p><p>[01:06] 注意 定脑板能用 手机版不一定就能下载</p><p>[01:09] 比如 官方目前把欧洲经济区 英国和瑞士</p><p>[01:13] 列在手机版的可用范围之外</p><p>[01:15] 这个时候 反复注册谷歌账号</p><p>[01:18] 解决不了商店地区的问题</p><p>[01:20] 能打开详情页 却显示设备不兼容呢</p><p>[01:23] 先别看您手机是哪年买的</p><p>[01:25] 安卓打开设置 找到关于手机</p><p>[01:27] 看看实际安装的安卓版本</p><p>[01:29] 最低要求是安卓14</p><p>[01:31] 新买的手机如果还停在13 也过不了这一关</p><p>[01:34] 苹果这边 打开设置 通用 关于本机</p><p>[01:38] 苹果手机和平板 系统都要26或更高</p><p>[01:41] 版本达标还不行</p><p>[01:43] 回到商店 查看这台设备的兼容性提示</p><p>[01:46] 装好了 才轮到登录</p><p>[01:48] 打开应用 选用谷歌账号继续</p><p>[01:51] 个人账号可以登录</p><p>[01:52] 用公司的工作账号得看组织是否符合条件</p><p>[01:56] 管理员有没有开放权信</p><p>[01:58] 新到手也先别急着打字</p><p>[02:01] 看输入框旁边</p><p>[02:02] 这个任务只为交给谁</p><p>[02:04] 这一步才决定了电脑能不能关</p><p>[02:07] 咱们拿一个小项目举例</p><p>[02:09] 这里有一张咖啡店菜单</p><p>[02:11] 拿铁28 冷脆32</p><p>[02:13] 我想给它加一个按钮</p><p>[02:14] 点一下 只看30块以内的引体</p><p>[02:17] 第一种交给谷歌的云端智能体</p><p>[02:20] 英文叫Remote Agents</p><p>[02:22] 在首页打开输入框</p><p>[02:24] 环境选Remote</p><p>[02:25] 要改现有项目</p><p>[02:27] 就把相关文件交给云端</p><p>[02:28] 我这里用的是一个网页文件</p><p>[02:31] 也可以用个人账号连接代码仓库</p><p>[02:33] 选号项目和分支</p><p>[02:35] 没有现成项目</p><p>[02:36] 也可以直接新进空任务</p><p>[02:39] 符合条件的免费个人账号也能体验</p><p>[02:41] 有用量限制</p><p>[02:43] 任务提交到云端并开始运行以后</p><p>[02:45] 就算电脑关机它也能继续</p><p>[02:47] 但如果它在等你批准</p><p>[02:49] 记得回手机看一眼</p><p>[02:50] 还有云端看不到只存在电脑上的文件</p><p>[02:54] 那我要改的菜单</p><p>[02:56] 就在家里电脑的文件夹里怎么办</p><p>[02:58] 这就用到第二种Remote Control远程控制</p><p>[03:02] 先在电脑上打开中面板</p><p>[03:04] 进入设置找到环境再打开远程控制</p><p>[03:07] 手机和电脑登录同一个谷歌账号</p><p>[03:09] 手机上打开设备列表</p><p>[03:11] 选择连接电脑</p><p>[03:12] 用应用里的扫码功能</p><p>[03:14] 扫电脑上显示的配对码</p><p>[03:16] 按提示验证身份</p><p>[03:18] 选中再现的电脑</p><p>[03:19] 再打开菜单所在的文件家</p><p>[03:21] 这回真正执行任务的是这台电脑</p><p>[03:24] 好 现在盒盖</p><p>[03:26] 关键不是盖子合没合</p><p>[03:28] 而是电脑有没有进入睡眠</p><p>[03:30] 看这个本地技术实验</p><p>[03:31] 我让两个进程一起数数</p><p>[03:33] 中途只暂停其中一个模拟电脑睡眠</p><p>[03:36] 你看这边还在往前走</p><p>[03:38] 另一边停住了</p><p>[03:40] 恢复以后才接着往下数</p><p>[03:42] 所以远程控制要让电脑保持开机</p><p>[03:44] 清行连网</p><p>[03:45] 连接服务也得开着</p><p>[03:47] 要带着手机出门</p><p>[03:48] 又打算关电脑</p><p>[03:49] 出门前就把任务放到云端</p><p>[03:51] 确认文件也传过去了</p><p>[03:53] 最后看看改好的菜单</p><p>[03:55] 点一下30元以内</p><p>[03:57] 冷脆消失了</p><p>[03:58] 拿铁还在</p><p>[03:59] 再点全部就都回来了</p><p>[04:01] 记住 搜不到查地区</p><p>[04:04] 装不上查系统</p><p>[04:05] 登不进查账号</p><p>[04:07] 盒盖能不能跑看任务在哪</p><p>[04:09] 你最想让手机帮电脑干点什么</p><p>[04:12] 评论区聊聊</p><p>[04:13] 我们下期见 拜拜</p></div></details>
+</article>
+<div class="pager"><a href="389-实测-opus-5-6-就是比-5-5-强-看笔轨猜字测试成功通过.html">← 实测 opus 5.6 就是比 5.5 强，看笔轨猜字测试成</a><a href="391-大师级别的布线水平.html">大师级别的布线水平！ →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

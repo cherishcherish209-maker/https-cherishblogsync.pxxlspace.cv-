@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一台 $6 每月的VPS 怎么用到极致？muse自动搞定 1Panel 建站 + n8n 工作流提高工作效率 + 搞定高速独享节点 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>一台 $6 每月的VPS 怎么用到极致？muse自动搞定 1Panel 建站 + n8n 工作流提高工作效率 + 搞定高速独享节点</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·AI 玩家 Kevin</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Q15fyK5NSXk" title="一台 $6 每月的VPS 怎么用到极致？muse自动搞定 1Panel 建站 + n8n 工作流提高工作效率 + 搞定高速独享节点" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Q15fyK5NSXk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期演示如何用一台每月 6 美元的 Vultr 洛杉矶 VPS，借助 Muse 的一键部署提示词同时搭起个人主页、1Panel 建站面板、3x-ui 节点与 n8n 自动化工作流。视频走完创建实例、子域名与 HTTPS 查看、面板登录、订阅导入、n8n 的 API 与 MCP 设置，并实测节点出口。看点在于把多项自建服务放进 1 核 1GB 配置，以及端口连通性、SSH 公钥等部署避坑细节。</p>
+<h2>要点</h2>
+<ul>
+<li>部署组合：6 美元/月的 Vultr 洛杉矶 Shared CPU 实例（1 核 1GB、按小时计费），用 Muse 一键提示词部署个人主页、1Panel、3x-ui 与 n8n，各服务配子域名并自动开启 HTTPS。</li>
+<li>前期避坑：先用 ITDOG 测 IP:22 端口，红灯就销毁重建；Muse 强制 SSH Key 公钥登录，需在 Vultr 添加公钥并重装绑定；还要保存 1Panel 随机安全入口的完整链接。</li>
+<li>建站与节点：登录 1Panel 切换中文，查看应用商店与网站管理；查看 3x-ui 面板并导入 Clash Verge 订阅，包含排错思路。</li>
+<li>n8n 工作流：用比喻讲清它与 Agent 的区别，切换社区中文界面，配置 OpenRouter、DeepSeek、Gemini 的 API Key，并开启 Google 验证器 2FA 与供 Claude Code、Codex、Antigravity 调用的 MCP 访问。</li>
+<li>出口实测：用 ping0.cc 测 VPS 原生节点与 VPNGate 切换韩国出口，并以 ping0.cc 与 IPinfo 对比出口纯净度。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7426 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（Q15fyK5NSXk.zh.json3），第1次尝试成功】</p><p>[00:10] 首先我们来到我的个人博客</p><p>[00:11] 今天我们用 Vultr VPS</p><p>[00:14] 结合 Muse</p><p>[00:15] 全自动搭建 1Panel 面板</p><p>[00:17] 和 3x-ui 节点</p><p>[00:19] 同时再搭一套 n8n 自动化工作流</p><p>[00:22] 既能提高我们的工作效率</p><p>[00:25] 平时也可以用来访问国际互联网</p><p>[00:29] 以后你如果想建站</p><p>[00:30] 也可以直接用 1Panel</p><p>[00:32] 比如搭一个自己的个人博客</p><p>[00:35] 或者弄一个在线简历</p><p>[00:37] 找工作的时候</p><p>[00:38] 可以用来展示自己</p><p>[00:40] 开始之前，我们先做一些前期准备</p><p>[00:43] 首先你得有一台 VPS</p><p>[00:45] 可以直接点击这里</p><p>[00:48] 去注册并购买一台 VPS</p><p>[00:52] 一台独享的 VPS</p><p>[00:54] 会让你的节点更加稳定</p><p>[00:56] 因为这个节点完全归你个人所有</p><p>[01:00] 之前我也教过一些免费方案</p><p>[01:03] 但免费方案肯定没有付费</p><p>[01:06] 独享这么稳定、这么快速</p><p>[01:08] 点开它</p><p>[01:11] 我们接着去注册一个账号</p><p>[01:17] 这一步需要绑定你自己的信用卡</p><p>[01:20] 具体绑卡教程这里我就不展开细说了</p><p>[01:24] 按页面引导绑完卡，就可以买这台 VPS</p><p>[01:28] 另外再顺带说一下</p><p>[01:30] 目前 Vultr VPS 有一个新用户专属活动</p><p>[01:36] 只要是新注册账号</p><p>[01:38] 首次开通之后</p><p>[01:39] 首月会送一笔免费体验额度</p><p>[01:58] 另外我们还需要准备一个免费域名</p><p>[02:01] 免费域名的申请方法</p><p>[02:03] 我之前已经出过一期教程</p><p>[02:06] 就是屏幕里的这个视频</p><p>[02:09] 按里面的步骤照着领一个免费域名就行</p><p>[02:13] 此外还需要准备一个 Cloudflare 账号</p><p>[02:15] 用来统一管理域名</p><p>[02:17] 点这个链接就能免费注册一个</p><p>[02:21] 把申请好的域名托管到 Cloudflare 就可以了</p><p>[02:28] 托管教程在我那期视频里有详细讲解</p><p>[02:32] 具体可以参考一下</p><p>[02:33] 还需要准备一个 Muse 账号</p><p>[02:35] Muse 的注册流程我上期视频里也讲过</p><p>[02:40] 就是这一期</p><p>[02:42] 里面把每一步都演示得很清楚</p><p>[02:46] 目前依然能够使用</p><p>[02:48] 大家可以先看一看我置顶评论</p><p>[02:51] 再跟着进行操作</p><p>[02:52] 这些前置准备都弄好之后</p><p>[02:55] 先回到 Vultr 控制台</p><p>[02:58] 在 Compute 下的 Instances 里</p><p>[03:01] 点击右侧的创建按钮</p><p>[03:03] 接下来选择机型计划</p><p>[03:05] 这里有几种不同的方案</p><p>[03:09] 可以按照你的预算和用途来挑</p><p>[03:13] 我直接选择性价比最高的入门档</p><p>[03:16] 这里选择 Shared CPU 就行</p><p>[03:20] 这是目前最便宜的方案</p><p>[03:23] 机房位置可以跟我一样选洛杉矶</p><p>[03:28] 也可以选你自己喜欢的地区</p><p>[03:32] 接着往下选当前最便宜的套餐</p><p>[03:36] 就是这个 6 美元一个月的</p><p>[03:42] 选好之后点击右下角的 Configure 按钮</p><p>[03:45] 这台机器随时都可以删除</p><p>[03:49] 它是按小时计费的</p><p>[03:51] 不用了随时销毁不扣费</p><p>[03:53] 操作系统这里选合适的版本就可以</p><p>[03:56] 如果你没有特殊需要</p><p>[03:59] 直接跟我一样保持默认就行</p><p>[04:03] 再点一下右下角的 Deploy</p><p>[04:08] 它就会自动创建一台 VPS</p><p>[04:12] 创建好之后回到实例列表</p><p>[04:16] 列表里就会多出刚建好的这台 VPS</p><p>[04:19] 等它的状态变成绿色的 Running 之后</p><p>[04:27] 把它的 IP 地址复制下来</p><p>[04:34] 粘贴到 ITDOG 这个检测网站里</p><p>[04:38] 在 IP 后面加上英文冒号和 22 端口</p><p>[04:44] 点击右侧的测试按钮</p><p>[04:47] 等测试结果出来之后</p><p>[04:50] 如果显示绿色</p><p>[04:52] 就说明这个 IP 正常可用</p><p>[04:55] 没有被封</p><p>[04:56] 如果这里显示红色</p><p>[04:58] 那你得回到 Vultr 列表里</p><p>[05:00] 点击菜单里的 Destroy</p><p>[05:03] 直接把这台机器销毁掉</p><p>[05:07] 再回到刚才的创建页面</p><p>[05:11] 重新开一台机器</p><p>[05:13] 换一个没有被封的 IP</p><p>[05:15] 因为如果 IP 已经被封锁了</p><p>[05:18] 后面搭节点肯定会出问题</p><p>[05:20] 会出现连不上的情况</p><p>[05:23] 确认没有问题之后</p><p>[05:25] 点开这台 Cloud Instance</p><p>[05:27] 进入这台服务器的详情页面</p><p>[05:32] 把 IP 地址、用户名和 root 密码记下来</p><p>[05:41] 待会直接填进提示词里</p><p>[05:43] 接着我们回到我的博客</p><p>[05:46] 这里我们分屏处理一下</p><p>[05:48] 在博客里往下滑</p><p>[05:51] 把这段提示词复制下来</p><p>[05:53] 粘贴到 Muse 对话框里</p><p>[05:55] 把右侧 VPS 的 IP 地址、用户名和密码</p><p>[06:02] 这几项都替换进你自己的提示词里</p><p>[06:09] 另外你还要去 Cloudflare</p><p>[06:14] 把你用 dns.he.net 免费域名网站</p><p>[06:19] 申请到的域名复制下来</p><p>[06:29] 填进提示词对应的域名栏里</p><p>[06:32] 把这段完整的指令发送给 Muse</p><p>[06:35] 它就会自动开始部署</p><p>[06:37] 在部署的过程中</p><p>[06:39] 我给大家看一下我遇到的坑</p><p>[06:43] 就是这个地方有点问题</p><p>[06:44] 以前用 Muse 的时候</p><p>[06:46] 它其实没有这么严格的安全审查</p><p>[06:49] 但现在它不允许直接用账号密码</p><p>[06:53] 去做 SSH 连接了</p><p>[06:55] 它会自动生成一对密钥</p><p>[06:58] 给你一个公钥</p><p>[07:00] 要用这把公钥去登录你的 VPS</p><p>[07:05] 所以我们得把公钥添加到 Vultr 后台</p><p>[07:10] 具体操作在 Vultr 控制台的这个位置</p><p>[07:15] 在这里点开 SSH Keys 菜单</p><p>[07:19] 点击右上角新建一条 SSH Key</p><p>[07:22] 把 Muse 给的公钥粘贴进去</p><p>[07:27] 把这段 SSH 公钥保存进 Vultr 后台</p><p>[07:34] 公钥加好后，回到这台 VPS 的详情页面</p><p>[07:42] 接着我们在机器详情页里做一下设置</p><p>[07:49] 点击一下这里的设置</p><p>[07:55] 找到重新绑定 SSH Key 的选项</p><p>[08:01] 勾选上你刚才添加好的 SSH 密钥</p><p>[08:05] 确认后点击重装系统</p><p>[08:11] 等待它跑完并初始化</p><p>[08:14] 接着回到 Muse 的对话框里</p><p>[08:18] 告诉它系统已经重装完成了</p><p>[08:22] 它就会开始自动部署</p><p>[08:24] Muse 执行了一会儿</p><p>[08:29] 我点确认让它继续跑</p><p>[08:31] 1Panel 和 3x-ui 的脚本到这里就全装好了</p><p>[08:36] 接着我让它把面板地址和节点订阅发出来</p><p>[08:40] 这就是整个部署的流程</p><p>[08:43] 其实只要跟 Muse 聊天就能搭起整套服务</p><p>[08:48] 操作起来还是非常省事的</p><p>[08:51] 基本点点鼠标就能走完全部流程</p><p>[08:55] 上手门槛非常低</p><p>[08:58] 现在我们看看部署成功后的界面</p><p>[09:04] 首先这是一个个人主页</p><p>[09:07] 我们点开看一下</p><p>[09:09] 这里是服务器面板</p><p>[09:14] 旁边是自动化工作流，也就是 n8n</p><p>[09:19] 我们先看这个服务器面板</p><p>[09:23] 直接点开它</p><p>[09:24] 这里的链接直接点是打不开的</p><p>[09:29] 必须用带安全入口路径的完整链接才能进</p><p>[09:33] 我们先登录 1Panel 面板看一下</p><p>[09:37] 复制这个完整链接</p><p>[09:39] 在浏览器里打开它</p><p>[09:42] 这里我们切一下屏幕</p><p>[09:44] 填入账号和密码</p><p>[09:47] 登录自己的 1Panel 面板</p><p>[09:49] 这里出现了一个报错</p><p>[09:52] 是我之前浏览器缓存导致的</p><p>[09:56] 因为我之前也部署过别的节点</p><p>[09:59] 这里我们重新输入一下</p><p>[10:02] 再次点击登录</p><p>[10:07] 这一次就登录成功了</p><p>[10:12] 点击设置</p><p>[10:13] 在这里可以把界面切换成中文</p><p>[10:17] 接着我们回到首页</p><p>[10:19] 可以看到面板里的详细统计数据</p><p>[10:29] 这里显示的是你这台 VPS 的实时运行状态</p><p>[10:33] 你可以直接把它当成一台云电脑来看</p><p>[10:38] 上面能看到内存和负载</p><p>[10:42] 还有 CPU 以及存储空间的使用情况</p><p>[10:45] 这台 VPS 是 1GB 内存、单核 CPU</p><p>[10:51] 存储空间是 22.88GB</p><p>[10:54] 接着我们来到应用商店</p><p>[11:00] 里面有很多现成的一键安装服务</p><p>[11:05] 不过像我们选的这种低配小内存 VPS</p><p>[11:09] 想跑高负载服务是不够的</p><p>[11:15] 但在上面搭个博客</p><p>[11:16] 或者放一些轻量的自托管小工具没问题</p><p>[11:22] 甚至装个轻量的云盘工具也可以</p><p>[11:27] 这些都是带得动的</p><p>[11:31] 比如装一个 OpenList 网盘挂载工具</p><p>[11:36] 把常用的几个网盘都挂载进来</p><p>[11:39] 统一放到一个入口里管理</p><p>[11:44] 感兴趣的朋友可以装一个试试</p><p>[11:48] 接下来我们切到网站界面</p><p>[11:52] 这里列出的就是刚才部署的几个项目</p><p>[11:57] 所有网站的管理入口都在这个位置</p><p>[12:02] 这个是 n8n</p><p>[12:03] 这个是节点</p><p>[12:05] 这个是面板的域名</p><p>[12:06] 都使用了子域名</p><p>[12:10] 前面就能看到各自的标识</p><p>[12:13] 这里 Muse 还通过 1Panel 面板</p><p>[12:17] 自动帮我们开启了 HTTPS 访问</p><p>[12:20] 这样网站会更加安全</p><p>[12:22] 不用再直接通过 IP 地址去访问</p><p>[12:26] 1Panel 面板管理这块主要就是这些</p><p>[12:30] 接下来我们再看一下 3x-ui 面板</p><p>[12:33] 这个 3x-ui 面板</p><p>[12:35] 之前我也介绍过，是个搭节点的开源项目</p><p>[12:39] 在开源社区也就是 GitHub 上面</p><p>[12:42] 这个项目热度非常高</p><p>[12:45] 已经有 52,000 多个星标了</p><p>[12:49] 是一个非常知名的开源项目</p><p>[12:52] 我们这次用的节点就是基于它搭建出来的</p><p>[12:58] Muse 在后台帮我们自动创建了</p><p>[13:01] 专属的独享节点</p><p>[13:04] 你可以直接使用</p><p>[13:06] 也可以让 Muse 给你 Clash Verge 订阅地址</p><p>[13:12] 导入到你的 Clash 客户端里使用</p><p>[13:16] 这里我们切到 Clash Verge 的订阅页面</p><p>[13:20] 点击这里的导入</p><p>[13:24] 把 Muse 给的订阅导进 Clash Verge 客户端</p><p>[13:29] 这里测试下来节点有点小问题</p><p>[13:32] 遇到这种情况不用慌，直接交给 Muse 排查</p><p>[13:36] 把报错现象发到对话框里</p><p>[13:39] 让 AI 帮你排查日志定位原因</p><p>[13:42] 它就能查出背后的问题</p><p>[13:44] 节点搭建这块是我给 AI 的提示词有点小问题</p><p>[13:49] 到时候你们部署用的博客提示词</p><p>[13:53] 我会统一做一次更新</p><p>[13:55] 当你们看到这期视频的时候</p><p>[13:57] 就不会再遇到同样的问题</p><p>[13:59] 这里先跳过节点这一步</p><p>[14:01] 我们接着往下看</p><p>[14:03] 节点的订阅导入大概就是这个样子</p><p>[14:06] 接下来我们看一下 n8n 工作流项目</p><p>[14:11] 这里我已经提前打开了</p><p>[14:16] n8n 是什么呢</p><p>[14:17] 如果有朋友不太清楚</p><p>[14:19] 可以直接让 AI 给你一个通俗易懂的解释</p><p>[14:24] 我这里问了一下 Gemini</p><p>[14:27] 来看一下 AI 的总结</p><p>[14:29] n8n 是一款开源可自托管的工作流自动化工具</p><p>[14:34] 它可以把飞书、钉钉</p><p>[14:36] 邮箱这些工具串联起来</p><p>[14:39] 组合成一条自动化工作流</p><p>[14:42] 按我的理解，它就是一条流水线</p><p>[14:45] 它跟 Agent 的区别在于</p><p>[14:48] n8n 更像是预制菜生产流水线</p><p>[14:52] 而 Agent 更像一位国宴大厨</p><p>[14:56] 各有各的用处</p><p>[14:57] 并不是像有的朋友说的，Agent 出来了</p><p>[15:03] 就不再需要这种预制菜流水线了</p><p>[15:07] 有一些固定流程的工作</p><p>[15:08] 还是很有必要部署一套工作流来自动执行</p><p>[15:13] 在很多场景下都非常实用</p><p>[15:16] 包括我现在做这期视频</p><p>[15:18] 要去网上找 AI 热点或值得拍的素材</p><p>[15:22] 我就会用 n8n 自动收集资料</p><p>[15:26] 如果你们不知道怎么搭 n8n 工作流</p><p>[15:30] 同样可以直接让 Muse 帮你搭建</p><p>[15:34] 完全不需要手写节点</p><p>[15:36] 也不需要去做繁琐的配置</p><p>[15:40] 只需要把你的需求告诉 Muse</p><p>[15:43] 让它去 GitHub 上帮你搜索一下</p><p>[15:48] 针对你平时那些重复性的工作</p><p>[15:51] 让它找找有没有现成的工作流模板</p><p>[15:55] 找到后直接让它导进你的 n8n 面板里</p><p>[16:03] 使用中再结合你的经验和实际小问题</p><p>[16:10] 让 AI 帮你微调这个工作流就行</p><p>[16:13] 它确实能实实在在提升工作效率</p><p>[16:16] 能帮你省掉大量重复操作的时间</p><p>[16:21] 这点非常明显</p><p>[16:25] 登录进来之后</p><p>[16:26] 这里本来是英文界面</p><p>[16:30] 我让 Muse 帮我切换成了中文界面</p><p>[16:36] 待会我也会顺手更新一下提示词</p><p>[16:41] 让大家部署时默认就直接上中文版</p><p>[16:46] 因为它内部默认没有内置中文语言包</p><p>[16:50] 需要用到社区维护的汉化版本镜像</p><p>[16:55] 我们先浏览一下主界面</p><p>[16:58] 点击左上角的新聊天</p><p>[17:02] 再点击开始使用</p><p>[17:04] 在这里可以添加你自己的 AI API Key</p><p>[17:09] 比如填写 OpenRouter 的 API Key</p><p>[17:16] 或者你手上现有的 DeepSeek</p><p>[17:21] 以及 Gemini 的 API Key</p><p>[17:23] 都可以在这里添加</p><p>[17:25] 当然，如果你觉得配置比较繁琐</p><p>[17:28] 也可以直接让 Muse 帮你操作</p><p>[17:30] 它可以辅助你填好这些 AI 配置信息</p><p>[17:35] 前提是你得把信息告诉它</p><p>[17:38] 接着我们来到左下角的个人设置</p><p>[17:40] 出于安全考虑</p><p>[17:45] 你可以在这里开启双重身份验证</p><p>[17:49] 也就是启用 2FA</p><p>[17:51] 用 Google 验证器扫一下这个二维码</p><p>[17:55] 就能完成 2FA 绑定</p><p>[17:58] 如果你想在自己的 Claude Code</p><p>[18:01] Codex 或 Antigravity 里调用 MCP</p><p>[18:04] 可以在这里开启 MCP 访问功能</p><p>[18:08] 这样你在 n8n 里搭好的工作流</p><p>[18:11] 就能直接让 AI 来调用</p><p>[18:13] 相当于给国宴大厨配上了一条预制菜流水线</p><p>[18:19] 很多重复性的工作</p><p>[18:22] 就可以直接交给流水线来完成</p><p>[18:24] 能帮你省下不少 Token</p><p>[18:26] 最后补充一下，我按博客方案</p><p>[18:29] 把节点已经优化好了</p><p>[18:31] 现在这个节点已经可以正常访问</p><p>[18:34] 我们先看一下订阅</p><p>[18:36] 刷新一下订阅列表</p><p>[18:41] 再回到代理节点页面</p><p>[18:43] 这里就能看到 VPS 的原生节点</p><p>[18:46] 我们打开 ping0.cc 测一下 IP 地址</p><p>[18:51] 这里显示的是美国加利福尼亚州的机房节点</p><p>[18:55] 连接没有任何问题</p><p>[18:57] 如果你想切到 VPNGate 的原生住宅出口</p><p>[19:00] 也可以在这里手动切换</p><p>[19:04] 比如现在切过去是一个日本节点</p><p>[19:06] 不过这个日本节点目前用的人比较多</p><p>[19:09] 可以通过它提供的节点列表换一个</p><p>[19:14] 我们复制一下 VPNGate 管理页面的网址</p><p>[19:21] 再用 Muse 给的账号和密码</p><p>[19:24] 登录这个管理面板</p><p>[19:26] 登录进管理页面之后</p><p>[19:30] 可以在这里选其他地区的节点</p><p>[19:33] 比如我现在挑一个韩国的节点试试</p><p>[19:38] 切好后再回到 ping0.cc 刷新测一下</p><p>[19:43] 现在就变成了一个相对干净的韩国节点</p><p>[19:48] 不过它也不是绝对干净，用 IPinfo 查的话</p><p>[19:51] 多半还是代理池里的原生住宅 IP</p><p>[19:54] 只是相对会干净一些</p></div></details>
+</article>
+<div class="pager"><a href="410-沒登入網銀卻狂收驗證碼-簡訊響了不代表戶頭被打開.html">← 沒登入網銀卻狂收驗證碼？簡訊響了不代表戶頭被打開</a><a href="412-ChatGPT-低价区充值教程-GPT-Plus仅需102元-解析低价代充原理-妙用Rola免费流量-Porter科技迷.html">ChatGPT 低价区充值教程 | GPT Plus仅需10 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

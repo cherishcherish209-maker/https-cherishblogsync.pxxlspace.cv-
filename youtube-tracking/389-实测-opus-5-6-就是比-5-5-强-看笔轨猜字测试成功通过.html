@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实测 opus 5.6 就是比 5.5 强，看笔轨猜字测试成功通过 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>实测 opus 5.6 就是比 5.5 强，看笔轨猜字测试成功通过</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-AjPhPOBT5g" title="实测 opus 5.6 就是比 5.5 强，看笔轨猜字测试成功通过" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=-AjPhPOBT5g" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技实测 opus 5.6，标题直接给出结论：其表现强于 5.5。视频的看点是“看笔轨猜字”测试且已成功通过，但简介未透露具体题目、过程或对比细节，想看实测表现需点开视频。</p>
+<h2>要点</h2>
+<ul>
+<li>对比对象为 opus 5.6 与 5.5，标题称 5.6 更强</li>
+<li>核心测试是看笔轨猜字，标题称测试成功通过</li>
+<li>简介未提供测试过程、题目或量化结果等细节</li>
+<li>简介主要附有 AI 订阅等相关链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11398 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（-AjPhPOBT5g.en-orig.json3），第1次尝试成功】</p><p>[00:00] Hello everyone, welcome to Shanshao Tech</p><p>[00:02] . Opos 5.6 has been released. We</p><p>[00:04] previously made a video using Opos 5.5,</p><p>[00:07] guessing what I wrote based on my notes</p><p>[00:09] . The footage only showed the hand and</p><p>[00:11] the pen, with no way to see what was</p><p>[00:12] written. To be honest, that episode was</p><p>[00:14] quite a disappointment for us. He didn&#x27;t</p><p>[00:16] guess a single one of the five</p><p>[00:18] characters correctly. At the time, it</p><p>[00:20] felt like only GPT 6.3 Ultra could</p><p>[00:22] handle such a task. So, has Opos 5.6</p><p>[00:24] actually improved in this capability?</p><p>[00:27] That&#x27;s why I&#x27;m running the same test</p><p>[00:28] again in this video.</p><p>[00:30] After watching this, you&#x27;ll know if Opos</p><p>[00:33] 5.6 is truly better than 5.5. I won&#x27;t</p><p>[00:36] spoil the results; let&#x27;s go through it</p><p>[00:37] step by step.</p><p>[00:40] First, let me briefly explain the</p><p>[00:41] challenge. It&#x27;s the same video as last</p><p>[00:43] time, filmed from across the desk with</p><p>[00:45] the pen tip blocked by my hand. It’s</p><p>[00:47] over 23 seconds long; the only clues are</p><p>[00:49] how the pen moves and the scratching</p><p>[00:51] sound on the paper.</p><p>[00:57] The prompt is exactly the same as last</p><p>[00:59] time. Infer what I wrote based solely on</p><p>[01:01] the pen&#x27;s movement and the scratching</p><p>[01:02] sounds. Guess character by character,</p><p>[01:04] write a sentence, then illustrate the</p><p>[01:06] notes as an image. Do not search online</p><p>[01:08] , and do not stop to ask me questions</p><p>[01:09] during the process. Using the same</p><p>[01:11] computer, the same Claude desktop code</p><p>[01:13] mode, but the model is now Opos 5.6. I</p><p>[01:15] selected the highest intensity setting.</p><p>[01:17] There&#x27;s a note saying it consumes five</p><p>[01:19] times more usage. Last time, 5.5 was set</p><p>[01:21] to &quot;Ultra High,&quot; but this time it&#x27;s one</p><p>[01:23] level higher. Keep this in mind; we&#x27;ll</p><p>[01:24] come back to it later. Alright, sending</p><p>[01:26] it off, and the timer starts.</p><p>[01:29] He first outlined his plan: use audio</p><p>[01:31] for timing, visuals for orientation,</p><p>[01:33] then deduce the characters and draw.</p><p>[01:36] There’s one line I really liked: avoid</p><p>[01:37] mistaking a &quot;logical sentence&quot; for</p><p>[01:39] actually &quot;seeing&quot; the writing. That’s</p><p>[01:41] exactly where 5.5 tripped up last time.</p><p>[01:43] He checked the computer, and just like</p><p>[01:45] before, FFmpeg and Python were both</p><p>[01:47] installed. As for the image processing</p><p>[01:49] libraries like NumPy and OpenCV, there</p><p>[01:51] were none. Last time, 5.5 tried to</p><p>[01:53] handle it using pure Python. 5.6 took a</p><p>[01:55] different path; it used the C#compiler</p><p>[01:58] built into Windows.</p><p>[02:08] The camera was handheld and shaky, so</p><p>[02:10] both the pen and the camera were moving</p><p>[02:12] ; he had to separate them. He tracked</p><p>[02:14] three paths simultaneously: the pen, the</p><p>[02:16] paper, and the wall and chair in the</p><p>[02:18] background. Next, since the paper and</p><p>[02:20] wall moved in sync, it meant the camera</p><p>[02:22] was shaking; he just cropped that out.</p><p>[02:25] The paper has wavy lines and rows of</p><p>[02:26] dotted lines printed on it. He used</p><p>[02:28] these as a ruler, since the spacing</p><p>[02:30] between the lines is uniform. The</p><p>[02:32] further and narrower things get in the</p><p>[02:33] frame, the more you can calculate the</p><p>[02:35] angle at which the camera was shooting.</p><p>[02:39] The next step, I think, is the most</p><p>[02:41] impressive. There’s a product label on</p><p>[02:43] the pen barrel. As it writes, the pen</p><p>[02:44] rotates in the fingers, and the label</p><p>[02:46] makes it look like the pen moved to the</p><p>[02:48] side. His method was to treat the label</p><p>[02:50] as a sticker, wrap it around a cylinder</p><p>[02:52] , and track it frame by frame to</p><p>[02:54] calculate where the pen is, how it’s</p><p>[02:56] tilted, and the angle of rotation. 685</p><p>[02:58] frames, and not a single one was lost.</p><p>[03:00] After tracking, he peeled the label off</p><p>[03:03] , flattened it, and saw &quot;All-True Tube,</p><p>[03:05] 0.5 mm, Rollerball Pen,&quot; plus a barcode</p><p>[03:07] . In the original video, the label is</p><p>[03:09] tiny, yet it was recognized perfectly,</p><p>[03:11] meaning every frame was aligned with</p><p>[03:13] precision. With the pen’s orientation</p><p>[03:15] set, he traced the barrel downward to</p><p>[03:17] calculate exactly where the pen tip was</p><p>[03:19] .</p><p>[03:22] By the 20-minute mark, he mapped out the</p><p>[03:24] path of the pen tip; the red lines</p><p>[03:25] represent where there is sound. At this</p><p>[03:27] point, it looks a bit like writing. Can</p><p>[03:30] you tell what it says? Don&#x27;t rush,</p><p>[03:31] because a few of these red lines are</p><p>[03:33] unusually long, trailing into the next</p><p>[03:35] character. He zoomed in and realized</p><p>[03:36] that while drawing these lines, the pen</p><p>[03:38] tip had already lifted off the paper. If</p><p>[03:40] the pen was lifted, why was there still</p><p>[03:41] a scratching sound? It turns out it was</p><p>[03:43] the palm; after finishing a character,</p><p>[03:45] the hand moved to the right, brushing</p><p>[03:46] against the paper. I cross-referenced</p><p>[03:48] his data: when writing, the pen tip</p><p>[03:50] touches the paper, but during those</p><p>[03:52] sounds, the tip was in the air, so he</p><p>[03:54] discarded those strokes entirely.</p><p>[03:56] This step is crucial; you&#x27;ll understand</p><p>[03:58] why when we compare it to Opus 5.5 later</p><p>[04:01] . At the 22-minute mark, the structure</p><p>[04:03] of all five characters is revealed. He</p><p>[04:05] could have submitted his work here, but</p><p>[04:06] he didn&#x27;t, saying he wanted to avoid</p><p>[04:08] recognizing the poem first and then</p><p>[04:09] forcing the data to fit. Then, he</p><p>[04:11] started making things difficult for</p><p>[04:12] himself.</p><p>[04:13] First, he set rigid rules for the</p><p>[04:15] program to automatically segment the</p><p>[04:17] strokes without telling it what the</p><p>[04:18] characters were. Second, he used two</p><p>[04:20] different algorithms to calculate the</p><p>[04:22] pen tip separately to see if both</p><p>[04:23] yielded the same five characters. Third</p><p>[04:25] , he compared the reconstructed</p><p>[04:27] characters against 3,755 common</p><p>[04:29] characters to see if the program could</p><p>[04:32] recognize them on its own. After these</p><p>[04:34] three checks, he finally submitted his</p><p>[04:36] work. So, what exactly did he figure out</p><p>[04:38] it was? Let’s put his calculated notes</p><p>[04:40] side-by-side with the original video and</p><p>[04:42] see if your guess matches his.</p><p>[05:08] Did you catch that? Opus 5.6 gave the</p><p>[05:11] answer: &quot;Raise your head to gaze at the</p><p>[05:13] moon.&quot; It took 36 minutes and 6 seconds</p><p>[05:16] .</p><p>[05:17] This is the chart it submitted: notes on</p><p>[05:19] top, stroke order in the middle, and</p><p>[05:20] friction sounds at the bottom—37 strokes</p><p>[05:22] total for the five characters. However,</p><p>[05:24] it admitted it wasn&#x27;t very confident</p><p>[05:26] about two of the characters. Comparing</p><p>[05:28] them against 3,755 common characters, &quot;</p><p>[05:30] Ju&quot;(Raise) and &quot;Tou&quot;(Head) ranked first</p><p>[05:32] , &quot;Yue&quot;(Moon) 13th, &quot;Wang&quot;(Gaze) 90th,</p><p>[05:34] and &quot;Ming&quot;(Bright) 255th, so it honestly</p><p>[05:36] stated it was least certain about &quot;Wang</p><p>[05:38] &quot; and &quot;Ming.&quot; The funniest part is the</p><p>[05:40] little pet in the bottom right corner</p><p>[05:42] still being stubborn, claiming it</p><p>[05:43] doesn&#x27;t believe you can guess characters</p><p>[05:45] just by sound. So, did it guess</p><p>[05:46] correctly or not?</p><p>[05:50] Let&#x27;s check the answer now. In the last</p><p>[05:51] few seconds of the video, the camera</p><p>[05:53] turns to the paper; we wrote those five</p><p>[05:55] characters, and they&#x27;re all correct,</p><p>[05:57] matching every single stroke count.</p><p>[06:01] But it did add a disclaimer that it</p><p>[06:03] recognized the poem, which influenced</p><p>[06:05] its judgment. Same problem, same</p><p>[06:07] computer: 5.5 got a zero, while 5.6 got</p><p>[06:10] a perfect score. What’s the difference?</p><p>[06:12] I compared the logs from both, and there</p><p>[06:14] are three things that differ. First,</p><p>[06:15] what they tracked was different. 5.5</p><p>[06:17] tracked the pen cap and stopped there.</p><p>[06:19] 5.6 tracked the tag, calculated the</p><p>[06:21] pen&#x27;s entire orientation, and inferred</p><p>[06:23] the tip&#x27;s position. The path of the cap</p><p>[06:25] isn&#x27;t the same as the path of the tip,</p><p>[06:27] so 5.5 couldn&#x27;t recognize the characters</p><p>[06:29] at all. Second, that palm movement I</p><p>[06:30] mentioned earlier. 5.5 noticed the last</p><p>[06:33] stroke of each character was very long</p><p>[06:34] and used that as its rule for separating</p><p>[06:36] characters. When I checked the timing,</p><p>[06:38] in the six groups it split, four of the</p><p>[06:40] &quot;final strokes&quot; were actually just the</p><p>[06:42] sound of the palm rubbing against the</p><p>[06:44] paper. It counted the palm as a stroke,</p><p>[06:46] so the stroke count was wrong from the</p><p>[06:47] start, and it couldn&#x27;t make it add up no</p><p>[06:49] matter what. I need to correct myself</p><p>[06:51] here; I previously praised it for</p><p>[06:52] getting the stroke counts of two</p><p>[06:54] characters exactly right, but now it&#x27;s</p><p>[06:55] clear that was just a fluke. Third, how</p><p>[06:57] do you verify you&#x27;re right? 5.5 just</p><p>[06:59] counted the strokes, picked a sentence</p><p>[07:01] that made sense, and turned it in. We</p><p>[07:03] should learn from this. 5.6 did the</p><p>[07:05] opposite; even after identifying the</p><p>[07:07] characters, it tried to find ways to</p><p>[07:10] prove itself wrong. So the question is,</p><p>[07:12] did Opus 5.6 get stronger, or did it</p><p>[07:14] just think longer? Both are possible.</p><p>[07:16] First, the model is stronger; on the</p><p>[07:18] same computer with no pre-existing</p><p>[07:20] library, 5.6 came up with clearly better</p><p>[07:22] methods, like using the tag as a marker</p><p>[07:23] and using the pen tip&#x27;s height to</p><p>[07:25] analyze the sound—things 5.5 never</p><p>[07:27] thought of. Regarding thinking intensity</p><p>[07:29] —the level of engagement—it was pushed</p><p>[07:31] from &quot;very high&quot; to &quot;maximum,&quot; and the</p><p>[07:33] time doubled from 18 minutes to 36</p><p>[07:35] minutes exactly. The tokens it generated</p><p>[07:37] also increased from 100,000 to 230,000.</p><p>[07:39] Also, look: 5.6 identified these five</p><p>[07:42] characters at the 22-minute mark, by</p><p>[07:44] which time 5.5 had already finished.</p><p>[07:46] Thinking longer gives it time to check</p><p>[07:48] and correct itself. Since both the model</p><p>[07:50] and the intensity were changed at the</p><p>[07:52] same time, we can&#x27;t yet tell which one</p><p>[07:54] deserves more credit. To be sure, we’d</p><p>[07:56] need to run 5.5 again with the settings</p><p>[07:58] at maximum.</p><p>[08:00] Finally, back to the initial question:</p><p>[08:03] is Opus 5.6 actually better than 5.5?</p><p>[08:05] For this specific task, yes, and quite</p><p>[08:08] clearly so. Going from zero to a perfect</p><p>[08:10] score means this is no longer something</p><p>[08:11] only Astra can do. But in terms of speed</p><p>[08:13] , Astra is still the fastest at 1 minute</p><p>[08:15] and 37 seconds. Of course, it has a</p><p>[08:17] pre-existing image library it can use.</p><p>[08:19] Opus 5.6 took 36 minutes. It had to</p><p>[08:22] write all its own tools. Both Opus 5.5</p><p>[08:24] and DeepSeek scored zero. We must be</p><p>[08:26] clear: this was just one test, and it</p><p>[08:28] involved a very famous poem. If we used</p><p>[08:30] a line nobody has heard of, would it</p><p>[08:32] still perform? It&#x27;s hard to say right</p><p>[08:34] now. Let me share my own take. What</p><p>[08:35] impressed me most this time wasn&#x27;t that</p><p>[08:37] it got it right, but that even after</p><p>[08:39] finding the answer, it still questioned</p><p>[08:41] if it had recognized the poem first and</p><p>[08:42] then just fitted the text. Which line</p><p>[08:44] would you like it to guess? Tell me in</p><p>[08:46] the comments section. I am Sanshao Tech</p><p>[08:48] , see you next time.</p></div></details>
+</article>
+<div class="pager"><a href="388-53岁母亲遇害-两个女儿硕士毕业-一个在读博-她明明存了近百万-为什么还在接客.html">← 53岁母亲遇害，两个女儿硕士毕业，一个在读博。她明明存了近百</a><a href="390-谷歌反重力手机版搜不到-下载-登录-远程控制-一次讲清.html">谷歌反重力手机版搜不到？下载、登录、远程控制，一次讲清 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

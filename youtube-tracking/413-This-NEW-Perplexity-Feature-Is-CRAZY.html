@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>This NEW Perplexity Feature Is CRAZY! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>This NEW Perplexity Feature Is CRAZY!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fR7dOSe96iU" title="This NEW Perplexity Feature Is CRAZY!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=fR7dOSe96iU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Perplexity for Engineering 的新迁移功能，可从 Claude Code 和 OpenAI Codex 导入已有对话、可复用技能、项目与 MCP 连接。视频还讨论导入方式与限制、只读迁移与数据保护、编码表现对比，以及可移植 AI 工作流对开发者和企业的意义。</p>
+<h2>要点</h2>
+<ul>
+<li>聚焦切换 AI 工具时工作流难以迁移的问题，介绍 Perplexity for Engineering 的导入能力</li>
+<li>可导入已有对话、可复用技能、项目和 MCP 服务器连接，来源包括 Claude Code 与 OpenAI Codex</li>
+<li>对比 CLI 与 Mac App 的导入差异，并说明导入限制、安全限制和只读迁移</li>
+<li>涉及 Perplexity 与 Claude Code、Codex 的基准对比，以及其多模型策略</li>
+<li>延伸讨论将提示词与技能视为业务资产、保护团队工作流，以及 AI 平台忠诚度的未来</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10116 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（fR7dOSe96iU.ar-orig.json3），第1次尝试成功】</p><p>[00:00] ميزة بيربليكسيتي (Perplexity) الجديدة</p><p>[00:02] هذه مذهلة، وأعني ذلك بالمعنى الإيجابي،</p><p>[00:04] وليس لمجرد الإثارة. دعني أوضح لك السبب.</p><p>[00:07] إليك المشكلة التي تعالجها هذه الميزة.</p><p>[00:10] لنفترض أنك قضيت شهوراً في استخدام Claude</p><p>[00:12] Code. لقد بنيت محادثات، ومهارات، وروابط</p><p>[00:15] لأدوات أخرى. الآن لنفترض أن أحدهم أطلعك</p><p>[00:18] على شيء أفضل. هل ستنتقل إليه؟ معظم الناس</p><p>[00:21] لن يفعلوا ذلك، لأن الانتقال يعني البدء</p><p>[00:23] من الصفر. بيربليكسيتي جعلت هذا الأمر غير</p><p>[00:26] صحيح بعد الآن. أطلقت بيربليكسيتي أداتها</p><p>[00:28] البرمجية الخاصة التي تسمى &quot;بيربليكسيتي</p><p>[00:30] للهندسة&quot;(Perplexity for Engineering).</p><p>[00:32] إنها تعمل من خلال تطبيق ماك (Mac) وأداة</p><p>[00:34] سطر الأوامر. وداخلها، توجد ميزة تتيح لك</p><p>[00:38] سحب إعداداتك القديمة من Claude Code أو</p><p>[00:41] OpenAI Codex مباشرة إلى بيربليكسيتي. ليس</p><p>[00:44] فقط ملفاتك، بل محادثاتك، ومهاراتك،</p><p>[00:47] وروابطك بأدوات أخرى أيضاً. دعنا نتوقف</p><p>[00:51] قليلاً عند كل واحدة منها لأن هذا مهم.</p><p>[00:54] أولاً، محادثاتك. إذا قضيت أسابيع في</p><p>[00:57] التحدث مع Claude Code حول مشروع ما، فإن</p><p>[01:00] كل ذلك الأخذ والرد لا يزال موجوداً.</p><p>[01:02] القرارات التي اتخذتها، الأخطاء التي</p><p>[01:04] أصلحتها، التفسيرات التي قدمها لك الذكاء</p><p>[01:07] الاصطناعي. باستخدام أداة سطر الأوامر،</p><p>[01:10] يمكنك تشغيل أمر واحد بسيط وتقوم</p><p>[01:12] بيربليكسيتي بسحب تلك المحادثات القديمة</p><p>[01:14] كجلسات جديدة. إنها ترفق محادثتك القديمة</p><p>[01:17] بالكامل كمستند قابل للقراءة حتى تتمكن من</p><p>[01:21] المتابعة من حيث توقفت تماماً. ثانياً،</p><p>[01:24] المهارات. المهارة هي مجرد مجموعة من</p><p>[01:26] التعليمات التي علمتها للذكاء الاصطناعي</p><p>[01:29] مرة واحدة، حتى لا ينسى كيف تحب أن تُنجز</p><p>[01:31] الأمور. ربما علمته كيف تريد تنسيق تقرير</p><p>[01:34] معين. ربما علمته كيفية فحص موقع إلكتروني</p><p>[01:37] بحثاً عن مشاكل قبل إطلاقه. بيربليكسيتي</p><p>[01:40] تجلب هذه المهارات أيضاً وتحولها إلى</p><p>[01:43] مهاراتك الشخصية داخل نظامها. ثالثاً، شيء</p><p>[01:47] يسمى خوادم MCP. سأجعل الأمر بسيطاً. فكر</p><p>[01:51] في MCP كخط هاتف بين الذكاء الاصطناعي</p><p>[01:53] الخاص بك وأداة أخرى يحتاج للتحدث معها،</p><p>[01:55] مثل أداة تتبع المشاريع، أو قاعدة بيانات</p><p>[01:58] ، أو تطبيق آخر تستخدمه يومياً. إذا كانت</p><p>[02:00] لديك خطوط الهاتف تلك مُعدة في Claude</p><p>[02:03] Code، يمكن لبيربليكسيتي غالباً جلبها</p><p>[02:05] أيضاً، حتى لا تضطر إلى إعادة بناء كل</p><p>[02:08] اتصال يدوياً. الآن، إليك العائق، لأنني</p><p>[02:11] لن أتظاهر بأن هذا الأمر مثالي. طريقة سطر</p><p>[02:14] الأوامر وطريقة تطبيق ماك ليستا نفس الشيء</p><p>[02:17] . استيراد سطر الأوامر يجلب محادثاتك،</p><p>[02:20] ومهاراتك، واتصالات MCP الخاصة بك.</p><p>[02:23] استيراد تطبيق ماك يجلب مهاراتك، ومشاريعك</p><p>[02:26] ، واتصالاتك، لكنه لا يجلب محادثاتك</p><p>[02:29] القديمة. بابان، ونتيجتان مختلفتان. إذا</p><p>[02:33] استخدمت تطبيق ماك فقط متوقعاً ظهور سجل</p><p>[02:36] محادثاتك، فلن يظهر. وبعض الأشياء لا</p><p>[02:39] تنتقل أبداً، بغض النظر عن الباب الذي</p><p>[02:41] تستخدمه. كلمات مرورك المحفوظة ومفاتيحك</p><p>[02:44] الخاصة تبقى في مكانها. ستحتاج لإعادة</p><p>[02:47] توصيلها يدويًا. بعض اتصالات الأدوات التي</p><p>[02:50] تستخدم طرق تسجيل دخول خاصة يتم تخطيها</p><p>[02:52] أيضاً، ولا يتم تحديث أي شيء تلقائياً بعد</p><p>[02:54] الاستيراد. إذا واصلت العمل على أداتك</p><p>[02:57] القديمة بعد ذلك، فلن يعرف Perplexity</p><p>[02:59] شيئاً عن ذلك. لذا فهي ليست نسخة طبق</p><p>[03:02] الأصل، بل مجرد بداية جيدة. وقفة سريعة</p><p>[03:05] قبل أن أطلعك على الجزء التالي من هذا.</p><p>[03:07] داخل مجلس إدارة AI Profit، قمنا ببناء</p><p>[03:09] خارطة طريق كاملة لمدة 30 يوماً حول هذا</p><p>[03:11] الأمر تحديداً، لضبط مهارات واتصالات</p><p>[03:13] الذكاء الاصطناعي بحيث تكون قابلة للنقل،</p><p>[03:16] بغض النظر عن الأداة التي تستخدمها. اليوم</p><p>[03:19] الأول هو تحديد كل مهمة متكررة في عملك</p><p>[03:22] تواصل القيام بها يدوياً. اليوم الثاني هو</p><p>[03:25] تحويل تلك المهام إلى مهارات محفوظة</p><p>[03:27] وقابلة لإعادة الاستخدام. اليوم الثالث هو</p><p>[03:30] ربط إعدادات الذكاء الاصطناعي الخاصة بك</p><p>[03:32] بالأدوات التي تستخدمها بالفعل حتى يتمكن</p><p>[03:35] من التنفيذ، وليس مجرد الدردشة. لدينا</p><p>[03:37] أربع مكالمات تدريب مباشرة كل أسبوع،</p><p>[03:39] والأعضاء يقومون بالفعل بتشغيل هذه الحزمة</p><p>[03:42] بالضبط، ويختبرون عمليات استيراد مثل التي</p><p>[03:44] عرضتها عليك للتو. الرابط في الوصف أو</p><p>[03:47] انتقل إلى aiprofitboardroom.com. غطى</p><p>[03:50] موقع 9to5Mac نسخة تطبيق الماك من هذا</p><p>[03:53] مباشرة، وأشاروا إلى شيء مهم. عملية</p><p>[03:57] الاستيراد للقراءة فقط من إعداداتك</p><p>[03:59] القديمة. لا تلمس أو تعيد كتابة ملفات كود</p><p>[04:03] Claude الخاصة بك. إنها فقط تنظر، وتنسخ</p><p>[04:06] ما يمكنها نسخه، وتترك الأصل كما هو. هذه</p><p>[04:09] طريقة ذكية وحذرة لبناء هذا الأمر. إليك</p><p>[04:12] تفصيلة تخبرك أن Perplexity يلعب لعبة</p><p>[04:15] طويلة المدى أبعد من مجرد هذه الميزة</p><p>[04:17] الواحدة. أجرى Perplexity اختباراً لوكيل</p><p>[04:20] البرمجة الخاص به يسمى Terminal Bench. 66</p><p>[04:23] مهمة لسطر الأوامر جنباً إلى جنب مع</p><p>[04:27] Claude Code و Codex. جاءت معدلات النجاح</p><p>[04:30] متطابقة تقريباً، بفارق نقطتين مئويتين</p><p>[04:33] فقط بينهما. لكن إصدار Perplexity كان أخف</p><p>[04:35] بشكل ملحوظ في استهلاك الموارد مقارنة بكل</p><p>[04:39] من Claude Code و Codex، وفقاً لتقارير</p><p>[04:41] الشركة الخاصة. بمعنى آخر، لنفس المهمة،</p><p>[04:45] ضغط أقل على أنظمتك. لماذا يهمك ذلك، حتى</p><p>[04:49] لو لم تلمس سطراً برمجياً من قبل؟ لأنه</p><p>[04:52] يخبرك إلى أين يتجه هذا الأمر. Perplexity</p><p>[04:54] لا يحاول أن يكون مجرد تطبيق دردشة آخر.</p><p>[04:57] إنه يحاول أن يكون المكان الوحيد الذي</p><p>[04:59] يمكنك فيه استخدام أي نموذج ذكاء اصطناعي</p><p>[05:02] يقدم أفضل أداء في ذلك اليوم دون فقدان</p><p>[05:04] إعداداتك في كل مرة تتبدل فيها. اليوم،</p><p>[05:07] هذا يعني Claude أو GPT أو نماذج أخرى.</p><p>[05:10] غداً، سيكون أي نموذج يظهر تالياً. تتوقف</p><p>[05:13] الأداة عن كونها الشيء الذي تلتزم به. سير</p><p>[05:16] عملك هو ما تلتزم به. حسناً، دعنا نعود</p><p>[05:19] لشيء يمكنك تخيله بوضوح. قل أنك تدير</p><p>[05:22] وكالة صغيرة. لديك مهارة معدة للتحقق من</p><p>[05:25] موقع إلكتروني بحثاً عن مشاكل البحث. لديك</p><p>[05:28] مهارة تكتب تقرير العميل كل شهر. لديك</p><p>[05:31] اتصال بمتتبع المشاريع الخاص بك حتى يتمكن</p><p>[05:33] وكيل الذكاء الاصطناعي من رؤية ما هو</p><p>[05:35] متأخر عن موعده. هذا يتطلب ساعات من</p><p>[05:37] الإعداد، وربما أياماً. قبل هذا التحديث،</p><p>[05:40] كان تبديل الأدوات يعني إعادة فعل كل ذلك</p><p>[05:43] يدوياً. الآن، يمكن نقل جزء كبير منه معك</p><p>[05:46] على الأقل. أمر واحد، مراجعة سريعة،</p><p>[05:49] وتستمر في العمل. إليك مثال بسيط على</p><p>[05:52] كيفية حدوث ذلك في الواقع. تخيل شخصاً</p><p>[05:55] يدير مجتمعاً متنامياً. دعنا نستخدم &quot;AI</p><p>[05:58] Profit Boardroom&quot; كمثال لأن هذا ما أعرفه</p><p>[06:01] جيداً. لديهم مهارة مدربة لكتابة رسالة</p><p>[06:04] ترحيب لكل عضو جديد تتناسب مع نبرة</p><p>[06:07] المجموعة. لديهم مهارة تحول مكالمة</p><p>[06:09] تدريبية طويلة إلى ملاحظات قصيرة وواضحة.</p><p>[06:13] لديهم اتصال مُعد ليتمكن الذكاء الاصطناعي</p><p>[06:15] من معرفة من اشترك ذلك الأسبوع. إذا أراد</p><p>[06:18] ذلك الشخص تجربة &quot;Perplexity&quot; بدلاً من</p><p>[06:20] أداتهم الحالية، فلن يحتاجوا إلى إعادة</p><p>[06:23] إنشاء أي من ذلك من الصفر. سيأخذونه معهم</p><p>[06:26] في خطوة واحدة. هذا هو الإنجاز الحقيقي</p><p>[06:29] هنا. ليس الأداة، بل إمكانية النقل. دعنا</p><p>[06:33] نلقِ نظرة أوسع للحظة، فهناك نمط أكبر</p><p>[06:36] يكمن تحت هذا. قبل عام، كان معظم الأشخاص</p><p>[06:38] الذين يبنون باستخدام الذكاء الاصطناعي</p><p>[06:41] يعاملون إعداداتهم كشقة مستأجرة. كنت</p><p>[06:43] تختار أداة ذكاء اصطناعي واحدة، وتنتقل</p><p>[06:46] إليها، وإذا أردت المغادرة، لا تأخذ معك</p><p>[06:48] شيئاً. كنت تترك كل شيء خلفك وتبدأ من</p><p>[06:51] جديد في مكان آخر. ما تبنيه &quot;Perplexity&quot;</p><p>[06:54] هنا يشبه امتلاك أثاث يمكنك أخذه معك.</p><p>[06:57] المنزل يتغير، لكن الأشياء بداخله لا يجب</p><p>[07:00] أن تتغير. وبمجرد أن تبني إحدى شركات</p><p>[07:03] الذكاء الاصطناعي الكبرى مساراً كهذا</p><p>[07:05] للهجرة، تميل الشركات الأخرى إلى المتابعة</p><p>[07:07] بسرعة. لقد رأينا بالفعل خيارات استيراد</p><p>[07:10] مماثلة تظهر في أدوات برمجة أخرى خلال</p><p>[07:12] الأشهر القليلة الماضية، تجلب معها ذكريات</p><p>[07:15] المشاريع، والمحادثات الأخيرة، واتصالات</p><p>[07:18] الأدوات. أصبح هذا هو المعيار المتوقع،</p><p>[07:21] وليس مجرد ميزة عابرة. إليك ما سأفعله</p><p>[07:24] فعلياً بهذا الأمر، ببساطة. إذا كنت</p><p>[07:26] مبرمجاً، انظر إلى المهارات والاتصالات</p><p>[07:29] التي بنيتها بالفعل في أداتك الحالية،</p><p>[07:32] واكتب ما ستخسره إذا انتقلت اليوم. هذه</p><p>[07:35] القائمة وحدها ستظهر لك ما يجب عليك</p><p>[07:37] حمايته. إذا لم تكن مبرمجاً ولكنك تستخدم</p><p>[07:40] الذكاء الاصطناعي لعملك، ابدأ في اعتبار</p><p>[07:43] مطالباتك وتوجيهاتك شيئاً يستحق الحفظ</p><p>[07:46] بشكل صحيح، وليس شيئاً تكتبه من جديد في</p><p>[07:49] كل مرة. احتفظ بها في مكان يمكنك العثور</p><p>[07:51] عليها فيه مرة أخرى. إذا كنت تدير فريقاً</p><p>[07:54] يستخدم أدوات الذكاء الاصطناعي، اسأل عما</p><p>[07:56] إذا كانت إعدادات فريقك موثقة في أي مكان</p><p>[07:59] ، أم أنها موجودة فقط في رأس شخص واحد</p><p>[08:02] وحساب شخص واحد. هذا خطر يستحق المعالجة</p><p>[08:04] الآن قبل أن تحتاج إلى تبديل أي شيء. وإذا</p><p>[08:07] كنت تدير أي نوع من المجتمعات أو قاعدة</p><p>[08:10] العملاء مع دعم الذكاء الاصطناعي، ابدأ في</p><p>[08:13] معاملة أفضل مطالباتك ومهاراتك كأصول.</p><p>[08:16] دوّنها. احفظها في مكان مشترك لأن الأدوات</p><p>[08:19] ستستمر في التغير، وربما أسرع مما نتوقع</p><p>[08:22] جميعاً. لا ينبغي لنظامك أن يتغير مع كل</p><p>[08:25] أداة جديدة. سأكون صريحاً، بعض جوانب هذه</p><p>[08:28] الراحة لا تزال بها بعض العيوب. بيانات</p><p>[08:31] الاعتماد لا تنتقل تلقائياً. بعض</p><p>[08:33] الاتصالات لا تزال بحاجة إلى إعادة بنائها</p><p>[08:36] يدوياً. هذه مجرد بداية، وليست خط النهاية</p><p>[08:39] . لكن الاتجاه واضح. الشركات التي تبني</p><p>[08:42] هذه الأدوات تعترف بشيء ما بصمت. الناس لا</p><p>[08:46] يبقون مخلصين لنموذج ذكاء اصطناعي واحد</p><p>[08:48] إلى الأبد. إنهم يبقون مخلصين للعمل الذي</p><p>[08:51] أنجزوه بالفعل. والشركة التي تحترم هذا</p><p>[08:53] العمل، بدلاً من إجبارك على التخلي عنه في</p><p>[08:56] كل مرة، هي التي تكسب ثقتك على المدى</p><p>[08:58] الطويل. إليك إذاً السؤال الحقيقي الذي</p><p>[09:01] يستحق التفكير فيه. لو أن الانتقال بين</p><p>[09:03] أدوات الذكاء الاصطناعي لم يكلفك إعداداتك</p><p>[09:06] ، ومحادثاتك، ومهاراتك، هل ستبدأ فعلياً</p><p>[09:09] بتجربة المزيد منها؟ أم أننا جميعاً</p><p>[09:11] اعتدنا على البقاء مع أداة واحدة لمجرد أن</p><p>[09:14] المغادرة تبدو مرهقة جداً؟ هناك فرصة</p><p>[09:17] سانحة الآن حيث لم يدرك معظم أصحاب</p><p>[09:19] الأعمال أياً من هذا بعد. لا يزالون</p><p>[09:22] يعيدون بناء إعدادات الذكاء الاصطناعي</p><p>[09:24] الخاصة بهم من الصفر في كل مرة يظهر فيها</p><p>[09:26] شيء جديد. هذه الفرصة لن تبقى متاحة إلى</p><p>[09:29] الأبد. داخل &quot;غرفة مجلس أرباح الذكاء</p><p>[09:31] الاصطناعي&quot;(AI Profit Boardroom)، نغطي</p><p>[09:33] هذا الأمر بالضبط. دروس تعليمية يومية</p><p>[09:36] خطوة بخطوة حول إعداد مهارات ذكاء اصطناعي</p><p>[09:38] قابلة للنقل مثل التي عرضتها عليك. أربع</p><p>[09:40] مكالمات تدريب مباشرة كل أسبوع، ومكتبة</p><p>[09:43] أوامر (Prompts) مبنية حول مهام تجارية</p><p>[09:45] حقيقية، وخريطة أعضاء لتتمكن من التواصل مع</p><p>[09:47] أشخاص آخرين يبنون أعمالهم بهذه</p><p>[09:49] الطريقة بالقرب منك. الرابط في الوصف أو</p><p>[09:53] توجه إلى aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="412-ChatGPT-低价区充值教程-GPT-Plus仅需102元-解析低价代充原理-妙用Rola免费流量-Porter科技迷.html">← ChatGPT 低价区充值教程 | GPT Plus仅需10</a><a href="414-首爾登山客扮聖誕老人攀爬岩壁迎接聖誕節-BBC-News-中文-韓國.html">首爾登山客扮聖誕老人攀爬岩壁迎接聖誕節－ BBC News  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

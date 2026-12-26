@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HDMI線超過3公尺就黑畫面？主動光纖線藏什麼？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>HDMI線超過3公尺就黑畫面？主動光纖線藏什麼？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/H8t1QgLMI9w" title="HDMI線超過3公尺就黑畫面？主動光纖線藏什麼？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=H8t1QgLMI9w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本集从 HDMI 2.1 的 48 Gbps 带宽出发，解释为什么铜线超过约 3 公尺后开 4K 120Hz 容易闪雪花、黑屏，并拆开主动光纤线（AOC）接头看它如何电转光传输。视频还点出 5V 55 mA 供电等隐藏暗坑，结论是短距用认证铜线、长距用光纤，封墙穿管前务必先实测。</p>
+<h2>要点</h2>
+<ul>
+<li>带宽暴涨：HDMI 2.0 用 TMDS 为 18 Gbps，HDMI 2.1 改用 FRL，把时钟线变为第 4 条数据道，4×12 Gbps 合计 48 Gbps。</li>
+<li>3 公尺铜线红线：单道 12 Gbps 的奈奎斯特基频达 6 GHz，趋肤深度只剩约 0.85 µm，3 公尺衰减 8–10 dB、5 公尺冲破 15 dB，眼图闭合会触发重握手黑屏。</li>
+<li>AOC 结构：Source 端以驱动芯片和 4 颗 850 nm VCSEL 将电转光，经 4 根玻璃光纤传输，Display 端再还原信号；光路单向，插反直接黑画面，旁边的细铜线负责 DDC、CEC、HPD、eARC 与 +5V 供电。</li>
+<li>供电暗坑：规范只要求信号源 Pin 18 最低供给 55 mA，但许多长距离 AOC 耗电达 100–200 mA，选带 USB 5V 辅助供电的更稳，施工忌 90° 死折或硬扯接头。</li>
+<li>实战选线：3 公尺内买带官方防伪贴纸与 QR Code 的 Ultra High Speed 被动铜线，超过 3 公尺用主动光纤；封墙前先在地板实测 4K 120Hz HDR 十分钟，并标记 Source／Display。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11561 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（H8t1QgLMI9w.en.json3），第2次尝试成功】</p><p>[00:00] You just wall-mounted your living room TV and fished a</p><p>[00:03] five-meter HDMI cable through the conduit.</p><p>[00:06] Then you switch your PS5 to 4K 120Hz, and the screen drops to</p><p>[00:09] black for two seconds every few minutes.</p><p>[00:12] Sometimes bursts of white snow flash across the display before</p><p>[00:15] the picture stumbles back.</p><p>[00:17] What makes it even more maddening is that the exact same cable</p><p>[00:21] runs 1080p cable TV without a hiccup.</p><p>[00:23] Yet the moment you push full specs on your pricey high-refresh</p><p>[00:26] TV and RTX graphics card, it quits.</p><p>[00:29] A viewer asked in the comments: online sellers swear their</p><p>[00:32] gold-plated cable supports 8K, so why does it fall apart past</p><p>[00:35] three meters?</p><p>[00:37] Another viewer spent a small fortune on an active optical HDMI</p><p>[00:40] cable, had an electrician fish it through the ceiling to a</p><p>[00:43] projector, plugged it in, and got nothing but pitch black.</p><p>[00:47] Hi everyone, I&#x27;m Teacher Xiaodong.</p><p>[00:48] Today we&#x27;re looking at the physical wall copper cables slam</p><p>[00:51] into past three meters, and cracking open an active optical</p><p>[00:54] cable connector to see what&#x27;s actually packed inside.</p><p>[01:01] Think back ten years ago.</p><p>[01:03] Running a ten-meter copper cable across the living room to a</p><p>[01:06] Blu-ray projector rarely caused flickering.</p><p>[01:09] Back then, HDMI 2.0 topped out at 18 gigabits per second.</p><p>[01:12] It used an architecture called TMDS, dedicating three wire</p><p>[01:16] pairs to data and setting aside a fourth pair solely for a</p><p>[01:20] clock signal to keep both ends in sync.</p><p>[01:24] Each data pair maxed out at 6 gigabits per second with 8b/10b</p><p>[01:28] encoding, meaning eight out of every ten bits carried actual</p><p>[01:31] picture data.</p><p>[01:32] That was plenty for 4K at 60 hertz.</p><p>[01:36] Then came HDMI 2.1.</p><p>[01:38] Suddenly the cable had to carry uncompressed 4K at 120 hertz,</p><p>[01:43] or even 8K at 60 hertz, plus 10-bit HDR color.</p><p>[01:46] The data load more than doubled.</p><p>[01:50] Legacy TMDS couldn&#x27;t keep up, so the HDMI Forum swapped out</p><p>[01:54] the underlying engine in the 2.1 spec for Fixed Rate Link, or</p><p>[01:58] FRL.</p><p>[02:00] FRL drafts the old clock pair into service as a fourth data</p><p>[02:04] lane, embedding timing straight into the data stream.</p><p>[02:07] With all four lanes running flat out at 12 gigabits per second</p><p>[02:11] each, you get the famous 48 gigabits per second.</p><p>[02:15] Encoding upgraded from 8b/10b to 16b/18b, pushing efficiency</p><p>[02:19] to nearly 89 percent, along with forward error correction and</p><p>[02:23] a link-training handshake at startup.</p><p>[02:26] Sounds awesome, right?</p><p>[02:27] The price is that electrical pulses inside the copper now</p><p>[02:30] switch twice as fast, marching straight into microwave radio</p><p>[02:33] territory.</p><p>[02:34] Data rates alone can feel abstract—convert them into</p><p>[02:37] frequency, and you&#x27;ll see just how extreme this gets.</p><p>[02:40] A single lane flips between zeros and ones twelve billion</p><p>[02:43] times a second—12 gigabits per second.</p><p>[02:45] The fundamental Nyquist frequency of that digital wave hits 6</p><p>[02:49] gigahertz, higher than your home router&#x27;s 5-gigahertz Wi-Fi.</p><p>[02:53] Once an alternating signal hits 6 gigahertz, severe skin</p><p>[02:56] effect takes over inside the copper.</p><p>[02:58] Changing magnetic fields shove electrons outward, leaving the</p><p>[03:02] core nearly empty while all the current crowds into the</p><p>[03:05] outermost surface.</p><p>[03:07] Plug 6 gigahertz into the skin-depth formula for copper and</p><p>[03:11] you get roughly 0.85 micrometers.</p><p>[03:13] A human hair is around 80 micrometers wide, so the entire</p><p>[03:17] electrical highway is roughly one percent the width of a hair.</p><p>[03:21] Shrink the usable cross-section like that, and AC resistance</p><p>[03:25] skyrockets.</p><p>[03:25] Worse yet, copper looks rough and pitted under a microscope,</p><p>[03:29] forcing electrons to scramble up and down microscopic hills,</p><p>[03:33] stretching their path and multiplying energy loss.</p><p>[03:36] Meanwhile, the plastic insulation around the copper isn&#x27;t</p><p>[03:39] innocent either.</p><p>[03:40] A 6-gigahertz electric field yanks those polymer molecules</p><p>[03:43] back and forth billions of times a second, turning signal</p><p>[03:46] energy straight into heat through dielectric loss.</p><p>[03:49] Between those two losses, even a thick, well-built copper wire</p><p>[03:53] drops 8 to 10 decibels over just three meters at 6</p><p>[03:56] gigahertz—right on the ragged edge of what a TV&#x27;s receiver</p><p>[04:00] chip can recover.</p><p>[04:03] Stretch that passive cable to five meters, and attenuation</p><p>[04:06] blows past 15 decibels.</p><p>[04:08] Crisp square waves smear into sluggish lumps where one bit&#x27;s</p><p>[04:11] tail crashes into the next—a mess engineers call inter-symbol</p><p>[04:15] interference, or ISI.</p><p>[04:17] On an oscilloscope, the eye diagram that measures signal</p><p>[04:21] clarity squeezes shut completely.</p><p>[04:23] The TV can no longer tell zeros from ones, FRL link training</p><p>[04:27] fails, the handshake resets, and your screen flashes snow or</p><p>[04:31] drops black for two seconds.</p><p>[04:33] Copper hits a wall at three meters, yet wall conduits and</p><p>[04:36] ceiling projectors routinely demand five or ten meters.</p><p>[04:39] You can&#x27;t exactly hang a PS5 from the ceiling.</p><p>[04:42] The fix is an Active Optical Cable, or AOC.</p><p>[04:45] If you&#x27;ve held one, you&#x27;ll notice the cord is thinner and</p><p>[04:49] lighter than chunky copper, yet the metal plugs are noticeably</p><p>[04:53] longer and run slightly warm.</p><p>[04:55] That warmth isn&#x27;t a fault—each plug hides a miniature</p><p>[04:59] electro-optical factory smaller than a fingernail, packed with</p><p>[05:03] lasers and silicon.</p><p>[05:05] Start with the plug labeled Source.</p><p>[05:07] The four 12-gigabit electrical lanes feed straight into a</p><p>[05:11] driver chip that rapidly pulses four tiny semiconductor lasers</p><p>[05:15] called VCSELs—vertical-cavity surface-emitting lasers.</p><p>[05:22] Those four lasers fire 850-nanometer infrared pulses down four</p><p>[05:26] glass fibers thinner than a hair.</p><p>[05:28] Light traveling in glass doesn&#x27;t suffer from skin effect at</p><p>[05:32] all—even across thirty or fifty meters, attenuation is tiny</p><p>[05:35] and electromagnetic noise can&#x27;t touch it.</p><p>[05:38] When those pulses reach the Display plug, four photodiodes</p><p>[05:42] catch the light and convert it back into current.</p><p>[05:45] An amplifier and retimer chip then reshape crisp square waves</p><p>[05:48] for your TV or projector.</p><p>[05:53] Now you can see what went wrong for the viewer whose</p><p>[05:56] electrician wired the ceiling only to get a black screen.</p><p>[05:59] The Source end only has laser transmitters, and the Display</p><p>[06:02] end only has photodiode receivers.</p><p>[06:04] That optical highway is strictly one-way.</p><p>[06:07] Plug it in backward, and the console&#x27;s electrical signal slams</p><p>[06:10] into a receiver chip with nowhere to go—leaving a dead black</p><p>[06:14] screen.</p><p>[06:14] A lot of people assume an optical HDMI cable is pure glass</p><p>[06:18] with zero copper inside, and that&#x27;s only half true.</p><p>[06:21] Strip back the jacket and you&#x27;ll find several thin copper</p><p>[06:24] wires bundled right beside the four glass fibers.</p><p>[06:27] HDMI still needs low-speed two-way signals—DDC for EDID and</p><p>[06:31] HDCP handshakes, CEC for remote control sync, hot-plug detect,</p><p>[06:35] eARC audio return to your soundbar, plus the 5-volt power</p><p>[06:38] line—and those all still travel over copper.</p><p>[06:41] Speaking of that 5-volt power wire, it hides the most</p><p>[06:44] overlooked compatibility trap in active optical cables.</p><p>[06:48] Pin 18 on an HDMI connector carries 5-volt DC power.</p><p>[06:51] When engineers wrote the spec, they never pictured laser chips</p><p>[06:54] living inside the plug;</p><p>[06:56] that pin was only meant to trickle power to read a sleeping</p><p>[06:59] TV&#x27;s EDID table.</p><p>[07:02] Because of that, the spec sets a stingy minimum for source</p><p>[07:06] devices: just 55 milliamps is enough to pass.</p><p>[07:09] A normal powered-on TV draws less than ten milliamps.</p><p>[07:12] Yet an active optical cable packs four lasers, a driver IC,</p><p>[07:15] receivers, and a retimer.</p><p>[07:17] Many long-run models pull 100 to 200 milliamps at full</p><p>[07:20] speed—two to three times the guaranteed budget.</p><p>[07:23] Generous consoles or graphics cards can usually absorb the</p><p>[07:27] load.</p><p>[07:27] Switch to a strict Blu-ray player, AV receiver, or laptop</p><p>[07:30] dongle, though, and that 5-volt rail sags—starving the lasers</p><p>[07:33] and crashing the DDC encryption handshake right back into</p><p>[07:37] flickers and blackouts.</p><p>[07:40] That&#x27;s why longer optical cables often sprout a thin USB power</p><p>[07:43] tail near the connector.</p><p>[07:45] Plugging it into a TV USB port or a 5-volt adapter defuses</p><p>[07:48] that ticking time bomb.</p><p>[07:51] The other trap is installation.</p><p>[07:52] Those four strands are real glass fiber—they hate being yanked</p><p>[07:56] by the connector through a conduit or bent into a sharp</p><p>[07:59] ninety-degree kink behind a wall-mounted TV.</p><p>[08:01] Crack the glass or pinch the bend too tight, the light leaks</p><p>[08:05] out, and a pricey cable is toast.</p><p>[08:06] Once you understand the physics, buying cables and running</p><p>[08:10] conduit stops being a guessing game.</p><p>[08:12] Prices swing wildly online, so sticking to these rules saves</p><p>[08:15] real money.</p><p>[08:16] For a desktop monitor or a console sitting right under the TV</p><p>[08:19] within three meters, a certified passive copper cable is the</p><p>[08:23] smartest buy.</p><p>[08:24] It works in either direction, needs zero power, shrugs off</p><p>[08:27] tight bends, and costs a fraction of optical.</p><p>[08:29] Don&#x27;t get fooled by giant 8K claims or gold-plated plugs—gold</p><p>[08:33] only fights corrosion, not high-frequency loss.</p><p>[08:36] Look for the official Ultra High Speed HDMI certification</p><p>[08:40] label instead.</p><p>[08:41] Genuine packaging carries a holographic anti-counterfeit</p><p>[08:44] sticker and QR code you can verify with the official HDMI</p><p>[08:46] certification app, and the cable jacket itself will have Ultra</p><p>[08:50] High Speed printed right on it.</p><p>[08:51] That certification also enforces strict low-EMI testing,</p><p>[08:55] making sure a cable pushing 48 gigabits per second doesn&#x27;t</p><p>[08:58] turn into a giant antenna jamming your nearby Wi-Fi, Bluetooth</p><p>[09:02] headset, or wireless controller.</p><p>[09:04] If your run goes past three meters—like a five-meter wall</p><p>[09:07] conduit or a ten-meter ceiling projector—stop gambling on</p><p>[09:10] cheap long copper and go straight for an active optical cable.</p><p>[09:14] Before sealing any wall, stick to two habits: lay the cable</p><p>[09:18] across the living room floor first and stress-test full 4K</p><p>[09:22] 120Hz HDR for ten minutes, then wrap bright tape on the Source</p><p>[09:26] and Display ends so nobody reverses it during the pull—and</p><p>[09:30] keep every bend gentle.</p><p>[09:32] Looking back, three meters isn&#x27;t some marketing gimmick</p><p>[09:36] invented to sell pricier cords.</p><p>[09:38] It&#x27;s a hard physical line drawn by 6-gigahertz skin effect and</p><p>[09:42] dielectric loss in copper.</p><p>[09:43] Short runs belong to certified passive copper—rock-solid,</p><p>[09:47] durable, and free of power headaches.</p><p>[09:50] Long runs belong to active optical cables, letting light haul</p><p>[09:54] the blistering video bandwidth while copper quietly handles</p><p>[09:57] low-speed control.</p><p>[10:00] Have you ever battled random flickers and blackouts wiring up</p><p>[10:03] a TV or projector—or discovered you fished a directional</p><p>[10:06] optical cable backward through the wall?</p><p>[10:09] Drop your cable horror stories in the comments below.</p><p>[10:12] If this video saved you from ripping open a wall, hit like,</p><p>[10:16] subscribe, and share it with a friend planning a setup.</p><p>[10:19] See you around, bye!</p></div></details>
+</article>
+<div class="pager"><a href="385-Google-Antigravity-s-NEW-theme-Is-INSANE.html">← Google Antigravity’s NEW /them</a><a href="387-反派也是會被一塊蛋糕收服的-一年只有一次的生日檔-2026-12-29-晚上6點闆娘生日慶絕對是全年最殺的優惠-千萬別錯.html">反派也是會被一塊蛋糕收服的🎂🥹一年只有一次的生日檔 2026 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

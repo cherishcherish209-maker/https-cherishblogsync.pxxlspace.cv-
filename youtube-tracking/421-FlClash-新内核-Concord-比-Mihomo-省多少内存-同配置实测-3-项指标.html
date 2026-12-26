@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlClash 新内核 Concord 比 Mihomo 省多少内存？同配置实测 3 项指标 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>FlClash 新内核 Concord 比 Mihomo 省多少内存？同配置实测 3 项指标</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-23</span><span>追踪视频·爱分享的marco</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/RkTAdyYGjUI" title="FlClash 新内核 Concord 比 Mihomo 省多少内存？同配置实测 3 项指标" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=RkTAdyYGjUI" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频在 Windows 上用同一份 Clash 配置和同一节点，对比 FlClash 新内核 Concord 与 Mihomo 的内存占用，并用 PowerShell 记录三项指标。实测中，Concord 的专用物理内存从 26.56 MB 降至 12.09 MB、总物理内存从 49.56 MB 降至 40.20 MB，视频还演示了新版 FlClash 导入订阅及单独查看内核进程内存的方法。</p>
+<h2>要点</h2>
+<ul>
+<li>同配置、同节点在 Windows 上分别运行 Mihomo 与 Concord，用 PowerShell 比较专用物理内存、总物理内存和私有提交内存</li>
+<li>专用物理内存由 26.56 MB 降至 12.09 MB</li>
+<li>总物理内存由 49.56 MB 降至 40.20 MB</li>
+<li>演示新版 FlClash 导入订阅、启动与联网测试，以及如何单独查看内核进程的内存占用</li>
+<li>还介绍 Concord 的特点与相关 GitHub 项目，并提及 NaïveProxy 协议、Surge/Loon/圈 X 模块和 MITM 代理与广告过滤原理</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2701 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（RkTAdyYGjUI.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] 大家好，欢迎来到 Marco 的 YouTube 频道</p><p>[00:03] 在本期视频开始之前，我先说一点其他内容</p><p>[00:06] ChromeGo 的订阅链接我已经更新了</p><p>[00:10] 大家到 GitHub 这个项目里面</p><p>[00:12] 导入新的订阅链接就可以继续使用了</p><p>[00:15] 如果你平时使用 Clash Verge</p><p>[00:17] FlClash 这些代理客户端</p><p>[00:20] 那么对于 Mihomo 这个内核应该并不陌生</p><p>[00:23] GitHub 上最近出现了一个新的内核</p><p>[00:27] 叫做 Concord</p><p>[00:28] 它是用 Rust 语言编写的</p><p>[00:30] 能够直接读取我们现在的 Clash 配置文件</p><p>[00:34] 并且它是由 FlClash 团队开发出来的</p><p>[00:37] 新版的 FlClash 使用的就是 Concord 内核</p><p>[00:42] 开发者测试数据显示</p><p>[00:45] 它的内存消耗比 Mihomo 降低了 50% 左右</p><p>[00:50] 除此之外，它还支持 NaïveProxy 协议</p><p>[00:54] 以及 Surge、Loon 的部分模块功能</p><p>[00:57] 今天我们就来测试一下这个内核</p><p>[01:00] 首先，它的 GitHub 项目地址是这个</p><p>[01:03] 这个是它的内核</p><p>[01:04] 这个是 FlClash</p><p>[01:07] 可以看到，它们的开发者是同一个项目组</p><p>[01:10] 就是这个 concord-net</p><p>[01:13] 新版的 FlClash 大概是这个样子</p><p>[01:16] 它的内核用的就是 Concord</p><p>[01:19] 它的使用也跟其他 Clash 客户端是一样的</p><p>[01:22] 比如说我们这里导入一个订阅链接来测试一下</p><p>[01:26] 点击这里的加号，选择链接</p><p>[01:29] 比如说我们复制一下 ChromeGo 的 Clash 订阅链接</p><p>[01:33] 然后把它粘贴到这里</p><p>[01:35] 名称随便设置一下，点击提交</p><p>[01:39] 可以看到已经拉取下来了</p><p>[01:41] 选中这个配置</p><p>[01:42] 点击仪表盘</p><p>[01:43] 点击这个按钮就可以启动</p><p>[01:45] 默认我们需要在系统代理或者虚拟网卡</p><p>[01:49] 这两个当中任选一个，才能正常上网</p><p>[01:53] 这里出站模式默认就是常用的规则模式</p><p>[01:57] 点击这里就可以启动了</p><p>[01:59] 可以看到已经启动成功了</p><p>[02:02] 我们打开无痕窗口</p><p>[02:04] 测试一下</p><p>[02:06] 可以看到 YouTube 可以正常打开</p><p>[02:09] 这次我们主要测试它的内核</p><p>[02:12] 因为桌面客户端使用的 UI 技术不一样</p><p>[02:16] 内存占用也是不一样的</p><p>[02:18] 我们主要看它的内核和 Mihomo 内核</p><p>[02:21] 两者之间有多少差距</p><p>[02:23] 首先我这里先停掉 FlClash</p><p>[02:26] 然后退出一下</p><p>[02:28] 下面我们就来测试一下 Concord 内核和 Mihomo 内核</p><p>[02:32] 我们使用同一个配置文件</p><p>[02:34] 在这里打开终端</p><p>[02:37] 通过这行命令</p><p>[02:38] 启动当前目录下的这个配置文件</p><p>[02:42] 回车</p><p>[02:43] 它也支持 Dashboard，我这里面已经配好了</p><p>[02:47] 可以访问这个链接</p><p>[02:49] 可以看到，这是 Mihomo v1.19.35 内核</p><p>[02:54] 可以看到我们当前使用这个节点</p><p>[02:56] 测试一下，打开 YouTube 试一下</p><p>[02:59] 可以看到 YouTube 可以正常打开</p><p>[03:02] 再开一个终端</p><p>[03:03] 通过这行代码来看一下它的内存占用</p><p>[03:08] 可以看到 Mihomo 这里</p><p>[03:10] 专用物理内存占用是 26.56 MB</p><p>[03:14] 总物理内存占用是 49.56 MB</p><p>[03:17] 私有提交内存是 80.41 MB</p><p>[03:20] 把 Mihomo 停掉</p><p>[03:22] 使用同一个配置文件</p><p>[03:25] 来到 Concord 这个目录</p><p>[03:27] 把这个粘贴一下，替换一下</p><p>[03:29] 在这里打开终端</p><p>[03:31] 通过这行命令启动 Concord 内核</p><p>[03:34] 可以看到已经启动了</p><p>[03:36] 打开无痕窗口，打开 YouTube</p><p>[03:39] 可以看到 YouTube 也可以正常打开</p><p>[03:41] 我们刷新一下这个页面</p><p>[03:43] 这里手动选择同一个节点</p><p>[03:45] 我们刚才用的是节点 20</p><p>[03:47] 这里也选择节点 20</p><p>[03:49] 打开无痕窗口，打开 YouTube</p><p>[03:53] 再运行一下刚才的内存测试命令</p><p>[03:58] 可以看到</p><p>[03:59] Concord 专用物理内存占用是 12.09 MB</p><p>[04:04] 总物理内存占用比它少一点</p><p>[04:07] 私有内存占用其实是比较低的</p><p>[04:11] 整体来看，两者的总物理内存占用</p><p>[04:15] 其实相差不是太大</p><p>[04:17] 主要是在私有内存</p><p>[04:19] 就是它们单独的进程内存占用</p><p>[04:22] Concord 确实比 Mihomo 占用少很多</p><p>[04:28] 另外 Concord 还有一个优势</p><p>[04:30] 就是它支持 NaïveProxy 协议</p><p>[04:33] 这个协议我有空的话单独测试一下</p><p>[04:37] 另外它还有一个比较独特的功能</p><p>[04:41] 就是它支持 Surge、Loon、圈 X</p><p>[04:43] 这些软件的模块功能</p><p>[04:46] 相当于是个插件</p><p>[04:48] 利用类似的插件，我们可以做到</p><p>[04:51] 广告过滤、分流等等</p><p>[04:53] 它这个 MITM 模块功能相当于是一个中间人</p><p>[04:58] 因为现在很多 App 使用的技术</p><p>[05:01] 都是通过 HTTPS 加密的</p><p>[05:03] 要解密当中的内容，比如说拦截广告</p><p>[05:07] 把广告识别出来</p><p>[05:09] 就需要使用中间人代理技术</p><p>[05:12] 通过 Concord 提供的模块插件功能</p><p>[05:16] 可以更好地拦截一些 App 里面的广告</p><p>[05:19] 这个如果有时间的话，我们再具体测试一下</p></div></details>
+</article>
+<div class="pager"><a href="420-扔掉ComfyUI3-最强小显卡视频平台-Tela-Studio重大升级-新引擎全量功能-精讲多模态高质量视频生成方法S.html">← 扔掉ComfyUI3️⃣最强小显卡视频平台！Tela-Stu</a><a href="422-比特币还会跌到3-5万美元吗-我为什么一直没停定投-BiyaPay-熊市加仓计划.html">比特币还会跌到3.5万美元吗？我为什么一直没停定投｜Biya →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
