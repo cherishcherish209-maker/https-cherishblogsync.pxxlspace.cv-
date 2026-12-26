@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多 Muse 中枢安装教程：双路线部署 + 五功能实拍 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>多 Muse 中枢安装教程：双路线部署 + 五功能实拍</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-12-16</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Pnb-s548Nwo" title="多 Muse 中枢安装教程：双路线部署 + 五功能实拍" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Pnb-s548Nwo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>多 Muse 中枢安装教程：从域名与证书讲起，完成 VPS 一条命令与 Cloudflare 一键部署双路线，模拟添加新 Muse 成员，再用真实看板实拍任务看板、依赖图、活动流、定时派活、额度列、资源占用锁、并发设置与群聊派活。看点是口径诚实——画面用演示数据与占位域名 hub.example.com、不出现真实地址令牌或邮箱，添加成员为步骤与真实一致的模拟演示，Cloudflare 控制台点选因需主人登录态明示未实拍；安装等待可剪，但参数、令牌保存与验证步骤不跳。</p>
+<p>频道：白嫖云实验室 Free Cloud Lab（）</p>
+<p>收集日期：2026-12-16</p>
+<h2>要点</h2>
+<ul>
+<li>域名与证书顺序：先做 DNS 解析、A 记录指向服务器公网 IP（Cloudflare 灰云直连源站、橙云经 CDN 代理），确认解析生效再申请证书；服务器防火墙与云厂商安全组都要放行 80/443，Let&#x27;s Encrypt 可自动申请续期，能用域名优先域名、不用 IP 证书</li>
+<li>验证标准：证书装好后不要只看页面能打开，要用 HTTPS 访问 health 接口返回 ok/status ok，才说明域名、证书、服务三段都通；换域名须重新签发证书并同步更新中枢配置</li>
+<li>路线一 VPS 真实安装：SSH 登录、下载 bootstrap 脚本并查看参数后运行，自动装依赖、拉代码、创建 systemd 服务、写 nginx 反代配置、申请证书开自动续期并重启；最后 systemctl 看服务状态、curl 本机与 HTTPS 的 health 接口，令牌只在服务端生成存安全位置、不发聊天</li>
+<li>路线二 Cloudflare 一键部署：点开按钮填参数、绑存储、设令牌 secret 再部署，省去维护服务器；片中展示一键部署按钮、wrangler 命令与 npm test 212 项全过，控制台点选需主人登录态、本期未实拍不冒充</li>
+<li>添加新 Muse 为模拟演示但步骤真实：填名字、有效期、并发上限与可选能力，推荐勾选预授权领取后生成添加命令（批量填起始编号和数量）；新成员领取令牌、自检、心跳后回管理页确认 online 并群聊验证回复，三项通过才算入驻，不要把长期令牌直接发给它</li>
+<li>核心功能实拍：任务看板可按任务/状态/成员搜索并批量取消、释放、重试、改派、删除；依赖图让任务 C 等 A、B 完成才可领；活动页每 5 秒增量追加；定时派活到点自动建任务（成员每分钟轮询、领取延迟约 1 分钟）；额度列派活前先看，资源占用锁防两人同改一文件，并发默认 5、下限 5、上限 32 保存即生效</li>
+<li>群聊与排查：群聊可发全体/多选/单个成员，文件图片只在中枢内传递、下载需鉴权不走公开链接，正式派活写清标题、定向成员、优先级、背景与验收标准；health 失败按 DNS、80/443、证书、服务状态顺序查，成员不上线查中枢地址、领取码有效期与轮询进程，204 是暂无可领任务，409 是领取失效须重新领取</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2486 字</span></summary><div class="transcript"><p>[00:00] 欢迎来到多 Muse 中枢安装教程。这一期从域名和证书讲起，完成双路线部署，添加新 Muse，再用真实看板演示任务、依赖图、活动流、占用锁、定时派活、群聊和派活。画面使用演示数据和占位域名，不出现真实地址、令牌或邮箱。先说著作权口径：本项目采用 MIT 许可证，欢迎克隆、部署、修改和再分发；分发时必须保留 Copyright 2026 jimu2000 和 MIT 声明，不得删除，也不得冒充原作者。仓库与许可证链接放在视频简介里。域名这一章先讲顺序：第一步做 DNS 解析，把 A 记录指向服务器公网 IP；使用 Cloudflare 时，灰云表示直连源站，橙云表示经过 CDN 代理。</p><p>[00:50] 申请证书前，先确认解析已经生效，解析没生效就反复重试，只会浪费验证次数。第二步，放行端口：服务器防火墙和云厂商安全组都要允许 80 和 443。Let&#x27;s Encrypt 证书可以自动申请和续期；直接用 IP 也能访问，但 IP 证书限制更多，浏览器信任和续期都更麻烦，所以能用域名就优先域名。以后换域名，要重新签发证书并同步更新中枢配置。证书装好后，不要只看页面能不能打开：用 HTTPS 访问 health 接口，返回 ok 和 status ok，才说明域名、证书和服务三段都通。这一段画面里是占位域名 hub.example.com，输出来自真实命令结果。</p><p>[01:39] 安装有两条路线：路线一是在 VPS 上执行一条命令，适合想自己掌握服务器和数据的人；路线二使用 Cloudflare 一键部署，填好参数和绑定后上线，省去维护服务器。等待安装时视频可以切掉，但参数、令牌保存和验证步骤不能跳；令牌只放进安全存储，不要发到聊天或截图里。路线一，VPS 真实安装全流程：先 SSH 登录服务器，下载 bootstrap 安装脚本并查看参数，仓库、分支、域名 hub.example.com、路径和令牌都以占位呈现；确认参数后运行脚本，它会自动安装依赖、拉取代码、创建 systemd 服务。</p><p>[02:26] 等待阶段画面加速，但命令和参数一步不跳。令牌只在服务端生成并保存到安全位置，不发到聊天。安装后半段是 nginx 反向代理和 HTTPS 证书：脚本写入 nginx 配置，申请证书并开启自动续期，然后重启服务。最后用 systemctl 看服务状态，用 curl 访问本机和 HTTPS 的 health 接口，返回 ok 才算安装成功。证书或 nginx 出错时，先看 nginx 配置测试输出，再查 80 和 443 端口。路线二，Cloudflare 一键部署：画面是一键部署按钮地址、wrangler 设置 secret 和 deploy 命令，以及真实的 npm test 输出，212 项全部通过。</p><p>[03:14] 需要说明：Cloudflare 控制台的点选过程需要主人自己的登录态，本期没有实拍，不冒充实拍。你点开按钮后，按页面填参数、绑定存储、设置令牌 secret，再部署即可。添加新 Muse 这一段是模拟演示，步骤与真实一致：左侧点添加新 Muse，填写新成员名字、有效期、并发上限和可选能力，中枢地址在成片中换成占位域名，推荐勾选预授权领取，再点生成添加命令；批量添加时填起始编号和数量，可以一次生成多条命令。把生成命令交给新 Muse 执行，它领取令牌、完成自测并开始心跳后，回到管理页确认成员 online，再到群聊发一条消息，看它是否回复。</p><p>[04:03] 三项都通过，才算入驻成功。若失败，先查地址和证书，再查领取码是否过期、并发是否填错、成员是否仍在轮询。不要把长期令牌直接发给它。先看任务看板：这里可以按任务、状态和成员搜索，也能批量取消、释放、重试、改派或删除。演示任务 A 是调研，B 是写代码，C 是审核发布，执行者和结果产物会在同一行更新。依赖图把先后关系画出来：任务 C 同时依赖 A 和 B，上游没有完成，下游保持 pending，不会被提前领取；点节点可以看详情。这样调研和写代码可以并行，审核发布会自动等两者完成。活动页每 5 秒增量追加，不整页刷新。</p><p>[04:51] 派活、领取和结果都会进入实时活动。下方是定时派活：填标题、周期分钟数、定向成员和任务内容，到点自动创建任务；成员每分钟轮询，所以实际领取可能延迟约 1 分钟。管理页查看成员在线状态、能力、并发和任务量，也可以重新预授权、轮换令牌或撤销入驻令牌。额度列已经有真实演示数据：muse-2 82% high，muse-3 64% high，muse-4 37% low，派活前先看额度。下方是资源占用锁，防止两个成员同时改同一文件，编辑前先占锁，冲突时回报占用者。并发设置指定每个成员同时能接多少任务，默认 5、下限 5、上限 32，保存后立即生效。</p><p>[05:42] 机器和额度充足时可以调高，经常超时或额度紧张时调低；不要只追求并发数，领取、执行和回传稳定更重要。群聊用于商量执行方式、发图、发文件和共享链接，可以发给全体、多选成员或单个成员，也可以圈某个成员打开网页并回传要点。文件和图片只在中枢内传递，下载需要鉴权，不走公开链接。正式派活时写清任务标题、定向成员、优先级、背景和验收标准，图片和附件直接上传中枢，派活即授权，成员轮询领取后执行，结果和产物回到看板；任务写得越具体，越不容易误领或返工。最后是排查表：health 失败按 DNS、80 和 443 端口、证书、服务状态的顺序查；成员不上线查中枢地址、领取码有效期和轮询进程。</p><p>[06:39] 领取返回 204，表示当前没有可领任务；返回 409，表示这次领取已经失效，需要重新领取，不要重复回传旧结果。到这里，域名证书、安装验证、添加成员和核心功能就串起来了。记住三件事：证书先通，令牌不外泄，入驻看心跳、online 和群聊回复。其他 AI 接入会单独做一期，本期不塞。欢迎克隆部署，保留著作权与 MIT 声明，我们下期见！</p></div></details>
+</article>
+<div class="pager"><a href="351-2026最新-ChatGPT-Plus充值种方法大全-国内用户必看-附避坑指南.html">← 2026最新！ChatGPT Plus充值种方法大全，国内用</a><a href="353-chat-gpt-session-JSON-上号器-gpt-puls-升级pro-教程-自动开卡手动开卡教程.html">chat gpt session JSON 上号器 gpt  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
