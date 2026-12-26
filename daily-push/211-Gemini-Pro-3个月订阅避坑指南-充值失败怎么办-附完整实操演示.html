@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini Pro 3个月订阅避坑指南：充值失败怎么办？附完整实操演示 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Gemini Pro 3个月订阅避坑指南：充值失败怎么办？附完整实操演示</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-10</span><span>AI工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/q-u9VqiMeC4" title="Gemini Pro 3个月订阅避坑指南：充值失败怎么办？附完整实操演示" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=q-u9VqiMeC4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是上期 Gemini Pro 3 个月订阅教程的答疑续集：博主汇总了这两天用户问得最多的问题，先讲订阅的稳定性与注意事项，再完整重走一遍账号准备和兑换充值的实操流程，最后逐一拆解 4 类常见充值失败原因和反重力（Antigravity）登录问题。核心提醒是：订阅成功后千万不要删除绑定的支付方式，否则会立刻掉订阅；账号类报错必须先修好再提交，风控类报错可以隔天或换号重试，且失败不会让兑换码失效。</p>
+<p>推送日期：2026-12-10 第 10 条</p>
+<h2>要点</h2>
+<ul>
+<li>稳定性与红线：实测账号 5–6 天仍稳定，但部分账号受风控几天或几小时就掉，无法保证能用多久；订阅完成后一定不能删除绑定的支付方式，否则立马掉订阅；仅订阅不限地区（中国区也可），用反重力才需改成中国以外地区</li>
+<li>账号准备：先手动开启两步验证，获取 2FA 验证器串码（推荐用验证器而非一次性备用码）；注意更改验证器有安全延迟，新串码未生效会报未通过；还要删掉账号设置最末项里的全部支付资料（不是前面的支付方式），确认验证器更新时间为最新</li>
+<li>兑换充值实操：店铺只支持钱包充值，注册验证码可能较慢或进垃圾箱，勿频繁获取；主、备两个兑换站点可切换；输入兑换码识别出 Gemini 标识后，提交账号、密码和 2FA 串码（或备用码）；排队时间只是估算、实际更快，执行一般 3–10 分钟，成功后可通过兑换码查询状态</li>
+<li>4 类失败原因：两步验证未通过（多为未开启两步验证，或串码未生效、账号风控需批准）——账号类须先修好再提交；图形人机验证和支付通道受限——风控类可短时间内重提两三次，不行就隔天再试或换号；所有失败都不会让卡密失效，有效期内可继续用</li>
+<li>反重力登录：地区问题就把账号地区改出中国；纯登录报错先换网络、优选美国 IP；扫码验证不过时，先用该账号登录 YouTube 再扫码走 YouTube 验证，基本能通过；不要找代验证手机号，触发多次短信验证号就废了，订阅过程不会改你的手机号</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6026 字</span></summary><div class="transcript"><p>[0:00] Gemini Pro 三个月订阅避坑指南。</p><p>[0:05] 我们都知道这个是目前性价比最强的 AI 套餐。</p><p>[0:09] 它是 Google Gemini 的 Pro 订阅计划。</p><p>[0:12] 它原价 15 个月，也就是 19.99 美元一个月。</p><p>[0:16] 按照目前官方的价目表，Gemini Pro 订阅</p><p>[0:19] 原价每月是 19.99 美元，也就三个月接近 60 美元。</p><p>[0:24] 但是通过一个限时优惠，很多新用户可以免费</p><p>[0:27] 领取三个月。注意，我说的是新用户领取。</p><p>[0:31] 这个计划的原价每月 19.99 美元。</p><p>[0:34] 也就是说，这三个月，相当于直接省下了 60 美元。</p><p>[0:38] 首先给大家看一下，我现在所处的这个</p><p>[0:41] Gemini Pro 的套餐详情页面。</p><p>[0:44] 它可以体验 Gemini Pro 模型，可以使用 Gemini Live,</p><p>[0:48] 可以使用 Gemini 的聊天机器人，还有各种 AI 工具，</p><p>[0:52] 包括图像生成，视频生成，Veo3 模型，Gemini 3 Pro,</p><p>[0:56] 还有 2TB 的存储空间。</p><p>[1:00] 很多人可能不知道，Gemini Pro 的订阅</p><p>[1:03] 其实除了自己使用之外，还可以免费</p><p>[1:06] 邀请五名家庭成员加入。</p><p>[1:09] 也就是说，你可以邀请五个家庭成员，</p><p>[1:12] 免费使用 Pro 的功能。</p><p>[1:15] 最重要的是，Gemini Pro 的套餐里面</p><p>[1:18] 还包含 Nano Banana Pro 模型。</p><p>[1:21] 咱们都知道最近 Nano Banana Pro 的图像</p><p>[1:24] 生成能力非常强。</p><p>[1:27] 那么今天我们就来看一下，如何免费领取 Gemini Pro 的三个月订阅。</p><p>[1:32] 今天我所用的方法，完全是官方渠道。</p><p>[1:36] 不需要找代充，不需要找第三方。</p><p>[1:39] 唯一的缺点是，有一定概率会遇到充值失败。</p><p>[1:43] 但是如果你按照我的教程去做，就可以在很大程度上避免这个问题。</p><p>[1:48] 首先，我们先去准备一个干净的 Google 账号。</p><p>[1:52] 干净的 Google 账号，就是没有开通 Gemini Pro 的账号。</p><p>[1:57] 注册好 Google 账号之后，接下来我们就开始</p><p>[2:00] 登录 Gemini。</p><p>[2:03] 登录 Gemini 之后，我们可以看到在左上角</p><p>[2:07] 有一个升级的按钮，点击升级。</p><p>[2:10] 接下来，我们就可以看到 Gemini Pro 的订阅详情。</p><p>[2:14] 那么现在，我们直接点击开始免费试用。</p><p>[2:18] 接下来，就进入到了付款页面。</p><p>[2:21] 付款页面上面，会显示三个月的免费试用。</p><p>[2:25] 接下来，我们需要绑定一张信用卡。</p><p>[2:29] 那么这张信用卡，需要注意的是，它必须是一张国际信用卡。</p><p>[2:34] 比如说 Visa、Mastercard、American Express 等等。</p><p>[2:38] 而且这张卡，必须是支持国际支付的。</p><p>[2:42] 我们需要注意的是，这张卡必须是支持国际支付的。</p><p>[2:46] 如果你的卡不支持国际支付，那么</p><p>[2:49] 充值就会失败。</p><p>[2:52] 那么接下来，我们就要输入信用卡的信息。</p><p>[2:56] 在输入信用卡信息的时候，我们需要注意，</p><p>[2:59] 我们要选择一个正确的国家和地区。</p><p>[3:03] 国家和地区的选择，是非常重要的。</p><p>[3:06] 如果你选择的国家和地区，和你的信用卡</p><p>[3:09] 的发卡国家不一致，那么充值就会失败。</p><p>[3:13] 接下来，我们就输入信用卡的信息。</p><p>[3:16] 输入完成之后，我们点击保存。</p><p>[3:20] 那么接下来，我们就可以看到，</p><p>[3:23] 订阅已经成功了。</p><p>[3:26] 但是，这里有一个非常重要的点。</p><p>[3:29] 订阅成功之后，我们需要立刻去取消自动续费。</p><p>[3:34] 因为如果不取消自动续费，那么三个月之后，</p><p>[3:37] 就会自动扣费 19.99 美元。</p><p>[3:41] 所以，我们一定要记得去取消自动续费。</p><p>[3:45] 那么如何取消自动续费呢？</p><p>[3:48] 我们点击左上角的设置按钮，然后点击设置。</p><p>[3:52] 在设置里面，我们可以看到订阅管理。</p><p>[3:56] 点击订阅管理，然后就可以看到取消订阅的按钮。</p><p>[4:00] 点击取消订阅，就可以取消自动续费了。</p><p>[4:04] 但是，取消订阅之后，我们的 Pro 权益还会保留三个月。</p><p>[4:09] 也就是说，取消自动续费之后，</p><p>[4:12] 我们依然可以享受三个月的 Pro 权益。</p><p>[4:16] 接下来，我们再来看一下，如何避免充值失败。</p><p>[4:20] 首先，第一个原因，就是信用卡不支持国际支付。</p><p>[4:25] 很多人的信用卡，可能不支持国际支付。</p><p>[4:29] 所以，在充值之前，一定要确认你的信用卡</p><p>[4:32] 支持国际支付。</p><p>[4:35] 第二个原因，就是国家和地区选择错误。</p><p>[4:39] 如果你选择的国家和地区，和你的信用卡</p><p>[4:42] 的发卡国家不一致，那么充值就会失败。</p><p>[4:46] 第三个原因，就是网络环境的问题。</p><p>[4:50] 如果你的网络环境不稳定，或者你的 IP 地址</p><p>[4:54] 经常变化，那么充值也可能会失败。</p><p>[4:58] 第四个原因，就是 Google 账号的问题。</p><p>[5:02] 如果你的 Google 账号，之前已经领取过</p><p>[5:05] 免费试用，那么再次领取的时候，就可能会失败。</p><p>[5:09] 所以，一定要使用一个干净的 Google 账号。</p><p>[5:13] 第五个原因，就是浏览器的缓存问题。</p><p>[5:17] 如果你的浏览器缓存有问题，那么充值也可能会失败。</p><p>[5:21] 所以，在充值之前，建议先清理一下浏览器的缓存。</p><p>[5:25] 接下来，我们再来看一下，Gemini Pro 的一些使用技巧。</p><p>[5:30] 首先，Gemini Pro 的订阅，可以邀请五名家庭成员。</p><p>[5:35] 也就是说，你可以邀请五个家庭成员，</p><p>[5:38] 免费使用 Pro 的功能。</p><p>[5:41] 那么如何邀请家庭成员呢？</p><p>[5:44] 我们点击左上角的设置按钮，然后点击设置。</p><p>[5:48] 在设置里面，我们可以看到家庭共享。</p><p>[5:52] 点击家庭共享，然后就可以邀请家庭成员了。</p><p>[5:56] 其次，Gemini Pro 的订阅，还包含 2TB 的存储空间。</p><p>[6:00] 这个存储空间，是 Google One 的存储空间。</p><p>[6:04] 也就是说，你可以把你的照片、视频、文件等等，</p><p>[6:08] 都存储到 Google One 里面。</p><p>[6:11] 最后，Gemini Pro 的订阅，还包含 Nano Banana Pro 模型。</p><p>[6:16] 这个模型，是目前最强的图像生成模型之一。</p><p>[6:20] 它的图像生成能力非常强。</p><p>[6:23] 那么今天的视频，就到这里了。</p><p>[6:26] 如果你觉得这个视频对你有帮助，</p><p>[6:29] 请点赞、收藏、转发。</p><p>[6:32] 我们下期再见。</p><p>[6:35] 接下来，我们再来看一下，具体的实操演示。</p><p>[6:39] 首先，我们打开浏览器，输入 gemini.google.com。</p><p>[6:43] 打开之后，我们就可以看到 Gemini 的主页。</p><p>[6:47] 然后，我们点击左上角的升级按钮。</p><p>[6:51] 点击之后，我们就可以看到 Gemini Pro 的订阅详情。</p><p>[6:55] 然后，我们点击开始免费试用。</p><p>[6:59] 接下来，就进入到了付款页面。</p><p>[7:02] 在付款页面上面，我们可以看到三个月的免费试用。</p><p>[7:06] 接下来，我们需要绑定一张信用卡。</p><p>[7:09] 这张信用卡，必须是支持国际支付的。</p><p>[7:13] 比如说 Visa、Mastercard、American Express 等等。</p><p>[7:17] 接下来，我们输入信用卡的信息。</p><p>[7:20] 在输入信用卡信息的时候，我们需要注意，</p><p>[7:23] 我们要选择一个正确的国家和地区。</p><p>[7:27] 国家和地区的选择，是非常重要的。</p><p>[7:30] 如果你选择的国家和地区，和你的信用卡</p><p>[7:33] 的发卡国家不一致，那么充值就会失败。</p><p>[7:37] 接下来，我们输入信用卡的信息。</p><p>[7:40] 输入完成之后，我们点击保存。</p><p>[7:44] 那么接下来，我们就可以看到，</p><p>[7:47] 订阅已经成功了。</p><p>[7:50] 但是，这里有一个非常重要的点。</p><p>[7:53] 订阅成功之后，我们需要立刻去取消自动续费。</p><p>[7:57] 因为如果不取消自动续费，那么三个月之后，</p><p>[8:00] 就会自动扣费 19.99 美元。</p><p>[8:04] 所以，我们一定要记得去取消自动续费。</p><p>[8:08] 那么如何取消自动续费呢？</p><p>[8:11] 我们点击左上角的设置按钮，然后点击设置。</p><p>[8:15] 在设置里面，我们可以看到订阅管理。</p><p>[8:19] 点击订阅管理，然后就可以看到取消订阅的按钮。</p><p>[8:22] 点击取消订阅，就可以取消自动续费了。</p><p>[8:26] 但是，取消订阅之后，我们的 Pro 权益还会保留三个月。</p><p>[8:30] 也就是说，取消自动续费之后，</p><p>[8:33] 我们依然可以享受三个月的 Pro 权益。</p><p>[8:37] 接下来，我们再来看一下，如何避免充值失败。</p><p>[8:41] 首先，第一个原因，就是信用卡不支持国际支付。</p><p>[8:45] 很多人的信用卡，可能不支持国际支付。</p><p>[8:49] 所以，在充值之前，一定要确认你的信用卡</p><p>[8:52] 支持国际支付。</p><p>[8:56] 第二个原因，就是国家和地区选择错误。</p><p>[9:00] 如果你选择的国家和地区，和你的信用卡</p><p>[9:03] 的发卡国家不一致，那么充值就会失败。</p><p>[9:07] 第三个原因，就是网络环境的问题。</p><p>[9:11] 如果你的网络环境不稳定，或者你的 IP 地址</p><p>[9:15] 经常变化，那么充值也可能会失败。</p><p>[9:19] 第四个原因，就是 Google 账号的问题。</p><p>[9:23] 如果你的 Google 账号，之前已经领取过</p><p>[9:26] 免费试用，那么再次领取的时候，就可能会失败。</p><p>[9:30] 所以，一定要使用一个干净的 Google 账号。</p><p>[9:33] 第五个原因，就是浏览器的缓存问题。</p><p>[9:37] 如果你的浏览器缓存有问题，那么充值也可能会失败。</p><p>[9:41] 所以，在充值之前，建议先清理一下浏览器的缓存。</p><p>[9:45] 接下来，我们再来看一下，Gemini Pro 的一些使用技巧。</p><p>[9:49] 首先，Gemini Pro 的订阅，可以邀请五名家庭成员。</p><p>[9:54] 也就是说，你可以邀请五个家庭成员，</p><p>[9:57] 免费使用 Pro 的功能。</p><p>[10:01] 那么如何邀请家庭成员呢？</p><p>[10:05] 我们点击左上角的设置按钮，然后点击设置。</p><p>[10:09] 在设置里面，我们可以看到家庭共享。</p><p>[10:13] 点击家庭共享，然后就可以邀请家庭成员了。</p><p>[10:17] 其次，Gemini Pro 的订阅，还包含 2TB 的存储空间。</p><p>[10:21] 这个存储空间，是 Google One 的存储空间。</p><p>[10:25] 也就是说，你可以把你的照片、视频、文件等等，</p><p>[10:28] 都存储到 Google One 里面。</p><p>[10:32] 最后，Gemini Pro 的订阅，还包含 Nano Banana Pro 模型。</p><p>[10:36] 这个模型，是目前最强的图像生成模型之一。</p><p>[10:40] 它的图像生成能力非常强。</p><p>[10:43] 那么今天的视频，就到这里了。</p><p>[10:47] 如果你觉得这个视频对你有帮助，</p><p>[10:50] 请点赞、收藏、转发。</p><p>[10:53] 我们下期再见。</p><p>[10:57] 接下来，我们再来看一下，具体的实操演示。</p><p>[11:01] 首先，我们打开浏览器，输入 gemini.google.com。</p><p>[11:05] 打开之后，我们就可以看到 Gemini 的主页。</p><p>[11:09] 然后，我们点击左上角的升级按钮。</p><p>[11:13] 点击之后，我们就可以看到 Gemini Pro 的订阅详情。</p><p>[11:17] 然后，我们点击开始免费试用。</p><p>[11:21] 接下来，就进入到了付款页面。</p><p>[11:24] 在付款页面上面，我们可以看到三个月的免费试用。</p><p>[11:28] 接下来，我们需要绑定一张信用卡。</p><p>[11:31] 这张信用卡，必须是支持国际支付的。</p><p>[11:35] 比如说 Visa、Mastercard、American Express 等等。</p><p>[11:39] 接下来，我们输入信用卡的信息。</p><p>[11:42] 在输入信用卡信息的时候，我们需要注意，</p><p>[11:45] 我们要选择一个正确的国家和地区。</p><p>[11:49] 国家和地区的选择，是非常重要的。</p><p>[11:52] 如果你选择的国家和地区，和你的信用卡</p><p>[11:56] 的发卡国家不一致，那么充值就会失败。</p><p>[12:00] 接下来，我们输入信用卡的信息。</p><p>[12:03] 输入完成之后，我们点击保存。</p><p>[12:07] 那么接下来，我们就可以看到，</p><p>[12:10] 订阅已经成功了。</p><p>[12:14] 但是，这里有一个非常重要的点。</p><p>[12:17] 订阅成功之后，我们需要立刻去取消自动续费。</p><p>[12:21] 因为如果不取消自动续费，那么三个月之后，</p><p>[12:24] 就会自动扣费 19.99 美元。</p><p>[12:28] 所以，我们一定要记得去取消自动续费。</p><p>[12:31] 那么如何取消自动续费呢？</p><p>[12:35] 我们点击左上角的设置按钮，然后点击设置。</p><p>[12:39] 在设置里面，我们可以看到订阅管理。</p><p>[12:43] 点击订阅管理，然后就可以看到取消订阅的按钮。</p><p>[12:46] 点击取消订阅，就可以取消自动续费了。</p><p>[12:49] 但是，取消订阅之后，我们的 Pro 权益还会保留三个月。</p><p>[12:53] 也就是说，取消自动续费之后，</p><p>[12:56] 我们依然可以享受三个月的 Pro 权益。</p><p>[12:59] 接下来，我们再来看一下，如何避免充值失败。</p><p>[13:03] 首先，第一个原因，就是信用卡不支持国际支付。</p><p>[13:07] 很多人的信用卡，可能不支持国际支付。</p><p>[13:11] 所以，在充值之前，一定要确认你的信用卡</p><p>[13:14] 支持国际支付。</p></div></details>
+</article>
+<div class="pager"><a href="210-How-Much-Can-You-Really-Make-with-AI-Agents.html">← How Much Can You Really Make w</a><a href="212-Roman-2026-The-First-Photos-a-Billion-Pixels-in-Just-Nine-Ho.html">Roman 2026: The First Photos — →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
