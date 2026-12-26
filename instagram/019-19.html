@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>.... · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>....</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-24</span><span>@vm_radiant7</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhW5GRVoCrH/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>账号 @vm_radiant7 发布一条仅带省略号和 #valorant 标签的帖子，未提供更多文字说明。</p>
+<p>账号：VM Radiant（@vm_radiant7）</p>
+<p>点赞：46059</p>
+<p>播放：355575</p>
+<h2>要点</h2>
+<ul>
+<li>文案仅有省略号，无具体内容说明</li>
+<li>话题标签为 #valorant</li>
+</ul>
+<h2>文案全文</h2>
+<p>....</p>
+<p>#valorant</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">453 字</span></summary><div class="transcript"><p>S1: 刷我的卡，朋友们</p><p>S2: 搞快点，我这铁臂膀都挂满了</p><p>S3: 别提那件毛衣</p><p>S4: 趁大雪前快回去</p><p>S4: 我没睡着呢</p><p>S2: 悠着点小子，别把我的厨房点了</p><p>S5: 放松吧老哥</p><p>S6: 别急，姜饼马上就好</p><p>S7: 该你走了。料你也没想到这一招吧。还是这么好猜，老朋友。将军！</p><p>S8: 放轻松，阿米尔，一切如常。有你在，诺拉永远如此。真甜啊！好嘞，给主角让个位置吧</p><p>S9: 还行吗？就像在家一样。笑一个，朋友们</p><p>S10: 哈哈，看它那劲头。热奶茶来咯！干杯</p><p>S11: 交给你啦，小家伙。快看，姐妹们。比任何星星都耀眼，我的宝贝</p><p>S12: 副歌归我唱。搞什么，别碰那个遥控器。哈哈，上啊霓虹</p><p>S13: 来段独奏。小家伙，冲啊</p><p>S14: 吵死了这帮笨蛋。下一首归我</p><p>S15: 三、二、一。看天上咯</p><p>S16: 比盯着实验室屏幕好多了吧，小天才。误差零点零秒。圣诞快乐，蕾菈</p><p>S17: 哇哦，贼棒了。小蝴蝶们，也去凑个热闹吧。哈哈，再加上我的星光。这才叫绝了，伙伴们</p><p>S18: 看天上，皮蛋。圣诞快乐，小兄弟</p></div></details><details class="grp"><summary>原文转写稿<span class="cnt">994 字</span></summary><div class="transcript"><p>S1: Put it on my card, mes amis</p><p>S2: Hurry up—my arms are maxed out</p><p>S3: Don&#x27;t mention the sweater</p><p>S4: Move out before snowfall</p><p>S4: I wasn&#x27;t asleep</p><p>S2: Easy kid—don&#x27;t torch my kitchen</p><p>S5: Relax bruv</p><p>S6: Almost done</p><p>S7: Your move buddy. Bet you didn&#x27;t see that coming. Still predictable old friend. Checkmate!</p><p>S8: Relax Amir it&#x27;s fine. With you here Nora always. Sweet! Now leave room for the star</p><p>S9: You okay there? Just like home. Smile friends</p><p>S10: Haha look at her go. Hot chai&#x27;s ready Cheers</p><p>S11: All yours kid. Look hermanas. Brighter than any star mi vida</p><p>S12: Chorus is mine. Lintik don&#x27;t touch that remote. Haha go Neon</p><p>S13: Drop the solo. Little buddy orale</p><p>S14: Noisy idiots. Next track&#x27;s mine</p><p>S15: Three two one. Eyes on the sky</p><p>S16: Beats staring at lab screens huh genius. Zero-point-zero seconds off. Merry Christmas Raze</p><p>S17: Ooh pure dead brilliant. Wee butterflies join the show. Haha add my starlight. Now that&#x27;s cosmic chale</p><p>S18: Look up there Wingman. Merry Christmas hermano</p></div></details><details class="grp"><summary>画面文字<span class="cnt">1250 字</span></summary><div class="transcript"><p>Put it on my card, mes amis</p><p>刷我的卡，朋友们</p><p>Hurry up—my arms are maxed out</p><p>搞快点，我这铁臂膀都挂满了</p><p>Don&#x27;t mention the sweater</p><p>别提那件毛衣</p><p>Move out before snowfall</p><p>趁大雪前快回去</p><p>I wasn&#x27;t asleep</p><p>我没睡着呢</p><p>Easy kid—don&#x27;t torch my kitchen</p><p>悠着点小子，别把我的厨房点了</p><p>Relax bruv</p><p>放松吧老哥</p><p>Almost done</p><p>别急姜饼马上就好</p><p>Your move buddy</p><p>该你走了</p><p>Bet you didn&#x27;t see that coming</p><p>料你也没想到这一招吧</p><p>Still predictable old friend</p><p>还是这么好猜，老朋友</p><p>Checkmate!</p><p>将军！</p><p>Relax Amir it&#x27;s fine</p><p>放轻松，阿米尔，一切如常</p><p>With you here Nora always</p><p>有你在，诺拉永远如此</p><p>Sweet! Now leave room for the star</p><p>真甜啊！好嘞，给主角让个位置吧</p><p>You okay there?</p><p>还行吗？</p><p>Just like home</p><p>就像在家一样</p><p>Smile friends</p><p>笑一个，朋友们</p><p>Haha look at her go</p><p>哈哈，看它那劲头</p><p>Hot chai&#x27;s ready Cheers</p><p>热奶茶来咯！干杯</p><p>All yours kid</p><p>交给你啦，小家伙</p><p>Look hermanas</p><p>快看，姐妹们</p><p>Brighter than any star mi vida</p><p>比任何星星都耀眼，我的宝贝</p><p>Chorus is mine</p><p>副歌归我唱</p><p>Lintik don&#x27;t touch that remote</p><p>搞什么，别碰那个遥控器</p><p>Haha go Neon</p><p>哈哈，上啊霓虹</p><p>Drop the solo</p><p>来段独奏</p><p>Little buddy orale</p><p>小家伙，冲啊</p><p>Noisy idiots</p><p>吵死了这帮笨蛋</p><p>Next track&#x27;s mine</p><p>下一首归我</p><p>Three two one</p><p>三、二、一</p><p>Eyes on the sky</p><p>看天上咯</p><p>Beats staring at lab screens huh genius</p><p>比盯着实验室屏幕好多多吧，小天才</p><p>Zero-point-zero seconds off</p><p>误差零点零秒</p><p>Merry Christmas Raze</p><p>圣诞快乐，蕾菈</p><p>Ooh pure dead brilliant</p><p>哇哦，贼棒了</p><p>Wee butterflies join the show</p><p>小蝴蝶们，也去凑个热闹吧</p><p>Haha add my starlight</p><p>哈哈，再加上我的星光</p><p>Now that&#x27;s cosmic chale</p><p>这才叫绝了，伙伴们</p><p>Look up there Wingman</p><p>看天上，皮蛋</p><p>Merry Christmas hermano</p><p>圣诞快乐，小兄弟</p></div></details>
+</article>
+<div class="pager"><a href="018-讓-AI-當你的文件代理人.html">← 讓 AI 當你的文件代理人 📄</a><a href="020-You-re-grown-up-now-you-should-learn-how-to-quietly-take-rev.html">You’re grown up now; you shoul →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

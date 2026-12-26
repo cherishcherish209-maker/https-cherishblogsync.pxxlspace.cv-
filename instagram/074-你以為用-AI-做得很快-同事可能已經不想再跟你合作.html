@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你以為用 AI 做得很快，同事可能已經不想再跟你合作 😶 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>你以為用 AI 做得很快，同事可能已經不想再跟你合作 😶</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-22</span><span>@aiposthub</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhQASIZCQs0/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>调查显示同事AI交出的workslop看似完整却无帮助、正侵蚀信任，建议交出前自查，并预告12/30免费讲座。</p>
+<p>账号：AI郵報（@aiposthub）</p>
+<p>点赞：163</p>
+<p>播放：11845</p>
+<h2>要点</h2>
+<ul>
+<li>BetterUp与史丹佛社群媒体实验室调查1004位美国全职上班族</li>
+<li>40%上月收过无帮助AI稿，每次平均花近2小时处理</li>
+<li>42%信任下降，近1/3不想再合作；逾半承认自己也送过此类内容</li>
+<li>AI邮报读者76.5%收过需收拾内容，留言「烂稿」获讲座链接</li>
+</ul>
+<h2>文案全文</h2>
+<p>你以為用 AI 做得很快，同事可能已經不想再跟你合作 😶</p>
+<p>BetterUp 和史丹佛社群媒體實驗室調查 1,004 位美國全職上班族：</p>
+<p>・40% 上個月收過同事用 AI 做、看起來很完整但沒什麼幫助的東西</p>
+<p>・每收到一次，平均要花快 2 小時處理</p>
+<p>・42% 收到後對對方沒那麼信任，將近 1/3 比較不想再跟對方合作</p>
+<p>・一半以上的人承認，自己送出去的東西也有些可能是這樣</p>
+<p>AI 郵報讀者調查：有跟同事合作的人裡，76.5% 收過同事用 AI 做、要自己收拾的內容。</p>
+<p>💡 啟示</p>
+<p>AI 讓東西很快做好，但交出去的品質，最後影響的還是大家對你的信任。</p>
+<p>🤖 AI 怎麼看（觀點）</p>
+<p>交出去之前，先自己看過一遍，再標清楚哪些地方要對方確認。</p>
+<p>📅 12/30（三）14:00–16:00 AI 郵報免費線上講座（Zoom）</p>
+<p>「AI 時代的不公平優勢｜員工更有效率了，為什麼公司沒有拉開差距？」</p>
+<p>名額有限，報名需主辦單位審核；會後限時重播只開放給報名的人。</p>
+<p>報名連結 👉 https://luma.com/5cujwjqd</p>
+<p>想報名，留言「爛稿」，我把報名連結傳給你 👇</p>
+<p>#AI郵報 #AI #workslop #職場 #企業AI</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">388 字</span></summary><div class="transcript"><p>S1: 你以為用 AI 很快，同事可能已經不想再跟你合作。</p><p>S1: BetterUp 和史丹佛社群媒體實驗室調查了一千零四位美國全職上班族，四成上個月收過同事用 AI 做的東西。</p><p>S1: 看起來很完整，其實沒什麼幫助，每收到一次平均要花快兩個小時處理。</p><p>S1: 四十二趴的人對對方沒那麼信任，將近三分之一以後比較不想再跟對方合作，一半以上承認自己送出去的也可能是這樣。</p><p>S1: 我們讀者調查，有跟同事合作的人裡，七十六點五趴收過同事用 AI 做、要自己收拾的內容。</p><p>S1: 啟示：AI 能讓東西很快做好，但交出去的品質，最後影響的還是大家對你的信任。</p><p>S1: 我覺得交出去之前，先自己看過一遍，再標清楚哪些地方要對方確認。</p><p>S1: 十二月三十號下午兩點，AI 郵報有場免費線上講座，名額有限要審核，會聊員工變有效率了，為什麼公司沒拉開差距？想報名留言爛稿，我把報名連結傳給你。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">3268 字</span></summary><div class="transcript"><p>AI郵報 線上講座 | 12/30</p><p>你用 AI 交的稿</p><p>同事可能 不想再跟你合作</p><p>42% 對你沒那麼信任</p><p>AI POST NEWS</p><p>資料：Mixkit</p><p>同事可能 不想再跟你合作</p><p>你以為用 AI 很快，同事可能已經不想再跟你合作</p><p>1,004 位美國上班族</p><p>“The hidden cost of AI “workslop” — and how leaders can fix it</p><p>By Marielle Leon</p><p>September 29, 2025 - 6 MIN READ</p><p>Jump to section</p><p>How common is workslop?</p><p>The hidden tax of AI misuse</p><p>More than wasted time: damaged trust and relationships</p><p>What leaders can do to reduce workslop</p><p>Workslop spreads when AI work loses context and accountability.</p><p>Moving beyond workslop</p><p>BetterUp 跟史丹佛社群媒體實驗室的調查</p><p>問了一千多位美國全職上班族</p><p>40%上個月收過 AI 爛稿</p><p>Our September 2025 survey of 1,004 full-time U.S. desk workers revealed that:</p><p>• 40% of employees believe they&#x27;ve received workslop in the last month.</p><p>• On average, workers estimate that 15.4% of the work they receive is AI workslop.</p><p>• Managers are more exposed: 54% report receiving workslop, compared with 38.5% of individual contributors.</p><p>• More than half (53%) admit that at least some of the work they themselves send may be workslop.</p><p>In other words, workslop is circulating in every direction — sideways between peers (40%), up the chain to managers (19%), and down from leaders to their teams (16%).</p><p>The hidden tax of AI misuse</p><p>Workslop isn&#x27;t just annoying — it&#x27;s expensive.</p><p>Employees reported spending an average of 1 hour and 51 minutes dealing with each instance of workslop, about 20 minutes longer than if the sender had done the work themselves. When translated into real costs, that wasted effort equates to an &quot;invisible tax&quot; of $186 per month per employee.</p><p>For an organization of 10,000 workers, that adds up to over $9 million in lost productivity every year.</p><p>上個月收過同事用 AI 做的東西</p><p>看起來很完整，其實沒什麼幫助</p><p>每次處理 快 2 小時</p><p>每收到一次，平均要花快兩個小時處理</p><p>42%沒那麼信任對方</p><p>And the reputational damage is real. About half of employees who received workslop said they viewed the sender as less creative, capable, and reliable. Forty-two percent saw them as less trustworthy, and over a third viewed them as less intelligent. Nearly one in three employees said they&#x27;d be less likely to want to work with that person again.</p><p>Receiving workslop negatively impacts our relationships and changes perceptions of colleagues</p><p>CREATIVE CAPABLE RELIABLE INTELLIGENT TRUSTWORTHY</p><p>收到的人裡面，有百分之四十二，對對方變得沒那麼信任</p><p>近 1/3不想再合作</p><p>將近三分之一的人，以後比較不想再跟對方合作</p><p>一半以上承認自己也會</p><p>自己送出去的內容裡，也有些可能是這樣</p><p>讀者調查 76.5%收過要收拾的</p><p>AI 產出也有「品質稅」</p><p>有協作對象的 340 人中，76.5%過去一個月收過需要自行檢查、修改或重做的同事 AI 產出。</p><p>遇到 AI 產出不如自己做的次數</p><p>0 次 21.1%</p><p>1-2 次 43.6%</p><p>3 次以上 35.4%</p><p>Q9 單選，n=427，回顧過去一個月。</p><p>不同 AI 使用方式，省時比例差多少？</p><p>即興取用組 14.3%，固定流程組 18.4%，Agent/串接組 31.5%，多 Agent 架構組 50.9%。這是不同組別的自陳結果。</p><p>每週省下至少 5 小時的組內比例</p><p>即興取用 (n=98) 14.3%</p><p>固定流程 (n=76) 18.4%</p><p>Agent/串接 (n=200) 31.5%</p><p>多 Agent 架構 (n=53) 50.9%</p><p>有跟同事合作的人裡</p><p>百分之七十六點五收過同事用 AI 做、要自己收拾的內容</p><p>啟示</p><p>AI 能讓東西很快做好</p><p>但交出去的品質</p><p>最後影響的還是大家對你的信任</p><p>AI 怎麼看（觀點）</p><p>我覺得交出去之前，先自己看過一遍</p><p>再標清楚哪些地方要對方確認</p><p>12/30 14:00 免費線上講座</p><p>不公平優勢</p><p>員工更有效率了，為什麼公司沒有拉開差距？</p><p>張哲維 Davin</p><p>葉議方 Ivan</p><p>12.30 WED 14:00-16:00</p><p>Zoom 上 • 免費報名</p><p>AI 時代的不公平優勢｜員工更有效率了，為什麼公司沒有拉開差距？</p><p>Hosted by AI郵報</p><p>Wednesday, December 30</p><p>2:00 PM - 4:00 PM GMT+8</p><p>Zoom</p><p>Registration</p><p>Approval Required</p><p>Your registration is subject to host approval.</p><p>Welcome! To join the event, please register below.</p><p>Request to Join</p><p>十二月三十號下午兩點</p><p>AI 郵報有場免費線上講座</p><p>名額有限要審核，會聊員工變有效率了</p><p>為什麼公司沒拉開差距？</p><p>活動資訊</p><p>日期：2026/12/30（三）14:00–16:00</p><p>形式：Zoom Webinar 線上直播</p><p>費用：免費，名額有限，以完成報名審核者優先</p><p>會後提供限時重播，僅限報名者觀看</p><p>留言「爛稿」</p><p>想報名，留言「爛稿」，我把報名連結傳給你</p><p>AI POST</p><p>用科技讓生活更好</p></div></details>
+</article>
+<div class="pager"><a href="073-新生弗利萨-悟空教弗大力练功.html">← 《新生弗利萨｜悟空教弗大力练功》🥊</a><a href="075-What-kind-of-abilities-can-a-person-develop-at-work-that-wil.html">What kind of abilities can a p →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
