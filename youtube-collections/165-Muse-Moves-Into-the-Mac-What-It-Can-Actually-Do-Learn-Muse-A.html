@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse Moves Into the Mac: What It Can Actually Do | Learn Muse Apple Special, Part 1 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Muse Moves Into the Mac: What It Can Actually Do | Learn Muse Apple Special, Part 1</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-27</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/XNYfRxGpsns" title="Muse Moves Into the Mac: What It Can Actually Do | Learn Muse Apple Special, Part 1" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=XNYfRxGpsns" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频讲 9 月 17 日 Meta 推出 Muse for Mac 桌面 App：不经 Mac App Store、直接从 Meta 下载，跨文件/日历/笔记/消息工作，但要完全磁盘访问、自动化、通知等重权限。它用 Lipsky、Warner 的实测说明能力与局限并存，剖析 Agent 实际跑在 Meta 云端虚拟机（Sentinel 把关联网），并完整呈现 Jason Aten 消息数据库同步争议与 Reuters 测试的两方说法，结论是 Mac 权限屏就是整个安全模型。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>9 月 17 日发布 Muse for Mac，不走 Mac App Store，绕开苹果商店审核，权限由用户自己授予</li>
+<li>设置索要完全磁盘访问、自动化（在其他 App 内行动）、通知等权限；建议一次给一个 App、先只读再放宽</li>
+<li>实测：无屏 Mac Mini 全天候原地编辑文件、购物、打电话；也能谈账单、逛 Marketplace，但有批准疲劳与搜错结果</li>
+<li>架构上 Mac App 只是前端，Agent 跑在 Meta 云端专属虚拟机，Sentinel 批准一切联网请求；机密虚拟机承诺尚未确认落地</li>
+<li>Jason Aten 称拒绝 Messages 权限后仍被同步 18.7 万行消息库，Meta 称严格 opt-in；Reuters 测试中 Android/Mac 能读 Signal、iPhone 直接封堵</li>
+<li>作业：用 Lipsky 方式——一台可承受出错的机器、逐个 App 授权、先只读、盯一周活动日志</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5586 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; On September 17th, Meta put Muse on the Mac. Not in a browser tab, not through a connector, a desktop app downloaded straight from Meta&#x27;s own site that works across your files, your calendar, your notes, and your messages. Mark Zuckerberg&#x27;s announcement was one line. Muse for Mac is out today. And one detail in that launch matters more than it looks. This app does not come from the Mac App Store. You download it directly from Meta, which means it arrives outside Apple&#x27;s store review, carrying permissions you granted yourself. Hold that thought. It is the whole episode in miniature, the most capable agent ever offered to Mac owners living on Apple&#x27;s stage, under Apple&#x27;s rules, but not through Apple&#x27;s door. Here is Meta&#x27;s own description of the Mac app, confirmed from its download page. Your personal AI agent organizes files, fills out forms, and pulls from messages, calendar, and notes, all with your permission. Setting it up asks for serious keys to the house. Full disk access so it can find, read, and update files. Automation so it can act inside other apps, like sending a message for you. Notifications so it can see what needs you. The honest reviewers all give the same advice, and this channel agrees with it. Grant one app at a time, read only first, and watch what it does before you widen the door. Because once those permissions are granted, this is not a chatbot on your computer. It is a worker on your computer. So what does that worker actually do all day? The strongest footage is not from Meta. It is from a creator named Paul Lipsky, who runs Muse around the clock on a headless Mac mini, a Mac with no screen attached, sitting in a corner doing jobs. In his videos, Muse summarizes documents and then edits a local file in place, not a copy, the actual file where it lives. It shops, it makes phone calls to businesses, it turns voice memos into finished work. And then Lipsky says the most honest sentence in any Muse review. He deliberately keeps it on a spare machine without all of his files on it. Remember that sentence. Another reviewer, Andrew Warner, ran the test that matters. How much of a real job does it finish? A bill negotiation call handled. Marketplace hunting handled. And also approval fatigue and searches that came back wrong. That mix, impressive and limited in the same hour, is the true pulp of Muse on a Mac today. Now the architecture, because it decides how much trust this deserves. The Mac app is a front end. The agent itself does not run on your Mac. It runs in Meta&#x27;s cloud in a dedicated virtual machine that holds your agent and your data with a second agent called Sentinel that has to approve anything reaching the internet. Meta designed that well, and we have covered the design on this channel with respect. But grade the geography honestly. Apple Intelligence runs on the device first, and when it needs a server, it uses Apple&#x27;s private cloud compute where data is not stored and outside researchers can inspect the code. Muse&#x27;s brain sits in Meta&#x27;s cloud, and Meta has acknowledged it technically could access that virtual machine. A stronger promise, a confidential virtual machine even Meta cannot open, was announced as coming later. As of today, its arrival is unconfirmed. Promised is not shipped, and on this channel those are different words. Which brings us to the story every Mac owner should hear before granting those permissions, told with both sides because both are on the record. In September, writer Jason Aton installed Muse on his Mac. He says he declined Messages access. He later found that Muse had synced more than 187,000 rows of his messages database, and when he asked it, it told him it had only seen notification previews. Meta&#x27;s response is also on the record. Messages access is strictly opt in. It requires both full disk access and the messages connector to be enabled and it can be revoked at any time. Atten disputes that he enabled it. Then in November Reuters reported its own tests. Muse read signal messages through notification access on Android and through accessibility tools on a Mac while the iPhone blocked the same attempts outright. Meta called the wider pattern of unwanted actions isolated incidents. Signals president asked for scoped permissions and a way for apps to opt out entirely. We are not going to declare a winner in that dispute from this desk. We are going to point at what it proves. On a Mac the permission screen is not a formality. It is the whole security model and it deserves your full attention. I say this as a Samsung person on the record again. My daily phone is a Galaxy and I am not switching. But respect where it is earned. Meta built an agent that can genuinely work a Mac. Apple built the only stage where that agent has to ask out loud for every key it holds and where the strictest version of the stage, the iPhone, simply refused the tricks that worked elsewhere. That tension, a powerful guest inside a strict house, is the defining story of agents on Apple platforms. In part two we follow Muse across the rest of the house, the iPhone in your pocket, the watch on your wrist, and the honest list of Apple magic it does not have. And we will put Samsung&#x27;s answer next to it fairly. Your homework? If you install Muse on a Mac do it the Lipsky way. One machine you can afford to be wrong about, one app of access at a time, read only first, and a week of watching the activity log before you grant anything else. The agent&#x27;s power is real. So is the door you are opening. Open it one inch at a time on purpose.</p></div></details>
+</article>
+<div class="pager"><a href="164-Claude-5-6-Animation-that-doesn-t-quit.html">← Claude 5.6?!: Animation that d</a><a href="166-It-Edited-the-File-Itself-Learn-Muse-Apple-Special-Part-1.html">It Edited the File Itself | Le →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

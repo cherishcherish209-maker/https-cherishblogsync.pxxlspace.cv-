@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apple Is Building Its Own AI Agent: The Job Listing Gives It Away | Beginning with Muse Ep. 42 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Apple Is Building Its Own AI Agent: The Job Listing Gives It Away | Beginning with Muse Ep. 42</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-27</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/z6yuSyaPPtk" title="Apple Is Building Its Own AI Agent: The Job Listing Gives It Away | Beginning with Muse Ep. 42" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=z6yuSyaPPtk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频拆解「苹果正在做自主 AI Agent」的热传帖子，区分已确认、媒体报道与未证实三档：Bloomberg 报道了更像 Agent 的 Siri 与一个独立的 computer-use Agent 两个不同产品，热帖把两者合并了。唯一已确认的是苹果 11 月 17 日公开的 Agentic AI 招聘原文，2027 年底的时间表只是单一记者的报道，苹果未公布产品、名称或日期。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>苹果没有发布任何公告，热帖不是官方宣布；故事其实是两个产品：Agent 化 Siri 与独立自主 Agent</li>
+<li>Bloomberg 11 月 8 日报道 Siri 将持续追踪目标，11 月 19 日报道独立 Agent 可浏览网页、跨应用、跑命令、写并调试代码</li>
+<li>已确认证据是苹果公开招聘：能像人一样用电脑、跨应用多步执行并协调子 Agent，强调权限模型、沙箱与透明度</li>
+<li>2027 年底上市仅为 Gurman 报道、无其他媒体独立确认；苹果路线图提前一年锁定是其迟到的原因之一</li>
+<li>macOS beta 中开启竞品 computer-use 从 4 步变 14 步：苹果称保护用户，部分 AI 公司视为拖慢竞品</li>
+<li>2026 年 1 月苹果与 Google 已确认下一代基础模型基于 Gemini，约 10 亿美元/年等数字仅为报道</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4917 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; A post is going around this week saying Apple is finally building an autonomous AI agent, one that can control your devices, use your apps, browse the web, and even write code, and that it will not arrive until late 2027 at the earliest. It is being shared like an announcement. It is not one. Apple has announced nothing. So let us do what this channel does, split the claim into what is confirmed, what is reported, and what is neither, because this story is really two stories wearing one headline. Story one is reported. On November 8th, Bloomberg&#x27;s Mark Gurman reported in his Power On newsletter that Apple wants Siri itself to become more like an agent, keeping track of your goals and continuing to pursue objectives after you stop asking the way Dots, Muse, and Grok already do. He reported that Apple&#x27;s new CEO, John Giannandrea, is pressing software chief Craig Federighi to accelerate and that a more agent-like Siri could come as early as next year. Story two is also reported, and it is bigger. On November 19th, Bloomberg reported that Apple is developing a separate autonomous agent, one that goes well beyond Siri, a computer use agent that can browse the web, work across apps, run commands, and write and debug code. Same reporter, two different products. The viral post merged them into one. Keep them separate, and the story gets clearer and stranger. Because here is what is confirmed, and it is not a leak. It is a job listing Apple posted publicly on November 17th. Senior engineering manager, Agentic AI. The listing has since been pulled, but the text survives, and the opening line reads, Imagine an AI agent that can use a computer the way a capable person does. It goes on to describe agents that plan and carry out multi-step tasks across apps, browsers, command lines, code, and and that can coordinate specialized sub-agents along the way. Those are Apple&#x27;s own words about what Apple is building. The listing even names the hard part out loud. Agents that can run code and act on your behalf need strong permission models, sandboxing, and transparency. So the capability language in the viral post confirmed as Apple&#x27;s own description of the job. What Apple has not given anyone is a product, a name, or a date. The late 2027 timing is reported, not confirmed. It comes from Gurman&#x27;s November 19 reporting. Apple has eyed introducing the service as soon as the end of next year. Progress remains in the early stages, and Apple declined to comment. No other outlet has independently confirmed a ship date. Gurman has also reported why Apple runs late on things like this. Its roadmap locks major features the year before, which is part of why Siri spent years falling behind. So grade the calendar honestly. The ambition is in Apple&#x27;s own writing. The 2027 date is one reporter&#x27;s sourcing. Both things can be true at once. While Apple builds its own agent, it is also making life harder for everyone else&#x27;s. Reported in the current macOS beta, enabling a rival&#x27;s computer use feature now takes 14 steps where it used to take four, with warnings urging you to reconsider. Apple says this protects users, and there is a real incident behind that argument. Reuters reported in October that Apple moved to flag AI requests for Mac data after complaints about third-party agents reaching data they should not have. Bloomberg reports that some AI companies see the same warnings as a way to slow competitors. Both readings are on the record. What is not in dispute, the company writing those warnings is now hiring the team to build the agent that would never need them because a first-party agent lives inside the permission system instead of knocking on it. One more piece of context, graded carefully. Confirmed, in January 2026, Apple and Google announced jointly that the next generation of Apple&#x27;s foundation models will be based on Google&#x27;s Gemini. Reported and only reported, the roughly $1 billion a year and the custom trillion parameter model figures attached to that deal. Even Apple&#x27;s intelligence, in other words, is partly rented while Apple builds its own house. For Muse users, here&#x27;s the honest bottom line. Muse is here now. It runs on your Mac today with your permission inside limits a third-party app will always have. Apple&#x27;s agent is a job listing and a reported 2027 ambition. If it ships as described, it would hold the one thing no outside agent can be given, the keys to the whole system. That fight is worth watching and we will watch it with the grades on screen. Your homework. The next time a headline tells you a company is building something huge, skip the headline and find the job listing. Companies announce ambitions in keynotes, but they describe them in plain working language in the roles they&#x27;re hiring for. Read one listing this week the way we just read Apple&#x27;s and notice how much more it tells you than the post that quoted it.</p></div></details>
+</article>
+<div class="pager"><a href="168-Approve-It-From-Your-Wrist-Learn-Muse-Apple-Special-Part-2.html">← Approve It From Your Wrist | L</a><a href="170-Apple-Wrote-the-Rumor-Itself-in-a-Job-Ad-Beginning-with-Muse.html">Apple Wrote the Rumor Itself,  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

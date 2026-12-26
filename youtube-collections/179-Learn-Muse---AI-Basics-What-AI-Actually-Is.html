@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn Muse - AI Basics: What AI Actually Is · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Learn Muse - AI Basics: What AI Actually Is</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-30</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/UoaPHJZXDto" title="Learn Muse - AI Basics: What AI Actually Is" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=UoaPHJZXDto" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI Basics 第1集，用大白话回答「AI 到底是什么」：它不是魔法，也不是藏在手机里的人，而是一个读完整座图书馆的大脑（模型），唯一擅长的事是预测下一个词。聊天机器人则是图书馆前台的图书管理员，你在柜台提问、它逐词把预测链打出来。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>两大误解：把 AI 当魔法（不用理解）或当人（像朋友一样信任），两种都会让你被动；「一份工作」的图景才让你做主</li>
+<li>模型=读完整座图书馆的训练好的大脑，学到的是语言模式，即什么词通常跟在后面</li>
+<li>回答不是查表取现成答案，而是逐词预测拼成的链条，所以回复才一个词一个词地出现</li>
+<li>常见问题路径走得熟、答得像专家；罕见或纠缠的问题猜测变抖，却仍说得流畅自信——不是撒谎，是预测会落空</li>
+<li>四个地基词：AI、模型（model）、预测（prediction）、聊天机器人（chatbot）</li>
+<li>作业：问聊天机器人一个你已知答案的问题，观察它逐词生成和自信的语气</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7755 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome to AI Basics episode one. I&#x27;m a simple AI series for anyone who feels buried under AI news. No hype here and no rush. We start at the very beginning with the one question under all the others. What is AI actually? By the end of this episode, you will have a plain answer you can say out loud. AI is not magic. AI is not a person hiding inside your phone. It is something smaller and friendlier than the headlines make it sound. Teach is here with us, pointer in hand, and we will go one idea at a time. Nothing in this episode needs you to be technical. If you can finish a familiar sentence, you already have everything you need. Let us clear away the two big misunderstandings first. The first is that AI is magic. You can feel that way. You type a question and a full answer appears written in clean sentences in seconds. It feels like a trick, but magic means there is no explanation, and here there is one. Every answer an AI gives is built by a process you can understand step by step, and that is exactly what this episode walks through. The second misunderstanding is that AI is a person. It talks like a person. It says please and thank you. It can sound warm or funny or sure of itself, but there is nobody home in the way there is with you. It does not know things the way you know things. It does not understand your life, and it is not keeping secrets or having a day. It is a machine doing one job very fast, very well. Hold on to that. Once you see the one job clearly, the magic feeling fades, and what is left is a tool you can use on purpose. Neither wrong picture helps you. The magic picture says do not bother understanding it. The person picture says trust it like a friend. Both leave you stuck. The real picture, the one job picture, leaves you in charge. So here is the picture to keep. Picture a brain that has read the whole library. Not one shelf, not one section, the whole library. Novels and manuals, poems and recipes, new stories and love letters, science books and song lyrics, more pages than any person could read in a hundred lifetimes. It read in every language people write in and in every style people write with. From careful textbooks to messy late night posts. That brain is what people mean when they say an AI model. A model is the trained brain itself, the part that did all the reading before you ever showed up. Now here is the key. After all that reading, the brain got very very good at one thing. It learned what usually comes next. It knows that after the words happy birthday, the word to often follows. It knows how a recipe sounds and how an apology sounds and how a weather report sounds because it has seen the patterns of language more times than anyone can count. That is the whole secret and it is smaller than you think. The model is a brain that read the whole library and it&#x27;s one great skill is predicting what word comes next. Here is how the brain works, one small step at a time. It does not pull a finished answer out of a drawer. It guesses the next word, then it guesses the word after that, then the next one and the next one until the answer is built. That guessing has a name, prediction. You do a version of this yourself. If I say the cat sat on the, your mind wants to finish the line. Matt, you did not think hard. You predicted because you have heard that line or lines like it many times before. The library brain does the same thing, only with the whole library behind it. Give it the start of a sentence and it offers the word that most likely comes next based on everything it has read. That is all an answer is. One good guess, then another, then another, laid end to end until they read like knowledge. Watch what that explains. Ask the brain a question it is seen answered a thousand times in its reading, and the predictions line up clean and strong. The answer sounds expert because the path is well worn. Ask it something rare or new or a little bit tangled, and the guesses get shakier. The words still come out smooth because smooth words are what it makes, but the path under them is thinner. That is why the same tool can write a beautiful poem and then get a simple fact wrong with total confidence. It is not lying, and it is not slacking. It is predicting, and a prediction can miss. Later in this series, we will spend a whole episode on those misses and on three simple habits for catching them. For now, just notice the shape of the thing. An answer is not a lookup. It is a chain of predictions built fresh for you, word by word every single time. Now, where do you meet this brain? You meet it at a desk through a chatbot. A chatbot is the librarian you ask questions at the desk. You walk up with a question, the librarian listens, turns to that enormous read-everything brain, and brings you back an answer in plain words. When you open an app like Muse and type into the little box, you are standing at that desk. The box is the desk. Your question is the ask. The reply that types itself out word by word is the brain predicting one word at a time, exactly the way we just walk through. That is also why the reply appears a word at a time instead of all at once. You&#x27;re watching the chain being built, and it is why a chatbot can chat about almost anything. The library holds almost everything, so the desk can take almost any question. In the next episode, we will sort out the words people throw around for all of this, AI, model, and a few others in the same plain style. For now, chatbot is enough. The librarian at the desk, the friendly front of the library brain. Before we finish, let us say plainly what this thing is not, because this is the part that keeps you calm. It is not a person, so do not hand it the trust you would hand a person. It can sound certain and still be wrong because certainty is just the style of the words, not a promise behind them. It is not magic. So you do not have to take its answers on faith. Every answer is a chain of predictions and a chain can be checked. And it is not out of your league. The people who use AI well are not using a different tool. They&#x27;re asking clear questions at the same desk and checking what comes back. That is a skill and skills can be learned one small step at a time. You do not need a new brain for this. You need a clear picture of the tool, a few good habits, and a little practice. That is what this whole series is for. 10 episodes, one idea each in plain language until the desk feels like a place you know. Here are the words you now know. AI, the whole idea of a machine doing this predicting work, the big word that covers everything in this series. Model, the brain that read the whole library, trained before you arrived, the part that makes the predictions. Prediction, the one job it does, guessing the word that most likely comes next again and again until an answer is built. Chatbot, the librarian at the desk, the friendly front where you ask your questions and read the answers. Four words. That is the whole foundation and every episode from here builds on these four and nothing shakier. Your homework is tiny and you cannot get it wrong. Sometime this week open a chatbot, anyone you like, and ask it one question you already know the answer to. Your hometown, your own birthday, the capital of the state you grew up in. Then watch how it answers. Notice the words arriving one at a time. Notice how sure it sounds and remember what you&#x27;re really seeing. A brain that read the whole library, guessing the next word again and again until the answer stands up. That is it. That is the whole assignment. And it sets up episode two, the words everyone throws around, where we sort the rest of the vocabulary into the same plain style. p</p></div></details>
+</article>
+<div class="pager"><a href="178-Finish-the-Sentence-With-Teach.html">← Finish the Sentence, With Teac</a><a href="180-Resumes-With-Muse-Muse-Use-Cases-Lesson-5.html">Resumes, With Muse | Muse Use  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
