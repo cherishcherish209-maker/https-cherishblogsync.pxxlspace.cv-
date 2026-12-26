@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>【软件及教程】闲鱼虚拟商品怎么自动发货？免费工具一键实现，闲鱼虚拟商品月入几千不是梦！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>【软件及教程】闲鱼虚拟商品怎么自动发货？免费工具一键实现，闲鱼虚拟商品月入几千不是梦！</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-05</span><span>未分类</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/J1ChyYLLMa0" title="【软件及教程】闲鱼虚拟商品怎么自动发货？免费工具一键实现，闲鱼虚拟商品月入几千不是梦！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=J1ChyYLLMa0" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期介绍一款免费的闲鱼虚拟商品自动发货工具，并实测它如何帮助卖家自动发送卡密、链接等虚拟商品，减少手动操作的重复劳动。视频适合销售软件、会员、课程资料等数字商品的卖家参考，同时提醒“月入几千”并非使用工具就能保证，实际收入还取决于商品、定价、流量、竞争和运营方式。</p>
+<p>频道：艾先生软件库（）</p>
+<p>收集日期：2026-12-25</p>
+<h2>要点</h2>
+<ul>
+<li>针对闲鱼卖家手动发送卡密、链接或虚拟商品的痛点，介绍免费自动发货工具</li>
+<li>以实测方式展示工具如何实现虚拟商品自动发货及相关流程</li>
+<li>适用商品包括软件、会员、课程资料、卡密、兑换码和数字资料等</li>
+<li>自动化发货旨在减少重复操作，提高订单处理效率</li>
+<li>“月入几千”不是工具保证的结果，收入受商品、定价、流量、竞争和运营影响</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7276 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（J1ChyYLLMa0.zh.json3），第1次尝试成功】</p><p>[00:01] 在闲鱼上卖虚拟商品</p><p>[00:03] 月入几千的故事啊</p><p>[00:04] 大家看过很多了</p><p>[00:06] 而我今天讲的不是怎么在</p><p>[00:09] 闲鱼上卖虚拟商品挣几千</p><p>[00:11] 而是闲鱼虚拟发货的一个软件</p><p>[00:16] 而我推广这个软件最</p><p>[00:18] 主要的目的是什么</p><p>[00:19] 因为网上有很多闲鱼发货软件</p><p>[00:21] 大家一搜都是收费的</p><p>[00:23] oh god please no no</p><p>[00:26] 而我今天推荐的是完全免费的</p><p>[00:28] 而且功能非常的实用</p><p>[00:30] 而且它也是在Git上开源的</p><p>[00:32] 而我们要想在闲鱼上</p><p>[00:34] 卖虚拟工具来挣钱</p><p>[00:36] 那么我们又不想掏钱买软件</p><p>[00:39] 那这款工具呢</p><p>[00:40] 是非常实用的</p><p>[00:43] 我们安装软件成功之后呢</p><p>[00:45] 然后打开这里呢</p><p>[00:47] 输入我们安装时候</p><p>[00:48] 输入的这个账号和密码</p><p>[00:50] 我们安装的时候账号密码呢</p><p>[00:52] 一定要记住</p><p>[00:53] 否则的话会比较麻烦</p><p>[00:54] 还得重新安装</p><p>[00:57] 输入账号密码之后呢</p><p>[00:59] 然后我们就登录成功了</p><p>[01:02] 登录成功之后呢</p><p>[01:03] 我这里呢已经添加好账号了</p><p>[01:05] 然后它支持啊添加多个账号的</p><p>[01:08] 几个都可以</p><p>[01:09] 我这是添加了一个</p><p>[01:10] 那怎么添加账号呢</p><p>[01:11] 也非常的简单</p><p>[01:12] 然后点击右上角扫码添加新账号</p><p>[01:16] 然后用我们的闲鱼APP去扫码</p><p>[01:18] 然后就能够添加成功了</p><p>[01:20] 这块我就不演示了</p><p>[01:22] 肯定是能成功的</p><p>[01:24] 然后添加成功之后呢</p><p>[01:25] 我们最先要设置的是这一块</p><p>[01:28] 我们要注意一下</p><p>[01:29] 其中这个编辑这里嗯</p><p>[01:31] 注意一下</p><p>[01:33] 因为这一块</p><p>[01:34] 其中最关键的是这一块啊</p><p>[01:36] 比如说自动发货</p><p>[01:37] 它是默认开启的</p><p>[01:39] 自动确认发货</p><p>[01:40] 它没有默认开启</p><p>[01:42] 我一开始啊</p><p>[01:43] 不清楚我是走了些弯路才发觉</p><p>[01:45] 原来在这里</p><p>[01:46] 那么自动确认发货什么意思</p><p>[01:47] 就是说大家</p><p>[01:49] 他们买了咱们的商品之后</p><p>[01:52] 咱们会自动把这个卡密啊</p><p>[01:54] 虚拟商品啊</p><p>[01:55] 比如说是一个网盘链接发给对方</p><p>[01:57] 但是呢发给了之后呢</p><p>[01:59] 我们没有去确认发货</p><p>[02:00] 还得手动去确认发货</p><p>[02:02] 那么这个开关打开之后呢</p><p>[02:04] 在卡密发了之后呢</p><p>[02:05] 这块就变成自动确认发货了</p><p>[02:07] 所以说这一块非常的关键</p><p>[02:09] 这个软件做的时候呢</p><p>[02:11] 这块没有自动开启</p><p>[02:12] 然后藏的又比较深</p><p>[02:14] 所以说大家一定要切记这一点</p><p>[02:15] 要把自动确认发货这个给打开</p><p>[02:19] 然后打开之后呢</p><p>[02:21] 还有一些这个账号的自动任务</p><p>[02:24] 我们呢也可以给打开</p><p>[02:27] 默认当然都是打开的了</p><p>[02:29] 当然我们也可以去调整</p><p>[02:31] 比如说自动评价</p><p>[02:32] 也就说交易完成之后</p><p>[02:33] 我们自动呢评价给咱们的这个买家</p><p>[02:37] 然后这块的内容呢</p><p>[02:38] 我们可以来自己的来调整</p><p>[02:40] 这是系统默认的内容</p><p>[02:42] 然后包括每日咱们商品的差量</p><p>[02:45] 这个默认的时间呢是每天3点</p><p>[02:48] 那我们呢也可以去调整这个时间</p><p>[02:51] 都可以的</p><p>[02:51] 或者说我们想手动插量呢</p><p>[02:53] 就把它给它关掉就可</p><p>[02:56] 这是几块最重要的一个地方</p><p>[02:59] 然后我们账号添加好</p><p>[03:00] 然后这里呢也都设置好之后</p><p>[03:03] 然后我们要做的事情呢</p><p>[03:04] 就是说要做我们的这个卡密</p><p>[03:07] 那么卡密是什么</p><p>[03:09] 也就是说我们要做一个商品的话呢</p><p>[03:12] 我们得添加一个这个网盘的连接</p><p>[03:15] 比如说我们卖一个软件</p><p>[03:17] 那我们要把这个软件</p><p>[03:18] 软件的这个下载地址然后呢</p><p>[03:22] 先给他做好</p><p>[03:23] 也就是说先把卡密库存先做好</p><p>[03:25] 然后在我们做商品的时候就能</p><p>[03:27] 指定某一个卡密发送给对方了</p><p>[03:29] 那么我们来看看怎么来添加新卡密</p><p>[03:32] 非常的简单啊</p><p>[03:45] 那么我就输入非商品名称就可以了</p><p>[03:49] 然后呢看我们卖的是啥了</p><p>[03:52] 像我主要讲的是卖虚拟商品嘛</p><p>[03:54] 那么虚拟商品就可能</p><p>[03:56] 某一个免费的软件啊</p><p>[03:57] 那我们这文本</p><p>[03:59] 然后就是说呃一个网盘</p><p>[04:03] 连接就可以了</p><p>[04:04] 把这个地址输入进去</p><p>[04:06] 然后呢我这里啊就不多不多写了啊</p><p>[04:10] 就是大家意思一下就成了</p><p>[04:11] 比如说a商品的卡密</p><p>[04:13] 我们就添加好了</p><p>[04:14] 然后添加卡密</p><p>[04:15] 然后这就</p><p>[04:17] 添加成功了一个卡密</p><p>[04:19] 然后状态呢是要开启的</p><p>[04:21] 然后我们觉得就是输入错了</p><p>[04:23] 包括以后啊</p><p>[04:24] 我们都可以去点这里来编辑</p><p>[04:26] 重新修改这一块</p><p>[04:27] 把网盘链接重新再修改一下</p><p>[04:29] 这是卡密这里然后呢</p><p>[04:32] 我们这个商品列表是我们要添加商品</p><p>[04:36] 这个添加商品的话呢</p><p>[04:38] 我们得先在我们的闲鱼上</p><p>[04:41] 来发布商品</p><p>[04:42] 这里是不支持发布商品的啊</p><p>[04:45] 我们还是要通过闲鱼去发布商品</p><p>[04:47] 因为闲鱼是不支持网页端发布商品</p><p>[04:50] 我们在APP端发布商品之后呢</p><p>[04:52] 然后我们就是</p><p>[04:55] 把我们这块商品账号选了</p><p>[04:58] 这块的账号呢</p><p>[04:59] 实际上就是我们在账号管理里</p><p>[05:01] 我们添加的那个账号</p><p>[05:02] 然后点击同步商品</p><p>[05:05] 然后同步商品之后呢</p><p>[05:06] 我们有多少商品呢</p><p>[05:08] 它都会同步到这里来</p><p>[05:09] 都会在这里显示出来</p><p>[05:11] 然后商品显示好之后</p><p>[05:13] 然后我们要做的就是做自动化规则了</p><p>[05:16] 比如说点这里</p><p>[05:17] 这个自动化规则</p><p>[05:19] 自动化规则呢</p><p>[05:20] 它有好多规则</p><p>[05:21] 大家能看见啊</p><p>[05:22] 付款后自动发货</p><p>[05:23] 啊拍下未付款呢</p><p>[05:25] 自动改价</p><p>[05:26] 啊评价后呢</p><p>[05:27] 发送正品</p><p>[05:28] 超时未评价求评价</p><p>[05:30] 这块几个规则的意思啊</p><p>[05:32] 我就不多说啊</p><p>[05:33] 因为这块解释都很清楚了</p><p>[05:36] 那么付款后自动发货呢</p><p>[05:38] 它是什么意思</p><p>[05:38] 也就是说我们定这个规则之后呢</p><p>[05:40] 这规则就是付款自动发货</p><p>[05:43] 那么我们要选择一个商品</p><p>[05:45] 啊a商品我没发布啊</p><p>[05:47] 我就随便找一个商品啊</p><p>[05:48] 比如说史上最强语音课程软件</p><p>[05:50] 这个商品都是我们发布后的</p><p>[05:53] 同步过来的</p><p>[05:53] 才会在这里出现</p><p>[05:55] 我们选择这一个商品之后</p><p>[05:57] 然后呢我们要添加这个发货的内容</p><p>[06:00] 实际上在这里呢</p><p>[06:01] 我们就选择我们的卡密</p><p>[06:04] 也就是刚刚我们卡密</p><p>[06:05] 比如说这个a商品</p><p>[06:06] 这个是我刚刚创建的卡密</p><p>[06:08] 我选择这卡</p><p>[06:09] 当然选择别的卡密都可以啊</p><p>[06:11] 我们的卡密名称啊</p><p>[06:13] 肯定要和我们的商品名称关联上</p><p>[06:15] 这样我们就很容易找到它</p><p>[06:17] 比如选了它之后</p><p>[06:19] 那么我们保存这个自动化规则</p><p>[06:22] 啊其他都默认就可以啊</p><p>[06:25] 然后保存这个自动化规则之后</p><p>[06:29] 然后当有人买了这个软件的时候呢</p><p>[06:33] 它就会实现</p><p>[06:34] 他一付款就自动发货了</p><p>[06:37] 然后我们在开头的时候呢在这里</p><p>[06:39] 我们已经给它设置成自动确认发货</p><p>[06:43] 也就说我们发货之后</p><p>[06:44] 然后呢系统闲鱼呢</p><p>[06:46] 也会自动的点击确认发货的状态</p><p>[06:49] 然后对方呢</p><p>[06:50] 确认收货付款</p><p>[06:51] 那是对方的事情了</p><p>[06:53] 比如说在这里就成功了</p><p>[06:55] 然后呢还有这个拍下未付款自动改价</p><p>[06:59] 它是什么意思</p><p>[06:59] 也就是说</p><p>[07:00] 当我们某个商品</p><p>[07:03] 这个用户拍了</p><p>[07:04] 但没买那我们就可以把价格改一下</p><p>[07:09] 呃但是我卖的商品都比较少啊</p><p>[07:11] 比如说呃9块9的那么</p><p>[07:15] 他拍了之后没付款</p><p>[07:16] 那我们把价格改成5块钱</p><p>[07:18] 那我们这块呢可以写一些</p><p>[07:20] 比如说呃您好啊</p><p>[07:22] 是吧价格给您</p><p>[07:26] 优惠了快下单吧</p><p>[07:28] 当然大家随便啊</p><p>[07:30] 也就是说我们把这个</p><p>[07:31] 规则设置好之后呢</p><p>[07:32] 也就说用户</p><p>[07:34] 拍下了我们的商品</p><p>[07:35] 但是他没有付款</p><p>[07:37] 可能因为贵啊</p><p>[07:37] 各种原因</p><p>[07:38] 这时候我们可以系统</p><p>[07:39] 自动的把价格给他往下调</p><p>[07:41] 然后呢吸引他来买这个商品</p><p>[07:44] 这个就是这个</p><p>[07:46] 然后评价后发送赠品呢</p><p>[07:48] 也就是说我们可以选择某一个</p><p>[07:51] 我们的商品</p><p>[07:52] 当然我们这不限定商品也成</p><p>[07:55] 就是说所有的商品</p><p>[07:57] 这个用户买了之后</p><p>[07:58] 那么我们都可以再送他一个</p><p>[08:01] 呃商品</p><p>[08:03] 也就说比如说电视听歌软件</p><p>[08:05] 他买了任何商品</p><p>[08:06] 那我们就把这个赠品发送送给他</p><p>[08:08] 那个赠品呢</p><p>[08:09] 实际上也是一个卡密</p><p>[08:10] 一个下载链接嘛</p><p>[08:11] 然后这是评价后发送赠品</p><p>[08:14] 然后呢还有我们做我们商品的时候呢</p><p>[08:17] 这个评价是非常关键的啊</p><p>[08:20] 我们需要用户来给我们评价</p><p>[08:22] 那我们在这里的话呢</p><p>[08:24] 我们可以就是说呃不限定商品</p><p>[08:27] 就所有商品都用这个规则啊</p><p>[08:29] 那么也就是说呃他确认收货之后</p><p>[08:32] 然后一直没给人家好评</p><p>[08:34] 我们就可以给他发送一条消息</p><p>[08:36] 自动给他发送消息</p><p>[08:37] 亲啊商品使用满意啊</p><p>[08:39] 给个评价呀</p><p>[08:40] 我们在这里可以设置更多</p><p>[08:41] 比如说给个评价之后呢</p><p>[08:43] 我会再赠送你什么什么什么的</p><p>[08:45] 这样的话呢</p><p>[08:46] 整个流程就非常的完善了</p><p>[08:49] 比如说它的自动化规则呢</p><p>[08:51] 是又简单又实用</p><p>[08:53] 非常的棒的</p><p>[08:55] 然后它还有很多其他的功能</p><p>[08:57] 比如说这个在线聊天</p><p>[08:59] 在线聊天的话</p><p>[09:00] 也就是说当用户购买了</p><p>[09:03] 我们的这个产品之后呢</p><p>[09:05] 然后他要跟我们聊天</p><p>[09:07] 在这里呢</p><p>[09:07] 我们都能看见</p><p>[09:08] 他实际上就同步了我们</p><p>[09:10] 闲鱼APP里消息的通知了</p><p>[09:13] 呃我在这里举个例子啊</p><p>[09:14] 比如说大家看见啊</p><p>[09:16] 他说了你好</p><p>[09:18] 那么我这块设置了一个自动回复</p><p>[09:21] 然后呢他一旦拍下待付款</p><p>[09:24] 然后已付款</p><p>[09:26] 那么这块就自动发的</p><p>[09:28] 这不是我发的</p><p>[09:29] 这是我做的规则自动发出去了</p><p>[09:31] 然后系统呢又自动确认咱已经发货</p><p>[09:35] 然后发货之后呢</p><p>[09:36] 对方没评价</p><p>[09:37] 然后在这里呢</p><p>[09:39] 他就会出现</p><p>[09:40] 一个求评价的</p><p>[09:42] 呃一个自动发布的一个消息</p><p>[09:44] 然后对方呢</p><p>[09:45] 确认收货</p><p>[09:46] 然后给他评价等等</p><p>[09:48] 比如说整个流程都是非常的完善的</p><p>[09:51] 像这里的消息他都会同步过来</p><p>[09:53] 那这个人问</p><p>[09:54] 不会是破解版吧</p><p>[09:55] 然后我基本上买</p><p>[09:57] 咱卖虚拟商品的话</p><p>[09:59] 没有时间去处理那些回复消息</p><p>[10:01] 我们说一些自动回复消息就可以</p><p>[10:03] 那我这里呢</p><p>[10:04] 就是一个简单的自动回复消息</p><p>[10:07] 你就说他无论发什么</p><p>[10:09] 我都会回复这样的消息给他</p><p>[10:11] 这都是在我们自动化规则里啊</p><p>[10:13] 能够去配置的</p><p>[10:15] 呃然后我们配置的时候呢</p><p>[10:16] 然后它还有这个AI能力</p><p>[10:18] 也就说左侧系统与AI这里</p><p>[10:21] 那么这个AI能能力呢</p><p>[10:22] 就需要我们这个API key了</p><p>[10:25] 比如说我们用千问的</p><p>[10:27] 阿里云的Deepseek都可以</p><p>[10:29] 那我们去获取key之后呢</p><p>[10:31] 然后点测试连接</p><p>[10:32] 也就是API</p><p>[10:34] 我们连接上之后那么呢</p><p>[10:36] 这个AI就有这个能力</p><p>[10:38] 当用户问什么的时候</p><p>[10:39] 就AI来接管</p><p>[10:40] 去回答他的提问了</p><p>[10:42] 这一点也是非常棒</p><p>[10:44] 我这块API key啊</p><p>[10:45] 我倒是没有去连接啊</p><p>[10:46] 大家可以去试一试</p><p>[10:48] 这一点都是非常智能化的</p><p>[10:51] 然后包括啊这个登录用户名啊</p><p>[10:54] 我们来保存下来</p><p>[10:55] 更新我们的登录凭据</p><p>[10:56] 这一块默认情况下我们</p><p>[10:58] 不用去动它就可以了</p><p>[11:00] 然后还有这个发货模板</p><p>[11:02] 这一块呢是可以做一个更专业的</p><p>[11:05] 也就说不是简单发卡密</p><p>[11:07] 也就是说我们通过发货模板的话</p><p>[11:09] 比如说数字商品发货</p><p>[11:10] 那我们可以呢</p><p>[11:11] 就是给他发多重消息</p><p>[11:14] 比如说第一个发的是卡密</p><p>[11:15] 然后第二个又说啊感谢你购买呀</p><p>[11:17] 怎样怎样的</p><p>[11:19] 呃这块呢需要一些变量</p><p>[11:21] 啊这块变量这块他写的很清楚</p><p>[11:23] 啊这块我就不细说了啊</p><p>[11:25] 大家不用也可以</p><p>[11:26] 但是用的过程中如果说有不明白的话</p><p>[11:29] 可以呃留言告诉我</p><p>[11:31] 来告诉大家怎么用</p><p>[11:32] 因为这块稍微复杂一些啊</p><p>[11:34] 大家可以自己来测试调整</p><p>[11:37] 这个软件呢</p><p>[11:40] 我已经用了很久了</p><p>[11:41] 当然就卖了两三个产品啊</p><p>[11:43] 因为我毕竟是做自媒体的</p><p>[11:45] 不是做闲鱼这一块</p><p>[11:46] 像闲鱼的话</p><p>[11:47] 想月入挣几千</p><p>[11:48] 那非常简单</p><p>[11:50] 我们就是在Youtube上去找</p><p>[11:52] 一些比较好的软件嘛</p><p>[11:54] 然后我们在闲鱼上打</p><p>[11:55] 一个信息差去发布</p><p>[11:57] 说白了我们就勤发布</p><p>[11:58] 看什么火</p><p>[11:59] 我们就在闲鱼上发布什么虚拟商品</p><p>[12:02] 然后我们创建商品之后呢</p><p>[12:03] 把商品同步过来</p><p>[12:06] 同步过来之后呢</p><p>[12:07] 然后我们再创建这个商品相应的卡密</p><p>[12:10] 然后在自动化规则里再把这个</p><p>[12:12] 商品的自动化规则再给配置上</p><p>[12:14] 就这么简单</p><p>[12:15] 我们就能够实现我们闲鱼自动发货了</p><p>[12:20] 所以说这个软件真的是很棒的</p><p>[12:22] 它是在Git上开软的</p><p>[12:23] 大家可以放心去使用它</p><p>[12:26] 然后我们第一次安装的时候呢</p><p>[12:28] 它会一直在托盘里显示出来的</p><p>[12:31] 我们开机它就自动启动</p><p>[12:32] 就不用管它</p><p>[12:33] 平常我们给它设置好规则之后呢</p><p>[12:35] 实际上什么都不用管</p><p>[12:37] 就说电脑不开机也没关系</p><p>[12:38] 它也是自动在运行的</p><p>[12:40] 这一点还是非常棒的最后呢</p><p>[12:44] 希望大家用了这个软件之后呢</p><p>[12:45] 都能月入几千块钱</p><p>[12:47] 然后呢给我打个赏</p><p>[12:49] 不然就给我点个赞吧</p><p>[12:50] 谢谢大家</p></div></details>
+</article>
+<div class="pager"><a href="022-指奸是拉拉专属-男生手指不是更强壮么.html">← 指奸是拉拉专属？男生手指不是更强壮么！</a><a href="024-给AI打工去街头摆摊-三天到底能挣多少钱.html">给AI打工去街头摆摊，三天到底能挣多少钱？ →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
