@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每月白送 10 万次搜索！给你的 Muse 接上这个 API，上手實測 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>每月白送 10 万次搜索！给你的 Muse 接上这个 API，上手實測</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/YVOrNY-Nccw" title="每月白送 10 万次搜索！给你的 Muse 接上这个 API，上手實測" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=YVOrNY-Nccw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技本期实测将一个搜索 API 接入 Muse，标题称其每月可免费提供 10 万次搜索。简介未披露 API 名称、接入方法与实测结论，仅附上本期推文和推荐视频链接，适合想为 Muse 增加搜索能力的用户点开确认细节。</p>
+<h2>要点</h2>
+<ul>
+<li>主题是给 Muse 接入搜索 API，并进行上手实测</li>
+<li>标题主打每月免费 10 万次搜索额度</li>
+<li>简介未注明 API 名称、接入步骤或实测效果，需看视频或推文确认</li>
+<li>简介附有本期推文链接及频道推荐视频链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4669 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（YVOrNY-Nccw.zh-Hant.json3），第3次尝试成功】</p><p>[00:00] 大家好，歡迎來到三少科技</p><p>[00:02] 。在本集中，我們將為 Muse 新增搜尋</p><p>[00:04] API。你可能會問，Muse 不是</p><p>[00:06] 已經有網路存取權限了嗎？確實可以，但你可以</p><p>[00:08] 試試讓它在 X 上搜尋一些東西。</p><p>[00:11] 我最近看到一篇關於一家</p><p>[00:13] 名為 Kineble 的公司的帖子，該公司每月提供 10 萬次</p><p>[00:15] 免費搜尋。原</p><p>[00:17] 帖作者稱，這可能是</p><p>[00:18] 他們見過的最慷慨的AI搜尋API</p><p>[00:20] 。如果屬實，那真是太划算了。</p><p>[00:23] 因為這不僅僅是為繆斯而設；你</p><p>[00:25] 也可以把它用在你的克勞德身上。真的有</p><p>[00:28] 那麼慷慨嗎？將其連接到</p><p>[00:30] Muse 後，其搜尋能力是否會</p><p>[00:32] 比以前強很多？所以，在這一</p><p>[00:33] 集中，我將從註冊開始，</p><p>[00:35] 一步一步地進行測試，然後查看</p><p>[00:37] 帳單，看看我們一夜之間花了多少錢</p><p>[00:39] 。</p><p>[00:41] 首先，在不安裝任何軟體的情況下，</p><p>[00:43] 讓我們向 Muse 提出三個問題，以了解</p><p>[00:45] 其基本性能。問題一：</p><p>[00:47] 打開一篇帖子，告訴我按</p><p>[00:49] 讚數和瀏覽量。問題二：前往</p><p>[00:51] Reddit localama 子版塊，找出</p><p>[00:54] 今天最熱門的三篇貼文。問題三：</p><p>[00:55] 搜尋 X，看看人們</p><p>[00:57] 在過去兩天是如何評價 Muse 的。</p><p>[00:59] 我特意補充道，如果你看不懂</p><p>[01:16] ，就直接說出來。</p><p>[01:19] 不要猜測。大約一分鐘後，它結束了回應。  它得到了第一個問題。 503 個贊，53,000 次瀏覽。第二個問題也沒問題；</p><p>[01:21] 它提供了三篇貼文、連結和摘要。但第三個問題，它卡住了。它說X的搜尋被登入限制了，不登入就看不到結果。那現在怎麼辦？它給了我兩個選擇</p><p>[01:24] ：要么我登錄 X 讓它搜索，</p><p>[01:26] 要么我讓它使用另一個工具。說實話</p><p>[01:29] ，我不太願意把我</p><p>[01:44] 的 X 帳號交給人工智慧。  所以，我們選擇第二個方案。  首先，讓我先解釋一下API到底是什麼。聽起來很專業，但你可以把它想像成專門為軟體和人工智慧設計的一扇門。 「鑰匙」指的是打開那扇門的鑰匙。 Kineble 是一款</p><p>[01:47] 專為人工智慧打造的搜尋引擎</p><p>[01:49] 。它不只是</p><p>[01:59] 搜尋；它將網頁轉換為乾淨的文本，直接傳遞給人工智慧。價格明確規定：每月 10 萬次免費請求，無需信用卡。一次搜尋算一次請求，一個網頁也</p><p>[02:00] 算一次請求</p><p>[02:02] 。超出部分以每1000次請求4美元的價格收費。</p><p>[02:04] 按此計算，10,000 次請求需要花費</p><p>[02:07] 400 美元。其他人的報價</p><p>[02:17] 是多少？我檢視了兩個競爭對手，Tavily 和 Serper。  他們的免費套餐每月只提供 1000 點。 1,000 和 100,000——這可是相差 100 倍啊。 10萬次到底是多少？</p><p>[02:27] 你可能對此沒有很好的認識。  讓我們來算算：即使你每分鐘運行一次，每天 24 小時運行，一個月也只有大約 40,000 次——甚至不到限制的一半。實際上，</p><p>[02:29] 無需註冊即可使用，但</p><p>[02:31] 每小時</p><p>[02:42] 請求次數上限為 1,000 次，並且與同一網路上的所有人共享。所以，為了獲得更穩定的體驗，最好註冊並獲取您自己的密鑰。  註冊很簡單：開啟 .ai 網站，點擊右上角的「註冊」。您</p><p>[02:45] 可以</p><p>[02:48] 使用 Google、</p><p>[02:50] GitHub</p><p>[02:52] 或電子郵件； 我直接用谷歌就行了。它要求的資訊不多——只需要你的姓名、頭像和電子郵件地址。點選“繼續”。稍等</p><p>[02:55] 片刻，即可進入儀錶板。</p><p>[03:04] 你看，第一行是用來建立 API 金鑰的。等等，先別點！  請注意細則：密鑰僅顯示一次。我建議您先準備好</p><p>[03:12] Muse 來進行按鍵輸入，然後再回來建立它。  返回 Muse 並向其發送此提示</p><p>[03:14] ；它主要涵蓋三件事。</p><p>[03:16] 首先，請參考官方</p><p>[03:17] 文檔</p><p>[03:23] ，幫我連結一下。  其次，我不會在聊天中發送密鑰；請給我一個安全的地方輸入訊息。  第三，連接成功後，測試所有五個</p><p>[03:26] 網站。我已將此提示放在</p><p>[03:28] 描述中；直接複製貼上就行了。  它很快就提供了一張連接</p><p>[03:32] 卡。它說密鑰將存儲在</p><p>[03:34] 安全保險庫中，繞過聊天程序，</p><p>[03:49] 所以即使是聊天程序也看不到它。  點選“連接”。這裡有一個警告，您應該注意：Meta 不會審核自訂連接器。這意味著什麼？這意味著你必須謹慎選擇連接的工具。  點擊“繼續”，密鑰輸入框</p><p>[03:51] 就會出現。</p><p>[03:53] 現在返回 Kinable 並點擊「</p><p>[03:55] 建立金</p><p>[04:12] 鑰」。  這是你的鑰匙。點選“複製”。  返回 Muse 並貼上進去。如果看到點狀圖案，那就對了。  點擊“新增”。您的瀏覽</p><p>[04:16] 器可能會彈出視窗詢問您是否要儲存密碼。只需</p><p>[04:26] 點擊“否”，因為密鑰已經在 Muse 的保險庫中了；無需保存副本。接下來，Muse 將詢問是否可以連接到 Kinable.ai。我選擇“始終允許此網站”。  別擔心，這僅適用於這一個網站；否則，每次搜尋都必須點擊它</p><p>[04:29] ，太</p><p>[04:31] 麻煩了。從現在開始，我們</p><p>[04:33] 什麼都不需要做了；它會自動開始測試</p><p>[04:35] 。不到一分鐘，結果</p><p>[04:37] 就出來了。 X、GitHub、YouTube、Reddit</p><p>[04:40] 和 Archive——它可以搜尋和讀取所有這</p><p>[04:43] 五個網站。</p><p>[04:44] 對於 YouTube，它可以讀取影片時長、</p><p>[04:46] 觀看次數和描述</p><p>[04:50] 。對於 GitHub，它可以讀取星標數和開源許可證。但它非常</p><p>[04:52] 誠實地承認了一個缺點：它可以</p><p>[04:53] 讀取 X 帖子的全文，但</p><p>[05:03] 無法讀取按讚</p><p>[05:06] 數或瀏覽量</p><p>[05:12] 。有趣的是，這兩個數字之前只有在使用網頁瀏覽器時才能看到。  還記得它之前無法回答的那個問題嗎？過去兩天，X 上的用戶對 Mews 的評價如何？它立即在搜尋中添加了日期，但結果都與主題無關。所以我讓它改變了搜尋方式。</p><p>[05:19] 跳過日期，嘗試不同的中文和英文關鍵字，然後在搜尋後按日期篩選。</p><p>[05:30] 這次，它嘗試了數十個關鍵字，最終找到了</p><p>[05:32] 三篇</p><p>[05:36] 文章，包括</p><p>[05:38] 作者、日期和連結。  我仍然心存疑慮，所以逐一核實，結果</p><p>[05:41] 發現它們都是真的</p><p>[05:43] 。然而，它也承認這</p><p>[05:45] 三者並不能真正</p><p>[05:47] 代表公眾的普遍意見。  因為其中兩篇是官方帖子，一篇</p><p>[05:52] 只是用戶的玩笑</p><p>[05:54] 帖子。那麼，為什麼會發生這種情況呢？它竟然找到了原因。最初推薦 Kineble 的帖子發佈於 23 日；如果你給它鏈接，它就能讀取全文。  但如果你搜尋它，卻找不到，這意味著它還</p><p>[05:58] 沒有收錄最近的 X 篇貼文。</p><p>[06:03] 所以，如果你想追蹤過去一兩天內 X 上的熱門評論，目前還沒有這個功能。我必須先把這一點跟你弄清楚。  那麼，它究竟有什麼</p><p>[06:17] 用呢？我給它佈置了一個實際任務：根據上週的人工智慧視訊工具狀況，撰寫</p><p>[06:24] 一份情報簡報</p><p>[06:26] 。從 Reddit、YouTube、GitHub 和 X 中各找到兩個項目，驗證每個鏈接，</p><p>[06:29] 並排除日期</p><p>[06:33] 錯誤的項目</p><p>[06:36] 。猜猜花了多久時間？ 40 秒內，全部八個都被選中。例如，Reddit 上的 ComfyUI 發布了新版本，其中包括 MuseVideo2。在 YouTube 上，有人比較了</p><p>[06:38] Stable 2.6 和 Clean 4.5 等型號。在 GitHub 上，</p><p>[06:40] 它</p><p>[06:42] 甚至更加精確，能夠識別出</p><p>[06:49] 添加該</p><p>[06:51] 程式碼的確切提交。在 X 上，有人提到 MuseVideo2 價格便宜而且效果不錯，但只有 720p，適合草稿。最後，它甚至還</p><p>[06:55] 總結了本週的主要趨勢。我</p><p>[07:01] 檢查了全部</p><p>[07:06] 八個鏈接，沒有一個是編造的。想想看，以前這需要逐一瀏覽</p><p>[07:08] 四個網站；現在，只有一個提示。</p><p>[07:17] 如果你是</p><p>[07:21] 內容創作者或需要每天追蹤產業新聞，這真的非常實用。  好了，經過一夜的測試，實際成本是多少？我們</p><p>[07:27] 打開「使用情況和計費」頁面看看。搜尋次數 110 次，瀏覽網頁 23 個。 400 美元免費額度中僅使用了 0.53 美元。下個月金額將重設為全額。但</p><p>[07:46] 如果你用完了怎麼辦？它會暗中向我收費嗎？官方文件稱它就此</p><p>[07:48] 停止；除非您自行啟用自動充值，否則不會向您收費。所以，千萬別不小心點到了自動儲值按鈕。另外，我需要提醒您，根據</p><p>[07:50] 文檔，您的</p><p>[07:52] 搜尋內容</p><p>[07:55] 和閱讀的頁面預設會被記錄，並可能用於改進他們的產品。  所以，不要用它來搜尋私人資訊或公司內部資訊。</p><p>[08:03] 如果你有一天決定</p><p>[08:04] 停止使用它，你可以斷開與兩端的</p><p>[08:08] 連結。在 Muse 端，開啟“設定”，點擊“</p><p>[08:13] 連接器”，然後點擊“已連線”。找到 Kineble，然後</p><p>[08:17] 點選「斷開連線」。在 Kineble 端，開啟 API 金鑰，點選撤銷，該金鑰即被失效</p><p>[08:19] 。  如果您</p><p>[08:24] 懷疑您的密鑰已洩露，請到這裡進行相同的操作</p><p>[08:26] 。  好了，讓我們回到最初的兩個</p><p>[08:33] 問題：他們真的那麼慷慨嗎？信用額度是真實存在的，而且真的很難全部用完。  那麼，連線之後有什麼不同呢？在連線之前，Muse 必須開啟瀏覽器並逐頁檢查；它會卡在登入介面。連結後，你只需說一句話，它就能同時</p><p>[08:35] 搜尋多個</p><p>[08:37] 網站，而無需</p><p>[08:41] 你的帳戶憑證。當然，它並非無所不能；如果你想查看某個帖子有多少個贊，你仍然需要瀏覽器。如果你想追蹤今天發布的熱門評論，它仍然不夠及時。但對於查找數據或製作摘要等任務來說，它就非常合適了。官方網站和提示訊息在說明中。你最希望你的繆斯女神去找什麼？</p><p>[08:43] 請在評論區告訴我。我是三少</p><p>[08:45] 科技，我們下期再見。</p></div></details>
+</article>
+<div class="pager"><a href="161-2027中国人逃生指南-普通人没多少钱-该怎么移民-我筛出了17个地方-夸克说-誇克说.html">← 2027中国人逃生指南：普通人没多少钱，该怎么移民？我筛出了</a><a href="163-我摊牌了-我爸从小教我把妹-脱单-把妹-搭讪-约炮-男性成长-dating-in-china.html">我摊牌了，我爸从小教我把妹｜脱单｜把妹｜搭讪｜约炮｜男性成长 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

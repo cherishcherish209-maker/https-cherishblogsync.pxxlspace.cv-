@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用了几十年的密码，要被 AI 破解了？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>用了几十年的密码，要被 AI 破解了？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·林亦LYi</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/zKrl_YpcT1g" title="用了几十年的密码，要被 AI 破解了？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=zKrl_YpcT1g" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>林亦LYi以12月初美国各机构发布联合声明、催促全行业升级密码系统为切入点，探讨用了几十年的密码是否面临被AI破解的风险。视频结合声明后三天比特币暴跌30%、网上谣言四起的背景，并追溯密码到底从哪儿来。</p>
+<h2>要点</h2>
+<ul>
+<li>12月初，美国各机构发布联合声明，催促全行业升级密码系统</li>
+<li>声明发布后的三天里，比特币暴跌30%，网上谣言四起</li>
+<li>核心疑问：用了几十年的密码，是否要被AI破解</li>
+<li>视频将追溯密码的来源，聊聊密码到底从哪儿来</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6476 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 短短三天比特币暴跌30%</p><p>[00:02] 整个加密市场蒸发几千亿美元</p><p>[00:04] 全球20多亿台手机和电脑芯片</p><p>[00:06] 爆出底层一幻</p><p>[00:07] OpenAI高管更是喊出</p><p>[00:09] 高不好会把整个互联网融化掉的警告</p><p>[00:12] 最近到底发生了啥</p><p>[00:13] 难道AI真把人类最底层的密码学被干碎了吗</p><p>[00:16] 今天咱们一个视频给你讲明白</p><p>[00:18] 引爆这场恐慌的源头在12月2号</p><p>[00:21] 那天美国国安局和白宫拉上OpenAI、</p><p>[00:23] 安斯拉佩克、苹果谷歌微软等一众巨头</p><p>[00:26] 前后讲发了两份联合安全声明</p><p>[00:28] 省流完就一句话</p><p>[00:29] 全部人赶紧升级你们的密码系统</p><p>[00:31] 不然就玩独自了</p><p>[00:32] 紧接着</p><p>[00:33] 全硅谷的高国衡言救援陆陆续续</p><p>[00:35] 在网上当起了名语人</p><p>[00:37] 这个时候密码学很危险</p><p>[00:38] 那个时候近战比你们想象的还可怕</p><p>[00:40] 可就是没一个人敢把话条命</p><p>[00:43] 只剩评论区无数网友</p><p>[00:44] 在那哭喊这加密货币要死了</p><p>[00:46] 互联网要裸奔了</p><p>[00:47] 不过他们嘴上捂的言是没用</p><p>[00:49] 身体是诚实的</p><p>[00:50] 咱们顺着各大厂连接改代码</p><p>[00:52] 换密样的动作往回扒</p><p>[00:53] 真相只有一个</p><p>[00:54] 撑起现代互联网</p><p>[00:55] 半壁江山的已从加密算法</p><p>[00:57] 正在被AI撬开一条裂缝</p><p>[00:59] 不过这加密算法</p><p>[01:00] 或者说密码学到底是个啥呢</p><p>[01:02] 怎么AI网织一出手</p><p>[01:03] 就给币圈和硅谷巨头下成这样呢</p><p>[01:06] 加密算法在咱们生活里主要有三大类</p><p>[01:08] 第一种是在支付宝银行卡和各种网站上</p><p>[01:11] 支付和登录时用到的密码</p><p>[01:13] 当你设置一个新密码的时候</p><p>[01:14] 现代化的网站并不会直接名闻保存它</p><p>[01:17] 而是会有一种特殊算法</p><p>[01:18] 把它转换成一串毫无规律的论码再保存下来</p><p>[01:21] 等你下次输入密码的时候</p><p>[01:23] 系统就会用相同的方法再算一次</p><p>[01:25] 只要论码能在数据库匹配上</p><p>[01:27] 就证明你输入的密码正确</p><p>[01:29] 这玩意的学名叫哈西算法</p><p>[01:31] 转换后的论码就是哈西纸</p><p>[01:33] 它的核心在于这个转换是单向的</p><p>[01:35] 只能从名文生成哈西纸</p><p>[01:37] 不能逆向还原</p><p>[01:38] 第二种叫对称加密</p><p>[01:39] 逻辑呢</p><p>[01:40] 就像把需要加密的文件放进箱子里</p><p>[01:42] 再加上一把锁</p><p>[01:43] 有钥匙的人才能打开</p><p>[01:45] 常现的用途就是加密压缩包</p><p>[01:47] 比如我收藏的一个小众同行网站</p><p>[01:49] 大家都用网盘分享内容</p><p>[01:50] 但是呢</p><p>[01:51] 就不想让它被网盘平台</p><p>[01:52] 或者是意外拿到文件的人查看</p><p>[01:54] 就可以用一个约定好的密码</p><p>[01:56] 把内容加密压缩后再上传和分享</p><p>[01:59] 它有个很恶心的电</p><p>[02:00] 就是加密和解密都用同一把钥匙</p><p>[02:02] 你肯定想骂我说这么废话吗</p><p>[02:04] 先别急</p><p>[02:05] 假如你是自己存文件</p><p>[02:06] 或者能当面把钥匙给接收方</p><p>[02:08] 那这套方法安全的很</p><p>[02:10] 可一旦双方隔着十万八千里</p><p>[02:11] 必须靠计块地来送文件和钥匙</p><p>[02:14] 这问题不就来了吗</p><p>[02:15] 比如你在三国时期</p><p>[02:16] 潜伏在东吴</p><p>[02:17] 要给曹操写封密信</p><p>[02:18] 举报黄盖时炸强周遇要火功</p><p>[02:21] 但隔着长江你又见不着曹操</p><p>[02:22] 那咋办呢</p><p>[02:23] 直接寄过去</p><p>[02:24] 中间的快递小哥一旦告发你</p><p>[02:25] 周遇立马把你拖出去卡了</p><p>[02:27] 要是把信锁箱子里</p><p>[02:28] 曹操没钥匙他也打不开</p><p>[02:30] 如果把箱子和钥匙一起寄过去</p><p>[02:33] 那何不上锁有啥区别</p><p>[02:34] 就算曹操拿到了这封信</p><p>[02:36] 你和他也都无法确认</p><p>[02:38] 这封信到底有没有被外人看过</p><p>[02:39] 甚至被偷偷修改过</p><p>[02:41] 说不定曹操一打开</p><p>[02:42] 上面写的这黄盖是好人</p><p>[02:43] 赶紧收留他们</p><p>[02:45] 讲得有点远了</p><p>[02:46] 但这其实就是咱们平时上网过程中</p><p>[02:48] 最重要的一款</p><p>[02:49] 比如你给朋友转账</p><p>[02:50] 这个请求需要从你的手机连接到路由器</p><p>[02:52] 或者武之机站</p><p>[02:53] 再通过驱逝省</p><p>[02:55] 一系列运营商的机房</p><p>[02:57] 才能进入支付宝的服务器</p><p>[02:59] 那你和支付宝</p><p>[03:00] 是咋确认这个转账请求里的</p><p>[03:02] 转账集合转账对象</p><p>[03:07] 为了解决这个</p><p>[03:08] 必须经过中间人</p><p>[03:09] 又不能让中间人偷看的问题</p><p>[03:11] 就得搬出今天的核心了</p><p>[03:12] 非对称假密</p><p>[03:14] 其实那也不复杂</p><p>[03:15] 还是拿给曹操寄信举例</p><p>[03:16] 但这回在寄密信之前</p><p>[03:18] 你得先写一封不假密的信给他</p><p>[03:21] 说曹城下我要给你拿一次深入交流</p><p>[03:23] 曹操就给你寄一把锁</p><p>[03:25] 但是钥匙留下</p><p>[03:26] 只把锁头给你</p><p>[03:27] 你用收到的这把锁</p><p>[03:29] 把密信锁上再寄回去</p><p>[03:31] 最后曹操用留在他那的钥匙</p><p>[03:33] 开箱 独信 斩黄盖</p><p>[03:35] 而且这锁头上还印了防尾标识</p><p>[03:37] 能确保锁是曹操自己的</p><p>[03:39] 所以你不用担心这锁被其他人换过</p><p>[03:41] 曹操也不用担心收到的信</p><p>[03:43] 是被其他人改过的</p><p>[03:44] 放到互联网上</p><p>[03:45] 那把寄给歪人的锁头就叫公要</p><p>[03:48] 留在自己手里的钥匙就是私要</p><p>[03:50] 今天称起全球公私要机制的主流算法</p><p>[03:52] 就是两个兄弟</p><p>[03:53] 一个叫妥原曲线算法</p><p>[03:55] 简称ECC</p><p>[03:56] 另一个叫RSA</p><p>[03:57] 靠的是大数分级</p><p>[03:59] 这次出事了就是妥原曲线算法</p><p>[04:01] 但它的几何数学实在太抽象</p><p>[04:03] 咱们还是拿防盗逻辑相通</p><p>[04:05] 更好理解的RSA来讲</p><p>[04:06] 一听就能动</p><p>[04:07] RSA依赖的大数分级</p><p>[04:09] 全称叫大整数质因数分级</p><p>[04:11] 指的是把两个质数的成绩</p><p>[04:13] 重新拆回原来那两个质数的过程</p><p>[04:16] 比如我把7和11这俩质数盛在一起</p><p>[04:18] 得到77</p><p>[04:19] 再把77倒退回7和11</p><p>[04:21] 就完成了一次分级</p><p>[04:23] 简单来说</p><p>[04:23] 这里的7和11就是私要</p><p>[04:25] 77则是公要</p><p>[04:27] 所有人都能拿77把内容加密起来</p><p>[04:30] 但唯独手里钻着7 11这个私要的人</p><p>[04:34] 你可能会问了</p><p>[04:34] 既然能从公要反推出私要</p><p>[04:36] 那跟找个开锁师傅翘所有啥区别呢</p><p>[04:38] 这就是RSA最妙的地方</p><p>[04:40] 它正算和反推的难度天差地比</p><p>[04:43] 比如我选31和67当私要</p><p>[04:45] 只需要一次成法运算</p><p>[04:46] 就知道公要是2077</p><p>[04:48] 但小从2077反推出30和67</p><p>[04:51] 数学上没有任何接近</p><p>[04:52] 只能从最小的质数</p><p>[04:54] 2 3 5 7开始一个各帮里认算</p><p>[04:56] 一直试到第11个质数31</p><p>[04:59] 发现2077处于31</p><p>[05:00] 这好导于67</p><p>[05:01] 没有余数</p><p>[05:02] 这才成功分解出私要</p><p>[05:04] 想体验一下难度的观众</p><p>[05:05] 可以自己算算4399这个公要</p><p>[05:07] 能拆成哪两个质数</p><p>[05:08] 你可能会说</p><p>[05:09] 这不也就算了十来次嘛</p><p>[05:11] 那电脑算几万次</p><p>[05:11] 连一秒都用不了</p><p>[05:13] 放心</p><p>[05:13] 那纯粹是因为数字太小了</p><p>[05:15] 现实里高强度的RSA 4096公要有多大呢</p><p>[05:18] 写成实进质足足1234位</p><p>[05:22] 相当于10后面得念154个异症</p><p>[05:25] 如果用现在的旗舰手机</p><p>[05:26] 物源不休去算一个RSA 4096</p><p>[05:29] 至少得连轴转100亿亿一年</p><p>[05:32] 哪怕把全地球所有的超算数据中心显卡和电子设备全绑一起并建作战</p><p>[05:37] 从138亿年前宇宙大爆炸的疫苗就开始算</p><p>[05:40] 一直算到今天</p><p>[05:41] 也算不出100蜜药的零头</p><p>[05:43] 而这次出问题的土源曲线算法</p><p>[05:46] P256</p><p>[05:46] 虽然只有256位</p><p>[05:48] 但因为它利用的数学原理更复杂</p><p>[05:50] 所以难度并不比RSA 4096低多少</p><p>[05:53] 听起来固若金汤是吧</p><p>[05:54] 但问题平平就在这</p><p>[05:56] 刚才咱们这套算到宇宙毁灭都算不完的逻辑</p><p>[05:59] 是建立在人类没有发现这些算法的隐藏规律</p><p>[06:02] 只能一个个硬算的前提上</p><p>[06:04] 而12月全硅谷之所以炸锅</p><p>[06:07] 正是因为AI好像比人类更早出碰到了</p><p>[06:10] 土源曲线背后的隐藏规律</p><p>[06:12] 举个例子</p><p>[06:13] 假如让你把1加2加3一直加到一个几百位的大数</p><p>[06:17] 如果老老实实往下硬加</p><p>[06:18] 把超算用到报废也加不完</p><p>[06:20] 而且是数字越大算的越慢</p><p>[06:22] 但高斯发现了收尾相加成像数在出一二的公式</p><p>[06:26] 不管你数字拉到几千位还是几万位</p><p>[06:29] 三步之内必出结果</p><p>[06:30] 把这种降为打击</p><p>[06:31] 带回归股密语人的警告里</p><p>[06:33] 一切就都对上了</p><p>[06:34] Ancelopec和OpenAI的内部魔险</p><p>[06:36] 正在土源曲线的数学迷宫里</p><p>[06:38] 因远超人类预估的速度逼近那条高斯结界</p><p>[06:41] 但细看大厂们给出的应急公告的</p><p>[06:44] 都没说土源曲线立马废了</p><p>[06:45] 而是让大家先从主流的P256</p><p>[06:48] 切换到强度更高的P384</p><p>[06:50] 再顶一阵子</p><p>[06:51] 那就说明了</p><p>[06:52] AI摸到的结界只是个省算力的更优劫</p><p>[06:54] 可能是把门槛从用全宇宙算力都算不出来</p><p>[06:57] 拉低到了某些国家级实验室</p><p>[06:59] 或顶级科技企业才能算出来的程度</p><p>[07:01] 那这会导致啥后果呢</p><p>[07:03] 首先</p><p>[07:03] 月出B圈那场大地震能解释通了</p><p>[07:06] 因为几乎整个区块链和加密后避世界</p><p>[07:08] 都建立在256位土源曲线的算法底座上</p><p>[07:11] 比特币最核心的交易签名验证</p><p>[07:14] 靠的就是它</p><p>[07:15] 每当你往外转一笔钱</p><p>[07:16] 全网都会用你的公要去核对数字签名</p><p>[07:19] 确认这真是你自己用私要签名的</p><p>[07:21] 更要命的是</p><p>[07:24] 你没有任何机构都你</p><p>[07:26] 也没有撤回按钮</p><p>[07:27] 谁能顺着公要算出你的私要</p><p>[07:28] 谁就能合法地划走你账上的所有的钱</p><p>[07:31] 这么一来</p><p>[07:32] 破解密钥这事就变成了一桩生意</p><p>[07:34] 用天价算力去破普通富豪的钱包</p><p>[07:37] 那纯属亏本买卖</p><p>[07:38] 可中本从那100万枚挖出来就没动过的比特币</p><p>[07:41] 哪怕按暴跌后的价格也值四五百亿美元</p><p>[07:44] 或者多用国家级算力去攻破他国机密文件金融系统</p><p>[07:48] 这收益更不是金钱能衡量的了</p><p>[07:51] 还有一种威胁</p><p>[07:51] 叫现代结获未来解密</p><p>[07:53] 现在全网超过一半的网站用的都是桃圆曲线</p><p>[07:56] 不少情报和黑客机构</p><p>[07:58] 早就开始把结获的加密流量先保存下来</p><p>[08:00] 等未来算力成本继续下降</p><p>[08:02] 或者AI找到更离谱的数月接近以后</p><p>[08:04] 直接开箱翻旧账</p><p>[08:06] 普通人点头是以前的聊天和浏览记录被袭露</p><p>[08:09] 但政府和企业的商业合作</p><p>[08:10] 军工机密往往要保密几十年</p><p>[08:13] 那咱们老百姓该咋办</p><p>[08:14] 关于钱袋子</p><p>[08:15] 大家可以放一百个心</p><p>[08:16] 因为咱们平时存钱付款的银行和微信支付榜</p><p>[08:19] 连同整个现代金融体系都是严密的中心化布局</p><p>[08:23] 一方面</p><p>[08:23] 没人会烧几十上半亿美金的顶级算力来针对普通人</p><p>[08:27] 另一方面</p><p>[08:28] 就算某天真的出现了算法漏洞</p><p>[08:30] 中心化的后台也会有完整的离线账本</p><p>[08:32] 时明风空蓝节和异常回滚机制</p><p>[08:35] 能通过各种兜底手段</p><p>[08:36] 把社会运转的底盘给拖住</p><p>[08:38] 落到咱们日常里</p><p>[08:39] 只需要做两件小事</p><p>[08:40] 依着手机电脑弹出的系统更新都及时点一点</p><p>[08:44] 别老拖着</p><p>[08:44] 因为大厂们正在把新一代的加密色法</p><p>[08:47] 推送到设备里替你换锁</p><p>[08:49] 二十未知来电和短信多留个信样</p><p>[08:51] 防止隐私数据外泄引起了电信诈骗</p><p>[08:54] 真说压力山大的</p><p>[08:55] 就是负责安全和运维的工程师了</p><p>[08:57] 加密算法本身也一直在迭代升级</p><p>[08:59] 只是过去咱们活在一个很从容的慢时代里</p><p>[09:02] 像RSA最早只有512位</p><p>[09:05] 也是随着电脑算力变强</p><p>[09:06] 才在几十年间不仅不慢的升级到2048 4096位</p><p>[09:10] 但现在AI算是彻底把说的先了</p><p>[09:13] 从只能压压学语到走进各行各业</p><p>[09:15] 毕竟现在密码学防线只花了短短四年</p><p>[09:17] 毕竟现在密码学防线只花了短短四年</p><p>[09:20] OPENAI的首席研究官Mark Chen</p><p>[09:22] 已经严格禁止员工拿自家模型</p><p>[09:25] 去跑破解加密算法的数学问题</p><p>[09:27] 说万一阵状出大突破</p><p>[09:29] 可能会直接把互联网融化掉</p><p>[09:31] Ancelope可能也紧急修改了使用条款</p><p>[09:33] 名令禁止用Cloud开发任何密码学攻击方法</p><p>[09:37] 封控研道连不少高校数学家的正常学术推荡都被拦截</p><p>[09:41] 但这样真舞得住吗</p><p>[09:42] 密码学态度Bruce Schneer就直接发帖吐槽</p><p>[09:45] 说这招也就能顶几个月</p><p>[09:47] 直到开源模型的能力追上来为止</p><p>[09:49] 咱们普通人关掉视频</p><p>[09:50] 这样让安心过日子就行</p><p>[09:52] 但对于各类系统背后的工程师来说</p><p>[09:54] 属于密码学的慢时代彻底结束了</p><p>[09:58] 受制于篇幅</p><p>[09:58] 咱们这期还有不少原理和细节没展开</p><p>[10:01] 感兴趣的朋友欢迎在评论区讨论</p><p>[10:03] 我是李毅</p><p>[10:03] 咱们下个视频见</p></div></details>
+</article>
+<div class="pager"><a href="170-被AI-3D-视频刷屏-10-种-3D-制作方式-blender-three-js-一期搞懂.html">← 被AI 3D 视频刷屏？10 种 3D 制作方式，blend</a><a href="172-OpenBot-Can-Now-Edit-Files-Like-Claude-Code.html">OpenBot Can Now Edit Files Lik →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

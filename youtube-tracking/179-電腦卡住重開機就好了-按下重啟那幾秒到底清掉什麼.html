@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>電腦卡住重開機就好了？按下重啟那幾秒到底清掉什麼 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>電腦卡住重開機就好了？按下重啟那幾秒到底清掉什麼</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/eY6jOREM2-k" title="電腦卡住重開機就好了？按下重啟那幾秒到底清掉什麼" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=eY6jOREM2-k" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这期从电脑卡住、断网、鼠标没反应时为何常靠重启解决讲起，拆解按下“重新启动”到屏幕亮起的几秒里，内存、程序与芯片状态如何被清空和复位。视频还解释 Windows 10 和 11 有时关机再开仍卡、必须点“重新启动”才有用的原因，并给出自查方法和重启也修不好的情况。</p>
+<h2>要点</h2>
+<ul>
+<li>重启清掉什么：内存断电后遗忘、内存碎片、程序互等的死锁，以及芯片卡住的异常状态</li>
+<li>硬件如何醒来：RESET# 拉低让触发器回到预设值，CPU 读取醒来后的第一个地址，再由固件把电脑叫醒</li>
+<li>关机不等于重启：涉及 Windows 的快速启动，关机再开有时并未彻底清空</li>
+<li>自己检查：到任务管理器→性能→CPU 看“已执行时间”是否归零；驱动或系统出怪问题先点“重新启动”；按住 Shift 再点“关机”可让那一次完整关机</li>
+<li>适用边界：视频还介绍两个彻底清空的做法，以及重启修不好的东西</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4860 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（eY6jOREM2-k.zh-TW.json3），第1次尝试成功】</p><p>[00:00] 電腦用到一半突然卡死，滑鼠不動，</p><p>[00:02] 音樂還卡在同一個音跳針。</p><p>[00:05] 身邊的人常只說一句，重開機看看。</p><p>[00:08] 神奇的地方在於你還真沒話說，</p><p>[00:11] 螢幕暗掉再亮回來，</p><p>[00:12] 剛才那些怪毛病大多就消失了。</p><p>[00:15] 我是小東老師。</p><p>[00:17] 重開機聽起來很像偷懶，</p><p>[00:18] 連原因都沒找到就重置。</p><p>[00:20] 可工程師遇到硬體卡住，</p><p>[00:22] 也常把重啟當成最可靠的排查動作。</p><p>[00:26] 因為那幾秒清掉了一大堆暫存狀態。</p><p>[00:29] 把電腦運作想成辦公室的白板。開機越久，</p><p>[00:32] 程式和驅動就在上面寫滿草稿和臨時記號。</p><p>[00:36] 一旦有人忘了擦角落，</p><p>[00:38] 或兩個人搶同一支筆卡死，</p><p>[00:41] 板子就會越來越難用。</p><p>[00:42] 硬碟裡的檔案像書櫃一樣完全沒動，按下重啟，</p><p>[00:46] 只是拿板擦把白板一次擦乾淨。</p><p>[00:56] 電腦裡最直接的白板，</p><p>[00:58] 就是動態隨機存取記憶體 DRAM。</p><p>[01:01] 每個位元靠一顆小電晶體加一顆小電容，</p><p>[01:04] 叫 1T1C。</p><p>[01:05] 電容有電荷算一，沒電荷算零。</p><p>[01:09] 這顆電容太小，</p><p>[01:10] 電荷會自己慢慢漏掉。</p><p>[01:12] 控制器必須每隔幾十毫秒就刷新一次。</p><p>[01:15] 常見標準是六十四毫秒掃完一輪，</p><p>[01:18] 環境太熱還要縮短到三十二毫秒。只要一斷電，</p><p>[01:22] 或是控制器停止刷新，</p><p>[01:23] 裡面的電荷很快就散光了，</p><p>[01:26] 所以它才叫做揮發性記憶體。</p><p>[01:28] 平常供電沒斷，</p><p>[01:29] 開機好幾天卻會累積兩大毛病。</p><p>[01:32] 一個是記憶體洩漏，</p><p>[01:33] 另一個是碎片化。</p><p>[01:35] 程式跟系統借動態記憶體，</p><p>[01:37] 用完本來該歸還。</p><p>[01:39] 萬一漏掉釋放，</p><p>[01:40] 或指標搞丟了，</p><p>[01:41] 這塊空間就變成沒人在用、</p><p>[01:44] 系統卻以為還有人佔著的死角落。</p><p>[01:46] 一次可能只漏幾 KB，</p><p>[01:48] 當下根本沒感覺。</p><p>[01:50] 可是像瀏覽器分頁、</p><p>[01:51] 通訊軟體和背景常駐服務跑個好幾天，</p><p>[01:55] 死角落就會越滾越大，</p><p>[01:56] 把可用的 RAM 吃光。</p><p>[01:58] 系統逼不得已，</p><p>[01:59] 只好把資料倒進 SSD 的分頁檔。</p><p>[02:02] 硬碟讀寫比記憶體慢好幾個量級，</p><p>[02:05] 整台電腦瞬間卡到讓人想拍桌子。</p><p>[02:08] 就算程式都有乖乖歸還記憶體，</p><p>[02:10] 開久了還是會碎片化。</p><p>[02:12] 外部碎片很好想像。</p><p>[02:14] 系統不斷申請又釋放不同大小的區塊，</p><p>[02:17] 空位慢慢被切成一堆零碎小洞。</p><p>[02:20] 加起來可能還有好幾個 GB，</p><p>[02:21] 真要一塊連續的大空間卻怎麼也塞不進去。</p><p>[02:25] 內部碎片是另一種浪費。</p><p>[02:27] 系統常以固定一頁四 KB 來分配。</p><p>[02:29] 資料只佔五百位元組，</p><p>[02:31] 系統還是得整頁給它，</p><p>[02:33] 剩下三千多位元組就空在那裡。</p><p>[02:36] 電腦開著的時候很難搬動正在用的記憶體，</p><p>[02:39] 到處都有指標指著舊位址。</p><p>[02:41] 重開機乾脆整張配置表作廢，</p><p>[02:43] 虛擬位址空間一起解散。重排之後，</p><p>[02:46] 記憶體恢復成一整片乾淨連續的空白區域。</p><p>[02:50] 清乾淨記憶體解決了慢和塞，那完全不動、</p><p>[02:53] 轉圈圈卡死怎麼辦。</p><p>[02:55] 這常跟死結 Deadlock 有關。</p><p>[02:58] 多工系統裡很多執行緒同時跑，</p><p>[03:00] 常搶同一個硬體介面或檔案，</p><p>[03:02] 只好上鎖維持秩序。</p><p>[03:05] 學者 Coffman 在一九七一年歸納出死結的四個條件，</p><p>[03:09] 四個同時成立就會卡死。</p><p>[03:11] 資源一次只能給一個人用，這叫互斥。</p><p>[03:14] 抓著一個資源又等另一個，</p><p>[03:15] 叫持有並等待。</p><p>[03:17] 別人不能硬搶你的鎖，叫不可搶占。</p><p>[03:20] 最後甲抓 A 等 B，</p><p>[03:21] 乙抓 B 等 A，</p><p>[03:23] 就形成循環等待。</p><p>[03:24] 這個環一扣上，</p><p>[03:25] 兩邊都不放手，</p><p>[03:27] 進度也永遠停在那裡。</p><p>[03:29] 桌面視窗跳出沒有回應，</p><p>[03:31] 背後常就是這種互等鎖頭的僵局。</p><p>[03:34] 平常系統不敢硬搶別人的鎖，</p><p>[03:36] 怕資料寫到一半整個崩潰。按下重啟，</p><p>[03:39] 所有行程強制結束，</p><p>[03:41] 不可搶占跟循環等待就這樣直接打破了。</p><p>[03:44] 不只有軟體互卡，</p><p>[03:46] 硬體周邊晶片也常掉進有限狀態機 FSM 的死胡同。</p><p>[03:51] Wi-Fi 網卡、</p><p>[03:51] USB 控制器還有顯卡驅動，</p><p>[03:54] 內部都用狀態機記錄做到哪一步。</p><p>[03:57] 萬一碰到電源雜訊、</p><p>[03:59] 插頭接觸抖動，</p><p>[04:00] 或少見的封包順序，</p><p>[04:02] 它就可能跳進沒寫退路的異常狀態，</p><p>[04:05] 怎麼呼叫都叫不動。</p><p>[04:08] 這時晶片沒燒壞，</p><p>[04:09] 電晶體都好好的，</p><p>[04:10] 只是狀態卡在死角。</p><p>[04:12] 重開軟體或拔插線材未必有用，</p><p>[04:15] 得靠硬體重置把它拉回待機。</p><p>[04:18] 按下重啟那一刻，</p><p>[04:19] 主機板的電源管理晶片會拉低 CPU 上的 RESET# 腳位。</p><p>[04:23] 後面的井字號代表低態有效，平時高電位，</p><p>[04:26] 要重置才拉到接近零伏特。</p><p>[04:29] 晶片裡真正記住進度的，</p><p>[04:30] 是數以億計的正反器 Flip-Flop，</p><p>[04:33] 以及它們組成的暫存器。</p><p>[04:35] 每個正反器只存一個位元，</p><p>[04:37] 合起來就是晶片的短期記憶。</p><p>[04:40] 晶片工程師早幫正反器拉好專屬的重置線路。</p><p>[04:43] RESET# 一拉低，</p><p>[04:44] 訊號就傳遍整顆晶片。</p><p>[04:46] 短短奈秒到微秒內，</p><p>[04:48] 絕大多數正反器和暫存器會切回出廠預設值。</p><p>[04:52] 像負責管理保護模式與分頁的 CR0 位元也會清零，</p><p>[04:56] 裡面累積的錯誤旗標和混亂狀態一口氣抹除。</p><p>[05:00] 暫存器剛清空，</p><p>[05:01] CPU 要從哪裡抓開機後的頭一道指令。</p><p>[05:04] Intel x86 把這個起點寫死在硬體，叫重置向量。</p><p>[05:08] 指令指標 IP 會設為十六進位的 FFF0。</p><p>[05:12] 同時程式碼段隱藏基底 CS.base 會設為 FFFF0000。</p><p>[05:19] 把這兩個數字相加，</p><p>[05:20] 頭一道指令的位址永遠落在 FFFFFFF0。</p><p>[05:26] 它剛好位在 4 GB 空間最頂端往下退十六個位元組。</p><p>[05:30] 這個位置不需要放整個程式，</p><p>[05:32] 只要塞得下一條跳躍指令，</p><p>[05:34] 把 CPU 指去韌體入口就夠了。</p><p>[05:37] 這時 DRAM 還沒醒來，</p><p>[05:38] PCH 晶片組會把這段位址直接導向主機板上的</p><p>[05:42] SPI Flash 晶片。</p><p>[05:43] 裡面燒錄的就是 BIOS 或 UEFI 韌體。</p><p>[05:46] 接著電腦照 UEFI 平台初始化流程重建秩序。</p><p>[05:50] 先跑 SEC 階段，</p><p>[05:52] 因為 DRAM 還沒辦法用，</p><p>[05:54] 只好借 CPU 快取當暫存堆疊，</p><p>[05:56] 叫 Cache-As-RAM。</p><p>[05:57] 再進 PEI 階段做 POST 檢測。</p><p>[06:00] 把插槽上的記憶體一條一條喚醒、校正好時序，</p><p>[06:04] 才正式開放使用。</p><p>[06:05] 記憶體穩穩跑起來，</p><p>[06:07] 韌體進 DXE 階段載入驅動、</p><p>[06:09] 抓硬碟和顯卡。</p><p>[06:11] 最後 BDS 挑出開機碟，</p><p>[06:13] 交棒給系統載入器。整段下來，</p><p>[06:15] 硬碟檔案沒少，韌體也沒動，</p><p>[06:18] 清掉的只有白板上的暫存狀態。</p><p>[06:20] 聽到這裡，很多人會想問一個台灣觀眾最常踩的坑。</p><p>[06:24] 平常電腦怪怪的，</p><p>[06:25] 我都在開始功能表按關機，</p><p>[06:27] 隔天再按電源鍵開機。</p><p>[06:29] 為什麼有時候還是卡，</p><p>[06:30] 連滑鼠或藍牙毛病都在。</p><p>[06:33] 因為 Windows 10 和 11 預設開啟了快速啟動。</p><p>[06:36] 點下關機時，系統跑的是混合式關機。</p><p>[06:39] 它會登出帳號、</p><p>[06:41] 關閉 Chrome 和遊戲，</p><p>[06:42] 表面上好像全收工了。</p><p>[06:44] 可到了作業系統內核 Kernel Session</p><p>[06:47] 和已經載入的驅動程式，</p><p>[06:49] Windows 卻偷了個懶。</p><p>[06:51] 它沒把內核關掉，</p><p>[06:52] 直接把當下的內核狀態整包寫進 hiberfil.sys 休眠檔。</p><p>[06:57] 走類似 S4 休眠的路徑保存下來，</p><p>[07:00] 最後才真正切斷電源。</p><p>[07:02] 隔天你按電源鍵開機，</p><p>[07:04] Windows 跳過完整偵測，</p><p>[07:06] 直接把舊內核從 hiberfil.sys 倒回記憶體。</p><p>[07:10] 開機確實快幾秒，</p><p>[07:12] 但昨晚卡住的洩漏和異常狀態機，</p><p>[07:14] 也整包帶回來了。</p><p>[07:16] 你現在就能自己驗證這件事。</p><p>[07:18] 打開工作管理員，</p><p>[07:19] 切到效能分頁再點 CPU。</p><p>[07:22] 看右下角的已執行時間。</p><p>[07:24] 如果昨晚明明有關機，</p><p>[07:26] 今天早上打開卻寫著已執行七天又好幾個小時，</p><p>[07:31] 那就是快速啟動一直把舊的內核映像重複讀回來了。</p><p>[07:35] 微軟官方明確寫了，</p><p>[07:36] 快速啟動不適用於重新啟動。</p><p>[07:39] 只有點下重新啟動，</p><p>[07:40] 系統才會卸載所有驅動、關閉內核、清空記憶體，</p><p>[07:44] 走完一次完整冷開機。做完之後，</p><p>[07:47] 已執行時間才會歸零。</p><p>[07:50] 所以電腦出怪招，</p><p>[07:51] 直接點重新啟動最省事。</p><p>[07:53] 如果你只想在某次關機的時候也徹底清空，</p><p>[07:57] 滑鼠點關機的同時按住 Shift 鍵不放，</p><p>[08:00] 就能強制走一次完整關機。</p><p>[08:03] 用 NVMe SSD 的電腦開機本來就快，</p><p>[08:07] 差那兩三秒沒什麼感覺。</p><p>[08:09] 你也可以到控制台的電源選項，</p><p>[08:11] 直接把開啟快速啟動的勾勾拿掉。</p><p>[08:14] 最後順便提醒，</p><p>[08:15] 重開機只清暫存狀態，</p><p>[08:17] 修不好壞掉的硬體。</p><p>[08:19] 重開沒幾分鐘又藍屏、破圖或卡死，</p><p>[08:22] 就要查記憶體、過熱，</p><p>[08:24] 或是 SSD 壞塊。</p><p>[08:26] 下次電腦鬧脾氣，</p><p>[08:27] 別只按關機再開碰運氣。點重新啟動，</p><p>[08:31] 給 RESET# 腳位幾秒鐘擦乾淨白板，</p><p>[08:34] 讓內核從頭跑。</p><p>[08:35] 你遇過最離奇的卡死狀況是什麼，</p><p>[08:39] 歡迎留言分享，我們下次見。</p></div></details>
+</article>
+<div class="pager"><a href="178-Codex-CLI-Just-Got-INSANELY-Powerful.html">← Codex CLI Just Got INSANELY Po</a><a href="180-FreeCode-每天送你10亿Tokens-支持Google-Helium-Deepseek-V4-1-Flash-1.html">FreeCode 每天送你10亿Tokens，支持Googl →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Just Turned Gemini Notebook Into an AI Agent! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Google Just Turned Gemini Notebook Into an AI Agent!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/TyVakJZVhyM" title="Google Just Turned Gemini Notebook Into an AI Agent!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=TyVakJZVhyM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 这期视频演示如何把 Gemini Notebook 接入 Agent OS，将其用作 AI Agent 来自动化工作流、管理“业务大脑”并辅助内容创作。视频先解释 Agent OS 与共享大脑的概念，再依次介绍六种应用场景，最后给出上手步骤。</p>
+<h2>要点</h2>
+<ul>
+<li>核心方法：将 Gemini Notebook 连接到 Agent OS，实现工作流自动化与内容创作辅助</li>
+<li>基础概念：介绍 Agent OS 和 Shared Brain（共享大脑）</li>
+<li>六个应用模块：Business Brain、Video Machine、Spy and Deep Research、Help Desk、Number Nerd 和 Content Engine</li>
+<li>结尾提供如何开始使用的指引，简介还附有相关系统、提示词、技能及 Agent 配置的获取链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10981 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（TyVakJZVhyM.en-orig.json3），第1次尝试成功】</p><p>[00:00] Google just turned Gemini Notebook into</p><p>[00:03] an AI agent. Yep, the app that read your</p><p>[00:06] notes can now do your homework. Today,</p><p>[00:09] I&#x27;m going to show you how to plug it</p><p>[00:11] into our agent OS.</p><p>[00:12] It&#x27;s big, it&#x27;s easy, and it&#x27;s a little</p><p>[00:15] bit nuts. You drop in your files, out</p><p>[00:18] come docs, slides, charts, and videos.</p><p>[00:21] It&#x27;s like having a team that never asks</p><p>[00:23] who ate their lunch.</p><p>[00:25] And wait until you see what happens when</p><p>[00:27] Claude takes the wheel. So here&#x27;s the</p><p>[00:29] deal. You may know this app as Notebook</p><p>[00:32] LM. Google gave it a new name. Now it&#x27;s</p><p>[00:35] called Gemini Notebook.</p><p>[00:37] But the name is the boring part. The big</p><p>[00:40] part is this. Each notebook can now get</p><p>[00:43] its own safe computer in the cloud. It</p><p>[00:46] can write code. It can run code. It can</p><p>[00:48] make real files for you. That&#x27;s cool on</p><p>[00:51] its own, but on its own, it&#x27;s still one</p><p>[00:54] more tab. And you have too many tabs. I</p><p>[00:57] can feel it from here.</p><p>[00:59] So today, we fix your tab mess. We put</p><p>[01:02] Gemini Notebook in one place with all</p><p>[01:04] your other AI agents. That place is</p><p>[01:07] called Agent OS. And I&#x27;ll show you how</p><p>[01:10] to get ours so you don&#x27;t have to build</p><p>[01:12] it.</p><p>[01:13] Okay, what is Agent OS? Think of a TV</p><p>[01:17] remote. One remote, lots of channels.</p><p>[01:20] Agent OS is the remote for your AI.</p><p>[01:23] It&#x27;s one screen on your computer. Claude</p><p>[01:25] is there, Hermes is there, Open Claude</p><p>[01:28] is there. You pick one, you type, and it</p><p>[01:31] gets to work. And here&#x27;s the part I</p><p>[01:33] love. They share one brain. We use an</p><p>[01:36] app called Obsidian for that. It&#x27;s just</p><p>[01:38] a folder of notes. Your agents can read</p><p>[01:40] it. They can add to it, too. So you</p><p>[01:42] don&#x27;t have to tell each AI the same</p><p>[01:44] thing 10 times. You know that feeling.</p><p>[01:47] It&#x27;s like calling tech support. Hi, yes,</p><p>[01:50] it&#x27;s me again. Now, where does Gemini</p><p>[01:53] Notebook fit in? It&#x27;s the library. It</p><p>[01:56] holds your facts. Agent OS is the boss.</p><p>[02:00] gets things done with those facts.</p><p>[02:02] Inside Agent OS, there&#x27;s a notebook</p><p>[02:05] panel. You can see all your notebooks</p><p>[02:06] there. You can see your chats, your</p><p>[02:09] sources, and each thing your notebook</p><p>[02:11] has made.</p><p>[02:12] Then there&#x27;s a button called pull. You</p><p>[02:14] click it. The file lands on your</p><p>[02:16] computer. No digging, no hunting, no</p><p>[02:20] folder called final final version nine.</p><p>[02:22] But the best bit isn&#x27;t the button, it&#x27;s</p><p>[02:25] who else can use it. I&#x27;ll get to that in</p><p>[02:27] a second. Quick pause before I show you</p><p>[02:30] the next part. If you want our Agent OS,</p><p>[02:32] you can just get it from us. You don&#x27;t</p><p>[02:34] have to build it. It&#x27;s inside the AI</p><p>[02:36] Profit boardroom. You get the full zip</p><p>[02:39] file ready to install. That&#x27;s the one</p><p>[02:41] screen for all your agents, the shared</p><p>[02:44] brain setup, and the link to your</p><p>[02:46] notebooks. It&#x27;s all in there. We&#x27;ve also</p><p>[02:48] got a 30-day Agent OS roadmap to go with</p><p>[02:51] it. Week one, you set up your notebooks</p><p>[02:54] and plug them in. Week two, you add</p><p>[02:57] Claude, Hermes, and OpenClaw.</p><p>[02:59] Week three, you run it on real work.</p><p>[03:02] Week four, you hand it to your team. So</p><p>[03:05] you never sit there thinking, what now?</p><p>[03:08] You just do the next step. You also get</p><p>[03:10] four coaching calls every week, so if</p><p>[03:13] you get stuck, you can ask. And members</p><p>[03:15] are already using this exact tool. Link</p><p>[03:18] in the description or go to</p><p>[03:20] aiprofitboardroom.com.</p><p>[03:23] Right, back to the good stuff. Who else</p><p>[03:25] can use your notebooks? Claude can.</p><p>[03:28] Agent OS links Claude to your notebooks,</p><p>[03:31] so Claude can see them. It can read</p><p>[03:33] what&#x27;s inside. And it can tell your</p><p>[03:35] notebook to make things, a video, a</p><p>[03:37] slide deck, a mind map, a sound show,</p><p>[03:40] like a mini podcast.</p><p>[03:42] So you talk to one agent, that agent</p><p>[03:44] talks to the other one, and you sit</p><p>[03:46] there with a cup of tea. Let me show you</p><p>[03:48] how I&#x27;d use this to grow the AI profit</p><p>[03:51] boardroom. You can copy each one for</p><p>[03:53] your own business. Number one, the</p><p>[03:56] business brain. This is the one to build</p><p>[03:59] first. All the others get better when</p><p>[04:01] you have it. Make one notebook, call it</p><p>[04:04] business brain. Then add five things:</p><p>[04:07] your offer page, three of your best</p><p>[04:09] emails, and your reviews. For us, that&#x27;s</p><p>[04:13] the AI Profit boardroom page, three</p><p>[04:15] emails we sent, and what our members</p><p>[04:17] say. Now, give it a job. Open the chat</p><p>[04:20] settings, pick custom. Then type this:</p><p>[04:24] you are the marketing helper for the AI</p><p>[04:26] profit boardroom. Only use my sources.</p><p>[04:29] If you don&#x27;t know, say so. That last</p><p>[04:32] line is small, but it matters a lot.</p><p>[04:35] It tells the AI not to guess. Then go to</p><p>[04:38] Agent OS and ask Claude for this. Use my</p><p>[04:41] business brain notebook. Plan 30 days of</p><p>[04:44] posts for the AI profit boardroom. Show</p><p>[04:47] how AI automation saves people time.</p><p>[04:50] Match the way my emails sound. Now you</p><p>[04:53] have a plan that sounds like you, not</p><p>[04:55] like a robot in a suit. Number two, the</p><p>[04:58] video machine. Say we run a coaching</p><p>[05:01] call. We take the notes from that call</p><p>[05:03] and drop them in a notebook. Then we ask</p><p>[05:05] for this. Turn these notes into five</p><p>[05:08] short video ideas about AI automation.</p><p>[05:11] For each one, give me a hook, a</p><p>[05:13] 60-second script, and three slides. One</p><p>[05:16] call goes in, five video ideas come out.</p><p>[05:19] Then Claude can ask the notebook for a</p><p>[05:21] video too.</p><p>[05:22] You hit pull and it shows up in Agent OS</p><p>[05:25] with your other stuff. You can even pick</p><p>[05:27] the look, paper, whiteboard, anime. Yes,</p><p>[05:31] you can turn your call notes into anime.</p><p>[05:34] What a time to be alive. Number three,</p><p>[05:37] the spy. Don&#x27;t worry, it&#x27;s the legal</p><p>[05:39] kind. Gemini notebook has a thing called</p><p>[05:42] deep research. You ask a question, it</p><p>[05:45] makes a plan.</p><p>[05:46] It reads lots of sites, then it writes</p><p>[05:49] you a report. Here&#x27;s what I&#x27;d ask. Find</p><p>[05:52] five AI communities for business owners.</p><p>[05:55] Show what each one offers. Show who it&#x27;s</p><p>[05:58] for, then list 10 things none of them</p><p>[06:01] talk about. Those could be your next 10</p><p>[06:03] videos. And inside OS, there&#x27;s an agent</p><p>[06:06] called Oracle. It checks the news and</p><p>[06:09] looks at other businesses too. Then it</p><p>[06:11] saves a report to your shared brain so</p><p>[06:14] your other agents can use it.</p><p>[06:16] See what&#x27;s going on here? Each piece</p><p>[06:19] feeds the next one. Hold that thought</p><p>[06:21] because it gets really good at number</p><p>[06:23] six. Number four, the help desk. Do</p><p>[06:27] people ask you the same thing over and</p><p>[06:28] over? Where&#x27;s the login? How do I start?</p><p>[06:32] Put your guides in a notebook. Then tell</p><p>[06:34] it this, you are the help desk for the</p><p>[06:37] AI Profit boardroom. Only answer from</p><p>[06:40] our guides. If the answer isn&#x27;t there,</p><p>[06:42] say so and tell them who to ask. Now</p><p>[06:45] your team can ask the notebook first.</p><p>[06:47] You can also turn those guides into</p><p>[06:49] flashcards and quizzes. It&#x27;s like</p><p>[06:51] school, but with no school dinner.</p><p>[06:54] Number five, the number nerd. This is</p><p>[06:57] where the new cloud computer shines.</p><p>[07:00] You know those messy sheets? Blank rows,</p><p>[07:03] dates all over the place, one column</p><p>[07:06] just called stuff. Drop it in. Then ask</p><p>[07:09] for this. Clean this sheet. Show me</p><p>[07:11] where new AI Profit boardroom members</p><p>[07:14] come from. Show me the trend each week.</p><p>[07:16] Give me two charts and a short summary</p><p>[07:19] in Excel. It writes the code. It runs</p><p>[07:22] the code. You get the charts and the</p><p>[07:24] sheet. One tip, always check the numbers</p><p>[07:27] before you use them. AI is smart, but it</p><p>[07:30] can still get things wrong.</p><p>[07:32] So can Dave. We check Dave&#x27;s work too.</p><p>[07:35] Now, number six. This is where it all</p><p>[07:38] comes together, the content engine. We</p><p>[07:41] do SEO, so this one is close to my</p><p>[07:43] heart.</p><p>[07:44] First, run deep research on one topic.</p><p>[07:47] Let&#x27;s say AI automation for small</p><p>[07:49] business. Next, ask for this. Write an</p><p>[07:53] SEO plan for this topic. List the</p><p>[07:55] questions people ask. Give me the</p><p>[07:57] headings and show me the source for each</p><p>[08:00] fact. Then ask for the blog post as a</p><p>[08:03] Word doc. Then the slides.</p><p>[08:06] Then a sound version so people can</p><p>[08:09] listen in the car. And here&#x27;s where</p><p>[08:11] Agent OS wins. It has a task board. You</p><p>[08:14] put each job on a card. One for the</p><p>[08:17] blog, one for the slides, one for the</p><p>[08:19] emails. Your agents pick up the cards</p><p>[08:22] and work at the same time. Then they</p><p>[08:25] save what they did in the shared brain.</p><p>[08:27] So next time, they have more to work</p><p>[08:29] with. That&#x27;s not a chatbot. That&#x27;s a</p><p>[08:32] team. So how do you start today? Step</p><p>[08:35] one, open Gemini notebook and make your</p><p>[08:38] business brain. Step two, check if you</p><p>[08:41] have the new tools. Google started with</p><p>[08:43] Ultra and some work accounts and said</p><p>[08:46] Pro on the web was next. So if you don&#x27;t</p><p>[08:49] see them yet, that may be why. Step</p><p>[08:51] three, get Agent OS.</p><p>[08:54] You unzip it, you read the setup guide,</p><p>[08:57] you start it up. Then run check my</p><p>[08:59] setup. It shows you what&#x27;s ready to go.</p><p>[09:02] Start with one agent and be careful</p><p>[09:04] which files you let it touch.</p><p>[09:07] Get one job working, then add the next.</p><p>[09:10] Now listen, there&#x27;s a window right now</p><p>[09:12] where most business owners haven&#x27;t</p><p>[09:14] figured this out. They&#x27;re still copying</p><p>[09:17] and pasting from tab to tab.</p><p>[09:19] That window won&#x27;t stay open forever. So</p><p>[09:22] if you want our Agent OS, come and get</p><p>[09:24] it. You don&#x27;t have to build it from this</p><p>[09:26] video. You get the full zip file ready</p><p>[09:29] to install inside the AI Profit</p><p>[09:31] boardroom.</p><p>[09:32] Unzip it, plug in your Gemini notebook</p><p>[09:35] and put your first agent to work. It&#x27;s</p><p>[09:37] the best place to scale your business,</p><p>[09:40] get more customers and save hundreds of</p><p>[09:42] hours with AI tools like Gemini notebook</p><p>[09:45] and Claude.</p><p>[09:46] You get daily tutorials so you keep up</p><p>[09:49] when Google changes the name again. You</p><p>[09:51] get four coaching calls every week so</p><p>[09:54] you can get help with your own setup.</p><p>[09:56] You get the prompt library so you can</p><p>[09:58] copy, paste and go.</p><p>[10:00] And you get the member map so you can</p><p>[10:02] find people near you who are building</p><p>[10:04] with AI too. Plus the 30-day roadmap so</p><p>[10:07] you know what to do first,</p><p>[10:10] and last. You bring the business, we</p><p>[10:13] bring the agent OS. Link in the</p><p>[10:15] description or go to</p><p>[10:16] aiprofitboardroom.com.</p><p>[10:19] So tell me in the comments, which one</p><p>[10:21] would you build first? Julian reads</p><p>[10:23] everyone. See you in the next video.</p></div></details>
+</article>
+<div class="pager"><a href="136-引領社交KYO-引領社交kyokoy.html">← 引領社交KYO（@引領社交kyokoy）</a><a href="138-ZeroTier-遭黑客入侵-官方紧急要求重建网络与重置-MFA-Shorts.html">ZeroTier 遭黑客入侵！官方紧急要求重建网络与重置 M →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

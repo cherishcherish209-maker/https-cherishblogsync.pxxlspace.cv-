@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圣诞节快乐：电视上也能舒服追动漫了！这款 Android TV 动漫播放器值得一试 | 本期有点酒后胡话，大家见谅 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>圣诞节快乐：电视上也能舒服追动漫了！这款 Android TV 动漫播放器值得一试 | 本期有点酒后胡话，大家见谅</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·艾先生科技说</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/K9GtZG9giR8" title="圣诞节快乐：电视上也能舒服追动漫了！这款 Android TV 动漫播放器值得一试 | 本期有点酒后胡话，大家见谅" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=K9GtZG9giR8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>艾先生科技说本期实测 Android TV 动漫播放器 Aulama Anime，介绍其将动漫搜索、每日更新、每周追番时间表、作品收藏与在线播放整合在一起的追番体验。视频还提到跨设备同步、自适应播放与可选画质增强、简繁中文切换等功能，并提醒实际效果会受网络、设备和地区影响，且本期有点酒后胡话。</p>
+<h2>要点</h2>
+<ul>
+<li>每日更新与每周追番时间表：可快速查看当天更新及按星期查看本周更新安排</li>
+<li>动漫搜索与收藏管理：方便查找作品，并收藏后继续观看</li>
+<li>跨设备同步：通过 Aulama ID 同步收藏和观看进度</li>
+<li>自适应播放器：根据视频比例适配画面，并提供可选画质增强功能</li>
+<li>支持繁体中文和简体中文切换；为个人实际体验评测，效果可能受网络、设备和地区影响</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5148 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（K9GtZG9giR8.zh.json3），第1次尝试成功】</p><p>[00:00] 兄弟们圣诞节快乐</p><p>[00:02] 今天我给大家推荐的是一款专注</p><p>[00:05] 于动漫和追番的一款电视端软件</p><p>[00:09] 当然它也支持手机端啊</p><p>[00:12] 先跟大家干一杯</p><p>[00:16] 这款软件的特点是什么</p><p>[00:18] 他就是说这个作者啊</p><p>[00:20] 应该是一个台湾的作者</p><p>[00:22] 他把这个AI的一些东西啊</p><p>[00:25] 融入到这个软件里边去了</p><p>[00:27] 也就是说什么端</p><p>[00:28] 比如说在手机端呢</p><p>[00:30] 他能够把一些本来是1080P的这个</p><p>[00:34] 动漫啊然后给它变成这种4K的</p><p>[00:37] 当然电视端它也支持</p><p>[00:39] 但电视端它的这个4K的优化强度啊</p><p>[00:42] 差了一点点</p><p>[00:44] 呃因为啊</p><p>[00:45] 电视端的这个硬件啊</p><p>[00:46] 比较差一些嘛</p><p>[00:48] 当然了他只是说把1080P的</p><p>[00:50] 然后通过AI的技术啊变为4K</p><p>[00:53] 但实际上呢</p><p>[00:54] 他只也有很多4K的资源</p><p>[00:56] 所以说这款软件呢</p><p>[00:58] 尤其是这个作者的审美啊</p><p>[00:59] 太在线了</p><p>[01:01] 是我见过啊</p><p>[01:02] 就是说这个电视端软件做的是最湿滑</p><p>[01:06] 最漂亮</p><p>[01:07] 而且各种交互效果简直真是酷呆了</p><p>[01:11] 当然这也是分人啊</p><p>[01:13] 就是如果说大家喜欢这种</p><p>[01:15] 就是这种偏卡通的这种效果的</p><p>[01:18] 那他做的简直太好了</p><p>[01:20] 所有的音效啊</p><p>[01:21] 交互啊做的特别好</p><p>[01:23] 然后他很多的细节做的也非常好</p><p>[01:25] 比如说刚刚说的AI能够</p><p>[01:27] 让这个影片啊转成4K</p><p>[01:29] 然后他还有这个跳过片头和片尾</p><p>[01:32] 像跳过片头和片尾啊</p><p>[01:34] 大家都是比较常见的</p><p>[01:36] 但是这款软件的特点是什么</p><p>[01:38] 它还是融入AI的技术</p><p>[01:40] 它能够自动的识别片头和片尾</p><p>[01:43] 也就说以前我们还得</p><p>[01:45] 去选择片头在哪里</p><p>[01:46] 片尾在哪里</p><p>[01:47] 然后去跳过</p><p>[01:49] 它这个不用</p><p>[01:49] 它直接AI识别了</p><p>[01:51] 其实这个技术识别起来</p><p>[01:53] 对于现在的这个AI领域来说啊</p><p>[01:56] 已经非常的简单了</p><p>[01:58] 但是因为很多软件</p><p>[02:00] 都是一些呃第三方的</p><p>[02:02] 还有一些官方软件</p><p>[02:03] 可能这个产品的能力啊</p><p>[02:05] 差着一点点</p><p>[02:07] 实际上通过这个技术</p><p>[02:08] 所有的这种软件实际上都</p><p>[02:10] 能够自动识别片头和片尾的</p><p>[02:12] 我也不知道为什么现在软件啊</p><p>[02:14] 都没有做到这一点</p><p>[02:16] 而这款软件呢</p><p>[02:17] 就有这个识别片头和片尾</p><p>[02:19] 这个简直太酷了</p><p>[02:20] 也就说当然我们也可以手动的</p><p>[02:22] 去定位片头和片尾啊</p><p>[02:23] 但它的AI能够识别</p><p>[02:25] 所以说这一点作者是非常用心的</p><p>[02:28] 因为我之前的这个职业啊</p><p>[02:31] 也是产品经理</p><p>[02:32] 当然现在就是说年纪大了</p><p>[02:34] 就不干了</p><p>[02:35] 但是我一直保持着</p><p>[02:37] 这个产品经理的思维</p><p>[02:39] 所以说看了这款软件之后呢</p><p>[02:40] 我觉得这款软件无论他从这种审美呀</p><p>[02:44] UI啊还有这种产品设计的</p><p>[02:45] 理念上已经非常的棒</p><p>[02:47] 这应该是一个台湾的作者啊</p><p>[02:49] 如果说你看见我这个视频</p><p>[02:51] 你觉得我视频就是说</p><p>[02:53] 这个这个推荐你这个</p><p>[02:54] 软件有什么问题啊</p><p>[02:55] 你都可以这个私信联系我</p><p>[02:58] 啊有任何问题的话呢</p><p>[02:59] 我可以进行这个修正和修改</p><p>[03:02] 或者说你让我</p><p>[03:04] 就是说不要推荐你的软件</p><p>[03:06] 也都没有关系的</p><p>[03:08] 但这款软件呢</p><p>[03:09] 还是要推荐给大家</p><p>[03:10] 尤其这个圣诞节要来了嘛</p><p>[03:12] 那么在家喜欢这种动漫追番的</p><p>[03:15] 这款软件还是非常必备的</p><p>[03:17] 当然大家这个动漫大家一定要理解啊</p><p>[03:19] 不是说给小孩看的动漫</p><p>[03:21] 是我们成人看的动漫</p><p>[03:22] 当然不是18加那种动漫啊</p><p>[03:24] 就成人动漫大家都懂啊</p><p>[03:26] 也就说这款软件啊我刚刚试用了一下</p><p>[03:29] 效果都非常不错的</p><p>[03:31] 然后我是在未登录的状态下</p><p>[03:33] 如果说你若登录的话</p><p>[03:35] 那么它还会有一些更多一些扩展功能</p><p>[03:38] 就像这个作者想的</p><p>[03:40] 他加了很多AI的元素在里面</p><p>[03:42] 像我们常见的软件啊</p><p>[03:44] 就是说搜索呀</p><p>[03:45] 筛选列表一般都按最新呢</p><p>[03:47] 啊这个最最热啊等等等等</p><p>[03:49] 他这个作者又加入了</p><p>[03:51] 一些AI的元素在里面</p><p>[03:53] 其实也不是AI吧</p><p>[03:54] 也是实实实际上就是</p><p>[03:55] 市面上常见的这种个性化推荐</p><p>[03:58] 也就说我们登录之后呢</p><p>[04:00] 然后我们经常看某类的这种视频</p><p>[04:03] 它就是能够识别识别我们的</p><p>[04:06] 这个爱好去推荐相应的样片</p><p>[04:08] 实际上这个连AI都不属于</p><p>[04:10] 实际上就属于一个标签推荐吧</p><p>[04:12] 这一点也是非常棒的</p><p>[04:15] 然后他这个动漫的各种</p><p>[04:18] 这种还是比较全面的</p><p>[04:20] 做的也是非常好</p><p>[04:21] 这款软件呢呃</p><p>[04:23] 就是说电视端和手机端呢</p><p>[04:25] 我都已经放在这个我的视频说明栏了</p><p>[04:28] 大家可以自行去下载</p><p>[04:30] 然后它官方的这个网址呢</p><p>[04:32] 我也会放到这个下载区域之中</p><p>[04:35] 大家可以去查看</p><p>[04:37] 它官方中我看了一下</p><p>[04:38] 也就是说它可能对VPN的一些节点呢</p><p>[04:41] 就是说可能要求</p><p>[04:42] 比如说我设置成日本</p><p>[04:43] 它的官网很多页面是打不开的</p><p>[04:46] 这也不知道是为什么</p><p>[04:50] 圣诞节来临了</p><p>[04:51] 我目前在北京</p><p>[04:52] 这个北京啊啊</p><p>[04:53] 现在说的是题外话啊</p><p>[04:55] 这北京感觉这个圣诞的</p><p>[04:57] 气氛基本上是没有了</p><p>[05:01] 昨天去山里屯转了一圈</p><p>[05:02] 这个山里屯这个气氛呐</p><p>[05:05] 有一丢丢吧</p><p>[05:06] 但装扮的也不怎么漂亮</p><p>[05:07] 但人倒不少</p><p>[05:09] 北京目前的情况是各个</p><p>[05:11] 这个圣诞的气氛不怎么浓</p><p>[05:14] 偶尔商场呢装扮了一些</p><p>[05:16] 也就说可能是我们国家对这个</p><p>[05:19] 圣诞不断的在给它弱化掉嘛</p><p>[05:22] 就是说中国人过什么洋节</p><p>[05:24] 但说实话</p><p>[05:26] 作为一个北京大首都</p><p>[05:27] 我觉得还是要开放一些</p><p>[05:30] 包容一些</p><p>[05:31] 整个东亚死气沉沉的</p><p>[05:33] 真的很没有意思</p><p>[05:34] 尤其北方的冬天真的很冷</p><p>[05:37] 真的需要这种节日的气氛来点缀</p><p>[05:39] 而且呢这个新年我估计啊</p><p>[05:41] 应该也不会有什么太大的一些装扮呐</p><p>[05:44] 活动啊</p><p>[05:46] 现在北京人我估计也就是说</p><p>[05:48] 几个热门的地方偶尔挤一挤</p><p>[05:50] 实际上真的很无聊</p><p>[05:52] 但是中国的南方还是很不错的</p><p>[05:54] 像前年吧</p><p>[05:55] 我在广东佛山待了几年啊</p><p>[05:58] 佛山真的是非常不错</p><p>[06:00] 四季如春</p><p>[06:01] 然后呢各种各样的活动非常的多</p><p>[06:04] 人流量也非常大</p><p>[06:05] 然后整个</p><p>[06:08] 气氛呢也都偏年轻一些</p><p>[06:10] 所以说呢</p><p>[06:10] 有一些在海外的朋友啊</p><p>[06:12] 或者说一些中国的朋友</p><p>[06:14] 就是说多出去走走</p><p>[06:15] 并不是要片面的来理解</p><p>[06:19] 中国目前的这个情况</p><p>[06:21] 因为中国每个城市有每个城市的特点</p><p>[06:23] 实际上所有城市当中</p><p>[06:25] 因为大家最熟悉的应该是北京嘛</p><p>[06:27] 毕竟是中国的首都</p><p>[06:28] 实际上中国的北京它有</p><p>[06:30] 一个什么样的一个好处啊</p><p>[06:31] 就是说是非常的大气</p><p>[06:34] 而且从古迹角度来说</p><p>[06:36] 它很多古迹呢也保善保存的比较完善</p><p>[06:39] 当然如果说从历史的角度来说北京</p><p>[06:42] 做的不对的地方也非常多</p><p>[06:44] 比如说城墙扒了之类的</p><p>[06:46] 但是北京的定位是首都</p><p>[06:48] 无论是说它的交通</p><p>[06:49] 它的大气啊</p><p>[06:50] 它的这种古迹啊</p><p>[06:52] 都非常的棒的</p><p>[06:53] 但是如果说从现代都市来说</p><p>[06:55] 那么北京的现代都市基本上</p><p>[06:59] 跟南方的比</p><p>[07:00] 比如说什么广东上海深圳比</p><p>[07:02] 真的没有可比性</p><p>[07:03] 要是跟重庆长沙比</p><p>[07:04] 都没有可比性</p><p>[07:06] 说实话就是说10点钟之后吧</p><p>[07:07] 除了特定的几个地方啊</p><p>[07:09] 比如说三里屯啊</p><p>[07:10] 五道口等等</p><p>[07:11] 大部分的地方</p><p>[07:12] 街上基本上也没什么人</p><p>[07:13] 10点后店铺也都基本上关门了</p><p>[07:16] 但是如果说我们去长沙呀重庆啊</p><p>[07:19] 那10点夜生活才刚刚开始</p><p>[07:21] 12点后还</p><p>[07:23] 非常热闹</p><p>[07:24] 像我第一次去长沙重庆的时候</p><p>[07:27] 是这个凌夜</p><p>[07:29] 零点的飞机嘛</p><p>[07:31] 基本上到了之后都凌晨了</p><p>[07:33] 我问司机</p><p>[07:34] 我说我想吃饭</p><p>[07:35] 还有饭店开门吗</p><p>[07:37] 司机嘿嘿一笑</p><p>[07:39] 夜生活才刚刚开始</p><p>[07:41] 所以说长沙重庆实际上</p><p>[07:42] 是我非常喜欢的城市</p><p>[07:45] 如果当然是中国啊</p><p>[07:47] 如果说东南亚的国家</p><p>[07:49] 我最喜欢的就是泰国</p><p>[07:51] 今天我可能说了很多废话</p><p>[07:53] 也不知道因为什么</p><p>[07:54] 可能是喝点酒吧</p><p>[07:56] 这个这个酒壮怂人胆还是酒壮什么</p><p>[07:59] 反正就是废话多说一些</p><p>[08:00] 如果说大家看到这里的话呢</p><p>[08:02] 就是听了我的废话</p><p>[08:03] 大家也别介意啊</p><p>[08:05] 偶尔说些废话还是允许我吧</p><p>[08:07] 虽然有点跑题了</p><p>[08:12] 最后呢还是祝大家这个圣诞节快乐</p><p>[08:15] 也就说我做Youtube做了得有多久了</p><p>[08:18] 得有一年多了吧</p><p>[08:20] 断断续续呢</p><p>[08:20] 有了五六千的粉丝</p><p>[08:22] 虽然我这个视频做的不咋样吧但是</p><p>[08:27] 还是要感谢大家的支持</p><p>[08:29] 因为每一份订阅都是对我的一份认可</p><p>[08:31] 甚至呢我的频道还有两个会员兄弟</p><p>[08:35] 因为Youtube也没有私信的功能嘛</p><p>[08:37] 我也没法</p><p>[08:37] 就是说读着去感谢他</p><p>[08:39] 真的非常感谢</p><p>[08:41] 因为加入我的频道会员</p><p>[08:43] 实际上是没有任何好处的</p><p>[08:44] 就是纯对我个人的一个支持和认可吧</p><p>[08:47] 所以说我真的是非常的感谢</p><p>[08:49] 因为我的频道会员又</p><p>[08:50] 没有什么提前看啊</p><p>[08:52] 因为我的视频都是随便发的</p><p>[08:54] 会员不会员都能看</p><p>[08:56] 所以说这个会员这块呢</p><p>[08:57] 今天我也是再多说一句啊</p><p>[08:59] 非常非常的感谢</p><p>[09:02] 最后呢再说一句</p><p>[09:03] 祝大家圣诞快乐拜拜</p></div></details>
+</article>
+<div class="pager"><a href="167-2027-年-AI-抢不走的-7-种工作-21-位大V-点名-第-1-名不用读大学-老师只排第-7.html">← 2027 年 AI 抢不走的 7 种工作：21 位大V 点名</a><a href="169-借用电脑满屏英文别乱点-Cookie-三按钮与无痕清理-不留任何上网痕迹-科技实战-第1期.html">借用电脑满屏英文别乱点！Cookie 三按钮与无痕清理，不留 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

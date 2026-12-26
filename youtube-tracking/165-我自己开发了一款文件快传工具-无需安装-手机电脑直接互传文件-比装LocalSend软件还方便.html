@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我自己开发了一款文件快传工具！无需安装，手机电脑直接互传文件，比装LocalSend软件还方便！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>我自己开发了一款文件快传工具！无需安装，手机电脑直接互传文件，比装LocalSend软件还方便！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·艾先生软件库</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/wLXoN6PpvKU" title="我自己开发了一款文件快传工具！无需安装，手机电脑直接互传文件，比装LocalSend软件还方便！" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=wLXoN6PpvKU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者介绍了自己开发的在线文件快传工具“艾先生网页快传”，主打无需安装客户端、在浏览器打开网页即可在手机、电脑、平板等设备间互传文件。它体验类似 LocalSend，但省去了专门装软件和复杂设置，适合日常传输照片、视频和文档。</p>
+<h2>要点</h2>
+<ul>
+<li>无需安装软件，浏览器打开网页即可使用</li>
+<li>支持手机、电脑、平板等设备及局域网设备互传</li>
+<li>操作简单，无需复杂设置，降低跨设备传输门槛</li>
+<li>适合日常照片、视频、文档等文件传输</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3854 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（wLXoN6PpvKU.zh.json3），第1次尝试成功】</p><p>[00:00] 今天给大家推荐一款我自己</p><p>[00:03] 开发的文件快传在线工具</p><p>[00:06] 这款专线工具呢</p><p>[00:07] 它能够实现啊</p><p>[00:09] 我们不同的手机啊和电脑之间</p><p>[00:12] 它的文件互相的传输</p><p>[00:15] 速度呢也非常的快</p><p>[00:16] 实际上这个软件的原理</p><p>[00:18] 就是说大家常知道的local send</p><p>[00:21] 实际上它们都是一样的传输的</p><p>[00:24] 道理也就是说它通过局域网传输</p><p>[00:27] 不耗费我们的流量啊</p><p>[00:29] 也就是说实际上就不需要</p><p>[00:31] 我们通过数据线去连接</p><p>[00:33] 能够实现两个设备</p><p>[00:35] 之间文件的快速传输</p><p>[00:37] 当然前提啊</p><p>[00:38] 它得是同一Wifi下</p><p>[00:40] 如果若不是同一Wifi下呢</p><p>[00:41] 然后通过这个配对码连接</p><p>[00:43] 但这时候就走流量了</p><p>[00:45] 它的速度呢</p><p>[00:46] 就是走网络流量</p><p>[00:47] 就比局域网啊慢了很多了</p><p>[00:50] 这款软件的优点呢</p><p>[00:51] 有非常多</p><p>[00:52] 因为如果说你用local send的话呢</p><p>[00:53] 你就得必须按你的电脑端啊</p><p>[00:55] 或不同的设备之间</p><p>[00:57] 都得下载安装local send这个软件而我是</p><p>[01:01] 开发的这款展演工具呢</p><p>[01:02] 它就是一个网址</p><p>[01:04] 你打开网址之后呢</p><p>[01:05] 然后互相打开这个网址</p><p>[01:07] 呃对方也可以是扫码</p><p>[01:09] 然后就能够实现文件的快速传输</p><p>[01:12] 可以互传</p><p>[01:13] 然后也能发送各种各样的文字</p><p>[01:16] 所以说功能上是非常的简洁的</p><p>[01:18] 然后使用起来呢也非常的方便</p><p>[01:21] 根本不需要啊来下载这种</p><p>[01:23] 就是说一个软件工具</p><p>[01:25] 像我们在商务过程中</p><p>[01:26] 有些时候可能不方便</p><p>[01:28] 互相加微信呢等等</p><p>[01:30] 那我们也可以通过这种方式</p><p>[01:32] 呃我们打开网址</p><p>[01:33] 对方扫一下码</p><p>[01:34] 然后我们就可以快速</p><p>[01:35] 的传送到他的手机上</p><p>[01:37] 这一点呢</p><p>[01:37] 也是非常方便的</p><p>[01:38] 因为有些时候我们可能社交</p><p>[01:40] 软件对方人家不愿意添加呢</p><p>[01:42] 那么就可以通过这样的方式</p><p>[01:44] 那么接下来呢</p><p>[01:45] 我带大家看一下这款工具呢</p><p>[01:48] 具体是如何使用的</p><p>[01:49] 实际上使用起来呢</p><p>[01:50] 非常的方便</p><p>[01:51] 最后再说一句啊</p><p>[01:53] 今天是这个圣诞节</p><p>[01:55] 祝大家圣诞节快乐</p><p>[01:57] 接下来我们去体验一下我</p><p>[01:59] 开发的这款文件快传软件</p><p>[02:03] 打开我的这个文件快传</p><p>[02:05] 的这个在线网址之后呢</p><p>[02:07] 界面就长这样</p><p>[02:08] 非常的简洁啊</p><p>[02:09] 这附近设备呢</p><p>[02:10] 这个在转动就代表还没有设备连接</p><p>[02:13] 那么想设备连接呢</p><p>[02:14] 非常简单</p><p>[02:15] 移动端的话呢</p><p>[02:16] 就通过相机或微信</p><p>[02:17] 然后在这里呢</p><p>[02:18] 来扫码就可以了</p><p>[02:20] 如果说是另一台电脑的话呢</p><p>[02:22] 也可以打开这个网址</p><p>[02:24] 然后在配对码这块呢</p><p>[02:25] 输入这个配对码</p><p>[02:26] 两个设备呢</p><p>[02:27] 就能连上了</p><p>[02:28] 我现在用手机来测试一下啊</p><p>[02:30] 我在手机端</p><p>[02:31] 把这个对配对啊给配上</p><p>[02:34] 看看这个就是配对成功了</p><p>[02:36] 也就说这个时候呢</p><p>[02:37] 我的iphone啊已经和这个台</p><p>[02:40] 笔记本啊就连接上了</p><p>[02:42] 连接上了之后呢</p><p>[02:43] 然后呢双方就可以互传文件了</p><p>[02:47] 呃其中这里啊</p><p>[02:48] 有一个自动保存</p><p>[02:49] 自动保存的意思来说</p><p>[02:50] 就是说对方把文件发过来之后</p><p>[02:52] 然后系统呢</p><p>[02:53] 就会自动</p><p>[02:55] 保存到咱们的设备上</p><p>[02:57] 然后我们可以关闭</p><p>[02:58] 要关闭的话呢</p><p>[02:59] 对方传来的文件和文字呢</p><p>[03:01] 会在这里显示</p><p>[03:02] 然后我们手动来保存</p><p>[03:03] 那么这个时候呢</p><p>[03:04] 我来在手机上啊</p><p>[03:06] 传一个文件</p><p>[03:07] 大家来感受一下啊</p><p>[03:09] 这个时候我就在手机</p><p>[03:10] 上啊传了一个文件</p><p>[03:12] 呃大家看这个速度啊</p><p>[03:15] 它不管快慢</p><p>[03:16] 实际上和咱们电脑局域网有关</p><p>[03:18] 因为我这个内存占用的比较高</p><p>[03:20] 我可以保证的是</p><p>[03:21] 我这个速度和local send send</p><p>[03:24] 的速度是一模一样的</p><p>[03:25] 因为它们的原理都是一致的</p><p>[03:27] 这样使用起来呢就非常的方便</p><p>[03:30] 然后呢这个文件就传输成功了</p><p>[03:34] 然后传输成功之后</p><p>[03:35] 因为我们没选择自动保存嘛</p><p>[03:37] 那么可以手动点保存</p><p>[03:39] 那么我们就可以把这个保存到</p><p>[03:41] 我们想要的文件夹里就可以了</p><p>[03:44] 非常的方便</p><p>[03:45] 然后同时呢也支持呢</p><p>[03:46] 就是说两个设备之间呢</p><p>[03:49] 发送一些文件文字或网址</p><p>[03:52] 比如说我发一个文字啊</p><p>[03:55] 你看另一台设备发送</p><p>[03:56] 的文字呢就在这里了</p><p>[03:57] 可以快捷的进行复制</p><p>[03:59] 如果说发送一个网址呢</p><p>[04:01] 也非常的方便</p><p>[04:02] 这样便于两个设备之间呢</p><p>[04:04] 除了文件之外</p><p>[04:05] 还可以进行这种文字上的一个互传</p><p>[04:09] 同时呢在这里呢</p><p>[04:10] 我们也可以呢</p><p>[04:12] 把文件拖到这里</p><p>[04:14] 发送给啊另一个</p><p>[04:15] 另一台设备</p><p>[04:17] 这一点呢</p><p>[04:17] 也是非常的方便</p><p>[04:19] 我来测试一下啊</p><p>[04:20] 比如说我拖动一个文件到这里</p><p>[04:22] 那这个时候呢</p><p>[04:24] 实际上就是说这个文件已经在</p><p>[04:26] 我这个手机端就显示出来了</p><p>[04:28] 我就能够把这个文件呢</p><p>[04:31] 下载下来</p><p>[04:32] 非常的方便</p><p>[04:33] 然后像一些常见问题呢</p><p>[04:35] 我这也做了一些说明啊</p><p>[04:38] 像同Wifi是走的局域网的</p><p>[04:40] 不耗这个宽带流量</p><p>[04:42] 然后不同的网络呢</p><p>[04:43] 会耗两边的流量</p><p>[04:44] 也就说不在局域网呢</p><p>[04:46] 它就会耗流量</p><p>[04:47] 然后这个文件呢</p><p>[04:48] 是两台设备的牵线啊</p><p>[04:50] 它是不走这个网络的</p><p>[04:53] 所以说它也不加密不上传</p><p>[04:55] 也不保存</p><p>[04:57] 也就说我这里虽然是我开发的</p><p>[04:59] 但是你们传任何文文件</p><p>[05:01] 实际上和我任没有关系的</p><p>[05:02] 因为你们是走的局域网的</p><p>[05:04] 这个也不是说我怎么保证</p><p>[05:06] 因为local send</p><p>[05:07] 大家都比较熟</p><p>[05:08] 实际上他也是用的这种方式</p><p>[05:11] 然后大小限制呢也是没有的</p><p>[05:13] 这取决于咱们的局域网</p><p>[05:15] 和咱电脑的一些配置啊</p><p>[05:17] 然后看不到对方设备呢</p><p>[05:19] 最好是这个同一个Wifi</p><p>[05:21] 完不行呢</p><p>[05:21] 就咱用扫码配对</p><p>[05:23] 如果说公人网校人网等等啊</p><p>[05:26] 就得换个网络试试了</p><p>[05:27] 因为有些特殊的网络</p><p>[05:29] 他把这个东西给禁止了</p><p>[05:30] 然后呢就是不需要装APP啊</p><p>[05:33] 浏览器打开就能用</p><p>[05:35] 然后其他的</p><p>[05:37] 在我们使用的过程中啊</p><p>[05:38] 有任何问题呢</p><p>[05:39] 都可以向我反馈</p><p>[05:41] 我会呢把这个软件呢</p><p>[05:42] 进行不断的更新</p><p>[05:44] 来满足大家的要求</p><p>[05:46] 这一点呢</p><p>[05:47] 比local send的好处就是说</p><p>[05:49] 打开网址就能够直接使用</p><p>[05:51] 不需要一些复杂的设置</p><p>[05:53] 非常的方便</p><p>[05:55] 后期呢我会开发更多一些实用的工具</p><p>[05:58] 大家如果想要任何的一种小工具啊</p><p>[06:00] 我都可以开发出来给大家来免费使用</p><p>[06:03] 大家如果说用起来呢</p><p>[06:05] 有任何问题</p><p>[06:06] 欢迎和我交流</p><p>[06:06] 如果说觉得工具不错呢</p><p>[06:08] 欢迎给我点个赞啊</p><p>[06:10] 订阅一下就更好了</p><p>[06:11] 最后再祝大家圣诞快乐拜拜</p></div></details>
+</article>
+<div class="pager"><a href="164-学校幽灵故障彻底消失-单枪匹马修9栋楼监控-顺藤摸瓜揪出8级串联死局-海南弱电小胡.html">← 学校幽灵故障彻底消失？单枪匹马修9栋楼监控，顺藤摸瓜揪出8级</a><a href="166-Run-Claude-Code-For-Free-Here-is-How.html">Run Claude Code For Free, Here →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

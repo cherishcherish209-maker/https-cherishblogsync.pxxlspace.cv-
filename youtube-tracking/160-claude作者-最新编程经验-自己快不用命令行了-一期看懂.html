@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>claude作者，最新编程经验，自己快不用命令行了，一期看懂？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>claude作者，最新编程经验，自己快不用命令行了，一期看懂？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/3BkaKLKjBv4" title="claude作者，最新编程经验，自己快不用命令行了，一期看懂？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=3BkaKLKjBv4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技本期梳理 Claude 作者分享的最新编程经验，最大看点是他称自己已快不用命令行了。视频试图用一期内容讲清这一变化；简介未披露具体方法或结论，适合关心 AI 编程工作流变化的读者进一步观看。</p>
+<h2>要点</h2>
+<ul>
+<li>主题：Claude 作者的最新编程经验</li>
+<li>核心看点：作者称自己快不用命令行了</li>
+<li>形式定位：一期看懂式的梳理与解读</li>
+<li>信息限制：简介仅提供社交账号与推荐视频，未披露具体观点、工具或方法</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6785 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（3BkaKLKjBv4.zh-Hant.json3），第1次尝试成功】</p><p>[00:00] 大家好，歡迎來到三少科技</p><p>[00:02] 。 12 月 24 日，</p><p>[00:04] 人工智慧編碼工具 Claude 的創建者 Boris Cherny</p><p>[00:07] 在 X 上發布了一篇長文，</p><p>[00:09] 標題很簡單：「這就是我現在使用 Claude 的方式</p><p>[00:11] 。」僅僅一天多一點的時間，到</p><p>[00:13] 25日下午，觀看次數就已經</p><p>[00:15] 超過了1080萬次。更</p><p>[00:17] 有趣的是互動統計：按</p><p>[00:19] 讚數為 76,000，但</p><p>[00:21] 保存數卻高達 156,000——是按讚數的兩倍。很</p><p>[00:24] 顯然，很多人不僅僅是出於好奇；</p><p>[00:25] 他們保存了它，因為他們真心</p><p>[00:27] 打算遵循他的方法。</p><p>[00:29] 讀完他的 12 個建議後，我注意到一個</p><p>[00:31] 非常有趣的諷刺之處。你看，</p><p>[00:33] Claude 最初推出時，它只是一個純粹的</p><p>[00:35] 命令列工具。</p><p>[00:37] 這是程式</p><p>[00:39] 設計師喜愛的經典黑白終端窗口，</p><p>[00:41] 完全由指令驅動。</p><p>[00:43] 然而，建構這個程式的人現在很少</p><p>[00:45] 接觸命令列，而且近一年來</p><p>[00:47] 自己沒有編寫過一行程式碼</p><p>[00:49] 。</p><p>[00:51] 頂尖程式設計師如何轉型</p><p>[00:53] 成為放手型管理者？在</p><p>[00:55] 今天的影片中，我們將詳細解讀他的</p><p>[01:09] 12 條黃金法則，看看哪些法則我們現在就可以免費使用，哪些法則可能暫時還不需要。要了解他的轉變，我們必須回顧一下今年一月發生的事情。他當時也發過類似的帖子，瀏覽量超過 800 萬次。他</p><p>[01:10] 當時的做法非常強硬：</p><p>[01:12] 他會同時打開五個終端機窗口</p><p>[01:13] ，編號為一到</p><p>[01:15] 五，每個窗口都運行一個 Claude 實例</p><p>[01:16] 。每當有視窗需要他注意時</p><p>[01:18] ，就會彈出通知，他</p><p>[01:20] 必須立即切換到該視窗。</p><p>[01:21] 試想當時的場景：就像同時管理</p><p>[01:23] 五個實習生，誰</p><p>[01:25] 舉手誰就立刻衝到誰的桌前。速度</p><p>[01:27] 確實很快，但他坦誠地</p><p>[01:28] 承認這很累人。他</p><p>[01:30] 注意力渙散，</p><p>[01:32] 整天都在換窗戶，而不是</p><p>[01:34] 做實際工作。那麼到了 12 月，</p><p>[01:36] 他是如何設法獲得自由的呢？其</p><p>[01:38] 核心在於四個關鍵的演變。首先</p><p>[01:41] ，他改變了任務委派的方式。</p><p>[01:43] 現在，他 95% 的工作都轉移到了</p><p>[01:45] Claude 桌面</p><p>[01:47] 應用程式的</p><p>[01:53] 「專案」功能中。剩餘的 5% 是透過在他們的公司聊天應用程式 Slack 中直接 @提及 Claude 來完成的。 「專案」功能為何如此出色？</p><p>[01:55] 以前，由於有五個窗口，你</p><p>[01:57] 必須自己充當調度員。現在，你</p><p>[01:58] 只需創建一個專案並給它一個</p><p>[02:00] 主要任務——</p><p>[02:06] 例如，在他分享的螢幕截圖中，他讓 AI 建立了一個沙箱。你可以把它想像成創造一個與世隔絕、防爆的實驗室；無論程式</p><p>[02:08] 內部運作狀況如何，都不會導致</p><p>[02:09] 外部系統崩潰。一旦你分配了任務，</p><p>[02:17] 克勞德就會將其分解並在後台同時處理多個任務；只有當電話真正卡住時，才會出現黃色的“等待您”提示，表示輪到您</p><p>[02:19] 打電話了。簡而言之，你以前要親自</p><p>[02:21] 管理五名</p><p>[02:33] 實習生，但現在你提拔了一名團隊負責人，從而減輕了分配任務和追蹤進度的繁瑣工作。關於命令列，他說：「我其實已經不太用了，不過很多同事還是更喜歡用它。」沒有一種工作流程適合所有人。僅僅有團隊領導是不夠的</p><p>[02:37] ；六個月前，</p><p>[02:39] 他決定將幾乎所有</p><p>[02:49] 任務都</p><p>[02:53] 遷移到雲端，並且從未後悔過。過去在自己的電腦上運行人工智慧是一件非常麻煩的事情。你不能合上筆記型</p><p>[03:04] 電腦，你保留了同一程式碼的多個副本，</p><p>[03:06] 你</p><p>[03:08] 必須自己清理程式碼，而且每當工作負載堆積時，它就會崩潰。透過遷移到雲端，Claude 可以在後台連續運行數小時、數天甚至數週。現在，它只使用本機資源執行與系統相關的任務，例如檢查 Wi-Fi 速度慢的原因或清理磁碟垃圾。但問題在於：如果</p><p>[03:12] 你想讓 AI</p><p>[03:16] 在雲端運行數天，而它每一步都要停下來</p><p>[03:26] 徵求你的許可，那你不需要時時刻刻照看它嗎？  這就是為什麼他的第三個絕招是完全「</p><p>[03:29] 自動模式」運行的原因。  此前，Claude Code 最令人惱火的地方在於需要不斷</p><p>[03:35] 點擊“確認</p><p>[03:38] ”，而且就在今年一月，他還</p><p>[03:43] 不得不手動將命令逐個添加到白名單中。  自動模式現在更加聰明了；</p><p>[03:47] 這只是讓另一個克勞德站崗，決定是否應該授權下達命令。如果它誤阻止了某些內容，也很容易：只需輸入斜線和「權限」即可告訴</p><p>[03:49] 它允許此命令執行一次，或</p><p>[03:51] 以後完全停止阻止它。</p><p>[03:55] 聽到這話，你可能會想：如果沒有人工監督或</p><p>[03:57] 手動確認，萬一它在雲端失控了</p><p>[04:00] 怎麼辦</p><p>[04:02] ？這就引出了他在一月份提出的一個建議，這個建議仍然完全</p><p>[04:03] 適用：</p><p>[04:10] 給</p><p>[04:12] Claude 一個方法來檢查</p><p>[04:17] 它自己的</p><p>[04:19] 工作。他早先提到，增加一個自我驗證步驟可以將最終品質提高兩到三倍。如何實施自我檢查？對於網站開發，可以使用瀏覽器擴充功能來點擊並測試網站。對於行動</p><p>[04:24] 應用，讓它啟動蘋果模擬器的桌面版本進行測試。  他最推薦的技巧是給克勞德一個叫做「驗證」的特殊技能。 Verify 就是驗證功能——你可以把它看作是驗證自身輸出的技術手冊。它</p><p>[04:30] 沿用了 Claudecode 專案本身使用的手冊，其邏輯十分殘酷。</p><p>[04:35] 首先，</p><p>[04:46] 讓 AI 建立程序，然後嘗試各種方法來破壞它，例如輸入亂碼或向其中填充大量內容。  在流程進行到一半時按 ESC 鍵中斷，連續執行</p><p>[04:48] 相同的任務兩次，最後，</p><p>[04:54] 讓它如實報告它測試了什麼以及看到了什麼。就像一個可靠的員工，在提交工作成果之前會</p><p>[04:56] 先進行檢查，而不是直接把成果丟給你說「我做完了」。  有人在評論中抱怨：</p><p>[05:03] 如果人工智慧在測試過程中變得懶惰並開始走捷徑怎麼辦？鮑里斯的訣竅：首先，將思考強度設定為中等或高。如果它仍然偷工減料，那就讓它</p><p>[05:05] 自己思考如何從頭到尾進行測試，不要跳過任何步驟</p><p>[05:07] 。一旦弄清楚了，就把這個流程寫進驗證手冊裡，以後</p><p>[05:14] 每次檢查都會照這個流程</p><p>[05:21] 做。</p><p>[05:29] 一旦人工智慧學會如何自我批評</p><p>[05:31] ，</p><p>[05:33] 你就可以解鎖第五步了。設定定時器，讓它每周自動清理一次——也就是計畫任務，稱為「路由」。例如，每週刪除未使用的垃圾程式碼，修復不穩定的測試，</p><p>[05:47] 以及精簡安裝套件。  今年八月，他進行了一項實驗，讓 Claude 每天自動維護程式碼，幾週內產生了 388 個修改建議。  經過人工智慧和人類兩輪篩選，最終有 180 隻幼犬被領養。此外，啟動這些</p><p>[05:49] 計劃任務不需要複雜的提示； 就像平常說話一樣給予指示。</p><p>[05:56] 說到提示，接下來的</p><p>[06:01] 第六點到第八點，是這篇文章的精髓，也是我們一般人應該學習的內容。一句話概括：減少步驟，提供更多背景資訊和原則。早期的型號很笨，</p><p>[06:03] 需要手把手地指導，如果你不看著它們，它們就會偏離軌道。但現在呢</p><p>[06:09] ？  過度幹預只會阻礙你前進。鮑里斯舉了一個修復測試的例子。糟糕的工作分配方式是</p><p>[06:18] ：</p><p>[06:20] 「把資料夾裡的每個測試運行五遍，列出不穩定的</p><p>[06:22] 測試，讓新的 AI 進行複核，把列表發給我，等</p><p>[06:27] 我批准後我再告訴你該修復什麼。」看？你已經把每一步都安排好了，但由於必須等待你的批准，你反而成了整個過程中最大的瓶頸。  那麼</p><p>[06:34] ，如何才能寫出一篇</p><p>[06:39] 完美的作業呢？簡單幾句話：「找出所有導致測試不穩定的原因。」「利用持續整合資料來識別這些原因，並每週執行此任務。」 CI（持續整合）</p><p>[06:44] 是指每次修改程式碼時都會在背景自動執行的一系列檢查</p><p>[06:48] 。只專注於預期結果、決策依據和要達到的標準；讓它自己想辦法找到剩下的路。當然，少說話並不意味著提供更少的資訊。如果</p><p>[06:50] 你想讓你的同事們把工作做好，</p><p>[06:51] 你必須把鑰匙和員工手冊交給他們。一方面，每當 Boris 發起新的聊天時，Claude 都會連接</p><p>[06:53] 到 GitHub、Slack、Google Docs，並且可以存取資料和</p><p>[06:56] 監控後端。</p><p>[07:05] 凡是他能看到的，克勞德也都能看到。另一方面，他一直在嘗試</p><p>[07:06] 在程式碼庫中保留三個</p><p>[07:16] 文件：產品原則、設計原則和安全基線清單（也稱為</p><p>[07:17] 威脅模型）。把你最擔心的風險，</p><p>[07:19] 以及哪些小問題不值得擔心，用文字詳細寫下來。</p><p>[07:22] 他表示，如果沒有這些，人工智慧往往會往最壞處想，在工作上變得過於謹慎。一旦定義明確，其判斷力就會顯著提升。這裡有一個特別有趣的細節：早在 1 月份，他的團隊就專門</p><p>[07:32] 維護了一個名為</p><p>[07:34] claude.md 的「錯誤日誌」檔案。每次人工智慧犯錯時，他們都會添加一條註釋，人工智慧在開始任何</p><p>[07:36] 新任務之前都會閱讀該註釋。  然而，在他</p><p>[07:40] 這次提出的 12 點</p><p>[07:48] 中</p><p>[07:50] ，他隻字未提這份文件。有人在評論中問他如何讓 Claude 更容易理解他們的程式碼。他們應該編寫文件還是創建知識圖譜？他直接回答說：別想太多，先把所有 claude.md 風格的檔案都刪掉，看看最新</p><p>[07:54] 模型的效能如何。如果它總是遇到同樣的問題，那就一點一點地添加一些東西</p><p>[08:11] 。如今的模特兒需要的指導少了很多。  你看出其中的變化了嗎？他建議大家先刪除那些僵化的「禁止這樣做，必須那樣做」的規則。相反，他開始認真地將我們做事的基本原則融入專案中。一旦建立了信任，最後這四點就是要徹底</p><p>[08:14] 釋放人工智慧的潛能，並將其能力發揮到極致。</p><p>[08:22] 第九，</p><p>[08:24] 交出程式碼審查結果。  在</p><p>[08:27] Anthropic 內部，現在大部分程式碼審查、處理、建議，甚至最終合併批准都由 Claude 負責。連他自己都感到</p><p>[08:28] 驚訝，因為人工智慧的審核比人類更細緻，從而產生了更高的品質</p><p>[08:36] 。通常，我們</p><p>[08:38] 只需在聊天框中輸入/codereview，添加“低”或“中”來選擇審查的深度，</p><p>[08:39] 它就會為你處理</p><p>[08:41] 篩選問題</p><p>[08:43] 。第十，交接性能</p><p>[08:45] 調校。他說，從 Opus 4.8 開始</p><p>[08:47] ，Claude 在優化方面變得非常有效率。秘訣在於設定明確的</p><p>[08:52] 數值目標，例如讓 90% 的自動檢查在五分鐘內完成，</p><p>[08:56] 然後每週進一步優化。</p><p>[08:59] 例如，點擊這個藍色按鈕必須在半秒鐘內打開頁面；它會不斷修改和測試，直到達到目標為止。第 11 點：將</p><p>[09:06] 複雜的程式碼分析委託給它。當遇到不熟悉的</p><p>[09:17] 項目時，讓 Claude 製作一個解釋視頻，或者創建一個交互式網頁或動畫，逐步演示數據是如何流動的。感覺就像兩個人站在白板前一起討論</p><p>[09:20] 問題，你可以隨時問任何你</p><p>[09:26] 不明白的問題。至於最後一點，第 12 點，他說這是</p><p>[09:29] 每個人最常犯的錯誤：害怕讓 AI 處理你認為太難的任務。許多人的人工智慧使用習慣仍然停留在過去，但模型每隔幾個月就會變得更加聰明； Opus 5.6 現在能夠處理的任務與 Opus 當時能夠處理的</p><p>[09:34] 小</p><p>[09:36] 任務完全不在一個級別。所以，下次佈置任務時可以更大膽一點。不要只要求它修復一個</p><p>[09:41] 測試；讓它修復所有問題，並保持運行</p><p>[09:43] 無誤。不要只要求它修復一個bug；讓它自行監控使用者回饋，壓制每一個</p><p>[09:47] 回饋，並自行驗證修復效果。</p><p>[09:55] 甚至不要只要求它編寫</p><p>[09:57] 一個小模組；讓它從零開始設計整個系統。</p><p>[10:01] 只在最關鍵的轉折點才讓它問你。用</p><p>[10:07] 他的話來說，如果現在不行，一兩個月再試一次——你可能會有驚喜。鮑里斯本人就是這項論點的最佳證明。 2025 年 5 月，他在部落格上寫道，Claudecode 中約 80% 的內容是由人工智慧編寫的。他說，到今年一</p><p>[10:09] 月份，他已經兩個多月沒有手動</p><p>[10:12] 修改過任何小的地方了。前一天，他提交了 22 處修改，全部都是 Claude 寫的</p><p>[10:17] 。就在本月，他做客美國頂級播客節目《Lex Fridman》，</p><p>[10:18] 主持人問</p><p>[10:20] 他現在的百分比是多少</p><p>[10:23] 。他說，百分之百。將近一年過去了，這次有人</p><p>[10:24] 在評論中問他：</p><p>[10:26] 「你現在還會逐行審查人工智能生成的代碼嗎</p><p>[10:31] ？」他只是簡單地回答說：「我已經很久沒</p><p>[10:36] 看過它了。」聽到這話，一些朋友肯定會抱怨，說他是公司的寵兒，擁有無限的計算能力和配額，所以他當然可以這麼做。</p><p>[10:45] 評論區裡有一位用戶直接指出他的錯誤，說道：「當計算能力和配額都是無限的時候，這當然很容易，為什麼不教教我們這些每月花 200 美元的人怎麼玩這個遊戲呢？」我找不到鮑里斯對此的回答，</p><p>[11:01] 所以我根據我們是否真的能用到這些要點，為大家整理了這 12 點。今天</p><p>[11:02] 無需額外花費一分錢就能做到的事情。啟用自動模式；他說所有套餐都免費包含這項服務</p><p>[11:06] 。為人工智慧編寫</p><p>[11:11] 驗證手冊，打破手把手指導的習慣，轉而根據結果</p><p>[11:15] 和標準設定要求。</p><p>[11:17] 此外，不妨更大膽一些，試著把一些重要任務</p><p>[11:20] 交給它來處理。</p><p>[11:22] 專業版套餐確實有效，但是會很快用完你的配額。桌面版 Copilot 標籤中的項目功能仍處於</p><p>[11:28] 測試階段，因此部分帳戶需要排隊等待。雲端執行不會額外收取伺服器費用，但會計入您的套餐使用量。至於</p><p>[11:35] 每週的預定任務，大家目前不應該指望它們能夠完成。 Slack 雲端</p><p>[11:44] 標籤</p><p>[11:46] 和 GitHub 上的全自動編碼服務目前僅限於團隊版和企業版套餐。  最後，讓我們回到最初的問題：為什麼</p><p>[11:50] 那些</p><p>[11:52] 開發命令列工具的人很少自己輸入命令？一位產品經理留下的評論，我覺得自己真正抓住了問題的核心。這 12 項建議中，有一半是關於設定目標</p><p>[11:57] 、明確原則和應對接受情況的。</p><p>[12:01] 使用人工智慧編寫程式碼越來越像管理團隊。今年一月，鮑里斯還是一位焦頭爛額的主管，要同時管理五個實習生；但到了十二月，他已經像一位經理一樣退居幕後，明確了預期結果、底線和成功標準，然後讓一切順其自然。至於那個黑白相間的終端窗口開在哪裡，現在已經不那麼重要了。所以，坐在螢幕前的你，還在盯著每個視窗做修改嗎？還是已經學會授權和放手了？歡迎在評論區分享您的使用體驗。我是</p><p>[12:03] 三少科技，下次見。</p></div></details>
+</article>
+<div class="pager"><a href="159-Google-AI-Studio-Just-Got-WILD-Updates.html">← Google AI Studio Just Got WILD</a><a href="161-2027中国人逃生指南-普通人没多少钱-该怎么移民-我筛出了17个地方-夸克说-誇克说.html">2027中国人逃生指南：普通人没多少钱，该怎么移民？我筛出了 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

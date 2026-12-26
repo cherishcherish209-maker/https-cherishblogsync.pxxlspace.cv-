@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse Shared Spaces Just Changed Everything! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Muse Shared Spaces Just Changed Everything!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/f6sgExo0bP0" title="Muse Shared Spaces Just Changed Everything!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=f6sgExo0bP0" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本视频介绍 Meta 新推出的共享 AI 工作空间与智能体间通信，探讨多人协作式 AI 工具如何改变团队协作与业务效率。视频还对比了 Shared Spaces 与 Muse Network，并从实际业务场景、安全与权限等角度，讨论这一变化背后的 AI 演进趋势。</p>
+<h2>要点</h2>
+<ul>
+<li>对比 Shared Spaces 与 Muse Network，解释共享 AI 工作空间为何重要</li>
+<li>探讨多人 AI 工具如何消除分散的消息沟通、简化工作流程，及其对团队协作方式的影响</li>
+<li>介绍共享 AI 空间在真实业务中的使用场景</li>
+<li>讨论安全与权限问题，并展望 AI 演进的更大格局</li>
+<li>简介附有相关系统、提示词与技能资源的链接，指向 AI Profit Boardroom 等社区</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10457 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（f6sgExo0bP0.en-orig.json3），第1次尝试成功】</p><p>[00:00] Muse shared spaces just changed</p><p>[00:02] everything. Picture this: you open up an</p><p>[00:05] AI tool, you tell it what you want, it</p><p>[00:07] builds you a little workspace, a</p><p>[00:09] tracker, a planner, a board. That part</p><p>[00:12] already happened a few weeks ago. But</p><p>[00:14] here&#x27;s what just happened this week.</p><p>[00:16] Meta said you can now invite other</p><p>[00:19] people into that same workspace. Your</p><p>[00:21] team can jump in. They can edit it. They</p><p>[00:24] can build it [clears throat] with you at</p><p>[00:25] the same time. And that&#x27;s not even the</p><p>[00:28] biggest part. Meta also said your AI</p><p>[00:31] agent can now talk to someone else&#x27;s AI</p><p>[00:33] agent, not through you, directly, agent</p><p>[00:37] to agent. Stick with me because by the</p><p>[00:40] end of this, you&#x27;re going to see exactly</p><p>[00:42] how this applies if you run a business,</p><p>[00:44] if you run a team, or if you&#x27;re just</p><p>[00:46] trying to get more done with less</p><p>[00:48] stress.</p><p>[00:49] Let&#x27;s slow down for a second because a</p><p>[00:51] month ago, this same tool could only do</p><p>[00:54] one thing. It could build you a private</p><p>[00:57] space just for you.</p><p>[00:59] A shopping list, a trip planner, a gift</p><p>[01:02] tracker. Useful, but lonely. Only one</p><p>[01:05] person could touch it. Now, a few weeks</p><p>[01:08] later, that single player tool just</p><p>[01:10] became multiplayer. And on top of that,</p><p>[01:13] the AI agents themselves got a way to</p><p>[01:15] coordinate with each other. That&#x27;s two</p><p>[01:18] big jumps back to back in under two</p><p>[01:20] months. That&#x27;s a fast pace.</p><p>[01:23] And it tells you something. The</p><p>[01:25] companies building these tools are</p><p>[01:27] racing to make AI less of a solo</p><p>[01:29] assistant and more of a shared teammate.</p><p>[01:32] So let&#x27;s break down what actually</p><p>[01:34] launched.</p><p>[01:35] There are two separate pieces here, and</p><p>[01:37] I want you to keep them separate in your</p><p>[01:38] head because people are already mixing</p><p>[01:40] them up online. The first piece is</p><p>[01:43] called shared spaces.</p><p>[01:45] Think of a space as a little custom tool</p><p>[01:48] Muse builds for you just by you</p><p>[01:50] describing what you want. A gift</p><p>[01:52] tracker, a trip board, a concert</p><p>[01:54] planner.</p><p>[01:55] Before, only you could see it and edit</p><p>[01:58] it. Now, you can invite people in. They</p><p>[02:01] can add things. They can change things.</p><p>[02:04] Everyone sees the updates at the same</p><p>[02:06] time. The second piece is called Muse</p><p>[02:09] Network.</p><p>[02:10] This one is different and honestly, it&#x27;s</p><p>[02:13] the one that matters more long term.</p><p>[02:15] Muse Network lets your personal AI agent</p><p>[02:18] connect with the AI agent that belongs</p><p>[02:20] to someone you trust.</p><p>[02:22] Your agent and their agent can then talk</p><p>[02:24] to each other. They can compare</p><p>[02:26] schedules, they can pass along</p><p>[02:28] information. They can handle the back</p><p>[02:30] and forth so you don&#x27;t have to.</p><p>[02:32] So, shared spaces is people working</p><p>[02:35] inside one shared board. Muse Network is</p><p>[02:38] AI agents working with other AI agents</p><p>[02:41] behind the scenes. Different tools, same</p><p>[02:44] idea. Less doing everything alone. Now,</p><p>[02:47] here&#x27;s the part I actually want to dig</p><p>[02:49] into because this is the detail that</p><p>[02:51] explains why this matters.</p><p>[02:54] Think about how most teams work right</p><p>[02:56] now. Someone has an idea, they put it in</p><p>[02:58] a group chat. Someone else replies in a</p><p>[03:01] different thread. Someone forgets to</p><p>[03:03] check the group chat. Someone asks the</p><p>[03:05] same question that was already answered</p><p>[03:07] 3 days ago. That&#x27;s not a system. That&#x27;s</p><p>[03:10] just noise with deadlines attached.</p><p>[03:13] Quick pause before I show you the next</p><p>[03:14] part.</p><p>[03:15] Inside the AI Profit Boardroom, we&#x27;ve</p><p>[03:18] already built a 30-day roadmap just for</p><p>[03:20] shared AI workspaces like this one. Day</p><p>[03:23] one, you set up your first shared space</p><p>[03:26] and invite your team in.</p><p>[03:27] Day two, you connect your app so it</p><p>[03:30] updates itself in the background. Day</p><p>[03:32] three, you build your first agent to</p><p>[03:35] agent style workflow for scheduling or</p><p>[03:37] follow-ups. We walk through all of it</p><p>[03:40] live on four coaching calls every single</p><p>[03:43] week and members are already running</p><p>[03:45] this exact stack for their own content</p><p>[03:47] and client work right now.</p><p>[03:49] Link in the description or go to</p><p>[03:51] aiprofitboardroom.com.</p><p>[03:54] Okay, let&#x27;s keep going because there&#x27;s a</p><p>[03:55] piece of this that deserves real</p><p>[03:57] attention.</p><p>[03:58] A shared AI workspace works differently.</p><p>[04:01] It&#x27;s like the difference between 10</p><p>[04:03] people shouting updates across a noisy</p><p>[04:05] room versus everyone writing on the same</p><p>[04:08] whiteboard where every change shows up</p><p>[04:10] instantly for everyone to see.</p><p>[04:13] No one has to shout. No one has to</p><p>[04:15] repeat themselves. The board holds the</p><p>[04:18] truth and everyone just looks at the</p><p>[04:20] board. That&#x27;s the shift. Information</p><p>[04:23] stops living in scattered messages and</p><p>[04:25] starts living in one shared place that</p><p>[04:28] updates itself.</p><p>[04:29] And the agent to agent piece takes that</p><p>[04:32] one step further. Imagine two people</p><p>[04:35] trying to schedule something. Normally</p><p>[04:37] that&#x27;s five messages back and forth.</p><p>[04:39] What day works? What time works? Can we</p><p>[04:42] push it? Can we confirm? With Muse</p><p>[04:44] Network, the two agents can handle that</p><p>[04:47] coordination directly and the people</p><p>[04:49] just get told the result.</p><p>[04:51] Let&#x27;s talk about how this could actually</p><p>[04:53] show up for a business because this is</p><p>[04:55] where it gets practical. Say you&#x27;re</p><p>[04:57] running a small content team inside the</p><p>[04:59] AI profit boardroom.</p><p>[05:01] One person writes scripts, one person</p><p>[05:03] edits video, one person handles the</p><p>[05:06] community. Right now, you&#x27;re passing</p><p>[05:08] files back and forth. You&#x27;re asking for</p><p>[05:11] feedback in three different chats.</p><p>[05:13] Someone always finds out last. With a</p><p>[05:16] shared AI workspace, you could build one</p><p>[05:19] board for the whole content pipeline.</p><p>[05:21] Script ideas go in one spot. Feedback</p><p>[05:24] goes right next to the script.</p><p>[05:26] Editing status updates automatically.</p><p>[05:29] Everyone opens the same board and knows</p><p>[05:31] exactly where things stand. No chasing</p><p>[05:34] people down. Here&#x27;s a second one.</p><p>[05:36] Say you&#x27;re coaching someone inside the</p><p>[05:38] AI profit boardroom on their AI</p><p>[05:40] automation setup. Instead of emailing</p><p>[05:43] back and forth about what&#x27;s working and</p><p>[05:45] what&#x27;s stuck, you build a shared space</p><p>[05:48] just for that person.</p><p>[05:49] Their goals go in, their roadblocks go</p><p>[05:52] in, their wins go in. You both edit it</p><p>[05:55] live during the call. By the end,</p><p>[05:57] there&#x27;s a clean record of exactly what</p><p>[05:59] to do next and neither of you has to dig</p><p>[06:02] through old messages to remember what</p><p>[06:04] was said.</p><p>[06:05] Here&#x27;s the third one. Say the AI profit</p><p>[06:07] boardroom is planning a live coaching</p><p>[06:10] call. Instead of one person building the</p><p>[06:12] outline alone and emailing it around for</p><p>[06:15] approval, the whole team builds it</p><p>[06:17] together in real time inside one shared</p><p>[06:20] space.</p><p>[06:21] Topics go in, questions from members get</p><p>[06:23] added as they come in. The agenda</p><p>[06:25] updates itself as the call gets closer,</p><p>[06:28] instead of living in five different</p><p>[06:30] documents that are all slightly out of</p><p>[06:32] date.</p><p>[06:33] Notice none of these examples are about</p><p>[06:35] fitness apps or random side projects.</p><p>[06:38] They&#x27;re all about running an actual</p><p>[06:40] growing community because that&#x27;s the</p><p>[06:42] kind of example that actually tells you</p><p>[06:44] something useful.</p><p>[06:46] The second your AI agent can talk to</p><p>[06:48] someone else&#x27;s AI agent, a fair question</p><p>[06:51] shows up. What exactly can it say? What</p><p>[06:54] can it share? Who&#x27;s watching? Meta laid</p><p>[06:57] out a few protections here. The</p><p>[06:59] connection between two agents is</p><p>[07:01] encrypted. You control who&#x27;s allowed to</p><p>[07:04] connect with your agent in the first</p><p>[07:06] place.</p><p>[07:06] You set permissions for what information</p><p>[07:09] your agent is allowed to share. You can</p><p>[07:11] actually watch the conversation your</p><p>[07:13] agent is having with someone else&#x27;s</p><p>[07:15] agent in real time.</p><p>[07:17] And if your agent is about to share</p><p>[07:19] something outside the limits you set, it</p><p>[07:21] has to check with you first. Now, I&#x27;ll</p><p>[07:24] be straight with you. Those are the</p><p>[07:25] protections Meta says it built.</p><p>[07:28] That doesn&#x27;t mean everything is</p><p>[07:29] automatically locked down the second you</p><p>[07:31] turn it on. It means the control exists.</p><p>[07:35] You still have to go in and actually set</p><p>[07:37] your permissions the way you want them.</p><p>[07:39] Don&#x27;t just assume it&#x27;s handled for you.</p><p>[07:41] Check it yourself. Let&#x27;s zoom out for a</p><p>[07:44] second because here&#x27;s the bigger pattern</p><p>[07:46] underneath all of this.</p><p>[07:48] A year ago, AI tools were mostly</p><p>[07:50] something you used by yourself. You</p><p>[07:52] typed a question, it gave you an answer.</p><p>[07:55] One person, one tool, one conversation,</p><p>[07:59] done.</p><p>[08:00] Then it became an assistant that could</p><p>[08:02] actually do tasks for you. Book things,</p><p>[08:05] organize things, remember things. Now</p><p>[08:08] it&#x27;s becoming something you share, a</p><p>[08:10] workspace other people can step into, an</p><p>[08:13] agent that can talk to other agents</p><p>[08:15] without you standing in the middle</p><p>[08:17] relaying every message.</p><p>[08:19] That&#x27;s three real jumps in under two</p><p>[08:21] years. Solo tool, personal assistant,</p><p>[08:25] shared teammate. And each jump didn&#x27;t</p><p>[08:27] replace the last one, it just added a</p><p>[08:30] new layer on top.</p><p>[08:31] Here&#x27;s the thing. Right now, there&#x27;s a</p><p>[08:33] window where most business owners</p><p>[08:35] haven&#x27;t even touched shared AI</p><p>[08:37] workspaces like this yet, and that</p><p>[08:40] window will not stay open forever.</p><p>[08:42] Inside the AI Profit Boardroom, you get</p><p>[08:45] daily tutorials showing you exactly how</p><p>[08:47] to build and share workspaces like this</p><p>[08:50] for your own business. You get four live</p><p>[08:53] coaching calls every week where we</p><p>[08:55] troubleshoot your setup together. You</p><p>[08:57] get a prompt library built around tools</p><p>[08:59] just like this one, and you get a member</p><p>[09:02] map so you can connect with other people</p><p>[09:04] already using this stuff near you. Link</p><p>[09:06] in the description or go to</p><p>[09:08] aiprofitboardroom.com.</p><p>[09:11] I&#x27;ll see you in the next one.</p></div></details>
+</article>
+<div class="pager"><a href="138-ZeroTier-遭黑客入侵-官方紧急要求重建网络与重置-MFA-Shorts.html">← ZeroTier 遭黑客入侵！官方紧急要求重建网络与重置 M</a><a href="140-ChatGPT-Full-COURSE-5-HOURS-Build-Automate-Anything.html">ChatGPT Full COURSE 5 HOURS (B →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
