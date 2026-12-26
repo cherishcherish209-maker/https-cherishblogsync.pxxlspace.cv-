@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>這不是掌機，是 Obsidian 手機版的新「遊戲手把」。 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>這不是掌機，是 Obsidian 手機版的新「遊戲手把」。</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-18</span><span>@aiposthub</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhHa-9XjLOV/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Obsidian 1.16抢先版手机版改为原生界面，新增Markdown游戏手把，并支持手写、扫描存入同一笔记。</p>
+<p>账号：AI郵報（@aiposthub）</p>
+<p>点赞：52</p>
+<p>播放：4475</p>
+<h2>要点</h2>
+<ul>
+<li>方向键可移光标、选字、整行上下搬</li>
+<li>目前为付费抢先版，正式版日期未公布</li>
+<li>Philo主讲Skill Shot 31，12/31上线</li>
+<li>早鸟至12/24中午，留言「第二大脑」</li>
+</ul>
+<h2>文案全文</h2>
+<p>這不是掌機，是 Obsidian 手機版的新「遊戲手把」。</p>
+<p>12/2 推出的 Obsidian 1.16 搶先版，手機改成原生介面，多了「Markdown 遊戲手把」：按方向鍵就能移游標、選字、整行上下搬。還能直接手寫、掃描紙本，存進同一份筆記。</p>
+<p>目前是付費的搶先版，正式版還沒公布日期。</p>
+<p>手機負責隨手記，回到電腦，讓 Claude 幫你整理成待辦和重點。</p>
+<p>Skill Shot 31 由 Philo 主講，從零裝好 Obsidian、接上 Claude，再分工作、學習、研究、創作、生活五條路線，附 14 個練習筆記庫和完整提示詞。12/31 上線。</p>
+<p>⏰ 早鳥只到 12/24（四）中午 12:00</p>
+<p>留言「第二大腦」，課程連結私訊給你。</p>
+<p>畫面：Obsidian 官方 X 影片、Obsidian 官方更新紀錄、AI���報學院課程頁</p>
+<p>旁白為 AI 生成語音（VoAI）。</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">170 字</span></summary><div class="transcript"><p>S1: 這不是掌機，是Obsidian手機版的新手把。手機改長文最難選字，現在按方向鍵就能移、能選。還能直接手寫塗鴉、掃描紙本，全存同一頁。目前先開放付費搶先版，正式版還要再等。</p><p>S1: 手機隨手記，回到電腦讓Claude整理成待辦。Skill Shot 31由Philo主講，串接方法一步一步教。早鳥只到12月24號中午，過了就恢復原價。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">1073 字</span></summary><div class="transcript"><p>AI郵報 | Skill Shot 31</p><p>Obsidian 第二大腦</p><p>Obsidian 手機版</p><p>多了遊戲手把</p><p>付費搶先版先開放</p><p>畫面：Obsidian 官方 X 影片、旁白為 AI 生成語音</p><p>Obsidian 1.16 · 搶先版</p><p>Obsidian 手機版</p><p>這不是掌機，是</p><p>Obsidian 手機版的新手把</p><p>多了ㄧ個遊戲手把</p><p>按方向鍵移游標、選字</p><p>手機改長文最難選字</p><p>Markdown 遊戲手把</p><p>現在按方向鍵就能移、能選</p><p>手寫、掃描，存同一頁</p><p>還能直接手寫塗鴉、</p><p>掃描紙本，全存同一頁</p><p>December 2, 2020</p><p>1.16.0 Mobile</p><p>catalyst</p><p>Includes all new features and bug fixes up to Obsidian Desktop v1.16.0.</p><p>This update introduces a native mobile interface, a formatting keyboard and Markdown Gamepad, built-in scanning and drawing, and support for iPhone Duo.</p><p>Native interface</p><p>Obsidian on iOS and Android 12+ phones now uses</p><p>目前先開放付費搶先版</p><p>正式版還要再等等</p><p>正式版還沒公布日期</p><p>畫面：Obsidian 官方更新紀錄、旁白為 AI 生成語音</p><p>付費搶先版先開放</p><p>啟示</p><p>手機隨手記</p><p>手機隨手記，回到電腦</p><p>讓 Claude 整理成待辦</p><p>動畫為示意、旁白為 AI 生成語音</p><p>回電腦讓 Claude 整理</p><p>AI Post Academy</p><p>Obsidian 第二大腦</p><p>Skill Shot 31 · Philo 主講</p><p>Obsidian × Claude</p><p>打造 AI 第二大腦！</p><p>讓 AI 讀懂你的筆記，</p><p>從零建立專屬知識庫！</p><p>3 小時深度教學 | 零基礎入門實戰</p><p>五大應用場景</p><p>工作 學習 研究 創作 生活</p><p>Skill Shot 31</p><p>串接方法，課裡一步一步教</p><p>Obsidian × Claude 打造 AI</p><p>第二大腦，從零建立專屬知識庫！</p><p>畫面：AI郵報學院課程頁、旁白為 AI 生成語音</p><p>串接方法一步一步教</p><p>早鳥倒數</p><p>12/24（四）</p><p>中午 12:00 截止</p><p>留言「第二大腦」</p><p>課程連結私訊給你</p><p>早鳥只到 12 月 24 號中午</p><p>過了就恢復原價</p><p>留言「第二大腦」，連結私訊給你</p><p>動畫為示意、旁白為 AI 生成語音</p><p>AI POST</p></div></details>
+</article>
+<div class="pager"><a href="168-Comment-Edit-and-I-ll-send-you-the-full-guide.html">← Comment “Edit” and I’ll send y</a><a href="170-TO-ME-MY-AGENTS.html">TO ME MY AGENTS →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
