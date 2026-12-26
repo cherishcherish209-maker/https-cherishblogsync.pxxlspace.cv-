@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>【全网首发】最强科学上网AI专用技能，全面支持文本控制VPS部署，支持3X-UI、S-UI、Hiddify面板部署，可实现服务器部署、节点创建、流量分流，零基础实现科学上网#一瓶奶油 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>【全网首发】最强科学上网AI专用技能，全面支持文本控制VPS部署，支持3X-UI、S-UI、Hiddify面板部署，可实现服务器部署、节点创建、流量分流，零基础实现科学上网#一瓶奶油</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-22</span><span>网络工具</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0iyxTeC8zoM" title="【全网首发】最强科学上网AI专用技能，全面支持文本控制VPS部署，支持3X-UI、S-UI、Hiddify面板部署，可实现服务器部署、节点创建、流量分流，零基础实现科学上网#一瓶奶油" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0iyxTeC8zoM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>追踪·一瓶奶油：自研科学上网 AI 技能升级版，在 3X-UI 基础上兼容 S-UI 与 Hiddify，可在 Codex/Claude Code 里用自然语言完成 VPS 面板部署、节点创建和流量分流，作者认为接入 MCP 已非必需。实机演示谷歌云香港实例部署 S-UI（约 2 分 05 秒）、VLESS 与 Hysteria2 节点、v2rayN 订阅测速及按节点指定美国出口的分流；技能会沉淀首次遇到的问题、越用越快。全文转写稿在 YouTuber 追踪空间该视频详情里。</p>
+<p>推送日期：2026-12-22 第 8 条</p>
+<h2>要点</h2>
+<ul>
+<li>支持 Codex 与 Claude Code，开源；兼容 3X-UI、S-UI、Hiddify，部署后自带最高权限</li>
+<li>演示：谷歌云香港机部署 S-UI 约 2 分 05 秒，表单填 IP/端口/账号密码即可</li>
+<li>自然语言建 VLESS、Hysteria2 节点，复制订阅到 v2rayN 测试可用</li>
+<li>分流：按网站或按用户/节点指定出口，演示切美国出口并验证 IP</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">3517 字</span></summary><div class="transcript"><p>欢迎大家来到我们的频道，我是奶油。上一期视频我们有分享了如何接入 3X-UI 面板的 MCP，然后还分享了一个管理 3X-UI 面板的技能。这两天我就在想，能不能把 S-UI 和 Hiddify 也兼容上，那以后我们部署科学上网就简单很多了，尤其是 S-UI。经过了两三天的折腾，我们终于把 S-UI 这一块给解决了。解决完之后我才发现一个问题：用了我们这个技能，其实接不接入 MCP 都没有关系了，因为如果我们是通过这个技能来部署的面板，它本身就有最高权限，你想怎么管理都可以。所以我们针对 S-UI 做了进一步的扩展，现在不仅可以部署，还可以创建节点、设置分流，这些都是没问题的，而且反应非常快，比我们自己手动创建节点还要方便。</p><p>我个人觉得这个最终会成为我们的一个终极玩法，以后我们都可以这样子来玩：你直接提需求，它就可以按照你的要求去实现。更重要的是，它比我们肯定是要专业很多的，遇到了问题它会直接去解决，不用我们自己去排查，而且它也会把问题反馈给我们，我们只需要告诉它让它继续去排查就可以了。所以我觉得这个玩法以后一定会成为主流的玩法，毕竟它太方便了。我们这个技能我也做了进一步的升级：以后只要是你第一次遇到的问题，它都会把它添加到这个技能里面，并且对它进行优化，第二次使用就会简单很多了。举个例子，你第一次提了一个需求，它解决这个需求花了 10 分钟，这个时候它就会把这个需求添加到这个技能里面，那它再次解决这个需求就只需要几十秒，或者说十几秒。所以这个技能它会越用越好用。</p><p>接下来我们打开博客，这个就是我们今天要分享的科学上网专属技能。首先我们看到技能安装，这个是我们自己开发的一个开源项目，你可以点击进去了解一下。这个技能它是支持 Codex 和 Claude Code 的，你直接让 Codex 或者 Claude Code 去安装就可以了，这个安装应该都很简单，我们这里就不展开来讲了。</p><p>接下来我们就拿一台服务器来做演示。打开谷歌云，然后点开左上角的导航菜单，鼠标移到芯片图标这里，点击虚拟机实例。点开之后我们点击创建实例，然后我们点开区域，这里根据你自己的需要来选择一个区域，物理距离离我们越近，它的延迟就会越低，所以你选择一个离自己比较近的就可以了。我这里选择香港，其他的全部保持默认，然后点击创建，稍等一下。创建好之后再点击 SSH，接下来我们更改一下它的 root 密码。回到博客，把这个复制过来，这一个就是它的密码，等一下我们要用到。把它复制过来，右键、粘贴、回车，看到它断开连接就可以了，再把它关掉。接下来有一步非常重要，这里小伙伴一定要注意：我们需要去设置它的防火墙规则。具体怎么设置，我们上一个视频有跟小伙伴分享过的，你可以看一下我们视频右上角这个视频，我们这里就不重复了。</p><p>现在我们打开 Codex，新打开一个聊天，在这里输入美元的符号，然后找到我们这一个技能，就是这一个面板部署，你也可以在下面这里输入面板部署，就可以直接找到它。然后直接跟它讲“部署 S-UI”，回车，稍等一下。接下来它会直接给我们返回一个表单，我们直接按照上面的来填就可以了。这里我们用了 42 秒，我觉得这个时间还是可以继续优化的。接下来我们给它设置一个名称，我这里就随便写了，然后再回到谷歌云，复制这个公网 IP，粘贴到这里。域名这里你可以填也可以不填，如果说你填了域名，它就会用域名来申请证书，如果说你留空的话，它就会用 IP 来申请证书，这里你怎么方便怎么来就可以了。然后再给它设置一个面板端口，我这里就不改它了。然后再回到博客，把这个登录密码复制过来，就是这一个，你改成哪一个你就复制哪一个，把它复制过来粘贴到这里。然后再给这个面板设置一个管理员用户和密码，这个密码你自己设置一个相对复杂一点的就可以了，我这里就随便设置了，然后点击部署。接下来它就会自己去部署了，我们只需要等它部署完成就 OK 了。</p><p>好，现在它已经部署好了，这里我们用了 2 分 05 秒，跟我们自己去部署的时间是差不多的。部署好之后它就会返回这样的一个结果给我们，直接点击打开面板就可以了，然后再把账号跟密码复制过来，点击提交，这样子它就登录上来了。这里我们看到它有更新了，我们可以在这里来更新，也可以告诉 Codex 让它来更新，这个都是 OK 的，你怎么方便怎么来就可以了。</p><p>接下来是创建节点。用过 S-UI 的小伙伴都知道，创建节点还是有点麻烦的，那我们通过这个技能来创建就简单很多了。现在我们回到 Codex，比如说我想创建一个 VLESS 节点，你可以直接跟它讲“帮我创建一个 VLESS 节点”，回车。接下来它会直接给我们返回一个表单，我们直接选择就可以了，非常的方便，省去了中间的各种环节。这里我们可以看到它只用了 25 秒。这里我添加了很多个协议的组合，点开它，在这里选择你自己想要的就 OK 了。比如说我们选择这一个，然后选择新建用户，点击创建就可以了，这样子是不是很简单？稍等一下，它这个第一次创建需要花多一点点时间，耐心等一下就 OK 了。这里我们可以看到它花了 1 分钟 21 秒，它第一次创建需要花的时间会长一点，那第二次创建就很快了。接下来我们可以复制这个节点，也可以复制这个订阅，你需要哪一个就复制哪一个。比如说我们复制这个订阅，打开 v2rayN，点开这个编辑，把这个订阅粘贴过来，点击确定，然后点开订阅，点击更新当前订阅，然后我们来测试一下，这个是没问题的。</p><p>接下来我们再创建一个其他类型的节点，比如说 Hysteria2，回车。这里我们用了 31 秒。接下来我们可以选择一个自己想要的组合，比如说我们保持它默认，再把它添加到这一个用户里面，然后点击创建。这一步它花了 1 分钟，主要浪费时间的就是在验证这一块，不然的话它还可以更快一些。现在我们回到 v2rayN，更新一下订阅，那这个 Hysteria2 它就添加过来了，我们再来测试一下，这个都是没问题的。我们这里就挑一个节点来测速一下，选择这个 Hysteria2，回车，然后系统代理这里点开，选择自动配置系统代理，然后再点击重启服务。这个时候我们打开浏览器，打开 YouTube，然后随便打开一个 4K 的视频，然后右键，点击详细统计信息。现在它本来就是 4K 的，这个速度有 15 万多，那这里也只是做一个参考，现在它有 20 多万了。我们先把它关掉。</p><p>接下来这个技能我们还添加了一个分流的功能。我们回到 Codex，在这里输入“帮我添加一个分流规则”，回车。接下来它又会给我们返回一个表单，我们直接跟着来选择就可以了。这里我添加了两种方案：第一种是按网站做分流，比如说你想某一个网站走某一个出口，你可以在这里来指定；或者说你可以按某一个用户来做分流。比如说我们选择按用户，然后选择一个用户，这个用户里面有多少个节点它也会显示出来，然后我们还可以做进一步的选择，选择这个用户里面某一个节点走对应的出口。这里我们可以点开，选择仅选中的节点，这里我们选择一个节点，比如说 Hysteria2，然后出站这里我们点开，你可以选择直连或者添加一个出口，我这里选择添加出口。这里我们只需要把你出口的链接添加过来就可以了，而且这个是加密的，你也可以放心。比如说我们打开 v2rayN，复制一个自建的节点，比如说这个美国的节点，按 CTRL 加 C 把它复制过来，再回过来粘贴到这里，给它设置一个名称，比如说我们这个是美国的，我这里就设置成 US，然后点击提交规则。接下来它就会去添加这个路由规则了，我们稍等一下。</p><p>现在它就已经创建好了，它会很明确的告诉你哪一个节点走这一个出口，你可以很直观的看得到，那其他没有设置的节点，它的出口还是它默认的这一个。你也可以点开这个技术详情，在这里来看一下。我们可以回到面板，在路由列表这里点开，就是这一个规则。我们现在回到 v2rayN，这里重启一下服务，小伙伴可以看到现在它的延迟就变大了。我们现在回到博客，打开 IP 查询，这里可以看一下，它现在的出口就是美国的这一个节点。我们再回过来，切换这一个节点来看一下，回车，然后这边刷新一下，小伙伴可以看到就是这一台服务器，这个就是它的分流。</p><p>以上就是我们今天要分享的全部内容了，小伙伴可以自己来玩一下。如果在操作的过程中有遇到什么问题，小伙伴也可以在视频的下方给我留言。当然了，如果小伙伴还有一些更好的想法，也欢迎小伙伴在视频的下方跟我们分享，我们一起把它做得更完善。OK，那今天我们就分享到这里。视频制作不易，还请小伙伴帮忙点个小小的赞吧。我们下期视频再见。</p></div></details>
+</article>
+<div class="pager"><a href="042-没有海外银行卡-照样开通ChatGPT-Plus和Codex-支付宝扫码-2分钟升级GPT会员-亲测成功.html">← 没有海外银行卡？照样开通ChatGPT Plus和Codex</a><a href="044-Every-Level-of-Suburb-Explained.html">Every Level of Suburb Explaine →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

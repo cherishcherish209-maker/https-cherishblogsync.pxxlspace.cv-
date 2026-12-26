@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成本不到 Claude 四分之一，ChatGPT Astra 6.3 正式上线，20 美元 Plus 值不值实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>成本不到 Claude 四分之一，ChatGPT Astra 6.3 正式上线，20 美元 Plus 值不值实测</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-24</span><span>追踪·墨染</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0wGlywDk_KE" title="成本不到 Claude 四分之一，ChatGPT Astra 6.3 正式上线，20 美元 Plus 值不值实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0wGlywDk_KE" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>墨染实测12月11日发布的GPT-6.3 Astra：第三方总榜64分、只比6.2涨2分，仍落后榜一Claude Fable 5.2的65分，但单任务成本6.13美元不到榜一26.54美元的四分之一。全文转写稿在追踪空间id340。</p>
+<p>推送日期：2026-12-24 第 8 条</p>
+<h2>要点</h2>
+<ul>
+<li>总榜64分，比6.2涨2分</li>
+<li>单任务成本6.13美元，不到榜一四分之一</li>
+<li>20美元Plus值不值是核心问题</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4114 字</span></summary><div class="transcript"><p>哈喽大家好我是墨染12月11号的时候也就是我录制视频的前几个小时OpenAI 正式发布了新一代旗舰模型 GPT-6.3 Astra我现在屏幕上放的这个弹窗就是桌面客户端刚刚弹出来的提示这里也明确写到了在当前的套餐之中使用额度是上一代 GPT-6.2 Astra 的 3 倍而且 OpenAI 官方在推特上发了一条 1 分 53 秒的演示视频说画面里可以看到的一切全部都是由 GPT-6.3 Astra端到端做出来的这一条推文的查看量也已经超过了 900 万次</p><p>先把结论放在前面如果说只看第三方排行榜的综合得分的话其实 GPT-6.3 Astra 这一次的整体升级幅度不算非常大对比上一代只涨了 2 分甚至在总榜里都没有超过 Claude 排在第一的那个模型但是对于平时花 20 美元订阅ChatGPT Plus 的小伙伴们来说这一次的更新依然非常值得关注因为它的成本效率压下来了额度也翻到了 3 倍而且在几个具体能力上和 6.2 还是拉开了一个比较明显的差距</p><p>所以接下来我就先教大家如何在本地把模型刷出来再结合排行榜和官方演示把 6.3 和 6.2 真正进步的地方以及一个非常容易把额度烧干的开关一步一步和各位小伙伴们讲明白首先第一个问题也是很多小伙伴们第一时间可能会和我一样卡住的问题就是当你刚刚打开 ChatGPT 的时候模型列表里可能是看不到 GPT-6.3 Astra 的你看我现在这一个是目前可以看到 GPT 最新模型的如果说是之前的时候可能只能看到 6.2 6.3 还是看不到的这个时候你需要先做这么几件事情第一个就是先确定一下你的套餐范围因为 OpenAI 这一次其实是把GPT-6.3 Astra 开放给了 Plus Pro Business Enterprise 和 Edu 的付费用户其实整体上来说可以理解为全量开放了但是免费账号目前是用不了的所以要先看一下自己到底是不是免费账号如果是免费的话一般来说最新的也是用不到的而且第一批重点推送的位置是在 ChatGPT Work 桌面客户端和 Codex 里面如果说各位小伙伴们是付费会员的话打开桌面端仍然找不到我现在看到的这一个模型记得检查一下软件的更新因为有的时候 ChatGPT的更新是自动更新的它会弹出一个窗口问你是否需要更新点击更新之后它就会更新但是像这一次的话它并没有弹出那么这个时候我们就需要进入设置里面手动去更新一下版本然后就可以使用到最新的这一个模型了升级完重启软件就可以弹出刚才我屏幕上最开始显示的那个 3 倍额度的提示卡片在右下角的模型切换栏里就可以直接选中6.3 Astra 旁边还可以调节它的这一个推理深度还是和之前的 6.2 情况一样从轻度到 Max 一共有五个档位可以去选择</p><p>然后在理清楚如何找到入口之后接下来我们看一眼第三方权威的模型总榜评测网站然后大家可以看到目前总榜的排名排在第一位的仍然是Anthropic 的 Claude Fable 5.2 Max智能指数是 65 分排在第二名的就是我们今天要聊的 GPT-6.3 Astra Max智能指数是 64 分我们再往下看第三名是谷歌的 Gemini 4 Neon是 62 分第四名是 Gemini 4 Carbon 60 分第五名是 Claude Opus 5.5 59 分如果把上一代 GPT-6.2 Astra Max 拉进来对比的话它在这个榜单上的综合分数是 62 分也就是说从总分数这个数字来看6.3 Astra 从 62 分提到了 64 分整体的涨幅并不算非常大而且前面还有一个Claude Fable 5.2 比它高 1 分和后面的 Gemini 4 Neon 也就差了 2 分但是如果说我们把视线往右边再挪一下看一下它们的每任务成本我们就能看出来一个非常大的反差目前排在第一的 Claude Fable 5.2跑完单任务平均成本高达 26.54 美元耗时要 42 分钟Claude Opus 5.5 单任务也需要差不多 10 美元左右Gemini 4 Neon 是 6.44 美元而分数排在第二只比榜一低 1 分的 GPT-6.3 Astra 平均任务成本只需要 6.13 美元不到榜一的四分之一甚至比 Gemini 4 Neon 还要便宜一点</p><p>除了第三方的总榜OpenAI 自己也放了一张编程基准 Terminal-Bench 4.1 的对比图图中上面这一条实线就是 GPT-6.3 Astra下面的这条虚线是上一代的 6.2 Astra可以看到在同等的花费下6.3 的实线全程都是在 6.2 上面的最高分拉到了 67% 以上超过了一旁的 Gemini 4 Neon Claude Opus 5.5 和 Claude Fable 5.2官方给的测算是同样跑这些编程任务6.3 Astra 的预估成本只有 Opus 的三分之一当效率提升上来之后直接带来的好处有两个第一就是 API 的基础定价和 6.2 Astra 保持完全一样输出速度还快了 25%第二是 ChatGPT Plus Pro 和 Business 套餐里官方敢直接给出 6.2 时代的 3 倍使用额度对于每个月掏 20 美元的普通用户来说同样花一份钱能用上的主力旗舰模型次数直接多出了两倍这个体感我感觉是要比纯跑分那几个分数更加明显一些</p><p>聊到这里总分既然只涨了 2 分除了更便宜额度给得更多的 GPT-6.3 Astra 和上一代 6.2 相比实际使用起来到底进步在什么地方我目前放的是一个官方的演示视频真正和 6.2 拉开差距的地方主要有三个</p><p>首先第一个就是 GPT-6.3 Astra首次能够直接感知运动和声音大家可以看屏幕上官推放的这一段演示视频在 6.2 及以前的模型里面我们丢一段视频或者音频进去很多时候底层是先抽几张静态截图再把语音转成纯文字去拼凑理解这样很容易漏掉画面的连贯动作或者无法听出说话人的语气变化和画外音而 6.3 Astra 可以把视频帧和声音直接结合在一起原生理解可以把画面里正在发生的事情人物语气和背景声音对应起来官方也提到因为把视频帧统一打包处理了所以分析一段视频消耗的Token 其实是比以前更少了速度更快像我们平时做视频内容调动画或者分析长录屏素材的时候它在视频和动画的创建编辑上的进步会非常直观</p><p>第二个和 6.2 相比明显进步的地方就是前端代码和视觉设计的完成度大家可以看到官推演示的这一个案例这是一个可以实时调节尺寸换配色自动算价格的 3D 书架配置网页过去我们使用 6.2 写前端页面的时候其实经常出现的问题就是功能是可以跑通的但是布局间距和字体排版经常带着比较粗糙的模板感拿来用还需要自己花时间返工调节各种各样的样式而 6.3 Astra 在审美和排版细节上又提升了一个档次这样生成出来的网页和交互工具更接近成品平时我们做数据看板或者做个人工具网页的话将会省下非常多的微调时间</p><p>第三个进步也是 6.2 到 6.3 跨度最大的一项新功能叫做持久模式大家可以看到屏幕上这一张基准图上一代的 6.2 Astra 开到最高推理得分在 39% 左右升级到 6.3 Astra 最高推理一下子就跳到了 61%如果进一步打开这一个新的持久模式允许它连续跑最长 24 个小时得分就直接拉到了 77%这一个持久模式具体是如何干活的以前我们用模型基本上就是问一句它想几分钟给一个结果停下来之后我们再提意见开启持久模式之后我们在桌面端或者Codex 高级设置里面点开推理深度旁的那个无穷大符号就可以把一个非常复杂的需求直接交出去让它在后台自主规划调工具跑测试发现问题自己修改整个过程可以连续跑上几个小时甚至超过一天官方举了个例子在持久模式下6.3 Astra 可以自己给一段动画写一套定制的渲染器然后花上几个小时反复微调光照直到效果达标为止</p><p>不过这点我也需要给订阅 Plus 的小伙伴们提个醒官方在文档里写得非常清楚持久模式因为会持续进行大量的自主探索和试错消耗的 Token 非常多那在这种情况下如果平时只是日常查资料写脚本只需要改几行代码的话完全没有必要随手把那一个无穷大的开关打开留给真正需要整块搭建项目做复杂重构或者让它挂在后台跑长流程任务的时候我们再使用不然的话就算拿到 3 倍额度跑一到两个重任务也很快就把自己的额度跑光了</p><p>把上面这些信息合在一起看结合我们前两天刚刚聊过的 ChatGPT Dots 和 Claude Duet我给正在纠结 20 美元套餐的小伙伴们一个参考建议对于手里本来就有 ChatGPT Plus 的朋友们今天看完就可以直接把桌面客户端升级一下用上 GPT-6.3 Astra 相当于价格一分没涨白拿了 3 倍新旗舰的额度再结合本地桌面端直接挂载本地文件夹干活日常写代码做前端页面分析音视频素材绝对足够使用了如果各位小伙伴们每个月只打算留一份 20 美元预算的话在 ChatGPT Claude 和 Gemini 之间犹豫我个人看下来可以这样去分析如果非常看重单次推理的绝对上限而且平时自己就能搞定干净的住宅 IP 和防封环境那么 Claude 依然有它的优势如果主打低价上车看重谷歌全家桶和多模态生图那么 Gemini 性价比也是非常高的但如果希望账号省心少操心弹 KYC 和封号问题同时每天都要高频使用主力模型写代码做网页跑复杂任务这一次 GPT-6.3 Astra 把额度翻到 3 倍之后ChatGPT Plus 的综合实用度又回到了第一梯队</p><p>所以在视频的最后简单总结一下今天的要点第一就是付费用户如果现在看不到 GPT-6.3 Astra 的话记得先去升级 ChatGPT 桌面软件第二就是从排行榜的数字来看6.3 和 6.2 相比总分只涨了 2 分真正拉开差距的是成本降了下来额度翻到了 3 倍以及原生音视频前端设计和持久模式这三项实操升级第三就是持久模式虽然非常强但非常消耗额度日常轻任务使用标准档位就可以了如果遇到比较重的任务我们再去开启就可以了这是我个人的一个小建议仅供参考本期视频内容就这些谢谢大家</p></div></details>
+</article>
+<div class="pager"><a href="022-Wise-激活千万别找闲鱼同名代付-同名-本人-事后抽查流水直接冻结-全套大陆资料合规入金路径拆解.html">← Wise 激活千万别找闲鱼同名代付！同名 ≠ 本人，事后抽查</a><a href="024-Design-Like-a-Pro-in-10-Minutes-7-Principles-Explained.html">Design Like a Pro in 10 Minute →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

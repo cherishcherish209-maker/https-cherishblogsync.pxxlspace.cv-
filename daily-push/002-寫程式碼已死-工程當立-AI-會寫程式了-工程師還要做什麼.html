@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寫程式碼已死，工程當立：AI 會寫程式了，工程師還要做什麼？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>寫程式碼已死，工程當立：AI 會寫程式了，工程師還要做什麼？</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-26</span><span>追踪·科技兔</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/lgyqtUvdW6w" title="寫程式碼已死，工程當立：AI 會寫程式了，工程師還要做什麼？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=lgyqtUvdW6w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>科技兔借lauren隔8个月写的两篇文章，讨论AI会写程式后写程式的人该怎么办。核心转向是“写程式码已死、工程当立”：重点不再只是亲手写代码，而是把AI代理带好，并用《Factorio》从十字镐到工厂的比喻说明自动化后人依然有事可做。全文转写稿在追踪空间。</p>
+<p>推送日期：2026-12-26 第 9 条</p>
+<h2>要点</h2>
+<ul>
+<li>前提：够聪明的AI代理；开发者最怕技能退步</li>
+<li>更多人能做出东西，反而更爱写程式</li>
+<li>工程当立：把AI带好，AI是强化版的自己</li>
+<li>《Factorio》比喻：自动化后人一点没闲着</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4723 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（lgyqtUvdW6w.zh-Hant.json3），第1次尝试成功】</p><p>[00:00] 人寫程式的時代，已經結束了</p><p>[00:03] 這個是 Ryan Dahl 今年 1 月，在 X 上面講的</p><p>[00:06] Ryan Dahl 是 Node.js 的作者</p><p>[00:08] Node.js 是很多網站背後都在用的一套工具</p><p>[00:12] 這則貼文，到現在已經有 734 萬次的瀏覽</p><p>[00:16] 好，那麼如果寫程式的時代已經結束了</p><p>[00:19] 那麼那些靠寫程式吃飯的工程師，該怎麼辦呢？</p><p>[00:23] 有一位工程師，針對這個問題寫了兩篇文章</p><p>[00:26] 中間隔了 8 個月</p><p>[00:27] 作者叫做 lauren，在 X 上面有超過 50 萬人追蹤</p><p>[00:32] 現在在 SpaceXSI 做 Grok Bot</p><p>[00:36] React 官網的團隊頁面上面也有 lauren</p><p>[00:39] React 是很多網站拿來做畫面的工具</p><p>[00:42] 而且 lauren 大學念的是財務，寫程式是自學的</p><p>[00:46] 第一篇文章是今年 1 月寫的</p><p>[00:48] 標題叫做〈Coding is Dead, Long Live Engineering〉</p><p>[00:52] 寫程式已死，工程萬歲</p><p>[00:54] 第二篇是今年 9 月寫的</p><p>[00:56] 標題叫做〈Coding is dead, long live Coding〉</p><p>[01:00] 寫程式已死，寫程式萬歲</p><p>[01:02] 1 月那篇講的是做法，9 月那篇講的是心情</p><p>[01:06] 那我把這兩篇整理成一句話，就是</p><p>[01:09] 寫程式碼已死，工程當立</p><p>[01:12] 那這兩篇文章的原文連結我放在說明欄</p><p>[01:14] 提供給你參考</p><p>[01:15] 好，那我們先來看一下，寫程式碼已死</p><p>[01:18] 那麼到底死的是什麼呢？</p><p>[01:20] 先講一下什麼是寫程式</p><p>[01:22] 寫程式，就是用電腦看得懂的語言</p><p>[01:24] 一行一行地告訴電腦，要做什麼事情</p><p>[01:27] 以前工程師的工作</p><p>[01:28] 很大一部分就是在做這件事情</p><p>[01:31] 那麼現在，AI 也會寫了，而且寫得越來越好</p><p>[01:34] lauren 在 1 月那一篇的開頭，就直接講：對</p><p>[01:37] 寫程式已經死了</p><p>[01:39] 不過有一個前提</p><p>[01:40] 就是你要有辦法打造出足夠聰明的 AI 代理</p><p>[01:44] 也就是會自己動手做事的 AI</p><p>[01:46] 然後引用了 Ryan Dahl 的那一篇貼文</p><p>[01:49] Ryan Dahl 的意思是</p><p>[01:51] 對自認是軟體工程師的人來說</p><p>[01:53] 這件事情很讓人不安，但是它是真的</p><p>[01:57] 不是說工程師就沒事做了</p><p>[01:59] 而是自己動手寫程式碼，不再是工程師的工作</p><p>[02:02] 所以，死掉的</p><p>[02:03] 是「自己一行一行寫程式碼」這件事情</p><p>[02:07] 那這邊我補充一個數字</p><p>[02:08] Stack Overflow 是全世界工程師很常去的問答網站</p><p>[02:13] 它今年做了一份全球開發者的問卷調查</p><p>[02:16] 有在用 AI 寫程式工具的人裡面，73% 每天都在用</p><p>[02:21] 而每天都在用 AI 的人裡面，有 31%</p><p>[02:24] 一天用 4 個小時以上</p><p>[02:26] 好，那麼寫程式的人，現在的心情是怎麼樣呢？</p><p>[02:29] lauren 9 月那一篇</p><p>[02:31] 一開頭就是寫給正在難過的朋友，lauren 說</p><p>[02:34] 我懂你的心情</p><p>[02:36] lauren 是在高中的時候</p><p>[02:37] 發現了網頁上的「跑馬燈」</p><p>[02:39] 就是在網頁裡面加一個小小的標籤</p><p>[02:41] 文字就會從右邊一直跑到左邊</p><p>[02:44] 從那天開始，就停不下來了</p><p>[02:46] 一直在做東西、一直試，期待解決下一個問題</p><p>[02:50] 每一行程式，都會想很久</p><p>[02:52] 怎麼樣讓它更優雅、跑得更快，甚至更美</p><p>[02:55] 很多工程師現在難過的，就是這種感覺</p><p>[02:58] 只靠自己的雙手，把一個問題解決掉</p><p>[03:01] 好，那這邊我也補充一下</p><p>[03:03] 剛剛那份 Stack Overflow 的調查</p><p>[03:05] 有問大家會不會在工作或者是學校避免用 AI</p><p>[03:09] 最多人選的理由，是怕自己工作上的技能退步</p><p>[03:12] 或者是怕自己訓練出一個會取代自己的 AI</p><p>[03:16] 大概 17% 的人選了這個</p><p>[03:18] 接著，lauren 引用了 Thorsten Ball 的一句話</p><p>[03:21] Thorsten Ball 是 AI 寫程式工具 Amp 的共同創辦人</p><p>[03:26] 這句話是這樣子講的</p><p>[03:28] 「寫程式這門手藝，會消失</p><p>[03:30] 對，義大利還是有手工鞋匠</p><p>[03:32] 但是，看看你腳上的鞋。」</p><p>[03:34] 這句話的意思是：手工鞋還在</p><p>[03:36] 可是你我腳上穿的，幾乎都是工廠做的</p><p>[03:39] 寫程式這件事情也是一樣，還是會有人自己手寫</p><p>[03:43] 但是大部分的程式，以後會是 AI 寫的</p><p>[03:46] 不過，lauren 沒有停在難過這件事情上面</p><p>[03:49] 我們今天能夠享受 AI 帶來的好處</p><p>[03:51] 靠的是前面很多人，一點一點累積下來的知識</p><p>[03:55] 所以 lauren 說，不應該嘲笑那些正在難過的人</p><p>[03:59] 因為我們欠他們的</p><p>[04:01] 而且，寫程式雖然死了</p><p>[04:03] 但是它還活在 AI 模型裡面</p><p>[04:05] 也活在大家每天都在用的工具跟程式語言裡面</p><p>[04:09] 這個就是第二篇標題後半句的意思：寫程式萬歲</p><p>[04:13] 那 lauren 也認為，這是一個新的開始</p><p>[04:15] 以後會有更多人</p><p>[04:17] 可以體會到自己做出一個東西的快樂</p><p>[04:19] 新的一代會用平常講話的方式</p><p>[04:22] 把想做的東西講清楚</p><p>[04:23] 做得比人手寫的更快、更好</p><p>[04:26] 現在看起來可能還做不到，但是 lauren 相信會</p><p>[04:30] 那 lauren 自己，反而比以前更愛寫程式了</p><p>[04:33] 以前會被自己的能力限制住</p><p>[04:35] 現在只要找到對的提示詞、給對的資料</p><p>[04:38] 就能夠讓 AI 把腦袋裡面想的東西做出來</p><p>[04:41] 好，那麼寫程式碼死了</p><p>[04:43] 那麼接下來要立的「工程」，指的又是什麼呢？</p><p>[04:45] 這裡先講清楚，這裡的工程</p><p>[04:47] 不是指蓋房子、造橋的那種工程，而是軟體工程</p><p>[04:52] 簡單講，就是決定要做什麼東西、把東西組起來</p><p>[04:55] 上線之後，還要一直照顧它</p><p>[04:58] 寫程式碼，只是裡面的一部分</p><p>[05:00] 我們回到 1 月那一篇</p><p>[05:02] lauren 說，真正的問題，不是寫程式死了沒有</p><p>[05:05] 而是你有沒有辦法把 AI 帶好</p><p>[05:07] 讓它寫出好的程式</p><p>[05:09] lauren 的看法是，AI 模型已經夠強了</p><p>[05:11] 卡住的地方，不是模型本身，而是你</p><p>[05:14] 跟你給它的東西</p><p>[05:16] 像是規則、技能、背景資料</p><p>[05:18] 還有你下指令的方式</p><p>[05:20] 給對了資料</p><p>[05:21] AI 寫得比 lauren 自己還好、還更快</p><p>[05:24] 那 lauren 說親眼看過一個例子</p><p>[05:26] 一位很厲害的工程師</p><p>[05:28] 教 Claude 看懂一個很複雜的專案</p><p>[05:30] 最後用它解決了一個卡了一年多的 bug</p><p>[05:33] 也就是程式裡面的錯誤</p><p>[05:35] 所以 lauren 不把 AI 當成來取代自己的東西</p><p>[05:38] 而是當成強化版的自己跟同事</p><p>[05:41] 把這些年累積的經驗跟踩過的坑</p><p>[05:44] 變成規則跟技能，交給它</p><p>[05:46] 那 lauren 講得也很直接：到了 2026 年</p><p>[05:48] 用 AI 還做不出成果，這個是技能的問題</p><p>[05:51] 包括 lauren 自己在內</p><p>[05:53] 在 AI 出現之前就入行的工程師</p><p>[05:55] 都要學新的技能</p><p>[05:57] 技能可以慢慢學，但是第一步</p><p>[05:59] 也是最重要的一步，是先改變想法</p><p>[06:01] 這也是第一篇標題的意思</p><p>[06:03] 寫程式碼可能已經死了，但是工程</p><p>[06:06] 比以前更需要</p><p>[06:07] 好，那麼這個改變，要怎麼想像呢？</p><p>[06:09] lauren 用了一款遊戲來比喻</p><p>[06:11] 叫做《Factorio》</p><p>[06:13] 這是一款蓋工廠的遊戲</p><p>[06:14] lauren 說，以前的工程師，就像是拿著十字鎬</p><p>[06:17] 自己去挖鐵、挖銅、挖石頭</p><p>[06:20] 花很多力氣，一行一行地寫程式</p><p>[06:23] 一個一個把很複雜的機器組起來</p><p>[06:25] 而現在很多東西，就是靠這些機器在運轉的</p><p>[06:29] 那 AI，就像是遊戲裡面發明了自動化</p><p>[06:32] 你不用再自己拿十字鎬</p><p>[06:34] 可以蓋一台會幫你挖礦的機器</p><p>[06:36] 你也不用自己組機器</p><p>[06:38] 可以蓋一台「會做機器的機器」</p><p>[06:40] lauren 接著說，這個遊戲雖然目標是自動化</p><p>[06:43] 讓你什麼都不用自己做</p><p>[06:45] 但是玩家其實一點都沒閒著</p><p>[06:47] 你會一直改良、擴充你的工廠</p><p>[06:50] 讓它跑得更順、做得更大</p><p>[06:52] 你會開始蓋無人機、蓋鐵軌</p><p>[06:54] 甚至把火箭送到別的星球</p><p>[06:56] 在那邊蓋更多的機器人幫你做事</p><p>[06:59] 因為你不用再把時間花在挖礦這種細節上面</p><p>[07:02] 就可以開始想更大的問題</p><p>[07:04] 但是如果你管得不好</p><p>[07:05] 工廠就會效率很差、一直故障</p><p>[07:08] 你就得一直跑去修</p><p>[07:09] 那 lauren 說，這個就是軟體工程現在的樣子</p><p>[07:13] 問題只剩下一個：你要讓工廠長大</p><p>[07:16] 還是抱著你的十字鎬不放？</p><p>[07:18] 好，那最後呢，我們來整理一下</p><p>[07:20] 寫程式碼這件事情已經死了</p><p>[07:22] 自己一行一行寫程式碼時代，正在過去</p><p>[07:25] 很多人會感到難過，這個是真的</p><p>[07:27] 但是也不應該被嘲笑</p><p>[07:29] 工程當立</p><p>[07:30] 決定要做什麼、把 AI 帶好、讓工廠一直長大</p><p>[07:34] 這些事情，比以前更重要</p><p>[07:35] lauren 這兩篇文章的標題</p><p>[07:37] 合起來剛好就是這三句話：寫程式已死</p><p>[07:41] 寫程式萬歲，工程萬歲</p><p>[07:43] 我自己個人覺得</p><p>[07:44] 雖然這兩篇文章是寫給工程師看的</p><p>[07:47] 但是裡面那個問題，其實每個人都可以問問自己</p><p>[07:50] 在你的工作裡面，哪一些是十字鎬</p><p>[07:52] 哪一些是工廠？</p><p>[07:53] 好，那以上就是今天這支影片的內容</p><p>[07:55] 那如果你覺得今天這支影片對你有幫助</p><p>[07:57] 請幫我按讚、訂閱科技兔的頻道</p><p>[07:59] 那麼我們下支影片再見囉，掰掰！</p></div></details>
+</article>
+<div class="pager"><a href="001-沒登入網銀卻狂收驗證碼-簡訊響了不代表戶頭被打開.html">← 沒登入網銀卻狂收驗證碼？簡訊響了不代表戶頭被打開</a><a href="003-美國著名演員及導演克林-伊斯威特去世-享壽96歲-BBC-News-中文.html">美國著名演員及導演克林·伊斯威特去世 享壽96歲－ BBC  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

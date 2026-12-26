@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pythagoras Theorem Made Easy! Visual Proof &amp; Examples in 5 Minutes · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html" class=on>每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">每日 YouTube 推送</a></div>
+<article>
+<h1>Pythagoras Theorem Made Easy! Visual Proof &amp; Examples in 5 Minutes</h1>
+<div class="meta"><span class="tag">每日 YouTube 推送</span><span>2026-12-25</span><span>数学入门</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/C_KbzV9Zkh4" title="Pythagoras Theorem Made Easy! Visual Proof &amp; Examples in 5 Minutes" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=C_KbzV9Zkh4" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>破圈新领域数学入门：用彩色正方形和 3-4-5 三角形把勾股定理 a²+b²=c² 讲成看得见的图，含重排四块三角形的可视证明。还演示求斜边、梯子靠墙问题和判断三边能否构成直角三角形，约 5 分钟。</p>
+<p>推送日期：2026-12-25 第 7 条</p>
+<h2>要点</h2>
+<ul>
+<li>斜边识别与 a²+b²=c² 的含义</li>
+<li>3-4-5 三角形上的正方形图示</li>
+<li>重排四块三角形的证明</li>
+<li>梯子靠墙与直角判定例题</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4556 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（C_KbzV9Zkh4.en-orig.json3），第1次尝试成功】</p><p>[00:00] Can a picture help you understand</p><p>[00:02] Pythagoras theorem?</p><p>[00:04] These three squares reveal an amazing</p><p>[00:06] connection. First, find the right angle.</p><p>[00:10] This little square marks [music] 90°,</p><p>[00:13] just like the corner of a book. Label</p><p>[00:16] the two legs A and B. Label the</p><p>[00:19] hypotenuse C. The legs meet at the right</p><p>[00:23] angle.</p><p>[00:25] The side opposite the right angle is the</p><p>[00:27] hypotenuse. It is always the longest</p><p>[00:30] side of a right triangle. [music]</p><p>[00:32] Now build a square on each side. Each</p><p>[00:35] square&#x27;s side length matches the</p><p>[00:37] triangle side beneath it.</p><p>[00:40] A square&#x27;s area is side.</p><p>[00:44] So a * a is written a squ.</p><p>[00:48] Pythagoras theorem says the two [music]</p><p>[00:51] smaller square areas add up to the</p><p>[00:53] square area on the hypotenuse.</p><p>[00:57] Let&#x27;s see this with a triangle whose</p><p>[00:59] sides measure three, four, and five</p><p>[01:02] units.</p><p>[01:04] The square [music] on the three unit</p><p>[01:05] side has three rows of three tiles. Its</p><p>[01:09] area is nine square units.</p><p>[01:12] The square on the 4unit side has four</p><p>[01:15] rows of four tiles. Its area is 16</p><p>[01:18] square units.</p><p>[01:20] The square on the 5 unit hypotenuse has</p><p>[01:23] 25 tiles. Now compare that with our two</p><p>[01:26] smaller squares. Nine blue tiles plus 16</p><p>[01:30] green tiles fill 25 spaces. The two</p><p>[01:32] smaller areas nets equal the larger</p><p>[01:35] area. Notice [music] 3 + 4 does not</p><p>[01:38] equal 5. We add the squared lengths</p><p>[01:41] [music] which represent areas.</p><p>[01:44] Here is the picture written in</p><p>[01:46] mathematics.</p><p>[01:47] 3^ 2 + 4^ 2 = 5^2. For a visual proof,</p><p>[01:53] place four identical right triangles</p><p>[01:55] inside a larger square. Their</p><p>[01:57] hypotenuses enclose a square. Each side</p><p>[02:01] of the middle square is a hypotenuse C.</p><p>[02:04] That makes its area C^ squ. Rearrange</p><p>[02:08] those same four triangles. Now the</p><p>[02:10] uncovered spaces are two squares with</p><p>[02:13] areas A squ and B squ. Same outer area,</p><p>[02:17] same four triangles removed. The</p><p>[02:19] leftover areas must match. That proves</p><p>[02:22] our theorem.</p><p>[02:24] Now use the theorem. A right triangle</p><p>[02:27] has legs of 6 and 8 cm. How long is it</p><p>[02:30] hypotenuse?</p><p>[02:32] Start with the formula. Substitute 6 and</p><p>[02:34] 8 for the legs. C^2 = 6^2 + 8 2. 6^2 is</p><p>[02:40] 36. [music] 8^2 is 64. Add them and C ^2</p><p>[02:46] = 100. We need C, not C squ. Take the</p><p>[02:51] positive square root. The hypotenuse is</p><p>[02:54] 10 cm.</p><p>[02:56] Check your answer. 10 is longer than</p><p>[02:59] both legs and 36 + 64 = 100.</p><p>[03:04] Check your answer. 10 is longer than</p><p>[03:07] both legs and 36 + 64 = 100.</p><p>[03:12] A 5 m ladder rests against a wall. Its</p><p>[03:16] foot is 3 m away. How high does it</p><p>[03:19] reach?</p><p>[03:20] A 5 m ladder rests against a wall. Its</p><p>[03:24] foot is 3 m away. How high does it</p><p>[03:27] reach? The ladder is opposite the right</p><p>[03:29] angle, so it is the hypotenuse.</p><p>[03:32] Height 2 + 3 2 = 5^ 2. To find a missing</p><p>[03:36] leg, subtract the known leg square from</p><p>[03:39] the hypotenuse square. 25 - 9 = 16. Turn</p><p>[03:44] the triangle any way you like. The</p><p>[03:46] theorem still works. Always locate the</p><p>[03:48] right angle and its opposite side.</p><p>[03:52] This formula applies to right angle</p><p>[03:54] triangles. [music] Do not use it blindly</p><p>[03:57] for a triangle without a right angle.</p><p>[04:00] This formula applies to right angle</p><p>[04:02] triangles. [music]</p><p>[04:03] Do not use it blindly for a triangle</p><p>[04:05] without a right angle. We can also test</p><p>[04:08] side lengths. Would 5, 12, and 13 cm</p><p>[04:12] make a right triangle? Check the longest</p><p>[04:14] side. 25 + 144 equals 169.</p><p>[04:20] &gt;&gt; 13 squared.</p><p>[04:21] &gt;&gt; Yes, these lengths form a right</p><p>[04:23] triangle.</p><p>[04:24] Your turn. The legs are 9 and 12 cm.</p><p>[04:28] Find the hypotenuse. Pause the video and</p><p>[04:30] work it out. Use matching units for all</p><p>[04:33] sides. Square areas use square cm, but</p><p>[04:36] your final side length is measured in</p><p>[04:38] cm. Identify the hypotenuse. Substitute</p><p>[04:42] the known lengths. Calculate the</p><p>[04:44] squares. Then take the square root to</p><p>[04:46] find the missing length. Remember the</p><p>[04:49] picture. Two squares on the legs</p><p>[04:51] together equal the square on the</p><p>[04:52] hypotenuse. That is Pythagoras theorem.</p><p>[04:55] Final challenge. Legs 8 and 15 cm. What</p><p>[04:59] is the hypotenuse? Comment your answer</p><p>[05:01] and subscribe to LJ classes.</p><p>[05:04] Did you enjoy this video? Then like,</p><p>[05:07] share, subscribe and comment on this</p><p>[05:09] video.</p><p>[05:11] &gt;&gt; [music]</p></div></details>
+</article>
+<div class="pager"><a href="013-1萬個熱門AI插件中毒-Meta-Muse-怎麼擋.html">← 1萬個熱門AI插件中毒！Meta Muse 怎麼擋？</a><a href="015-Diet-vs-Exercise-vs-Sleep-What-Matters-Most-for-Mental-Fitne.html">Diet vs. Exercise vs. Sleep: W →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
