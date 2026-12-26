@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Vids 是什麼？怎麼用？免費做影片教學，中文能用到哪裡？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Google Vids 是什麼？怎麼用？免費做影片教學，中文能用到哪裡？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·科技兔</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/gg0X2V3dpIA" title="Google Vids 是什麼？怎麼用？免費做影片教學，中文能用到哪裡？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=gg0X2V3dpIA" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>科技兔这支影片围绕 Google Vids 展开，介绍它是什么、怎么用，并以免费制作影片为教学主线。视频还会探讨中文在其中的可用程度，帮助观众判断它是否适合中文影片制作需求。</p>
+<h2>要点</h2>
+<ul>
+<li>主题：Google Vids 是什么、如何使用</li>
+<li>教学重点：用 Google Vids 免费制作影片的方法</li>
+<li>关注问题：中文能用到哪里、支持到什么程度</li>
+<li>简介未列出具体功能、操作步骤或结论，细节需观看正片确认</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">2972 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（gg0X2V3dpIA.en-orig.json3），第1次尝试成功】</p><p>[00:00] Have you ever thought about making an</p><p>[00:01] introductory video for your small</p><p>[00:03] business, or turning an event or a trip</p><p>[00:05] into a video, but you don&#x27;t know how to</p><p>[00:07] edit and don&#x27;t want to record the</p><p>[00:08] voiceover yourself? Google has a free</p><p>[00:10] tool called Google Vids. It works like</p><p>[00:13] making a presentation; you arrange the</p><p>[00:14] visuals page by page, paste your script</p><p>[00:16] , and the AI can read the narration and</p><p>[00:18] add subtitles for you. However, there is</p><p>[00:20] one thing you should know first: several</p><p>[00:22] of its most powerful AI features</p><p>[00:23] currently do not support Chinese. So,</p><p>[00:25] does Google Vids cost money? You can use</p><p>[00:28] it for free with a standard Google</p><p>[00:30] account. Editing, recording, templates,</p><p>[00:32] and the images, videos, and music in the</p><p>[00:34] stock library are all free. Next are the</p><p>[00:36] subtitles, which are generated in one</p><p>[00:38] click, and they are in Traditional</p><p>[00:39] Chinese. But if you look closely at my</p><p>[00:41] script, it says &quot;Dadaocheng,&quot; but the</p><p>[00:43] subtitles became &quot;Da-Dao-Cheng,&quot;&quot;Yinge&quot;</p><p>[00:45] became &quot;Yin-Ge,&quot; and &quot;chuyu&quot;(New Year&#x27;s</p><p>[00:46] Eve dinner) became &quot;kitchen waste.&quot; In</p><p>[00:48] another one I made, even &quot;historic site</p><p>[00:50] &quot; was mistyped as &quot;old ruins.&quot; These</p><p>[00:52] typos show that the subtitles aren&#x27;t</p><p>[00:54] taken directly from your script; the AI</p><p>[00:56] listens to the narration again and</p><p>[00:57] transcribes it from scratch. So, after</p><p>[00:59] you&#x27;re done, you must open the</p><p>[01:01] transcript and correct it word by word.</p><p>[01:03] Now, moving on to the feature most</p><p>[01:04] people want to use: typing a paragraph</p><p>[01:06] and letting the AI plan out the whole</p><p>[01:08] video for you. In Vids, this is called &quot;</p><p>[01:10] Help me create.&quot; But if your Google</p><p>[01:12] account is set to Chinese, you won&#x27;t</p><p>[01:14] find this feature when you open a file.</p><p>[01:16] The official help page states it only</p><p>[01:17] supports English, so you have to change</p><p>[01:19] your Google account language to English</p><p>[01:21] to use it. So, I first tried typing in</p><p>[01:23] Chinese: &quot;Help me make a one-minute</p><p>[01:24] video introducing how to spend two days</p><p>[01:26] and one night in Tainan for first-time</p><p>[01:28] visitors.&quot; As a result, it told me</p><p>[01:29] directly that this language is not</p><p>[01:31] supported. So I tried another method:</p><p>[01:32] write the prompt in English, and at the</p><p>[01:34] end, add a sentence saying that all</p><p>[01:36] on-screen text and the narration should</p><p>[01:37] be in Traditional Chinese. And this time</p><p>[01:39] , it worked. If you are working in</p><p>[01:41] Chinese, the most practical approach</p><p>[01:43] right now is to pick the visuals</p><p>[01:44] yourself or use Chinese prompts to</p><p>[01:45] generate AI short clips. Leave the</p><p>[01:47] narration and subtitles to the AI, then</p><p>[01:49] double-check the subtitles yourself. As</p><p>[01:50] for the voice, it&#x27;s better to just</p><p>[01:52] record it yourself.</p></div></details>
+</article>
+<div class="pager"><a href="335-Grok-Bot-just-got-10X-better.html">← Grok Bot just got 10X better</a><a href="337-鐵捲門遙控器偷錄訊號為何打不開.html">鐵捲門遙控器偷錄訊號為何打不開？ →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

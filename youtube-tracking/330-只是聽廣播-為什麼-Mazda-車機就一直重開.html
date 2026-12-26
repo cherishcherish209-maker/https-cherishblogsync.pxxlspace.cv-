@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>只是聽廣播，為什麼 Mazda 車機就一直重開？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>只是聽廣播，為什麼 Mazda 車機就一直重開？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Gq7DcFlScxw" title="只是聽廣播，為什麼 Mazda 車機就一直重開？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Gq7DcFlScxw" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>2022年初，美国西雅图多位Mazda车主听公共广播后，车机反复黑屏重启，导航、蓝牙甚至倒车影像失效，却仍持续传来同一台广播的声音。本集《电学鬼故事》从KUOW 94.9 FM的多起案例与“5G广播”更正谈起，拆解HD Radio如何同时传送声音与台标图片、缺少副档名的图档会造成什么解析异常，并对照Mazda原厂服务通报SA-005/22的两版修订与通讯主机（CMU）更换后续。</p>
+<h2>要点</h2>
+<ul>
+<li>故障现象：屏幕无预警黑屏重启、Mazda标志反复出现，导航、蓝牙和倒车影像失效，想换台也换不掉</li>
+<li>案例源头：西雅图KUOW 94.9 FM公共广播，以及视频对“改用5G广播”说法的关键更正</li>
+<li>技术拆解：HD Radio传送台标图片的原理，缺少副档名的图档为何可能让整台车机当机</li>
+<li>后续谜团与处理：换台成功却隔天复发、倒车画面冻结，以及原厂通报SA-005/22与更换通讯主机（CMU）</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4548 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（Gq7DcFlScxw.zh-TW.json3），第1次尝试成功】</p><p>[00:00] 現在時間，早上八點。</p><p>[00:02] 先來看看今天的路況，往市區的車流從……</p><p>[00:05] 螢幕黑了。馬自達的標誌亮起來，</p><p>[00:08] 才剛看到選單，又黑了。你伸手轉一下音量，</p><p>[00:11] 廣播還有聲音。想換台，換不掉。</p><p>[00:14] 我是小東老師。你開車去保養廠，跟師傅說，</p><p>[00:17] 車上那台螢幕一直重開。你話還沒講完，</p><p>[00:20] 他就問你：「你有沒有聽公共廣播？」</p><p>[00:23] 西雅圖有位車主叫傑伊，他真的就碰上這件事。</p><p>[00:27] 更麻煩的是，他打到倒車檔，</p><p>[00:29] 螢幕上也看不到車子後面的畫面了。</p><p>[00:32] 我如果是傑伊，大概會先愣一下。</p><p>[00:34] 我來修倒車影像，你問我平常聽哪一台，</p><p>[00:37] 這兩件事怎麼會扯在一起？</p><p>[00:47] 二〇二二年初，西雅圖有家公共電台，</p><p>[00:50] 接到一些聽眾的反映。這些人很常聽他們</p><p>[00:54] 家的節目，現在可好了，想聽別台都不行。</p><p>[00:57] 其中一個人叫史考特。</p><p>[00:59] 他買完菜回到車上，看到螢幕上的選項一直跳。</p><p>[01:03] 他試著重開車機，還是沒用。</p><p>[01:06] 車上還聽得到節目。音量轉大聲、</p><p>[01:08] 小聲，都有反應。可是他打不開導航。</p><p>[01:11] 想把手機連上藍牙，也連不上。</p><p>[01:14] 我覺得他有一句話很好玩。</p><p>[01:16] 他的意思是，幸好他本來就愛聽這個台。</p><p>[01:19] 他聽的就是西雅圖的九十四點九。</p><p>[01:22] 你看畫面上這幾個英文字母，</p><p>[01:24] 這是那家電台的呼號。後來連電台自己的記</p><p>[01:27] 者都跑去問保養廠，有沒有人打電話來反映。</p><p>[01:31] 當地三家馬自達經銷商的維修主管都說，</p><p>[01:34] 最近光是這件事，就接了好多通電話。難怪傑</p><p>[01:38] 伊話還沒說完，師傅就問他聽不聽公共廣播。</p><p>[01:42] 不過，這幾輛車的毛病還不太一樣。</p><p>[01:44] 有的人卡在同一台，有的人連廣播都沒得聽。</p><p>[01:48] 要是你接到的電話，一通說藍牙不能用，</p><p>[01:51] 另一通說倒車沒畫面，</p><p>[01:53] 很難想到要追問他們，出事之前都在聽什麼。</p><p>[01:57] 史蒂芬妮平常倒是比較常聽別台。那天她從</p><p>[02:00] 朋友家開車回去，聽的就是西雅圖這家電台。</p><p>[02:03] 結果車機不停重開，連用車機打電話都沒辦法。</p><p>[02:07] 她把車開去檢查。她說，有人跟她解釋，</p><p>[02:11] 可能是電台改用手機上網的那個 5G 了。</p><p>[02:16] 這個說法還真的寫進了電台自己的報導。可是</p><p>[02:19] 你把那篇報導拉到最下面，會看到一小段更正。</p><p>[02:22] 電台澄清，5G 是行動通訊的標準。</p><p>[02:25] 他們沒有把無線廣播改成用 5G 來播。</p><p>[02:29] 你下班的時候，用手機點開電台的網頁來聽，</p><p>[02:32] 跟你打開車上的收音機，差別就在這裡。</p><p>[02:36] 我們拿同一段路況來試試。</p><p>[02:38] 左邊這支手機，沒連 Wi-Fi，</p><p>[02:41] 用的是行動上網。右邊這台收音機，</p><p>[02:43] 拉出天線，直接收電台發射的訊號。</p><p>[02:46] 把手機的行動數據關掉，</p><p>[02:48] 等它把剛才存的那一小段播完，左邊就沒得聽了。</p><p>[02:52] 右邊的收音機還在播路況。</p><p>[02:54] 兩邊都在講哪一條路塞車，</p><p>[02:56] 聲音到你耳朵之前，走的路可不一樣。</p><p>[02:59] 可是我去看馬自達的回覆，</p><p>[03:01] 有一個地方，我一開始還以為看錯了。</p><p>[03:03] 講的是收音機，怎麼會提到一個圖片檔？</p><p>[03:06] 你想一下，車上在播歌的時候，</p><p>[03:09] 有的車會顯示歌名，旁邊還有一張專輯封面。</p><p>[03:13] 這張圖不見得是從手機傳過去的。</p><p>[03:16] 西雅圖這家電台，除了播一般的調頻廣播，也用</p><p>[03:19] 一套叫做 HD Radio 的數位廣播系統。</p><p>[03:22] 像這樣播主頻道，同一個節目，</p><p>[03:24] 電台會同時送出類比跟數位兩份聲音。</p><p>[03:28] 假設主持人正在報路況，說「交流道前面，</p><p>[03:31] 車子排到橋上了」。你開到數位訊號比較弱</p><p>[03:34] 的地方，有些收音機就會切回類比那一邊。</p><p>[03:38] 假設切回去的時候，類比那邊慢了一拍，你可</p><p>[03:42] 能剛聽完「交流道」，又聽到一次「交流道」。</p><p>[03:46] 所以電台得把兩邊的聲音對好。</p><p>[03:49] 這跟車機重開是兩回事。</p><p>[03:51] 現在把聲音關小。你看右邊這塊螢幕，歌名換了，</p><p>[03:56] 封面也跟著換。因為電台在送數位聲音的時候，</p><p>[04:00] 還可以另外送文字跟圖片。</p><p>[04:02] 車上的設備有支援，才能把圖顯示出來。</p><p>[04:06] 剛才那段路況沒在放歌，當然也就沒有專輯封面。</p><p>[04:10] 這時候，螢幕上還是可以顯示一張圖。你看，</p><p>[04:13] 原本放專輯封面的地方，現在換成了電台的台標。</p><p>[04:18] 我們坐在車裡，說我在聽廣播。</p><p>[04:20] 其實你耳朵聽到的是路況，眼睛看到的是台標。</p><p>[04:24] 你就算一路都沒看那塊螢幕，</p><p>車機一樣得處理那張圖。</p><p>[04:29] 馬自達北美分公司說，當年一月底，</p><p>[04:32] 西雅圖地區有家電台，送出的圖片檔少了副檔名。</p><p>[04:36] 部分馬自達用的軟體版本比較舊，</p><p>[04:38] 收到這種檔案就出了問題。</p><p>[04:40] 來，這是停車場的繳費收據。</p><p>[04:43] 假設你拍了張照片，存到電腦裡，</p><p>[04:45] 取名叫「停車費」。你看，檔名裡有個點。</p><p>[04:49] 這裡的副檔名，就是點後面的 jpg。</p><p>[04:52] 我把照片複製一份，第二份只改檔名，</p><p>[04:55] 把最後那個點跟後面的字母一起拿掉。</p><p>[04:59] 右邊這份現在只剩「停車費」三個字。光看名字，</p><p>[05:03] 說它是照片、是記帳的表格，都有可能。</p><p>[05:07] 假設看照片的程式認得裡面的內容，</p><p>[05:09] 就算沒有副檔名，也能打開右邊這份。</p><p>[05:12] 收據上停了多久、收了多少錢，都還在。</p><p>[05:16] 可是你直接在檔案上點兩下，</p><p>[05:18] 電腦可能會要你自己挑，要用哪個程式開。</p><p>[05:21] 還有一種情況，很容易搞混。</p><p>[05:23] 有時候，檔名明明有副檔名，電腦卻沒顯示出來。</p><p>[05:27] 你把顯示副檔名勾起來，左邊那份就看得到了。</p><p>[05:30] 右邊這份，怎麼勾都不會有。</p><p>[05:34] 我又去看了電台的說法。</p><p>[05:35] 他們負責營運的主管跟記者說，</p><p>[05:37] 他們提供的圖片只有一種，就是自己的台標。</p><p>[05:41] 所以最有可能跟這件事有關的，</p><p>[05:43] 就是收音機畫面上那張小小的台標。</p><p>[05:46] 不過，剛才那張停車費收據是我舉的例子。</p><p>[05:49] 我沒拿到電台當天送出去的原始檔案。</p><p>[05:52] 如果換成我來寫看照片的程式，</p><p>[05:55] 碰到一張照片打不開，我會先跳過去。</p><p>[05:58] 總不能為了這一張，整本相簿都不讓人看了。</p><p>[06:01] 車上也一樣，台標顯示不出來，空著就好。</p><p>[06:05] 偏偏史考特跟傑伊連導航都不能用了。</p><p>[06:08] 馬自達講了什麼樣的圖檔會出問題，</p><p>[06:11] 卻沒在那份回覆裡說明，</p><p>[06:13] 車機到底在哪一步出了錯，為什麼開了又重開。</p><p>[06:17] 這時候，要是傑伊跟師傅說「我的倒車鏡頭壞</p><p>[06:21] 了」，跟他說「我打了倒車檔，螢幕沒畫面」，</p><p>[06:24] 其實有差。他能確定的是沒看到畫面。</p><p>[06:27] 到底是鏡頭拍不到，還是拍到了，</p><p>[06:30] 車機沒顯示出來，光憑這一點還分不出來。</p><p>[06:33] 還有一位車主，他倒是換台成功了。</p><p>[06:36] 怎麼換的，得從一張不該出現的倒車畫面講起。</p><p>[06:40] 這位車主叫東尼。他聽廣播聽到一半，</p><p>[06:44] 車機開始重開。他原本以為熄火再發動就好，</p><p>[06:47] 結果沒用。有一次，明明車還在往前開，</p><p>[06:51] 螢幕上卻出現倒車的畫面，而且整張停在那裡。</p><p>[06:55] 過了一會兒，畫面恢復正常。</p><p>[06:57] 他趕快換台，還以為車子自己好了。</p><p>[07:00] 隔天一發動，車機又開始重開了。</p><p>[07:03] 我看到這裡，最想知道的就是，</p><p>[07:05] 車機重新開機的時候，會不會又去讀昨天那張圖？</p><p>[07:08] 東尼說的是他看到什麼。光看螢幕，</p><p>[07:11] 我們可沒辦法知道車機裡頭還留了什麼。</p><p>[07:14] 假如東尼當時開去保養廠，師傅一試，轉得動啊。</p><p>[07:18] 這種故障就很難查。所以我會把「昨天換得了台，</p><p>[07:23] 今天發動又重開」這一段，一起講給師傅聽。</p><p>[07:27] 我找到了馬自達給維修技師的通知。</p><p>[07:30] 你看這一行，連地點都寫了上去，</p><p>[07:33] 西雅圖和附近一帶。你要是住在台灣，</p><p>[07:36] 光看車型跟人家一樣，先別急著對號入座。</p><p>[07:40] 二月那份通知說，馬自達還在找解決的辦法。</p><p>[07:43] 五月那版又寫到，車機一直重開，</p><p>[07:46] 技師根本沒辦法繼續查下去。</p><p>[07:48] 你想想，假設你跟師傅說，藍牙連不上。</p><p>[07:52] 他想進設定裡看看，手還沒按到藍牙，</p><p>[07:55] 畫面又回到開機的標誌。</p><p>[07:57] 這下連要查的那一頁都進不去。</p><p>[08:01] 新版通知裡，原廠要技師先確認故障情形，</p><p>[08:04] 再換掉車上的通訊主機，換完還得確認</p><p>[08:07] 問題解決了。車主眼前一直閃的是螢幕，</p><p>[08:10] 原廠指定要換的卻是主機。</p><p>[08:13] 其實東尼沒等到五月。二月，記者就聯絡上他了。</p><p>[08:16] 那時候他人正在保養廠裡等。後來他說，</p><p>[08:20] 這次換主機花了大概一個半鐘頭，錢是車廠出的。</p><p>[08:24] 巧的是，史蒂芬妮那天也傳訊息給記者。</p><p>[08:27] 她的車就在同一家店裡。記者問她，修好以後，</p><p>[08:30] 再轉回去聽會不會擔心。她有信心這次能修好，</p><p>[08:34] 還很期待以後能多挑幾台來聽。</p><p>[08:37] 東尼就不大一樣了。</p><p>[08:38] 還沒送修，他就趁著那次能換台的時候，</p><p>[08:41] 轉去聽經典搖滾了。記者再問起公共廣播，</p><p>[08:44] 他說，要轉回去聽，還真有點怕。</p><p>[08:47] 所以你去修倒車影像，師傅才會問你聽哪一台。</p><p>[08:51] 廣播除了聲音，還能送圖片。</p><p>[08:53] 馬自達說，有些車機的軟體比較舊，</p><p>[08:56] 收到沒副檔名的圖就出了問題。</p><p>[08:59] 至於車機為什麼會一再重開，這份回覆沒說。</p></div></details>
+</article>
+<div class="pager"><a href="329-冰島罕見出現兩隻北極熊-搜尋數小時後遭射殺-BBC-News-中文.html">← 冰島罕見出現兩隻北極熊 搜尋數小時後遭射殺－ BBC New</a><a href="331-AI教學-Claude-3D-Builds-完整攻略-給我13分鐘-讓你完整搞懂-Claude-3D-Builds-是什.html">【AI教學】Claude 3D Builds 完整攻略：給我 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
