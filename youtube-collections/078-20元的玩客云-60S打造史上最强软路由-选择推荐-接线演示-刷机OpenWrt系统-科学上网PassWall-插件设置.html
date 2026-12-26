@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>“20元的玩客云，60S打造史上最强软路由；选择推荐+接线演示+刷机OpenWrt系统+科学上网PassWall 插件设置+本地网络设置  实现真全局科学上网 ， 新手入门到精通管家式全教程。 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>“20元的玩客云，60S打造史上最强软路由；选择推荐+接线演示+刷机OpenWrt系统+科学上网PassWall 插件设置+本地网络设置  实现真全局科学上网 ， 新手入门到精通管家式全教程。</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2025-05-16</span><span>节点/代理/IP</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/HcMsxwDvJKc" title="“20元的玩客云，60S打造史上最强软路由；选择推荐+接线演示+刷机OpenWrt系统+科学上网PassWall 插件设置+本地网络设置  实现真全局科学上网 ， 新手入门到精通管家式全教程。" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=HcMsxwDvJKc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期教程演示如何用标题所称20元的玩客云打造软路由，涵盖设备选择推荐、接线演示、刷机OpenWrt系统，以及PassWall插件和本地网络设置，目标是实现真全局科学上网。视频定位为面向新手、从入门到精通的完整教程，简介还提供了博客、本期固件下载和自制OpenWrt固件教程链接。</p>
+<p>频道：工具大师i（）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>硬件与接线：以玩客云为基础打造软路由，包含选择推荐与接线演示</li>
+<li>系统刷机：讲解刷入OpenWrt系统，简介附有本期固件下载链接</li>
+<li>插件与网络设置：涵盖PassWall插件设置和本地网络设置</li>
+<li>教程定位：主打新手入门到精通的管家式全流程讲解</li>
+<li>延伸资源与推广：简介包含自制OpenWrt固件教程，以及机场和iOS科学上网软件等推广链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7339 字</span></summary><div class="transcript"><p>【来源：本地转写 faster-whisper small（语言zh，未校对）】</p><p>[00:00] 大家好 我是工具大师</p><p>[00:01] 要说打造一个超强的软路由系统</p><p>[00:04] 最低要花多少成本呢?</p><p>[00:05] 答案是20元</p><p>[00:06] 本期工具大师教大家</p><p>[00:08] 用二次元成本的一个</p><p>[00:10] 玩客云安装OpenWRT的一个系统</p><p>[00:13] 打造最强的一个系统</p><p>[00:15] 一个软路由实现科学上网来实现无限翻墙</p><p>[00:19] 接下来跟大家从电脑端演示一下</p><p>[00:21] 首先我们来到工具大师的博客</p><p>[00:24] 然后给大家说一下这个什么是玩客云</p><p>[00:27] 玩客云的话是这个旗下的一个</p><p>[00:30] 网新科技很早之前面向个人用户推销的一个共享计算器的一个智能硬件</p><p>[00:36] 现在的话 在二组平台的话 摩渔的价值在25到30元左右 最低的话也能卖到20元</p><p>[00:44] 然后呢 他是</p><p>[00:45] 搭载了一个四核处理器和一级的内存</p><p>[00:47] 配置还是非常不错的</p><p>[00:50] 机身的话采用了一个牵制网口</p><p>[00:52] 还有USB的一个接口</p><p>[00:55] 它的外壳还有被动散热设计的很不错</p><p>[00:58] 可以24小时的运行</p><p>[01:00] 大家可以看到</p><p>[01:01] 它这样一个网可运的图片</p><p>[01:04] 还是做的一个非常大的</p><p>[01:06] 就是你不管说它的壳体</p><p>[01:08] 还是一个正面的背面的</p><p>[01:10] 所以说它保证了它的性能</p><p>[01:13] 还有散热</p><p>[01:14] 那么</p><p>[01:15] 这个玩客云的话是能干什么的 首先呢 它可以这个安装这个openwrt的一个系统作为这个旁路由来去使用啊</p><p>[01:24] 然后呢优化这个家庭的一个网络啊 安装了openwrt你就成了一个软路由啊 第二个的话它可以刷入这个ARNB还有这个HiNAS的一个系统啊作为一个听量的NAS</p><p>[01:36] 还有它可以当一个电视盒子来去使用啊 来去观看直播还有视频啊 本期的视频呢就是以玩客云</p><p>[01:45] 作为这个庞陆游来去刷这个Openwrt的一个系统</p><p>[01:49] 实现这个科学上网</p><p>[01:51] 为了让很多的新手小伙伴了解什么是庞陆游啊以及他的一个运行原理工具大师呢给大家</p><p>[01:58] 这个做了这一个图啊首先呢你的宽带进来之后呢</p><p>[02:02] 你首先的话接入光猫</p><p>[02:04] 然后光猫的话呢你的这个万口的话是接入这个无线路由器</p><p>[02:10] 这个无线路由器的话就是你的这个家庭路由器比如呢工具大师</p><p>[02:13] 使用到是一个</p><p>[02:15] 小米的一个路由器</p><p>[02:16] 正常的情况下</p><p>[02:18] 如果说你没有旁路由</p><p>[02:20] 那么你的一个电脑的话</p><p>[02:22] 他会直接连接你的无线路由器</p><p>[02:25] 这个是宽带连接到你的无线路由器</p><p>[02:28] 然后你的手机也是连接了你的无线路由器</p><p>[02:33] 那么什么是旁路由呢</p><p>[02:34] 就是我们在无线路由器这个地方</p><p>[02:38] 外边接一个路由</p><p>[02:40] 比如这个旁路由的话</p><p>[02:42] 以本器为例</p><p>[02:43] 玩客云作为一个</p><p>[02:45] 旁路游啊</p><p>[02:46] 然后你这个旁路游的话</p><p>[02:47] 接跟网线啊</p><p>[02:49] 到这个我们这个无线路游器的一个这个烂口啊</p><p>[02:53] 这样的话呢</p><p>[02:54] 你就可以通过电脑啊</p><p>[02:57] 一些设置的一个方法啊</p><p>[02:59] 然后呢</p><p>[03:00] 直接去访问你的旁路游了啊</p><p>[03:02] 这相当于也是给你的这个无线路游器</p><p>[03:05] 减轻的一个负担啊</p><p>[03:07] 这个优化了一个网络的一个结构啊</p><p>[03:09] 这样就是一个旁路游的一个系统啊</p><p>[03:11] 也是比较严谨一该</p><p>[03:15] 给大家说一下 购买推荐 现在的话 这个玩客云市场上基本上都是二手的</p><p>[03:20] 没有新的 全都是二手的</p><p>[03:22] 然后推荐 大家去买这个包邮套餐 比如说这个抹鱼上的</p><p>[03:28] 这个你要求他免拆机 免短接 就是因为正常的一个</p><p>[03:34] 玩客云 他需要短接才能刷系统 有的人他为了大家的方便 他已经给大家接好线了</p><p>[03:41] 你就不需要短接了 免短接的</p><p>[03:43] 然后呢 电源</p><p>[03:45] 当然电源线的话呢 你这个推荐大家买吧啊</p><p>[03:49] 如果说自己有很多的一个电源线的 你可以问问他啊 合不合适也可以不买啊</p><p>[03:53] 双USB线啊 根据自己的需要啊 那么工具大师呢 为了给大家演示啊 这个</p><p>[03:59] 反正的这个免拆机免缠接的 加电源线 还有这个USB线的话 都是购买了的啊</p><p>[04:05] 然后接下来工具大师呢 给大家实际来去操作一下啊 这个首先我们要给这个王克云先去刷机</p><p>[04:12] 刷入这个OpenWRT的</p><p>[04:15] 一个系统 工具大师呢 已经把本期的一个这个文件包放在了 专面当中 我们去这个打开一下啊</p><p>[04:21] 然后第一个的话呢 就是一个烧炉的一个软件啊</p><p>[04:26] 这个第二个的话 就是一个opin wt的一个系统啊 我们刷机的话需要用到这两个东西啊 我们点击第一个烧炉软件啊</p><p>[04:34] 然后呢 这里边的话有两个烧炉软件啊 工具大师呢 推荐大家用第一个这个</p><p>[04:40] onvolodic的一个2.168的一个版本啊</p><p>[04:45] 我们双击一下 我们双击 我们点击啊这个EXE的一个应用程序</p><p>[04:51] 我们右键啊 以管理员身份运行 我们去安装一下</p><p>[04:56] 好 我们终于简体确定 下一步 下一步 安装 创建桌面快捷方式安装</p><p>[05:05] 好 他安装是很快的啊 然后这个地方又弹出了一个驱动的一个向导 我们点击下页</p><p>[05:10] 点击完成啊 这样的话呢 就是一个我们的一个</p><p>[05:15] 这个烧炉软件已经安装完成了</p><p>[05:17] 我们点击结束</p><p>[05:18] 接下来我们打开这个烧炉软件</p><p>[05:20] 我们打开一下点击4</p><p>[05:22] 他就是这样一个界面</p><p>[05:24] 那么第二步呢</p><p>[05:25] 工具大师就是给这个玩客云进行接线</p><p>[05:28] 那么玩客云的话</p><p>[05:28] 大家看到正面的话是这样的侧面</p><p>[05:31] 然后呢这个反面的话呢</p><p>[05:33] 是有一个这个sdmi的一个接口</p><p>[05:36] 两个usb接口</p><p>[05:37] 还有一个那个签罩的一个网口</p><p>[05:39] 还有一个这个电源线</p><p>[05:42] 那么工具大师呢</p><p>[05:42] 买这个玩客云的话</p><p>[05:44] 实际上他</p><p>[05:45] 再来一个双USB的一个接口</p><p>[05:47] 那么我们第一步的话</p><p>[05:49] 我们先把我们的一个USB接口</p><p>[05:52] 我们装到USB1</p><p>[05:54] 我们接进去</p><p>[05:57] 这个USB1的话是靠近SDMI的一个接口的</p><p>[06:00] 然后我们另一个的一个USB接口</p><p>[06:04] 我们接到一个电脑上</p><p>[06:09] 好</p><p>[06:09] 然后我们把电源线</p><p>[06:12] 我们去插上</p><p>[06:14] 插上电源线</p><p>[06:15] 大家看到啊</p><p>[06:16] 也显示这个连接成功啊</p><p>[06:18] 看到了吗啊</p><p>[06:19] 连接成功之后呢</p><p>[06:20] 我们点关键啊</p><p>[06:21] 我们点击倒入烧炉包</p><p>[06:25] 好</p><p>[06:25] 我们找到我们这个</p><p>[06:27] 刚才准备的文件夹啊</p><p>[06:29] 我们找到这个opinwrt的系统啊</p><p>[06:31] 这个是工具大师自己用的一个</p><p>[06:33] opinwrt的一个系统</p><p>[06:37] 大家可以啊</p><p>[06:38] 使用工具大师的一个opinwrt系统</p><p>[06:40] 也可以也可以使用自己自制的一个opinwrt</p><p>[06:43] 然后呢</p><p>[06:44] 我们选中</p><p>[06:45] 然后我们点击一下这个光盘印象文件</p><p>[06:48] 我们点击打开</p><p>[06:51] 好</p><p>[06:52] 然后这样的话</p><p>[06:53] 这右边的一个搜路配置</p><p>[06:55] 大家看到这个插除Flex</p><p>[06:57] 普通插除还有这个</p><p>[06:59] 插除的一个Bottle Loader</p><p>[07:01] 这个都需要选中的</p><p>[07:02] 然后我们点击开始</p><p>[07:05] 好</p><p>[07:05] 它这样就是插除一个引导程序</p><p>[07:08] 大家看到它整的一个家载界面</p><p>[07:10] 它是慢慢的一个家载的</p><p>[07:12] 这个家载的一个时间的话是</p><p>[07:15] 根据你的这个OpenWR系统的一个固件大小</p><p>[07:18] 你大的话它时间长一下</p><p>[07:20] 你如果小的话它时间是很短的</p><p>[07:27] 好当它显示100%烧路成功的时候</p><p>[07:29] 我们点击停止按钮</p><p>[07:32] 然后我们关闭烧路的软件</p><p>[07:36] 我们点击右上角的插号</p><p>[07:38] 我们的一个OpenWRT的一个固件已经刷入王克云了</p><p>[07:41] 接下来我们要把这个UIP的插头</p><p>[07:45] 我们去拔掉</p><p>[07:45] 然后我们把电源线</p><p>[07:47] 我们去拔掉</p><p>[07:48] 然后我们要去插入</p><p>[07:51] 我们的一个网线</p><p>[07:52] 这个网线的一端</p><p>[07:54] 我们插入王克云的</p><p>[07:57] 这个千兆网口</p><p>[07:59] 好</p><p>[08:00] 然后这个网线的一个另一端</p><p>[08:02] 你会要连接你的一个家庭路由器</p><p>[08:05] 连接你的一个主路由</p><p>[08:10] 然后我们插入我们的一个电源线</p><p>[08:13] 我们来新的等待</p><p>[08:18] 大家看到啊,这个玩客云的话,它的一个logo一直在闪,一直在闪,有红色的logo,它一会儿就要变化了</p><p>[08:26] 当玩客云的logo,有这个红色的闪烁一直变成这个蓝色的时候,就是证明的话,我们的玩客云的话,它的一个openwr系统已经是完全连接成功了</p><p>[08:40] 也连接了我们的一个网络,连接到一个这个主路由的一个</p><p>[08:45] 宽诞上了</p><p>[08:46] 然后接下来我们给大家从电脑端</p><p>[08:49] 演示一下登录OpenWRT的一个系统</p><p>[08:52] 以及如何去使用</p><p>[08:53] 那么第三步我们就是登录</p><p>[08:55] OpenWRT的一个系统</p><p>[08:57] 工具大师的一个OpenWRT系统</p><p>[09:00] 设置的是192.168.398</p><p>[09:03] 它的一个密码是root</p><p>[09:05] 如果小伙伴看到过工具大师</p><p>[09:07] 上一期的视频</p><p>[09:08] 60秒制制一个OpenWRT的一个系统</p><p>[09:11] 就明白</p><p>[09:12] 它的一个192.168.398</p><p>[09:15] 8是怎么来的啊 这个Route是怎么来的啊</p><p>[09:17] 然后呢 我们复制这个后台地址</p><p>[09:20] 复制 我们单贴进去 我们按一下N的键啊 大家看到啊 他已经来到了一个opinwrt的一个护台啊</p><p>[09:27] 他的这个用户名是root啊 他的一个密码也是root</p><p>[09:32] 好 大家看到密码也是root 默认的 我们点击登录</p><p>[09:37] 好 他已经来到了这个opinwrt的一个后台的一个界面啊 我们点击这个</p><p>[09:43] 网络这个地方 我们点击键</p><p>[09:45] 我们要设置一下这个烂口</p><p>[09:48] 我们点击这个编辑</p><p>[09:51] 我们复制一下ipv4的一个网关</p><p>[09:54] 我们复制一下</p><p>[09:55] 我们点击这个高级设置</p><p>[09:58] 这个使用字定义DNS</p><p>[10:01] 我们这个端贴刚才的一个网关</p><p>[10:04] 然后呢这个DHCP的一个服务器</p><p>[10:09] IPV6这个NDP代理我们去进用</p><p>[10:13] 我们去进用一下</p><p>[10:15] 我们点击一下这个保存</p><p>[10:17] 好</p><p>[10:17] 然后呢</p><p>[10:17] 这个地方的话</p><p>[10:18] 我们点击一下保存并应用啊</p><p>[10:20] 他这个应该是很快的</p><p>[10:23] 还用不了90秒啊</p><p>[10:24] 配置已经应用</p><p>[10:25] 好</p><p>[10:25] 我们点击这个网络诊断</p><p>[10:29] 我们这个点击这个IPVS PIN一下</p><p>[10:35] 他的这个网络诊断PIN是可以 PIN的通的</p><p>[10:37] 我们点击服务啊</p><p>[10:39] 大家看到</p><p>[10:39] 工具大师的自己的这个Openwrt系统是安装了这个PATWALL2</p><p>[10:44] 还有</p><p>[10:45] 有这个HomePro 还有OpenClass的科学上网的一个插件吧</p><p>[10:51] 然后给大家演示一下用ParsWord来去实现科学上网</p><p>[10:55] 我们点击这个ParsWord2</p><p>[10:58] 我们给大家演示用机场来实现科学上网</p><p>[11:03] 然后我们点击这个节点订阅的地方</p><p>[11:06] 然后我们点击下面的一个天家</p><p>[11:09] 出现天家机场订阅的一个界面</p><p>[11:12] 机场的话</p><p>[11:15] 然后呢,网址的话呢,我们找个机场,我们复制一下这个里边的机场的卫出锐订阅就可以了</p><p>[11:21] 我们ctr-w,我们去粘贴一下啊,然后呢,这些地方的话可以不用管啊</p><p>[11:28] 然后呢,比如说开启自动更新订阅啊,这个我们例如呢可以24小子更新一下啊</p><p>[11:35] 然后我们点击保存边用</p><p>[11:39] 好,我们再下拉啊,这个地方我们点击下手动订阅</p><p>[11:44] 好,他的一</p><p>[11:45] 一个日字就能看到他正在开始进行订阅</p><p>[11:49] 基本上呢 所有的节点都已经订阅出来了 总共这个54个节点啊 他好像</p><p>[11:55] 两个俄罗斯的一个节点 根据他的一个</p><p>[11:58] 过滤的一个规则 把俄罗斯的节点给过滤掉了 但是</p><p>[12:02] 所有的节点已经出来了 我们点击节点里边这个地方</p><p>[12:05] 他所有的节点已经出来了 都是可以去拼通的 是没有什么问题的 然后呢 我们点击基本设置</p><p>[12:11] 这个节点的话呢 例如呢 我们给</p><p>[12:15] 给大家选一个节点</p><p>[12:16] 例如我们选择新加坡的一个节点</p><p>[12:18] 然后路由本级代理之中打开</p><p>[12:22] 扣端代理打开</p><p>[12:23] 然后最上面的主开关打开</p><p>[12:28] 我们点击保存并应用</p><p>[12:30] 内核的话显示运行中</p><p>[12:32] 然后我们谷歌的一个连接检测</p><p>[12:34] 它是能拼出来的</p><p>[12:36] get a hub也能拼出来的</p><p>[12:37] 百度是能拼出来的</p><p>[12:39] 证明的话</p><p>[12:40] 我们PasdWall的话</p><p>[12:42] 是可以有科学上网的作用的</p><p>[12:44] 但是它</p><p>[12:45] 它实际上是不能直接的话去科学上网的</p><p>[12:48] 比如我们打开这个YouTube</p><p>[12:51] 它实际上是连不通的</p><p>[12:52] 那怎么办的</p><p>[12:53] 这个很简单</p><p>[12:55] 我们点击Uc2.0的一个WiFi</p><p>[12:57] 那么工具大师现在连接的一个WiFi的话</p><p>[12:59] 是我们主流的WiFi</p><p>[13:00] 我们点击这边的一个管理WLAN的一个链接</p><p>[13:04] 我们点击右边的一个属性</p><p>[13:07] 大家可以看到本期的一个IP地址的话</p><p>[13:10] 是这个192.168.311.8</p><p>[13:12] 我们去复制一下</p><p>[13:15] IP分配自动DSCP这边有个编辑</p><p>[13:18] 我们自动DSCP我们切换到手动IPV4我们去打开</p><p>[13:24] IP地址我们把这个电脑IP地址的画面</p><p>[13:28] 放在位三天进去</p><p>[13:29] 指望研码的话</p><p>[13:30] 255.255.255.0</p><p>[13:34] 这个旺观的话</p><p>[13:36] 就是指向我们这个旁路由的一个IP地址</p><p>[13:39] 192.162.3 1.8</p><p>[13:45] 那么首选DNS的话也是指向旁路由的这个IP地址去console位 我们粘贴进去</p><p>[13:51] 好 那我们点击保存按钮</p><p>[13:54] 好 大家看到啊 这个他现在看一下他的一个wifi啊 会不会重新连接啊 现在的话已经重新连接了一个状态了啊</p><p>[14:01] 这个他已经是可以直接访问旁路由openw 27的一个网络了啊 然后呢 我们关闭掉啊 我们</p><p>[14:10] 我们打开这个youtuber</p><p>[14:15] 好的 现在的话呢 它的一个这个</p><p>[14:18] openwr系统的一个节点就可以正常去使用了啊</p><p>[14:22] 这个速度也是很快 我们去收下4k</p><p>[14:27] 网间的话啊 4k也是没有问题的啊</p><p>[14:31] 好 大家可以看到啊 它的4k啊 往高峰啊 现在这个网上的</p><p>[14:36] 9.20分啊 也可以跑到8 9万的一个样子啊 非常的不错啊</p><p>[14:41] 好了 本期的视频呢 就到这里了啊 本期的工具大师给大家介绍</p><p>[14:45] 20年最强的软路游玩客云的话</p><p>[14:47] 60秒按照OpenWRT的一个系统</p><p>[14:50] 分别给大家去简介了一下</p><p>[14:52] 什么是玩客云</p><p>[14:54] 包括旁路游的一个系统</p><p>[14:56] 以及我们去如何购买推荐的</p><p>[14:59] 一个玩客云的套餐</p><p>[15:01] 抓机为玩客云的话</p><p>[15:03] 按照OpenWRT的一个系统</p><p>[15:05] 以及登陆到OpenWRT的一个系统</p><p>[15:08] 来进行科学上网</p><p>[15:10] 好了喜欢工具大师的视频</p><p>[15:11] 点个订阅</p><p>[15:12] 咱们下期再见</p></div></details>
+</article>
+<div class="pager"><a href="077-低成本长期持有欧洲手机号-克罗地亚-A1-eSIM-购买保姆级全攻略-支持中国大陆激活-无需实名认证-年保号成本低至2欧.html">← 低成本长期持有欧洲手机号！克罗地亚 A1 eSIM 购买保姆</a><a href="079-What-Is-Muse-The-5-Minute-Introduction-Beginning-with-Muse-E.html">What Is Muse? (The 5-Minute In →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

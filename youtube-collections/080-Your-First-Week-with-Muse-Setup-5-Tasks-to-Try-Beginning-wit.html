@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your First Week with Muse (Setup + 5 Tasks to Try) | Beginning with Muse Ep. 2 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Your First Week with Muse (Setup + 5 Tasks to Try) | Beginning with Muse Ep. 2</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-10-12</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/aNzyHHi7L58" title="Your First Week with Muse (Setup + 5 Tasks to Try) | Beginning with Muse Ep. 2" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=aNzyHHi7L58" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是《Beginning with Muse》第2集的新手实操篇，带观众完成第一周的完整上手流程：注册后先告诉 Muse 自己的身份与时区，再依次连接 Gmail 和 Google Calendar，并设置第一个定时任务——工作日晨间简报。视频还给出第一天就能试的 5 个具体任务（收件箱分拣、会议准备、起草跟进邮件、调研汇总、周期提醒），以及一周内的使用习惯建议。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>四步上手：muse.ai 免费注册（无需信用卡）→先介绍自己的职业、工具和时区让 Muse 记住→连接 Gmail→连接 Google Calendar，每连一个就立刻用测试任务验证</li>
+<li>连接 Gmail 后试「总结今天未读邮件并指出哪些需要回复」，把约20分钟的晨间整理压缩到30秒；多邮箱先连主邮箱</li>
+<li>Gmail+日历联动是关键体验：让 Muse 结合邮件和日程生成明日会议的准备摘要，无需打开任何一个应用</li>
+<li>第一个定时任务推荐工作日7:00晨间简报（未读邮件+当日日程+紧急事项），作者称这是 Muse 价值最高的自动化，10秒即可设置</li>
+<li>第一天五任务：收件箱分拣（账单/截止日/承诺事项）、会议简报、起草并发送跟进邮件、三选一调研汇总、周五16:00周期提醒；后续建议像对人说话一样给足上下文、及时纠错、别在第二天就自动化一切</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7141 字</span></summary><div class="transcript"><p>Last episode, I told you what Muse is, Meta&#x27;s personal AI agent that does your tasks instead of just answering your questions. This episode is the hands-on part. I&#x27;m going to walk you through your first week, the exact setup steps, which accounts to connect first, and five concrete tasks to try on day one that will show you what this thing can actually do. Grab your phone or laptop. Let&#x27;s set this up together. Step one, create your account. Go to muse.ai and sign up. It&#x27;s free to start, and you don&#x27;t need a credit card. The free tier is genuinely enough to do everything I&#x27;m about to show you. Once you&#x27;re in, you&#x27;ll see a chat screen. It looks simple. That&#x27;s intentional. Everything in Muse starts as a conversation. But don&#x27;t let the simplicity fool you. Behind that chat box is an agent that can reach into your apps, run tasks on a schedule, and keep working after you close the tab. Before you do anything else, take 30 seconds to do one thing. Tell Muse who you are. Not your life story, just the basics. Something like, &quot;I&#x27;m a freelancer who does marketing for small businesses. I use Gmail and Google Calendar. I&#x27;m in the Central Time Zone.&quot; That one message does more than you&#x27;d think. Muse remembers it, and from now on, it tailors everything to your situation. Time zones, your tools, your work, it all gets factored in without you repeating yourself. Step two, connect Gmail. This is where Muse goes from interesting to indispensable. Connecting your Gmail is what unlocks the whole agent part of the deal. In the Muse app, find the settings or connections area and look for Gmail. You&#x27;ll go through a standard Google sign-in, the same kind you&#x27;ve done a hundred times. Muse only gets the permissions it needs to read, draft, and send on your behalf, and you can revoke access anytime. Now, here&#x27;s the important part. Don&#x27;t just connect it and move on. Give it a test task right away. Try this. Summarize my unread emails from today. Tell me which ones actually need a reply. Watch what happens. Muse reads your inbox, figures out what&#x27;s urgent and what&#x27;s noise, and gives you a short briefing. That task, the one that eats 20 minutes of your morning, just took 30 seconds. If you have multiple inboxes, connect your primary one first. You can add the others later. One account, one test task. That&#x27;s the move. Step three, connect Google Calendar. Same process. Find Google Calendar in the connections area, sign in, approve the permissions. Then try, &quot;What&#x27;s on my calendar this week?&quot; Muse pulls your schedule and lays it out in plain language. But here&#x27;s where it gets good. Combine it with Gmail. Try, &quot;Look at my emails and my calendar. Is there anything I need to prepare for before tomorrow&#x27;s meetings?&quot; That&#x27;s the moment it clicks. Muse isn&#x27;t just reading one app at a time. It&#x27;s connecting the dots between them. An email about a client call, a calendar event for that call, and suddenly you have a prep summary without opening either app. Step four, set up your first scheduled task. This is the feature most people sleep on, and it&#x27;s the one that will change your daily routine the most. Muse can do things on a schedule. Every morning, every Monday, every hour, whatever you need. You set it once and it runs on its own. Here&#x27;s the first one to set up, a morning briefing. Tell Muse, &quot;Every weekday morning at 7:00 a.m., send me a summary of my unread emails, my calendar for the day, and anything urgent I should know about.&quot; That&#x27;s it. Tomorrow morning at 7:00, you&#x27;ll get a message with everything you need to start the day. No app hopping, no inbox archaeology, just a briefing. Start with one scheduled task. You can add more later. A weekly calendar review on Sundays, a Friday afternoon summary of what you accomplished, a reminder to follow up on unanswered emails. But get the morning briefing running first. It&#x27;s the single highest value automation in Muse, and it takes 10 seconds to set up. Five tasks to try on day one. Okay, accounts connected, breathing scheduled. Now let&#x27;s put Muse through its paces. Here are five concrete tasks to try today. Each one shows off a different muscle. Task one, the inbox triage. Say, &quot;Go through my inbox and flag anything that looks like a bill, a deadline, or something I promised someone. Put it in a list with dates.&quot; Task two, the meeting prep. Before your next call, say, &quot;I have a meeting with contact at time. Find any emails from them and give me a two-paragraph brief.&quot; Task three, the draft. Say, &quot;Draft a polite follow-up email to contact about topic. Keep it short and professional. Review it, tweak it if you want, then tell Muse to send it. That&#x27;s your first hands-off email. Task four, the research summary. Pick something you&#x27;ve been meaning to look into, a tool, a trip, a purchase. Say, &quot;Research and give me the three best options with pros and cons.&quot; Muse will go find current information and synthesize it. Task five, the recurring reminder. Say, &quot;Remind me every Friday at 4:00 p.m. to review next week&#x27;s calendar.&quot; Simple, but now you see how scheduled tasks work from the inside. Do all five today. By tonight, you&#x27;ll have a real feel for what Muse does well and where you still want to be hands-on. Tips for the rest of the week. Day one is about setup and first contact. The rest of the week is about building the habit. A few things I wish someone had told me. First, talk to Muse like a person, not a search engine. The more context you give, the better the results. &quot;Summarize my emails&quot; is fine. &quot;Summarize my emails, but I&#x27;m only worried about client work. Skip the newsletters and receipts&quot; is better. Second, correct it when it&#x27;s wrong. If Muse misunderstands something, just say so in plain language. No, I meant the other Johnson, the client, not my cousin. It learns. That&#x27;s the whole point. Third, don&#x27;t try to automate everything on day two. Pick the one or two tasks that eat the most of your time and get those running smoothly first. The morning briefing plus inbox triage covers most people&#x27;s biggest time sinks. Fourth, check the scheduled tasks page at the end of the week. See what ran, what was useful, what wasn&#x27;t. Kill the ones you ignore. Double down on the ones you open every time. And fifth, this one&#x27;s important. Muse gets better the more you use it. It builds a picture of how you work, what matters to you, what urgent means in your world. Week one is good. Week four is when it starts feeling like it reads your mind. What to try next? If you made it through all five tasks today, you&#x27;re doing better than most new users. Most people sign up, chat for 10 minutes, and never connect a single account. Next episode, we&#x27;re going beyond the basics. 10 use cases you probably haven&#x27;t thought of. The scheduling tricks, the research workflows, the planning shortcuts that turn Muse from a helpful tool into something you can&#x27;t imagine working without. If you haven&#x27;t already, use the link in the description to try Muse and drop the invitation code 7b3yau in settings. We both get bonus tokens, which means more tasks, more automation, more time back. See you next time. Go set up that morning briefing. &gt;&gt; Mhm.</p></div></details>
+</article>
+<div class="pager"><a href="079-What-Is-Muse-The-5-Minute-Introduction-Beginning-with-Muse-E.html">← What Is Muse? (The 5-Minute In</a><a href="081-Muse-Wonder-Is-Here-The-Honest-Breakdown-Wins-Losses-Price-T.html">Muse Wonder Is Here — The Hone →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
