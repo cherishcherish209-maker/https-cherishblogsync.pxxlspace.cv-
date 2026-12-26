@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW Antigravity Update Changes Everything! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>NEW Antigravity Update Changes Everything!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/jB3SoCaQ8Cc" title="NEW Antigravity Update Changes Everything!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=jB3SoCaQ8Cc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Google 新推出的 Anti-Gravity 应用，称可用 iPhone 或 Android 直接控制和运行 AI 智能体。视频将讲解远程智能体与远程控制的用法，并给出一个在移动中搭建网页的五步计划，同时涉及权限设置与应用限制。</p>
+<h2>要点</h2>
+<ul>
+<li>远程智能体：在手机上使用云端 AI</li>
+<li>远程控制：把手机当作操控智能体的遥控器</li>
+<li>五步计划：随行搭建网页，并用于推动业务增长</li>
+<li>权限与限制：如何保持掌控、设置权限，以及应用的重要限制与要求</li>
+<li>上手指南：视频最后介绍如何立即开始使用</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10578 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（jB3SoCaQ8Cc.en-orig.json3），第1次尝试成功】</p><p>[00:00] New Anti-Gravity update changes</p><p>[00:02] everything. Today, I&#x27;m going to show you</p><p>[00:05] Google&#x27;s brand new Anti-Gravity phone</p><p>[00:07] app. It&#x27;s new, it&#x27;s big, it&#x27;s a little</p><p>[00:10] bit nuts. Your AI agents do the work.</p><p>[00:13] You just hold the phone. Your laptop can</p><p>[00:15] be shut. Let it nap. It&#x27;s easy to start,</p><p>[00:18] and you stay the boss. Yep, you can now</p><p>[00:21] boss robots around from your couch.</p><p>[00:24] So here&#x27;s the deal. Anti-Gravity is</p><p>[00:27] Google&#x27;s tool for building things with</p><p>[00:29] AI. You tell it what you want, and AI</p><p>[00:31] agents go and build it. An agent is just</p><p>[00:34] an AI that does jobs, not just chat.</p><p>[00:38] And now you can run those agents from an</p><p>[00:40] Android phone or an iPhone. Google</p><p>[00:42] shared the news on December 21st, 2026.</p><p>[00:46] There are two ways to use the app, and</p><p>[00:48] they are easy to mix up.</p><p>[00:50] One works with your laptop off, the</p><p>[00:52] other one does not. I&#x27;ll clear that up</p><p>[00:54] in a minute. Then I&#x27;ll give you a simple</p><p>[00:56] plan to build a real web page from your</p><p>[00:59] phone. And stay for the limits because</p><p>[01:01] one of them could stop you from getting</p><p>[01:03] the app at all.</p><p>[01:04] Okay, let&#x27;s start with the big one. It&#x27;s</p><p>[01:06] called remote agents. You open the app,</p><p>[01:09] you type a job, and you hit send. That&#x27;s</p><p>[01:12] it. The agent does not run on your</p><p>[01:15] phone. It runs on Google&#x27;s computers in</p><p>[01:17] its own safe little box in the cloud. So</p><p>[01:20] your phone won&#x27;t melt and your laptop</p><p>[01:22] can stay shut. Let me make that real.</p><p>[01:25] Say I want a new page for the AI Profit</p><p>[01:27] Boardroom. I could be in line for</p><p>[01:29] coffee. I open the app and type this.</p><p>[01:32] Build a landing page for the AI Profit</p><p>[01:35] Boardroom. Show how AI automation helps</p><p>[01:38] a business get more leads, more traffic,</p><p>[01:41] and more customers.</p><p>[01:42] Keep the words simple. Add a clear join</p><p>[01:45] button at the top and at the bottom.</p><p>[01:47] Then I hit send and I go get my coffee.</p><p>[01:50] While it works, you can watch.</p><p>[01:52] You see each step as a neat checklist,</p><p>[01:55] not a big wall of code. You can see a</p><p>[01:58] preview of the page right your phone.</p><p>[02:00] And if the agent gets stuck, it asks you</p><p>[02:02] a question. You answer, and it keeps</p><p>[02:05] going. It&#x27;s like texting a worker who</p><p>[02:07] never asks for a lunch break.</p><p>[02:09] Now, that&#x27;s way one. Way two lets you</p><p>[02:12] reach into your own computer from</p><p>[02:14] anywhere. Quick pause before I show you</p><p>[02:17] the next part. If you want help putting</p><p>[02:19] anti-gravity to work in your business,</p><p>[02:21] come and join us in the AI Profit</p><p>[02:23] Boardroom. It&#x27;s the best place to scale</p><p>[02:26] your business, get more customers, and</p><p>[02:28] save time with AI automation.</p><p>[02:31] We&#x27;ve got a 30-day anti-gravity roadmap,</p><p>[02:34] so you&#x27;re never sat there thinking, what</p><p>[02:36] do I do now? Day one, you set up the app</p><p>[02:39] and send your first agent a job.</p><p>[02:42] Day two, you build a landing page from</p><p>[02:44] your phone. Day three, you pair your</p><p>[02:47] computer and run both side by side. You</p><p>[02:50] also get four coaching calls every week.</p><p>[02:53] So if an agent does something weird, you</p><p>[02:55] can bring it to a call and get help from</p><p>[02:57] a real person. And you won&#x27;t be doing</p><p>[02:59] this alone because members are already</p><p>[03:01] using anti-gravity in their own work.</p><p>[03:04] You can ask them what they&#x27;re building</p><p>[03:06] and learn from it. Link in the</p><p>[03:07] description or go to</p><p>[03:09] aiprofitboardroom.com.</p><p>[03:11] All right, way two. It&#x27;s called remote</p><p>[03:14] control.</p><p>[03:15] This time, the work happens on your own</p><p>[03:18] computer. Your phone is just the remote,</p><p>[03:21] like a TV remote, but for robots. You</p><p>[03:23] link your phone to anti-gravity on your</p><p>[03:26] Mac, Windows, or Linux machine.</p><p>[03:29] Then you can check on jobs, send new</p><p>[03:31] notes, and say yes or no to big steps.</p><p>[03:34] Here&#x27;s the catch. For remote control,</p><p>[03:37] your computer must be on and online.</p><p>[03:40] If it&#x27;s off, there&#x27;s nothing to control.</p><p>[03:42] You&#x27;re just a person pointing a remote</p><p>[03:44] at a wall. So here&#x27;s the easy way to</p><p>[03:47] remember it. Remote agents means</p><p>[03:50] Google&#x27;s computer does the work.</p><p>[03:52] Remote control means your computer does</p><p>[03:55] the work. Laptop off, use remote agents.</p><p>[03:58] Files on your own machine, use remote</p><p>[04:01] control. Now you won&#x27;t mix them up, and</p><p>[04:04] you can swap between them fast. There&#x27;s</p><p>[04:06] a switcher at the top of the home</p><p>[04:08] screen. One tap and you go from cloud</p><p>[04:10] agents to your own computer.</p><p>[04:13] So how do you use this to grow a</p><p>[04:14] business? Here&#x27;s the simple plan I told</p><p>[04:17] you about. It has five steps, and step</p><p>[04:20] four is the one you should never skip.</p><p>[04:22] Step one, start small.</p><p>[04:25] Don&#x27;t say build my whole business. Pick</p><p>[04:28] one job. For the AI Profit boardroom,</p><p>[04:31] that could be one page about our</p><p>[04:33] coaching calls. Step two, be clear.</p><p>[04:36] Tell the agent who the page is for, what</p><p>[04:39] it should say, and what people should do</p><p>[04:41] next. Try this. Make a page for busy</p><p>[04:44] business owners who are new to AI.</p><p>[04:47] Tell them what the AI Profit boardroom</p><p>[04:49] is in one line. List what they get</p><p>[04:51] inside. End with one join button. See</p><p>[04:55] how clear that is? A kid could follow</p><p>[04:57] it. So can an agent. Step three, let it</p><p>[05:00] work. Put the phone down. The app can</p><p>[05:03] ping you when the agent needs you and</p><p>[05:05] when the job is done. So you don&#x27;t have</p><p>[05:07] to stare at the screen like you&#x27;re</p><p>[05:09] waiting for toast. Step four, check the</p><p>[05:12] work. This is the one people will want</p><p>[05:14] to skip. Please don&#x27;t. AI can get things</p><p>[05:17] wrong. Open the preview and read every</p><p>[05:19] word.</p><p>[05:20] Is it true? Is it clear? Does the button</p><p>[05:23] go to the right place? If it wrote a</p><p>[05:25] review from a person who isn&#x27;t real,</p><p>[05:27] take it out. Your name is on that page,</p><p>[05:30] not the robot&#x27;s.</p><p>[05:32] Step five, fix it and finish it. Send a</p><p>[05:36] short note like, make the headline</p><p>[05:38] shorter and move the button up. Then,</p><p>[05:40] when you&#x27;re back at your desk, open the</p><p>[05:42] same chat on your computer and carry on.</p><p>[05:45] You don&#x27;t have to start again. That&#x27;s</p><p>[05:47] the whole plan. Start small, be clear,</p><p>[05:50] let it work, check it, fix it, and you</p><p>[05:53] can use it again and again. Next time,</p><p>[05:55] ask for a page that answers the top</p><p>[05:58] questions about the AI Profit boardroom,</p><p>[06:00] or ask for a simple quiz that helps</p><p>[06:03] people find which AI job automate first.</p><p>[06:06] Now, let&#x27;s talk about staying in charge,</p><p>[06:09] because this is the part I like most.</p><p>[06:11] Google didn&#x27;t just give you a window to</p><p>[06:13] watch agents, it gave you a steering</p><p>[06:16] wheel.</p><p>[06:17] When an agent makes a plan, you can open</p><p>[06:19] it on your phone. You can highlight a</p><p>[06:21] line and leave a note like change this</p><p>[06:24] bit. You can see what changed in the</p><p>[06:26] code line by line.</p><p>[06:28] You can see if the tests passed. And</p><p>[06:30] when an agent wants to run a command,</p><p>[06:32] you can say yes or no. Think about what</p><p>[06:34] that means. Your agent wants to do</p><p>[06:36] something big. Your phone buzzes, you</p><p>[06:39] look, you think, and you tap. You&#x27;re</p><p>[06:42] still the boss, even if you&#x27;re in your</p><p>[06:44] socks. You can also run more than one</p><p>[06:46] agent. The home screen shows which ones</p><p>[06:49] are working, which ones are done, and</p><p>[06:51] which ones need you.</p><p>[06:53] So one agent could work on a boardroom</p><p>[06:55] landing page while another one drafts a</p><p>[06:57] page of common questions. You check in</p><p>[07:00] on both from one place. You can connect</p><p>[07:02] GitHub, which is a place where people</p><p>[07:04] keep their code.</p><p>[07:06] There&#x27;s also a plugin store, so agents</p><p>[07:08] can work with apps like Gmail, Google</p><p>[07:10] Docs, Sheets, and Slides. You could ask</p><p>[07:13] an agent to turn your notes in a Google</p><p>[07:16] Doc into a first draft of a welcome page</p><p>[07:18] for new boardroom members.</p><p>[07:21] Okay, now for the limits I promised.</p><p>[07:23] This bit matters, so don&#x27;t skip it.</p><p>[07:26] First, where you live. The app is not</p><p>[07:29] available in the UK, Switzerland, or the</p><p>[07:31] European Economic Area.</p><p>[07:34] Second, your phone. You need Android 14</p><p>[07:37] or newer or iOS 16 or newer. It works on</p><p>[07:41] iPad too, but Android Wi-Fi tablets are</p><p>[07:44] not supported.</p><p>[07:45] Third, your account. It works on all the</p><p>[07:48] personal plans, and higher plans let you</p><p>[07:50] do more. Some work accounts can use it</p><p>[07:53] on Android, but not on iPhone yet.</p><p>[07:56] Gemini Enterprise accounts are not</p><p>[07:58] supported. And last, it does not replace</p><p>[08:01] your computer. You can&#x27;t dig through all</p><p>[08:03] your files or type in a full terminal on</p><p>[08:06] the phone.</p><p>[08:07] Deep editing is still a desk job. Think</p><p>[08:10] of the phone as the place you give</p><p>[08:11] orders, and the desk as the place you do</p><p>[08:14] the fine details. Want to try it? It&#x27;s</p><p>[08:17] simple. Get the Google Anti-Gravity app</p><p>[08:20] from the Play Store or the App Store.</p><p>[08:22] Sign in with your Google account. Turn</p><p>[08:24] on alerts. Tap the box at the bottom.</p><p>[08:27] Make sure it says remote. Type one small</p><p>[08:30] job and hit send. So, would you let AI</p><p>[08:33] agents build your next project while</p><p>[08:35] you&#x27;re away from your desk? Tell me yes</p><p>[08:37] or no in the comments and tell me why.</p><p>[08:40] And here&#x27;s the thing. There&#x27;s a window</p><p>[08:42] right now where most business owners</p><p>[08:44] haven&#x27;t figured this out. They don&#x27;t</p><p>[08:46] know they can run AI agents from a</p><p>[08:48] phone.</p><p>[08:49] That window won&#x27;t stay open forever. So</p><p>[08:52] if you want to learn how to save time</p><p>[08:54] and automate your business with AI tools</p><p>[08:56] like Google Anti-Gravity, come and join</p><p>[08:59] the AI Profit Boardroom. You get daily</p><p>[09:01] tutorials, so when Anti-Gravity changes,</p><p>[09:04] you can keep up. You get four weekly</p><p>[09:07] coaching calls where you can ask about</p><p>[09:08] your own agents and your own pages.</p><p>[09:11] You get a prompt library so you don&#x27;t</p><p>[09:13] have to stare at an empty box and wonder</p><p>[09:15] what to type. And you get a member map</p><p>[09:18] so you can find other business owners</p><p>[09:19] near you who are into AI, too.</p><p>[09:22] Bring one job you&#x27;re sick of doing by</p><p>[09:24] hand, and let&#x27;s work out how to hand it</p><p>[09:26] to an agent. Link in the description or</p><p>[09:28] go to aiprofitboardroom.com.</p><p>[09:31] Thanks for watching, and I&#x27;ll see you in</p><p>[09:33] the next one.</p></div></details>
+</article>
+<div class="pager"><a href="204-国内卡收不到银行-海外验证码-2027最划算香港保号卡-Club-SIM-eSIM-实测-HK-15-年免费收短信.html">← 国内卡收不到银行/海外验证码？2027最划算香港保号卡 Cl</a><a href="206-Google-Gemini-Just-Got-INSANE-Updates.html">Google Gemini Just Got INSANE  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

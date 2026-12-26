@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimi K3.2 Flash is WILD! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Kimi K3.2 Flash is WILD!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/mBva0EyiRrU" title="Kimi K3.2 Flash is WILD!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=mBva0EyiRrU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Moonshot AI 的新模型 Kimi K3.2 Flash，重点展示其 100 万 token 上下文窗口、图像与视频理解、文档分析和编程能力。视频还将其与 DeepSeek V4.1 Flash、K3.1 Pro 进行对比，讨论基准表现与局限，并延伸到商业应用、获取方式和即将发布的开放模型。</p>
+<h2>要点</h2>
+<ul>
+<li>具备 100 万 token 上下文窗口，涉及高级文档分析</li>
+<li>支持图像与视频理解，可用于内容分析与创作</li>
+<li>与 DeepSeek V4.1 Flash、K3.1 Pro 对比，涵盖基准、推理和编程表现及其局限</li>
+<li>讨论实际商业应用、AI 自动化与业务扩展机会</li>
+<li>说明模型访问方式、回复长度与文件安全等限制，以及即将推出的开放模型</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">9509 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（mBva0EyiRrU.ar-orig.json3），第1次尝试成功】</p><p>[00:00] نموذج Kimi K 3.2 Flash مذهل حقاً. ظهر</p><p>[00:03] نموذج ذكاء اصطناعي جديد تماماً، وقد تفوق</p><p>[00:07] على منافس رئيسي في 29 من أصل 33 اختباراً</p><p>[00:10] . هذه هي قصتنا اليوم. يأتي هذا النموذج</p><p>[00:13] من شركة تُدعى Moonshot AI. يُطلق عليه</p><p>[00:16] اسم Kimi K 3.2 Flash، وقد صُمم ليكون</p><p>[00:19] سريعاً وذكياً وجاهزاً للمهام اليومية.</p><p>[00:23] لنبدأ بالرقم الأهم. يمكن لنموذج Kimi K</p><p>[00:26] 3.2 Flash استيعاب مليون رمز من المعلومات</p><p>[00:30] في المرة الواحدة. هذه ذاكرة هائلة. تخيله</p><p>[00:33] كعقل يمكنه قراءة كومة كاملة من الكتب وما</p><p>[00:37] زال يتذكر كل صفحة فيها. قبل عام، كانت</p><p>[00:39] معظم أدوات الذكاء الاصطناعي لا تستطيع</p><p>[00:41] استيعاب سوى بضع صفحات في المرة الواحدة.</p><p>[00:43] كان عليك تزويدها بأجزاء صغيرة، واحداً</p><p>[00:46] تلو الآخر. أما الآن، فيمكن لنموذج واحد</p><p>[00:48] استيعاب مكتبة كاملة من المعلومات دفعة</p><p>[00:51] واحدة. هذه قفزة هائلة في وقت قصير. لماذا</p><p>[00:54] يعتبر هذا مهماً؟ لأنه عندما يستطيع</p><p>[00:57] الذكاء الاصطناعي تذكر المزيد، فإنه</p><p>[00:58] يستطيع الربط بين المزيد من النقاط. يمكنه</p><p>[01:01] رصد أنماط قد يغفل عنها البشر. يمكنه</p><p>[01:03] قراءة 10 وثائق طويلة وإخبارك بما هو أهم</p><p>[01:06] عبرها جميعاً، وليس في واحدة فقط. إليك</p><p>[01:10] شيء آخر يلفت الانتباه. يمكن لنموذج Kimi</p><p>[01:13] K 3.2 Flash فهم الصور ومقاطع الفيديو</p><p>[01:15] أيضاً، وليس النصوص فقط. يمكنك عرض فيديو</p><p>[01:18] عليه وسيقوم بإخبارك بما يحدث فيه، مشهداً</p><p>[01:21] تلو الآخر. هذا يختلف عن قيام الذكاء</p><p>[01:24] الاصطناعي بصناعة مقاطع الفيديو. هذا</p><p>[01:26] النموذج يشاهد الفيديو ويفهمه، تماماً كما</p><p>[01:29] يفعل الشخص. هذا فرق كبير، وهو يفتح</p><p>[01:32] الكثير من الطرق الجديدة لاستخدامه. الآن</p><p>[01:35] ، دعونا نتحدث عن نتائج المقارنة</p><p>[01:37] المعيارية، لأن هذا هو الجزء الذي جذب</p><p>[01:39] انتباهي حقاً. أجرت شركة Moonshot</p><p>[01:42] اختباراً لنموذج Kimi K 3.2 Flash ضد</p><p>[01:45] نموذج منافس يُدعى DeepSeek V 4.1 Flash.</p><p>[01:48] من أصل 33 اختباراً، فاز Kimi في 29 منها</p><p>[01:52] . أحد الاختبارات التي حقق فيها درجة</p><p>[01:55] عالية جداً يسمى GPQA Diamond. هذا</p><p>[01:57] الاختبار يقيس القدرات العلمية</p><p>[01:58] الاستنتاجية العميقة. حقق Kimi نتيجة 93.2</p><p>[02:02] فيه. وفي اختبار للمهام الوكيلية يسمى</p><p>[02:06] Apex agents، حقق نتيجة 76.2. وفي اختبار</p><p>[02:09] متعدد الوسائط يسمى MMMU Pro، وصل إلى</p><p>[02:13] 83.9. الآن، أريد أن أكون منصفاً هنا. لم</p><p>[02:16] يفز Kimi في كل اختبار على حدة. لقد تفوق</p><p>[02:19] DeepSeek قليلاً في أحد اختبارات البرمجة</p><p>[02:22] المسمى Terminal Bench. إذن، هذا ليس</p><p>[02:25] اكتساحاً كاملاً. إنه فوز قوي في معظم</p><p>[02:28] المجالات بناءً على اختبارات الشركة نفسها</p><p>[02:31] . هناك أيضاً مجموعة خارجية تُدعى</p><p>[02:33] Artificial Analysis. إنهم يجرون</p><p>[02:35] اختباراتهم الخاصة على نماذج الذكاء</p><p>[02:37] الاصطناعي بشكل مستقل عن الشركات التي</p><p>[02:39] تطورها. لقد منحوا نموذج Kimi K 3.2 Flash</p><p>[02:42] نتيجة تضاهي نموذج Moonshot الأكبر، K 3.1</p><p>[02:46] Pro. كما تفوق على نموذج Flash الخاص بـ</p><p>[02:49] DeepSeek بخمس نقاط. هذه إشارة جيدة لأنها</p><p>[02:52] لا تقتصر على مدح Moonshot لنموذجها الخاص</p><p>[02:55] فقط. لنتوقف هنا قليلاً، فهذه نقطة جيدة</p><p>[02:58] للتروي قبل أن ندخل في كيفية استخدام هذا</p><p>[03:01] الشيء فعلياً. داخل &quot;مجلس إدارة أرباح</p><p>[03:03] الذكاء الاصطناعي&quot;(AI Profit boardroom)،</p><p>[03:05] قمنا بالفعل ببناء خارطة طريق لمدة 30</p><p>[03:07] يوماً مخصصة لنموذج كهذا. اليوم الأول</p><p>[03:10] مخصص لإعداده وتعلم الأساسيات. اليوم</p><p>[03:12] الثاني مخصص لاستخدامه في فرز مجموعة من</p><p>[03:15] المستندات أو الرسائل في عملك. اليوم</p><p>[03:17] الثالث هو بناء أول سير عمل مؤتمت لك</p><p>[03:20] باستخدام هذا النموذج. وهكذا يستمر الأمر</p><p>[03:23] خطوة بخطوة طوال الشهر. نحن نجري أربع</p><p>[03:26] مكالمات تدريبية كل أسبوع، والعديد من</p><p>[03:29] أعضائنا يستخدمون بالفعل هذا النوع من</p><p>[03:32] الأدوات لمحتواهم، وجلب العملاء المحتملين</p><p>[03:35] ، وعملهم مع العملاء. إذا كنت تريد خارطة</p><p>[03:38] الطريق هذه، فالرابط موجود في الوصف أو</p><p>[03:40] اذهب إلى aiprofitboardroom.com. دعنا</p><p>[03:42] نواصل، فهناك المزيد حول هذا النموذج</p><p>[03:45] يستحق المعرفة. لنعد بالأمر إلى شيء واقعي</p><p>[03:48] . لنفترض أنك تدير مجتمعاً للأشخاص الذين</p><p>[03:50] يتعلمون الذكاء الاصطناعي. لديك آلاف</p><p>[03:53] الأعضاء الذين يطرحون أسئلة كل أسبوع.</p><p>[03:55] يمكنك تزويد &quot;كيمي&quot;(Kimi) بكل سؤال طرحه</p><p>[03:58] الأعضاء الشهر الماضي وطلب منه العثور على</p><p>[04:01] أكثر خمسة أسئلة شيوعاً. هذه جملة واحدة،</p><p>[04:04] ومطالبة واحدة. لكنها توضح لك كيف أن أداة</p><p>[04:07] كهذه ليست مجرد روبوت دردشة للحقائق</p><p>[04:09] الممتعة. إنها شيء يمكن أن يساعدك فعلياً</p><p>[04:12] في فهم مجتمعك بشكل أفضل وأسرع مما لو</p><p>[04:15] قرأت كل شيء بنفسك. يتميز نموذج &quot;كيمي كيه</p><p>[04:18] 3.2 فلاش&quot;(Kimi K 3.2 Flash) أيضاً بقوته</p><p>[04:20] في المساعدة في أعمال البرمجة. يمكنه</p><p>[04:23] مراجعة مجموعة من الملفات، وإجراء تغييرات</p><p>[04:25] ، والتحقق مما إذا كانت تلك التغييرات</p><p>[04:27] تعمل بالفعل. بالنسبة للمطورين، هذا أمر</p><p>[04:30] كبير. لكن حتى لو كنت لا تبرمج، فهذا يهمك</p><p>[04:33] أنت أيضاً. وإليك السبب. العديد من</p><p>[04:36] الأدوات التي تستخدمها بالفعل تم بناؤها</p><p>[04:38] بواسطة شخص يستخدم ذكاءً اصطناعياً كهذا</p><p>[04:40] خلف الكواليس. مع ازدياد قوة أدوات</p><p>[04:42] البرمجة هذه، تصبح الأدوات المبنية فوقها</p><p>[04:45] أفضل وأقل تكلفة في الإنتاج. وهذا يعني</p><p>[04:48] أدوات أكثر تُبنى بشكل أسرع لأشخاص مثلي</p><p>[04:51] ومثلك. لنتحدث عن فهم الفيديو مرة أخرى،</p><p>[04:54] لأنني أعتقد أن هذا هو الجزء الأكثر</p><p>[04:57] استخفافاً في هذا الإصدار. يمكنك تحميل</p><p>[05:00] فيديو وطلب من &quot;كيمي&quot; تحليله مشهداً تلو</p><p>[05:03] الآخر. يمكنه شرح ما يحدث، واستخراج</p><p>[05:06] اللحظات الرئيسية، وإخبارك بالرسالة</p><p>[05:09] العامة. تخيل أنك سجلت مكالمة تدريبية</p><p>[05:12] داخل مجتمعك. بدلاً من مشاهدة المكالمة</p><p>[05:15] بالكامل، يمكنك طلب من &quot;كيمي&quot; استخراج</p><p>[05:18] أفضل ثلاث نصائح منها لتحويلها إلى مقطع</p><p>[05:21] قصير لأعضائك. هذا هو نوع حالات الاستخدام</p><p>[05:24] التي تهم الشركات فعلياً. ليس براقاً، بل</p><p>[05:27] مفيد فقط. الآن، إليك شيء أحاول دائماً أن</p><p>[05:30] أكون صادقاً بشأنه. نماذج الذكاء</p><p>[05:32] الاصطناعي الجديدة ليست مثالية. أشارت</p><p>[05:35] شركة Moonshot بنفسها إلى بعض المشكلات</p><p>[05:38] الحقيقية في نموذج Kimi K 3.2 Flash.</p><p>[05:40] المشكلة الأولى هي هذه. أحياناً تطرح عليه</p><p>[05:43] سؤالاً قصيراً فيعطيك إجابة طويلة، أكثر</p><p>[05:46] بكثير مما كنت تحتاجه. الحل بسيط. عليك أن</p><p>[05:50] تحدد له بدقة مدى قصر الإجابة التي تريدها</p><p>[05:53] . المشكلة الثانية تتعلق بالتفكير الزائد</p><p>[05:56] . هناك إعداد يسمى وضع التفكير، وإذا</p><p>[05:58] ضبطته على مستوى عالٍ جداً، فقد يقضي</p><p>[06:01] النموذج وقتاً طويلاً جداً في التفكير في</p><p>[06:03] مهمة بسيطة. تقول Moonshot إنه بالنسبة</p><p>[06:06] لمعظم المهام اليومية، يفضل استخدام إعداد</p><p>[06:09] منخفض أو متوسط، وليس الأعلى. المشكلة</p><p>[06:12] الثالثة تتعلق بالحدود. عندما يعمل هذا</p><p>[06:14] النموذج مع الملفات، قد ينظر أحياناً خارج</p><p>[06:17] المجلد الذي يفترض أن يظل محصوراً فيه.</p><p>[06:20] لذا إذا كنت تستخدمه لمهام العمل، فعليك</p><p>[06:22] وضع حدود واضحة لما يُسمح له بالوصول إليه</p><p>[06:25] . لا تعتبر أي من هذه المشكلات عائقاً</p><p>[06:27] جوهرياً، لكن من الجيد معرفتها حتى لا</p><p>[06:30] تتفاجأ عند تجربته بنفسك. نقطة أخرى صادقة</p><p>[06:33] . لا تزال Moonshot تقول إن نموذجها</p><p>[06:35] الأكبر، K 3.1 Pro، هو الخيار الأقوى</p><p>[06:38] للمهام الأكثر صعوبة. نموذج Kimi K 3.2</p><p>[06:41] Flash لا يحاول أن يكون النموذج الأذكى</p><p>[06:44] على وجه الأرض. إنه يسعى ليكون سريعاً</p><p>[06:47] ومفيداً وسهل الاستخدام للأشخاص العاديين</p><p>[06:50] والشركات يومياً. هذه في الواقع خطوة ذكية</p><p>[06:53] . ليس كل عمل يحتاج إلى أكبر وأضخم</p><p>[06:56] الأدوات. أحياناً تحتاج فقط إلى شيء سريع</p><p>[06:59] ينجز المهمة بشكل جيد. هذا ما صُمم من</p><p>[07:02] أجله نموذج Flash. الآن دعونا نتحدث عن</p><p>[07:04] الأماكن التي يمكنك استخدام هذا النموذج</p><p>[07:06] فيها اليوم. إنه متوفر داخل موقع Kimi.ai</p><p>[07:09] ، الذي يعمل مباشرة في متصفحك. هناك أيضاً</p><p>[07:13] تطبيق مكتبي يسمى Kimi Work، مصمم لإنجاز</p><p>[07:16] المهام على حاسوبك. هناك Kimi Code</p><p>[07:18] للمطورين، وهناك تطبيق للهاتف المحمول</p><p>[07:21] أيضاً، والذي يتم إطلاقه حالياً. شيء آخر</p><p>[07:24] يستحق المعرفة. تقول Moonshot إنها تخطط</p><p>[07:26] لإصدار النموذج بالكامل بشكل مفتوح في</p><p>[07:29] الأسابيع المقبلة. هذا يعني أن المزيد من</p><p>[07:31] الناس سيتمكنون من بناء أدواتهم الخاصة</p><p>[07:34] عليه بدلاً من الاكتفاء بتطبيقات Moonshot</p><p>[07:36] فقط. هذا الأمر قادم. لم يحدث بعد. دعونا</p><p>[07:40] نلقي نظرة عامة للحظة. قبل عام، إذا أردت</p><p>[07:43] نموذج ذكاء اصطناعي يفهم الفيديو، ويتذكر</p><p>[07:45] كميات هائلة من النصوص، ويتعامل جيداً مع</p><p>[07:48] البرمجة ومهام الوكلاء، فكان أمامك خيارات</p><p>[07:51] قليلة جداً. الآن، نماذج جديدة مثل هذا</p><p>[07:54] تظهر كل بضعة أسابيع. وتيرة التطور تتسارع</p><p>[07:58] بسرعة. دعونا نعود إلى شيء عملي مرة أخرى</p><p>[08:02] . لنفترض أنك تنشئ محتوى لمجتمعك كل يوم.</p><p>[08:06] يمكنك أن تطلب من Kimi مراجعة آخر 10 قطع</p><p>[08:08] من محتواك وإخبارك بالمواضيع التي يتفاعل</p><p>[08:11] معها جمهورك أكثر من غيرها. مطالبة واحدة</p><p>[08:15] ، جملة واحدة. لكنها توضح لك كيف تساعدك</p><p>[08:18] أداة كهذه على العمل بذكاء، وليس فقط</p><p>[08:20] بسرعة أكبر. إذًا، إلى أين يوصلنا هذا؟</p><p>[08:23] نموذج كيمي كي 3.2 فلاش لا يحاول أن يكون</p><p>[08:26] النموذج الأكثر استعراضاً. إنه يحاول أن</p><p>[08:29] يكون مفيداً، وبتكلفة تشغيل معقولة،</p><p>[08:31] وقوياً في مجموعة واسعة من المهام في آن</p><p>[08:34] واحد. نموذج يتذكر المزيد، ويفهم الفيديو</p><p>[08:37] ، ويتعامل مع الأكواد البرمجية جيداً،</p><p>[08:40] ويستمر في التحسن كل بضعة أشهر. إليك</p><p>[08:42] الجزء الذي أريدك حقاً أن تتأمله. هناك</p><p>[08:45] فرصة متاحة الآن حيث لم يدرك معظم أصحاب</p><p>[08:48] الأعمال أياً من هذا بعد. إنهم لا يعرفون</p><p>[08:51] بوجود هذا النموذج. ولا يعرفون كيفية</p><p>[08:54] استخدامه. تلك الفرصة لن تبقى مفتوحة إلى</p><p>[08:57] الأبد، ففي كل أسبوع يظهر نموذج جديد كهذا</p><p>[09:00] ، ومن يبادرون مبكراً يسبقون الجميع</p><p>[09:03] بأشواط. داخل &quot;مجلس أرباح الذكاء</p><p>[09:05] الاصطناعي&quot;، نقدم لك دروساً يومية ترشدك</p><p>[09:09] بدقة لكيفية استخدام أدوات كهذه في عملك.</p><p>[09:12] أربع مكالمات توجيهية كل أسبوع يمكنك فيها</p><p>[09:15] طرح الأسئلة مباشرة. مكتبة للمطالبات</p><p>[09:18] مبنية على سير عمل حقيقي، حتى لا تبدأ من</p><p>[09:22] صفحة فارغة. وخريطة للأعضاء، لتتمكن من</p><p>[09:25] التواصل مع أشخاص آخرين بالقرب منك</p><p>[09:27] يستخدمون هذه التقنيات بالفعل لتوفير</p><p>[09:30] الوقت وجلب المزيد من العملاء المحتملين.</p><p>[09:32] الرابط في الوصف أو توجه إلى</p><p>[09:35] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="232-比-RackNerd-还便宜-CloudCone-2026-圣诞-VPS-怎么选-年付-14-24-美元大盘机-机房位置.html">← 比 RackNerd 还便宜？CloudCone 2026 </a><a href="234-This-NEW-Google-Workspace-Update-Is-CRAZY.html">This NEW Google Workspace Upda →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

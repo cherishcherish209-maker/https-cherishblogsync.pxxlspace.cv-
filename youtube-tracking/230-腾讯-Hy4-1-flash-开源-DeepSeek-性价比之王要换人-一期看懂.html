@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>腾讯 Hy4.1 flash 开源！DeepSeek 性价比之王要换人？一期看懂 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>腾讯 Hy4.1 flash 开源！DeepSeek 性价比之王要换人？一期看懂</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·三少科技</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/LMjgir0PfHM" title="腾讯 Hy4.1 flash 开源！DeepSeek 性价比之王要换人？一期看懂" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=LMjgir0PfHM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>三少科技本期解读腾讯 Hy4.1 flash 开源，并抛出它是否会取代 DeepSeek、成为新的性价比之王这一问题。视频以“一期看懂”的形式展开，适合想快速了解这款模型及其竞争定位的读者；标题未给出具体参数或结论。</p>
+<h2>要点</h2>
+<ul>
+<li>主题：腾讯 Hy4.1 flash 开源</li>
+<li>核心看点：它能否挑战 DeepSeek 的性价比之王地位</li>
+<li>形式：一期看懂，面向希望快速入门的观众</li>
+<li>信息提示：无简介，标题中未提供具体参数、价格或评测结论</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11507 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（LMjgir0PfHM.en-orig.json3），第1次尝试成功】</p><p>[00:00] Look at this butterfly: it&#x27;s made of</p><p>[00:01] 100,000 light particles that transform</p><p>[00:03] into DNA, jellyfish, dragons, and</p><p>[00:05] galaxies, before each particle flies</p><p>[00:06] back to its original spot to reform the</p><p>[00:08] butterfly. The author says this code was</p><p>[00:10] written by Tencent&#x27;s newly open-sourced</p><p>[00:12] model, generated in a single prompt in 4</p><p>[00:13] minutes and 41 seconds, and ran without</p><p>[00:15] a single edit. And this island is just a</p><p>[00:17] single web file. Every rock and every</p><p>[00:20] leaf was built with code, taking about</p><p>[00:22] 25 minutes. Hello everyone, welcome to</p><p>[00:24] Shanshao Tech. On December 24th at noon</p><p>[00:26] Beijing time, Tencent Hunyuan released</p><p>[00:28] and open-sourced HY 4.1-Flash, an</p><p>[00:30] upgrade to last month&#x27;s HY4-Flash. In</p><p>[00:32] this episode, we&#x27;ll cover five things:</p><p>[00:33] What&#x27;s been upgraded? How are the</p><p>[00:35] benchmarks? What have users created with</p><p>[00:37] it? Where is the controversy? And</p><p>[00:39] finally, how can the average person use</p><p>[00:40] it? First, the specs: total parameters</p><p>[00:42] are about 220 billion, with about 12</p><p>[00:43] billion active per token, a 1-million</p><p>[00:45] token context window, and vision</p><p>[00:46] capabilities. Tencent states it shares</p><p>[00:48] the same architecture as HY4-Flash; the</p><p>[00:50] change is in post-training,</p><p>[00:52] incorporating their &quot;WorkBuddy&quot; work</p><p>[00:53] environment into reinforcement learning</p><p>[00:55] . So, this upgrade focuses on three</p><p>[00:57] areas. First is office work: editing</p><p>[00:59] PPTs, writing documents, and processing</p><p>[01:00] spreadsheets, which the company claims</p><p>[01:02] is significantly better than HY4-Flash.</p><p>[01:03] Second is frontend development:</p><p>[01:05] generating web pages, SVGs, and 2D</p><p>[01:06] animations from a single prompt, which</p><p>[01:08] they say now surpasses their flagship</p><p>[01:09] HY4. Third is computer operation:</p><p>[01:11] achieving a 74.9%success rate on OSWorld</p><p>[01:13] 2.1, 6.8 percentage points higher than</p><p>[01:15] the previous generation. The company</p><p>[01:17] also says that in public beta testing</p><p>[01:18] with thousands of participants, it was</p><p>[01:20] 25%faster than the previous generation</p><p>[01:21] and used over 30%fewer tokens. However,</p><p>[01:23] these figures come from voluntary user</p><p>[01:25] feedback, not standardized testing. On</p><p>[01:27] the same day, the flagship HY4 was also</p><p>[01:28] quietly updated to reduce overthinking</p><p>[01:30] and save tokens, with prices remaining</p><p>[01:32] unchanged at 0.5 yuan per million input</p><p>[01:34] tokens, 2 yuan for output, and 0.02 yuan</p><p>[01:36] for cache hits. For comparison,</p><p>[01:37] DeepSeek-V 3&#x27;s peak pricing is 2 yuan</p><p>[01:39] and 8 yuan, making Hunyuan only</p><p>[01:41] one-fourth the cost. Weights were</p><p>[01:43] uploaded to HuggingFace that same day;</p><p>[01:45] the full version is around 440 GB, while</p><p>[01:47] the compressed INT4 version is around</p><p>[01:49] 215 GB. VLLM and SGLang provided support</p><p>[01:52] on day one. SGLang official sources</p><p>[01:53] claim that running in parallel on four</p><p>[01:55] B300s can output over 6,000 tokens per</p><p>[01:57] second. Looking first at their internal</p><p>[01:59] office benchmarks, the WorkIndex score</p><p>[02:00] went from just over 50 in the previous</p><p>[02:02] generation to over 58 this time.</p><p>[02:03] DeepSeek-V 3 scores less than two points</p><p>[02:06] higher on the chart, but Hunyuan&#x27;s cost</p><p>[02:08] per task is only about one-seventh of</p><p>[02:10] that. Note that this is Tencent&#x27;s</p><p>[02:11] internal testing, and since the chart</p><p>[02:13] lacks specific figures, our assessment</p><p>[02:14] is an estimate based on the graph. The</p><p>[02:16] third-party Arena agent leaderboard has</p><p>[02:19] released preliminary scores: HY 4.1</p><p>[02:22] Flash at 1106, DeepSeek 1214 at 1154,</p><p>[02:25] and Kimi k 3.2 Flash at 1224. Its score</p><p>[02:28] is the lowest among these, but at only 6</p><p>[02:30] cents per task, it is also the cheapest</p><p>[02:32] . Kimi costs 33 cents. On the Three.js</p><p>[02:35] Evo leaderboard, which specializes in 3D</p><p>[02:36] web performance, it ranks second among</p><p>[02:38] open-source models, trailing only</p><p>[02:39] DeepSeek 1214&#x27;s Max tier, yet it&#x27;s about</p><p>[02:41] 11 times cheaper per scene. As for</p><p>[02:42] comprehensive leaderboards like</p><p>[02:44] Artificial Analysis, it doesn&#x27;t have a</p><p>[02:45] score yet as of the time we made this</p><p>[02:47] video. To summarize in one sentence: the</p><p>[02:48] score is close to DeepSeek but doesn&#x27;t</p><p>[02:50] surpass it; its biggest advantage is</p><p>[02:51] being cheap. Next, let’s look at</p><p>[02:53] user-created works, all published within</p><p>[02:55] 12 hours of the release, divided into</p><p>[02:56] four groups. Group one: 3D scenes. The</p><p>[02:59] island at the beginning features over 9</p><p>[03:01] million triangles per frame, according</p><p>[03:02] to the creator, yet it runs at 61 FPS on</p><p>[03:04] an old GTX 1650 graphics card. He</p><p>[03:06] checked it 27 times while building it,</p><p>[03:08] using an INT4 version he deployed</p><p>[03:09] himself by renting two GPUs. This one</p><p>[03:11] tasked it with creating a floating</p><p>[03:13] island, a windmill, a cottage, and a</p><p>[03:15] waterfall, with toggles for day, dusk,</p><p>[03:16] and night. Another user used the same</p><p>[03:18] prompt as the previous generation; HY</p><p>[03:19] 4.1 took 30 minutes, which the author</p><p>[03:21] complained was slow, but noted the</p><p>[03:22] details were in a completely different</p><p>[03:23] league. There’s also a voxel pagoda,</p><p>[03:25] cherry blossoms, a torii gate, and a</p><p>[03:26] waterfall made with OpenCode; the</p><p>[03:27] creator feels it&#x27;s a significant</p><p>[03:29] improvement over the last generation.</p><p>[03:30] Group two: animations and mini-games.</p><p>[03:32] For the opening chestnut butterfly, the</p><p>[03:34] creator said it used 73,000 tokens in</p><p>[03:35] total, costing less than 20 cents at</p><p>[03:37] official prices. The lighting,</p><p>[03:38] transition speeds, and music in the</p><p>[03:40] final video were adjusted by the creator</p><p>[03:42] afterward. This Chinese blogger made a</p><p>[03:43] pixel-art style Paris rainy night, which</p><p>[03:45] the creator says could be used directly</p><p>[03:47] as a live wallpaper. Next is a 3D</p><p>[03:48] treasure chest with four tiers—common,</p><p>[03:50] rare, epic, and legendary—that switches</p><p>[03:52] back and forth as the chest rotates to</p><p>[03:53] show its sides. The highlight is this</p><p>[03:55] retro collage. There is a camera inside</p><p>[03:57] a pocket watch, a magnifying glass</p><p>[03:58] inside the lens, and mirrors further in</p><p>[04:00] —a nesting doll effect that finally</p><p>[04:01] returns to the first pocket watch. The</p><p>[04:03] creator says this segment used 12.4</p><p>[04:04] million tokens, but 11.92 million were</p><p>[04:06] cache hits; based on Hunyuan’s pricing,</p><p>[04:09] the model cost was only around 60 cents</p><p>[04:10] . The assets were generated separately</p><p>[04:12] using an image model, and the creator</p><p>[04:13] says the total cost, including that, was</p><p>[04:15] only a few dollars. Of course, there’s</p><p>[04:16] also the quintessential figure: riding a</p><p>[04:18] bike with a teapot, wearing a hat and a</p><p>[04:19] red scarf, with a fish in the basket.</p><p>[04:21] Group three: software that is actually</p><p>[04:23] usable. This user ran it locally on two</p><p>[04:25] DGXSpark machines, programmed it as an</p><p>[04:27] agent, and guided it to build a player</p><p>[04:29] for 1920s jazz records in 16 minutes. It</p><p>[04:31] passed all 23 tests, including seven</p><p>[04:34] hidden ones. The same author then had</p><p>[04:35] three models build the same restaurant</p><p>[04:37] reservation app. DeepSeek took 10</p><p>[04:39] minutes, HY 4.1 took 13 minutes, and</p><p>[04:41] MistralWoolflash took 29 minutes; all</p><p>[04:43] three passed all 28 tests. Another</p><p>[04:45] person gained early access to the API</p><p>[04:47] before the launch and used it to build</p><p>[04:49] 100 complete websites. Each one is a</p><p>[04:50] standalone offline web file that uses no</p><p>[04:52] external libraries. Tencent’s official</p><p>[04:54] account even specifically thanked this</p><p>[04:55] beta user on the day of the release. The</p><p>[04:57] fourth group ran it on their own</p><p>[04:58] personal computers. Someone stuffed it</p><p>[05:00] into a DGXSparkEngram with 128GB of RAM</p><p>[05:02] , leaving the large lookup table on the</p><p>[05:04] disk; it generated code at 40 tokens per</p><p>[05:06] second and found the needle in a 125</p><p>[05:08] k-token long context. Others ran the</p><p>[05:10] GGUF version on a Mac with 64GB of RAM (</p><p>[05:12] M4 Pro) at 17 tokens per second, while a</p><p>[05:15] 128GB M5 Max reached 70 tokens per</p><p>[05:17] second for coding. However, the 64GB</p><p>[05:19] machine used an IQ2 version, which is</p><p>[05:20] heavily compressed, so the quality is</p><p>[05:22] definitely compromised. The first point</p><p>[05:24] of criticism: the scores. Whether it&#x27;s</p><p>[05:26] the official charts or the Arena, it</p><p>[05:28] hasn&#x27;t outperformed DeepSeek V 4.1 Flash</p><p>[05:30] 1214. Hacker News users also pointed out</p><p>[05:32] that while the OSWorld score rose by 6.8</p><p>[05:34] points, it used a testing environment</p><p>[05:35] built by Tencent itself. Media tests</p><p>[05:37] have been mixed; for video generation,</p><p>[05:39] it finished in 3 minutes and 37 seconds</p><p>[05:40] compared to 22 minutes for the flagship</p><p>[05:42] HY4, though the visual details were</p><p>[05:44] simpler. Huxiu had it organize an Excel</p><p>[05:45] file, but it misclassified the channels</p><p>[05:47] for two orders, causing a discrepancy of</p><p>[05:49] about 16,900 yuan. Huxiu’s conclusion</p><p>[05:51] was that manual verification is still</p><p>[05:52] required. The official team also</p><p>[05:53] admitted that there is still room for</p><p>[05:54] improvement in workflows that require</p><p>[05:56] collaboration across multiple pieces of</p><p>[05:57] professional software. The second point</p><p>[05:58] of criticism is the open-source license</p><p>[06:00] . It uses Tencent’s own license,</p><p>[06:01] modified from Apache, but clearly states</p><p>[06:03] at the beginning that it is not the</p><p>[06:05] Apache license. Article 10 stipulates</p><p>[06:06] that companies providing model API</p><p>[06:08] services with annual revenue over $ 50</p><p>[06:10] million, or products with over 100</p><p>[06:11] million MAU, must seek separate</p><p>[06:13] licensing from Tencent; internal use is</p><p>[06:15] unaffected. The third is a small trap</p><p>[06:16] pointed out by users: the original HY4</p><p>[06:18] Flash interface on Tencent Cloud was</p><p>[06:20] reportedly updated to 4.1 starting at 2</p><p>[06:21] PM on the 24th, without changing the</p><p>[06:23] name. If you are running regression</p><p>[06:24] tests and the results suddenly don&#x27;t</p><p>[06:26] match up, check the date first. If you</p><p>[06:27] want to try it, the easiest way is</p><p>[06:28] Tencent&#x27;s Workbody, which is free for a</p><p>[06:30] limited time until January 31st next</p><p>[06:31] year. For coding tasks, you can now use</p><p>[06:33] OpenCoder for free as well. To connect</p><p>[06:34] via API, Tencent Cloud and OpenRouter</p><p>[06:36] have pricing, which is the 0.5 and 2</p><p>[06:38] yuan mentioned earlier. My advice: for</p><p>[06:39] frequent small tasks like building web</p><p>[06:40] pages, making animations, or editing</p><p>[06:42] PPTs, it’s very cost-effective; for</p><p>[06:43] tasks spanning multiple apps where one</p><p>[06:44] wrong step ruins everything, it&#x27;s great</p><p>[06:46] . For long-term tasks, stick with manual</p><p>[06:48] oversight or use larger models.</p><p>[06:49] Additionally, officials say the Flash</p><p>[06:51] series will iterate every two to three</p><p>[06:52] weeks, so the next version may arrive</p><p>[06:54] soon. Back to the butterfly at the start</p><p>[06:55] : 100,000 light points, 4 minutes and 41</p><p>[06:57] seconds, and the model cost was less</p><p>[06:59] than 0.2 yuan. It’s not the most</p><p>[07:00] powerful, but in the race to be fast and</p><p>[07:02] cheap, Tencent has taken a big step</p><p>[07:04] forward this time. Would you let it</p><p>[07:05] replace DeepSeek? Let’s chat in the</p><p>[07:07] comments, see you next time.</p></div></details>
+</article>
+<div class="pager"><a href="229-没有国际信用卡也能开通Codex会员-ChatGPT-Plus订阅方法与隐藏风险一次讲清-Codex会员-ChatGPT.html">← 没有国际信用卡也能开通Codex会员？ChatGPT Plu</a><a href="231-美国手机号怎么选-Saily-Kitesim-红包卡按-3-个场景讲清楚-绑银行别买错.html">美国手机号怎么选？Saily、Kitesim、红包卡按 3  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

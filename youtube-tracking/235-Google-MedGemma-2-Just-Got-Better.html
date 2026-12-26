@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google MedGemma 2 Just Got Better! 😱 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Google MedGemma 2 Just Got Better! 😱</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/-69q7MC_LZU" title="Google MedGemma 2 Just Got Better! 😱" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=-69q7MC_LZU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本视频介绍 Google MedGemma 2 的新变化，称它能读取医学扫描和笔记，小版本甚至可在手机上运行。内容涵盖工具、代码与来源更新、两种尺寸的选择、测试成绩、EmbeddingGemma 带来的更智能搜索，以及在手机或笔记本上运行的硬件需求。结尾特别提醒它不能替代医生，并说明如何安全尝试，适合想了解轻量医疗 AI 的读者。</p>
+<h2>要点</h2>
+<ul>
+<li>MedGemma 2 可读取医学扫描和笔记，小版本可在手机上运行</li>
+<li>更新涉及工具、代码与来源，并对比两种尺寸各自适合谁</li>
+<li>用测试成绩评估它是否变强，并介绍 EmbeddingGemma 的更智能搜索</li>
+<li>讲解在手机或笔记本上运行所需的硬件</li>
+<li>强调它不能替代医生，并给出安全试用的建议</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8263 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（-69q7MC_LZU.ar-orig.json3），第1次尝试成功】</p><p>[00:00] أصبح Google MedLM 2 أفضل الآن. ما مدى</p><p>[00:03] ضخامة الذكاء الاصطناعي الطبي المطلوب؟</p><p>[00:05] خادم عملاق؟ غرفة كاملة من الخوادم؟ لقد</p><p>[00:08] قلصت جوجل الإجابة للتو. إنه يقرأ</p><p>[00:10] الفحوصات ويقرأ الملاحظات. النموذج الصغير</p><p>[00:13] يمكنه حتى الاستماع. إذن ما هو العيب؟</p><p>[00:15] اليوم هو يوم MedLM 2. سأعرض لكم ما هو</p><p>[00:18] الجديد، وما يمكن تشغيله على الهاتف،</p><p>[00:20] ونموذج ثانٍ يساعده في العثور على</p><p>[00:22] المعلومات الصحيحة. وابقوا معنا لأن نسخة</p><p>[00:25] الهاتف تأتي مع تحذير تحتاجون حقاً لسماعه</p><p>[00:28] . لنبدأ ببساطة. MedLM هي عائلة جوجل من</p><p>[00:31] النماذج المفتوحة للنصوص والصور الطبية.</p><p>[00:34] لقد صُممت للمطورين الذين يبنون تطبيقات</p><p>[00:37] وأدوات صحية. كلمة &quot;مفتوح&quot; تعني أنه يمكنك</p><p>[00:40] تنزيله وتشغيله على أجهزتك الخاصة. لا</p><p>[00:42] يزال عليك اتباع شروط استخدام جوجل للذكاء</p><p>[00:44] الاصطناعي في المجال الصحي. صدر MedLM 2</p><p>[00:47] في الثالث من ديسمبر 2026. إنه مبني فوق</p><p>[00:51] Gemma 4، وهو نموذج جوجل العام المفتوح.</p><p>[00:54] ثم زودته جوجل بتدريب إضافي على مواد طبية</p><p>[00:57] مثل النصوص الطبية، والسجلات الصحية،</p><p>[01:00] والفحوصات. فكيف يعمل؟ أنت تقدم له شيئاً</p><p>[01:03] وهو يعطيك كلمات في المقابل. هذا الشيء قد</p><p>[01:06] يكون صورة مثل أشعة سينية للصدر، أو صورة</p><p>[01:09] جلد، أو صورة عين، أو شريحة مختبرية. يمكن</p><p>[01:12] أن يكون نصاً مثل ملاحظات الطبيب. يمكن أن</p><p>[01:15] يكون سجلات صحية بتنسيق يُدعى FHIR، وهي</p><p>[01:18] طريقة شائعة لأنظمة الصحة لمشاركة معلومات</p><p>[01:21] المرضى. ويمكن أن يكون كلاماً مثل حديث</p><p>[01:24] الطبيب. ما يخرج منه هو دائماً نص. لن</p><p>[01:28] يرسم لك صورة ولن يتحدث إليك. إذن ما</p><p>[01:31] الجديد؟ أولاً، يمكنه استخدام الأدوات.</p><p>[01:34] يمكنه التفكير في مهمة ما عبر خطوات،</p><p>[01:36] واستدعاء أداة، وقراءة ما يعود منها،</p><p>[01:38] ومواصلة العمل. لذا يمكنه التعامل مع مهمة</p><p>[01:40] تتكون من أكثر من جزء. ثانياً، يمكنه</p><p>[01:43] كتابة الأكواد وعمليات البحث. يمكنه كتابة</p><p>[01:46] لغة بايثون لإجراء حسابات سريرية. يمكنه</p><p>[01:49] كتابة استعلامات، وهي أسئلة تفهمها قواعد</p><p>[01:51] البيانات، للبحث عن أشياء في سجلات المرضى</p><p>[01:54] . يجب على المطور تشغيل هذا الكود في &quot;</p><p>[01:57] صندوق رمل&quot;، وهو مساحة آمنة ومنعزلة.</p><p>[02:00] يمكنه تدعيم إجاباته بالمصادر. أنت تقدم</p><p>[02:03] له وثائق مرجعية وهو يشير إلى المقاطع</p><p>[02:05] التي استخدمها، حتى تتمكن من مراجعتها.</p><p>[02:08] هناك حجمان للنموذج. الكبير يسمى 26B Mo.</p><p>[02:11] يحتوي على حوالي 26 مليار معامل، يمكنك</p><p>[02:14] تخيلها كأقراص ضبط صغيرة داخل النموذج.</p><p>[02:18] MOE تعني خليطاً من الخبراء. إنه يستخدم</p><p>[02:21] فقط حوالي 4 مليارات من تلك الأقراص في</p><p>[02:23] المرة الواحدة. النموذج الصغير يسمى E4B.</p><p>[02:27] يعمل كنموذج بحوالي 4 مليارات معامل</p><p>[02:30] ويمكنه استقبال الصوت مباشرة. النموذج</p><p>[02:33] الكبير يقبل فقط الصور والنصوص، لذا يجب</p><p>[02:36] تحويل الكلام إلى نص أولاً. هل هو أفضل</p><p>[02:39] حقاً؟ اختبارات جوجل تؤكد ذلك في كثير من</p><p>[02:42] الجوانب. في اختبار أسئلة طبية يسمى MedQA</p><p>[02:46] ، حصل MedGemini 2 الصغير على 82.3. بينما</p><p>[02:50] حصل MedGemini 1.5 الصغير على 69.1. هذه</p><p>[02:54] قفزة كبيرة. في اختبار للحسابات الطبية،</p><p>[02:57] تقول جوجل إن النموذج الصغير تفوق بنسبة</p><p>[03:01] 56%على Gemma 4 العادي. وفي الإملاء الطبي</p><p>[03:03] ، أخطأ في كلمات أقل بكثير من Gemma 4</p><p>[03:06] العادي. يمكنك أيضاً دمج المدخلات، مثل</p><p>[03:09] صورة مع ملاحظة مكتوبة. تنصح جوجل بوضع</p><p>[03:13] الصورة قبل النص.</p><p>[03:14] تم فحص كلا الحجمين بمدخلات تصل إلى</p><p>[03:18] 128,000 رمز، والرمز هو جزء صغير من النص</p><p>[03:21] . توقف سريع قبل أن أعرض لك الجزء التالي</p><p>[03:24] . داخل AI Profit Boardroom، لدينا خارطة</p><p>[03:26] طريق لمدة 30 يوماً لتوجيه تعلمك للذكاء</p><p>[03:29] الاصطناعي، حتى لا تضطر لتخمين ما ستدرسه</p><p>[03:31] لاحقاً. هناك أربع مكالمات توجيهية كل</p><p>[03:34] أسبوع. إذا كنت عالقاً في محاولة إعداد</p><p>[03:36] نموذج محلي مثل Med Gemma الصغير، يمكنك</p><p>[03:39] طرح سؤالك في مكالمة مباشرة. يمكنك مناقشة</p><p>[03:42] ما جربته، وأين توقفت، وما الذي يجب</p><p>[03:45] تجربته بعد ذلك. بهذه الطريقة، لا تضطر</p><p>[03:47] لمشكلة إعداد واحدة أن تنهي تعلمك لهذا</p><p>[03:50] الأسبوع. الرابط في الوصف أو اذهب إلى</p><p>[03:53] aiprofitboardroom.com. الآن للجزء الذي</p><p>[03:55] تحتاج لسماعه قبل أن تبدأ بالتحويل.</p><p>[03:58] الأحدث لا يعني الأفضل في كل شيء. في أحد</p><p>[04:01] الاختبارات التي أجريت على شرائح المختبر</p><p>[04:04] ، سجل Med-Gemini 1.5 الصغير 70. بينما</p><p>[04:06] سجل النموذج الصغير الجديد حوالي 63. لذا</p><p>[04:09] ، إذا كنت تستخدم النموذج القديم لمهام</p><p>[04:11] الصور، اختبر كلاهما أولاً. لكن المعلومات</p><p>[04:14] الصحية متناثرة في كل مكان. إذن، كيف يعثر</p><p>[04:17] النموذج على الجزء الصحيح؟ تلك هي وظيفة</p><p>[04:19] النموذج الثاني. يُطلق عليه Embedding</p><p>[04:22] Gemini for Biomedicine، وأعلنت عنه جوجل</p><p>[04:25] في 17 ديسمبر. إنه لا يكتب الإجابات. بل</p><p>[04:28] يحول الأشياء إلى قوائم من الأرقام التي</p><p>[04:30] تلتقط المعنى، بحيث تنتهي الأشياء</p><p>[04:32] المتشابهة بالقرب من بعضها. فكر فيه كأمين</p><p>[04:35] مكتبة ذكي جداً. إنه يعمل مع النصوص</p><p>[04:37] الطبية، والصور الطبية، وبيانات الجينات</p><p>[04:40] أحادية الخلية، التي توضح الجينات النشطة</p><p>[04:43] داخل خلية واحدة. لذا يمكنك البحث</p><p>[04:45] بالكلمات والعثور على صورة مطابقة. إنه</p><p>[04:48] صغير الحجم أيضاً. إصدار النصوص والصور</p><p>[04:51] يحتوي على 440 مليون معامل، والإصدارات</p><p>[04:54] المضغوطة للأجهزة تبدأ بأقل من 200</p><p>[04:56] ميجابايت. اجمع الاثنين معاً. يجد نموذج</p><p>[04:59] التضمين المستندات الصحيحة، ثم يقرؤها</p><p>[05:02] Med-Gemini ويكتب الإجابة. يسمى ذلك RAG،</p><p>[05:05] وهو يشبه اختبار الكتاب المفتوح. تقول</p><p>[05:08] جوجل إن إضافة خطوة البحث هذه حسنت</p><p>[05:10] النتائج في جميع اختبارات RAG العشرة التي</p><p>[05:12] أجرتها مع النموذج الكبير. إذًا، مَن</p><p>[05:14] يمكنه الاستفادة من هذا؟ يمكن للمطور بناء</p><p>[05:17] أداة تصيغ ملخصًا لملاحظات المرضى الطويلة</p><p>[05:20] ليراجعها الطبيب. يمكن لفريق بحثي البحث</p><p>[05:23] في مجموعة صور كبيرة عن حالات مشابهة، ثم</p><p>[05:26] مراجعة النتائج بأنفسهم. وإليك مثال واقعي</p><p>[05:29] من جوجل. تستخدم مختبرات &quot;كرين للذكاء</p><p>[05:31] الاصطناعي&quot; في أوغندا نموذج التضمين</p><p>[05:32] لمساعدة العاملين الصحيين في الخطوط</p><p>[05:34] الأمامية على البحث في الإرشادات السريرية</p><p>[05:36] وملاحظات الإحالة دون اتصال بالإنترنت. هل</p><p>[05:38] يمكنك تشغيل &quot;ميد-جيمناي&quot; بنفسك؟ نعم.</p><p>[05:41] يبلغ حجم النموذج الصغير المضغوط حوالي</p><p>[05:44] 4.69 جيجابايت. تقترح جوجل هاتفًا أو</p><p>[05:47] حاسوبًا محمولًا بذاكرة لا تقل عن 12</p><p>[05:50] جيجابايت، وتذكر هاتفي Pixel 11 و Galaxy</p><p>[05:53] S26 كأمثلة. يحتاج النموذج الصغير كامل</p><p>[05:56] الجودة إلى حوالي 18 جيجابايت. أما</p><p>[05:58] النموذج الكبير فيحتاج إلى حوالي 58</p><p>[06:00] جيجابايت، لذا فهو مخصص لخادم قوي. هناك</p><p>[06:02] أيضًا نسخة تجريبية داخل تطبيق &quot;Google AI</p><p>[06:05] Edge Gallery&quot; على أندرويد وآيفون. إنه</p><p>[06:07] يجيب على أسئلة حول دليل سلامة المختبرات</p><p>[06:10] العام دون اتصال بالإنترنت ويعرض المقاطع</p><p>[06:12] التي استخدمها. يحتوي فقط على خمسة أسئلة</p><p>[06:15] نموذجية محددة، لذا فهو ليس مساعدًا</p><p>[06:17] متكاملًا. والآن، التحذير. هذا ليس طبيبًا</p><p>[06:21] . تقول جوجل إن مخرجاته ليست مخصصة لتوجيه</p><p>[06:24] التشخيص أو العلاج أو رعاية المرضى بشكل</p><p>[06:26] مباشر، بما في ذلك الصحة النفسية. إنه</p><p>[06:29] يحتاج إلى اختبار وتعديلات قبل الاستخدام</p><p>[06:32] الفعلي. يمكن أن يخطئ حتى عندما يشير إلى</p><p>[06:35] مصدر. قد تكون معرفته غير محدثة. تم</p><p>[06:38] الاختبار بشكل أساسي باللغة الإنجليزية،</p><p>[06:40] وقد لا يعمل بنفس الكفاءة مع بعض</p><p>[06:42] المجموعات أو الأجهزة. إليك القطعة</p><p>[06:44] الكبيرة للهواتف. قد لا تعمل النسخة</p><p>[06:47] المضغوطة مثل النسخة الكاملة، لذا اختبر</p><p>[06:49] الإصدار الدقيق الذي تنوي استخدامه.</p><p>[06:52] تشغيله على جهازك الخاص يمكن أن يبقي</p><p>[06:53] المعلومات عليه، مما يساعد في الحفاظ على</p><p>[06:55] الخصوصية. لكن لا يزال يتعين عليك قفل</p><p>[06:58] الجهاز، والتحكم في صلاحيات الوصول،</p><p>[07:00] واتباع قواعد بيانات الصحة في بلدك. هل</p><p>[07:02] تريد تجربته؟ النماذج متاحة على Hugging</p><p>[07:05] Face وفي &quot;Model Garden&quot; الخاص بـ Google</p><p>[07:07] Cloud، وتوفر جوجل أدلة ورموزًا برمجية</p><p>[07:09] تجريبية. هناك أيضًا دفاتر ملاحظات توضح</p><p>[07:12] للمطورين كيفية ضبط MedGemma، مما يعني</p><p>[07:15] منحه تدريبًا إضافيًا على نوع عملهم الخاص</p><p>[07:18] . ابدأ ببيانات عامة أو مصطنعة، ولا</p><p>[07:20] تستخدم أبدًا تفاصيل مرضى حقيقية. اختر</p><p>[07:23] مهمة صغيرة واحدة وتحقق من كل إجابة</p><p>[07:26] يدويًا. إليك الأمر. توجد فرصة الآن حيث</p><p>[07:29] لم يدرك معظم أصحاب الأعمال هذا بعد، وهذه</p><p>[07:32] الفرصة لن تبقى مفتوحة للأبد. لذا سارع</p><p>[07:35] بتعلم كيفية عمل هذه الأدوات. داخل &quot;AI</p><p>[07:38] Profit Boardroom&quot;، تحصل على دروس يومية</p><p>[07:40] تعرض لك أدوات ذكاء اصطناعي جديدة وكيفية</p><p>[07:43] استخدامها. تحصل على أربع مكالمات تدريبية</p><p>[07:46] أسبوعية حيث يمكنك طرح أسئلة حول مشاكل</p><p>[07:48] الإعداد مثل تشغيل نموذج على جهازك الخاص</p><p>[07:50] . هناك مكتبة للأوامر البرمجية (برومبت)</p><p>[07:53] لتبدأ منها بدلًا من صفحة فارغة. وهناك</p><p>[07:55] خريطة للأعضاء لتتمكن من العثور على آخرين</p><p>[07:58] والتعلم معهم. الرابط في الوصف أو توجه</p><p>[08:01] إلى aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="234-This-NEW-Google-Workspace-Update-Is-CRAZY.html">← This NEW Google Workspace Upda</a><a href="236-Google-Just-Made-Switching-to-Gemini-WAY-Easier.html">Google Just Made Switching to  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

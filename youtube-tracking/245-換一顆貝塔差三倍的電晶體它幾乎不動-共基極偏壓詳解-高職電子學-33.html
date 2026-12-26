@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>換一顆貝塔差三倍的電晶體它幾乎不動？共基極偏壓詳解｜高職電子學 33 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>換一顆貝塔差三倍的電晶體它幾乎不動？共基極偏壓詳解｜高職電子學 33</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/nRErHIxTiRM" title="換一顆貝塔差三倍的電晶體它幾乎不動？共基極偏壓詳解｜高職電子學 33" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=nRErHIxTiRM" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本集以同型号电晶体贝塔分别为100与300为例，说明固定偏压下集极电流差三倍、共基极电路却只差0.7%，并用NPN算清共基极偏压为何稳定、怕什么及何时饱和。随后完整示范一题PNP的“先标各点电压、再用高的减低的”解法，结尾附两题练习与四题随堂考，适合想弄懂共基极偏压并避免正负号错误的人。</p>
+<h2>要点</h2>
+<ul>
+<li>核心对比：贝塔100与300在固定偏压下集极电流差三倍，在共基极电路中只差0.7%。</li>
+<li>0.7%的前提是基极直接接地；基极串联电阻后，贝塔的影响就会回来，视频在03:55给出例子。</li>
+<li>内容从射极算起IE、IC、VCB、VCE，并涵盖单电源做法、电压放大与饱和判断。</li>
+<li>PNP例题不背正负号：先在图上标明每一点几伏，再用高的减低的；例题VBE取0.7V，饱和时的VBE、VCE以题目给定值为准。</li>
+<li>电压增益约190倍是在输出未接负载时，用26mV除以射极电流估算得出的。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11272 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（nRErHIxTiRM.en.json3），第1次尝试成功】</p><p>[00:00] Three resistors:</p><p>[00:01] one on top, one below,</p><p>[00:03] and one across the middle.</p><p>[00:04] Many students skip</p><p>[00:05] this exam question at first.</p><p>[00:07] It looks the most complex,</p><p>[00:08] but it takes just two short equations.</p><p>[00:10] VCE is even easier</p><p>[00:12] than with only an emitter resistor.</p><p>[00:14] Hi, I&#x27;m Teacher Xiaodong.</p><p>[00:16] This is collector-emitter feedback bias:</p><p>[00:18] collector feedback plus an emitter resistor.</p><p>[00:20] We&#x27;ll solve it today, and build one formula</p><p>[00:22] that fits all four bias circuits.</p><p>[00:26] Then we&#x27;ll measure three points</p><p>[00:28] with a multimeter and find the bad part</p><p>[00:29] from the voltages.</p><p>[00:35] First, the layout.</p><p>[00:37] The supply goes down to RC,</p><p>[00:38] and RC to the collector.</p><p>[00:40] The emitter goes down to RE, then ground.</p><p>[00:42] RB sits across the collector and the base,</p><p>[00:45] so it&#x27;s fed from the collector.</p><p>[00:48] Supply current comes down,</p><p>[00:50] all of it through RC.</p><p>[00:51] It splits at the collector.</p><p>[00:53] The large part enters the transistor as IC.</p><p>[00:56] The small part takes RB to the base: IB.</p><p>[00:58] They join inside the transistor,</p><p>[01:00] leave the emitter as one,</p><p>[01:01] and reach ground through RE.</p><p>[01:03] Think of visitors going up a tower,</p><p>[01:05] some by elevator, some by stairs.</p><p>[01:07] The gate below and the exit</p><p>[01:08] on top count the same number of people.</p><p>[01:11] Let&#x27;s sum up. RC and RE both carry IE,</p><p>[01:14] and only RB carries IB.</p><p>[01:16] Three resistors, but just two currents.</p><p>[01:19] Once that&#x27;s clear in your head,</p><p>[01:20] the equations follow on their own.</p><p>[01:22] To find IB, take a path through the base:</p><p>[01:25] supply, RC, RB, base to emitter, RE, ground.</p><p>[01:30] There are four drops.</p><p>[01:31] IE times RC, IB times RB,</p><p>[01:33] 0.7 volts, and IE times RE.</p><p>[01:37] Two of them have IE.</p><p>[01:38] Combine them: IE times the sum of RC and RE.</p><p>[01:42] Then replace IE with one plus beta times IB,</p><p>[01:45] and only one unknown is left.</p><p>[01:47] Rearranged, IB is VCC minus VBE,</p><p>[01:50] over a denominator.</p><p>[01:52] That&#x27;s RB, plus one-plus-beta</p><p>[01:54] times the sum of RC and RE.</p><p>[01:58] It&#x27;s a mouthful, so write the brackets.</p><p>[02:00] Add RC and RE first, then multiply.</p><p>[02:04] There are two common slips.</p><p>[02:06] One is scaling only RE,</p><p>[02:07] forgetting RC carries IE too.</p><p>[02:09] The other is worse:</p><p>[02:10] just adding all three. In our example,</p><p>[02:12] that makes IB 4.8 times too big.</p><p>[02:15] The output path runs</p><p>[02:16] from the supply through RC,</p><p>[02:19] the transistor, and RE, to ground.</p><p>[02:21] The top and bottom resistors</p><p>[02:23] carry the same IE, so just add them.</p><p>[02:25] Put that together, and VCE equals VCC,</p><p>[02:28] minus IE times the sum of RC and RE.</p><p>[02:31] With only an emitter resistor,</p><p>[02:33] the top carries IC</p><p>[02:33] and the bottom carries IE,</p><p>[02:35] so strictly you subtract twice.</p><p>[02:38] Here they match.</p><p>[02:38] Subtract once, with no approximation.</p><p>[02:41] There&#x27;s also a shortcut for checking.</p><p>[02:43] From the collector through RB to the base,</p><p>[02:45] then the emitter:</p><p>[02:46] VCE is IB times RB, plus 0.7 volts.</p><p>[02:50] Here&#x27;s the problem.</p><p>[02:51] 12 volts, RB 100 kilohms,</p><p>[02:53] RC 3 kilohms, RE 1 kilohm, beta 100.</p><p>[02:57] Find IC and VCE.</p><p>[02:59] 3 plus 1 is 4 kilohms.</p><p>[03:01] Times 101 is 404.</p><p>[03:04] Add 100, and the denominator is 504 kilohms.</p><p>[03:08] Divide 11.3 volts by that.</p><p>[03:11] IB is about 22.4 microamps.</p><p>[03:13] Times 100, IC is 2.24 milliamps.</p><p>[03:17] Times 101, IE is about 2.26.</p><p>[03:20] The two resistors,</p><p>[03:21] 4 kilohms in all, drop 9.06 volts.</p><p>[03:24] VCE is 2.94 volts.</p><p>[03:26] Check it. 22.4 microamps</p><p>[03:28] times 100 kilohms is 2.24 volts.</p><p>[03:31] Add 0.7, and it&#x27;s 2.94. It matches.</p><p>[03:34] To go faster, call 101 just 100.</p><p>[03:36] The denominator is 500,</p><p>[03:38] IB is 22.6 microamps,</p><p>[03:40] IC 2.26 milliamps, and VCE 2.96 volts.</p><p>[03:44] They differ by under one percent,</p><p>[03:46] fine for multiple choice.</p><p>[03:48] Watch the units.</p><p>[03:49] Microamps times 100, in milliamps, is 2.26.</p><p>[03:53] Write 2.26 microamps,</p><p>[03:55] and it&#x27;s a thousand times too small.</p><p>[03:56] Put all four bias circuits side by side.</p><p>[03:59] The numerator is always VCC minus 0.7.</p><p>[04:02] The bottom has one form too:</p><p>[04:03] RB, plus one-plus-beta times R.</p><p>[04:06] Only the value of R changes.</p><p>[04:09] To fill it in, ask one thing.</p><p>[04:11] On the path for IB,</p><p>[04:12] which resistors carry IE?</p><p>[04:14] In fixed bias,</p><p>[04:15] none of them carry IE, so R is zero.</p><p>[04:18] Add an emitter resistor, and R is RE.</p><p>[04:20] Move RB to the collector, and R is RC.</p><p>[04:23] Use both together, and R is RC plus RE.</p><p>[04:26] Fixed bias does have an RC,</p><p>[04:28] so why leave it out?</p><p>[04:29] Because its RB goes straight to the supply.</p><p>[04:32] The input path never passes through RC.</p><p>[04:34] So don&#x27;t memorize four formulas.</p><p>[04:36] See where the top of RB goes,</p><p>[04:38] then check for a resistor under the emitter,</p><p>[04:41] and you can write it down.</p><p>[04:42] When current climbs,</p><p>[04:43] two hands here pull it back.</p><p>[04:45] The upper hand is RC.</p><p>[04:47] More current pulls the collector voltage</p><p>[04:49] down, and the top of RB drops with it.</p><p>[04:52] The lower hand is RE.</p><p>[04:54] More current raises the emitter voltage</p><p>[04:56] and pushes the base up,</p><p>[04:57] so the bottom of RB rises.</p><p>[05:00] With the top lower and the bottom higher,</p><p>[05:02] RB has less voltage across it.</p><p>[05:04] IB falls, and IC is pulled partway back.</p><p>[05:07] Now some numbers.</p><p>[05:08] Set three circuits</p><p>[05:09] to about the same operating point,</p><p>[05:11] with RC and RE totaling 4 kilohms.</p><p>[05:14] Then change beta from 100 to 200.</p><p>[05:17] On paper, fixed bias wants 4.48 milliamps,</p><p>[05:20] emitter bias 3.74.</p><p>[05:22] Both pass the 2.95 milliamp limit,</p><p>[05:24] so both saturate.</p><p>[05:26] With both feedbacks,</p><p>[05:27] IC is just 2.5 milliamps,</p><p>[05:29] up only 12 percent, and VCE is 1.95 volts.</p><p>[05:33] But give credit fairly. Take out RE,</p><p>[05:36] keep only the collector feedback,</p><p>[05:37] and IC still rises just 15 percent.</p><p>[05:40] The 3 kilohm RC does most of the work.</p><p>[05:43] Adding the 1 kilohm RE takes 15 percent down</p><p>[05:45] to 12, less of a gain than you&#x27;d think.</p><p>[05:48] The denominator shows why.</p><p>[05:50] RC and RE are added,</p><p>[05:52] so the larger one does more of the work.</p><p>[05:54] In our example, VCE was 2.94 volts,</p><p>[05:57] well below the middle of 12.</p><p>[05:59] The signal has little room to swing down.</p><p>[06:01] To move it to 6 volts, work backward.</p><p>[06:04] RC and RE share 6 volts.</p><p>[06:06] Divide by 4 kilohms,</p><p>[06:07] and IE is 1.5 milliamps.</p><p>[06:09] Over 101, IB is about 14.85 microamps.</p><p>[06:13] 6 minus 0.7 leaves 5.3 volts across RB.</p><p>[06:17] Divide, and it&#x27;s about 357 kilohms.</p><p>[06:20] The nearest standard value is 360 kilohms.</p><p>[06:23] VCE lands at 6.02 volts.</p><p>[06:26] But there&#x27;s a cost.</p><p>[06:27] With a larger RB, going</p><p>[06:28] to a beta of 200 raises IC by 31 percent.</p><p>[06:32] Before, it was only 12.</p><p>[06:34] A centered point and a steady</p><p>[06:35] current pull against each other here.</p><p>[06:38] The designer has to choose.</p><p>[06:39] Do we need to check for saturation?</p><p>[06:42] The shortcut equation tells us.</p><p>[06:44] It says VCE is IB times RB, plus 0.7 volts.</p><p>[06:48] As long as the transistor conducts,</p><p>[06:50] VCE is above 0.7,</p><p>[06:52] so the DC operating point can&#x27;t saturate.</p><p>[06:54] The emitter resistor isn&#x27;t the reason.</p><p>[06:56] It&#x27;s RB being on the collector.</p><p>[06:58] With RB on the supply,</p><p>[07:00] it could saturate even with RE.</p><p>[07:02] And that&#x27;s with no signal.</p><p>[07:03] A signal that&#x27;s too</p><p>[07:04] big will still get clipped.</p><p>[07:07] The gain takes a hit too.</p><p>[07:09] With no capacitor across RE and no load,</p><p>[07:11] it&#x27;s only about RC over RE,</p><p>[07:13] around three here.</p><p>[07:16] To get the gain back,</p><p>[07:17] textbooks put a bypass capacitor across RE.</p><p>[07:20] They also split RB in two,</p><p>[07:21] with the same total, and add a capacitor</p><p>[07:23] from the middle to ground.</p><p>[07:25] The DC math doesn&#x27;t change at all.</p><p>[07:27] You&#x27;ve built the circuit,</p><p>[07:28] but the scope shows no output.</p><p>[07:30] Set the multimeter to DC volts,</p><p>[07:32] black probe to ground,</p><p>[07:33] and measure the collector,</p><p>[07:34] base, and emitter in turn.</p><p>[07:37] When it&#x27;s healthy,</p><p>[07:38] in our example, the collector is 5.21 volts,</p><p>[07:41] the base 2.96, and the emitter 2.26.</p><p>[07:46] Check base and emitter first.</p><p>[07:48] About 0.7 volts apart means it&#x27;s conducting.</p><p>[07:51] If the collector is at 12 volts</p><p>[07:52] and the emitter is at zero,</p><p>[07:54] RC has no drop, so no current is flowing.</p><p>[07:58] Now look at the base.</p><p>[07:59] If it&#x27;s zero too, suspect RB first:</p><p>[08:01] open, or in the wrong hole.</p><p>[08:03] With no base current,</p><p>[08:04] the transistor stays off.</p><p>[08:05] If all three points are near zero</p><p>[08:07] and the supply is at 12 volts,</p><p>[08:09] RC is probably open.</p><p>[08:10] Nothing gets down.</p><p>[08:12] If the collector and base</p><p>[08:14] are both near 12 volts, RB is connected,</p><p>[08:16] but the current can&#x27;t get out.</p><p>[08:18] The fault is below the base:</p><p>[08:20] either RE is open,</p><p>[08:21] or the base-emitter junction is bad.</p><p>[08:23] The emitter voltage tells you which.</p><p>[08:25] If the junction is open,</p><p>[08:26] RE holds the emitter at ground,</p><p>[08:28] so it reads zero. If RE is open,</p><p>[08:30] the emitter floats and reads high,</p><p>[08:32] depending on your meter&#x27;s resistance.</p><p>[08:34] One more. If the collector</p><p>[08:35] and emitter both read about 3 volts,</p><p>[08:38] the transistor is probably</p><p>[08:38] shorted between them.</p><p>[08:40] The two resistors divide 12 volts,</p><p>[08:42] leaving exactly 3.</p><p>[08:45] My advice: work out</p><p>[08:45] the three normal voltages first,</p><p>[08:47] and write them beside the schematic.</p><p>[08:49] Then anything wrong stands out.</p><p>[08:51] Question one. A 10 volt supply,</p><p>[08:54] RB 172 kilohms, RC 1.5 kilohms,</p><p>[08:58] RE 500 ohms, beta 99.</p><p>[09:00] Find IB, IE, and VCE.</p><p>[09:03] Next, a design. A 15 volt supply,</p><p>[09:05] RC 2 kilohms, RE 1 kilohm, beta 99.</p><p>[09:09] We want VCE at 7.5 volts. How big is RB?</p><p>[09:12] And one fault. In our example,</p><p>[09:14] the collector reads 12 volts,</p><p>[09:16] and the base and emitter both read zero.</p><p>[09:18] What do you check first?</p><p>[09:20] Pause now, then check your answers.</p><p>[09:22] Question one. The two total 2 kilohms,</p><p>[09:24] times 100 is 200, so the denominator is 372.</p><p>[09:28] Into 9.3 volts, IB is 25 microamps,</p><p>[09:31] and IE 2.5 milliamps.</p><p>[09:34] 10 minus 5 leaves 5 volts for VCE.</p><p>[09:36] The shortcut:</p><p>[09:37] 25 microamps times RB is 4.3 volts.</p><p>[09:40] Add 0.7, and it&#x27;s 5 again.</p><p>[09:42] The design. 3 kilohms drops 7.5 volts,</p><p>[09:45] so IE is 2.5 milliamps, IB 25 microamps.</p><p>[09:49] Into 6.8 volts, RB is 272 kilohms.</p><p>[09:52] The fault. The collector is at the supply</p><p>[09:54] and the emitter has no voltage, so it&#x27;s off.</p><p>[09:57] Check RB and its two legs first.</p><p>[09:59] Back to that exam page.</p><p>[10:01] Three resistors look messy,</p><p>[10:02] but you only need to ask one thing:</p><p>[10:04] does this resistor carry IE, or IB?</p><p>[10:07] Add the ones with IE,</p><p>[10:09] and multiply by one plus beta.</p><p>[10:11] Leave the IB one as it is.</p><p>[10:12] That&#x27;s your equation.</p><p>[10:14] Next time you meet a new bias circuit,</p><p>[10:15] try the same question.</p><p>[10:18] Which of the four bias types trips you up?</p><p>[10:20] Tell me below.</p><p>[10:22] If this helped, like,</p><p>[10:23] subscribe, and share it</p><p>[10:25] with a classmate who&#x27;s fighting with bias.</p></div></details>
+</article>
+<div class="pager"><a href="244-约炮软件最新玩法丨約會丨把妹丨情感丨戀愛丨約炮丨男性自我提升丨短期關係丨長期關係丨dating-in-china.html">← 约炮软件最新玩法丨約會丨把妹丨情感丨戀愛丨約炮丨男性自我提升</a><a href="246-電壓沒放大也叫放大電路-射極隨耦器偏壓一次算懂-高職電子學-32.html">電壓沒放大也叫放大電路？射極隨耦器偏壓一次算懂｜高職電子學  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

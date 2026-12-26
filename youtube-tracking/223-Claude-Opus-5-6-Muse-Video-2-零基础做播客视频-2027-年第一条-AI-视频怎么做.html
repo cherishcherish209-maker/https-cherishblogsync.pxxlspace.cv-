@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Opus 5.6 + Muse Video 2 零基础做播客视频 2027 年第一条 AI 视频怎么做？ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Claude Opus 5.6 + Muse Video 2 零基础做播客视频 2027 年第一条 AI 视频怎么做？</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·氪學家</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/b7nPgPrfq9w" title="Claude Opus 5.6 + Muse Video 2 零基础做播客视频 2027 年第一条 AI 视频怎么做？" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=b7nPgPrfq9w" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这是一期零基础 AI 视频教程，演示如何用 Muse Video 2 和 Claude Opus 5.6，从一句提示词开始一步步做出三人播客视频。视频从提示词与参数、自定义角色和段子讲起，进阶到一次生成 30 秒三人播客，并演示把 Muse Video 2 接入 Claude，让 Opus 5.6 自行编写对话、批量生成三条视频。</p>
+<h2>要点</h2>
+<ul>
+<li>一句话生成第一条 AI 视频，讲解提示词和参数的用法</li>
+<li>加入角色图，让猪八戒按指定形象和自写段子来表演</li>
+<li>三个角色同台，一次生成 30 秒播客；示例角色为孙悟空、猪八戒和白骨精，宽高比为 16:9</li>
+<li>将 Muse Video 2 接入 Claude 桌面端，发一条消息让 Opus 5.6 自写对话，一次做出三条视频</li>
+<li>本期工具包括 Higgsfield（Muse Video 2、Muse Image 2）与 Claude 桌面端（Opus 5.6）；付费套餐新用户可获得 7 天 Muse Video 2 免费使用</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8273 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（b7nPgPrfq9w.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] 白姐 他打完你</p><p>[00:02] 当天就被师父开除了</p><p>[00:04] 真的？那这三棒 值了</p><p>[00:07] 好 那今天是圣诞节啊</p><p>[00:09] 首先在视频开始前呢</p><p>[00:10] 祝大家圣诞节快乐</p><p>[00:12] 那前两天呢被一个小伙伴问到</p><p>[00:14] 如何用这个 AI 去生成视频</p><p>[00:16] 我是万万没想到啊</p><p>[00:17] 都快马上2027年了</p><p>[00:19] 还有人不知道 AI 视频怎么做</p><p>[00:21] 我说你去看我的频道</p><p>[00:22] 他说你的频道呢讲得太复杂</p><p>[00:24] 什么视频模型啊 MCP 啊</p><p>[00:26] 提示词啊 看得一头雾水</p><p>[00:28] 那这一期呢我就来以这个</p><p>[00:30] 开头的播客视频为案例</p><p>[00:31] 来完完整整 从零开始</p><p>[00:33] 给大家演示一下这类视频的制作过程</p><p>[00:36] 我保证啊 任何零基础的小白</p><p>[00:38] 看了我这期视频</p><p>[00:39] 都能快速地生成类似的内容</p><p>[00:41] 也保证这个批量制作这类视频的难度</p><p>[00:43] 要远远低于你的想象</p><p>[00:45] 同时只要你稍微有一点点</p><p>[00:47] 举一反三的能力</p><p>[00:48] 就可以推而广之到</p><p>[00:49] 做其他类型的视频上</p><p>[00:51] 那本期视频呢</p><p>[00:52] 我们用到的平台是 Higgsfield</p><p>[00:54] 所用的模型呢</p><p>[00:54] 是 Meta 家最新的 Muse Video 2</p><p>[00:56] 同时呢还会用到</p><p>[00:57] 最新的 Claude Opus 5.6</p><p>[00:59] 那为什么用这个 Muse 2 这个模型</p><p>[01:01] 无非就是因为它家相当的便宜啊</p><p>[01:03] 因为现在这个 Higgsfield 上有活动</p><p>[01:05] 订阅付费套餐的新用户</p><p>[01:07] 可以获得7天 Muse Video 2 的免费使用</p><p>[01:09] 没有并发限制和批处理限制</p><p>[01:11] 链接我放在视频下方的描述和置顶评论</p><p>[01:14] 有需要的小伙伴赶紧冲</p><p>[01:16] 好 那我们废话不多说</p><p>[01:17] 先来动手走一遍流程</p><p>[01:19] 让大家对这个生成的过程</p><p>[01:21] 有一个完整的了解</p><p>[01:22] 然后呢我们再用这个 MCP 来批量生成</p><p>[01:25] 那因为我们是这个零基础的教学</p><p>[01:27] 所以先需要给大家科普的第一件事</p><p>[01:30] 就是我们生成一个视频</p><p>[01:31] 需要哪些东西</p><p>[01:32] 或者说是需要哪些材料</p><p>[01:34] 我们现在用任何一个</p><p>[01:35] 视频生成模型去做视频</p><p>[01:37] 至少需要两样东西</p><p>[01:38] 一个叫提示词 一个叫参数</p><p>[01:41] 提示词是用来告诉模型</p><p>[01:42] 我们要做什么样的视频</p><p>[01:44] 比如说 给我做一个</p><p>[01:45] 猪八戒说脱口秀的视频</p><p>[01:47] 那这就是一句简单的提示词</p><p>[01:48] 或者 给我做一个</p><p>[01:49] 孙悟空在街上炒菜的视频</p><p>[01:51] 这也是一个简单的提示词</p><p>[01:53] 那说白了 提示词就和我们平时说话</p><p>[01:55] 没有太大的区别</p><p>[01:56] 我们今天的模型 Muse 2</p><p>[01:58] 针对这个提示词的理解呢</p><p>[02:00] 也已经到了一个非常智能的水平</p><p>[02:01] 当然如果要做更复杂的视频</p><p>[02:03] 就需要更复杂的提示词</p><p>[02:05] 提示词具体怎么写</p><p>[02:06] 一会我也会为大家演示</p><p>[02:07] 那另一个呢就是参数</p><p>[02:09] 参数是告诉模型</p><p>[02:10] 我们生成的视频具体的数据</p><p>[02:12] 比如说这个宽高比是多少</p><p>[02:14] 横版还是竖版</p><p>[02:15] 分辨率是多少</p><p>[02:16] 生成多少秒的视频</p><p>[02:17] 那这个很好理解啊</p><p>[02:19] 所以提示词和参数</p><p>[02:20] 是我们生成一个视频必须的东西</p><p>[02:22] 这样生成视频的过程</p><p>[02:24] 行业内呢也叫文生视频</p><p>[02:26] 好 那我们也别光说不练啊</p><p>[02:27] 就直接来做一个</p><p>[02:29] 我们进入这个 Higgsfield</p><p>[02:30] 直接点击最上方的视频这里</p><p>[02:32] 页面跳转之后</p><p>[02:33] 模型呢我们就选这个</p><p>[02:34] Muse Video 2 就可以</p><p>[02:35] 那往下走啊</p><p>[02:36] 这里就可以找到这个提示词输入的位置</p><p>[02:39] 好 我们来直接输入</p><p>[02:40] 猪八戒在说脱口秀</p><p>[02:41] 就这样一句简单的提示词就可以</p><p>[02:43] 然后下方是参数</p><p>[02:44] 第一个视频时长</p><p>[02:46] 我们简单做一个15秒</p><p>[02:47] 那第二个是宽高比</p><p>[02:49] 我们做一个竖版的 就选这个9:16</p><p>[02:51] 最后一个是分辨率</p><p>[02:52] 这里这个 Muse 2 现在只能跑720p</p><p>[02:55] 那最后一个是批次 我们做一个就可以</p><p>[02:58] 它最多一次可以并发生成四个</p><p>[03:00] 好 我们点击一下生成</p><p>[03:01] OK 视频已经出来了 我们来看一下</p><p>[03:03] 大家好 我是猪八戒</p><p>[03:05] 有人说我长得像猪</p><p>[03:06] 其实我这是专业对口</p><p>[03:08] 我去应聘保安</p><p>[03:12] 人家说 我这个体型</p><p>[03:13] 一人能顶两扇门</p><p>[03:18] 那这就是一个我们最简单的</p><p>[03:19] AI 视频的制作流程</p><p>[03:21] 那到这里呢可能有小伙伴要说了</p><p>[03:23] 这个猪八戒的形象我不喜欢</p><p>[03:25] 能不能换成我要求的猪八戒的形象</p><p>[03:27] 或者说 这个段子我不喜欢</p><p>[03:29] 能不能换成我指定的段子</p><p>[03:30] 那当然没问题啊</p><p>[03:32] 要完成这两个要求</p><p>[03:33] 我们就需要做两件事情</p><p>[03:35] 首先 就是要有一张猪八戒的图片</p><p>[03:37] 其次呢 就是去把这个提示词</p><p>[03:39] 写得更细致一些</p><p>[03:40] 在这个提示词中包含我们想要的段子</p><p>[03:43] 那我们先来做一个猪八戒的形象</p><p>[03:45] 同样还是在 Higgsfield</p><p>[03:46] 我们点击上方的图像</p><p>[03:48] 页面跳转之后</p><p>[03:49] 我们在下方图片生成模型这里</p><p>[03:52] 也选这个 Muse Image 2</p><p>[03:53] 因为这个确实便宜</p><p>[03:55] 分辨率要2K 图片宽高比16:9</p><p>[03:58] 这两个按默认就行</p><p>[03:59] 那最后呢是批次</p><p>[04:00] 我们直接出四张 方便我们筛选</p><p>[04:02] 好 然后呢我来写一下提示词</p><p>[04:04] 比如说 我这里想要做的</p><p>[04:06] 是一个真人版的猪八戒形象</p><p>[04:08] 穿着紫色的西装 红色的领带</p><p>[04:10] 下身是海滩大裤衩</p><p>[04:12] 好 这样就可以 我们来提交一下</p><p>[04:14] 大家可以在这里呢</p><p>[04:15] 随意地描述你想象中的形象</p><p>[04:17] OK 图片很快就出来了</p><p>[04:18] 那我们选这个第三张图吧</p><p>[04:20] 然后呢我们回到视频这里</p><p>[04:22] 模型还是选 Muse 2 没有变</p><p>[04:24] 然后点击全能参考这里</p><p>[04:25] 好 然后呢可以在图像生成这里</p><p>[04:27] 找到刚刚生成的形象</p><p>[04:29] 我们来选择一下</p><p>[04:30] 然后呢我们来写提示词</p><p>[04:32] 我们原来的提示词只有一句话</p><p>[04:34] 猪八戒在说脱口秀</p><p>[04:35] 那么如果我们想指定他说的内容</p><p>[04:37] 就可以在这个后面加上这些内容</p><p>[04:39] 内容我就不复述了</p><p>[04:40] 大家换成任何的内容都可以</p><p>[04:43] 然后为了可以让这个模型</p><p>[04:44] 更加准确地用到</p><p>[04:45] 我们这个猪八戒的形象</p><p>[04:47] 我们可以在提示词猪八戒这里</p><p>[04:49] 输入 @ 符号</p><p>[04:50] 好 找到上面的图片 选择一下</p><p>[04:52] 其他下面这些参数呢 我们都不变</p><p>[04:54] 好 我们来提交看一下</p><p>[04:55] OK 我们看一下效果啊</p><p>[04:57] 很多人问我</p><p>[04:58] 走了十万八千里还吃全素</p><p>[05:00] 怎么一点没瘦？</p><p>[05:01] 这叫过劳肥！</p><p>[05:03] 前面老板天天被抓</p><p>[05:05] 旁边猴子天天卷我</p><p>[05:08] 我喝凉水都长肉！</p><p>[05:11] 好 我们看到</p><p>[05:12] 在提交图片之后</p><p>[05:13] 猪八戒的形象就和我们要求的一致了</p><p>[05:16] 同时在提示词里写了具体的段子之后</p><p>[05:18] 猪八戒也按照我们的要求表演了</p><p>[05:21] 所以说我们可以用这种</p><p>[05:22] 图片加具体的提示词的方式</p><p>[05:24] 来生成更加可控的视频效果</p><p>[05:26] OK 那有了这个基础</p><p>[05:28] 那接下来呢我们就难度升级</p><p>[05:29] 来做我们开头演示的</p><p>[05:31] 三个角色的播客效果</p><p>[05:32] 那聪明的小伙伴</p><p>[05:33] 一定能知道怎么做啊</p><p>[05:35] 没错 既然我们有三个角色</p><p>[05:37] 那么就分别给到这三个角色</p><p>[05:38] 各自的图片作为参考</p><p>[05:40] 那这里我给到的是</p><p>[05:41] 孙悟空 猪八戒 还有白骨精的形象</p><p>[05:43] 提示词呢是我用 Claude 写的</p><p>[05:45] 写法呢一会儿我们会演示到</p><p>[05:47] 我先说一下这个提示词的构成</p><p>[05:49] 主要分为四大块</p><p>[05:50] 首先第一块</p><p>[05:51] 说明场景 视频风格 以及主要角色</p><p>[05:53] 那第二块呢是说明机位</p><p>[05:55] 可以看到每一个角色</p><p>[05:56] 单独分配了一个机位</p><p>[05:58] 还有一个是全景机位</p><p>[05:59] 符合这个播客的场景设置</p><p>[06:01] 那第三块是详细内容说明</p><p>[06:03] 包括具体的时间点 哪个角色说话</p><p>[06:05] 说的是什么</p><p>[06:06] 以及相关的动作和表情</p><p>[06:08] 第四块是一些补充的信息</p><p>[06:09] 包括对话语言 灯光色调</p><p>[06:11] 以及禁止出现的</p><p>[06:13] 比如说字幕 水印等等元素</p><p>[06:15] 好 那提示词图片呢</p><p>[06:16] 我都分别上传了</p><p>[06:17] 那为了让这个模型更准确地理解</p><p>[06:19] 我们还是一样啊</p><p>[06:20] 在提示词中 @ 一下对应角色的图片</p><p>[06:22] 比如在猪八戒这里 输入 @ 符号</p><p>[06:25] 好 找到猪八戒</p><p>[06:26] 那孙悟空也是一样</p><p>[06:27] @ 一下 找到孙悟空</p><p>[06:28] 好 白骨精这边也是一样</p><p>[06:30] 因为我们的提示词是30秒的播客</p><p>[06:33] 所以这里呢就把时长设成30秒</p><p>[06:35] 好 宽高比呢我们也做这个横版的16:9</p><p>[06:37] 然后我们来提交看一下</p><p>[06:38] OK 我们来看一下效果</p><p>[06:42] 当年你为啥变三次？</p><p>[06:44] 前两次 你师父都信了呀</p><p>[06:49] 我也信了 她带了饭！</p><p>[06:56] 那饭是癞蛤蟆变的！</p><p>[06:58] 那……这桃子呢？</p><p>[07:03] 放心 这是节目组买的</p><p>[07:09] 好 没啥大问题啊</p><p>[07:10] 就是有一句 猪八戒说她带了饭</p><p>[07:12] 她带了饭</p><p>[07:13] 这个饭做成儿化音了</p><p>[07:15] 但是我们也可以看到</p><p>[07:16] 在给到三个具体的形象</p><p>[07:18] 以及详细的提示词之后</p><p>[07:19] 模型的生成</p><p>[07:20] 基本上是跟着这个提示词走的</p><p>[07:22] 一下就可以生成30秒的视频</p><p>[07:24] 这其实在2026年初的时候</p><p>[07:26] 做30秒这种时长的视频</p><p>[07:28] 还是很少有模型能做到的</p><p>[07:29] 而且这个价格会很贵</p><p>[07:31] 而现在仅仅是一年的时间</p><p>[07:32] Muse Video 2 模型就能做出</p><p>[07:34] 这种又便宜 一致性又好的长视频了</p><p>[07:37] 那另外多说一句</p><p>[07:38] 我看这个白骨夫人也是风韵犹存</p><p>[07:41] 好 我们是一个正经的频道</p><p>[07:42] 那视频到这里呢</p><p>[07:43] 相信各位小伙伴都掌握了</p><p>[07:45] 利用视频生成模型</p><p>[07:46] 做文生视频和图生视频的流程</p><p>[07:49] 那么接下来我们就来利用 Agent</p><p>[07:50] 来批量化生成</p><p>[07:51] 那这里我用的是 Claude 来做演示</p><p>[07:53] 因为这个 Claude 前两天啊</p><p>[07:55] 刚刚上线了这个 Opus 5.6</p><p>[07:57] 做这类操作啊 还是手拿把掐的</p><p>[07:59] 那我们第一件事</p><p>[07:59] 是要把 Higgsfield 上的 Muse 2 模型</p><p>[08:02] 接入到 Claude 里面</p><p>[08:03] 我们点击上方的 MCP</p><p>[08:04] 那页面跳转之后</p><p>[08:06] 点击这个 Claude Code</p><p>[08:07] 同时呢我们看到</p><p>[08:08] 它这里还支持其他的 Agent</p><p>[08:10] 都有详细的说明</p><p>[08:11] 那这期我只是拿这个</p><p>[08:13] Claude 的桌面端来举例</p><p>[08:14] 好 我们复制这个提示词</p><p>[08:16] 然后我们来到 Claude</p><p>[08:17] 在对话中粘贴这个命令</p><p>[08:19] 好 回车提交</p><p>[08:20] 然后它执行的时候</p><p>[08:20] 会弹出一个浏览器授权</p><p>[08:23] 如果你的 Claude 和 Higgsfield</p><p>[08:24] 都是登录的状态</p><p>[08:25] 就可以看到这个 CLI 的授权页面</p><p>[08:28] 我们点击继续</p><p>[08:29] 好 提示授权完成</p><p>[08:30] 我们返回 Claude 这边</p><p>[08:31] 这里呢还需要一个授权 我们点击允许</p><p>[08:33] 好 我们看到现在这个 CLI 就已经安装好了</p><p>[08:36] 这里我安装在一个本地的文件夹下</p><p>[08:38] 如果要换文件夹</p><p>[08:40] 就直接和 Claude 说</p><p>[08:41] 让它额外授权一下就行</p><p>[08:42] 好 那我们刚刚的这个操作呢看似复杂</p><p>[08:45] 实际上大家可以理解成</p><p>[08:46] 经过刚刚的授权之后</p><p>[08:48] 我们就可以在 Claude 端</p><p>[08:49] 来控制 Muse Video 2 模型去生成了</p><p>[08:51] 而且因为我们使用的是 Opus 5.6</p><p>[08:54] 实际的操作反而会更简单</p><p>[08:55] 我把它称为许愿式生成啊</p><p>[08:57] 那我们模型这里呢</p><p>[08:58] 就选这个最新的5.6</p><p>[09:00] 思考模式直接拉满 Max</p><p>[09:02] 其实说实话 Low 也完全够用了</p><p>[09:04] 但是架不住 Claude 这两天</p><p>[09:05] 圣诞节双倍活动</p><p>[09:06] 咱作为一个土豪 根本不差这点额度</p><p>[09:09] 好 我们是一个正经的频道</p><p>[09:11] 提示词我们就这样写</p><p>[09:12] 给我调用 Higgsfield 上的</p><p>[09:13] Muse Video 2 模型</p><p>[09:15] 生成三个播客视频</p><p>[09:16] 每个视频时长30秒 宽高比16:9</p><p>[09:19] 角色分别是我给到你的</p><p>[09:20] 孙悟空 猪八戒和白骨精</p><p>[09:22] 对话内容你自己来写</p><p>[09:24] 要符合 Muse Video 2 的生成规则</p><p>[09:26] 好 这样就可以了</p><p>[09:27] 那如果大家有具体的播客段子</p><p>[09:29] 也可以在对话中</p><p>[09:30] 直接和这个 Opus 说就行</p><p>[09:31] 然后记得上传我们这三个角色</p><p>[09:33] 好 然后我们来回车提交一下</p><p>[09:35] OK 接下来呢我们就啥也不用管了</p><p>[09:37] 生成大概用这个5分钟左右</p><p>[09:39] 正好我们可以打开 D 盘</p><p>[09:40] 来温习一下珍藏已久的</p><p>[09:42] 刺激暴力多P人兽细腰巨R</p><p>[09:44] 经典国产猛片葫芦娃</p><p>[09:46] 好 我们是一个正经的频道</p><p>[09:48] OK 生成了 我们来挨个看一下</p><p>[09:50] 欢迎来到西游夜话</p><p>[09:53] 今天来了位老朋友</p><p>[09:55] 老朋友？你打了我三棒</p><p>[09:58] 那是上班 对事不对妖</p><p>[10:01] 白姐 他打完你</p><p>[10:03] 当天就被师父开除了</p><p>[10:07] 真的？那这三棒 值了</p><p>[10:10] 这段 剪掉</p><p>[10:14] 猴哥 咱们这是直播</p><p>[10:21] 八戒 听说你最近在减肥？</p><p>[10:24] 对！晚上我就吃一顿 特别自律</p><p>[10:29] 从天黑 吃到天亮</p><p>[10:31] 白姐 你是怎么保持身材的？</p><p>[10:35] 美人在骨 不在皮</p><p>[10:39] 可你……只有骨头啊！</p><p>[10:44] 快道歉 她真吃人</p><p>[10:50] 白姐 听说你去上班了？</p><p>[10:54] 对 白领 骨干 精英</p><p>[10:57] 简称白骨精</p><p>[10:58] 那你们还招人吗？</p><p>[11:00] 我特别能吃苦！</p><p>[11:02] 去掉苦字 全是实话</p><p>[11:05] 那你以前 是什么岗位？</p><p>[11:09] 取经十四年 主要负责喊散伙</p><p>[11:14] 巧了 我们正缺一个管裁员的</p><p>[11:20] 好 基本没有大问题</p><p>[11:21] 那很明显呢 用这种在 Claude 里</p><p>[11:23] 通过自然语言的方式</p><p>[11:25] 去批量生成视频的更加的效率</p><p>[11:27] 而且 Opus 5.6 这边呢</p><p>[11:28] 其实在生成视频之后也会做一次自检</p><p>[11:31] 我们看到它会检查出</p><p>[11:32] 视频可能存在的问题</p><p>[11:34] 那对于我们的核对和修改</p><p>[11:35] 也非常的有帮助</p><p>[11:36] 当然我在视频的开头也说过</p><p>[11:38] 其实我们可以通过</p><p>[11:39] Opus 5.6 连接 Muse 2 这种方式</p><p>[11:42] 完全可以举一反三</p><p>[11:43] 去做任何类型的视频</p><p>[11:44] 比如丢一个剧本给它</p><p>[11:46] 然后让它去生成对应的短剧</p><p>[11:47] 或者做一些电商的案例</p><p>[11:49] 比如我这期视频演示的</p><p>[11:50] 那唯一的区别</p><p>[11:51] 就是我们对这个 Opus 提的要求不一样</p><p>[11:54] 然后这个 Opus 这边呢</p><p>[11:55] 就会为我们去撰写相关的提示词</p><p>[11:57] 或者调用 Higgsfield 上的图片生成模型</p><p>[12:00] 去生成相关的图片</p><p>[12:01] 最终给到我们这个视频的结果</p><p>[12:02] 当然这里需要说明的是</p><p>[12:04] 实战中由于现在模型</p><p>[12:05] 生成视频的不确定性</p><p>[12:07] 想要得到一个完美的视频</p><p>[12:08] 通过多次生成 逐步改进</p><p>[12:10] 几乎是必经的步骤</p><p>[12:11] 那作为新手用户</p><p>[12:13] 我们千万不要追求</p><p>[12:14] 一次就生成完美的视频</p><p>[12:15] 好在这个 Muse 2 的模型单价够便宜</p><p>[12:18] 而且 Higgsfield 上对于新付费的用户</p><p>[12:20] 还可以免费用7天</p><p>[12:21] 拉低了试错成本</p><p>[12:22] 大家可以点击我视频下方</p><p>[12:24] 或者置顶评论的 Higgsfield 链接</p><p>[12:26] 注册玩一下</p><p>[12:27] 好 那这就是我们这期视频的全部内容</p><p>[12:29] 也希望大家在2027年</p><p>[12:30] 都能做出自己满意的视频</p><p>[12:32] 好 我们下期再见</p></div></details>
+</article>
+<div class="pager"><a href="222-openai-又搞活-Codex-支持声音生成-给视频配音-一期看懂.html">← openai 又搞活，Codex 支持声音生成，给视频配音？</a><a href="224-插電油電車旅充-先插牆壁還是先插車.html">插電油電車旅充，先插牆壁還是先插車？ →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

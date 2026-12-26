@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Just Made Switching to Gemini WAY Easier! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Google Just Made Switching to Gemini WAY Easier!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/4puPwGW0buU" title="Google Just Made Switching to Gemini WAY Easier!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=4puPwGW0buU" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍如何将 ChatGPT 或 Claude 的 AI 记忆与聊天记录迁移到 Gemini，避免从头重新介绍自己。内容涵盖记忆导入、聊天记录导出与上传等步骤，同时提醒哪些文件无法转移、资格限制及隐私风险，并建议先从记忆导入开始。</p>
+<h2>要点</h2>
+<ul>
+<li>记忆导入只需一次复制粘贴，导入前应先检查并删除过时或私密信息</li>
+<li>可从 ChatGPT 或 Claude 导出聊天记录，再以 ZIP 形式上传到 Gemini</li>
+<li>并非所有文件都能转移，且存在账号、年龄和地区等资格限制</li>
+<li>导入内容可能用于训练 Google 的 AI，上传前需做好隐私检查</li>
+<li>推荐做法：先从记忆导入开始</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">8537 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（4puPwGW0buU.ar-orig.json3），第1次尝试成功】</p><p>[00:00] جعلت جوجل الانتقال إلى Gemini أسهل بكثير</p><p>[00:03] . كم استغرق الأمر حتى يفهمك ذكاؤك</p><p>[00:05] الاصطناعي أخيرًا؟ أشهر من الشرح المتكرر</p><p>[00:09] لنفسك. هل ستتخلى حقًا عن كل ذلك؟ خبر سار</p><p>[00:12] ، ربما لن تضطر لذلك. لكن هناك أمر يجب أن</p><p>[00:15] تعرفه أولاً. اليوم، سأوضح لك كيفية جلب</p><p>[00:18] ذكائك الاصطناعي القديم معك إلى Gemini.</p><p>[00:20] هناك طريقتان للقيام بذلك. إحداهما تعتمد</p><p>[00:23] على النسخ واللصق. والأخرى تنقل محادثاتك</p><p>[00:26] الفعلية. وفي النهاية، سأخبرك بما سيتم</p><p>[00:29] تركه خلفك. إليك الأخبار إذًا. حساب تطبيق</p><p>[00:32] Gemini الخاص بجوجل نشر تذكيراً للتو. إذا</p><p>[00:35] كنت تنتقل إلى Gemini، يمكنك جلب ذكرياتك</p><p>[00:37] وسجل محادثاتك من تطبيق ذكاء اصطناعي آخر</p><p>[00:40] معك. كلمة صراحة سريعة. هذا ليس جديداً</p><p>[00:42] تماماً. أطلقت جوجل الميزة لأول مرة في</p><p>[00:45] مارس 2026، لكن ربما لم تكن تعلم بوجودها</p><p>[00:48] . وهي تعالج أحد أكثر جوانب الانتقال</p><p>[00:50] إزعاجاً. فكر فيما يحدث عند فتح تطبيق</p><p>[00:53] ذكاء اصطناعي جديد. إنه لا يعرف شيئاً عنك</p><p>[00:56] . لا يعرف ما الذي تفعله. لا يعرف كيف</p><p>[00:58] تفضل أن تكون إجاباتك. لا يعرف شيئاً عن</p><p>[01:01] ذلك المشروع الذي كنت تتحدث عنه لأسابيع.</p><p>[01:03] لذا تبدأ في كتابة كل شيء من جديد. هذا</p><p>[01:06] بطيء، ويمكن أن يبقيك عالقاً في مكانك،</p><p>[01:08] حتى عندما ترغب في تجربة شيء آخر. يوفر لك</p><p>[01:11] Gemini أداتين لهذا الغرض. الأولى تسمى</p><p>[01:14] استيراد الذاكرة. الذاكرة تعني ببساطة</p><p>[01:17] الأشياء التي يتذكرها الذكاء الاصطناعي</p><p>[01:20] عنك، تفضيلاتك، أسلوبك، والحقائق التي</p><p>[01:22] أخبرته بها. الثانية هي استيراد سجل</p><p>[01:25] المحادثات. وهي محادثاتك القديمة، الأخذ</p><p>[01:28] والرد الفعلي. يمكنك استخدام واحدة منهما</p><p>[01:31] أو كلتيهما، ولست بحاجة لأي تطبيقات</p><p>[01:33] إضافية. كل شيء مدمج في إعدادات Gemini.</p><p>[01:36] تقول جوجل إنها مجانية أيضاً. لكن ذاكرتك</p><p>[01:38] ومحادثاتك تنتقل بطرق مختلفة، لذا من</p><p>[01:41] المفيد معرفة الفرق بينهما. لنبدأ</p><p>[01:43] بالذاكرة لأنها الأسرع. إليك كيف يعمل</p><p>[01:46] الأمر. افتح Gemini. ادخل إلى إعداداتك.</p><p>[01:49] ابحث عن الخيار الذي يقول استيراد الذاكرة</p><p>[01:52] إلى Gemini. على الكمبيوتر، يمكنك القيام</p><p>[01:55] بذلك عبر gemini.google.com. على هاتفك،</p><p>[01:57] يمكنك العثور عليه في القائمة أسفل صورة</p><p>[02:00] ملفك الشخصي. يمنحك Gemini بعد ذلك نصاً</p><p>[02:03] جاهزاً. النص هو مجرد الرسالة التي تكتبها</p><p>[02:06] للذكاء الاصطناعي. تقوم بنسخ ذلك النص،</p><p>[02:08] وتفتح تطبيق الذكاء الاصطناعي القديم،</p><p>[02:11] وتلصقه وترسله. يرد عليك ذكاؤك الاصطناعي</p><p>[02:14] القديم بملخص لما يعرفه عنك. تنسخ تلك</p><p>[02:17] الإجابة، وتعود إلى Gemini، وتلصقها وتضغط</p><p>[02:20] على إضافة ذاكرة. هذا كل شيء. ينشئ Gemini</p><p>[02:23] محادثة جديدة تحتوي على تلك المعلومات،</p><p>[02:26] ويمكنه استخدامها لفهمك بشكل أفضل. إليك</p><p>[02:29] نصيحتي. اقرأ الملخص قبل لصقه. قد يحتوي</p><p>[02:32] ذكاؤك الاصطناعي القديم على أشياء عفا</p><p>[02:34] عليها الزمن. ربما غيرت وظيفتك. ربما تركت</p><p>[02:37] مشروعاً ما. ربما التقط شيئاً قلته مرة</p><p>[02:40] واحدة فقط. احذف ما هو خاطئ، وأصلح ما هو</p><p>[02:43] قديم. كما أنصحك بإزالة أي شيء خاص لا</p><p>[02:46] يحتاجه Gemini. إذا كان لا يساعدك في عملك</p><p>[02:48] ، فاتركه. وتأكد من تفعيل خاصية الذاكرة</p><p>[02:51] في إعدادات Gemini الخاصة بك. أنت تريد أن</p><p>[02:53] يتمكن Gemini من استخدام ما قدمته له للتو</p><p>[02:56] . توقف سريع قبل أن أريك الجزء التالي.</p><p>[02:58] لدينا خارطة طريق لمدة 30 يوماً داخل مجلس</p><p>[03:01] إدارة AI Profit. إنها تمنحك مساراً</p><p>[03:04] واضحاً لتعلم أدوات الذكاء الاصطناعي</p><p>[03:06] ودمجها في عملك اليومي، خطوة بخطوة. هناك</p><p>[03:09] أيضاً أربع مكالمات تدريبية كل أسبوع. إذا</p><p>[03:12] تعثرت في نقل إعداداتك أو لم تكن متأكداً</p><p>[03:14] مما يجب أن تخبر به Gemini عن عملك، فاطرح</p><p>[03:17] ذلك في مكالمة واسأل. لقد رأيت للتو مقدار</p><p>[03:20] ما يحتاجه الذكاء الاصطناعي لمعرفته عنك.</p><p>[03:22] الرابط في الوصف أو اذهب إلى</p><p>[03:24] aiprofitboardroom.com. الآن، الشيء</p><p>[03:27] الأكبر، سجل محادثاتك. الملخص مفيد، لكنه</p><p>[03:30] ليس مثل محادثاتك الحقيقية. أنت لا تريد</p><p>[03:33] أن تضيع تلك المحادثات. لذا، الخطوة</p><p>[03:35] الأولى هي طلب بياناتك من ذكائك الاصطناعي</p><p>[03:38] القديم. هذا يسمى تصديراً. إنه تنزيل</p><p>[03:40] لأشيائك الخاصة. إذا كنت قادماً من</p><p>[03:43] ChatGPT، انقر على اسمك، ثم الإعدادات، ثم</p><p>[03:45] عناصر التحكم في البيانات. انقر على تصدير</p><p>[03:48] ، ثم قم بتأكيده. سيرسل لك ChatGPT رابط</p><p>[03:52] تنزيل. إذا كنت قادماً من Claude، انقر</p><p>[03:54] على اسمك، ثم الإعدادات، ثم الخصوصية.</p><p>[03:57] انقر على تصدير، واختر النطاق الزمني</p><p>[03:59] الخاص بك، ثم أكد ذلك. يصل الرابط عبر</p><p>[04:02] البريد الإلكتروني. افعل ذلك عبر الويب أو</p><p>[04:04] تطبيق سطح المكتب لأن تطبيق الهاتف لا</p><p>[04:06] يدعم التصدير. يحتوي Claude على خطوة</p><p>[04:09] إضافية واحدة. الملف الأول الذي تحصل عليه</p><p>[04:11] يحتوي على المزيد من الروابط. افتحه في</p><p>[04:14] عارض نصوص، واعثر على روابط التصدير تحت</p><p>[04:16] قسم المحادثات، وقم بتنزيل ملفات zip تلك</p><p>[04:19] . والآن، إليك الجزء الذي يقع فيه الكثير</p><p>[04:21] من الناس. تنتهي صلاحية روابط التنزيل تلك</p><p>[04:25] بعد 24 ساعة. لذا لا تترك ذلك البريد</p><p>[04:27] الإلكتروني معلقاً. احصل على الملف فور</p><p>[04:30] وصوله. تقول جوجل إن التصدير قد يستغرق ما</p><p>[04:32] يصل إلى يوم واحد. الخطوة الثانية هي</p><p>[04:35] التحميل. عد إلى Gemini على الويب. إذا</p><p>[04:37] كنت تستخدم هاتفك، استخدم متصفحك واذهب</p><p>[04:41] إلى gemini.google.com. افتح &quot;استيراد</p><p>[04:43] الذاكرة إلى Gemini&quot;. تحت &quot;استيراد</p><p>[04:45] المحادثات&quot;، انقر على إضافة. ثم اختر ملف</p><p>[04:48] zip الخاص بك. ملف zip هو مجرد مجموعة من</p><p>[04:50] الملفات مضغوطة في ملف واحد. لا تقم بفك</p><p>[04:53] ضغطه. Gemini يحتاج إلى ملف zip. يمكن أن</p><p>[04:56] يصل حجم كل ملف إلى 5 جيجابايت، ويمكنك</p><p>[04:58] رفع ما يصل إلى خمسة ملفات مضغوطة في</p><p>[05:00] اليوم. بمجرد الانتهاء، ستظهر محادثاتك</p><p>[05:02] القديمة في قائمة المحادثات. تحتوي هذه</p><p>[05:05] المحادثات على أيقونة صغيرة لتعرف أنه تم</p><p>[05:07] استيرادها. يمكنك البحث عنها، ويمكنك</p><p>[05:09] متابعة المحادثة من حيث توقفت تماماً. إذا</p><p>[05:12] انقطع التحميل، فقد تظهر بعض المحادثات</p><p>[05:14] بشكل جزئي فقط. سيقوم &quot;جيمناي&quot; بإعلامك</p><p>[05:17] بذلك. ما عليك سوى حذف ذلك الاستيراد</p><p>[05:19] والمحاولة مرة أخرى. حسناً، لقد وعدتك</p><p>[05:22] بذكر العيوب. إليك ما سيتم تركه خلفك. هذه</p><p>[05:25] العملية تنقل نصوص محادثاتك فقط. هي لا</p><p>[05:28] تجلب ملفات مشاريعك، ولا المرفقات، ولا</p><p>[05:31] الصور أو الملفات التي أنشأها لك ذكاؤك</p><p>[05:33] الاصطناعي القديم. لذا، إذا كان لديك</p><p>[05:36] مستند أو صورة تهتم لأمرها، فاحفظها بنفسك</p><p>[05:39] أولاً. يرجى عدم حذف حسابك القديم بافتراض</p><p>[05:42] أن كل شيء قد تم نقله. هناك أيضاً قواعد</p><p>[05:44] حول من يمكنه استخدام هذه الميزة. يجب أن</p><p>[05:46] يكون عمرك 18 عاماً أو أكثر. تحتاج إلى</p><p>[05:48] حساب &quot;جوجل&quot; شخصي وحساب شخصي في ذكائك</p><p>[05:50] الاصطناعي القديم أيضاً. حسابات العمل،</p><p>[05:53] والحسابات المدرسية، والحسابات الخاضعة</p><p>[05:55] للإشراف لا تعمل. مكان إقامتك مهم أيضاً.</p><p>[05:58] تقول صفحة مساعدة &quot;جوجل&quot; إنها غير متاحة</p><p>[06:01] في المنطقة الاقتصادية الأوروبية أو</p><p>[06:03] سويسرا. بالنسبة للمملكة المتحدة، صفحات &quot;</p><p>[06:05] جوجل&quot; نفسها غير متوافقة في هذا الشأن.</p><p>[06:07] أعلنت عن إطلاقها في المملكة المتحدة في</p><p>[06:09] أبريل، لكن صفحة المساعدة لا تزال تدرج</p><p>[06:11] المملكة المتحدة ضمن المناطق غير المتاحة</p><p>[06:13] . لذا، إذا كنت هناك، تحقق من إعداداتك</p><p>[06:15] لترى بنفسك. الآن، هناك شيء أريدك حقاً</p><p>[06:18] معرفته قبل الضغط على زر التحميل. الأمر</p><p>[06:21] يتعلق بالخصوصية. يتم حفظ المحادثات</p><p>[06:23] المستوردة في نشاطك على &quot;جيمناي&quot;، وتقول &quot;</p><p>[06:25] جوجل&quot; إنها تستخدم تلك البيانات لتحسين</p><p>[06:27] خدماتها، بما في ذلك تدريب نماذج الذكاء</p><p>[06:29] الاصطناعي الخاصة بها. لذا فكّر جيداً قبل</p><p>[06:32] نقل كل شيء. هل تحتوي محادثاتك القديمة</p><p>[06:35] على تفاصيل تخص عملاء؟ ملاحظات خاصة؟ أمور</p><p>[06:38] تتعلق بأشخاص آخرين؟ إذا كان الأمر كذلك،</p><p>[06:41] فقد تختار تخطي السجل الكامل والاكتفاء</p><p>[06:43] بملخص الذاكرة بعد تنقيته. يمكنك حذف</p><p>[06:46] الأشياء لاحقاً. يمكنك إزالة محادثة واحدة</p><p>[06:48] في كل مرة، أو يمكنك إزالة استيراد كامل</p><p>[06:51] دفعة واحدة من الإعدادات. يمكنك أيضاً</p><p>[06:53] إدارة نشاطك في أي وقت تشاء. إذاً، ماذا</p><p>[06:56] سأفعل لو كنت سأبدأ اليوم؟ سأقوم باستيراد</p><p>[06:59] الذاكرة أولاً. إنها عملية سريعة ويمكنك</p><p>[07:02] رؤية ما تنقله بالضبط لأنك تقرأه قبل لصقه</p><p>[07:05] . بعدها سأجرب &quot;جيمناي&quot; في مهمة عادية،</p><p>[07:08] شيء تقوم به كل أسبوع. انظر ما إذا كان</p><p>[07:11] يبدو وكأنه يعرفك. إذا وجدت أنك تفتقد</p><p>[07:13] محادثة قديمة، فهذا هو الوقت المناسب لجلب</p><p>[07:16] سجلك. ولست مضطراً للانحياز لطرف دون</p><p>[07:18] الآخر. تجربة Gemini لا تعني أنك مضطر</p><p>[07:21] لإغلاق أي شيء آخر. يمكنك الاحتفاظ</p><p>[07:23] بكليهما واستخدام الأنسب منهما لمهمتك</p><p>[07:26] الحالية. هناك فرصة الآن لم يدركها معظم</p><p>[07:29] أصحاب الأعمال بعد، وهذه الفرصة لن تبقى</p><p>[07:32] متاحة للأبد. لذا، هذا هو الوقت المناسب</p><p>[07:35] لتسبق الجميع في تعلم Gemini. داخل AI</p><p>[07:38] Profit Boardroom، ستحصل على دروس يومية</p><p>[07:41] لتواكب تطور هذه الأدوات. تحصل على أربع</p><p>[07:44] مكالمات تدريبية أسبوعية لطرح أسئلتك</p><p>[07:47] وتجاوز أي عقبات. هناك مكتبة أوامر توفر</p><p>[07:50] لك نقاط انطلاق لتجربتها داخل Gemini.</p><p>[07:52] وهناك خريطة الأعضاء التي تساعدك في</p><p>[07:55] العثور على مشتركين آخرين والتعلم بجانبهم</p><p>[07:57] . الرابط في الوصف أو تفضل بزيارة</p><p>[08:00] aiprofitboardroom.com.</p></div></details>
+</article>
+<div class="pager"><a href="235-Google-MedGemma-2-Just-Got-Better.html">← Google MedGemma 2 Just Got Bet</a><a href="237-Claude-Instagram-Automation-Changes-EVERYTHING.html">Claude + Instagram Automation  →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

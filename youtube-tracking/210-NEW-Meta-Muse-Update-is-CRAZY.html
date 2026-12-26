@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEW Meta Muse Update is CRAZY! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>NEW Meta Muse Update is CRAZY!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/Z3Nqn41TRCQ" title="NEW Meta Muse Update is CRAZY!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=Z3Nqn41TRCQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Julian Goldie SEO 介绍 Meta Muse 的新更新，重点是团队在共享 AI 空间中协作，以及让不同 AI 之间互相对话。视频通过内容规划、情绪板和活动规划三个示例演示应用，并讨论隐私与限制等注意事项，适合想用 AI 自动化优化业务流程的人快速了解。</p>
+<h2>要点</h2>
+<ul>
+<li>核心更新：共享 AI 空间（Spaces），支持团队协作</li>
+<li>三个示例：搭建内容规划工具、创建情绪板、设置活动规划工具</li>
+<li>Muse Network：让 AI 与其他 AI 对话交流</li>
+<li>单独讨论隐私、限制，以及 Meta 未说明的内容</li>
+<li>简介附带相关系统、提示词、技能与工作流的获取链接</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">10255 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（Z3Nqn41TRCQ.en-orig.json3），第1次尝试成功】</p><p>[00:00] New Meta Muse update is crazy. Today,</p><p>[00:03] I&#x27;m going to show you how to share your</p><p>[00:05] AI with your whole team. It&#x27;s new, it&#x27;s</p><p>[00:08] big, and it&#x27;s so easy your grandma could</p><p>[00:10] run it. You type one idea, Muse builds</p><p>[00:13] it. Then your friends jump in and help.</p><p>[00:16] And here&#x27;s the wild part. Your AI can</p><p>[00:19] now talk to your friend&#x27;s AI. Yep, the</p><p>[00:22] robots have a group chat now, and you</p><p>[00:24] get to read it.</p><p>[00:25] So let me ask you something. How many</p><p>[00:27] group chats are you in right now? Too</p><p>[00:29] many, right? One for the trip, one for</p><p>[00:32] work, one for the family. And in every</p><p>[00:34] chat, someone asks, wait, what&#x27;s the</p><p>[00:37] plan again?</p><p>[00:38] The plan is 200 messages up under a</p><p>[00:41] photo of a dog. That&#x27;s the mess Meta</p><p>[00:44] wants to fix. In a minute, I&#x27;ll give you</p><p>[00:46] the exact words I&#x27;d type into Muse to</p><p>[00:49] plan a full month of content.</p><p>[00:51] And near the end, I&#x27;ll tell you the one</p><p>[00:53] thing Meta has not told us yet. You need</p><p>[00:56] to know it before you share anything.</p><p>[00:59] Okay, let&#x27;s start simple. What is Meta</p><p>[01:02] Muse? It&#x27;s an AI helper made by Meta,</p><p>[01:05] the same company that makes Facebook and</p><p>[01:07] WhatsApp. But it&#x27;s not just a chat box.</p><p>[01:10] It can help you get things done. And</p><p>[01:13] inside Muse, you get something called</p><p>[01:15] spaces.</p><p>[01:16] Think of a space like a little app that</p><p>[01:18] you made, but you didn&#x27;t write any code.</p><p>[01:21] You say, make me a trip planner, and</p><p>[01:24] Muse makes a trip planner. You say, make</p><p>[01:27] me a hub for my clients, and Muse makes</p><p>[01:29] that too.</p><p>[01:30] Don&#x27;t like it? Tell Muse to fix it. It&#x27;s</p><p>[01:33] like having a builder who never says,</p><p>[01:35] I&#x27;ll get back to you on Monday. Now,</p><p>[01:37] spaces came out in November, so that</p><p>[01:39] part isn&#x27;t new.</p><p>[01:40] But there was a problem. Your space was</p><p>[01:43] just for you. You could build the best</p><p>[01:45] planner in the world, and then you&#x27;d sit</p><p>[01:47] there with it alone, like the kid who</p><p>[01:49] brings a ball to the park and has nobody</p><p>[01:51] to kick it to.</p><p>[01:53] This update fixes that. Now you can</p><p>[01:55] share your space, invite people in, and</p><p>[01:58] build it together. You can keep it</p><p>[02:00] private or make it public. You pick. So</p><p>[02:03] why should you care? Because work gets</p><p>[02:05] slow when people don&#x27;t know what&#x27;s going</p><p>[02:07] on. One person has the notes, one person</p><p>[02:11] has the plan, and you&#x27;re in the middle</p><p>[02:13] chasing them all like a dog after a</p><p>[02:15] tennis ball.</p><p>[02:16] One shared space puts it all in one</p><p>[02:19] spot. Quick pause before I show you the</p><p>[02:21] next part. If you want help setting this</p><p>[02:23] up in your own business, come and join</p><p>[02:25] us inside the AI Profit Boardroom. We&#x27;ve</p><p>[02:28] got a 30-day Metamuse roadmap so you&#x27;re</p><p>[02:31] never sat there thinking, what do I do</p><p>[02:33] now? Day one, you build your first</p><p>[02:36] space. Day two, you turn it into a</p><p>[02:39] content planner.</p><p>[02:40] Day three, you share it with your team</p><p>[02:42] and start working in it together. You</p><p>[02:45] also get four coaching calls every week.</p><p>[02:47] So if your space looks weird or you get</p><p>[02:50] stuck, you can jump on a call, ask your</p><p>[02:53] question, and get help from a real</p><p>[02:55] person.</p><p>[02:56] And you won&#x27;t be doing it alone because</p><p>[02:58] members are already using Metamuse in</p><p>[03:00] there right now. It&#x27;s the best place to</p><p>[03:03] scale your business, get more customers,</p><p>[03:05] and save hundreds of hours with AI</p><p>[03:08] automation.</p><p>[03:09] Link in the description or go to</p><p>[03:11] aiprofitboardroom.com.</p><p>[03:13] Right, let&#x27;s build some stuff. I&#x27;ll use</p><p>[03:16] the AI Profit Boardroom for every</p><p>[03:18] example so you can see how this works</p><p>[03:20] for a real business and then copy it.</p><p>[03:23] Example one is a content planner. Say we</p><p>[03:26] want more people to find the AI Profit</p><p>[03:28] Boardroom. We need videos, posts, and</p><p>[03:31] emails, and we need to know who&#x27;s doing</p><p>[03:33] what.</p><p>[03:34] So here&#x27;s what I type into Muse. Build</p><p>[03:37] me a content planner for the AI Profit</p><p>[03:40] Boardroom. Show one month at a time.</p><p>[03:42] Give each day a video idea, a post idea,</p><p>[03:45] and an email idea.</p><p>[03:47] Every idea should teach one simple way</p><p>[03:50] to use AI automation to get more leads.</p><p>[03:53] Add a spot for who&#x27;s doing it and a box</p><p>[03:55] to tick when it&#x27;s done. That&#x27;s it. No</p><p>[03:57] code, no crying. The first try may not</p><p>[04:00] be perfect, and that&#x27;s fine. Just say,</p><p>[04:03] make the video ideas bigger and add a</p><p>[04:06] place where my team can drop new ideas.</p><p>[04:08] Then share it. Now the writer sees the</p><p>[04:11] plan, the video person sees the plan,</p><p>[04:13] and nobody has to ask, what are we</p><p>[04:16] posting today?</p><p>[04:17] Example two is a mood board. This idea</p><p>[04:20] comes right from Meta. It&#x27;s a shared</p><p>[04:22] spot where a team collects ideas for how</p><p>[04:25] things should look. So, say we want a</p><p>[04:27] new landing page. I&#x27;d type this. Build a</p><p>[04:30] mood board for a new landing page for</p><p>[04:32] the AI Profit boardroom. Make a spot for</p><p>[04:35] headlines, a spot for pictures, and a</p><p>[04:38] spot for pages we like. Add a list of</p><p>[04:40] the main reasons to join, like more</p><p>[04:42] customers, more leads, and more time</p><p>[04:45] back with AI automation. Then I&#x27;d invite</p><p>[04:48] the team. And here&#x27;s a tip.</p><p>[04:50] Give each person one job. One does</p><p>[04:53] headlines, one does pictures. If you</p><p>[04:56] just say, hey, add stuff, nobody adds</p><p>[04:59] stuff. It&#x27;s like asking who wants to do</p><p>[05:01] the dishes. Example three is an event</p><p>[05:04] planner. Meta talks about friends</p><p>[05:06] planning concerts. Fun. But let&#x27;s flip</p><p>[05:09] that for business. I&#x27;d type, build an</p><p>[05:11] event planner for a live AI automation</p><p>[05:14] training inside the AI Profit boardroom.</p><p>[05:17] Add the topic, the date, the list of</p><p>[05:20] jobs, and a spot for questions people</p><p>[05:22] want us to answer. Share it, and the</p><p>[05:24] whole event lives in one place.</p><p>[05:27] Okay, so that&#x27;s people working with</p><p>[05:29] people. But I told you the robots have a</p><p>[05:31] group chat, so let&#x27;s get weird. The</p><p>[05:34] second part of this update is called</p><p>[05:36] Muse Network. This is where your muse</p><p>[05:39] talks to other people&#x27;s muses.</p><p>[05:41] Say you want to get dinner with a</p><p>[05:42] friend. The old way goes like this. Are</p><p>[05:45] you free Friday? No, how about Sunday?</p><p>[05:48] Sunday&#x27;s bad. And then nobody eats,</p><p>[05:51] ever. The new way, your muse talks to</p><p>[05:54] their muse, and they help sort out a</p><p>[05:56] plan that fits you both. It&#x27;s like two</p><p>[05:58] moms setting up a play date, except</p><p>[06:01] you&#x27;re the kid and the moms are robots.</p><p>[06:04] Now think about that for work. I could</p><p>[06:06] type, talk to my teammates muse. Find a</p><p>[06:10] time for us to plan the next AI profit</p><p>[06:12] boardroom training. List what we each</p><p>[06:14] need to get ready. Show me the plan</p><p>[06:16] before you lock it in. Use that last</p><p>[06:19] line a lot. You want the AI to help, but</p><p>[06:22] you still want to be the boss. To start,</p><p>[06:25] open the side menu in the Muse app and</p><p>[06:27] look for the network tab or just ask</p><p>[06:30] your muse to send an invite.</p><p>[06:32] Once the other person says yes, you&#x27;re</p><p>[06:34] linked up. Meta says it&#x27;s coming to</p><p>[06:36] WhatsApp too, so don&#x27;t mix these two up.</p><p>[06:39] A shared space is a room where people</p><p>[06:42] walk in and work together. Muse network</p><p>[06:45] is a phone line where your AI calls</p><p>[06:47] their AI. Room, phone line, done. And</p><p>[06:51] that&#x27;s the real story here. First, AI</p><p>[06:54] helped one person.</p><p>[06:56] That was you, alone with your little</p><p>[06:58] planner. Now, AI helps a whole group in</p><p>[07:02] one shared space. And next, your AIs</p><p>[07:05] help each other. So this is not just a</p><p>[07:07] share button. This is AI turning into a</p><p>[07:10] team sport. And finally, it&#x27;s a sport I</p><p>[07:13] can play sitting down. Now, I know what</p><p>[07:15] you&#x27;re thinking. Is my AI going to tell</p><p>[07:18] everyone my secrets?</p><p>[07:20] Meta says you choose who you link up</p><p>[07:22] with and what your muse can share. If it</p><p>[07:25] wants to share more than that, it&#x27;s set</p><p>[07:27] up to ask you first. You can watch the</p><p>[07:29] two AIs chat and step in.</p><p>[07:31] And those chats are encrypted, which</p><p>[07:33] means they&#x27;re scrambled to keep them</p><p>[07:35] private. But still, use your brain.</p><p>[07:38] Don&#x27;t put passwords or private client</p><p>[07:41] stuff in a shared space.</p><p>[07:42] And here&#x27;s the thing I promised you.</p><p>[07:44] Meta&#x27;s post doesn&#x27;t spell out who can</p><p>[07:46] change what inside a shared space. It</p><p>[07:49] doesn&#x27;t say how many people you can add</p><p>[07:51] or what happens if two people change the</p><p>[07:54] same thing at once.</p><p>[07:55] So start small. Make one test space,</p><p>[07:58] invite one person you trust, and see</p><p>[08:00] what happens. Then bring in the team.</p><p>[08:03] And if you don&#x27;t see the update yet,</p><p>[08:05] don&#x27;t panic. Meta says it will be</p><p>[08:07] everywhere, Muse is. So here&#x27;s your</p><p>[08:09] homework. Pick one thing in your</p><p>[08:11] business that lives in 10 different</p><p>[08:13] chats and turn it into one space.</p><p>[08:16] Then tell me in the comments, would you</p><p>[08:18] let your AI talk to someone else&#x27;s AI?</p><p>[08:21] Now, there&#x27;s a window right now where</p><p>[08:24] most business owners haven&#x27;t figured</p><p>[08:25] this out. They&#x27;re still digging through</p><p>[08:27] group chats, looking for the plan under</p><p>[08:30] the dog photo. You now know there&#x27;s a</p><p>[08:32] better way, but that window won&#x27;t stay</p><p>[08:35] open forever. So if you want to move</p><p>[08:37] while it&#x27;s early, come and join the AI</p><p>[08:39] Profit Boardroom. You get daily</p><p>[08:41] tutorials, so when Muse changes, you see</p><p>[08:44] what&#x27;s new and how to use it. You get</p><p>[08:47] four weekly coaching calls where you can</p><p>[08:49] bring your shared space and get help</p><p>[08:51] making it better.</p><p>[08:53] You get the prompt library so you can</p><p>[08:55] copy, paste, and build your planners and</p><p>[08:57] mood boards fast. And you get the member</p><p>[09:00] map so you can find people near you who</p><p>[09:03] are building with AI too.</p><p>[09:05] That&#x27;s a much faster way to learn than</p><p>[09:07] looking on your own. Link in the</p><p>[09:08] description or go to</p><p>[09:10] aiprofitboardroom.com.</p><p>[09:12] Thanks for watching, and I&#x27;ll see you in</p><p>[09:14] the next one.</p></div></details>
+</article>
+<div class="pager"><a href="209-晶片正面塞不下電線-台積電A16背面供電對決18A.html">← 晶片正面塞不下電線！台積電A16背面供電對決18A</a><a href="211-哈利波特問世近30年-它對粉絲意味著什麼-BBC-News-中文.html">哈利波特問世近30年 它對粉絲意味著什麼？－ BBC New →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

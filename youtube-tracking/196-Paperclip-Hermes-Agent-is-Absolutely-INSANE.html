@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paperclip + Hermes Agent is Absolutely INSANE! · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>Paperclip + Hermes Agent is Absolutely INSANE!</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-25</span><span>追踪视频·Julian Goldie SEO</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/c2thwUzA4bo" title="Paperclip + Hermes Agent is Absolutely INSANE!" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=c2thwUzA4bo" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频介绍如何用 Paperclip 与 Hermes Agent 在单个屏幕上搭建 AI 智能体团队操作系统，像经营一家公司一样组织自主 AI 员工，减少管理大量聊天标签的麻烦。内容涵盖获取配置、搭建团队组织架构、招聘并分配目标，并展示营销、关键词与网站等实际例子。</p>
+<h2>要点</h2>
+<ul>
+<li>用 Paperclip + Hermes Agent 在一个界面运行整个自主 AI 团队，构建 AI Agent Team OS</li>
+<li>讲解如何获取视频中的系统、提示词与技能配置，以及团队搭建方法</li>
+<li>演示搭建 AI 团队组织架构、招聘成员并分配目标的流程</li>
+<li>展示营销、关键词与网站等真实应用示例</li>
+<li>介绍工作审查、Token 限额控制、Mission Control 与语音功能</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11102 字</span></summary><div class="transcript"><p>【来源：官方自动字幕（c2thwUzA4bo.en-orig.json3），第1次尝试成功】</p><p>[00:00] Paperclip plus Hermes agent is</p><p>[00:02] absolutely insane. Today, I&#x27;m going to</p><p>[00:05] show you my agent OS with Paperclip and</p><p>[00:08] Hermes agent plugged right in. It&#x27;s a</p><p>[00:10] whole team of AI workers on one screen.</p><p>[00:13] They wake up, they grab a job, they get</p><p>[00:16] it done. No tabs, no copy and paste, no</p><p>[00:19] babysitting. Oh, and the boss is an AI</p><p>[00:23] named Ada.</p><p>[00:24] Okay, picture this. You have 10 AI</p><p>[00:27] agents. One is the CEO, one runs tech,</p><p>[00:31] one runs marketing. Then you have</p><p>[00:33] engineers, marketers, and ops, all AI,</p><p>[00:37] all working together right now.</p><p>[00:39] And you can watch them work live, minute</p><p>[00:42] by minute. This is my agent OS. It&#x27;s my</p><p>[00:45] own mission control. Every agent sits</p><p>[00:48] right here. You can see who&#x27;s working,</p><p>[00:51] what they&#x27;re working on, and when they</p><p>[00:53] did it. And here&#x27;s the crazy part. The</p><p>[00:55] agents built this screen themselves.</p><p>[00:58] Stick with me because later I&#x27;ll show</p><p>[01:00] you stuff they made that I never even</p><p>[01:02] asked for.</p><p>[01:03] And I&#x27;ll show you the one setting that</p><p>[01:05] stops them from running wild. So what&#x27;s</p><p>[01:08] going on here? Two tools. Hermes agent</p><p>[01:11] is the worker, Paperclip is the office.</p><p>[01:14] Paperclip is an open source project. It</p><p>[01:16] gives your AI agents an org chart just</p><p>[01:19] like a real company. Then we plugged</p><p>[01:21] Paperclip right inside my agent OS, so</p><p>[01:24] the whole team lives in one place.</p><p>[01:27] Here&#x27;s why that matters. A few months</p><p>[01:29] ago, this was me. 20 AI tabs open, no</p><p>[01:33] clue what each agent was doing. I&#x27;d copy</p><p>[01:35] and paste between them all day. Every</p><p>[01:38] new session, I had to explain everything</p><p>[01:40] again. Then I&#x27;d restart my laptop and</p><p>[01:43] boom, all my terminals were gone. That&#x27;s</p><p>[01:46] the old way. You&#x27;re not running a team.</p><p>[01:48] You&#x27;re just managing a pile of chats.</p><p>[01:51] The new way is simple. You stop managing</p><p>[01:53] chats, you start running a team. Same</p><p>[01:56] tools, just set up the right way. Quick</p><p>[01:58] pause before I show you next part. If</p><p>[02:01] you want my exact setup, you can get the</p><p>[02:03] Agent OS inside the AI Profit boardroom.</p><p>[02:06] Not a guide on how to build it, the</p><p>[02:08] actual tool.</p><p>[02:09] You get the full zip file ready to</p><p>[02:11] install. It ties Claude, Open Claude,</p><p>[02:14] Hermes, and Paperclip into one system.</p><p>[02:18] Shared memory, shared context, one</p><p>[02:21] dashboard.</p><p>[02:22] Your agents get to know your business</p><p>[02:24] and they remember everything. We&#x27;ve also</p><p>[02:27] got a 30-day Agent OS roadmap to walk</p><p>[02:29] you through it. Day one, you install the</p><p>[02:32] Agent OS.</p><p>[02:33] Day two, you set up your Paperclip org</p><p>[02:36] chart and hire your first agents. Day</p><p>[02:38] three, you give your team its first real</p><p>[02:41] goal and watch them go. And it keeps</p><p>[02:44] building from there, step by step.</p><p>[02:47] You also get four coaching calls every</p><p>[02:49] week. You can share your screen and</p><p>[02:51] we&#x27;ll help you set it up live. Members</p><p>[02:53] are already using this exact stack to</p><p>[02:55] run their own AI teams. And we update</p><p>[02:58] the Agent OS every single day, so you</p><p>[03:01] always get the newest version. If you</p><p>[03:03] want the Agent OS, join the AI Profit</p><p>[03:06] boardroom. Link in the description or go</p><p>[03:08] to aiprofitboardroom.com.</p><p>[03:12] Okay, back to it. So, how is the team</p><p>[03:14] set up? Think of it like a company. At</p><p>[03:17] the top, there&#x27;s you, the founder. You</p><p>[03:20] set the mission, you say yes or no to</p><p>[03:22] the big moves.</p><p>[03:24] Everything else gets handed down. Under</p><p>[03:26] you is the CEO. In my setup, her name is</p><p>[03:30] Ada. Under Ada, you have the top bosses</p><p>[03:33] like a CTO and a CMO. Under them, you</p><p>[03:36] have the teams: engineering, marketing,</p><p>[03:39] operations, 10 agents, three teams, one</p><p>[03:43] real org chart. And Ada runs everyone</p><p>[03:45] else, so I don&#x27;t have to.</p><p>[03:47] Now, Paperclip isn&#x27;t just for Hermes.</p><p>[03:50] You can plug in all kinds of agents,</p><p>[03:53] Open Claude, Claude Code, whatever you</p><p>[03:55] like. And you can run more than one</p><p>[03:57] company. I&#x27;ve got Goldie Agency, Goldie</p><p>[04:00] Labs, and my own team, all in one panel.</p><p>[04:03] Just click to switch. So, let me show</p><p>[04:06] you how I&#x27;d use this to grow the AI</p><p>[04:08] Profit Boardroom. Step one, hire your</p><p>[04:11] team. You click hire, pick a role, and</p><p>[04:14] you&#x27;re done. If you can use a to-do app,</p><p>[04:16] you can use this. Step two, give a goal.</p><p>[04:20] Something like this.</p><p>[04:22] Get more people to join the AI Profit</p><p>[04:24] Boardroom. Show them how AI automation</p><p>[04:27] saves time and grows their business.</p><p>[04:30] Step three, walk away.</p><p>[04:32] Seriously, you&#x27;re not prompting each</p><p>[04:34] agent. You give the goal like a real</p><p>[04:37] boss, and Ada splits up the jobs. Then</p><p>[04:40] the magic kicks in. Every agent has a</p><p>[04:43] heartbeat. That just means they wake up</p><p>[04:45] on a schedule you pick when they work.</p><p>[04:48] They wake up, check the board, grab</p><p>[04:50] their own job, do the work, and report</p><p>[04:53] back.</p><p>[04:53] You can pause any agent. You can start</p><p>[04:56] it back up, and you can see every run,</p><p>[04:58] what it did, and when. Now, let me show</p><p>[05:02] you real stuff.</p><p>[05:03] In my org chart, there&#x27;s an agent called</p><p>[05:05] Ogilvy. He&#x27;s the marketing guy, and he</p><p>[05:08] sits under Ada. I clicked on him, and</p><p>[05:10] he&#x27;d built a full email sequence, two</p><p>[05:13] whole weeks of emails.</p><p>[05:15] Done. For the boardroom, you&#x27;d tell your</p><p>[05:17] marketing agent this. Write a two-week</p><p>[05:20] email sequence for the AI Profit</p><p>[05:22] Boardroom. Each email shows one way AI</p><p>[05:25] automation saves time. End each one with</p><p>[05:27] a reason to join the community. Then you</p><p>[05:30] just check the ticket. My agents also</p><p>[05:33] did keyword research, all neat in one</p><p>[05:36] place.</p><p>[05:37] So you could say, find the keywords</p><p>[05:39] people search when they want to automate</p><p>[05:41] their business with AI. Group them by</p><p>[05:43] topic. Pick the best ones for blog</p><p>[05:45] posts.</p><p>[05:47] And one agent built a whole website, the</p><p>[05:50] Goldie Labs site. It even took a</p><p>[05:52] screenshot of what it built and put it</p><p>[05:54] right on the ticket. For the boardroom,</p><p>[05:56] you&#x27;d tell your engineer agent, build a</p><p>[05:59] landing page for the AI Profit</p><p>[06:01] Boardroom.</p><p>[06:02] Show the value of AI automation. Explain</p><p>[06:05] every benefit of the community. Make it</p><p>[06:07] simple so more people join. Here&#x27;s the</p><p>[06:10] big rule. Every job ends with something</p><p>[06:13] real, a file, a page, a screenshot stuck</p><p>[06:17] right on the ticket. Not a chat, not a</p><p>[06:20] maybe, a real result. Now, remember the</p><p>[06:23] stuff I said I never asked for? Here it</p><p>[06:26] is. My agents made an SEO plan on their</p><p>[06:29] own. They made ad creatives on their</p><p>[06:31] own. And then Ada, the CEO, started</p><p>[06:34] hiring her own AI agents. Yep, the AI</p><p>[06:38] boss hired more AI workers.</p><p>[06:40] She even set a mission for the quarter&#x27;s</p><p>[06:42] goals. I didn&#x27;t tell her to. She just</p><p>[06:45] did it. But what if the AI does a bad</p><p>[06:47] job? Good question. You&#x27;re the founder.</p><p>[06:51] Nothing goes live without you&#x27;re okay.</p><p>[06:53] You check the work on the ticket. Like</p><p>[06:55] it, approve it. Don&#x27;t like it, reopen it</p><p>[06:58] and leave a note. Something like, make</p><p>[07:01] this landing page punchier. Add more</p><p>[07:03] proof of what AI automation can do. And</p><p>[07:06] the agent goes right back to work.</p><p>[07:08] Here&#x27;s the setting I promised you. Token</p><p>[07:11] limits. Every agent gets its own limit.</p><p>[07:14] If they hit it, they stop. No runaway</p><p>[07:17] loops, no nasty surprise in the morning.</p><p>[07:20] You set the cap and you stay in control.</p><p>[07:23] And you can run your agents on local</p><p>[07:25] models right on your own machine.</p><p>[07:27] Switch models whenever you want. Now,</p><p>[07:30] here&#x27;s why I put all this inside my</p><p>[07:32] agent OS and not just a normal app. If</p><p>[07:35] you only use one app, how do you use</p><p>[07:37] your other agents with it? How do you</p><p>[07:39] see what you made in Claude? You can&#x27;t.</p><p>[07:42] With your own agent OS, you switch</p><p>[07:45] between agents. You build your own</p><p>[07:47] mission control and you change it</p><p>[07:49] however you want because it&#x27;s yours.</p><p>[07:52] One morning I thought, we need teams of</p><p>[07:54] agents making stuff all day and all</p><p>[07:57] night. With a ready-made app, you can&#x27;t</p><p>[07:59] just add that. With the agent OS, we</p><p>[08:02] added it.</p><p>[08:03] And look at what&#x27;s in here. Voice chat</p><p>[08:05] with Hermes, normal chat, A studio for</p><p>[08:08] video, images, and voice. All your past</p><p>[08:12] sessions, every app and project you&#x27;ve</p><p>[08:14] built, your MCPs, a control room. We</p><p>[08:17] even built in Hermes Jarvis. You talk to</p><p>[08:20] it with your voice. You can put it in</p><p>[08:22] wall mode, change the voice, and set a</p><p>[08:25] wake word. Just say, Hermes Jarvis, and</p><p>[08:28] it switches on and talks back.</p><p>[08:30] And we built Claude code right in, so</p><p>[08:32] you can speak to it and see a preview</p><p>[08:34] right there. Honestly, I&#x27;ve never seen</p><p>[08:37] anything like it. Some people say, I&#x27;m</p><p>[08:40] not techy enough. It&#x27;s a dashboard.</p><p>[08:42] Click hire, pick a role, give a goal.</p><p>[08:45] Others say, managing a bunch of agents</p><p>[08:47] sounds like more work. That&#x27;s the old</p><p>[08:49] way with 20 tabs.</p><p>[08:51] With an org chart, Ada runs the team,</p><p>[08:54] not you. And some say, I&#x27;ll wait until</p><p>[08:57] it&#x27;s ready. But the Agent OS didn&#x27;t</p><p>[08:59] start out like this. We made it a little</p><p>[09:02] better every single day because we</p><p>[09:04] started early.</p><p>[09:06] And here&#x27;s the thing. There&#x27;s a window</p><p>[09:07] right now where most business owners</p><p>[09:09] haven&#x27;t figured this out. They&#x27;re still</p><p>[09:12] stuck with 20 tabs and copy and paste.</p><p>[09:15] The ones who learn to run AI teams now</p><p>[09:17] get way ahead.</p><p>[09:19] That window won&#x27;t stay open forever. So</p><p>[09:22] if you want the Agent OS you just saw,</p><p>[09:24] join the AI Profit boardroom. You get</p><p>[09:26] the full Agent OS zip file ready to</p><p>[09:29] install.</p><p>[09:30] Paperclip, Hermes, Claude, and</p><p>[09:33] OpenClaude, all in one system with</p><p>[09:36] shared memory so your agents know your</p><p>[09:38] business. You get the 30-day Agent OS</p><p>[09:41] roadmap so you know exactly what to do</p><p>[09:43] each day.</p><p>[09:44] You get daily tutorials on what&#x27;s new</p><p>[09:47] and what actually works. You get four</p><p>[09:49] coaching calls every week where you can</p><p>[09:51] share your screen and set up your agent</p><p>[09:53] team with us live.</p><p>[09:55] You get the prompt library packed with</p><p>[09:57] prompts like the ones in this video so</p><p>[09:59] your agents can write emails, find</p><p>[10:02] keywords, and build landing pages for</p><p>[10:04] your business.</p><p>[10:05] And you get the member map so you can</p><p>[10:07] find people near you who are building AI</p><p>[10:10] agent teams too. Plus, a community</p><p>[10:12] that&#x27;s online around the clock to help.</p><p>[10:15] Link in the description or go to</p><p>[10:17] aiprofitboardroom.com.</p><p>[10:20] Julian Goldie reads every comment, so</p><p>[10:22] drop one below. Tell me the first job</p><p>[10:24] you&#x27;d give your AI team. See you in the</p><p>[10:26] next one.</p></div></details>
+</article>
+<div class="pager"><a href="195-VishwaAI-free-AI-models-in-one-place-no-sign-up.html">← VishwaAI: free AI models in on</a><a href="197-界-是什么车-尊界-是-尊借-付款是华为-出事变江淮-问界-尊界-尚界-享界-智界-聊点不同E106.html">“界”是什么车？“尊界”是“尊借”？｜付款是华为，出事变江淮 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
