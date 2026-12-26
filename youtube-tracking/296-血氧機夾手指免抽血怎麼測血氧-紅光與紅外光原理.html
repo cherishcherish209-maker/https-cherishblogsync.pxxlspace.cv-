@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>血氧機夾手指免抽血怎麼測血氧？紅光與紅外光原理 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>血氧機夾手指免抽血怎麼測血氧？紅光與紅外光原理</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/fjhFbIORHK8" title="血氧機夾手指免抽血怎麼測血氧？紅光與紅外光原理" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=fjhFbIORHK8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>小东老师从光学与电子电路的视角，拆解指夹式血氧机如何不用抽血就测出 SpO2，核心是 660 nm 红光与 940 nm 近红外光对含氧／去氧血红素的不同吸收。影片还说明 PPG 如何分离脉动信号与背景、比值 R 如何查表换算血氧，以及智能手表为何改用绿光、美甲和手冰冷等情况为何会让读数失准。</p>
+<h2>要点</h2>
+<ul>
+<li>双波长吸光：含氧血红素（HbO2）与去氧血红素（Hb）在 660 nm 红光与 940 nm 红外光下呈相反吸光特性，形成可区分血氧浓度的光学对比。</li>
+<li>抓出脉动信号（PPG）：以动脉随心跳产生的微小 AC 变化除以皮肤、静脉与骨头构成的 DC 背景，消除手指粗细与肤色干扰；简介提到青柳卓雄 1974 年的相关突破。</li>
+<li>比值 R 与经验查表：计算 (AC_红/DC_红) ÷ (AC_红外/DC_红外)，再对照临床血气分析建立的经验校准表（LUT）换算成 SpO2。</li>
+<li>智能手表与指夹式不同：手腕骨头厚无法透射，改用反射式光路与穿透较浅、抗晃动较佳的 530 nm 绿光测心率。</li>
+<li>三大失准情境：深色光疗美甲挡光、寒冷时末梢血管收缩让 AC 脉动太微弱、一氧化碳中毒形成的碳氧血红素（COHb）会伪装成高血氧假象；影片为原理解说，非医疗诊断建议。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4570 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（fjhFbIORHK8.zh-TW.json3），第1次尝试成功】</p><p>[00:00] 疫情那幾年</p><p>[00:01] 很多台灣家庭的抽屜裡都多了一支指夾式血氧機。</p><p>[00:06] 去醫院掛點滴或是跑急診</p><p>[00:08] 護理師也常幫食指夾上那顆小夾子。</p><p>[00:11] 不用扎針，不用抽血，才五秒鐘</p><p>[00:13] 螢幕就跳出九十八、九十九的血氧數字。</p><p>[00:17] 打開夾子往裡面瞄一眼</p><p>[00:19] 構造看起來陽春到不行。</p><p>[00:21] 上頭一顆發紅光的小燈</p><p>[00:23] 正對面一塊暗暗的感光片。</p><p>[00:26] 手指裡有皮、有指甲、有肉還有骨頭，光靠這點紅光</p><p>[00:30] 怎麼算得出血管裡載了多少氧氣？</p><p>[00:34] 大家好，我是小東老師。</p><p>[00:36] 這顆幾百塊的小夾子</p><p>[00:38] 靠的是光學加上類比電路的精密分工。</p><p>[00:41] 從發光晶片、微血管脈動</p><p>[00:43] 一路算到韌體查表。</p><p>[00:46] 懂了光學原理，我們就能一眼看穿冬天手冰冷</p><p>[00:49] 擦深色指甲油怎麼老是量不出來。</p><p>[00:52] 後面我還會提到一種危險狀況</p><p>[00:55] 螢幕照樣亮滿分卻把人騙過去。</p><p>[01:05] 先看夾子上半部發亮的地方。</p><p>[01:07] 眼睛只看得到一顆紅燈</p><p>[01:09] 但線路板上並排焊了兩顆發光二極體。</p><p>[01:13] 一顆發六百六十奈米紅光</p><p>[01:15] 另一顆發九百四十奈米近紅外光。</p><p>[01:18] 紅外光超出人眼可見範圍</p><p>[01:20] 平常你根本沒發現它也在亮。</p><p>[01:23] 之所以非要這兩道光一起上</p><p>[01:26] 得看紅血球裡面專門搬運氧氣的血紅素。</p><p>[01:30] 身上背著氧氣的含氧血紅素，和卸完貨的去氧血紅素</p><p>[01:35] 對顏色的吸光胃口剛好相反。</p><p>[01:38] 鮮紅的含氧動脈血，會放行大半六百六十奈米紅光</p><p>[01:42] 反倒比較愛吃九百四十奈米紅外光。</p><p>[01:45] 暗紅的缺氧血剛好倒過來，專吸紅光</p><p>[01:48] 放過紅外光。</p><p>[01:52] 物理上描述這件事的叫比爾朗伯定律。</p><p>[01:56] 光穿過液體時，吸光物質濃度越高、走的路越長</p><p>[02:00] 透過去的光就越弱。</p><p>[02:02] 八百零五奈米附近是兩種血紅素吸光打平的等吸光點。</p><p>[02:07] 工程師挑在左右兩側的六百六十跟九百四十奈米</p><p>[02:11] 把吸光差距拉到最大</p><p>[02:13] 又避開水分強吸收的波段。</p><p>[02:18] 下蓋只裝了一顆矽光電二極體，為了分清楚兩道光</p><p>[02:23] 晶片會以每秒好幾百次的節奏輪流切燈：亮紅光</p><p>[02:27] 全關、亮紅外光、全關。</p><p>[02:29] 趁全關那一刻</p><p>[02:30] 順手把指縫漏進來的環境光扣掉。</p><p>[02:34] 光靠兩道光，還解不開一個超頭痛的麻煩。</p><p>[02:38] 手指頭不是透明試管，皮膚、指甲</p><p>[02:41] 骨頭跟靜脈血全都在擋光。</p><p>[02:43] 每個人手指粗細跟膚色又不同</p><p>[02:46] 機器怎麼知道哪些光是被動脈血吃掉的？</p><p>[02:51] 解開這道關卡的</p><p>[02:52] 是日本光電的電機工程師青柳卓雄。</p><p>[02:56] 一九七二年起</p><p>[02:57] 他原本在研究用耳垂光學感測器測心輸出量。</p><p>[03:01] 每次心跳都讓透射光微微上下晃動，把讀數弄亂</p><p>[03:06] 他一開始滿腦子只想濾掉這段雜訊。</p><p>[03:09] 沒想到他轉念一想，整個豁然開朗</p><p>[03:12] 到了一九七四年提出這套血氧原理。</p><p>[03:16] 皮膚不會跳，骨頭不會跳</p><p>[03:18] 靜脈血也幾乎不動。</p><p>[03:19] 手指裡唯一隨心跳一漲一縮的</p><p>[03:22] 就是剛從心臟打出來的新鮮動脈血。</p><p>[03:26] 那段原本被當成雜訊的起伏</p><p>[03:28] 反倒藏著最純粹的動脈血資訊。</p><p>[03:31] 用電子工程來切分，皮膚、指甲</p><p>[03:34] 骨頭跟靜態血擋掉的那大塊叫直流背景 DC。</p><p>[03:38] 隨心跳起伏的那一小層叫交流脈動 AC</p><p>[03:41] 畫出來就是醫院螢幕常見的光體積描記波 PPG。</p><p>[03:46] 這層 AC 脈動非常微弱</p><p>[03:48] 通常只佔整道 DC 背景訊號的百分之一到百分之五。</p><p>[03:52] 手冰冷循環差時，甚至連百分之一都不到。</p><p>[03:56] 光電二極體把透過去的光變成微弱電流</p><p>[04:00] 先進轉阻放大器轉成電壓放大。</p><p>[04:02] 接著交給類比數位轉換器與數位濾波</p><p>[04:06] 硬是從龐大直流山壁上把這條心跳波撈出來。</p><p>[04:11] 紅光跟紅外光的 AC 和 DC 都拆出來了</p><p>[04:14] 晶片怎麼把波形變成血氧百分比？</p><p>[04:17] 它不看絕對亮度</p><p>[04:19] 而是先算紅光的 AC 除以 DC</p><p>[04:21] 再算紅外光的 AC 除以 DC。</p><p>[04:23] 這招正規化很聰明，手指粗細或 LED 變暗</p><p>[04:27] 分子分母一起變，直接消掉。</p><p>[04:29] 再把紅光的脈動比值除以紅外光的脈動比值</p><p>[04:33] 就會得到一個沒有單位的數字</p><p>[04:36] 叫做比值 R。</p><p>[04:37] 健康人血氧落在九十五到一百時</p><p>[04:40] R 值大約在零點四到零點六附近。</p><p>[04:43] 血氧掉到八十五上下，紅光脈動吸收變強</p><p>[04:46] R 值就會爬到一左右。</p><p>[04:50] 很多人看到這裡會想，既然有比爾朗伯定律</p><p>[04:53] 晶片直接拿 R 值代公式算不就收工了。</p><p>[04:56] 實務上還真的行不通。</p><p>[04:58] 光射進真人手指裡</p><p>[05:00] 會在細胞跟微血管之間瘋狂折射散射</p><p>[05:03] 路徑歪七扭八。</p><p>[05:04] 加上量產 LED 發出的也不是單一純波長</p><p>[05:08] 實測曲線跟理想公式差了一截。</p><p>[05:11] 醫療級血氧機裡燒錄的</p><p>[05:13] 是一張經驗校準查表。</p><p>[05:15] 廠商找健康受試者做受控低氧實驗</p><p>[05:18] 一邊記下 R 值，一邊抽動脈血做血氣分析</p><p>[05:22] 把整條實測曲線建進晶片。</p><p>[05:24] 美國食藥署 FDA 對臨床透射式血氧機就</p><p>[05:28] 有明文門檻。</p><p>[05:29] 在血氧七十到一百的區間裡</p><p>[05:32] 整條曲線的均方根誤差通常得壓在百分之三以</p><p>[05:36] 內才能核准。</p><p>[05:37] 很多人戴智慧手錶，把錶翻過來看到背面一直閃綠燈</p><p>[05:41] 都會以為是在測血氧？</p><p>[05:44] 那排綠燈專職是測心率，並不是在算血氧。</p><p>[05:48] 波長大約五百三十奈米的綠光，會被血紅素強烈吸收</p><p>[05:53] 而且穿透淺，剛好打到表層微血管。</p><p>[05:56] 就算邊跑步邊甩手，心跳反光起伏依然清楚</p><p>[05:59] 特別抗晃動。</p><p>[06:01] 但綠光區分含氧跟去氧血紅素的對比度不夠好</p><p>[06:05] 算不出血氧。</p><p>[06:06] 所以你只要按下手錶的血氧偵測，綠燈立刻熄掉</p><p>[06:11] 換成紅光跟紅外光接手。</p><p>[06:13] 除了燈色，光走的路線也完全不同。</p><p>[06:17] 指夾屬於透射式，發光跟感光分夾在手指兩側</p><p>[06:21] 光線直穿整片指尖微血管床，訊噪比高</p><p>[06:24] 穩定度最好。</p><p>[06:26] 智慧手錶夾不住整隻手腕</p><p>[06:28] 只能把 LED 跟光電二極體並排在錶背同一面。</p><p>[06:32] 靠光打進皮膚再散射反彈回來，叫做反射式。</p><p>[06:37] 手腕皮膚較厚，底下還有肌腱跟骨頭擋路</p><p>[06:40] 反彈光本來就弱，錶帶鬆一點還會漏環境光。</p><p>[06:45] 消費級手錶拿來看健康趨勢很方便</p><p>[06:48] 但不能取代醫療級指夾血氧機。</p><p>[06:51] 把前面這套光路跟訊號原理串起來</p><p>[06:54] 我們平常在家量血氧遇到的怪狀況</p><p>[06:57] 馬上就能看懂。</p><p>[06:58] 很多台灣女生愛做光療美甲，或是擦深藍、墨綠</p><p>[07:02] 黑色指甲油。</p><p>[07:03] 這些深色顏料會在紅光跟紅外光波段額外吸光或散射</p><p>[07:08] 打偏 R 值，數字就容易偏低甚至跳錯誤。</p><p>[07:12] FDA 也建議量之前先把測試指的指甲油卸掉。</p><p>[07:16] 寒流來襲，手冰冰的夾上去半天量不出來</p><p>[07:20] 是因為低溫讓末梢血管收縮，動脈血流驟減。</p><p>[07:24] 原本只有百分之一到五的 AC 脈動縮到更細</p><p>[07:28] 晶片抓不到心跳波就直接放棄。</p><p>[07:31] 量之前先搓暖雙手、放鬆放低於心臟高度</p><p>[07:34] 波形馬上回來。</p><p>[07:36] 手指一直抖</p><p>[07:37] 或是站在大太陽底下直射也一樣。</p><p>[07:40] 光程亂跳加上強光灌進感測器</p><p>[07:42] 微弱心跳波瞬間就被雜訊淹沒。</p><p>[07:46] 不過所有干擾裡，最讓人捏把冷汗的</p><p>[07:49] 是一種螢幕顯示正常、卻暗藏危機的光學盲區</p><p>[07:53] 一氧化碳中毒。</p><p>[07:55] 台灣冬天偶爾還是傳出新聞，陽台加蓋緊閉門窗</p><p>[08:00] 熱水器燃燒不完全導致一氧化碳外洩。</p><p>[08:03] 一氧化碳吸進體內</p><p>[08:05] 會緊緊霸佔血紅素變成碳氧血紅素</p><p>[08:09] 讓血液運不了氧氣。</p><p>[08:11] 問題出在標準血氧機只有紅光跟紅外光兩個波長。</p><p>[08:15] 就像數學課只給兩條方程式</p><p>[08:18] 最多只能解含氧跟去氧兩個未知數</p><p>[08:21] 塞不進第三種分子。</p><p>[08:23] 偏偏碳氧血紅素在六百六十奈米紅光下的吸光特徵</p><p>[08:27] 跟含氧血紅素幾乎撞臉。</p><p>[08:29] 機器認不出來，直接把它當成含氧血紅素算進去</p><p>[08:32] 螢幕照樣亮九十八、九十九</p><p>[08:34] 人卻已經嚴重缺氧。</p><p>[08:37] 真要揪出一氧化碳</p><p>[08:39] 醫院得靠七、八種波長以上的多波長脈搏碳氧血氧機</p><p>[08:44] 或直接抽動脈血化驗。</p><p>[08:46] FDA 也提醒</p><p>[08:47] 較深膚色或長期抽菸都可能讓讀數略微高估</p><p>[08:51] 血氧機終究只是估算工具。</p><p>[08:54] 把手指夾進這顆掌心大的小工具裡，短短幾秒</p><p>[08:58] 光學跟電子電路已經聯手跑完一趟精密運算。</p><p>[09:02] 兩顆不同波長的 LED 高速輪流點亮</p><p>[09:05] 一顆光電二極體從厚重背景裡撈出微小脈動。</p><p>[09:08] 最後靠比值 R 對照人體實驗查表</p><p>[09:11] 算出你的血氧。</p><p>[09:13] 家裡有備血氧機的朋友，下次量之前記得把手搓暖</p><p>[09:17] 卸掉深色指甲油、手指放鬆別亂動</p><p>[09:20] 讀數會穩很多。</p><p>[09:22] 更重要的是看趨勢也看身體感受。</p><p>[09:24] 要是覺得呼吸喘、胸悶、頭暈</p><p>[09:26] 或懷疑屋裡有一氧化碳外洩，千萬別被高數字騙了</p><p>[09:30] 立刻開窗求助就醫。</p><p>[09:32] 如果覺得這支電學小知識講得夠清楚</p><p>[09:35] 歡迎按讚訂閱。</p><p>[09:36] 生活裡還有哪些電器讓你好奇它的原理</p><p>[09:39] 也在底下留言告訴我。</p></div></details>
+</article>
+<div class="pager"><a href="295-NEW-Claude-Opus-5-6-Games-Are-INSANE.html">← NEW Claude Opus 5.6 Games Are </a><a href="297-AI教學-ChatGPT-做音效跟配樂完整攻略-打字就有音效-音樂-環境音-旁白-實測給你看.html">【AI教學】ChatGPT 做音效跟配樂完整攻略：打字就有音 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

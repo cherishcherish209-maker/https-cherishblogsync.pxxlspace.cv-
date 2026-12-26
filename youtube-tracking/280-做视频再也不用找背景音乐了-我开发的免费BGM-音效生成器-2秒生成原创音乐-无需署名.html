@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>做视频再也不用找背景音乐了！我开发的免费BGM、音效生成器，2秒生成原创音乐，无需署名 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>做视频再也不用找背景音乐了！我开发的免费BGM、音效生成器，2秒生成原创音乐，无需署名</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·艾先生软件库</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/0sv7RtLseAY" title="做视频再也不用找背景音乐了！我开发的免费BGM、音效生成器，2秒生成原创音乐，无需署名" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=0sv7RtLseAY" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本视频介绍作者开发整理的免费在线 BGM 和音效生成工具，只需在网页选择音乐氛围，约 2 秒即可生成原创背景音乐或短音效，无需注册且无需署名。视频包含工具介绍和使用教程，演示调整 BPM、长度与乐器组合，以及循环、淡出、完整结尾和 WAV、MP3、MIDI 导出等功能。该工具适用于视频、短视频、Vlog、游戏、直播和 PPT 等场景，但简介提醒短旋律仍可能偶然与已有作品相似，重要商用前应先试听确认。</p>
+<h2>要点</h2>
+<ul>
+<li>免费在线生成：浏览器本地生成，无需注册账号，生成的音乐无需署名</li>
+<li>生成约需 2 秒：选择音乐氛围并点击生成，即可得到原创背景音乐或短音效</li>
+<li>参数与导出：支持调整 BPM、音乐长度和乐器组合，支持循环、淡出和完整结尾，可导出 WAV、MP3、MIDI</li>
+<li>适用场景：YouTube 视频、短视频、Vlog、游戏、直播、PPT 演示及其他创作项目</li>
+<li>使用提醒：音乐由程序实时合成，不使用现成录音或采样音源，但短旋律仍可能偶然与已有作品相似，重要商用场合建议先试听确认</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4460 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（0sv7RtLseAY.zh.json3），第1次尝试成功】</p><p>[00:00] 我开发了一款BGM生成器</p><p>[00:03] 大家现在听见的这个背景音</p><p>[00:05] 就是我通过这款生成器来生成的</p><p>[00:09] 这款生成器呢</p><p>[00:10] 它不光能够生成这种BGM啊</p><p>[00:12] 还能够生成各种各样的音效</p><p>[00:15] 它生成的原理呢</p><p>[00:16] 实际上就是通过我们浏览器的</p><p>[00:18] 一个基基础的功能来生成的</p><p>[00:21] 它并不是AI生成的</p><p>[00:23] 所以说它生成的速度特别快</p><p>[00:24] 也就是说一秒两秒就能够</p><p>[00:26] 随意的生成我们想要的BGM</p><p>[00:28] 或者说我们想要的一个音效</p><p>[00:31] 那首先呢</p><p>[00:31] 这款功能开发啊</p><p>[00:34] 首先要说一下</p><p>[00:35] 感谢一下Git上的一个开源大神</p><p>[00:37] 啊他是一个日本的朋友啊</p><p>[00:39] 他也做了一个呃这样的BGM生成器</p><p>[00:43] 但是跟他联系之后呢</p><p>[00:44] 他都是纯日文的</p><p>[00:45] 还有偏日文风格的</p><p>[00:47] 那我就在这基础上呢</p><p>[00:49] 做了一个中文汉化版</p><p>[00:51] 然后增加了一些些许的功能</p><p>[00:53] 那么有了这款这个BGM生成器之后呢</p><p>[00:56] 然后包括这个呃音效的生成</p><p>[00:59] 它能够实现什么呢</p><p>[01:00] 就是说我们想要的</p><p>[01:00] 任何的这种音乐效果</p><p>[01:02] 我们只需要简单的啊</p><p>[01:03] 这种傻瓜式的几个设置</p><p>[01:05] 可以随意的去生成</p><p>[01:07] 我们想要的这个BGM音效</p><p>[01:09] 还有各种这种特效的效果</p><p>[01:11] 比如砰啊Biu呀</p><p>[01:12] 还有各种BGM</p><p>[01:13] BGM还支持循环</p><p>[01:15] 比如说我们设置了一个5秒</p><p>[01:16] 它可以无限的一直循环下去</p><p>[01:18] 而且最关键的呢</p><p>[01:20] 这一款这个音效生成的东西</p><p>[01:22] 可以随意的进行下载</p><p>[01:23] 然后呢它是没有任何版权的</p><p>[01:26] 然后你去使用它呢</p><p>[01:27] 也不需要任何的署名</p><p>[01:29] 你可以随意去使用</p><p>[01:30] 像我们在Youtube上啊</p><p>[01:32] 还有一些国外的媒体上</p><p>[01:33] 他们对这种版权的要求是非常高的</p><p>[01:35] 那么有了它之后呢</p><p>[01:37] 实际上就不需要任何的</p><p>[01:38] 这种呃版权类的东西</p><p>[01:40] 因为这些生成的东西</p><p>[01:41] 它都是随机生成的</p><p>[01:42] 是没有任何这种版权的</p><p>[01:45] 所以说可以随意的在我</p><p>[01:46] 这款BGM生成器上随意来使用</p><p>[01:49] 大家使用过程中呢</p><p>[01:51] 有任何问题呢</p><p>[01:51] 都欢迎这个评论区啊</p><p>[01:53] 我们一块来沟通</p><p>[01:54] 一块来把它打造好</p><p>[01:55] 当然开发它呢</p><p>[01:56] 也非常简单</p><p>[01:57] 如果说大家想自己也</p><p>[01:58] 开发这样一个BGM生成器呢</p><p>[02:00] 也可以在评论区一块跟我交流</p><p>[02:02] 我把这个办法呢直接呢无偿的</p><p>[02:05] 贡献给大家</p><p>[02:06] 然后接下来呀</p><p>[02:07] 我教大家如何简单的通过一些设置呢</p><p>[02:11] 然后能够生成我们想要的</p><p>[02:13] BGM或者这种特效的音效</p><p>[02:18] 首先大家打开这个网址啊</p><p>[02:20] 网址我放在说明栏了然后呢</p><p>[02:23] 第一步呢</p><p>[02:24] 我们是创建BGM还是短音效</p><p>[02:27] 我们可以互相来选择</p><p>[02:29] 我们就以这个BGM为例啊</p><p>[02:33] 然后选择范围上</p><p>[02:34] 它有很多的这个氛围</p><p>[02:37] 比如说明亮华丽呀</p><p>[02:39] 清爽啊悠闲温馨啊</p><p>[02:41] 治愈平静</p><p>[02:42] 那我就选择一个伤感感动吧</p><p>[02:45] 随意选择啊</p><p>[02:46] 选择伤感感动之后呢</p><p>[02:48] 然后我们这个曲目设置里啊</p><p>[02:50] 可以设置这个推荐的一个速度</p><p>[02:53] 它会有一个默认速度啊</p><p>[02:55] 大家可以看着办</p><p>[02:56] 包括这个时长</p><p>[02:58] 我们也可以随意的进行调整</p><p>[03:00] 啊我调整一下吧</p><p>[03:01] 就是说这个30秒</p><p>[03:04] 然后结尾方式呢</p><p>[03:06] 也有几种结尾方式</p><p>[03:07] 一个是循环</p><p>[03:09] 循环什么意思</p><p>[03:09] 就是说它结尾和开头啊</p><p>[03:13] 它能够反复的循环</p><p>[03:14] 它不会出现这种</p><p>[03:15] 就是明显啊</p><p>[03:16] 就是换了歌了</p><p>[03:18] 这样的就有助于啊</p><p>[03:19] 我们BGM不断反复的循环来播放</p><p>[03:22] 这一点也比较好</p><p>[03:24] 然后还有这个淡出效果</p><p>[03:26] 淡出效果就是说到结尾的时候</p><p>[03:28] 它慢慢的声音变小了</p><p>[03:30] 还有呢最后加一段收尾</p><p>[03:32] 这三个方式呢</p><p>[03:33] 大家来看着来选择啊</p><p>[03:35] 然后还可以呢</p><p>[03:36] 支持加前奏</p><p>[03:38] 那么循环模式呢</p><p>[03:39] 是不适合加前奏的</p><p>[03:40] 因为它会变得</p><p>[03:42] 就是说又</p><p>[03:43] 循环呢就导致啊</p><p>[03:45] 没有没有效了</p><p>[03:46] 然后在高级设置这里呢</p><p>[03:47] 我们还可以选择这个各种各样的key啊</p><p>[03:50] 这个大家可以来尝试</p><p>[03:53] 因为这块我也是不太懂</p><p>[03:55] 然后这个采样率呢</p><p>[03:57] 大家也看着来操作啊</p><p>[03:59] 它最主要是两种</p><p>[04:01] 一种是标准的</p><p>[04:02] 一种是视频用的</p><p>[04:03] 大家来看着办</p><p>[04:06] 然后选择乐器这里呢</p><p>[04:08] 我们也可以选择各种乐器的组合</p><p>[04:10] 比如说这乐器的组合呢</p><p>[04:11] 有非常的多啊</p><p>[04:13] 包括流行啊</p><p>[04:14] 摇滚啊等等等等</p><p>[04:17] 然后在旋律这里呢</p><p>[04:18] 我们有非常多的旋律</p><p>[04:20] 我们可以去勾选</p><p>[04:22] 比如说这个伴奏啊</p><p>[04:23] 背景和声啊贝斯啊</p><p>[04:25] 我们想要什么就选择什么就可以了</p><p>[04:28] 然后比如说这个</p><p>[04:30] 呃伴奏这里啊</p><p>[04:31] 我们可以选择不同的伴奏</p><p>[04:33] 我这里点开咱看一下啊</p><p>[04:35] 比如说这个伴奏里头有</p><p>[04:36] 这个呃电钢日伴奏啊</p><p>[04:38] 音乐盒啊</p><p>[04:39] 马林巴呀</p><p>[04:40] 弦乐啊等等</p><p>[04:41] 大家可以随意的进行来选择</p><p>[04:44] 然后呢我们这都选择好之后</p><p>[04:47] 然后我们就是点击这里呢</p><p>[04:50] 这个开始作曲</p><p>[04:51] 然后它就会按我们的这个选择呢</p><p>[04:53] 然后来生成我们想要的BGM</p><p>[04:56] 我点开始</p><p>[05:01] 用时时间非常短</p><p>[05:03] 大家能看见啊是0.9秒</p><p>[05:06] 速度是非常的快</p><p>[05:07] 其实最慢的它也是两秒啊</p><p>[05:10] 它也能够生成</p><p>[05:11] 我都测试过</p><p>[05:12] 非常的方便</p><p>[05:13] 然后我们可以在这里呢来播放</p><p>[05:15] 来试听这个效</p><p>[05:18] 然后可以检查这个循环连接</p><p>[05:21] 然后包括这里啊</p><p>[05:22] 我们生成的时候用的是什么样的调啊</p><p>[05:25] 速度啊长度啊</p><p>[05:26] 在这里啊都会有</p><p>[05:27] 然后我们可以随时把这个文件呢</p><p>[05:30] 就是导出下载下来</p><p>[05:31] 再下载个人下来呢</p><p>[05:33] 它分的这个格式呢非常多WAV啊MP 3呐</p><p>[05:37] 迷笛啊都是支持的</p><p>[05:39] 包括在这里呢</p><p>[05:40] 我们把这个呃标准呢和视频深呢</p><p>[05:43] 再重新呢</p><p>[05:44] 再做一遍</p><p>[05:45] 包括文件名呢</p><p>[05:46] 我我们也可以随时更改啊</p><p>[05:48] 它会给一个默认的文件名</p><p>[05:49] 是非常方便的啊</p><p>[05:51] 比如说这款BGM生成器啊</p><p>[05:55] 是免费使用的</p><p>[05:56] 我们也可以生成这个短音效啊</p><p>[05:58] 短音效实际上是一样的</p><p>[06:00] 我们基本上保持默认就可以了</p><p>[06:02] 我们给大家看效果啊</p><p>[06:07] 0.1秒就完事了</p><p>[06:08] 非常的快啊</p><p>[06:10] 然后这块的版权声明啊</p><p>[06:13] 我们这个音色的合成啊</p><p>[06:15] 它并不是用AI的</p><p>[06:17] 它是用浏览器自带的一个功能</p><p>[06:19] 所以说它不是AI生成的</p><p>[06:21] 所以说这块的版权这块呢</p><p>[06:24] 没有任何的版权</p><p>[06:25] 大家可以随意的进行使使用</p><p>[06:27] 也不需要这个署名</p><p>[06:28] 然后这个生成呢</p><p>[06:30] 也是基于这个LGPL3.0来开发的这一款</p><p>[06:35] 所以说这款软件呢</p><p>[06:37] 是完全开软都免费使用的</p><p>[06:39] 我呢是用我服务器上呢去</p><p>[06:41] 搭建了这个BGM生成器</p><p>[06:43] 如果说大家有自己的服务器呢</p><p>[06:45] 也想搭建一个</p><p>[06:46] 那随时跟我说</p><p>[06:47] 我就会把这个代码给大家</p><p>[06:49] 大家可以几秒钟就快速的</p><p>[06:51] 搭建自己的BGM生成器</p><p>[06:53] 其实啊大家也不需要搭建</p><p>[06:55] 除非像我一样做自媒体啊</p><p>[06:56] 给大家做一些工具上的一些软件</p><p>[07:00] 可以直接用我这个网址生成就成了</p><p>[07:02] 它完全是免费的</p><p>[07:03] 没有任何的限制啊</p><p>[07:04] 也不需要登录注册</p><p>[07:06] 然后呢大家如果若喜欢的话呢给打赏</p><p>[07:09] 那是大家自愿</p><p>[07:10] 无所谓了</p><p>[07:11] 然后我这个网站上呢</p><p>[07:13] 还有很多的这个优秀的网站呢</p><p>[07:15] ios限免呢</p><p>[07:16] 还有各种各样的这个软件</p><p>[07:18] 大家喜欢的话呢</p><p>[07:19] 都可以在我这里头来下载</p><p>[07:22] 它都是免费的啊</p><p>[07:23] 不需要花任何钱</p><p>[07:24] 也不需要注册</p><p>[07:25] 都非常的方便</p><p>[07:26] 然后IO是限免这里呢</p><p>[07:28] 也每天呢更新这些</p><p>[07:30] 还有我是最新的一些软件</p><p>[07:33] 大家喜欢的话呢</p><p>[07:34] 欢迎来收藏我这个网站</p></div></details>
+</article>
+<div class="pager"><a href="279-华为手机一天被拦下-1093-次-装个小报告-不用-root-也能拦-第195期-小报告-手机隐私-华为.html">← 华为手机一天被拦下 1093 次：装个小报告，不用 root</a><a href="281-VPN-怎么选-普通-IP-住宅-IP-有什么区别-新手避坑指南.html">VPN 怎么选？普通 IP、住宅 IP 有什么区别？新手避坑 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

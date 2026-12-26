@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GetIP + GhostTunnel！免费公益节点分享，台湾/美国/波兰/英国多国可选，100G流量与无限流量，手机电脑通用 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>GetIP + GhostTunnel！免费公益节点分享，台湾/美国/波兰/英国多国可选，100G流量与无限流量，手机电脑通用</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·一路向前</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/2VjiFPsc_v8" title="GetIP + GhostTunnel！免费公益节点分享，台湾/美国/波兰/英国多国可选，100G流量与无限流量，手机电脑通用" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=2VjiFPsc_v8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>本期实测 GetIP 和 GhostTunnel 两个免费提供节点的网站，均为 IPv6 隧道方式、不用绑卡，手机和电脑都能用，适合拿来作备用。视频演示了注册、创建隧道以及用 v2rayN、v2rayNG 和 WireGuard 导入配置的方法，并重点提醒连上后打不开网页时应先检查和更换 DNS 设置。</p>
+<h2>要点</h2>
+<ul>
+<li>GetIP 每账户最多免费持有 5 条隧道，每条每月免费 100G 流量；台湾可选台北、彰化，实测台北出口 IP 风控值约 4%，相对干净</li>
+<li>GhostTunnel 可选英国、波兰、美国；注册时要先关闭代理直连，邮箱激活时再打开代理点链接，创建隧道时需填客户端 IPv4 地址</li>
+<li>导入方式包括 v2rayN、手机端 v2rayNG 扫码，以及用 WireGuard 客户端导入配置文件</li>
+<li>共同大坑是连上打不开网页，先查 DNS 并更换配置中的 DNS；手机端 v2rayNG 还要在设置里打开「启用 IPv6」，打不开再填 VPN DNS</li>
+<li>免费公益服务可能随时失效，速度和稳定性不能与付费节点相比，适合浏览网页、看视频和作备用，不要用于登录银行、支付等重要账号</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5867 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（2VjiFPsc_v8.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] hello大家好</p><p>[00:00] 本期给大家本期给大家带来</p><p>[00:01] 两个免费能够提供节点的网站</p><p>[00:04] getip 和ghost tunnel</p><p>[00:07] 两者都是采用IPV6的方式</p><p>[00:10] 优点就是免费不绑卡一个</p><p>[00:14] 另一个是不限量</p><p>[00:16] 两者的IP都相对干净</p><p>[00:18] 正常浏览网页</p><p>[00:19] 看个视频是足够的</p><p>[00:21] 或者说你拿它们作为</p><p>[00:23] 备用也是不错的选择</p><p>[00:25] 缺点就是需要手动设置一下才能上网</p><p>[00:29] 还有就是不知道什么时候会失效</p><p>[00:32] 但是不管怎么说</p><p>[00:34] 它们两个都是免费的</p><p>[00:36] 这就值得我们去试一下</p><p>[00:38] 好现在我们一起来操作一下</p><p>[00:42] 好现在我们来看第一个</p><p>[00:43] 第一个的话是getip</p><p>[00:46] 在这里我们可以看到是每个</p><p>[00:48] 账户最多免费持有5条隧道</p><p>[00:51] 而且在下面我们可以</p><p>[00:53] 看到是无需信用卡</p><p>[00:54] 每个隧道的话每个月免费100G的流量</p><p>[00:58] 就</p><p>[00:58] 接下来我们来点击</p><p>[00:59] 这个按钮进行免费使用</p><p>[01:04] 在这里的话</p><p>[01:04] 输入名称邮箱密码</p><p>[01:06] 点击下面的同意</p><p>[01:07] 然后点击下面的创建账户按钮</p><p>[01:12] 创建好了之后的话</p><p>[01:13] 我们直接来到这里</p><p>[01:15] 有一个创建隧道的按钮</p><p>[01:17] 我们点击一下</p><p>[01:19] 我们选择这个台湾地区</p><p>[01:22] 这里的话有两个地区</p><p>[01:23] 一个是彰化</p><p>[01:23] 一个是台北</p><p>[01:24] 根据你们自己的需求进行创建</p><p>[01:26] 我这里选择彰化</p><p>[01:30] 下面选择服务器</p><p>[01:32] 我们点开</p><p>[01:33] 只有一个张化张化1号</p><p>[01:35] 我们选择一下</p><p>[01:37] 创建企业会有30秒的广告的</p><p>[01:39] 但是可以不用点击</p><p>[01:41] 我们可以点击下面的开始倒计时</p><p>[01:46] 30秒后我们点击这个创建隧道按钮</p><p>[01:51] 好这样子的话</p><p>[01:52] 我们就创建成功了</p><p>[01:53] 在这里我们可以看到有个IPV6的地址</p><p>[01:55] 然后下面的话有个流量的明细</p><p>[01:58] 在这里的话</p><p>[01:59] 我们可以点击这个显示配置按钮</p><p>[02:03] 显示配置之后的话</p><p>[02:04] 这个就是我们的Wireguard的设置</p><p>[02:06] 包括下面的二维码</p><p>[02:08] 还有我们可以复制这个配置</p><p>[02:10] 也可以下载这个配置文件</p><p>[02:11] 都是可以的</p><p>[02:13] 我们可以下载一下</p><p>[02:14] 然后这里有个二维码的话</p><p>[02:16] 我们也可以直接使用</p><p>[02:18] 我们的v2rayN进行使用</p><p>[02:20] 我们可以把这个</p><p>[02:21] 二维码的话进行保存一下</p><p>[02:25] 比如说保存到桌面</p><p>[02:28] 然后点击保存</p><p>[02:31] 保存之后的话</p><p>[02:32] 我们可以用我们的V2rayN进行打开</p><p>[02:36] 打开我们的bitrue</p><p>[02:38] 然后选择上方的配置项</p><p>[02:41] 点击扫描图中的二维码</p><p>[02:45] 选中刚才我们的二维码</p><p>[02:47] 然后打开</p><p>[02:49] 好我们可以看到已经出现第七条了</p><p>[02:52] 打开之后的话</p><p>[02:53] 我们来测试一下正延迟</p><p>[02:55] 有些观众的话</p><p>[02:56] 可能测试延迟之后是有延迟的</p><p>[02:58] 如果说你测试之后没有延迟的话</p><p>[03:00] 可以点击右击</p><p>[03:02] 选择这个编辑</p><p>[03:04] 在这里我们可以看到有一个DNS</p><p>[03:06] 我们把它全部选中</p><p>[03:09] 选中之后的话</p><p>[03:10] 我们直接可以黏贴这个DNS</p><p>[03:13] 相关的DNS的话</p><p>[03:14] 可以在我的说明栏下方</p><p>[03:15] 或者是评论区进行复制</p><p>[03:18] 复制这个DNS之后的话</p><p>[03:19] 我们把前面这个等号和</p><p>[03:21] DNS三个字母全部删掉</p><p>[03:24] 然后只留下这一部分</p><p>[03:26] 点击下方的确定按钮</p><p>[03:29] 接着我们再来测试一下延迟</p><p>[03:32] 好我们可以看到已经有延迟了</p><p>[03:35] 的话可以有很多的</p><p>[03:37] 比如说是美国的英国的</p><p>[03:38] 德国的荷兰的都是有的</p><p>[03:40] 大家可以自行去更换一下</p><p>[03:42] 比如说测试这个英国的不能使用的话</p><p>[03:45] 我们可以更换为美国的</p><p>[03:47] 或者说其他国家的都是可以的</p><p>[03:49] 接着我们选中这个</p><p>[03:50] 然后设为活动</p><p>[03:53] 来我们开启代理之后</p><p>[03:54] 我们来看一下</p><p>[03:55] 看看能否使用</p><p>[03:56] 我们输入字符看一下</p><p>[03:58] 好的我们可以看到是没问题的啊</p><p>[04:00] 是可以进行使用的</p><p>[04:03] 接下来我们来看一下第二种连接方式</p><p>[04:05] 就是我们打开我们的Wireguard</p><p>[04:07] 然后的话我们直接</p><p>[04:08] 点击下方的新建隧道</p><p>[04:11] 选择刚才我们下载的文件</p><p>[04:13] 选择这个文件进行打开</p><p>[04:16] 好的我们可以看到是打不开的</p><p>[04:18] 打不开的话</p><p>[04:18] 我们把这个确定按一下</p><p>[04:21] 然后把这个文件名称进行修改一下</p><p>[04:24] 比如说我们修改成333</p><p>[04:26] 确定再打开我们的软件</p><p>[04:31] 然后点击隧道</p><p>[04:33] 再打开看一下</p><p>[04:35] 好的我们可以看到已经打开了</p><p>[04:37] 同样的我们点击连接</p><p>[04:41] 连接成功之后</p><p>[04:41] 我们打开我们的网页看一下</p><p>[04:43] 看看能否打开</p><p>[04:44] 同样的我们打开Google看一下</p><p>[04:47] 好的我们可以看到是打不开的</p><p>[04:49] 打不开的话</p><p>[04:50] 我们重新返回Wireguard</p><p>[04:52] 然后点击下方的编辑按钮</p><p>[04:57] 在这里的话</p><p>[04:57] 我们可以看到有一行DNS</p><p>[05:00] 我们把这个DNS的话进行删除掉</p><p>[05:03] 然后我们直接复制一个DNS</p><p>[05:09] 就在这里进行粘贴一下</p><p>[05:13] 点击下方的保存按钮</p><p>[05:17] 我们再打开Google看一下</p><p>[05:19] 看看能否打开</p><p>[05:20] 好我们可以看到是没问题</p><p>[05:22] 接下来我们来看一下</p><p>[05:23] 他的IP情况怎么样</p><p>[05:25] 好的我们可以看到这个IP的</p><p>[05:27] 话显示是在台北的</p><p>[05:29] 然后风控值的话在4%左右</p><p>[05:34] 也算是比较少的</p><p>[05:36] 接下来我们来看常见</p><p>[05:37] 的一些AI能否打开</p><p>[05:38] 我们打开GPT看一下</p><p>[05:41] 好的我们可以看到是没问题的</p><p>[05:43] 我们输入一个字符看一下</p><p>[05:44] 看看能否有反应</p><p>[05:49] 好没问题</p><p>[05:50] 是可以有答案的</p><p>[05:52] 我们来看一下gemini 的</p><p>[05:53] 我们输入字符看一下</p><p>[05:58] 好的也是有完有答案的</p><p>[05:59] 是没问题的啊</p><p>[06:01] 打开x看一下</p><p>[06:04] 好的x也是没问题的</p><p>[06:06] 接下来我们接下来我们来</p><p>[06:06] 看一下速度表现怎么样</p><p>[06:08] 好的我们可以看到是在50-60m左右</p><p>[06:12] 那电脑端能够使用之后</p><p>[06:14] 我们来看一下手机端怎么使用</p><p>[06:16] 手机端的话</p><p>[06:16] 我们同样的下载这个V2rayNG</p><p>[06:19] 下载之后的话</p><p>[06:20] 我们点击这个加号</p><p>[06:22] 点击这个扫描二维码</p><p>[06:26] 然后我们打开刚才的二维码</p><p>[06:30] 或者说我们重新回到网页端这里</p><p>[06:33] 这里的话这个二维码也是存在的</p><p>[06:35] 我们可以扫描一下它</p><p>[06:37] 如果说你们测试了没有延迟的话</p><p>[06:39] 我们可以点击右上方的设置按钮</p><p>[06:43] 点击下方的设置</p><p>[06:46] 在这里的话</p><p>[06:47] 我们要打开我们的启用IPV6这个按钮</p><p>[06:50] 如果说你们是关闭的话</p><p>[06:52] 它是无法进行连接的</p><p>[06:54] 我们进行打开</p><p>[06:56] 我这边就可以进行使用了</p><p>[06:57] 如果说你打开之后还是不能使用的话</p><p>[07:00] 在下面我们可以看到有一个VPN DNS</p><p>[07:04] 仅支持IPV4 IPV6的</p><p>[07:06] 我们可以点击一下</p><p>[07:08] 把这个DNS的话进行粘贴一下就可以了</p><p>[07:11] 当然如果你跟我一样</p><p>[07:12] 上方启用了IPV6的话</p><p>[07:14] 就能够进行有延迟</p><p>[07:15] 那下方的DNS地址的话</p><p>[07:17] 就不需要进行设置了</p><p>[07:20] 然后我们返回</p><p>[07:21] 接下来我们再连接一下</p><p>[07:23] 好了我们可以看到是有延迟的</p><p>[07:25] 接下来我们来看一下网页能否打开</p><p>[07:27] 我们打开浏览器</p><p>[07:30] 在谷歌这里我们随便输入</p><p>[07:33] 好的我们可以看到是可以打开的</p><p>[07:35] 没问题</p><p>[07:37] 是能够进行使用的</p><p>[07:43] 接下来我们来看下</p><p>[07:44] 第二个网站ghost tunnel</p><p>[07:45] 它的话只有3个国家</p><p>[07:47] 是可以进行选择的</p><p>[07:51] 在注册的时候的话</p><p>[07:52] 这里要特别注意一下</p><p>[07:53] 我们要进行关闭科学</p><p>[07:55] 上网才能够进行注册的</p><p>[07:57] 输入我们的名称邮箱和密码</p><p>[08:00] 然后点击下方的勾选进行注册</p><p>[08:07] 这个时候的话</p><p>[08:08] 我们打开我们的代理</p><p>[08:11] 点击这个链接进行激活</p><p>[08:14] 点</p><p>[08:14] 点击确定激活按钮</p><p>[08:17] 好这样子就可以使用了</p><p>[08:22] 激活成功之后</p><p>[08:23] 我们来到这边有一个创建隧道按钮</p><p>[08:26] 我们点击一下</p><p>[08:27] 这里我们可以看到有三个国家</p><p>[08:29] 可以选择的是英国波兰和美国</p><p>[08:33] 我这边的话直接选择最后一个美国</p><p>[08:36] 然后它这里有一个IPV6的选择的话</p><p>[08:38] 我们可以保持默认</p><p>[08:40] 或者说自行可以选择一个</p><p>[08:41] 都是可以的</p><p>[08:44] 然后是下面是客户端</p><p>[08:45] 客户端的话我们可以</p><p>[08:46] 选择最后一个we are god</p><p>[08:48] 点击一下</p><p>[08:50] 这里的话要输入我们的R P V 4地址</p><p>[08:53] 我们打开我们的网页</p><p>[08:54] 然后我们直接输入一个地址</p><p>[08:57] 查看我们的RPB c地址</p><p>[08:59] 当然了我们也可以在我们的科学</p><p>[09:03] 上网的状态下进行查看的</p><p>[09:05] 这里我们可以看到我采用的</p><p>[09:07] 是澳大利亚的科学上网节点</p><p>[09:09] 采用这个IPV4是也是可以进行使用的</p><p>[09:12] 我们点击这个复制按钮</p><p>[09:14] 然后回到页面这里进行粘贴一下</p><p>[09:17] 点击下方的创建按钮</p><p>[09:20] 好创建成功</p><p>[09:22] 我们可以点击这个按钮进行下载一下</p><p>[09:26] 当然你也可以在关闭网页之后的话</p><p>[09:28] 重新点击</p><p>[09:29] 这个按钮进行打开</p><p>[09:31] 同样的我们可以再次进行下载</p><p>[09:33] 也是可以的</p><p>[09:33] 没问题的</p><p>[09:35] 下载成功之后的话</p><p>[09:36] 我们直接返回桌面</p><p>[09:38] 然后同样的</p><p>[09:39] 我们打开我们的VR guard</p><p>[09:41] 打开之后的话</p><p>[09:42] 我们点击这个新建</p><p>[09:44] 选择刚才我们下载的这个文件</p><p>[09:47] 点击打开</p><p>[09:49] 然后点击连接</p><p>[09:51] 同样的我们可以看到是连接成功的</p><p>[09:53] 我们打开网页看一下能否打开</p><p>[09:56] 我们打开谷歌看一下</p><p>[09:59] 好的我们可以看到是打不开谷歌的</p><p>[10:02] 我们重新回到这个Wireguard上</p><p>[10:04] 点击下方的编辑按钮</p><p>[10:07] 在这里我们可以看到有个MT U杠1420的</p><p>[10:12] 我们把下面这个灰色的字</p><p>[10:18] 到这里为止</p><p>[10:19] 全部进行删除掉</p><p>[10:22] 然后我们再复制一个DNS地址</p><p>[10:26] 在这里粘贴一下</p><p>[10:29] 点击一下回车</p><p>[10:31] 然后我们再点击下方的保存</p><p>[10:35] 接着它会进行重新连接</p><p>[10:37] 重新连接之后的话</p><p>[10:38] 我们打开</p><p>[10:39] Google网站看一下</p><p>[10:40] 看看能否打开</p><p>[10:43] 好我们可以看到</p><p>[10:45] 删除之后修改了DNS</p><p>[10:47] 我们可以看到是能够打开Google的</p><p>[10:49] 没问题了</p><p>[10:49] 我们打开Youtube看一下</p><p>[10:52] 好了本期视频到这里为止</p><p>[10:53] 感谢你们的观看</p><p>[10:55] 下次再见</p><p>[00:13] 一个每月100G</p><p>[01:28] 名称的话</p><p>[01:29] 我们可以随便起</p><p>[03:34] 那这个DNS的话那这个DNS</p><p>[05:32] 共享人数的话我们可以看到是1-10人</p><p>[06:19] 打开之后的话</p><p>[06:55] 很多基本上打开之后的话</p><p>[07:48] 然后我们可以点击这个按钮进行使用</p><p>[08:03] 注册之后的话</p><p>[08:05] 他要求我们去邮箱里面进行激活</p></div></details>
+</article>
+<div class="pager"><a href="283-谷歌账号怎么改美国-Google-Play-搜不到-ChatGPT-Clash-手把手教你申请美区-Gemini-实测.html">← 谷歌账号怎么改美国？Google Play 搜不到 Chat</a><a href="285-Kraken出金香港众安银行实测-为什么我更推荐Wise和iFAST.html">Kraken出金香港众安银行实测！为什么我更推荐Wise和i →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

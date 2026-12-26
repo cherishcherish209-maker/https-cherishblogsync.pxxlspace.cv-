@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RB改接集極就不會飽和？集極回授偏壓推導＋例題一次算｜高職電子學 29 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>RB改接集極就不會飽和？集極回授偏壓推導＋例題一次算｜高職電子學 29</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/N1RyqDoyYHg" title="RB改接集極就不會飽和？集極回授偏壓推導＋例題一次算｜高職電子學 29" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=N1RyqDoyYHg" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>小东老师讲解把 RB 从电源改接到集极的集极回授偏压（又称电压回授偏压），在不增加零件下推导公式、完整计算一题并用另一条路验算。视频重点厘清“直流工作点不会进入饱和区”何时成立、何时容易误判，适合想弄懂 BJT 偏压与负回授作用的读者，最后还有三题练习。</p>
+<h2>要点</h2>
+<ul>
+<li>推导 IB 公式，例题计算 IB、IC、VCE，并换一条路径验算；也讲给定工作点时如何选 RB。</li>
+<li>解释负回授如何拉住电流，并与固定偏压比较换贝塔、升温时的表现。</li>
+<li>“不会饱和”仅指无信号时的直流工作点；输入信号过大时，输出波形仍会被削平。</li>
+<li>实际改接电路时，RB 阻值要按公式重新选过，不能直接沿用原阻值。</li>
+<li>兼谈交流放大倍率的代价与解法、不拆线量贝塔，结尾附三题练习与解答。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11312 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（N1RyqDoyYHg.en.json3），第1次尝试成功】</p><p>[00:00] A breadboard common-emitter circuit.</p><p>[00:02] Bias resistor RB has one leg in the base,</p><p>[00:05] one in the 12 volt supply.</p><p>[00:07] Now pull out the leg on the supply side,</p><p>[00:09] plug it into the collector row,</p><p>[00:11] and choose a new resistance.</p><p>[00:13] No parts were added,</p><p>[00:14] but the circuit has a new ability.</p><p>[00:16] Its own DC operating</p><p>[00:17] point won&#x27;t fall into saturation.</p><p>[00:21] Even with three times the beta, it holds.</p><p>[00:23] Current changes, but it stays active.</p><p>[00:27] Hi, I&#x27;m Teacher Xiaodong.</p><p>[00:28] This connection is called collector</p><p>[00:29] feedback bias, or voltage feedback bias.</p><p>[00:33] Today we&#x27;ll derive its formula,</p><p>[00:35] work a full example,</p><p>[00:36] and pin down the claim that</p><p>[00:37] it won&#x27;t saturate, including when it&#x27;s true</p><p>[00:39] and when it leads you to the wrong answer.</p><p>[00:47] From the top: VCC goes to RC,</p><p>[00:49] RC goes to the collector,</p><p>[00:51] and the emitter is grounded.</p><p>[00:53] One thing differs from fixed bias.</p><p>[00:55] The top of RB goes to the collector,</p><p>[00:57] not the supply.</p><p>[00:59] Supply current has only one way out,</p><p>[01:01] through RC first.</p><p>[01:03] It splits only at the collector node.</p><p>[01:05] The large part enters the transistor as IC.</p><p>[01:08] The small part turns into RB</p><p>[01:10] and feeds the base: IB.</p><p>[01:12] It&#x27;s like a pipe that passes a main</p><p>[01:14] water meter, then splits to two homes.</p><p>[01:16] The main meter reads both homes together.</p><p>[01:19] So the current through RC is IC plus IB.</p><p>[01:22] You can&#x27;t write just IC.</p><p>[01:24] Both enter the transistor</p><p>[01:25] and leave by the emitter,</p><p>[01:27] so the sum is exactly IE.</p><p>[01:30] Exam favorite. With RB on the collector,</p><p>[01:32] the current through RC is IE.</p><p>[01:36] Find a path through the base.</p><p>[01:38] Leave the supply, go through RC,</p><p>[01:41] turn into RB, enter the base,</p><p>[01:43] and go from the emitter to ground.</p><p>[01:45] Three drops along the way:</p><p>[01:46] IE times RC, IB times RB,</p><p>[01:49] and 0.7 volts from base to emitter.</p><p>[01:53] The three add up to VCC.</p><p>[01:56] It has both IE and IB, so convert to IB.</p><p>[01:59] Emitter current is one plus beta</p><p>[02:00] times the base current.</p><p>[02:03] So IB is VCC minus VBE,</p><p>[02:05] over RB plus one-plus-beta times RC.</p><p>[02:09] Why is RC scaled up but not RB?</p><p>[02:12] Look at the current in each.</p><p>[02:14] RB carries only IB, one times.</p><p>[02:17] RC carries one plus beta times that,</p><p>[02:19] so its drop is larger by the same factor.</p><p>[02:22] No need to memorize it.</p><p>[02:23] If a resistor carries IE,</p><p>[02:25] multiply by one plus beta.</p><p>[02:27] If it carries IB, leave it alone.</p><p>[02:29] Here&#x27;s one. VCC 12 volts,</p><p>[02:31] RB 250 kilohms, RC 2 kilohms, beta 100.</p><p>[02:37] Denominator first.</p><p>[02:38] 101 times 2,000 is 202 kilohms.</p><p>[02:42] Plus 250 is 452 kilohms.</p><p>[02:46] 12 minus 0.7 is 11.3 volts.</p><p>[02:49] IB is exactly 25 microamps.</p><p>[02:52] Times 100, IC is 2.5 milliamps.</p><p>[02:55] Add IB, and RC carries 2.525 milliamps.</p><p>[02:59] Its drop: 2 kilohms</p><p>[03:01] times 2.525 milliamps, 5.05 volts.</p><p>[03:04] 12 minus that is a VCE of 6.95 volts.</p><p>[03:09] Nicely, you can get this answer</p><p>[03:10] from the other side too.</p><p>[03:12] Go left from the collector,</p><p>[03:13] through RB, then base to emitter to ground.</p><p>[03:16] Same voltage.</p><p>[03:18] 25 microamps times 250 kilohms</p><p>[03:20] is 6.25 volts. Plus 0.7 is 6.95 again.</p><p>[03:25] When both match, I trust it.</p><p>[03:27] Use the fixed bias formula,</p><p>[03:28] with only RB below,</p><p>[03:30] and IB becomes 45.2 microamps,</p><p>[03:33] 80 percent too high.</p><p>[03:35] If the two VCE values disagree,</p><p>[03:36] you know you used the wrong formula.</p><p>[03:38] Use this check on exams.</p><p>[03:41] Use 100 for 101:</p><p>[03:43] IB is 25.11, off by under 0.5 percent.</p><p>[03:47] Don&#x27;t just drop 0.7 volts.</p><p>[03:49] With a 12 volt supply,</p><p>[03:51] IB comes out 6 percent high.</p><p>[03:53] Drop it only if the question says to.</p><p>[03:56] That checking path also explains</p><p>[03:58] this circuit&#x27;s most famous property.</p><p>[04:00] As a formula, VCE equals IB times RB,</p><p>[04:03] plus 0.7 volts.</p><p>[04:06] To conduct, IB must be above zero,</p><p>[04:08] so the first term is positive.</p><p>[04:10] However small, VCE is a bit over 0.7 volts.</p><p>[04:14] Saturation VCE is taken as 0.2 volts.</p><p>[04:17] 0.7 never gets there,</p><p>[04:18] so the DC operating point stays active.</p><p>[04:22] The junctions agree.</p><p>[04:23] The collector is IB times RB above the base,</p><p>[04:26] so the collector-base</p><p>[04:27] junction is reverse biased, as required.</p><p>[04:30] Try an extreme set.</p><p>[04:31] RC is 10 kilohms,</p><p>[04:33] RB is 100 kilohms, and beta is 200.</p><p>[04:37] With fixed bias, trial IC is 22.6 milliamps,</p><p>[04:41] but saturation is just 1.18.</p><p>[04:43] It saturated long ago.</p><p>[04:45] As collector feedback,</p><p>[04:46] the same parts shrink IB to 5.4 microamps.</p><p>[04:49] VCE is 1.24 volts.</p><p>[04:52] Low, but still in the active region.</p><p>[04:55] What if RB shrinks all the way to zero?</p><p>[04:57] The base and collector are joined directly,</p><p>[04:59] and VCE equals 0.7 volts.</p><p>[05:03] The transistor now works like a diode,</p><p>[05:05] called diode-connected.</p><p>[05:06] It&#x27;s the lowest point</p><p>[05:07] this circuit can reach.</p><p>[05:10] &quot;Won&#x27;t saturate&quot; is easy to remember,</p><p>[05:12] and to overuse. It describes</p><p>[05:13] the DC operating point with no signal.</p><p>[05:16] A signal from the coupling capacitor</p><p>[05:18] pushes extra current into the base.</p><p>[05:20] RB has no control over that part.</p><p>[05:23] If it&#x27;s too large, the output hits bottom</p><p>[05:25] and the wave still clips.</p><p>[05:27] If a question says collector feedback</p><p>[05:29] output never distorts, that&#x27;s false.</p><p>[05:33] Another misuse is making it a switch.</p><p>[05:37] Driving an LED or relay,</p><p>[05:39] you want the transistor close to a short.</p><p>[05:41] A VCE around 0.2 volts</p><p>[05:43] wastes the least power.</p><p>[05:45] Collector feedback stays above 0.7 volts,</p><p>[05:48] the opposite of what switches need.</p><p>[05:50] For a switch, connect RB</p><p>[05:52] to the control signal,</p><p>[05:53] supply enough base current, and saturate it.</p><p>[05:56] Next, how it holds the current back.</p><p>[05:59] Swap in a higher-beta transistor.</p><p>[06:01] IC tries to climb,</p><p>[06:02] and the drop across RC grows too.</p><p>[06:04] Collector voltage falls.</p><p>[06:06] RB connects right there,</p><p>[06:08] so its voltage shrinks, and IB decreases.</p><p>[06:11] With less base current,</p><p>[06:12] IC is partly pulled back.</p><p>[06:14] Collector voltage reports the output</p><p>[06:16] and then corrects the input.</p><p>[06:18] That&#x27;s negative feedback.</p><p>[06:20] A current rise from heat goes the same way.</p><p>[06:23] For comparison,</p><p>[06:24] take a fixed bias circuit with RB</p><p>[06:25] at 452 kilohms and RC also 2 kilohms.</p><p>[06:30] It sits at 2.5 milliamps,</p><p>[06:32] 7 volts, nearly the same start.</p><p>[06:34] At beta 200, fixed bias IC doubles</p><p>[06:36] to 5 milliamps, and VCE falls to 2 volts.</p><p>[06:41] Collector feedback cuts IB</p><p>[06:42] from 25 to 17.3 microamps.</p><p>[06:45] IC is 3.47 milliamps,</p><p>[06:47] up 39 percent, VCE about 5 volts.</p><p>[06:51] At 300, fixed bias wants 7.5 milliamps,</p><p>[06:54] above the 5.9 saturation current,</p><p>[06:57] so it saturates.</p><p>[06:58] Collector feedback:</p><p>[06:59] 3.98 milliamps, VCE about 4 volts,</p><p>[07:03] near the middle.</p><p>[07:05] Now temperature.</p><p>[07:06] Say it rises 50 degrees.</p><p>[07:08] Beta grows 30 percent, VBE drops 0.1 volts,</p><p>[07:11] and leakage reaches 1.6 microamps.</p><p>[07:14] Fixed bias IC rises 40 percent,</p><p>[07:16] collector feedback 20 percent.</p><p>[07:18] Half is pulled back, not all.</p><p>[07:20] When textbooks say temperature compensation,</p><p>[07:23] they mean a smaller change.</p><p>[07:24] Temperature still matters.</p><p>[07:26] To hold it tighter, look at the denominator.</p><p>[07:29] One plus beta times RC must be larger</p><p>[07:32] than RB for beta to matter less.</p><p>[07:34] The price: a smaller RB moves VCE closer</p><p>[07:37] to 0.7 volts and leaves</p><p>[07:39] less room for output swing. Weigh stability</p><p>[07:41] and swing together, not just one.</p><p>[07:44] Now reverse it.</p><p>[07:46] Given the operating point, find RB.</p><p>[07:48] Use the same path on the left.</p><p>[07:50] RB equals VCE minus 0.7, all over IB.</p><p>[07:54] One special case is handy.</p><p>[07:56] When RB equals one plus beta times RC,</p><p>[07:59] both parts of the denominator are equal.</p><p>[08:01] RC and RB split 11.3 volts, 5.65 each.</p><p>[08:06] VCE is 5.65 plus 0.7,</p><p>[08:09] 6.35 volts, about the middle of 12.</p><p>[08:13] In our circuit,</p><p>[08:14] RC is 2 kilohms and beta is 100,</p><p>[08:17] so RB should be 202 kilohms.</p><p>[08:19] A standard 200 kilohm part will do.</p><p>[08:22] It&#x27;s also a quick estimate.</p><p>[08:24] With RB above this value,</p><p>[08:25] VCE sits a bit above the middle.</p><p>[08:28] With RB smaller, it sits lower.</p><p>[08:30] Our 250 is a bit above 202, and VCE,</p><p>[08:33] 6.95 volts, is a bit above the middle.</p><p>[08:37] RB bridges the collector and the base.</p><p>[08:40] DC goes through it,</p><p>[08:41] and so does the AC signal.</p><p>[08:43] Common-emitter output is opposite</p><p>[08:44] in phase to the input.</p><p>[08:46] Output drops, returns through RB,</p><p>[08:48] and fights the input.</p><p>[08:50] So input resistance falls,</p><p>[08:51] a microphone-type source has a harder</p><p>[08:53] time driving it, and overall gain drops too.</p><p>[08:57] Estimate it for our main circuit.</p><p>[08:59] With a source resistance of 1 kilohm</p><p>[09:01] and no load, overall gain is about 70.</p><p>[09:04] Split RB into two 125 kilohm resistors,</p><p>[09:07] with a capacitor from the middle to ground.</p><p>[09:10] It blocks DC. The total is still 250,</p><p>[09:13] so the operating point stays.</p><p>[09:16] AC at the middle goes</p><p>[09:17] to ground and never returns to the base.</p><p>[09:19] Under the same conditions,</p><p>[09:21] gain recovers to about 96.</p><p>[09:23] We want feedback for DC, not AC.</p><p>[09:26] One capacitor separates them.</p><p>[09:28] This is handy in the lab.</p><p>[09:30] You can measure beta</p><p>[09:30] without unplugging a wire.</p><p>[09:34] Meter on DC volts, black probe grounded.</p><p>[09:37] The collector reads 6.95 volts,</p><p>[09:39] the base about 0.7.</p><p>[09:41] Subtract: 6.25 volts.</p><p>[09:44] Over RB, IB is 25 microamps.</p><p>[09:47] Supply minus collector,</p><p>[09:48] 5.05 volts, over RC gives IE:</p><p>[09:51] 2.525 milliamps.</p><p>[09:53] IE over IB is 101.</p><p>[09:55] Subtract one, and beta is 100.</p><p>[09:58] Now try three. First, 12 volts,</p><p>[10:00] RB 265 kilohms, RC 3 kilohms, beta 99.</p><p>[10:05] Find IB, IC and VCE.</p><p>[10:08] Next, same circuit, beta 199.</p><p>[10:10] What is VCE? Is it saturated?</p><p>[10:13] Last, a measurement.</p><p>[10:14] 12 volt supply, RC 1 kilohm, RB 100 kilohms,</p><p>[10:19] collector 5.7 volts, base 0.7. Find beta.</p><p>[10:23] Pause here and work them out first.</p><p>[10:26] First, one plus beta is 100.</p><p>[10:29] 265 plus 300 is 565 kilohms.</p><p>[10:33] IB is 20 microamps.</p><p>[10:35] IC is 1.98 milliamps, RC carries 2.</p><p>[10:39] 12 minus 6 makes VCE 6 volts.</p><p>[10:42] Beta 199: 865 kilohms,</p><p>[10:45] about 13.1 microamps for IB,</p><p>[10:48] 4.16 volts for VCE. Not saturated.</p><p>[10:51] The measurement:</p><p>[10:52] 12 minus 5.7 is 6.3 volts,</p><p>[10:54] so IE is 6.3 milliamps.</p><p>[10:56] RB has 5 volts, so IB is 50 microamps.</p><p>[10:59] The ratio is 126. Minus one, beta is 125.</p><p>[11:03] Back to that leg on the breadboard.</p><p>[11:05] In the supply, it fixes base current,</p><p>[11:08] whatever the output does.</p><p>[11:11] In the collector,</p><p>[11:12] base current follows the output.</p><p>[11:14] When collector voltage drops,</p><p>[11:15] RB sends the base a little less current.</p><p>[11:20] Same resistor.</p><p>[11:21] The difference is which voltage it can see.</p><p>[11:24] Stuck? Comment the question number</p><p>[11:26] and your answer, and we&#x27;ll check together.</p><p>[11:28] If you got this one, like, subscribe,</p><p>[11:31] and send it to an electronics classmate.</p></div></details>
+</article>
+<div class="pager"><a href="248-四種電晶體偏壓只背一條公式-集射極回授完整解題-高職電子學-30.html">← 四種電晶體偏壓只背一條公式？集射極回授完整解題｜高職電子學 </a><a href="250-约炮软件最新玩法丨約會丨把妹丨情感丨戀愛丨約炮丨男性自我提升丨短期關係丨長期關係丨dating-in-china.html">约炮软件最新玩法丨約會丨把妹丨情感丨戀愛丨約炮丨男性自我提升 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

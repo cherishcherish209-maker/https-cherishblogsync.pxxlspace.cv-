@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>行車記錄器為何改用超級電容不裝鋰電池？高溫防爆真相 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>行車記錄器為何改用超級電容不裝鋰電池？高溫防爆真相</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/jHpqgNOZXt8" title="行車記錄器為何改用超級電容不裝鋰電池？高溫防爆真相" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=jHpqgNOZXt8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>视频解释行车记录器为何改用超级电容替代锂电池：车内高温容易让锂电池鼓包甚至进入热失控，而超级电容靠物理吸附储电，更耐热、更耐反复充放。它的代价是存电很少、只能撑几秒，但正好够在断电时完成 MP4 封档、避免最后一段影片打不开，片中还谈了停车监控接线与选购保养。</p>
+<h2>要点</h2>
+<ul>
+<li>车内高温风险：实测车停太阳下一小时，车内空气快 48°C、仪表板表面平均 69°C；一般锂电池放电上限约 60°C、充电只容许 0–45°C，长期过热会产气鼓包，温度再升还可能出现 SEI 膜分解、隔膜熔缩短路与热失控。</li>
+<li>超级电容原理：EDLC 电双层电容以多孔活性碳电极让离子贴在表面做纯物理吸附、不做化学反应，工业标准品约耐 −40°C 到 65–70°C，可充放 50 万到 100 万次。</li>
+<li>致命弱点：能量密度只有每公斤 5–6 瓦时，远低于锂电池的 150–250 瓦时；以两颗 2.7 V／5 F 串联为例，可用能量约 27 焦耳，只够撑 3–5 秒。</li>
+<li>几秒的用途：MP4 的影像数据边录边写，但总目录 moov 要停录时才补写，突然断电就可能打不开文件；超级电容能支撑关屏、补写 moov 与安全卸载记忆卡，TS 格式的 188 字节小封包则再多一层保险。</li>
+<li>停车监控与保养：超级电容机种需接三芯降压线，低电压保护建议切 12.2 或 12.4 V 以保护电瓶；选购可参考台币 2,000–6,000 元机种与 300–800 元正规降压线，并使用 High Endurance 高耐用记忆卡。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">5612 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（jHpqgNOZXt8.zh-TW.json3），第1次尝试成功】</p><p>[00:00] 台灣夏天中午把車停在露天賣場，回來一拉開車門，</p><p>[00:04] 熱浪直接撲到臉上。</p><p>[00:06] 手剛摸到方向盤，燙到瞬間縮回來。</p><p>[00:10] 就在你頭頂的前擋風玻璃後面，</p><p>[00:13] 正貼著一台行車記錄器。</p><p>[00:15] 毒辣太陽隔著玻璃直直曬進去，</p><p>[00:17] 那裡簡直像一台沒關電源的小烤箱。</p><p>[00:21] 很多台灣車主碰過這種慘案。</p><p>[00:24] 舊機器掛了兩年，外殼突然被撐裂一條縫。</p><p>[00:28] 拆開一看，裡頭的鋰電池早就鼓成一顆小枕頭。</p><p>[00:32] 更崩潰的是在路口被人擦撞，急著拔記憶卡給警察看。</p><p>[00:37] 點開最後那個檔案，電腦卻跳出檔案損毀，</p><p>[00:41] 最值錢的那幾秒完全打不開。</p><p>[00:44] 難怪現在逛汽車百貨，廠商全在主打「超級電容、</p><p>[00:49] 無鋰電池」，也有人叫它金電容。</p><p>[00:52] 有網友留言問我：超級電容跟鋰電池到底差在哪，</p><p>[00:56] 沒電池還能停車監控嗎？</p><p>[00:59] 大家好，我是小東老師。</p><p>[01:01] 今天從台灣夏天的車內烤爐聊起，</p><p>[01:04] 把鋰電池熱失控跟雙電層儲能講透，</p><p>[01:07] 再看斷電三秒怎麼救下關鍵影片。</p><p>[01:14] 先給你一個我第一次看到也嚇一跳的實測數字。</p><p>[01:18] 亞利桑那州立大學把車停在太陽下曬一小時，</p><p>[01:22] 車內空氣就飆到快攝氏四十八度。</p><p>[01:25] 前儀表板表面平均更衝到六十九度。</p><p>[01:28] 想想台灣七八月正午，柏油路上隨便都三十六度以上。</p><p>[01:33] 深色行車記錄器貼在玻璃後面吸滿陽光，</p><p>[01:36] 加上開機錄影晶片自己發熱。</p><p>[01:39] 機身裡頭突破七十度、逼近八十度，完全是日常。</p><p>[01:44] 我們手機跟行動電源慣用的鋰離子電池，</p><p>[01:47] 根本扛不住這種高溫。</p><p>[01:49] 翻開松下這類大廠的電池規格書，</p><p>[01:51] 一般鋰電池放電上限大多寫到攝氏六十度。</p><p>[01:55] 充電更嚴格，安全區間只容許零度到四十五度。</p><p>[02:00] 夏天一上車發動引擎，點菸器立刻灌電進去。</p><p>[02:04] 這時候機身裡頭明明已經六七十度，</p><p>[02:07] 電路還在硬逼著鋰電池高溫充電，每天都在踩紅線。</p><p>[02:11] 把鋰電池剖開看微觀構造。</p><p>[02:14] 負極石墨表面有一層極薄的保護膜，</p><p>[02:17] 工程上叫 SEI 膜。</p><p>[02:19] 它平常幫你擋住有機電解液，</p><p>[02:22] 只讓鋰離子乖乖穿梭充放電。</p><p>[02:25] 溫度只要長期超過六十度，</p><p>[02:27] 電解液就開始分解冒出雜氣。</p><p>[02:29] 氣體悶在密封軟包裡出不去，整顆電池越撐越胖。</p><p>[02:33] 最後把外殼頂裂、把主機板壓彎。</p><p>[02:36] 萬一暴曬加上行車充電，</p><p>[02:38] 把電芯溫度推上攝氏八十到一百二十度，</p><p>[02:41] 這層 SEI 保護膜就會熱分解剝落。</p><p>[02:44] 失去保護的負極直接撞上電解液，瘋狂放出更多熱量。</p><p>[02:49] 溫度繼續往上狂飆，中間薄薄的塑膠隔離膜熔化縮開，</p><p>[02:54] 正負極直接內部短路。</p><p>[02:56] 熱失控連鎖引爆，冒白煙、噴高溫氣體，</p><p>[02:59] 最慘真的會在擋風玻璃下面起火。</p><p>[03:02] 就算運氣好沒起火，</p><p>[03:04] 一般鋰電池也就三百到一千次循環壽命。</p><p>[03:08] 天天高溫煎熬又反覆充飽，</p><p>[03:10] 很多機器撐不到兩年電池就徹底死透，</p><p>[03:13] 連時鐘都天天歸零重跑。</p><p>[03:16] 鋰電池在車上這麼水土不服，工程師乾脆整顆拿掉，</p><p>[03:20] 改焊兩顆圓滾滾的超級電容。</p><p>[03:23] 學過電子的人聽到電容可能會皺眉。</p><p>[03:26] 電腦主機板上那些小電容，平常只負責濾波穩壓，</p><p>[03:30] 斷電不到一眨眼就放光了。</p><p>[03:33] 差別就在量級。</p><p>[03:34] 主機板的普通電解電容都用微法拉算。</p><p>[03:38] 行車記錄器裡這兩顆超級電容，單顆動不動五法拉、</p><p>[03:42] 十法拉，容值硬生生大了好幾百萬倍。</p><p>[03:46] 小小兩顆圓柱體能塞進這麼大的電容值，</p><p>[03:49] 靠的是物理上的電雙層結構，英文簡稱 EDLC。</p><p>[03:54] 切開超級電容來看，</p><p>[03:56] 電極表面塗滿了像海綿一樣佈滿微孔的活性碳。</p><p>[04:00] 一公克活性碳把內部孔洞全部攤平，</p><p>[04:03] 表面積高達一千到兩千平方公尺。</p><p>[04:06] 等於把好幾座網球場，折進一小撮黑粉裡。</p><p>[04:10] 通電的時候它完全不做化學反應，</p><p>[04:13] 沒有離子硬擠進晶格，也沒有保護膜崩解。</p><p>[04:17] 電解液裡的正負離子純粹被靜電吸過去，</p><p>[04:20] 緊緊貼在多孔活性碳牆面排成兩層。</p><p>[04:24] 電極跟這層離子之間的距離不到一奈米，</p><p>[04:27] 幾乎貼在原子尺度上。</p><p>[04:29] 把好幾座網球場的面積，除以不到一奈米的超短間距，</p><p>[04:34] 電容量就一口氣衝上百萬倍。</p><p>[04:36] 少了化學鍵打斷重組，</p><p>[04:38] 超級電容的耐操程度完全碾壓鋰電池。</p><p>[04:42] 像麥斯威爾、伊頓這類工業大廠的標準品，</p><p>[04:45] 從零下四十度穩穩工作到攝氏六十五或七十度。</p><p>[04:49] 略微降壓使用，甚至能撐到八十五度。</p><p>[04:53] 不管夏天車停墾丁大太陽下，</p><p>[04:56] 還是冬天開上合歡山追雪，它照樣正常開工。</p><p>[04:59] 充放電壽命高達五十萬到一百萬次。</p><p>[05:02] 你車子從新車開到報廢，這兩顆電容八成還頭好壯壯，</p><p>[05:07] 更不會鼓包起火。</p><p>[05:09] 聽到這你可能已經心動了：超級電容耐熱、</p><p>[05:12] 安全又能充一百萬次，</p><p>[05:14] 手機跟電動車幹嘛不通通換成它？</p><p>[05:18] 殘酷的真相只有四個字：電存太少。</p><p>[05:21] 把相同重量的兩位選手擺上磅秤比能量密度。</p><p>[05:25] 一般鋰離子電池每公斤可存一百五十到兩百五十瓦時。</p><p>[05:30] 同重量的標準超級電容，卻只有五到六瓦時。</p><p>[05:34] 足足差了三十到四十倍。</p><p>[05:37] 你要是硬把手機電池換成同電量的超級電容，</p><p>[05:40] 整支手機會厚得像一塊紅磚頭，</p><p>[05:43] 牛仔褲口袋根本塞不下。</p><p>[05:45] 放電電壓曲線也差很多。</p><p>[05:48] 鋰電池在快沒電之前，</p><p>[05:50] 電壓多半穩穩撐在三點七伏附近。</p><p>[05:53] 超級電容一放電，電壓就跟著電量直線往下掉。</p><p>[05:57] 我實際算一筆帳給你看。</p><p>[05:59] 行車記錄器常把兩顆二點七伏、</p><p>[06:02] 五法拉的電容串聯起來，合起來耐壓五點四伏、</p><p>[06:06] 等效電容二點五法拉。</p><p>[06:08] 充飽總能量大概三十六焦耳。</p><p>[06:11] 等電壓掉到二點七伏以下，穩壓電路撐不住了，</p><p>[06:15] 真正能抽出來花的只剩二十七焦耳左右。</p><p>[06:18] 機器錄影耗電約三到五瓦，算下來只夠撐三到五秒，</p><p>[06:22] 連一分鐘都撐不到。</p><p>[06:25] 撐不到五秒，塞這兩顆大電容進機身到底要幹嘛？</p><p>[06:29] 這短短幾秒，背負著行車記錄器最救命的任務：</p><p>[06:32] 斷電存檔。</p><p>[06:33] 想像台灣街頭最倒楣的瞬間。</p><p>[06:36] 你在路口正常直行，</p><p>[06:38] 旁邊一台貨車突然切進來猛撞車頭。</p><p>[06:40] 撞擊力道把電瓶線震脫、保險絲燒斷，</p><p>[06:44] 整台車電源在百分之一秒內歸零。</p><p>[06:47] 偏偏撞上來的那三秒，</p><p>[06:49] 正是釐清肇事責任最值錢的證據。</p><p>[06:51] 機器要是跟著車電一起瞬間斷氣，</p><p>[06:54] 記憶卡裡最後那段影片往往直接報銷，</p><p>[06:58] 插進電腦完全播不出來。</p><p>[07:00] 畫面明明每秒都在往記憶卡裡寫，</p><p>[07:03] 最後斷電怎麼會整段變廢檔，</p><p>[07:05] 這得打開常見的 MP4 檔案結構來看。</p><p>[07:08] 依照國際封裝標準，MP4 檔案裡分成兩大塊。</p><p>[07:12] 最大塊叫 mdat，</p><p>[07:14] 裡頭裝著剛壓縮好的影像跟聲音原始資料，</p><p>[07:17] 錄影時每秒不停往記憶卡裡倒。</p><p>[07:20] 另一塊小得多、卻缺它不可的叫 moov。</p><p>[07:24] 你可以把它當成整本書的總目錄，記錄影片總共幾秒、</p><p>[07:28] 每秒幾格，還有每一格畫面藏在檔案哪個位址。</p><p>[07:32] 機器還沒停止錄影以前，</p><p>[07:34] 根本不知道這段片最後會有多長。</p><p>[07:37] 所以這份總目錄沒辦法提前寫好，</p><p>[07:39] 一定要等錄影停下來那一刻，</p><p>[07:42] 才能一次補寫進檔案尾巴，完成封檔。</p><p>[07:45] 車子一斷電，</p><p>[07:46] 主控晶片幾毫秒內就偵測到外部電壓歸零，</p><p>[07:49] 立刻切換吃超級電容那二十多焦耳的救命電。</p><p>[07:53] 它馬上關掉螢幕省電，全力寫完最後幾幀、</p><p>[07:56] 補上 moov 目錄，再安全卸載記憶卡關機。</p><p>[08:00] 另外這幾年不少高階機型還多加一層軟體保險，</p><p>[08:04] 讓你改錄 TS 串流檔。</p><p>[08:05] TS 把影音切成一格格一百八十八位元組小封包，</p><p>[08:09] 隨寫隨帶時間標記。</p><p>[08:11] 就算硬體半路斷電，</p><p>[08:12] 前面寫進去的畫面照樣能直接播放。</p><p>[08:15] 聊完斷電存檔，</p><p>[08:17] 馬上會碰到另一個買機器最常搞混的疑問。</p><p>[08:20] 超級電容明明撐不到五秒，</p><p>[08:22] 架上外盒怎麼還敢大剌剌寫著支援二十四小時停車監控。</p><p>[08:27] 不少車主興沖沖買回家直接插點菸器，鑰匙一轉熄火，</p><p>[08:32] 機器三秒就關機了，氣得差點拿回去退貨。</p><p>[08:36] 機器沒壞，是供電接錯地方。</p><p>[08:38] 超級電容機種跑停車監控，</p><p>[08:41] 靠的是一條另外拉出來的專用電力線。</p><p>[08:44] 台灣車行常叫它降壓線，</p><p>[08:46] 直接接進保險絲盒吃汽車十二伏電瓶的電。</p><p>[08:50] 這條三芯降壓線有三個頭：黑線鎖車體螺絲當接地。</p><p>[08:55] 一條接發動才有電、熄火斷電的 ACC 保險絲。</p><p>[09:00] 還有一條接永遠有電的常電保險絲。</p><p>[09:04] 車子一熄火，ACC 訊號立刻歸零。</p><p>[09:06] 記錄器收到通知，就知道車主已經下車離開。</p><p>[09:10] 這時候它不關機，</p><p>[09:12] 而是自動切進低功耗的縮時錄影或碰撞偵測，</p><p>[09:15] 改吃常電送過來的電瓶電力。</p><p>[09:18] 老司機聽到熄火還吃電瓶，馬上就擔心起來。</p><p>[09:22] 連假把車停路邊三天沒開，</p><p>[09:24] 禮拜一上班會不會電瓶沒電發不動，還得叫道路救援。</p><p>[09:28] 正規降壓線上都會做一顆低電壓保護盒，</p><p>[09:32] 讓你手動切十一點八伏、十二伏、</p><p>[09:34] 十二點二伏或十二點四伏。</p><p>[09:37] 電瓶電壓一掉到底線，保護盒就果斷斷電，</p><p>[09:40] 再由超級電容花三秒封檔關機。</p><p>[09:43] 台灣車主想保護電瓶，</p><p>[09:45] 我會建議切在十二點二或十二點四伏，</p><p>[09:48] 大概還能替鉛酸電瓶留住一半到七成五電量。</p><p>[09:51] 別貪心切到十一點八伏，電瓶快見底不但折壽，</p><p>[09:55] 電壓一抖動還可能害記錄器寫檔到一半異常重開。</p><p>[10:00] 搞懂原理，挑機器就乾脆多了。</p><p>[10:03] 開車常停露天停車場、住中南部夏天太陽猛曬，</p><p>[10:07] 直接鎖定超級電容機種，</p><p>[10:09] 少掉一顆掛在頭頂的膨脹地雷。</p><p>[10:12] 主流大廠的超級電容汽車行車記錄器，</p><p>[10:15] 價格多落在台幣兩千到六千塊之間。</p><p>[10:19] 加一條正規低壓保護降壓線也才台幣三百到八百塊，</p><p>[10:23] 換幾年高溫安心很划算。</p><p>[10:26] 騎機車裝安全帽行車記錄器的朋友，沒辦法接車電，</p><p>[10:30] 勢必靠內建鋰電池撐兩三小時。</p><p>[10:33] 大太陽底下別把主機悶在座墊箱或掛後照鏡暴曬。</p><p>[10:37] 下車順手拔進室內，電池壽命能差好幾倍。</p><p>[10:41] 平常也別忘記替機器做兩件體檢。</p><p>[10:44] 記憶卡每天高溫循環覆寫，</p><p>[10:46] 普通便宜卡常撐不到半年就壞軌漏錄。</p><p>[10:49] 換成標示 High Endurance 的監控專用高耐用卡，</p><p>[10:53] 每隔一兩個月機內格式化一次，穩得多。</p><p>[10:57] 想測超級電容還活著沒，也不用拆殼。</p><p>[11:00] 發動錄影兩分鐘後直接拔掉電源線，</p><p>[11:03] 看螢幕是不是撐個兩三秒、跑完關機畫面才黑掉。</p><p>[11:07] 如果一拔線就秒黑、連關機音效都沒出來，</p><p>[11:11] 電容大概老化失效了。</p><p>[11:13] 鋰電池擅長把大把能量打包慢慢花，</p><p>[11:16] 超級電容擅長在七八十度高溫下頂住那三秒把檔案封好。</p><p>[11:21] 把對的元件放進對的環境，</p><p>[11:23] 才不會在最需要證據那一刻掉鏈子。</p><p>[11:26] 你車上現在裝的是鋰電池還是超級電容？</p><p>[11:29] 有沒有遇過高溫鼓包或關鍵畫面打不開的慘痛經驗？</p><p>[11:33] 歡迎留言告訴我。</p><p>[11:35] 喜歡這集記得按讚、訂閱、分享給開車騎車的朋友，</p><p>[11:39] 我是小東老師，謝謝收看，掰掰！</p></div></details>
+</article>
+<div class="pager"><a href="268-NEW-Claude-Opus-5-6-Agents-Are-CRAZY-GOOD.html">← NEW Claude Opus 5.6 Agents Are</a><a href="270-谁在背后打你的小报告-华为手机一天拦下-1093-次-小报告-手机隐私-安卓.html">谁在背后打你的小报告？华为手机一天拦下 1093 次 #小报 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>射極回授偏壓：RE為什麼要乘101？公式推導到例題一次算｜高職電子學 28 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>射極回授偏壓：RE為什麼要乘101？公式推導到例題一次算｜高職電子學 28</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·小東老師電子學</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/J0XeTdQ8HMQ" title="射極回授偏壓：RE為什麼要乘101？公式推導到例題一次算｜高職電子學 28" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=J0XeTdQ8HMQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>这集讲解共射极电路加入射极电阻 RE 后的回授偏压，推导 IB 公式为何出现 101 倍，并完整算一题工作点。看点是与固定偏压对比：β 变为两倍时，IC 只多 46% 而非直接翻倍，说明 RE 如何稳住电流；但它也会降低放大倍率，需要靠旁路电容补救。</p>
+<h2>要点</h2>
+<ul>
+<li>101 是 β 等于 100 时的 1＋β，β 不同，这个倍数也不同</li>
+<li>从 IB 公式推导到 VCE 计算，并以例题完整算出工作点</li>
+<li>RE 的负回授能减小电流变化：β 变为两倍时 IC 只多 46%，不像固定偏压直接翻倍</li>
+<li>代价与限制：放大倍率会变小、需用旁路电容救回；工作点设得不对仍可能饱和，07:24 有例子</li>
+<li>片尾附三题练习与解答，适合高职电子学复习直流偏压</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">11150 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（J0XeTdQ8HMQ.en.json3），第1次尝试成功】</p><p>[00:00] This exam circuit adds</p><p>[00:01] a resistor under the emitter, called RE.</p><p>[00:04] It&#x27;s one extra part,</p><p>[00:06] yet the IB formula gains a factor of 101.</p><p>[00:09] Many students who know</p><p>[00:10] fixed bias get stuck there.</p><p>[00:12] Here&#x27;s the interesting part.</p><p>[00:13] Double the beta,</p><p>[00:14] and fixed bias doubles IC too.</p><p>[00:16] This circuit gains only 46 percent.</p><p>[00:20] A messier formula, a steadier current:</p><p>[00:23] RE causes both.</p><p>[00:25] Hi, I&#x27;m Teacher Xiaodong.</p><p>[00:26] This is called emitter feedback bias.</p><p>[00:29] Today we&#x27;ll find its operating point,</p><p>[00:30] see how it holds the current,</p><p>[00:32] then look at the price,</p><p>[00:33] because this resistor cuts the gain badly.</p><p>[00:40] VCC is on top.</p><p>[00:42] On the left it feeds the base through RB,</p><p>[00:44] on the right the collector through RC.</p><p>[00:47] Fixed bias grounds the emitter directly.</p><p>[00:49] Here, RE comes first.</p><p>[00:51] The difference is the emitter voltage.</p><p>[00:53] When grounded, VE is always zero.</p><p>[00:56] With RE added,</p><p>[00:57] emitter current flowing through it lifts VE.</p><p>[01:00] More current, more lift.</p><p>[01:02] Remember this. Feedback depends on it.</p><p>[01:05] For DC analysis,</p><p>[01:06] both coupling capacitors are open.</p><p>[01:08] That leaves the supply,</p><p>[01:10] three resistors and one transistor.</p><p>[01:12] To find IB, go through the base:</p><p>[01:14] from VCC, through RB, into the base,</p><p>[01:17] out the emitter, then RE to ground.</p><p>[01:20] Add the voltage drops:</p><p>[01:22] IB times RB, 0.7 volts from base to emitter,</p><p>[01:25] and IE times RE.</p><p>[01:27] Together they equal VCC.</p><p>[01:31] Notice the last term uses IE, not IB.</p><p>[01:33] The full emitter current flows through RE.</p><p>[01:37] The equation has both IB and IE.</p><p>[01:39] Two unknowns, so convert them to one.</p><p>[01:41] IE is IB plus IC,</p><p>[01:43] and IC is beta times IB. Add IB itself,</p><p>[01:47] and you get one plus beta, times IB.</p><p>[01:49] With beta 100, IE is 101 times IB.</p><p>[01:53] There&#x27;s the 101.</p><p>[01:54] Solve for IB: VCC minus VBE,</p><p>[01:57] over RB plus one-plus-beta times RE.</p><p>[02:01] Here&#x27;s an easier way to remember it.</p><p>[02:03] RE is only 1.5 kilohms,</p><p>[02:05] but it carries 101 times IB,</p><p>[02:08] so its drop is 101 times larger.</p><p>[02:10] Seen from the base, it feels</p><p>[02:11] like a big 151.5 kilohm resistor in series.</p><p>[02:17] Only RE is multiplied by 101.</p><p>[02:20] RB carries just IB.</p><p>[02:22] The most common exam</p><p>[02:22] slip is using RB plus RE as the denominator.</p><p>[02:26] In our next example,</p><p>[02:28] that makes IB about 60 percent too high.</p><p>[02:31] Once you have IB,</p><p>[02:32] multiply by beta to get IC,</p><p>[02:35] same as fixed bias.</p><p>[02:36] Now take the right side.</p><p>[02:37] From VCC go down through RC,</p><p>[02:40] through the transistor from collector</p><p>[02:41] to emitter, then through RE to ground.</p><p>[02:45] Two drops this time:</p><p>[02:46] VCE is VCC, minus IC times RC,</p><p>[02:50] minus IE times RE.</p><p>[02:52] Strictly, the two resistors</p><p>[02:54] carry different currents:</p><p>[02:55] IC through RC, IE through RE.</p><p>[02:59] They&#x27;re related by IC equals alpha times IE.</p><p>[03:02] Alpha is beta over one plus beta.</p><p>[03:04] At beta 100, alpha</p><p>[03:06] is 100 over 101, about 0.99.</p><p>[03:10] It&#x27;s easy to reverse.</p><p>[03:11] IE is the total, so it&#x27;s larger.</p><p>[03:14] IC is 99 percent of it.</p><p>[03:17] Alpha is close to one,</p><p>[03:18] so in a hurry, treat IE as IC,</p><p>[03:21] add the two resistors, and multiply once.</p><p>[03:24] How far off is that?</p><p>[03:26] The gap is about one over beta.</p><p>[03:28] With a beta of 100, it&#x27;s one percent.</p><p>[03:30] If beta is only 20 or 30,</p><p>[03:33] the gap is 3 to 5 percent,</p><p>[03:35] so figure each current separately.</p><p>[03:36] An example. VCC 12 volts, RB 250 kilohms,</p><p>[03:41] RC 500 ohms, RE 1.5 kilohms, beta 100.</p><p>[03:46] 101 times 1.5 is 151.5.</p><p>[03:49] Plus 250, the denominator is 401.5 kilohms.</p><p>[03:54] 12 minus 0.7 is 11.3 volts.</p><p>[03:57] IB is about 28.14 microamps.</p><p>[04:01] Times 100, IC is about 2.81 milliamps.</p><p>[04:05] Add IB, and IE is about 2.84.</p><p>[04:08] The drops: RC 1.41 volts, RE 4.26 volts.</p><p>[04:13] That leaves 6.33 volts for VCE.</p><p>[04:17] Our operating point:</p><p>[04:18] 2.81 milliamps, 6.33 volts.</p><p>[04:21] I like to check:</p><p>[04:22] 1.41 plus 6.33 plus 4.26</p><p>[04:25] is exactly 12 volts.</p><p>[04:27] In a hurry, use 100 for 101.</p><p>[04:30] The denominator is 400,</p><p>[04:32] and IB is 28.25 microamps.</p><p>[04:36] Then IC is 2.825 milliamps,</p><p>[04:39] the resistors total 2 kilohms,</p><p>[04:40] VCE 6.35 volts.</p><p>[04:43] They differ by under 0.5 percent.</p><p>[04:45] Unless the choices are close together,</p><p>[04:47] quick is enough.</p><p>[04:49] Don&#x27;t just drop the 0.7.</p><p>[04:51] With a 12 volt supply,</p><p>[04:52] IB comes out 6 percent high.</p><p>[04:54] Drop it only if the question says to.</p><p>[04:57] That&#x27;s the operating point.</p><p>[05:00] Picture a rooftop water tank.</p><p>[05:02] As the water rises,</p><p>[05:03] the float rises and closes the inlet.</p><p>[05:06] The water level blocks itself.</p><p>[05:07] The emitter resistor</p><p>[05:08] works much the same way.</p><p>[05:10] Say it gets warmer,</p><p>[05:11] or beta is higher after a swap,</p><p>[05:13] and IC starts to rise.</p><p>[05:15] IC rises, so IE rises too.</p><p>[05:17] The drop across RE grows,</p><p>[05:19] and emitter voltage VE is lifted.</p><p>[05:22] When conducting, the base is about 0.7 volts</p><p>[05:25] above the emitter, so VB moves up too.</p><p>[05:27] The supply end stays</p><p>[05:28] at 12 volts while the base rises.</p><p>[05:31] RB has less voltage, so IB must fall.</p><p>[05:34] As base current falls,</p><p>[05:35] part of the rise in IC gets pulled back.</p><p>[05:39] More output makes the input smaller.</p><p>[05:41] That&#x27;s negative feedback.</p><p>[05:43] The emitter resistor reports it,</p><p>[05:44] hence emitter feedback.</p><p>[05:46] To be clear, it only pulls part of it back.</p><p>[05:49] A tank float can shut</p><p>[05:50] the water off completely.</p><p>[05:51] RE can&#x27;t. IC still rises, just by less.</p><p>[05:55] How much less?</p><p>[05:56] Let&#x27;s compare numbers with a fixed bias</p><p>[05:58] circuit at almost the same operating point.</p><p>[06:01] Fixed bias: 400 kilohms for RB,</p><p>[06:04] 2 for RC, also 12 volts. With beta 100,</p><p>[06:07] IC is 2.825 milliamps, VCE 6.35 volts.</p><p>[06:10] Both start from the same line.</p><p>[06:12] Now give both a transistor</p><p>[06:13] with a beta of 200.</p><p>[06:15] With fixed bias, IB stays.</p><p>[06:17] IC doubles to 5.65 milliamps,</p><p>[06:20] VCE falls to 0.7 volts, nearly saturated.</p><p>[06:23] With RE, IB itself drops</p><p>[06:25] from 28 to 20.5 microamps.</p><p>[06:28] Times 200, IC is about 4.1 milliamps,</p><p>[06:31] up 46 percent. VCE is 3.77 volts,</p><p>[06:34] clear of saturation.</p><p>[06:35] Beta often differs twofold.</p><p>[06:37] The 2N3904 datasheet lists DC gain of 100</p><p>[06:40] to 300 at 10 milliamps:</p><p>[06:42] threefold within one part number.</p><p>[06:45] Now heat. Say 50 degrees up,</p><p>[06:47] beta 130, VBE down 0.1 volts,</p><p>[06:50] leakage 1.6 microamps, all together.</p><p>[06:53] IC rises 39 percent</p><p>[06:55] in fixed bias, 22 with RE.</p><p>[06:57] Thermal runaway risk drops, but isn&#x27;t gone.</p><p>[07:00] High-power circuits still need a heat sink.</p><p>[07:03] Textbooks use stability factor S:</p><p>[07:06] microamps gained by IC</p><p>[07:07] per extra microamp of leakage.</p><p>[07:09] Fixed bias is 101, this is about 63.</p><p>[07:12] Smaller is steadier.</p><p>[07:13] For a steadier circuit, one plus beta,</p><p>[07:15] times RE, must be much larger than RB.</p><p>[07:19] Here, 250 against 151.5.</p><p>[07:22] RB is still larger,</p><p>[07:23] so it&#x27;s only fairly steady.</p><p>[07:25] One misconception:</p><p>[07:26] adding RE keeps the transistor</p><p>[07:27] out of saturation.</p><p>[07:29] No such luck. RE reduces changes in current.</p><p>[07:32] It can&#x27;t guarantee</p><p>[07:33] you set a good operating point.</p><p>[07:36] Look at this one.</p><p>[07:37] 12 volts, RB 100 kilohms,</p><p>[07:39] RC 2 kilohms, RE 1 kilohm, beta 100.</p><p>[07:44] The bottom is 100 plus 101, 201 kilohms.</p><p>[07:47] IB is about 56 microamps,</p><p>[07:49] trial IC 5.62 milliamps.</p><p>[07:56] Now the ceiling.</p><p>[07:57] In saturation VCE is 0.2 volts,</p><p>[08:00] leaving 11.8 volts for RC and RE to share.</p><p>[08:04] Divide 11.8 volts by 3 kilohms,</p><p>[08:07] and IC sat is about 3.93 milliamps.</p><p>[08:11] 5.62 exceeds 3.93, so it&#x27;s saturated.</p><p>[08:14] Write 0.2 volts for VCE,</p><p>[08:16] and the saturation current for IC.</p><p>[08:19] Same check as fixed bias,</p><p>[08:20] but the denominator goes</p><p>[08:21] from RC to RC plus RE.</p><p>[08:24] Check our example.</p><p>[08:26] 11.8 volts over 2 kilohms is 5.9 milliamps.</p><p>[08:29] 2.81 is far below, so it&#x27;s active.</p><p>[08:33] Stability has a price.</p><p>[08:34] RE can&#x27;t tell if the current rose</p><p>[08:36] from temperature or from the signal.</p><p>[08:40] A microphone signal tries</p><p>[08:41] to swing IC up and down.</p><p>[08:43] RE pulls that back too, so gain falls.</p><p>[08:46] How much smaller?</p><p>[08:48] With no load connected,</p><p>[08:49] voltage gain is about RC divided by RE.</p><p>[08:52] In our example,</p><p>[08:53] 500 over 1,500 is only about a third.</p><p>[08:56] The signal comes out smaller.</p><p>[08:59] The fix is a capacitor across RE,</p><p>[09:01] called a bypass capacitor.</p><p>[09:03] To DC, the capacitor is open.</p><p>[09:05] Current still uses RE,</p><p>[09:06] so bias and stability stay the same.</p><p>[09:09] The signal is AC.</p><p>[09:10] A large enough capacitor has low impedance,</p><p>[09:12] so the signal goes through it and skips RE.</p><p>[09:16] Using the simplified textbook model,</p><p>[09:18] adding the bypass capacitor brings the gain</p><p>[09:20] from 0.33 back to around 50.</p><p>[09:23] When a question shows a capacitor beside RE,</p><p>[09:26] ignore it for DC and keep RE.</p><p>[09:28] For AC, treat it as a short,</p><p>[09:30] and RE is bypassed.</p><p>[09:32] The emitter resistor</p><p>[09:33] is also handy in the lab.</p><p>[09:35] You can measure current without unwiring.</p><p>[09:37] Set the meter to DC volts,</p><p>[09:39] black probe on ground,</p><p>[09:40] red on the emitter: 4.26 volts.</p><p>[09:43] Divide by RE, and IE is 2.84 milliamps.</p><p>[09:47] Fixed bias grounds the emitter.</p><p>[09:48] You&#x27;d read zero, so no such trick.</p><p>[09:52] Now try three questions.</p><p>[09:53] First, 12 volts, RB 250 kilohms,</p><p>[09:57] RC 1 kilohm, RE 2 kilohms, beta 100.</p><p>[10:01] Find IB, IC and VCE.</p><p>[10:03] Next, the same circuit with a beta of 200.</p><p>[10:07] What does IC become, and is it saturated?</p><p>[10:10] The last is from the lab.</p><p>[10:12] You measure VE at 3 volts and VC at 8 volts,</p><p>[10:15] with RE 1.5 kilohms.</p><p>[10:17] Find IE and VCE, and estimate VB.</p><p>[10:21] Pause now, then check your answers.</p><p>[10:23] First: 250 plus 202 is 452 kilohms.</p><p>[10:27] IB is exactly 25 microamps,</p><p>[10:29] IC 2.5 milliamps.</p><p>[10:32] IE is 2.525 milliamps.</p><p>[10:35] 12 minus 2.5 minus 5.05</p><p>[10:37] is 4.45 volts for VCE.</p><p>[10:40] Beta 200 makes it 652 kilohms.</p><p>[10:44] IB is 17.3 microamps,</p><p>[10:46] IC about 3.47 milliamps, up 39 percent.</p><p>[10:50] Saturation is 11.8 over 3 kilohms,</p><p>[10:53] 3.93 milliamps. At 3.47, VCE is 1.57 volts:</p><p>[10:59] not saturated, but close.</p><p>[11:00] The lab one: 3 volts over RE gives IE,</p><p>[11:03] 2 milliamps. VCE is 8 minus 3, 5 volts.</p><p>[11:07] VB is 0.7 above VE, about 3.7.</p><p>[11:11] Back to the exam diagram.</p><p>[11:13] RE is multiplied by 101</p><p>[11:14] because it carries that many times IB.</p><p>[11:17] And because it carries</p><p>[11:18] the full emitter current,</p><p>[11:20] it senses any change in IC right away,</p><p>[11:22] and can push IB back down.</p><p>[11:25] The messier formula</p><p>[11:26] and the steadier current share one cause.</p><p>[11:28] See that, and you can rederive the formula.</p><p>[11:32] Which question stopped you, and where?</p><p>[11:34] Tell me in the comments.</p><p>[11:36] If this helped, like,</p><p>[11:38] subscribe, and share it with a classmate.</p></div></details>
+</article>
+<div class="pager"><a href="250-约炮软件最新玩法丨約會丨把妹丨情感丨戀愛丨約炮丨男性自我提升丨短期關係丨長期關係丨dating-in-china.html">← 约炮软件最新玩法丨約會丨把妹丨情感丨戀愛丨約炮丨男性自我提升</a><a href="252-Claude-Agent-OS-is-INSANE.html">Claude Agent OS is INSANE! 🤯 →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

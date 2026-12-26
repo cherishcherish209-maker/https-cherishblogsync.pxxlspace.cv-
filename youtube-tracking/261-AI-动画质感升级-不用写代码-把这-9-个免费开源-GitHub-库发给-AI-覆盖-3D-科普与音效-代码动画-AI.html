@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 动画质感升级：不用写代码，把这 9 个免费开源 GitHub 库发给 AI，覆盖 3D、科普与音效｜代码动画 / AI Motion Graphics、Blender、Manim · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>AI 动画质感升级：不用写代码，把这 9 个免费开源 GitHub 库发给 AI，覆盖 3D、科普与音效｜代码动画 / AI Motion Graphics、Blender、Manim</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·洛洛川ZHIN</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/ZseSppxSo7I" title="AI 动画质感升级：不用写代码，把这 9 个免费开源 GitHub 库发给 AI，覆盖 3D、科普与音效｜代码动画 / AI Motion Graphics、Blender、Manim" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=ZseSppxSo7I" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>只靠几句提示词让 AI 用代码做动画，常难以命中想要的风格与节奏，这期视频因此按真实创作场景筛选了 9 个免费开源、风格不重复的 GitHub 项目。用法是无需自己写代码，把链接发给 Codex、Antigravity 等本地 AI 工具，由它负责安装、配置和出片，直接调用现成的画风、镜头、音效与 3D 引擎。</p>
+<h2>要点</h2>
+<ul>
+<li>3D 方向：teardown 报出机械名即可自动建可交互 3D 模型、一键拆散并联动数据面板；Blender MCP 则让 AI 接管 Blender 做建模、打光与运镜，常规和风格化效果普通笔记本可实时运行，电影级光追需独显。</li>
+<li>画风与镜头库：lemo-opuscar 提供 99 种影片风格，video-shotcraft 有 150 个 2.5D 动效镜头并可导出剪映草稿，huashu-art-motion 涵盖 36 种世界艺术史画风。</li>
+<li>短片与科普模板：claude-animated-shorts 面向竖屏 3D 手绘小镇短片并可导出 2K 竖屏，explainer-video 提供 132 套科普、产品演示与竖屏模板，还能做文字防重叠检查。</li>
+<li>音效与原理讲解：earshot 可在本地 CPU 合成 922 种纯代码拟音与音效且免费可商用；Manim 与 ManimML 适合数理、算法与 AI 原理的高精度公式和 3D 曲面动画，普通电脑免独显快渲。</li>
+<li>适合想提升 AI 动画质感、又不想从零写代码的创作者，可按 3D、科普、竖屏短片、艺术画风或音效等需求从 9 个项目中挑选试用。</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">4320 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（ZseSppxSo7I.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] 画面里这些风格各异的动画</p><p>[00:02] 都是让 AI 用代码做出来的</p><p>[00:05] 但平时只写几句提示词</p><p>[00:07] AI 很难猜中你要的具体风格和节奏</p><p>[00:10] 改很多遍还是差点意思</p><p>[00:13] 想把画面质感提上来</p><p>[00:15] GitHub 上已经有专门的免费开源视频项目</p><p>[00:18] 自带现成的画风、镜头、音效和 3D 工具</p><p>[00:22] 交给 AI 直接调用</p><p>[00:24] 出片效果比纯靠提示词明显更好</p><p>[00:27] 这类开源项目现在有很多</p><p>[00:29] 我按不同的视频场景</p><p>[00:31] 筛选出 9 个免费开源、风格完全不重复的项目</p><p>[00:35] 用法也很统一</p><p>[00:36] 不用自己写代码</p><p>[00:38] 把项目链接</p><p>[00:39] 发给 Codex、Antigravity 这类 AI 工具</p><p>[00:42] 告诉它你想做什么动画</p><p>[00:44] 安装、配置和出片交给它就行</p><p>[00:47] 下面逐个看实际效果和用途</p><p>[00:50] 第一个是 teardown</p><p>[00:52] 专门用来做 3D 机械原理拆解</p><p>[00:55] 你只要报出一个机械名字</p><p>[00:57] AI 就会先分析它的内部结构和运转方式</p><p>[01:01] 直接用代码搭建出可交互的 3D 模型</p><p>[01:04] 里面的零件会按真实机械逻辑联动运转</p><p>[01:07] 支持一键把零件全部拆散</p><p>[01:10] 看清内部细节</p><p>[01:11] 周围的实时数据面板</p><p>[01:13] 也会跟着机械运转同步变化</p><p>[01:16] 项目里还内置了配套音效合成器</p><p>[01:19] 做出来的效果</p><p>[01:20] 既能当网页拖着旋转演示</p><p>[01:22] 也能直接导出带声音的 60 帧高清视频</p><p>[01:26] 像发动机、飞机起落架和机械表</p><p>[01:28] 这类内部结构复杂的物件</p><p>[01:30] 都能用它拆开讲清楚</p><p>[01:32] 特别适合做科技、硬件和原理科普视频</p><p>[01:37] 第二个是 lemo-opuscar</p><p>[01:39] 内置 15 大类、99 种纯代码影片风格</p><p>[01:43] 从水墨皮影、彩绘玻璃</p><p>[01:45] 到移轴微缩、纪实档案和复古怪谈都有</p><p>[01:49] 在线画廊里每种风格都能直接看样片</p><p>[01:53] 还能在现成风格上</p><p>[01:54] 改出自己的专属风格存下来反复用</p><p>[01:58] 选好风格</p><p>[01:59] 告诉 AI 主题和时长</p><p>[02:01] 它会按自带的导演规范</p><p>[02:02] 把画面、配音、原创配乐和混音整套做出来</p><p>[02:07] 出片前能先看关键分镜</p><p>[02:09] 也支持换成自己的旁白和素材</p><p>[02:12] 视频默认是横屏</p><p>[02:13] 发短视频也能直接导出竖屏版本</p><p>[02:17] 片头动画、视觉包装和风格化短片都能做</p><p>[02:20] 成片可以直接商用</p><p>[02:23] 第三个是 video-shotcraft</p><p>[02:25] 一套极简 2.5D 风格的动效镜头库</p><p>[02:29] 干净的留白或暗黑底面上</p><p>[02:31] 大字标题弹出</p><p>[02:33] 卡片立体倾斜推拉</p><p>[02:35] 配着聚光灯扫光</p><p>[02:37] 里面有 150 个现成镜头</p><p>[02:39] 覆盖字卡、数据、转场和界面展示十大类</p><p>[02:43] 做产品宣传片</p><p>[02:45] 把产品交给 AI</p><p>[02:46] 它会自动抓取真实页面和文案来安排分镜</p><p>[02:50] 跟着音乐踩点剪辑</p><p>[02:51] 并配上音效</p><p>[02:53] 文字和品牌色都很准确</p><p>[02:55] 如果你做视频觉得画面太单调</p><p>[02:58] 也能按名字单独挑选里面的镜头</p><p>[03:00] 拿来做片头、数据动画或画面转场</p><p>[03:04] 除了直接导出 MP4</p><p>[03:05] 还能在自带的网页工作台里微调</p><p>[03:08] 或者一键生成分轨道的剪映草稿</p><p>[03:11] 镜头、字幕和音轨各自独立</p><p>[03:14] 打开就能接着精剪</p><p>[03:16] 第四个是 claude-animated-shorts</p><p>[03:19] 专做 1 分钟左右的竖屏 3D 故事短片</p><p>[03:23] 作者用它做的一条 67 秒历史短片</p><p>[03:26] 在 YouTube 拿到 187 万播放</p><p>[03:29] 画面是 2D 墨线描边的卡通角色</p><p>[03:32] 走在彩色 3D 手绘小镇里</p><p>[03:34] 带景深虚化和滑轨运镜</p><p>[03:37] 配乐和音效也都由代码合成</p><p>[03:40] 为了保证画面质量</p><p>[03:41] 这个项目提前拆解了 20 条爆款短片</p><p>[03:45] 把镜头、光影和材质都定成参考规范</p><p>[03:48] 制作时会拆出几组分工</p><p>[03:51] 分别负责场景、角色、镜头和描边</p><p>[03:54] 每做完一轮</p><p>[03:55] 就把生成的画面和参考图并排对比</p><p>[03:58] 找出问题发回去修改</p><p>[04:00] 打磨几轮后再导出 2K 竖版视频</p><p>[04:03] 加上自己的配音</p><p>[04:05] 拿去发抖音、小红书或 Shorts</p><p>[04:07] 讲历史趣闻、冷知识和人物传记都很合适</p><p>[04:12] 第五个是 explainer-video</p><p>[04:14] 自带 132 套纯代码视频模板</p><p>[04:17] 其中 100 多套参考了海外千万粉科普大号的画风</p><p>[04:22] 像扁平矢量宇宙插画、拼贴剪报地图</p><p>[04:25] 还有 3D 地球推拉和暗黑悬疑纪实</p><p>[04:28] 甚至桌面火柴人、黑洞光线追踪都能直接做</p><p>[04:32] 另外还带 30 多套产品演示和竖屏模板</p><p>[04:36] 在线演示站里可以直接预览和挑选风格</p><p>[04:39] 把主题交给 AI</p><p>[04:41] 它会自动做文字防重叠检查</p><p>[04:43] 直接导出高清视频</p><p>[04:45] 想做科学科普、商业解读或地理历史长视频</p><p>[04:49] 不用自己从头设计画风</p><p>[04:51] 直接套用现成模板就行</p><p>[04:54] 第六个是 huashu-art-motion</p><p>[04:56] 覆盖 36 种世界艺术史经典画风</p><p>[05:00] 梵高厚涂、莫奈水波</p><p>[05:02] 敦煌和古埃及壁画</p><p>[05:04] 还有浮世绘和 8-bit 像素</p><p>[05:06] 都能用代码让笔触真正动起来</p><p>[05:09] 它还有一套长卷穿越玩法</p><p>[05:12] 镜头带着主角一路横向移动</p><p>[05:14] 每跨过一道边界</p><p>[05:16] 整个世界和画风就会同步切换</p><p>[05:19] 出片前还带一道自动质检</p><p>[05:21] 一旦发现画面空帧</p><p>[05:22] 或者镜头静止不动像在翻页</p><p>[05:25] 就会直接拦截</p><p>[05:26] 还会自动检查一遍视频里的问题</p><p>[05:29] 用来做艺术人文科普、文化故事和创意短片</p><p>[05:32] 画面很有辨识度</p><p>[05:35] 前六个解决的是画面</p><p>[05:37] 第七个是 earshot</p><p>[05:39] 专门用代码补齐视频音效</p><p>[05:41] 生成声音时不靠任何 AI 音频模型</p><p>[05:45] 也不用显卡和联网</p><p>[05:47] 它把几百段真实录音的声学特征写进代码</p><p>[05:50] 纯靠算法在本地 CPU 现场合成 922 种声音</p><p>[05:55] 相机快门、键盘敲击和碎石脚步</p><p>[06:01] 还有转场音效、落点重击和无缝环境音都能生成</p><p>[06:09] 每次调用都是细节略有不同的新版本</p><p>[06:12] 还能一键生成整套 17 个常用视频音效</p><p>[06:16] 自动对齐响度、免费可商用</p><p>[06:18] 不用再到处找音效素材</p><p>[06:20] 目录里找不到的音效</p><p>[06:22] 也能用已有的声音片段组合出来</p><p>[06:25] 还能帮听不见音频的 AI 检查音效像不像</p><p>[06:28] 平时做动画或剪视频</p><p>[06:30] 只要画面缺音效</p><p>[06:31] 直接用它生成就行</p><p>[06:34] 第八个是 Manim</p><p>[06:36] 一款专业开源的动画引擎</p><p>[06:38] 主打高精度矢量画面</p><p>[06:40] 图形和公式的变形过渡顺滑精准</p><p>[06:44] 像坐标网格变换、向量流场</p><p>[06:46] 还有函数图像和 3D 曲面</p><p>[06:49] 都能按真实数学关系画出来</p><p>[06:51] 搭配开源扩展 ManimML</p><p>[06:53] 还能画出神经网络和 Transformer 的运转动画</p><p>[06:57] 别看它是专业引擎</p><p>[06:59] 不依赖独立显卡</p><p>[07:00] 用普通电脑配置也能快速渲染</p><p>[07:03] 而且它开源很多年了</p><p>[07:05] 主流 AI 模型对它的语法都很熟</p><p>[07:08] 往往一两轮就能写出可以直接运行的代码</p><p>[07:11] 很适合用来做数学、算法和 AI 原理科普视频</p><p>[07:16] 第九个是 Blender MCP</p><p>[07:19] 能把 AI 直接接进免费开源的 3D 软件 Blender</p><p>[07:23] 装好软件后</p><p>[07:24] 一行脚本就能自动配置好</p><p>[07:27] 哪怕不熟悉复杂的界面和节点操作</p><p>[07:30] 也能让 AI 一边写代码控制建模、打光和运镜</p><p>[07:34] 一边从免费 3D 素材库导入模型、材质和环境光</p><p>[07:39] 也可以按需接入第三方 AI 生成 3D 模型</p><p>[07:42] 场景搭好后</p><p>[07:44] AI 还会从多个角度截图检查</p><p>[07:46] 看图微调位置</p><p>[07:48] 修掉模型错位和穿模</p><p>[07:50] 配置要求也不算高</p><p>[07:52] 做低模、风格化场景和常规动效</p><p>[07:55] 用自带的实时渲染</p><p>[07:57] 普通笔记本就能跑</p><p>[07:58] 只有电影级写实光追才需要独立显卡</p><p>[08:02] 适合做 3D 场景空镜、产品立体展示</p><p>[08:05] 以及写实光影镜头</p><p>[08:08] 以上就是这期筛选出来的 9 个免费开源项目</p><p>[08:11] 覆盖了科普、产品演示、风格短片</p><p>[08:15] 还有 3D 动画和音效这些常用需求</p><p>[08:18] 你可以截图存下这份速查表</p><p>[08:20] 按自己的需求挑一个试试</p><p>[08:23] 如果你还用过其他不错的开源视频项目</p><p>[08:25] 欢迎在评论区留言补充</p><p>[08:28] 我是洛洛川</p><p>[08:29] 如果这期视频对你有帮助</p><p>[08:31] 欢迎点赞、关注</p><p>[08:33] 我们下期视频再见</p></div></details>
+</article>
+<div class="pager"><a href="260-UPI-Charge-Kyun-Rate-Decide-Hua-Lagaya-Nahi.html">← UPI Charge Kyun? Rate Decide H</a><a href="262-看广告就能无限免费使用最新大模型-这才是AI时代的搜索引擎-支持DeepSeek-GLM-等开源最新模型-实测跑了-40.html">看广告就能无限免费使用最新大模型，这才是AI时代的搜索引擎， →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

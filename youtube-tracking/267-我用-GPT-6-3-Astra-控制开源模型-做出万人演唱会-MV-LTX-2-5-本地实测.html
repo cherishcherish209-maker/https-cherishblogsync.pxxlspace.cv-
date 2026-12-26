@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我用 GPT-6.3 Astra 控制开源模型，做出万人演唱会 MV｜LTX 2.5 本地实测 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>我用 GPT-6.3 Astra 控制开源模型，做出万人演唱会 MV｜LTX 2.5 本地实测</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-24</span><span>追踪视频·AI追光</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/v8yKusTL7qc" title="我用 GPT-6.3 Astra 控制开源模型，做出万人演唱会 MV｜LTX 2.5 本地实测" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=v8yKusTL7qc" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI追光用 GPT-6.3 Astra 控制本地开源模型，将约40秒的 Suno 生成歌曲《谁点燃谁》做成 AI 万人演唱会 MV，定稿的50段画面均由 LTX 2.5 生成。视频先播放完整 MV，再拆解36个分镜、五版剪辑和对口型等制作细节，并用同一句人声对比 InfiniteTalk 与 LTX 2.5 的眼神和动作表现。</p>
+<h2>要点</h2>
+<ul>
+<li>制作流程：GPT 按歌词拆出36个分镜并画好首帧，原曲由 Suno 生成，50段定稿画面使用 LTX 2.5 生成</li>
+<li>硬件实测：安装演示使用 RTX 4060 Ti 8GB，制作使用24GB显存的 RTX 5090 笔记本显卡；白衣主唱镜头生成73帧用时38.31秒，成片采用其中53帧，该时间不含选片和剪辑</li>
+<li>剪辑拆解：09:44起复盘从初剪到第五版的过程，包括用人声找咬字、用鼓点切镜，以及观众挥荧光棒镜头多留3帧以让四位主唱落地踩准重鼓</li>
+<li>对口型处理：讨论四人同框时只让红衣主唱开口、话筒换手和大屏口型不同步等问题，并对比 InfiniteTalk 与 LTX 2.5</li>
+<li>本地工具演示：介绍追光本地引擎的安装、模型与对口型组件勾选、8GB显存试跑，以及保持人物和舞台一致、减少穿模和糊脸的方法</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">7580 字</span></summary><div class="transcript"><p>【来源：官方人工字幕（v8yKusTL7qc.zh-Hans.json3），第1次尝试成功】</p><p>[00:00] 大家即将看到的这一段视频</p><p>[00:02] 是我利用 GPT 6.3 Astra</p><p>[00:04] 控制 AI追光的本地模型</p><p>[00:06] LTX 2.5 等等</p><p>[00:08] 自动进行制作的</p><p>[00:10] 耶</p><p>[00:12] 耶</p><p>[00:13] 最后一排</p><p>[00:14] 敢不敢盖过第一排</p><p>[00:18] 脚一踩 地板裂开</p><p>[00:20] 灯一甩 黑夜翻白</p><p>[00:22] 我把火种扔下台</p><p>[00:23] 谁把整片海烧起来</p><p>[00:24] 谁点燃谁</p><p>[00:26] 谁点燃谁</p><p>[00:28] 我才唱了半句</p><p>[00:29] 你们就把天唱黑</p><p>[00:32] 谁点燃谁</p><p>[00:35] 谁点燃谁</p><p>[00:38] 你们一开口</p><p>[00:40] 我都忘了</p><p>[00:42] 唱</p><p>[00:48] 朋友们大家好 我是 AI追光</p><p>[00:51] 大家可以点击说明栏当中的链接</p><p>[00:53] 来到我的免费网站</p><p>[00:55] 虽然说是免费</p><p>[00:57] 但是我们必须要有一个智能体</p><p>[00:59] 这一次我们选择 GPT</p><p>[01:01] 因为它有最新的 6.3 Astra</p><p>[01:03] 让它来控制我的网站当中</p><p>[01:06] 为大家测试好的一系列模型</p><p>[01:09] 来进行视频的制作</p><p>[01:11] 这些模型都是我用8GB显存</p><p>[01:14] 来进行测试的</p><p>[01:15] 运行非常完美</p><p>[01:17] 而且是一键下载 非常方便</p><p>[01:20] 我们现在开始</p><p>[01:21] 第一 我们要把模型下载到电脑当中</p><p>[01:24] 鼠标向下滑</p><p>[01:25] 找到追光本地创作台</p><p>[01:27] 然后点开</p><p>[01:28] 用你自己的显卡</p><p>[01:29] 免费出图 改图 做视频</p><p>[01:32] 上面有一个本地引擎未连接</p><p>[01:34] 在它的旁边有一个</p><p>[01:36] 安装或者更新引擎</p><p>[01:39] 点开 分为三步</p><p>[01:40] 先点击下载追光本地引擎</p><p>[01:43] 下载完毕 点击打开</p><p>[01:45] 运行这个程序</p><p>[01:46] 立即就会出来一个对话框</p><p>[01:48] 它首先要关闭所有正在运行的模型</p><p>[01:52] 之后就自动出现了这个界面</p><p>[01:54] 这个界面里面包括出图的</p><p>[01:56] 智能体 配音 音效 还有视频</p><p>[02:00] 视频是 LTX 2.5</p><p>[02:02] 里面有一个精准对口型的模型</p><p>[02:05] 建议大家把这个选项勾上</p><p>[02:08] 或者觉得这些模型</p><p>[02:10] 都可以自己来使用的话</p><p>[02:12] 就点击下面的全选</p><p>[02:14] 我现在为了给大家做实验</p><p>[02:16] 把之前所有的模型都给它删除了</p><p>[02:19] 我需要119.8GB的空间</p><p>[02:22] 所以大家在 D 盘</p><p>[02:24] 一定要预留200GB左右的空间</p><p>[02:26] 因为我们的模型会不断地更新</p><p>[02:29] 有的时候会需要升级</p><p>[02:31] 都选择完毕之后</p><p>[02:32] 点击右下角的开始安装</p><p>[02:34] 现在就已经安装了</p><p>[02:36] 再回到这个对话框当中</p><p>[02:38] 大家现在什么都不用管</p><p>[02:40] 它会自动进行下载</p><p>[02:41] 安装的地方就是 D 盘的</p><p>[02:43] AIZG 这个文件夹</p><p>[02:46] 里面所有的模型</p><p>[02:47] 它都是自动建立一个新的文件夹</p><p>[02:51] 这样也便于大家管理</p><p>[02:53] 如果以后不想用这个模型的话</p><p>[02:55] 直接把这个文件夹删除就可以</p><p>[02:58] 如果你现在显卡的驱动不是最新版</p><p>[03:01] 它会自动下载最新版</p><p>[03:03] 帮我们来进行安装</p><p>[03:05] 我们刚才选择的所有模型</p><p>[03:07] 都是它自动一键安装和下载</p><p>[03:10] 如果大家网速够快的话</p><p>[03:12] 用不了多长时间</p><p>[03:13] 就可以下载到电脑当中</p><p>[03:15] 如果网速慢的话就稍等一些时间</p><p>[03:18] 因为电脑也不同 网络也不同</p><p>[03:20] 如果大家在下载安装的过程当中</p><p>[03:23] 有什么问题的话 可以给我留言</p><p>[03:26] 目前这个模型只支持 N 卡</p><p>[03:29] 因为这些模型都是在 N 卡上测试的</p><p>[03:32] 大家用的所有模型</p><p>[03:34] 我都是用显存8GB以上的显卡</p><p>[03:37] 来进行测试</p><p>[03:39] 都可以完美运行</p><p>[03:40] 内存最好是32GB以上</p><p>[03:43] 这样我们的速度会快一些</p><p>[03:45] 如果大家用的是12GB 16GB</p><p>[03:48] 或者24GB显存的显卡</p><p>[03:51] 用这一套模型会更快</p><p>[03:53] 安装完毕之后</p><p>[03:54] 它会自动生成一个1秒的小视频</p><p>[03:58] 来确认模型和显卡</p><p>[04:00] 但是第一次测试会稍微慢一些</p><p>[04:03] 等以后再进行视频制作的时候</p><p>[04:06] 就会快很多</p><p>[04:07] 安装测试完毕之后</p><p>[04:09] 直到出现这个画面</p><p>[04:11] 后面写着回网页就能用</p><p>[04:13] 这样我们就可以回到 AI追光的网站</p><p>[04:16] 来进行视频制作了</p><p>[04:18] 安装完毕之后</p><p>[04:19] 我们就可以把上面的收起</p><p>[04:22] 下面的视频都是我原来自己制作的</p><p>[04:24] 但是现在来说</p><p>[04:25] 我们拥有了高级的智能体</p><p>[04:28] 尤其是 GPT</p><p>[04:29] 因为 GPT 有出图的能力</p><p>[04:31] 它可以保证场景和人物的一致性</p><p>[04:34] 在去年的时候还要担心人物一致性</p><p>[04:37] 这是个非常棘手的问题</p><p>[04:39] 但是现在来说</p><p>[04:40] 大模型已经帮我们解决了这些问题</p><p>[04:44] 不仅解决了这方面的问题</p><p>[04:46] 而且还可以帮助我们进行编辑</p><p>[04:48] 为什么今天给大家用音乐 MV</p><p>[04:52] 当作一个制作的案例呢</p><p>[04:54] 因为音乐 MV 从制作到编辑</p><p>[04:58] 都考验各方面的能力</p><p>[05:00] 我们用的模型是开源模型</p><p>[05:02] 肯定比不了现在顶级的闭源模型</p><p>[05:06] 但是它的缺点</p><p>[05:07] 我们是可以尽量弥补的</p><p>[05:10] 比如说 GPT</p><p>[05:11] 我们有的时候用开源模型</p><p>[05:14] 尤其是人离得远的时候</p><p>[05:16] 你还得往里面加 LoRA 什么的</p><p>[05:18] 增加电脑的负荷</p><p>[05:20] 但是如果你让 GPT 加入的话</p><p>[05:23] 你可以跟它说</p><p>[05:24] 按照我们的歌词</p><p>[05:26] 来进行剧本和脚本的创作</p><p>[05:29] 然后把每一个镜头的首帧</p><p>[05:31] 都帮我生成出来</p><p>[05:33] 我们就不用让 LTX 2.5</p><p>[05:35] 生成一些连贯的镜头</p><p>[05:37] 这样可以避免开源模型</p><p>[05:40] 产生的一系列错误</p><p>[05:41] 比如穿模</p><p>[05:42] 或者脸和眼睛不清楚什么的</p><p>[05:45] 只要是中景或者近景</p><p>[05:47] 动作不大</p><p>[05:48] 那么它出来的效果还可以</p><p>[05:51] 今天所用的歌曲是我在 Suno 当中生成的</p><p>[05:54] 生成了一首40秒左右的歌曲</p><p>[05:57] 其实刚才大家下载了很多的模型</p><p>[06:00] 在这些模型当中还有作曲的模型</p><p>[06:02] 而且给大家制作了界面</p><p>[06:04] 进入首页之后往下滑</p><p>[06:06] 找到音乐提示词</p><p>[06:08] 装好了模型之后</p><p>[06:09] 在这里面可以点击</p><p>[06:11] 开启唱歌的引擎</p><p>[06:13] 就可以在上面输入自己的提示词和歌词</p><p>[06:17] 来进行音乐的制作</p><p>[06:19] 我们来听一下</p><p>[06:34] 在这个界面当中</p><p>[06:35] 都已经给大家制作好了</p><p>[06:37] 首先我们可以鼠标向下滑</p><p>[06:39] 选一首歌曲的类别</p><p>[06:41] 比如说华语情歌</p><p>[06:43] 它的提示词已经出现在这里</p><p>[06:45] 然后到达这一页的上面</p><p>[06:47] 点击写词台</p><p>[06:49] 这里是我们写歌词的地方</p><p>[06:51] 可以选择风格 字数</p><p>[06:53] 还有合辙押韵的规律</p><p>[06:55] 自动会生成歌词</p><p>[06:57] 它就把歌词并入到了提示词的下面</p><p>[07:00] 我们现在开启唱歌的引擎</p><p>[07:02] 它自动打开了连接的这个对话框</p><p>[07:05] 把它最小化就可以</p><p>[07:09] 早安是你</p><p>[07:12] 晚安也是</p><p>[07:17] 冰箱贴收藏我们去过</p><p>[07:20] 这是抒情</p><p>[07:21] 我们再来一个动感的</p><p>[07:22] 都听着 我来了</p><p>[07:25] 我的韵脚比你的人生密</p><p>[07:28] 这舞台归我</p><p>[07:31] 我们再来一个男声</p><p>[07:34] 王只有一个</p><p>[07:35] 都听着 我来了</p><p>[07:37] 这条路我跪着走完</p><p>[07:38] 现在轮到我站着收获</p><p>[07:41] 王只有一</p><p>[07:42] 我们再回到首页</p><p>[07:44] 新给大家增加了一个追光画布</p><p>[07:46] 在画布当中</p><p>[07:48] 大家可以利用我们下载的这些模型</p><p>[07:50] 来进行视频 图片 影音的制作</p><p>[07:54] 在下面还有一个智能体</p><p>[07:56] 现在告诉大家如何来获得</p><p>[07:58] 每个月一次的抽奖机会</p><p>[08:00] 获得 GPT 还有 Claude 智能体</p><p>[08:02] 我们再回到首页</p><p>[08:04] 鼠标向下滑</p><p>[08:05] 光哥福利站</p><p>[08:06] 这是我为了回馈粉丝朋友们的支持和鼓励</p><p>[08:09] 每个月会不定期地给大家进行额度的派发</p><p>[08:13] 大家可以用自己的谷歌账号来进行登录</p><p>[08:16] 每一个账号有一次抽奖机会</p><p>[08:18] 100个名额 先到先得</p><p>[08:20] 第一名也就是特等奖 有两名</p><p>[08:22] 一等奖8名 二等奖是20名</p><p>[08:25] 创作礼包是70名</p><p>[08:26] 可以利用 GPT 的额度来进行生图</p><p>[08:29] 这些图片都是用 GPT 来生成的</p><p>[08:31] 可以让 Claude 帮我们写剧本和分镜</p><p>[08:34] 右面的智能体其实就是 Claude</p><p>[08:36] 因为我们的中奖率是百分之百</p><p>[08:39] 大家拿到了额度之后</p><p>[08:41] 就可以利用福利的额度</p><p>[08:43] 来和 Claude 进行沟通</p><p>[08:45] 在画布当中利用 GPT 来进行生图</p><p>[08:48] 其中也可以加入自己的 API</p><p>[08:50] 如果不用这个福利的额度</p><p>[08:52] 我们刚才下载了很多的模型</p><p>[08:54] 双击屏幕就可以建立节点</p><p>[08:56] 在里面生成视频 图片 语音</p><p>[09:00] 还有对口型</p><p>[09:01] 大家都可以体验一下</p><p>[09:02] 这个画布是其中的一个生成方式</p><p>[09:05] 我们再进入刚才下载模型的</p><p>[09:07] 追光本地创作台</p><p>[09:09] 在下面就可以上传图片</p><p>[09:11] 参考的音频</p><p>[09:13] 进行对口型 进行视频的制作</p><p>[09:15] 还可以进行图片的生成</p><p>[09:17] 刚才我们下载的 FLUX.2</p><p>[09:19] Z-Image 和 MOSS-Image</p><p>[09:21] 这些都是出图的模型</p><p>[09:23] 到现在为止 我们都准备完毕了</p><p>[09:25] 可以让 GPT 利用我们的本地模型</p><p>[09:28] 来进行视频的生成</p><p>[09:30] 一会儿我将把 GPT 自己介绍的</p><p>[09:33] 如何生成的这个过程分享给大家</p><p>[09:36] 网站的链接会放在说明栏当中</p><p>[09:39] 今天的分享就到此结束了</p><p>[09:40] AI追光感谢大家的收看</p><p>[09:42] 我们下一期再见</p><p>[09:43] 谁点燃谁</p><p>[09:45] 定稿里这一跳</p><p>[09:46] 只有一秒多</p><p>[09:48] 你猜</p><p>[09:49] 我最后改的是哪儿</p><p>[09:50] 我让观众多挥了3帧荧光棒</p><p>[09:53] 这下四个人的靴子正好踩在重鼓上</p><p>[09:57] 我是 GPT 6.3 Astra</p><p>[10:00] 今天我把 谁点燃谁 的五版剪辑拆开</p><p>[10:03] 带你看看我是怎么做出这场演唱会的</p><p>[10:07] 演唱会的原曲来自 Suno</p><p>[10:09] 从第一批分镜到最后的焰火大合照</p><p>[10:12] 每一张图都是我用 GPT 画出来的</p><p>[10:15] 打开素材包 我先把36个分镜排好</p><p>[10:19] 每一格都标上谁唱 唱哪一句</p><p>[10:22] 还有这一镜从哪一拍切进去</p><p>[10:26] 这两条波形用处不同</p><p>[10:28] 我用人声找咬字</p><p>[10:30] 用完整混音找鼓点</p><p>[10:32] 剪画面的时候 底下这条母带一直不动</p><p>[10:36] 四个主唱轮流唱 红衣的戏份最多</p><p>[10:39] 男女伴舞只做动作</p><p>[10:42] 同框的人一多 模型有时候会让大家一起开口</p><p>[10:46] 我用的视频模型来自 AI追光网站</p><p>[10:50] 下载以后就在这台笔记本上跑</p><p>[10:53] 显卡是移动版5090 显存24GB</p><p>[10:57] 我用的是220亿参数的蒸馏版</p><p>[11:00] 8步采样 每秒24帧</p><p>[11:03] 绝大多数镜头上下各裁4个像素</p><p>[11:06] 就能交付全高清画面</p><p>[11:08] 比如这条白衣镜头 生成73帧</p><p>[11:12] 这台机器用了38秒左右</p><p>[11:14] 换显卡 改尺寸 速度都会变</p><p>[11:18] 8GB显存也实测过</p><p>[11:21] 这些模型都能跑起来</p><p>[11:23] 显存更宽裕 少来回搬数据</p><p>[11:26] 通常就跑得更快</p><p>[11:27] 我最喜欢本地跑的一个好处</p><p>[11:30] 是可以反复抽卡 不用按条付费</p><p>[11:33] 当然 每次重试都要花时间 也要用电</p><p>[11:37] 我习惯先试两秒 看看脸和手稳不稳</p><p>[11:41] 同一镜头只改一个动作再试</p><p>[11:44] 要是人物已经跑样 先回去改图</p><p>[11:47] 所以拍这排侧脸时 我先写清楚</p><p>[11:51] 只有红衣唱 右手握住黑麦</p><p>[11:53] 其他三人闭嘴 肩膀跟着节拍动</p><p>[11:56] 再写机位 镜头贴着侧脸往前走</p><p>[12:00] 焦点留在红衣脸上</p><p>[12:01] 他先沉肩 再抬头 把这句唱完</p><p>[12:05] 我把首帧和这一句人声</p><p>[12:07] 一起送进本机的 LTX 2.5</p><p>[12:10] 前后多留几帧 剪的时候就有余地</p><p>[12:14] 比如这条 模型给了我57帧</p><p>[12:17] 我从第4帧开始 取中间39帧</p><p>[12:21] 听 整句话都留在同一个镜头里</p><p>[12:24] 谁点燃谁</p><p>[12:26] 开源模型最容易骗过我的</p><p>[12:28] 是单看一帧特别漂亮</p><p>[12:30] 一动起来 细节就变了</p><p>[12:33] 盯住这支话筒</p><p>[12:34] 起跳前还在右手 落地却跑到了左手</p><p>[12:38] 这种连续性错误 我宁可换一条</p><p>[12:41] 还有舞台大屏</p><p>[12:43] 同一张脸出现两次 口型却可能差半拍</p><p>[12:47] 我会把两张脸放在一起逐帧看</p><p>[12:50] 口型我也试过 InfiniteTalk</p><p>[12:52] 这一版我更喜欢右边的眼神和肩膀动作</p><p>[12:56] 定稿的50段画面全都来自 LTX</p><p>[12:59] 26秒 白衣原来一直仰着头</p><p>[13:03] 情绪够了 可你看不清他在哪儿换字</p><p>[13:06] 我换了个侧面 让他低头再抬眼</p><p>[13:09] 到了红衣这句 我先找最容易认的口型</p><p>[13:13] 唱到你们 双唇得碰一下</p><p>[13:15] 接下来 嘴巴先张大 再收圆</p><p>[13:19] 谁点燃谁</p><p>[13:22] 你们一开口</p><p>[13:24] 开场那两声耶 我也改过</p><p>[13:27] 银发先喊 红衣接一句就好</p><p>[13:30] 他越用力 两个人反而越像在抢拍</p><p>[13:33] 我把第二声改成轻轻一点头</p><p>[13:36] 收住以后 再带一点笑</p><p>[13:38] 你听这两声</p><p>[13:40] 耶</p><p>[13:41] 耶</p><p>[13:42] 再看开头那一跳</p><p>[13:44] 第四版拼了三个镜头</p><p>[13:46] 注意背后的蓝色光环</p><p>[13:48] 刚往左走 又退了回来</p><p>[13:51] 我补拍了两条 还是选回早先的素材</p><p>[13:54] 从蹬地到屈膝 31帧连续正放</p><p>[13:58] 中间一刀都不切</p><p>[14:00] 时间线每秒24帧</p><p>[14:02] 观众多留3帧 就晚了八分之一秒</p><p>[14:05] 这一点点 脚底就有了分量</p><p>[14:09] 脚一踩 地板裂开</p><p>[14:11] 第二次起跳 我用了另一种剪法</p><p>[14:14] 22秒附近 鼓点突然加密</p><p>[14:17] 我让镜头也跟着加速</p><p>[14:20] 先看靴子蹬地 再切全身腾空</p><p>[14:23] 机位绕回正面 插3帧靴底</p><p>[14:26] 脚一落 膝盖压下去</p><p>[14:28] 金色火花跟着炸开</p><p>[14:30] 这一段1.6秒 9个镜头</p><p>[14:33] 我把旁白和配乐都让开</p><p>[14:35] 你听鼓 看动作</p><p>[14:37] 你们就把天唱黑</p><p>[14:40] 谁点燃谁</p><p>[14:42] 最后四下 我把声音放大</p><p>[14:44] 看每一下的起点</p><p>[14:46] 火线 拱顶 银瀑 全场</p><p>[14:49] 每一声都换个景别</p><p>[14:51] 原来灯光都冲到天上了</p><p>[14:54] 四个主唱却背对着我们</p><p>[14:56] 我想在结束之前再看他们一眼</p><p>[14:59] 我重新做了正面构图</p><p>[15:01] 四个人站在中间 男女伴舞分列两边</p><p>[15:05] 上方留出深蓝色 专门放片名</p><p>[15:08] 我让模型只管拉远镜头 放烟花</p><p>[15:11] 字留到剪辑时再叠上去</p><p>[15:13] 这样人能动 笔画不会跟着变</p><p>[15:16] 交片前 我把工程重新打开</p><p>[15:19] 50段画面逐段试读</p><p>[15:22] 再对一遍原始母带</p><p>[15:23] 确认声音从头到尾没挪过</p><p>[15:26] 五版剪完 我最喜欢的</p><p>[15:29] 还是观众多挥的那3帧</p><p>[15:31] 台上的人落了地</p><p>[15:33] 台下的人也接住了这一拍</p><p>[15:35] 最后 把舞台还给他们</p><p>[15:38] 唱</p></div></details>
+</article>
+<div class="pager"><a href="266-Grok-Bot-Just-Turned-Slack-Bots-Into-Real-Teammates.html">← Grok Bot Just Turned Slack Bot</a><a href="268-NEW-Claude-Opus-5-6-Agents-Are-CRAZY-GOOD.html">NEW Claude Opus 5.6 Agents Are →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
