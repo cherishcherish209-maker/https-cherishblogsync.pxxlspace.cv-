@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sort Your Inbox to Zero, With Muse | Muse Use Cases Lesson 2 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html" class=on>YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTube 收集</a></div>
+<article>
+<h1>Sort Your Inbox to Zero, With Muse | Muse Use Cases Lesson 2</h1>
+<div class="meta"><span class="tag">YouTube 收集</span><span>2026-11-26</span><span>Muse/自动化</span></div>
+<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/16Uhh-l-cZ0" title="Sort Your Inbox to Zero, With Muse | Muse Use Cases Lesson 2" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=16Uhh-l-cZ0" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>Muse Use Cases 第 2 课教用四桶法清收件箱：answer（等你回复）、date（带承诺/截止日）、file（留档）、gone（可删），Muse 负责读和提议分桶、你负责裁决拿不准的。示例中 62 封分出 31 gone、19 file、5 date、7 answer，约 15 分钟分完，再用每周一次的习惯保持接近清零。</p>
+<p>频道：Learn Muse（@learn_muse）</p>
+<p>收集日期：2026-12-22</p>
+<h2>要点</h2>
+<ul>
+<li>四桶：answer 真人等回复、date 承诺/截止日上日历、file 无需行动但留档、gone 通知促销可删</li>
+<li>诚实算术：gone 约占一半、file 占其余大半，真正需要你的 answer+date 往往不到 10 封</li>
+<li>只给 Muse 发件人+主题行清单（最新在前），一句指令分桶，并要求不确定时明说并归入 answer</li>
+<li>示例 62 封：31 gone、19 file、5 date、7 answer（2 封标不确定），约 15 分钟分完</li>
+<li>保持清零靠习惯：每周固定跑一遍同样的分拣，约 5 分钟</li>
+<li>两条常设规则：日期一出现立刻上日历；gone 按发件人一次决定（退订或承认想看）</li>
+<li>作业：本周实跑全量分拣并记起止数，日期当场上日历，整周记录每个邮件承诺及日期供第 3 课用</li>
+</ul>
+<details class="grp"><summary>全文转写稿<span class="cnt">6525 字</span></summary><div class="transcript"><p>[music] [bell] &gt;&gt; Welcome back to Muse Use Cases Lesson 2. Last lesson you wrote the email you had been avoiding and your homework ended with a count. How many messages are sitting in your inbox right now waiting on you? Whatever your number is, write it at the top of a page because today it goes to zero or close enough that zero stops sounding like a joke. Not with filters you will never maintain and not with an app you have to learn. With four buckets, one pass and Muse doing the reading while you do the deciding. By the end of this lesson your inbox is sorted into what needs you, what needs a date, what needs a file, and what never needed you at all. An inbox is not a to-do list, but it acts like one and that [clears throat] is the whole problem. Every message in it is a small open loop, a question you&#x27;ve not answered, a bill you meant to check, a photo from your brother you meant to reply to, and 40 notices that wanted nothing from you in the first place. They all sit in the same pile at the same size looking equally urgent, so checking email feels like work even when there is almost no work in it. The men who stay on top of email are not faster readers, they&#x27;re faster sorters. They never ask one question of a message, what do I do about this? Because that question is too big at 7:00 a.m. They ask a smaller one. Which bucket? Four buckets and every message you will ever get fits one of them. Bucket one, answer. A real person is waiting on a reply that only you can give. Bucket two, date. The message carries a commitment or a deadline, an appointment, a due date, a game, a delivery. It does not need a reply, it needs to land on your calendar before you forget it exists. Bucket three, file. No action, but worth keeping. Receipts, confirmations, the warranty email you will want in two years. Bucket four, gone. Notices, promotions, alerts you never asked to act on, and anything whose whole job was to tell you something you already know. Here&#x27;s the honest math of a working man&#x27;s inbox. Bucket four is usually half the pile. Bucket three is most of the rest. And the messages that actually need you, buckets one and two together are often fewer than 10. The inbox was never 100 problems. It was 10 problems wearing 90 disguises. Muse&#x27;s job in this lesson is to read the pile and propose the buckets. Your job is to rule on the close ones. Same split as lesson one. Muse drafts, you decide. Watch one pass on a real shaped pile. 62 messages, the number for my own count. You give Muse the list the way you would hand it to a sharp assistant. Sender and subject line for every message in order, newest first. That is enough for a first sort, and it keeps private details out of it because a subject line is a label, not a letter. The instruction is one sentence. Sort these into answer, date, file, and gone. For every answer, tell me in one line what the person is actually waiting on. For every date, give me the date and what happens that day. When you are not sure, say so and put it in answer. That last line matters more than the rest. A sorter that guesses quietly will file something you needed. A sorter that flags its doubts turns 62 messages into 50 easy rulings and 12 honest questions. The pass comes back. 31 gone, 19 file, five date, seven answer, and of the seven, two flagged unsure. Now your 10 minutes. Scan the gone list by sender only because a mistake there is the cheap kind to catch. Rescue the one message from your kid&#x27;s coach that a machine read as a notice. Confirm the five dates and look at the seven answers with the one line summaries doing the reading for you. The pile is sorted. Total time, about 15 minutes for an inbox that had been growing since October. If this lesson saved you time, subscribe. The lessons run in order and is no noise. Sorting exposes the real work, and the real work is smaller than it felt. Seven answers, and lesson one already built the machine for them. The four-part brief, muse drafts, your voice pass, send. Three of the seven are one-line answers that take no brief at all. Yes, Tuesday works, got it, thanks. Say them and send them. A short answer today beats a perfect answer next week every time. Two are routine updates, the shape you already know. One is a nudge owed to you, not by you, and it files under date instead with the follow-up day written down. And one is the hard one, the message [clears throat] with temperature in it. You already know where that one goes. It is lesson seven&#x27;s whole subject, and the rule until then is the one from lesson one. If it can wait until morning, it waits. Notice what just happened to your week. An inbox that felt like an evening of work was 15 minutes of sorting and 20 minutes of answering, and the answering used a skill you already had. Zero is not the achievement. Staying near zero is, and it takes one habit, not a system. Once a week, Friday on your lunch break or Sunday with coffee, run the same pass on whatever collected. Sender and subject lines to muse, the same one-sentence instruction, your 10 minutes of rulings. A week of email is 20 or 30 messages, so the Friday pass is a five-minute job, and it never gets to be a 62-message job again. Two standing rules keep the pile honest between passes. First, when a date comes out of a message, it goes on the calendar that minute, not after you finish sorting, because a date held in your head is a date already half forgotten. Second, gone is a decision you make once per sender, not once per message. The store that emails you daily specials you never open does not need 50 rulings. It needs one unsubscribe or one honest admission that you like seeing them, in which case they are file and they stop pretending to be work. The inbox stays clean because the decisions got smaller, not because you got stricter. Your homework, and it sets up lesson three. First, run the full sort on your real inbox this week. Four buckets, muse proposes, you rule, and write down your starting number and your finishing number. Second, every time a date comes out of your sort, put it on your calendar on the spot, the way section six taught. Third, and this is the one to keep. As the week goes, write down every commitment you make in email, in a reply, in a thread, anywhere, with the date attached to it. Every I will be there, every I will get that to you by Friday. Do not organize the list, just keep it. That list is where lesson three, never forget an appointment, begins. Every commitment captured and nothing dropped.</p></div></details>
+</article>
+<div class="pager"><a href="161-Never-Forget-an-Appointment-With-Muse-Muse-Use-Cases-Lesson-.html">← Never Forget an Appointment, W</a><a href="163-The-Last-Boring-Slide-One-Sequence-Shown-Whole-Learn-Muse-Sp.html">The Last Boring Slide: One Seq →</a></div>
+<footer>更新时间：2026-12-26 11:05 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
