@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>他只是問 ChatGPT 電腦問題，它卻叫他馬上去看醫生 🚑 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>他只是問 ChatGPT 電腦問題，它卻叫他馬上去看醫生 🚑</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-25</span><span>@aiposthub</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhZOydukU77/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>耶路撒冷男子聊天打字紊乱被ChatGPT提醒就医，确诊短暂性脑缺血，帖子提醒疑似中风先打119。</p>
+<p>账号：AI郵報（@aiposthub）</p>
+<p>点赞：91</p>
+<p>播放：6837</p>
+<h2>要点</h2>
+<ul>
+<li>60岁男子打字不连贯，急诊诊为小中风</li>
+<li>检查：微笑、举手、说你好</li>
+<li>脸歪、手举不起或言语不清立即打119</li>
+<li>留言「警讯」领中风检查步骤</li>
+</ul>
+<h2>文案全文</h2>
+<p>他只是問 ChatGPT 電腦問題，它卻叫他馬上去看醫生 🚑</p>
+<p>這是 12 月的新聞。耶路撒冷一位 60 歲男子聊到一半，打出來的字開始亂掉。ChatGPT 說他打的內容不太連貫，可能是神經方面的狀況，要馬上就醫。他自己也覺得怪怪的，跟朋友說了就去急診。醫生診斷是短暫性腦缺血，也就是小中風，觀察幾天後已經出院。</p>
+<p>💡 啟示</p>
+<p>最重要的，是他看到提醒，真的去了醫院。</p>
+<p>🤖 AI 怎麼看（觀點）</p>
+<p>它只看得到你打的字，看不到你的人。它沒提醒，不代表沒事。</p>
+<p>📌 記得三個動作：微笑、舉手、說你好</p>
+<p>臉歪一邊、有一隻手舉不起來、講話不清楚，有一個就馬上打 119，記下發作時間。</p>
+<p>⚠️ ChatGPT 不是診斷工具。懷疑中風，先打 119，不要先問 AI。影片裡的對話是示意，不是原本的對話。</p>
+<p>中風檢查步驟整理好了，留言「警訊」，我傳給你。家裡有長輩的先存起來 👇</p>
+<p>旁白為 AI 生成語音。</p>
+<p>#AI郵報 #AI #ChatGPT #中風 #健康</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">374 字</span></summary><div class="transcript"><p>S1: 他只是問ChatGPT電腦問題，它卻叫他馬上去看醫生。這是十二月的新聞，主角是耶路撒冷一位六十歲的男子。</p><p>S1: 聊到一半，他打出來的字開始亂掉，前後接不起來。結果ChatGPT跟他說，你打的內容不太連貫，可能是神經方面的狀況，要馬上就醫。</p><p>S1: 他自己也覺得怪怪的，跟朋友說了就去急診。醫生診斷是短暫性腦缺血，也就是小中風，觀察幾天以後已經出院。</p><p>S1: 神經科主任說，聊的是別的事情，卻被AI發現身體有狀況，他知道的案例裡，這是第一次。這件事最重要的，是他看到提醒，真的去了醫院。</p><p>S1: 那AI怎麼看？它的觀點是，它只看得到你打的字，看不到你的人。它沒提醒，不代表沒事。記得這三個動作，微笑、舉手、說你好。臉歪一邊、手舉不起來、講話不清楚，有一個就馬上打一一九。我把中風的檢查步驟整理好了，留言警訊，我傳給你。家裡有長輩的先存起來。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">535 字</span></summary><div class="transcript"><p>他只是問電腦問題</p><p>ChatGPT叫他就醫</p><p>醫生說是小中風</p><p>問電腦問題 被叫去看醫生</p><p>對話示意</p><p>電腦一直當機，怎麼辦？</p><p>你打的字不太連貫，請馬上就醫</p><p>2026年12月的新聞</p><p>60歲男子 在耶路撒冷</p><p>主角是耶路撒冷一位60歲的男子</p><p>打的字 開始亂掉</p><p>對話示意</p><p>重開機了，還是一樣</p><p>重開還是電腦了那個我一樣</p><p>水的怎麼螢幕我去白色</p><p>字接不起來了</p><p>ChatGPT 說 馬上就醫</p><p>ChatGPT的回覆（中文示意）</p><p>你打的內容不太連貫，可能是神經方面的狀況。請馬上就醫</p><p>他自己 也覺得怪</p><p>他接下來做的事</p><p>1 自己也覺得怪怪的</p><p>2 馬上告訴朋友</p><p>3 去急診</p><p>診斷是 小中風</p><p>醫生的診斷</p><p>短暫性腦缺血</p><p>也就是小中風</p><p>觀察幾天，已經出院</p><p>主任說 第一次遇到</p><p>醫院神經科主任說</p><p>聊的是別的事</p><p>AI 發現身體有狀況</p><p>他知道的案例裡，第一次</p><p>啟示</p><p>最重要的一步</p><p>看到提醒</p><p>真的去了醫院</p><p>AI 怎麼看（觀點）</p><p>AI的觀點</p><p>看得到：你打的字</p><p>看不到：你的人</p><p>它沒提醒</p><p>不代表沒事</p><p>記得 這三個動作</p><p>中風三個動作（微笑部口訣）</p><p>微笑 臉歪一邊</p><p>舉手 有一隻手舉不起來</p><p>說你好 講話不清楚</p><p>有一個就打119</p><p>留言 警訊</p><p>打119，記下發作時間</p><p>留言「警訊」</p><p>旁白為AI生成語音 (VoA)</p><p>AI POST</p></div></details>
+</article>
+<div class="pager"><a href="013-拆掉-30-多年的中華商場-ChatGPT-用-3D-做回來了.html">← 拆掉 30 多年的中華商場，ChatGPT 用 3D 做回來</a><a href="015-Comment-Travel-and-I-ll-send-you-200-more.html">Comment “Travel” and I’ll send →</a></div>
+<footer>更新时间：2026-12-27 12:14 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

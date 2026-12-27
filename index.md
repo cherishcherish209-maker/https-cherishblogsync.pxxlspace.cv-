@@ -1,48 +1,48 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-26 11:05 CST
+更新时间：2026-12-27 12:14 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（395 条）
+## [YouTube 收集](youtube-collections/index.md)（399 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [闲鱼虚拟电商，一个月轻松2万+，小白也能做！！](youtube-collections/001-闲鱼虚拟电商-一个月轻松2万-小白也能做.md)（2026-10-27）
-- [实测拿下永久免费 .com 域名！首年 $0 续费也 $0｜免费 1% 纯净美国住宅 IP + 低价 +1 美区接码 + esim小白卡保姆级实操｜](youtube-collections/002-实测拿下永久免费-com-域名-首年-0-续费也-0-免费-1-纯净美国住宅-IP-低价-1-美区接码-esim小白卡保.md)（2026-12-13）
-- [去掉提示词管理，生态才是真降维打击! Antigravity是如何让Claude站如喽啰的](youtube-collections/003-去掉提示词管理-生态才是真降维打击-Antigravity是如何让Claude站如喽啰的.md)（2026-12-22）
-- [Gmail 账号被封怎么办？Cloudflare 免费无限域名邮箱方案，让你彻底远离封号焦虑](youtube-collections/004-Gmail-账号被封怎么办-Cloudflare-免费无限域名邮箱方案-让你彻底远离封号焦虑.md)（2026-12-25）
-- [Muse 注册教程最新版｜先加入候补名单再注册成功，全程无需信用卡（支持 51 个国家和地区)|欢迎尝试](youtube-collections/005-Muse-注册教程最新版-先加入候补名单再注册成功-全程无需信用卡-支持-51-个国家和地区-欢迎尝试.md)（2026-12-22）
+- [不到1小时！我把中国谷歌号硬改成美区：免扫码用Antigravity，直通谷歌AI Pro！](youtube-collections/001-不到1小时-我把中国谷歌号硬改成美区-免扫码用Antigravity-直通谷歌AI-Pro.md)（2026-12-26）
+- [MUSE + 10 万次Keenable 搜索 api，进阶版教程](youtube-collections/002-MUSE-10-万次Keenable-搜索-api-进阶版教程.md)（2026-12-26）
+- [抖音小站，注册+游戏制作+上架，完整教程](youtube-collections/003-抖音小站-注册-游戏制作-上架-完整教程.md)（2026-12-26）
+- [不要错过！免费领3台服务器共1.5GB内存，Botkeep圣诞活动赶快领取！](youtube-collections/004-不要错过-免费领3台服务器共1-5GB内存-Botkeep圣诞活动赶快领取.md)（2026-12-26）
+- [闲鱼虚拟电商，一个月轻松2万+，小白也能做！！](youtube-collections/005-闲鱼虚拟电商-一个月轻松2万-小白也能做.md)（2026-10-27）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（436 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（447 条）
 
-追踪 136 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 147 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
 
-- [Julian Goldie SEO（@juliangoldieseo）](youtube-tracking/001-Julian-Goldie-SEO-juliangoldieseo.md)（2026-12-25）
-- [我爱研究.ILovestudy（@ilovestudycn）](youtube-tracking/002-我爱研究-ILovestudy-ilovestudycn.md)（2026-12-25）
-- [扎克伯（@扎克伯）](youtube-tracking/003-扎克伯-扎克伯.md)（2026-12-25）
-- [MoneyMind98 （@moneymind98）](youtube-tracking/004-MoneyMind98-moneymind98.md)（2026-12-25）
-- [莱迪娜的风声（@莱迪娜的风声）](youtube-tracking/005-莱迪娜的风声-莱迪娜的风声.md)（2026-12-25）
+- [寰宇新聞 頻道（@globalnewstw）](youtube-tracking/001-寰宇新聞-頻道-globalnewstw.md)（2026-12-27）
+- [加密伊奇狗哥 （@djcapser12111）](youtube-tracking/002-加密伊奇狗哥-djcapser12111.md)（2026-12-27）
+- [DailyBuddyAI（@dailybuddyai）](youtube-tracking/003-DailyBuddyAI-dailybuddyai.md)（2026-12-27）
+- [Julian Goldie SEO（@juliangoldieseo）](youtube-tracking/004-Julian-Goldie-SEO-juliangoldieseo.md)（2026-12-26）
+- [老秦说AI和油管（@forrestqin）](youtube-tracking/005-老秦说AI和油管-forrestqin.md)（2026-12-26）
 
-## [每日 YouTube 推送](daily-push/index.md)（389 条）
+## [每日 YouTube 推送](daily-push/index.md)（399 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [沒登入網銀卻狂收驗證碼？簡訊響了不代表戶頭被打開](daily-push/001-沒登入網銀卻狂收驗證碼-簡訊響了不代表戶頭被打開.md)（2026-12-26）
-- [寫程式碼已死，工程當立：AI 會寫程式了，工程師還要做什麼？](daily-push/002-寫程式碼已死-工程當立-AI-會寫程式了-工程師還要做什麼.md)（2026-12-26）
-- [美國著名演員及導演克林·伊斯威特去世 享壽96歲－ BBC News 中文](daily-push/003-美國著名演員及導演克林-伊斯威特去世-享壽96歲-BBC-News-中文.md)（2026-12-26）
-- [ALL OF BIOLOGY explained in 18 Minutes](daily-push/004-ALL-OF-BIOLOGY-explained-in-18-Minutes.md)（2026-12-26）
-- [Santa Baby - Jack Rivers featuring Shadee (Official Audio)](daily-push/005-Santa-Baby---Jack-Rivers-featuring-Shadee-Official-Audio.md)（2026-12-26）
+- [2026 圣诞跨年，双旦限量福利合集，特价 VPS + 免费流量重置，0 门槛抽奖 + 地板价年费 VPS + 学生认证 AI 订阅](daily-push/001-2026-圣诞跨年-双旦限量福利合集-特价-VPS-免费流量重置-0-门槛抽奖-地板价年费-VPS-学生认证-AI-订阅.md)（2026-12-27）
+- [不出国、不去港澳，也有必要提前办这两种证件吗？很多人还不知道！ | 护照 | 港澳通行证 | 提前办证](daily-push/002-不出国-不去港澳-也有必要提前办这两种证件吗-很多人还不知道-护照-港澳通行证-提前办证.md)（2026-12-27）
+- [我摊牌了，我爸从小教我把妹｜脱单｜把妹｜搭讪｜约炮｜男性成长｜dating in china](daily-push/003-我摊牌了-我爸从小教我把妹-脱单-把妹-搭讪-约炮-男性成长-dating-in-china.md)（2026-12-27）
+- [Chemistry From Zero: The Only 5 Ideas You Need](daily-push/004-Chemistry-From-Zero-The-Only-5-Ideas-You-Need.md)（2026-12-27）
+- [K.T. - This Christmas (official Audio)](daily-push/005-K-T---This-Christmas-official-Audio.md)（2026-12-27）
 
-## [Instagram 追踪](instagram/index.md)（333 条）
+## [Instagram 追踪](instagram/index.md)（346 条）
 
-追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（244/333 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（257/346 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
 - [今年冬天去不了東京迪士尼，他叫 AI 做了一座給自己逛 🏰](instagram/001-今年冬天去不了東京迪士尼-他叫-AI-做了一座給自己逛.md)（2026-12-26）
-- [Comment “Travel” and I’ll send you 200 more 👇](instagram/002-Comment-Travel-and-I-ll-send-you-200-more.md)（2026-12-25）
-- [Comment “Hacks” and I’ll send you 200 more 👇](instagram/003-Comment-Hacks-and-I-ll-send-you-200-more.md)（2026-12-25）
-- [Comment “Tricks” and I’ll send you 200 more 👇](instagram/004-Comment-Tricks-and-I-ll-send-you-200-more.md)（2026-12-25）
-- [Comment “Plugins” and I’ll send you 10 more 👇](instagram/005-Comment-Plugins-and-I-ll-send-you-10-more.md)（2026-12-25）
+- [Comment “Job” and I’ll send you all 4 links 👇](instagram/002-Comment-Job-and-I-ll-send-you-all-4-links.md)（2026-12-26）
+- [What’s the best way to nourish yourself richly?](instagram/003-What-s-the-best-way-to-nourish-yourself-richly.md)（2026-12-26）
+- [撞球、炒菜、海浪，這些聲音全部都是 AI 做的 🔊](instagram/004-撞球-炒菜-海浪-這些聲音全部都是-AI-做的.md)（2026-12-26）
+- [38條社會運行潛規則](instagram/005-38條社會運行潛規則.md)（2026-12-26）
 
 ## [抖音追踪](douyin/index.md)（18 条）
 

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用 Claude 之前，先設定好這 3 件事，你就贏過 90% 的人： · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+/* 两级折叠分组（日期 → 频道/账号/分类） */
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+details.sub{margin:2px 0 2px 10px}
+details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
+details.sub>summary::-webkit-details-marker{display:none}
+details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
+details.sub[open]>summary::before{content:"▾"}
+details.sub>summary .cnt{font-size:12.5px;font-weight:400}
+.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
+.more-btn:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
+article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{min-height:88px;padding:9px 10px;gap:10px}
+ .strip .thumb,.strip .ph{width:80px}
+ .strip h3{font-size:14.5px}
+ .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+ details.sub{margin-left:4px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
+<article>
+<h1>用 Claude 之前，先設定好這 3 件事，你就贏過 90% 的人：</h1>
+<div class="meta"><span class="tag">Instagram 追踪</span><span>2026-12-25</span><span>@jeff.creatorflow</span></div>
+
+<a class="orig-btn" href="https://www.instagram.com/reel/DhZxoY8DObo/" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>介绍使用Claude前需设置的三件事，称做好即可胜过90%的人，让它从聊天变为真正动手做事。</p>
+<p>账号：Jeff｜懶人創作流（@jeff.creatorflow）</p>
+<p>点赞：68</p>
+<p>播放：3721</p>
+<h2>要点</h2>
+<ul>
+<li>开专属文件夹存放成果，免去复制粘贴</li>
+<li>权限先设手动，Claude动手前会先询问</li>
+<li>让Claude认识你，避免靠猜测做错内容</li>
+<li>关注并留言“员工”，可获AI分身启动指南</li>
+</ul>
+<h2>文案全文</h2>
+<p>用 Claude 之前，先設定好這 3 件事，你就贏過 90% 的人：</p>
+<p>① 開一個專屬資料夾 → 做好的東西都放這裡，不用再自己複製貼上</p>
+<p>② 把權限設好 → 剛開始先選手動，它動手之前會先問你</p>
+<p>③ 讓它認識你 → 不然它只能用猜的，做出來當然不是你要的</p>
+<p>設好這 3 件，它才會從陪你聊天，變成真的動手幫你做事。</p>
+<p>先追蹤，再留言「員工」，AI 分身啟動指南直接傳給你 📦</p>
+<p>#懶人創作流 #Claude #AI工具 #AI員工</p>
+<details class="grp"><summary>中文转写稿<span class="cnt">458 字</span></summary><div class="transcript"><p>S1: 用 Claude 之前呢，先設定好這三件事，你就贏過百分之九十的人。你知道嗎，全世界八十三億人口，花錢用 AI 的大概只有百分之一。很多人還是拿它來聊天，真正會用的人少之又少。今天帶你一步一步，把 Claude 變成真正會動手做事的 AI 員工。</p><p>S1: 第一步，下載 Claude 桌面版，打開之後切到 Code 模式，建立一個專屬資料夾，就像幫新人準備個位子一樣。</p><p>S1: 第二步，把權限設定好，因為它能動的不只是這個資料夾，而是你的整台電腦啊。剛開始先選手動，它要動手之前會先問你。用熟了再換成自動，整理檔案改稿這種小事，它直接做完。但是要永久刪掉你的檔案，把你的個資傳出去，它會先擋下來。</p><p>S1: 第三步，讓它認識你。很多人一打開 AI 就叫它幫我寫一篇貼文，但是它能動的不只是這個資料夾。我做了一份 AI 分身啟動指南，把這份指南丟給 Claude，叫它照著做。請它把對你的了解交接出來，最後變成一份員工手冊。這才叫真正的員工啊。</p><p>S1: 這份指南我已經做好了，先追蹤我，再留言員工，我直接傳給你。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">538 字</span></summary><div class="transcript"><p>Claude</p><p>用 Claude 之前</p><p>先設定好這 3 件事</p><p>你就贏過 90% 的人</p><p>全世界 83 億人口</p><p>花錢用 AI 的</p><p>大概只有 1%</p><p>很多人還是</p><p>拿它來 聊天</p><p>真正會用的人</p><p>少之又少</p><p>今天帶你一步一步</p><p>把 Claude 變成</p><p>真正會動手做事的</p><p>AI 員工</p><p>第一步</p><p>下載 Claude 桌面版</p><p>打開之後切到 Code 模式</p><p>建立一個 專屬資料夾</p><p>我的 AI 員工</p><p>第二步</p><p>把 權限 設定好</p><p>因為它能動的 不只是 這個資料夾</p><p>而是你的 整台 電腦 啊</p><p>打開 權限模式</p><p>剛開始先選 手動</p><p>它要 動手之前 會先問你</p><p>用熟了再換成 自動</p><p>整理檔案、改稿 這種小事</p><p>它 直接做完</p><p>但是要 永久刪除 你的檔案</p><p>把你的 個資 傳出去</p><p>它會 先擋下來</p><p>第三步</p><p>讓它 認識你</p><p>很多人 一打開 AI</p><p>就叫它 幫我寫一篇貼文</p><p>但是它根本不認識你</p><p>我做了一份 AI 分身啟動指南</p><p>把這份指南丟給 Claude</p><p>叫 Claude 照著指南教你做</p><p>就請它把 它 對你的了解</p><p>直接交接 過來</p><p>Claude 會 一題一題 的訪問你</p><p>最後變成一份 員工手冊</p><p>這才叫 真正的員工 啊！</p><p>這份指南 我已經做好了</p><p>留言 員工</p><p>送出</p><p>Jeff 傳訊息給你</p><p>AI 分身啟動指南</p><p>先追蹤我，才收得到喔</p><p>我 直接傳給你！</p></div></details>
+</article>
+<div class="pager"><a href="008-飛機上的網路快-20-美元-他不買-改用手機直接跑-AI.html">← 飛機上的網路快 20 美元，他不買，改用手機直接跑 AI ✈</a><a href="010-警察攔下一台計程車-可是車上沒有司機-連方向盤都沒有.html">警察攔下一台計程車，可是車上沒有司機，連方向盤都沒有 🚕 →</a></div>
+<footer>更新时间：2026-12-27 12:14 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
