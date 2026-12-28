@@ -1,0 +1,100 @@
+right. It includes all the features of
+the system Task Manager—processes,
+performance, services, and startup items
+—plus network connections.
+It also includes some extra thoughtful
+details. For example, the CPU details
+include an additional power consumption
+curve. If a startup item's file is
+missing, it flags it as non-existent,
+making it easy for you to clean up.
+There is also a main settings page,
+used to manage the small monitors on the
+desktop and taskbar.
+Now that we've seen the interface, let's
+get to the real test. The author
+provided their own data in the docs:
+switching tabs or sorting takes tens of
+milliseconds, while the system Task
+Manager takes hundreds. When the
+computer is under load, the gap can
+widen to dozens of times. Is the
+official data accurate? Let's write a
+small script to test it ourselves. The
+logic is simple: start the timer the
+moment the mouse clicks. The script
+watches that area on the screen and
+stops the timer as soon as the frame
+changes. It checks every 27 milliseconds
+, so there's a margin of error of about
+plus or minus 27 milliseconds. To avoid
+outliers, we test each action three to
+six times and take the median value. We
+test four common actions: switching from
+the process page to the performance page
+, then back. Sorting by PID, and
+selecting another row in the list. When
+the PC is idle, switching from process
+to performance takes Argus 50ms, while
+the system Task Manager takes over 110ms
+. Switching back to the process page,
+the gap widens significantly. Argus
+stays at 50ms, while the system Task
+Manager takes over 380 ms—seven times
+slower. Argus is also twice as fast at
+sorting by PID, but there's a twist: the
+system Task Manager wins when selecting
+a row. It only takes about 30
+milliseconds to change color almost
+instantly upon clicking, while Argus
+takes an extra frame or two, about 20
+milliseconds slower to show the
+selection. At this point, you might ask
+, can a human really tell the difference
+between a few tens of milliseconds and a
+few hundred? There is a common rule in
+interaction design: anything under 100
+milliseconds is perceived by the brain
+as instantaneous. At 300 to 400
+milliseconds, you can definitely feel a
+slight stutter. So, that lag when
+switching back to the process page is
+genuinely noticeable. The 20-
+millisecond delay in selecting a row is
+basically imperceptible in daily use.
+Next, let's turn up the heat and really
+make the computer work. I had this
+rendering machine process one of our
+past videos, with CPU usage between 40%
+and nearly 80%. This is how it behaves
+during heavy lifting. Under high load,
+Argus is very stable, slowing down by at
+most a dozen milliseconds, staying in
+the 60 to 70-millisecond range. The
+system Task Manager is even slower at
+switching pages, jumping to 500
+milliseconds just to get back to the
+process tab. A half-second stutter is
+already quite obvious. However, it still
+takes just over 30 milliseconds to
+select a row; it wins again. So why did
+the author find that selecting a row in
+Task Manager takes nearly five seconds
+on a laptop? There's a difference of
+dozens of times, yet we didn't measure
+that. I suspect it’s because we’re using
+a 20-thread desktop and the render is
+running at a low priority, so the system
+can still keep up. So, being dozens of
+times faster depends on the context—it
+all depends on how busy your computer is
+. Finally, I went ahead and tested the
+launch speed. From the moment of
+double-clicking to the process list
+fully populating. Tested three times,
+each was around 0.6 seconds; it’s
+basically an instant launch, similar to
+the 0.7-second result the author got.
+After testing the speed, to be honest,
+if a tool only switched pages a fraction
+of a second faster, that wouldn't be

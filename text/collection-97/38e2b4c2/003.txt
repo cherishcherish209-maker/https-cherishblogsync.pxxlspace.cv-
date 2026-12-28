@@ -1,0 +1,100 @@
+enough for me to keep it. What actually
+makes it worth keeping is that it
+addresses several pain points the system
+Task Manager has always ignored. The
+first pain point is identifying what is
+using a file. Usually, when you want to
+delete a file or eject a drive, Windows
+often claims the file is in use without
+telling you which program is holding it
+. While rendering was running, I dragged
+the video file OBS was currently
+recording directly into Argus. It
+immediately caught that OBS64 was using
+it. There is another detail I really
+like: it honestly warns you at the
+bottom that the results are incomplete,
+as 11 processes could not be accessed.
+This kind of design, which doesn't
+pretend to know everything and clearly
+states what it couldn't find, makes it
+feel much more reliable to use. The
+second, even more impressive feature is
+history recall, storing up to 30 days of
+data—like a dashcam for your computer.
+While the system Task Manager also has
+app history, it only tracks cumulative
+CPU time and network usage. When your PC
+suddenly goes crazy, you can never tell
+what caused it. But in Argus, you can
+look back after rendering, see two clear
+spikes on the CPU curve, and drag to
+select those 15 minutes.
+It immediately lists the busiest
+processes: 38 headless Chromes, seven
+FFmpegs, plus Remotion. Anyone can tell
+at a glance that this machine was just
+rendering video.
+If the previous points were just
+upgrades to traditional tools, this
+third feature is truly characteristic of
+our era. Not only was it built alongside
+AI, but it includes an API specifically
+for AI to query your computer directly.
+There’s an AI access toggle in the
+settings, which is disabled by default.
+The boundaries are strict: once enabled
+, AI can only read. It can see processes
+, performance, history, services, and
+startup items, but cannot terminate
+tasks, change settings, or access
+command lines, usernames, or network
+addresses. Turning it on gives you a
+command line.
+I connected it to Codex in my terminal.
+Then I simply asked it in plain English
+: "Why was this computer so busy between
+9:25 and 9:40 tonight?" It automatically
+called six Argus tools. It provided a
+diagnosis in about a minute. There were
+two high-load bursts during that time,
+with CPU hitting 77%and memory over 43GB
+, matching the timing of the FFmpeg and
+headless Chrome processes. However, it
+initially ranked them by individual
+process, so it claimed the virtual
+machine running in the background was
+the biggest CPU consumer. I followed up
+by asking it to aggregate processes with
+the same name. It looked like it was
+running some kind of program. This time
+, it scanned for another 40 seconds.
+After merging identical processes, the
+busiest were the headless Chrome
+instances, suggesting Remotion ran two
+rounds of video rendering. Exactly right
+. I was indeed using Remotion to render
+video at that time. Even more
+interesting, it added that based solely
+on this Argus log, it couldn't determine
+which specific project was rendered. It
+doesn't hallucinate; it sticks to facts
+. Plus, Argus records who accessed the
+data and when. After checking the issue
+, one command deletes the configuration
+. Flip the switch off, and it's
+completely clean. Back when PCs would
+inexplicably freeze, most people could
+only stare blankly at a screen full of
+English processes. Now, by safely
+providing read-only data to AI, the
+barrier to troubleshooting has been
+significantly lowered.
+If you keep the taskbar monitor enabled
+, it shows CPU and memory usage in the
+bottom right corner, and you can hover
+over it to see exactly what's hogging
+resources. No matter which window you're
+in, press Ctrl + Alt + Esc to pull up
+the main interface, and press it again
+to hide it. The system task manager uses

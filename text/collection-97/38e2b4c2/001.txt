@@ -1,0 +1,100 @@
+Hello everyone, welcome to San Shao Tech
+. Most Windows users have likely
+experienced this: your PC suddenly
+freezes, so you quickly pull up Task
+Manager to see who’s to blame, only to
+find the Task Manager itself is lagging
+, taking half a second just to switch
+tabs. Logically, the tool meant to fix
+lag shouldn't lag itself, which is why a
+third-party Windows Task Manager called
+Argus has recently gone viral on GitHub
+. It’s been open-source for just over
+two months and already has over 26,000
+stars. I looked through its commit
+history and was impressed: over 1,900
+commits, almost all by the same author,
+with over 1,200 of them credited to
+Claude, meaning it was built alongside
+AI. In other words, this is a hit
+software created in just two months by a
+developer working with AI. To be honest
+, I was skeptical before testing it;
+it’s just a task manager, so why is it
+this popular? Is this AI-assisted system
+tool all hype, or can it actually
+outperform the built-in version? Today,
+we’re going to put it on my rendering
+machine and put it to a real, rigorous
+test. If you’re interested in software
+development, the approach behind this
+project is well worth studying. In this
+video, I’ll walk you through the
+download, settings, and interface,
+followed by three performance tests.
+First, speed testing. I’ll use scripts
+to compare its performance against the
+system Task Manager while the PC is idle
+and during video rendering. Second,
+feature testing. I’ll check if features
+like history tracking and file-locking
+diagnostics, which the system tool lacks
+, are actually useful or just gimmicks.
+Third, AI integration, letting the AI
+read its data to help me troubleshoot
+why my PC is lagging. If you want to
+jump straight to the testing, feel free
+to use the timestamps on screen or skip
+via the progress bar chapters.
+Let’s take a minute to look at its
+foundation. Argus can tout "speed" as a
+selling point because of its
+straightforward technology stack. The
+core is written in Rust, it reads
+Windows native APIs directly, and even
+the UI is hardware-accelerated by the
+GPU. It’s free and open-source,
+compatible with Windows 10 and 11, and
+includes a portable single-file version
+that’s only 60MB.
+With tools this new, I prefer to test
+them on a small scale first, so I
+downloaded the portable version directly
+from the official site to use
+immediately. Since it lacks a digital
+signature, Edge may warn you that it
+could harm your device, so you'll need
+to manually click "Keep." To be safe, I
+verified the downloaded file against the
+hash provided by the developer, and they
+were a perfect match. The first time you
+open it, there’s a setup guide you can
+skip, but I only modified two settings
+here. First, turn on taskbar monitoring
+; second, turn off automatic updates.
+Why turn it off? Because when it can't
+connect to GitHub, it automatically
+switches to mirrors and third-party
+acceleration proxies. The software
+states that proxies are third-party
+provided and can see your local IP,
+though it does have a "GitHub only"
+option. Personally, I think manual
+updates are enough for utility software
+.
+As for running as admin, privileged
+services, kernel sensors, and replacing
+the system Task Manager—these require
+drivers or system changes, so I suggest
+skipping them at first.
+Entering the main interface, the layout
+is clean and intuitive with zero
+learning curve. At the top are five
+readings: CPU, Memory, Disk, Network,
+and GPU. Below is the process list,
+which can be grouped by app or expanded
+to show all processes.
+The top search bar is versatile; you can
+search by name, PID, path, or even
+services. Click on a process, and its
+detailed information appears on the

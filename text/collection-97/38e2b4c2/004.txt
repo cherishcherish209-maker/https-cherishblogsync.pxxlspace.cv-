@@ -1,0 +1,42 @@
+Ctrl + Shift + Esc by default, so they
+don't overlap, meaning no conflict with
+veteran users 'muscle memory. Finally,
+let me give you an objective summary.
+Argus is undeniably fast—switching pages
+and sorting is two to seven times faster
+than the built-in tool, opening in just
+0.6 seconds—but for details like
+selecting a single row, the system task
+manager is still faster. The so-called
+dozens-of-times speed gap really depends
+on how busy your computer is. Beyond
+just speed, what really keeps me using
+it are these three trump cards: history
+tracking, file occupancy checks, and
+AI-assisted diagnostics. Of course,
+before trying it out, be aware that it
+currently lacks a digital signature, so
+your browser might flag the download.
+Updates route through third-party
+proxies if GitHub is unreachable, and it
+performs deep operations like installing
+drivers or replacing the system task
+manager. There's no need to rush into
+enabling those features right now; wait
+until you actually need them. My
+recommendation is clear: download the
+60MB portable version and keep it as an
+emergency stethoscope for your PC. When
+you encounter undeletable files or your
+PC suddenly lags, it's incredibly handy
+to just open it and take a look. As for
+whether to permanently replace the
+system task manager, you might want to
+wait until the 1.0 official version is
+out before deciding. When your PC
+suddenly lags and the fans spin out of
+control, what methods do you usually use
+to catch the culprit? Feel free to share
+your thoughts in the comments section.
+I’m Mountain Tech, see you in the next
+one.

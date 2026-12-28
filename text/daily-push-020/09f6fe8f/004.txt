@@ -1,0 +1,100 @@
+[13:27] upload and drop in your project folder.
+[13:30] Claude can zip it for you in one
+[13:33] sentence.
+[13:34] A minute later, your site is live on
+[13:36] your own domain. Check for the little
+[13:39] padlock in the address bar. [music]
+[13:41] That's the free security certificate
+[13:43] most hosts include and customers notice
+[13:46] when it's missing. Just want to test
+[13:49] first? Free static hosts like Netlify
+[13:52] and Cloudflare Pages can put a folder
+[13:55] like this online without a hosting bill.
+[13:58] You'd only pay for a domain if you want
+[14:00] one. Once it's live, add it to your
+[14:04] Google Business profile so people
+[14:06] searching for you can find the
+[14:07] calculator.
+[14:09] Now, the part you came for. Three ways a
+[14:13] site like this money from fastest to
+[14:16] slowest.
+[14:18] One, sell the website.
+[14:21] Small businesses pay freelancers between
+[14:23] $1 and $5,000 for a site like this.
+[14:27] You just watched one get built in an
+[14:29] afternoon.
+[14:31] [music] Swap code snap for a real lawn
+[14:33] care company with their name, their
+[14:35] colors, and their prices, and you have a
+[14:37] demo to show them.
+[14:40] One client at the bottom of that range
+[14:42] is your first thousand dollars.
+[14:45] Here's how to find them. Open Google
+[14:48] Maps, search lawn care or cleaners in
+[14:51] your town.
+[14:52] Look for businesses with no website or
+[14:55] one that's old and slow or one where the
+[14:58] only way to get a price is to call. Maps
+[15:01] isn't the only place.
+[15:03] Local Facebook groups and neighborhood
+[15:05] apps are full of owners asking for a
+[15:07] website guy. Build their home page
+[15:10] before you ever contact them. It takes
+[15:13] you an afternoon and it's the best sales
+[15:16] pitch there is.
+[15:18] When you show it, don't talk about code.
+[15:21] Say this, your customers can get a price
+[15:24] at 11 at night without calling you.
+[15:27] Want me to set it up for your business?
+[15:30] Charge for that result, not your hours.
+[15:33] The owner doesn't care that it took you
+[15:35] an afternoon. They care that it brings
+[15:38] in jobs.
+[15:39] Make it easy to say yes with three
+[15:42] simple packages. The website on its own,
+[15:46] the website plus the quote calculator,
+[15:49] and the website, the calculator, and you
+[15:52] looking after it every month.
+[15:54] Most owners pick the middle one. That's
+[15:58] why it's in the middle. And when someone
+[16:01] says, I already have a website, you
+[16:04] don't argue.
+[16:05] You sell them just the calculator for
+[16:07] their existing site. [music]
+[16:10] Two, charge every month. Every site
+[16:13] needs hosting, updates, and small
+[16:16] changes, and freelancers commonly charge
+[16:19] $35 to $100 a month to handle that.
+[16:23] With Claude, most of those changes are
+[16:26] one sentence, like the five fixes you
+[16:28] just saw.
+[16:30] 10 clients on a $50 care plan is $500 a
+[16:33] month on top of whatever you charge to
+[16:35] build the sites. Or keep the calculator
+[16:38] itself as a tool businesses rent for
+[16:41] their own site.
+[16:43] That's what the pricing card was for. 25
+[16:46] businesses at $39 a month is $975
+[16:51] every month.
+[16:53] That's the math, not a promise. You'd
+[16:56] have to find those 25 and selling sites
+[16:59] is how you meet them. Three, build your
+[17:02] portfolio.
+[17:04] Make two more of these for two different
+[17:07] trades and put all three on one page.
+[17:10] Now, when you message a business, you're
+[17:13] not someone asking for a chance.
+[17:15] You're someone with work to show. So,
+[17:19] sell it, charge monthly, and let your
+[17:21] portfolio do the selling for you. And
+[17:24] remember, all of this started with a $20
+[17:27] plan, one skill file, one picture, and
+[17:31] one prompt.
+[17:32] Here's your checklist for tonight. Get
+[17:35] Claude Pro. Make an empty folder. Add a
+[17:39] design skill and one concept picture.
+[17:42] Write the prompt, product sections,
+[17:45] look, details, and check your work.
+[17:48] Fix it one sentence at a time. Then put
+[17:51] it online and show it to one real
+[17:54] business. If you build one, drop the

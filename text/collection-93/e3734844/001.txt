@@ -1,0 +1,9 @@
+A year of VPS hosting with an Intel i9 and DDR5 memory for just $24.88. DediRock's new i9 Dream lineup is turning heads. Specs, benchmarks, and the fine print all in one video.
+
+Three annual plans. Core, $24.88, with 2 GB of DDR5, 1 vCore and 30 GB of NVMe. Plus, $34.88, 3 GB, 40 GB. Power, $44.88, 4 GB, 60 GB. Monthly bandwidth runs from 2 to 6 terabytes.
+
+The company behind it is Atlas Cloud from Clearwater, Florida. The DediRock domain was registered in December 2021, about 5 years of operation. In ServerVerify's public benchmarks, the lineup ranks in the top 14.6% overall and top 6.5% for CPU performance. That high-clock i9 is the real selling point.
+
+For viewers in mainland China, our August test showed about 190 milliseconds on China Telecom, 230 on China Mobile and 257 on China Unicom. Keep in mind this is regular international transit: no CN2, no CMIN2. Fine for websites and services, not for gaming or anything latency sensitive.
+
+To sum up, great for compile jobs, crawlers, game servers, and databases. Skip it for heavy multi-core workloads or latency-sensitive use. And note the renewal price isn't published, so check the checkout page before you order. More daily VPS deals at vps.102208.xyz. See you in the next one.

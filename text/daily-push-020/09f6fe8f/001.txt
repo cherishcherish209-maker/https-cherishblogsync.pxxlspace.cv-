@@ -1,0 +1,100 @@
+【来源：官方自动字幕（Pk2ChHukLu8.en-orig.json3），第1次尝试成功】
+[00:01] A homeowner types in their yard size and
+[00:04] gets a real price in one second, then
+[00:08] books the job. That's a working quote
+[00:11] tool on a website Claude Code built in
+[00:14] under nine minutes on the $20 plan.
+[00:17] Freelancers charge small businesses $1
+[00:20] to $5,000 for sites like this. I'll
+[00:24] build it from an empty folder, put it
+[00:26] live, and show you three ways it makes
+[00:29] money.
+[00:30] [music] Here's the finished site so you
+[00:33] know exactly where we're headed. A big
+[00:35] clear promise at the top with the
+[00:38] product right next to it.
+[00:40] Three steps that explain it in 10
+[00:42] seconds.
+[00:44] A calculator anyone can use, a pricing
+[00:47] card, real answers to real questions,
+[00:50] and one last push to sign up.
+[00:52] By the end of this video, you'll have
+[00:54] your own version of this live on the
+[00:57] internet
+[00:58] and a plan to turn it into income by
+[01:01] selling it, by renting it out every
+[01:03] month, or by using it to win clients.
+[01:06] No coding. You'll type in plain English
+[01:09] the whole way. This is for you if you've
+[01:12] never built a website or if you've tried
+[01:15] an AI builder and hated how generic it
+[01:18] looked.
+[01:19] You'll need a computer, the Claude
+[01:21] desktop app, and about an afternoon.
+[01:25] First, the setup. It takes about two
+[01:28] minutes.
+[01:29] Claude Code comes with Claude's Pro
+[01:31] plan, [music] $20 a month. Free accounts
+[01:35] don't get it. If you pay yearly, Pro
+[01:38] works out to $17 a month.
+[01:41] Pro is plenty for a site like this.
+[01:44] Every plan has usage limits that reset
+[01:47] every few hours, so if you ever hit one,
+[01:50] take a break and pick up where you left
+[01:52] off.
+[01:54] That's the only cost to build. Hosting
+[01:56] and a domain come later and only when
+[01:59] you're to go live. Download the Claude
+[02:02] desktop app, sign in, and click the code
+[02:05] tab at the top.
+[02:08] You can also run Claude code in a
+[02:09] terminal.
+[02:10] It's the same tool with the same
+[02:13] results. Now make an empty folder. Call
+[02:17] it Claude snap. [music] Everything
+[02:19] Claude builds goes in here.
+[02:22] Open that folder in Claude code. Claude
+[02:25] [music] asks if you trust this folder.
+[02:28] Say yes. That lets it create and edit
+[02:31] files in this folder and only this one.
+[02:35] Here's the problem with most AI
+[02:37] websites.
+[02:38] Ask for a modern website and you get
+[02:41] this. Centered headline, three identical
+[02:45] boxes, a purple gradient.
+[02:48] Safe and forgettable.
+[02:51] It looks like that because Claude falls
+[02:53] back on the safest choices when you
+[02:56] don't give it any direction.
+[02:58] So we give it two things, rules and a
+[03:01] picture. The rules go in a skill. A
+[03:04] skill is a file of instructions that
+[03:07] Claude reads before it starts working
+[03:09] every [music] time.
+[03:11] Anthropic publishes free skills,
+[03:13] including one for front-end design. I
+[03:17] wrote my own on top with the rules real
+[03:19] product teams follow.
+[03:21] Here's what's in it. One accent color.
+[03:26] Everything else is soft neutrals, so
+[03:28] your button is the loudest thing on the
+[03:30] page.
+[03:32] Big, tight headlines and only a few text
+[03:35] sizes. That's what makes a page feel
+[03:38] designed, not assembled.
+[03:41] Space on a fixed scale.
+[03:43] Every gap is 4, 8, 16, 24 pixels and so
+[03:47] on, so everything lines up. Soft,
+[03:51] layered shadows instead of hard borders,
+[03:53] so cards float instead of sitting in
+[03:55] boxes.
+[03:57] Buttons that say what happens next.
+[03:59] [music] Get my price, never submit.
+[04:02] Motion quick under half a second and
+[04:05] only when it means something. [music]
+[04:08] And no fake proof, no made up customer
+[04:11] logos, no invented reviews.
+[04:14] Real content or clearly marked samples.
+[04:18] To install it, put the file in a folder
+[04:21] called .Claude/skills
+[04:23] inside your project.

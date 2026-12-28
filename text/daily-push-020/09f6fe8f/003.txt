@@ -1,0 +1,100 @@
+[08:54] Scroll, and each section slides in
+[08:57] quickly. The three steps, then the
+[09:00] calculator, front and center.
+[09:03] Lawn care, 5,000 square feet, every two
+[09:07] weeks, instant price range. And the book
+[09:12] button sends the request and shows the
+[09:15] customer exactly what happens next.
+[09:18] On a phone, everything stacks into one
+[09:21] clean column. The pricing section does a
+[09:24] job, too. It shows a business owner what
+[09:27] this tool would cost them, [music] which
+[09:29] is exactly what you'll need later when
+[09:31] you sell it.
+[09:33] And the questions at the bottom answer
+[09:35] the things a nervous customer asks
+[09:37] before they book. No first draft is
+[09:40] perfect, and that's fine.
+[09:42] Here's how you improve it, one sentence
+[09:45] at a time. Fix one, the hero. A lawn
+[09:49] care owner should know in one second
+[09:51] that this is for them.
+[09:54] Under the hero buttons, add a row
+[09:56] showing the three trades with small
+[09:58] icons so a business owner instantly sees
+[10:01] it's built for them. Done in 54 seconds.
+[10:05] Fix two. The price needs context. What
+[10:09] does the customer actually get?
+[10:13] Under the price, add a short what's
+[10:15] included line that changes with the
+[10:17] service, like mow, edge, and blow for
+[10:20] lawn care.
+[10:21] Now the price tells a story, and it
+[10:24] changes when you switch services.
+[10:27] Fix three, phones. On a small screen,
+[10:30] the calculator is far down the page.
+[10:34] On phones, add a sticky get my price
+[10:37] button at the bottom of the screen that
+[10:39] hides once the calculator is visible.
+[10:42] Now it's one tap from anywhere, [music]
+[10:44] and it gets out of the way when you
+[10:46] arrive.
+[10:47] Fix four, and this one matters for
+[10:50] money. The book button has to send the
+[10:53] request somewhere.
+[10:55] Make the booking form ask for name and
+[10:58] phone and get it ready for a free form
+[11:00] service so every request lands in my
+[11:03] email.
+[11:04] Show me where to paste the link. Claude
+[11:07] adds the fields, wires up the form, and
+[11:10] shows the one line where your form link
+[11:12] goes. Make a free account with a form
+[11:15] service, paste your link there, and
+[11:18] every quote request becomes an email
+[11:20] with the service, the size, and the
+[11:22] price filled in.
+[11:24] Fix five. Add a share image so the link
+[11:28] looks good when someone texts it or
+[11:30] posts it. That's the whole skill.
+[11:34] Look at the page, say what's wrong in
+[11:36] one sentence, and let Claude do the
+[11:39] rest.
+[11:40] One safety tip before you start changing
+[11:43] things.
+[11:44] [music] Before a big change, ask Claude
+[11:46] to make a copy of the folder first. If
+[11:49] you don't like the result, tell it to go
+[11:51] back, and it will.
+[11:53] And when a change goes wrong, don't fix
+[11:56] it by hand. Describe what you see, like
+[11:59] the button is hidden behind the price on
+[12:01] phones, and let Claude find the cause.
+[12:05] A website on your laptop makes zero
+[12:08] dollars. It needs an address.
+[12:11] That's two parts, a domain, which is the
+[12:14] name, and hosting, the computer that
+[12:16] shows your site to the world. First, the
+[12:20] name. I search for it.
+[12:22] Type the name and it lists the endings
+[12:25] you can still get with first year
+[12:27] prices. Short, easy to spell, and a dot
+[12:31] com if you can get it.
+[12:32] Skip hyphens and numbers. They're hard
+[12:36] to say out loud. And if you're building
+[12:39] for a client, buy the domain in their
+[12:42] name, not yours.
+[12:44] It's their business and it keeps things
+[12:47] clean if you ever stop working together.
+[12:50] For hosting, Hostinger is a popular pick
+[12:53] and a lot of tutorials use it.
+[12:56] The big price is 2.99 a month, but read
+[13:00] the small print. That price needs a four
+[13:03] year plan paid today, $143.
+[13:07] Then it renews at about $11 a month. The
+[13:11] domain is free for the first year. Find
+[13:14] for a real business as long as you know
+[13:16] the real number.
+[13:18] Checkout is the usual three steps. Pick
+[13:21] the plan, claim your domain, pay. Then
+[13:25] in your hosting dashboard, find the file
