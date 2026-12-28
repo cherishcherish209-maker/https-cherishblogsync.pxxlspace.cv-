@@ -1,0 +1,100 @@
+[19:14] So I'm basically today I'm going to buy
+[19:16] a share of the Vanguard S&P 500 ETF,
+[19:19] which is ticker symbol VOO, and we're
+[19:22] going to do that together. So as you can
+[19:23] see on the interface, I'm just going to
+[19:25] hit the trade button in the bottom
+[19:26] middle of the interface.
+[19:28] Once you click trade, you'll see that
+[19:31] there are a few options at the top. You
+[19:32] can buy a stock/ETF. You can click on
+[19:35] the options button, the crypto button,
+[19:37] the mutual fund button, etc. For today's
+[19:39] purposes, we'll stick to stocks/ETF
+[19:42] and simply you want to enter the symbol,
+[19:44] the ticker symbol or the company name.
+[19:46] For us, we're going to enter in VOO. You
+[19:48] can see that it was recently searched
+[19:49] for me, so I will actually just I'll
+[19:51] just do it again, VOO right here.
+[19:54] Boo.
+[19:55] VOO. Oh, I chose a different one, so
+[19:57] actually let's go clear and let's go
+[20:00] back to VOO.
+[20:02] So as you can see right now, you can see
+[20:04] a ticker and the price is changing in
+[20:07] real time. It's $684.78.
+[20:10] It's $684.79 and these are the live
+[20:14] prices of what's actually going on right
+[20:15] now. So if we wanted to buy this at this
+[20:17] current price, we're just going to click
+[20:19] the action button and click buy.
+[20:22] And then for a unit, you can either buy
+[20:24] in shares or dollars. For the purpose of
+[20:26] this video today,
+[20:28] why don't we buy one share of VOO. Once
+[20:31] you have that selected, you can see that
+[20:33] there's an order type right here. Order
+[20:35] type right now is set to limit. So a
+[20:37] limit order is basically Let me Let me
+[20:40] actually explain the market order first.
+[20:41] So a market order is actually what you
+[20:44] might want to use because it's just
+[20:45] going to execute your trade as quickly
+[20:47] as possible for whatever the price is
+[20:49] trading for at that current time when
+[20:51] you actually place the order.
+[20:53] Now, if you wanted to choose limit
+[20:54] order, you can actually specify a price.
+[20:57] And the trade When you choose a limit
+[21:00] order, the trade will only execute if
+[21:02] the market price drops to that limit
+[21:04] price or better. Before we do the limit
+[21:06] order, let's actually do a market order
+[21:08] of VOO just for now. And we are always
+[21:10] going to reinvest dividends.
+[21:13] You always want to reinvest dividends
+[21:14] because basically when you have a
+[21:16] quality company or index fund, sometimes
+[21:18] you may receive some cash as a dividend
+[21:20] every quarter as the company or index
+[21:22] fund will pass a portion of profit back
+[21:24] to you. And if you choose to reinvest
+[21:26] dividends, the brokerage app
+[21:28] automatically uses your cash dividend to
+[21:29] buy more shares, which in turn generates
+[21:32] you more dividends in the future. And
+[21:34] over long periods of time, this can
+[21:35] actually create a compounding cycle that
+[21:37] dramatically increases your return over
+[21:39] time. So we always just want to
+[21:41] We always want to choose reinvest
+[21:42] dividends. So now that I have one share
+[21:45] placed here, it's not actually placed
+[21:47] yet, but I have it everything filled
+[21:48] out.
+[21:50] And you can see the timing is for today
+[21:51] only.
+[21:52] We're going to click review order, which
+[21:54] takes us to the order summary screen.
+[21:56] Now notice the order hasn't been placed
+[21:58] yet. We still have to click the button
+[21:59] place order, but you can at least see a
+[22:01] summary of the entire thing that you're
+[22:03] about to buy.
+[22:05] And if we want to buy this stock right
+[22:06] now, or ETF, excuse me, we just click
+[22:09] place order. So let's actually go ahead
+[22:10] and do that.
+[22:13] Okay, so order is received. You can see
+[22:15] that we are buying one share of VOO at
+[22:18] the market price for the day. And if we
+[22:20] click order status, let's see actually
+[22:22] what happens. It looks like it was
+[22:24] filled, right? At $685.68.
+[22:29] Now if we click back onto our accounts
+[22:31] page, we can see that if we refresh,
+[22:33] okay, that's our current account value,
+[22:36] $1,499.80.
+[22:38] We actually lost 20 cents right there.
+[22:40] But don't worry, this is a long-term

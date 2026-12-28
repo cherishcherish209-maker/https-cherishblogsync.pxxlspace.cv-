@@ -1,0 +1,100 @@
+[22:42] game. We can't worry too much about the
+[22:43] day-to-day.
+[22:45] You can see that our total market value
+[22:47] is 685.49
+[22:49] and we still have $814 in cash. And if
+[22:51] we click view all positions, we can see
+[22:54] that we own one share of VOO and we can
+[22:56] scroll to the right and kind of see all
+[22:58] the stats about it. All right, now I
+[22:59] want to show you guys how I'm going to
+[23:01] buy one share of Google stock and we'll
+[23:03] actually try a limit order to actually
+[23:06] test that limit order feature. So what
+[23:07] we want to do is go back to the trade
+[23:09] button and instead of typing in VOO,
+[23:12] we're going to type in Google here.
+[23:14] And we are going to choose Well, it's
+[23:17] actually GOOG, excuse me. So we're going
+[23:18] to choose GOOG.
+[23:20] And GOOG right now GOOG is so cute. It's
+[23:23] trading for $283.90.
+[23:25] Now let's say we want to buy Google, but
+[23:27] we wanted to pay exactly
+[23:30] $280 per share. And if it never reaches
+[23:34] $280 per share, then we're okay not
+[23:36] owning it at all. What we can then do is
+[23:38] use the limit order here and for the
+[23:40] price, we'll set it at $280,
+[23:43] okay?
+[23:45] For the timing, we're going to leave
+[23:46] We're going to say day only, which means
+[23:48] that this order is only good for today.
+[23:50] Or we can do something called good till
+[23:52] canceled. So in good till canceled, it
+[23:54] means that this order will just stay
+[23:56] running all the way until expiration
+[23:58] date of May 8th, 2027.
+[24:01] We'll want to reinvest dividends again.
+[24:03] And if we click review order here in
+[24:04] this case,
+[24:06] this is placing a limit order for Google
+[24:09] Alphabet Inc. Class C share, one share
+[24:12] for $280. If we place order here,
+[24:15] nothing is going to happen just yet
+[24:16] because Google is actually not trading
+[24:20] for $280. They're trading above 280.
+[24:23] So you can see that if you click order
+[24:24] status, Google, it's currently open.
+[24:26] It's not filled.
+[24:28] And if we click back on our account
+[24:30] summary,
+[24:31] let's see what happens here.
+[24:33] Our dashboard, excuse me.
+[24:36] We can see that if we refresh, we still
+[24:37] have the $814 in cash. So
+[24:41] that order is not being placed. We
+[24:42] actually don't own Google yet. However,
+[24:44] if Google ever drops to $280 or below,
+[24:47] then it's automatically going to place
+[24:49] that order for us and we're going to be
+[24:51] able to buy that Google share.
+[24:52] Essentially, this is one way to buy
+[24:54] shares and you don't have to actually
+[24:55] stare at your phone or be on your
+[24:57] computer all the time. It can just
+[24:59] automatically execute for you. Now, if
+[25:01] we wanted to sell that position, we
+[25:02] would just take the same steps in
+[25:04] reverse order. So we'd actually click on
+[25:06] VOO.
+[25:08] And you know, once you see once you
+[25:09] click on it here, you can see all of
+[25:10] these different options that you can do.
+[25:12] We're not going to do that for the
+[25:13] purpose of this video. I just wanted to
+[25:15] simply illustrate how to buy a share on
+[25:17] schwab.com or Schwab the app. And
+[25:20] hopefully that that this was helpful.
+[25:22] One last note I wanted to give you is
+[25:23] that you can actually trade in what's
+[25:25] called extended hours. So pre-market you
+[25:28] can trade from 4:00 a.m. to 9:30 a.m.
+[25:30] Eastern and after hours is 4:00 p.m. to
+[25:32] 8:00 p.m. Eastern. Now note that during
+[25:34] the pre-market and the after hours, you
+[25:36] can only place limit orders because
+[25:38] they're basically trying to protect
+[25:39] investors from severe price swings since
+[25:42] there are fewer traders at this time. So
+[25:44] essentially you have to place a limit
+[25:46] order for what you want to pay and if
+[25:47] there's a seller that's willing to match
+[25:49] that price, then you get matched and the
+[25:51] the shares actually change
+[25:53] hands. For most beginners though, I
+[25:54] would just probably suggest market order
+[25:56] when the uh market is actually open.
+[25:58] Now, if the market is ever closed and
+[26:00] you choose market order, it'll just go
+[26:02] through the next available time, which
