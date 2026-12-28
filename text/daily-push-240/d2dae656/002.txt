@@ -1,0 +1,57 @@
+[3:59] As Anthropic co-founder Sam McCandlish
+[4:01] put it, AI's math and cryptography
+[4:04] capabilities are advancing rapidly and
+[4:06] safeguards must keep pace. Zooming in
+[4:09] from national security to your everyday
+[4:10] laptop, this morning, December 9th,
+[4:13] Kaspersky released its 2026 annual
+[4:15] security bulletin with eye-opening
+[4:17] numbers. Over the past year, Kaspersky
+[4:20] detected an average of 522,000
+[4:23] malicious files every single day, up
+[4:26] 4.4% from 2025.
+[4:29] Even more concerning, attacks
+[4:30] impersonating popular AI tools tripled
+[4:33] globally. Threat actors are disguising
+[4:35] malware and Trojans as ChatGPT, Claude,
+[4:39] DeepSeek, Gemini, Grok, and even coding
+[4:41] tools like Cursor, Devon, and Manis.
+[4:44] Exploit detections jumped 15% and
+[4:47] backdoors rose 14% globally and 17% in
+[4:50] the Middle East. The takeaway is simple.
+[4:53] Only download AI tools from official
+[4:55] sources, keep software patched, and turn
+[4:57] on two-factor authentication. Finally, a
+[4:59] fresh startup story rethinking how AI
+[5:02] agents actually fit into the workplace.
+[5:05] Emerging from stealth on December 8th
+[5:07] and 9th with an $18 million seed round
+[5:10] led by Andreessen Horowitz, Concept
+[5:12] launched Operator, an AI agent coworker
+[5:15] built around what it calls corporate
+[5:19] alignment.
+[5:19] Instead of promising plug-and-play
+[5:20] magic, Concept argues most enterprise
+[5:23] agents fail because they lack company
+[5:25] context and communication skills. So you
+[5:28] onboard Operator just like a human new
+[5:30] hire. You give it a company mission, a
+[5:33] job description, system tools, and
+[5:35] first-week goals.
+[5:36] Already deployed at robotics data
+[5:38] startup Mecca, Operator bets that proper
+[5:41] onboarding matters just as much as raw
+[5:44] benchmark intelligence. That wraps up
+[5:46] today's five biggest tech stories, from
+[5:48] Microsoft's urgent warning to Congress
+[5:50] and Google's layered Nano Banana 3 to
+[5:53] Anthropic's encryption ban, Kaspersky's
+[5:55] fake AI malware alert, and Concept's AI
+[5:58] coworker. Let me know in the comments,
+[6:00] do you agree with Microsoft's Brad Smith
+[6:02] that AI needs strict laws right now? And
+[6:05] which Nano Banana 3 feature are you most
+[6:07] excited to try? Hit like if this
+[6:09] briefing helped you stay ahead.
+[6:10] Subscribe for daily updates, and I'll
+[6:12] see you tomorrow.

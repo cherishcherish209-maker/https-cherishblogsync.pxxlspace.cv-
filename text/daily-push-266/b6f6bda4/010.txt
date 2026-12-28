@@ -1,0 +1,100 @@
+[16:49] video. He is reading it.
+[16:51] code. You drop a
+[16:53] raw podcast recording
+[16:54] into a folder. Claude's code
+[16:55] runs Whisper to
+[16:56] transcribe it.
+[16:58] Claude then reads the entire
+[16:59] text and selects five
+[17:00] moments that will make
+[17:03] —those with a
+[17:04] powerful hook in the
+[17:05] first 3 seconds.
+[17:06] It then uses FFmpeg
+[17:07] to remove pauses, trim, format
+[17:10] vertically, and
+[17:11] add subtitles. You
+[17:12] don't even have to
+[17:13] touch anything. And
+[17:14] then, using
+[17:15] Hyperframes and Remotion, you can
+[17:16] create complex
+[17:17] animation that
+[17:19] will make the video look
+[17:20] like professionally
+[17:21] edited content to the client.
+[17:22] So all you're
+[17:23] left with is the
+[17:24] last 20%, where you
+[17:26] can add a cool
+[17:26] audio track that
+[17:27] goes perfectly with the
+[17:29] video. Because I don't think
+[17:30] Claude has
+[17:31] good musical taste yet.
+[17:32] This is becoming wildly
+[17:33] popular on
+[17:34] social media right now, so
+[17:35] finding customers will be
+[17:38] , let me show
+[17:39] you three steps on how
+[17:41] First, create a
+[17:42] portfolio. Just
+[17:43] let the system take
+[17:46] any long video from
+[17:48] the author, cut it
+[17:49] into short clips, and
+[17:50] add a spectacular
+[17:51] montage to make the video
+[17:52] look like it was
+[17:53] made by a master
+[17:54] with a salary of
+[17:55] $5,000 per hour.
+[17:57] This is exactly how high-quality it
+[17:58] should look.
+[17:59] You then send these
+[18:00] clips to the author who
+[18:02] created the video or to the
+[18:03] podcaster. They'll
+[18:03] see these
+[18:04] edited videos
+[18:05] and say, "Wow, that
+[18:06] looks really cool."
+[18:07] And that's when you
+[18:07] invite them on a
+[18:08] sales call.
+[18:10] When they're in touch,
+[18:10] you offer
+[18:12] Hey, these clips
+[18:13] will get you 10 or 50
+[18:14] thousand views
+[18:16] ." And the greater your
+[18:17] guarantee, the higher
+[18:18] the likelihood that they will
+[18:20] agree. And boom,
+[18:21] you have your first client. And
+[18:22] once you have two
+[18:23] or three clients, you’ll
+[18:24] probably want to
+[18:25] add other
+[18:26] editors to your
+[18:27] agency to
+[18:28] work as a
+[18:29] founder, rather than as an
+[18:30] employee in
+[18:31] your own business. And
+[18:32] now the next
+[18:33] thing I
+[18:34] started with, and it's where
+[18:36] everyone wants to get into
+[18:37] because there's
+[18:38] a lot of money involved. And this is an
+[18:40] AI automation agency that
+[18:41] builds systems that
+[18:42] save businesses
+[18:43] time or make
+[18:44] money. For example, my
+[18:45] client Ty closed a
+[18:47] $5,000 deal
+[18:49] iOS mini-app. Another of
+[18:50] my protégés

@@ -1,0 +1,43 @@
+[7:24] for you? Well, more of your customers will send an AI to shop around for them.
+[7:29] When Google's AI calls, it asks your prices and when you can fit them in,
+[7:33] then rounds up the answers from several businesses for your customer.
+[7:38] So, the answer on the phone or having something that answers for you with very
+[7:42] clear prices, with very clear terminology, and keep your hours and
+[7:46] services up to date on your Google Business profile if you want to leverage
+[7:49] this sort of traffic and this sort of engagement. We have to see the usage
+[7:53] rates on this, but I could totally see it being something very useful,
+[7:56] especially if Google goes all in on this personal agent strategy. And a deadline
+[8:02] for you next Friday, December 11th, OpenAI retires custom GPT models on
+[8:09] every single plan. OpenAI announced this back in September and that day, GPTs and
+[8:15] their pages will stop working. So your old chats with them will stay, but you
+[8:21] can move what your GPT made into what OpenAI calls a plugin.
+[8:25] And its instructions and files come across with it. So it's functionally the
+[8:28] same, but custom actions that the part basically that connects your GPT to
+[8:33] other software, they don't come across with it.
+[8:35] You have to basically have the new plugin and it'll start out as private
+[8:38] and you'll have to share it again. But what does any of this matter really to
+[8:41] you? Well, if your team uses a GPT you built or had built for you for quotes,
+[8:47] supports, replies, or training new staff, move it this week and test it. If
+[8:52] it used actions, plan to rebuild them or get somebody to do it. And if you rely
+[8:58] on someone else's GPT, ask them now because OpenAI says access to public GPT
+[9:03] doesn't guarantee access to its replacement. And then three quick ones
+[9:07] for you today. The outplacement firm Challenger, Gray and Christmas said US
+[9:12] employers named AI as the reason of almost 21,000 job cuts in November.
+[9:20] That's 28% of all cuts, second only to the economy.
+[9:24] And it's not just tech anymore. It's consumer products, product makers, and
+[9:30] insurers. And since Monday, businesses can buy Microsoft Copilot without a
+[9:35] Microsoft 365 subscription. On a yearly plan, it's $21 a user a month.
+[9:42] And it works with Google Workspace through plugins, but without Microsoft
+[9:46] 365, it doesn't come inside of Outlook or Teams. Now, if ChatGPT limits have
+[9:51] been running out faster on you, it's not in your head. Last Thursday, OpenAI said
+[9:57] it had been undercounting how much GPT 6.2 you used. Now that's fixed. So
+[10:04] you'll hit your limit about 40% faster on Astra than the week before.
+[10:09] Most paid plans got one free reset as an apology. Um, but again, 40% is pretty
+[10:14] big drop. So just watch out for that. So that's it this week. The pattern AI is
+[10:18] getting more freedom to act for you and everyone else is writing their liability
+[10:22] policies just to figure out who pays when everything goes wrong.
+[10:26] The banks, the courts, the FBI. So write it down in your business too. A person
+[10:31] who approves anything AI does with your money, your customers, your files.
+[10:37] If you want help setting something like that up, there's a free workshop linked
+[10:40] below. Thank you so much for your time. Have a wonderful day. See you Tuesday.
+[10:45] Bye-bye.
