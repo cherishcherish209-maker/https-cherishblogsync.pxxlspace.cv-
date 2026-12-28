@@ -1,0 +1,17 @@
+【来源：官方自动字幕（cBqlCONgB1Y.en-orig.json3），第1次尝试成功】
+[00:00] New Hermies agent computer use is
+[00:02] absurd. Your computer can now work
+[00:05] without you touching it. With Hermies
+[00:07] agent, AI can click, type, scroll, and
+[00:10] drag inside your desktop apps. It works
+[00:13] in the background so your cursor stays
+[00:15] put and you keep working. It can move
+[00:17] through your menus for you. It can
+[00:19] handle your files and folders. It can
+[00:21] repeat the same steps inside an app so
+[00:23] you don't have to. It runs on Mac,
+[00:26] Windows, and Linux with almost any AI
+[00:29] model that can use tools. By default, it
+[00:32] asks before it clicks or types. Risky
+[00:35] moves like emptying your trash are
+[00:37] blocked.

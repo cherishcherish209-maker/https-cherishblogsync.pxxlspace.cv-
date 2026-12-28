@@ -1,0 +1,100 @@
+[03:57] Keep the files organized the way they
+[03:59] already are. Watch what happens next. It
+[04:02] opens the folder. It reads what's
+[04:04] already there. It studies the structure.
+[04:07] Then it starts changing the layout file,
+[04:10] then the color file, then the behavior
+[04:13] file. When it's done, you open the page
+[04:15] in a browser and it's just there, built.
+[04:19] Not a wall of code for you to copy, an
+[04:22] actual working page.
+[04:24] That's the shift. The AI isn't
+[04:26] describing work anymore. It's doing
+[04:29] work. Now, I want to be fair here
+[04:31] because I don't like hype. OpenBot isn't
+[04:34] a clone of Claude Code. It's its own
+[04:37] thing with its own setup, running in its
+[04:39] own kind of computer environment. But
+[04:42] the idea is the same. Give an AI the
+[04:44] ability to touch files directly and it
+[04:47] stops being a chat window and starts
+[04:49] being a coworker.
+[04:51] All right, let's keep going. Two more
+[04:53] features, and then I want to show you
+[04:55] the business side of this. Fourth
+[04:57] update. Your AI coworker can now keep
+[05:00] working on a task across several steps
+[05:03] instead of stopping after every single
+[05:06] message. Here's what that looks like in
+[05:07] real life. You ask it to look into 20
+[05:10] potential customers, pull together their
+[05:13] details, write up a short report, and
+[05:15] prepare a follow-up message.
+[05:17] Before, you'd have to prompt it again
+[05:20] after every single step. Now, it keeps
+[05:22] the thread going. Research, then
+[05:25] organizing, then writing, then
+[05:27] finishing.
+[05:28] One ask, several steps completed. That
+[05:31] matters more than it sounds like. Less
+[05:34] repeating yourself, less babysitting.
+[05:37] More of the task actually getting
+[05:39] finished while you do something else.
+[05:41] Fifth update. You can now start typing
+[05:44] from more places inside the app instead
+[05:47] of hunting for the right screen first.
+[05:49] Small change, but small changes add up
+[05:52] when you're using a tool every single
+[05:54] day.
+[05:55] Now, here's where I want to connect all
+[05:57] five of these back to something real.
+[05:59] Let's say you're running a small agency
+[06:01] or a community or any kind of business
+[06:04] with leads coming in. Here's a task you
+[06:06] could actually hand to an Openbot
+[06:08] coworker today. Build a simple lead
+[06:11] tracker. Give it a spreadsheet with your
+[06:13] leads in it.
+[06:15] Ask it to turn that into a working page
+[06:17] showing names, their status, and when
+[06:19] you need to follow up. Then ask it for a
+[06:22] chart showing how many are close to
+[06:24] converting.
+[06:25] Then ask it to add a follow up section.
+[06:28] Watch it build the whole thing file by
+[06:30] file and finish with something you can
+[06:33] actually open and use.
+[06:35] That one task touches almost every
+[06:37] update I just walked you through. Files,
+[06:40] charts, multi-step work, file editing,
+[06:44] all working together on something a real
+[06:46] business would actually need.
+[06:49] And that's the bigger point here. This
+[06:51] isn't about chatting with AI anymore.
+[06:53] It's about handing AI a job and getting
+[06:56] something finished back. Now, where is
+[06:59] this heading next?
+[07:01] Right now, this is still early. The file
+[07:03] editing, the multi-step tasks, all of it
+[07:06] is brand new territory for tools like
+[07:09] Openbot. But the direction is obvious.
+[07:11] Tools are moving from answering
+[07:13] questions to finishing tasks. That shift
+[07:16] has been building for a while, and this
+[07:18] update is one more clear step in that
+[07:20] direction.
+[07:21] So what should you actually do with
+[07:23] this? If you're not technical at all,
+[07:25] start small. Give your AI coworker one
+[07:28] simple task, like organizing a document
+[07:31] or building a one-page report.
+[07:34] Get comfortable watching it work before
+[07:36] you hand it something bigger. If you run
+[07:38] a business, think about the repetitive
+[07:40] stuff eating your week. Reports,
+[07:43] follow-ups, simple pages you keep
+[07:45] rebuilding by hand.
+[07:47] That's exactly where a tool like this
+[07:49] saves you time. And if you're already
+[07:51] deep into AI tools, this is worth
+[07:54] testing properly. Give it a real file

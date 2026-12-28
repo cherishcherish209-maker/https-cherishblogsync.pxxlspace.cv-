@@ -1,0 +1,100 @@
+[04:04] speech index, Duplex 1 debuts at number
+[04:08] one overall. Live 1 climbs to number
+[04:11] three. On full duplex bench 1.5,
+[04:14] Duplex 1 scores 88.4%
+[04:17] on average. That test checks
+[04:19] interruptions, listening cues and
+[04:22] background chatter, and that is a new
+[04:24] leader.
+[04:25] Then there is Tau bench 3.0 voice. That
+[04:29] one tests task completion. Live 1 scores
+[04:32] 88%. That is up from 79.2%
+[04:37] and on Hume's real world voice EQ, both
+[04:40] models lead the leaderboard.
+[04:42] So these voices are not just smart, they
+[04:44] are good at emotion too. Now here is the
+[04:47] detail I promised. It is the boring one
+[04:50] that matters. Google added implicit
+[04:53] context caching. Cached input tokens get
+[04:55] a 95% discount. Why does that matter?
+[04:59] Because voice conversations repeat a lot
+[05:01] of the same information. So if you build
+[05:04] a voice agent, that discount is a big
+[05:07] deal. Most people skip over this. Don't.
+[05:10] Google also launched a new test called
+[05:12] Live AV bench. It tests real-time audio
+[05:16] and video conversations. It checks turn
+[05:19] taking and interruption handling while
+[05:21] live video is streaming. Why do I care?
+[05:24] Because real life is not text. Support
+[05:27] calls, coaching and accessibility all
+[05:30] use voice and video.
+[05:32] So this is the direction everything is
+[05:34] going. Now, how do you try it? It is
+[05:36] easy. Go to Google AI Studio, open the
+[05:39] live page, pick Gemini Live Duplex 1 or
+[05:43] Gemini Live 1. Then give it camera or
+[05:46] screen access. That's it. If you are a
+[05:49] developer, there is a live API and a
+[05:51] full duplex guide in the docs. There is
+[05:54] also a WebRTC starter on GitHub called
+[05:57] Gemini Live API examples. I'll put the
+[06:00] links in the description. Okay, now the
+[06:02] fun part. How do you use this to a
+[06:05] business? Let me give you some real
+[06:07] examples for the AI profit boardroom.
+[06:10] Example one, use Duplex one as a
+[06:12] practice partner. Open it, share your
+[06:15] screen, and say this. You are a
+[06:17] skeptical business owner. I'm going to
+[06:19] explain the AI profit boardroom to you.
+[06:22] Interrupt me if I say anything confusing
+[06:25] and tell me when something does not make
+[06:27] sense.
+[06:28] Now you get live feedback on your pitch.
+[06:30] It will catch the unclear parts. Then
+[06:32] you fix your message before anyone else
+[06:35] hears it. Example two, use Duplex one
+[06:38] for your content.
+[06:39] Share your screen with a landing page
+[06:41] draft. Then say, look at this landing
+[06:44] page for the AI profit boardroom. Talk
+[06:47] me through what is confusing. Tell me
+[06:49] what to change so more people understand
+[06:51] the value of AI automation. You get a
+[06:54] second set of eyes out loud in real
+[06:57] time. Example three, use Live one for a
+[07:00] multilingual helper. Here is a prompt.
+[07:03] You are a friendly guide for the AI
+[07:05] profit boardroom. Answer questions about
+[07:08] our AI automation community. Explain how
+[07:11] it helps people save time with AI tools.
+[07:14] Switch to the language the visitor
+[07:15] speaks. Since Live one supports over 70
+[07:18] languages, you can help people in their
+[07:21] own language. That is how you reach more
+[07:23] people with more leads and more traffic.
+[07:26] Example four, use the multi-step tool
+[07:29] calling. Tell it, help a new visitor
+[07:32] learn about the AI profit boardroom. Ask
+[07:35] what they want to automate. Then find
+[07:37] the right training and share it. It can
+[07:39] handle steps in a row. That is what an
+[07:42] AI helper should do. Now, let me be
+[07:44] honest with you. Duplex one is
+[07:47] experimental. It is English first, so it
+[07:50] won't be perfect. You may hit bugs, but
+[07:53] I would still try it because this is
+[07:55] where voice AI is going. It does not
+[07:58] wait for you to finish, and that changes
+[08:00] everything.
+[08:02] Okay, so let's recap. Google launched
+[08:04] two new models. Gemini Live Duplex one
+[08:08] sees, listens, and talks at once. Gemini
+[08:11] Live one is ready for real products with
+[08:14] over 70 languages. Both have big
+[08:17] benchmark wins. So go test them today.
+[08:20] Then tell me in the comments, did Duplex
+[08:22] one talk over you? I want to know.
+[08:24] Julian Goldie reads every comment. Now,
+[08:27] if you want to save time and automate

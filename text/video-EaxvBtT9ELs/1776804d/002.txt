@@ -1,0 +1,100 @@
+[03:58] episode. You don't need to be technical
+[04:00] to start learning. The links are in the
+[04:02] comments and description. So watch three
+[04:05] things. First, the rooms. I asked for
+[04:08] six topics. Count them on each side. A
+[04:10] missing room means part of the request
+[04:12] got dropped.
+[04:13] Second, the space. Does it feel like a
+[04:15] place you can walk through or a flat
+[04:17] page with glowing boxes? This is where
+[04:20] 3D skill shows, and it's the area
+[04:22] Anthropic highlights for Opus.
+[04:24] Third, the clicks. Fully interactive is
+[04:27] a big promise. A button that glows but
+[04:29] does nothing doesn't count. And if you
+[04:31] see the word glass morphism and wonder
+[04:34] what it is, it's that frosted glass look
+[04:36] on panels. Round two. Create an exciting
+[04:40] 3D fighting game with unique characters,
+[04:43] special attacks, combos, and smooth
+[04:45] animations. This prompt is short. That's
+[04:48] on purpose. It leaves a lot of choices
+[04:50] to the model. Who are the fighters? How
+[04:52] do they move? What happens when a hit
+[04:54] lands? So don't judge it by the title
+[04:56] screen. Watch the fight. Do the
+[04:59] characters really feel different or are
+[05:01] they the same body in a new color?
+[05:03] Do the combos work when you press the
+[05:05] keys in a row? Do the punches connect or
+[05:08] pass through thin air? A game is many
+[05:11] systems working together. Movement,
+[05:13] hits, health, animation, and camera. If
+[05:16] one breaks, you feel it right away.
+[05:19] Round three. Create a 3D casino style
+[05:22] arcade game with colorful visuals and
+[05:24] interactive mini games. This one is just
+[05:27] for play. It's about color, variety, and
+[05:30] feel. Look for how many mini games each
+[05:32] side builds and whether every one of
+[05:34] them actually plays. Look at the rules,
+[05:36] too. When you win a round, does the
+[05:38] score change the way it should? Can you
+[05:40] get back to the main floor and pick
+[05:42] another game? One great mini game can
+[05:44] beat four broken ones. So why does this
+[05:47] matter? Because habit says to grab the
+[05:49] biggest model for everything. That's a
+[05:51] waste. Sonnet 5.6 is lighter on your
+[05:55] usage, so your limit goes further. If it
+[05:57] does the job well, that leaves more room
+[05:59] for the hard stuff. But going small on
+[06:01] everything is is mistake, too.
+[06:04] A long, messy, many-step job is where
+[06:07] you want the extra depth of Opus. Fixing
+[06:09] a weak first build can take longer than
+[06:12] using the stronger model from the start.
+[06:14] So, who wins? For me, nobody. I don't
+[06:17] think there's one winner here. They're
+[06:18] both strong on their own. You just need
+[06:20] to choose the right model for your work.
+[06:23] Here's my simple rule. If it's a task
+[06:25] you do every day, start with Sonnet 5.6.
+[06:28] If it's big, visual, or has many moving
+[06:31] parts, go to Opus 5.6. Who needs this?
+[06:35] If you write reports, check documents,
+[06:37] or clean up spreadsheets, Sonnet is your
+[06:40] friend. If you build websites, tools,
+[06:42] games, or 3D designs, give Opus a proper
+[06:45] go. And if you run a small business and
+[06:48] do a bit of everything, learn both.
+[06:50] You'll switch between them more than you
+[06:51] think.
+[06:52] Now, the two tips. Tip one, start on
+[06:55] medium effort. That's where Anthropic's
+[06:57] guides for developers say to begin with
+[06:59] both. In the app, you'll also see one
+[07:02] level marked as the default. Only turn
+[07:04] it up if the answer isn't good enough.
+[07:06] Max isn't always better. It can use far
+[07:08] more of your limit without giving you a
+[07:10] better result. And low has a catch. The
+[07:13] model checks its own work less.
+[07:15] Tip two is the four words I promised.
+[07:17] When Opus 5.6 is making something
+[07:20] visual, add this to your request. Make
+[07:23] visuals look better.
+[07:25] Anthropic says Opus keeps designs simple
+[07:27] unless you ask for more, and that this
+[07:29] line improved most visuals in their
+[07:31] testing. The trade is that it takes a
+[07:33] lot longer and uses more of your limit.
+[07:36] So, save it for the builds that people
+[07:38] will see. There's a window right now
+[07:40] where most business owners haven't
+[07:42] figured this out yet, and that window
+[07:44] won't stay open forever.
+[07:46] Inside the AI Profit Boardroom, you can
+[07:48] get ahead on learning Claude. There are
+[07:50] daily tutorials, so you can learn one

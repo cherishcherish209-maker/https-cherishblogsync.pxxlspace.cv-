@@ -1,0 +1,100 @@
+[07:49] business with its own arm of the galaxy.
+[07:52] They've got a client called Wick and
+[07:54] Wander who sells travel candles in
+[07:56] little tins.
+[07:57] After the last call, somebody typed up
+[07:59] the notes. The client wants every scent
+[08:02] shown as a place you can visit. They
+[08:04] like jokes about lost luggage and they
+[08:06] hate the word cozy. So, AntiGravity
+[08:09] built four paper islands floating in
+[08:11] space. There's a pine cabin with smoke
+[08:14] coming out of the chimney. There's an
+[08:16] orange grove and rain falling on old
+[08:18] stone.
+[08:19] And the biggest one with the golden ring
+[08:21] around it is the library because the
+[08:23] notes say that's the one everybody asks
+[08:25] about. Look at the headline, too. Go
+[08:28] somewhere even if your suitcase didn't.
+[08:31] There's your lost luggage joke. Imagine
+[08:33] opening a pitch with that. Your client
+[08:35] would feel like you'd been listening,
+[08:37] and you had. The same call notes made
+[08:39] the carousel as well.
+[08:41] AntiGravity painted these pictures with
+[08:43] Google's own image model. Every scene
+[08:46] comes from one paper world, so it looks
+[08:48] like a campaign and not seven random
+[08:50] posts.
+[08:51] And it kept the word short because the
+[08:53] client asked for that twice. Then
+[08:56] there's the part that most agencies
+[08:57] struggle with, which is getting a yes.
+[09:00] One note says, clients always forget
+[09:03] three things, what they approved, what
+[09:05] we're still waiting for, and when it
+[09:07] goes out. So, AntiGravity built a board
+[09:10] where those three never leave the
+[09:12] screen.
+[09:12] Monday to Friday, five folded pieces of
+[09:15] paper. Click one and it opens with the
+[09:18] real post inside. Press yes and a paper
+[09:21] comet flies over and stamps it. Press no
+[09:24] and you have to write one sentence about
+[09:26] why. Then flip to our view and that
+[09:29] sentence has already become a job. So,
+[09:31] that's one conversation, a few honest
+[09:34] notes, and a whole week of work to show
+[09:36] for it. Everything you've seen so far
+[09:38] happened in one room. So, let's step
+[09:41] outside and see the building. This is
+[09:43] the Agent OS and it runs on your own
+[09:46] computer.
+[09:47] It's one place for all of your AI tools,
+[09:50] so you're not living in 20 tabs. Mission
+[09:53] Control is the front door. You can ask
+[09:55] for something right here or jump to any
+[09:58] room from the menu.
+[09:59] Next door is Bloom and it might be the
+[10:02] happiest room in the house. It's a
+[10:03] greenhouse with five little robot
+[10:06] gardeners. You plant one idea and each
+[10:08] of them grows something different from
+[10:10] it. A web page, a short, a carousel, and
+[10:13] a set of ads, and a mini app. This room
+[10:16] runs on Claude Opus 5.6 because the
+[10:19] agent OS isn't loyal to one AI.
+[10:22] You pick the right one for the job.
+[10:24] Let's take the stairs to the memory
+[10:26] floor because Obsidian has more than one
+[10:28] room here. This is the memory forge.
+[10:31] Notes go in on one side and working apps
+[10:34] come out on the other. A note about
+[10:36] better product pages became the store
+[10:38] page doctor, which gives your page an
+[10:40] eight-step checkup.
+[10:42] A note full of title ideas became the
+[10:44] hook lab. The web design notes became a
+[10:47] brand kit studio, and 47 words about
+[10:50] writing voice became a tool that turns
+[10:52] one idea into five posts. They weren't
+[10:55] even built by the same AI. Claude Code
+[10:58] made two, Codex made one, and Open Code
+[11:01] made the last one for free. Across the
+[11:03] landing is the Obsidian agent OS.
+[11:06] Look at this one. It's called the memory
+[11:08] relay. Claude finishes a job and writes
+[11:11] a handover note. Then the next agent
+[11:13] picks up that note and carries on. It's
+[11:15] how you stop being the person who
+[11:17] explains everything twice.
+[11:19] And this is the vault forge. Pick a
+[11:22] client folder and the agent only reads
+[11:24] the notes in that folder. A member asked
+[11:27] how to keep one company's notes away
+[11:29] from the others, and this is a simple
+[11:31] way to do it. One folder each and you
+[11:33] choose which one is open. Now the
+[11:35] anti-gravity floor. This is its own room
+[11:39] with a chat box and a menu for the

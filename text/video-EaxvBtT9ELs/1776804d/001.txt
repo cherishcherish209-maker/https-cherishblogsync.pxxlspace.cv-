@@ -1,0 +1,100 @@
+【来源：官方自动字幕（EaxvBtT9ELs.en-orig.json3），第1次尝试成功】
+[00:00] Claude Opus 3.5 versus Sonnet 3.5. Who
+[00:04] wins? Is the bigger AI always the one
+[00:07] you want? Most people answer that before
+[00:10] they look. I put two new Claude models
+[00:12] on one screen.
+[00:13] Same words, same second, three times. So
+[00:17] don't pick a side yet. Today, it's
+[00:19] Claude Opus 3.5 against Claude Sonnet
+[00:23] 3.5.
+[00:24] I'll show you my three prompts and who I
+[00:26] think wins. Stick around because one of
+[00:29] my tips is just four words. Let's start
+[00:32] with the basics. Anthropic makes Claude.
+[00:35] This week, they released two new models
+[00:37] at once. Opus 3.5 is the big one. It's
+[00:41] built for the hardest work. Think tricky
+[00:43] code, deep research, design, and long
+[00:46] jobs with lots of steps.
+[00:49] Sonnet 3.5 is the everyday one. It's
+[00:52] built for the work you do again and
+[00:54] again. Reports, reviews, bug fixes,
+[00:57] spreadsheets, and daily chat. The big
+[01:00] upgrade for Opus 3.5 is seeing and
+[01:03] building in 3D. Anthropic says it's much
+[01:06] better at understanding pictures,
+[01:08] shapes, and space. In one of their
+[01:10] examples, they had it build an animated
+[01:12] bridge scene in a 3D program called
+[01:14] Blender using only a mouse and keyboard.
+[01:17] In another, a software engineer says it
+[01:19] helped him create a 3D demo of his
+[01:22] company's office that feels like you're
+[01:24] really there.
+[01:25] Sonnet 3.5 shines at careful work on
+[01:28] lots of material. One outside tester
+[01:30] gave it 540 pages of company documents
+[01:34] with mistakes hidden inside on purpose.
+[01:37] Sonnet 3.5 found 94% of them. The last
+[01:41] Sonnet found 65%.
+[01:43] Okay, before the screen, here's who can
+[01:45] use what.
+[01:46] Sonnet 3.5 is now the default model on
+[01:49] the free Claude plan, so you can try it
+[01:51] today. Opus 3.5 is on the paid plans.
+[01:55] Both of them think before they answer,
+[01:57] and that's always switched on.
+[01:58] What you can is called effort. Effort is
+[02:02] how hard the model works on your
+[02:04] request. Low is quicker and lighter.
+[02:06] Higher levels think more and use up more
+[02:09] of your limit.
+[02:10] Depending on your model and plan, the
+[02:12] levels can go from low all the way up to
+[02:14] max. For a fair test, set both the same
+[02:17] way. On my split screen, Sonnet 5.6 is
+[02:20] on the left and Opus 5.6 is on the
+[02:23] right.
+[02:23] Both get each prompt at the same time.
+[02:26] Round one. Here's the prompt, word for
+[02:28] word. Build a futuristic 3D headquarters
+[02:31] for AI Profit boardroom. Create an
+[02:34] immersive virtual environment with a
+[02:36] central AI command center, interactive
+[02:38] rooms, floating dashboards, animated AI
+[02:41] assistants, and futuristic architecture.
+[02:44] Include rooms for AI tools, automation,
+[02:47] business growth, coding, content
+[02:49] creation, and learning. Make it feel
+[02:51] like exploring a premium 3D video game.
+[02:54] Use a cinematic dark theme, glass
+[02:56] morphism, neon lighting, smooth
+[02:59] animations, and fully interactive
+[03:01] elements. That's a lot to ask in one go.
+[03:04] Quick pause before I show you the next
+[03:05] part. We've got a 30-day Claude roadmap
+[03:08] inside the AI Profit boardroom. It's
+[03:10] there so you know what to learn first,
+[03:13] what to practice next, and how to turn
+[03:15] Claude into part of your normal
+[03:17] workflow.
+[03:17] You also get four coaching calls every
+[03:20] week. So if Opus or Sonnet gives you
+[03:22] something odd or you're not sure which
+[03:24] one fits a task, you can bring it to a
+[03:26] call and get unstuck. Link in the
+[03:29] description or go to
+[03:30] aiprofitboardroom.com.
+[03:32] And if you want a free place to start,
+[03:34] join the AI Success Lab. It's our free
+[03:37] community for learning how to use AI in
+[03:40] real work.
+[03:41] Inside, you'll find SOPs, which are
+[03:43] simple step-by-step instructions and
+[03:45] over 100 AI use cases. So if you're not
+[03:49] sure what to try Opus or Sonnet on
+[03:51] first, that's a good place to get ideas.
+[03:53] You can see how a task is done, then
+[03:55] practice it with your own work. You'll
+[03:57] also get the video notes from this

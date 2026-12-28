@@ -1,0 +1,100 @@
+[03:46] you're really close. Think of it like a
+[03:48] fuel gauge. You're not driving blind
+[03:50] anymore. You know exactly where you
+[03:52] stand before you run out.
+[03:55] Why does this matter for anyone using AI
+[03:57] tools day to day? Because the biggest
+[04:00] fear people have with automation is
+[04:02] losing control of it. This fixes part of
+[04:05] that. You can see your usage building up
+[04:07] in real time instead of finding out
+[04:10] later. Now, here's a bigger one. The
+[04:12] command codex exec JSON just became way
+[04:16] more useful. Let me explain it simply.
+[04:19] This command lets codex run tasks
+[04:21] automatically without you sitting there
+[04:24] watching it. The update means it now
+[04:26] reports way more detail about what's
+[04:28] actually happening while it works. It
+[04:30] shows when a tool gets used. It shows
+[04:33] when the system checks in for approval.
+[04:35] It shows when a smaller helper task runs
+[04:37] inside the bigger one, and it separates
+[04:40] warnings from real errors so you're not
+[04:42] confused about what's actually broken.
+[04:45] Think of it like a security camera for
+[04:47] your automation. Before, you just saw
+[04:50] the final result. Now, you can see the
+[04:52] whole trail step by step of what
+[04:55] happened to get there. Outside of the
+[04:57] big six, there's a batch of quieter
+[05:00] fixes that actually matter a lot if you
+[05:02] use this daily. Permissions now carry
+[05:04] over properly when you switch, resume,
+[05:07] or fork a conversation, so you're not
+[05:09] accidentally giving access you didn't
+[05:11] mean to give.
+[05:12] If a task is running and your
+[05:14] permissions can't be confirmed in time,
+[05:16] Codex now holds the request instead of
+[05:19] guessing. Resuming or forking a task now
+[05:22] keeps your model and settings exactly as
+[05:25] they were.
+[05:26] And on the cleanup side, local processes
+[05:28] shut down properly now instead of
+[05:30] lingering in the background. None of
+[05:32] these make headlines. All of them make
+[05:35] the tool more reliable. Step back from
+[05:37] all of it for a second, and here's the
+[05:39] real story. Codex isn't just answering
+[05:42] questions anymore. It's holding a goal.
+[05:45] It's working through it. It's letting
+[05:47] you guide it mid-task. It's reporting
+[05:49] what it did, and it's warning you before
+[05:52] you run into a limit. A year ago, most
+[05:55] of these tools could handle a single
+[05:58] small task before needing you again. Now
+[06:00] we're looking at a tool that can carry a
+[06:02] full objective and keep moving on its
+[06:05] with you checking in and adjusting
+[06:07] instead of micromanaging every step. And
+[06:10] look, I get the skepticism. Some of you
+[06:13] are thinking, this sounds great in
+[06:15] theory, but it'll still mess things up
+[06:17] halfway through.
+[06:18] That's fair. No automation tool is
+[06:21] flawless, and you should still check its
+[06:23] work. But the direction here is clear.
+[06:25] Less babysitting, more guiding. So, what
+[06:29] should you actually do with this?
+[06:31] If you're a business owner, start small.
+[06:34] Pick one repetitive task in your
+[06:36] business, something simple like
+[06:38] organizing leads or building a basic
+[06:40] tracker, and try giving Codex one clear
+[06:43] goal instead of 10 small instructions.
+[06:46] If you manage a team, look at where your
+[06:48] people are stuck doing the same manual
+[06:50] steps over and over, and ask whether a
+[06:53] goal-based tool like this could carry
+[06:55] part of that load.
+[06:57] And if you're just getting into AI tools
+[06:59] in general, don't try to learn
+[07:01] everything at once. Pick one feature
+[07:03] from this update, like goal mode, and
+[07:06] just practice with that single thing
+[07:08] this week.
+[07:09] Here's the human part of this, because I
+[07:11] think it matters more than the tech.
+[07:13] Tools that can hold a goal and keep
+[07:15] working without you are going to change
+[07:18] how teams are built.
+[07:20] Some roles will shift. Some tasks will
+[07:22] disappear completely. And that's
+[07:25] uncomfortable to say out loud, but the
+[07:27] businesses and the people who learn to
+[07:29] guide these tools early are the ones
+[07:32] who'll be steering the change instead of
+[07:34] reacting to it after it's already
+[07:36] happened. There's a window right now
+[07:38] where most business owners haven't

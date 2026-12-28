@@ -1,0 +1,100 @@
+【来源：官方自动字幕（YZdcLLq68iA.en-orig.json3），第1次尝试成功】
+[00:00] Build me a glass greenhouse at night
+[00:02] full of glowing pots and let people walk
+[00:05] through it.
+[00:06] >> One glass greenhouse coming [music] up.
+[00:08] Dark outside, glowing inside, and nobody
+[00:10] has to water a thing.
+[00:12] >> And there it is. I said one sentence out
+[00:15] loud and Claude Opus 5.6 built a place
+[00:18] you can walk around in. That was level
+[00:20] three. There are three levels to Claude
+[00:23] Opus 5.6 and it's very easy to get stuck
+[00:26] on the first one.
+[00:27] Level one clears the boring admin off
+[00:30] your desk. Level two builds little tools
+[00:33] for your business just from you
+[00:34] describing them. And level three is a
+[00:36] whole agent operating system with a
+[00:39] Jarvis you can talk to and a team of
+[00:41] agents working behind it.
+[00:42] I'm going to take you up all three with
+[00:44] real jobs so you'll know which level
+[00:46] you're on and what to do next. Stay
+[00:49] until the end of level three because
+[00:51] there's one habit in there that keeps
+[00:53] you in charge of all of it.
+[00:55] Here's what you're working with. Opus
+[00:57] 5.6 came out on the 21st of December and
+[01:00] it's the bigger of two new Claude
+[01:02] models. Anthropic says it checks its own
+[01:05] work more and it's much stronger at
+[01:07] building things you can see.
+[01:09] You'll find it on the pro plan and
+[01:11] above. To put it to work, I made up two
+[01:14] businesses. Glowroot is an online shop.
+[01:17] It sells a plant pot that waters itself,
+[01:19] glows green when the plant is happy, and
+[01:22] turns amber when the tank needs a top
+[01:24] up.
+[01:24] Kitenko is a small marketing agency and
+[01:27] this is Miko, their paper fox. So the
+[01:30] names and messages you'll see are demo
+[01:32] data, but the work Claude did with them
+[01:35] is real.
+[01:36] And the levels go like this. At level
+[01:38] one, you hand over a mess and get an
+[01:40] answer. At level two, you describe a
+[01:43] tool and get to keep it. At level three,
+[01:46] you talk to one place and the whole
+[01:48] office moves.
+[01:49] Level one, day-to-day admin. This is a
+[01:53] Monday morning note. It was typed on a
+[01:55] phone and it's all out of order. There's
+[01:57] a photo day, a newsletter written, a
+[02:00] broken pot that's somebody's present,
+[02:03] cork stands running low, and mum's
+[02:05] birthday. I gave it to Opus 5.6 and
+[02:08] asked for one clear week.
+[02:10] Here's what came back. Every job sits on
+[02:13] the day it's really due. Along the top
+[02:16] are the three that go wrong first.
+[02:18] Approve the four posts before half past
+[02:20] 10 or nothing goes out this week.
+[02:23] Reorder the cork stands today because
+[02:25] they take six days and you'd run out on
+[02:27] Sunday. And reply to the hotel buyer by
+[02:30] Tuesday lunch. Click any job and it
+[02:33] shows you the line in the note that it
+[02:35] came from.
+[02:36] Then it warned me about something I
+[02:38] hadn't spotted. The hotel buyer wants
+[02:40] photos by Tuesday and the photo day is
+[02:43] Thursday. You want to hear that on
+[02:45] Monday morning while there's still time
+[02:47] to fix it.
+[02:48] Want all three levels in your own
+[02:50] business? Inside the AI Profit
+[02:52] boardroom, you get the Jarvis system,
+[02:54] the agents, the skills, every prompt,
+[02:56] the automation template, training, and a
+[02:59] 30-day roadmap. Search code AIPB 183 to
+[03:03] find it. There are coaching calls, over
+[03:05] 3,900 members to help you, and you'll
+[03:08] learn to make videos like this.
+[03:10] The link is in the comments and
+[03:11] description, or go to
+[03:13] aiprofitboardroom.com.
+[03:15] Next job, the call you just came off.
+[03:18] This one ran for 26 minutes with three
+[03:21] people talking over each other.
+[03:23] Somewhere in the middle, the launch date
+[03:25] moved, a post got dropped, and everybody
+[03:27] promised something. Opus 5.6 turned the
+[03:30] transcript into one page, seven
+[03:33] decisions and what changed in each one.
+[03:35] The ninth is crossed out and the 13th is
+[03:38] in. Here's why I'd trust it with a real
+[03:41] client. Click a decision and the exact
+[03:43] words light up in the transcript. So
+[03:45] when somebody says, I never agreed to

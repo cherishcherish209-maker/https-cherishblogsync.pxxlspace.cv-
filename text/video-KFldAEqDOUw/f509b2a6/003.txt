@@ -1,0 +1,100 @@
+[07:07] And I don't know where that's going, but
+[07:09] I think it's going to go to a really
+[07:10] strange place. And I don't mean to be
+[07:12] fearful here. I just think it's going to
+[07:13] be like a a big period of adaptation.
+[07:16] And there'll probably be solutions that
+[07:18] come along that fix it.
+[07:21] But where else would it go? It's not
+[07:23] like you're going to hire more people
+[07:25] unless they're extremely talented. And
+[07:26] if they're extremely talented, most of
+[07:29] the time they're not going to work for
+[07:30] you.
+[07:31] They're going to work with you because
+[07:32] otherwise they can just they're talented
+[07:34] enough to start their own business, if
+[07:35] that makes sense.
+[07:38] So that was that was something else I
+[07:40] was thinking about. And what else have I
+[07:41] got in my notes here as well? So
+[07:45] one thing that I will say as well is
+[07:50] that I've been using systems to to keep
+[07:54] particularly Opus 5.6 because it forgets
+[07:56] a lot of stuff, but Astra Astra 6.3 does
+[07:59] the same thing.
+[08:00] [gasps]
+[08:02] I basically keep like these super
+[08:04] prompts that I refine every single day.
+[08:07] And the I do that is because I find like
+[08:10] Opus 5.6 for example, amazing system,
+[08:13] amazing process, right? Creates awesome
+[08:15] stuff.
+[08:16] But at the same time, it forgets those
+[08:18] little details that actually make the
+[08:20] thing you're creating good. And if it's
+[08:22] coding out for like six or 12 hours, it
+[08:24] needs to be moving in the right
+[08:26] direction.
+[08:27] And so if you are not directing Claude
+[08:29] in the right direction, it will sort of
+[08:31] make up its own and quite often it just
+[08:33] it goes over there and it goes in the
+[08:34] bushes and it it doesn't do everything
+[08:36] that you want it to do.
+[08:37] And so I would definitely recommend that
+[08:41] if you have a lot of ongoing reports or
+[08:44] a lot of ongoing systems you're
+[08:46] maintaining every single day. So for me,
+[08:48] for example, it's like, okay, I've got
+[08:49] to create a new offer. I've got to come
+[08:52] up with the email copy. I've got to
+[08:53] write copy for our social media posts or
+[08:56] I've got to get Claude today anyway,
+[08:57] right? I've got to create loads of
+[08:59] Instagram content, videos, etc.
+[09:01] Right? If I've got to create all that
+[09:03] stuff, there's no point me like
+[09:07] I I think number one, if you have a
+[09:08] scheduled task, you're not going to be
+[09:09] able to quality control it properly.
+[09:11] And also if you do it all manually,
+[09:14] that's going to be super stressful.
+[09:15] You're just going to be managing loads
+[09:16] of conversations in a very inefficient
+[09:18] way. And so if you can create a big,
+[09:22] like just in a Google Doc this way, have
+[09:24] a big like three page or four page super
+[09:27] prompt.
+[09:28] Every time Claude makes a mistake, I
+[09:30] tell it to update a skill so it never
+[09:32] makes that mistake, but I also adapt the
+[09:34] prompt inside that big Google Doc. And
+[09:37] then every single day it gets better, it
+[09:38] gets better, it gets faster, it gets
+[09:39] more efficient. I cut out all the stuff
+[09:41] that's wasting tokens as well. It's a
+[09:42] big thing. So that by the end of the
+[09:44] week, I can max out what I'm doing. I
+[09:46] can max out all the agents I have. I can
+[09:48] max out my usage limits in an efficient
+[09:50] way that actually gets better outputs.
+[09:53] But at the same time, the cool thing
+[09:55] about that is it's moving in the right
+[09:56] direction and I fill out all the gaps.
+[09:59] So if it's like, okay, it makes this
+[10:01] mistake every time, boom, we're going to
+[10:02] fix that gap and just change the super
+[10:04] prompt so it never makes that mistake
+[10:06] again.
+[10:07] If that makes sense, we are going on a
+[10:08] crazy tangent. So that's of the stuff
+[10:11] that I'm working on. Um the other thing
+[10:13] that I would say here is like, you know,
+[10:15] this time of year, if you are changing
+[10:17] environments, if you're going back to
+[10:18] your family, if you're if you're
+[10:19] traveling around, if you're doing new
+[10:20] stuff, etc., it's very easy to get
+[10:22] distracted.
+[10:23] And if you are like spinning loads of

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（KFldAEqDOUw.en-orig.json3），第1次尝试成功】
+[00:02] Number one, happy Christmas, people.
+[00:04] We're going to one take Drake it today.
+[00:06] And what we've got today is a special
+[00:09] guest for the podcast. As you can see,
+[00:11] he's ready to answer a few questions
+[00:12] about AI, aren't you, mate?
+[00:14] Claude, Maxin,
+[00:16] Lica. I won't say it. So, anyway, let's
+[00:21] talk about what's going on right now.
+[00:24] And one of the things that I'm super
+[00:26] bullish on that I would say is is
+[00:28] absolutely massive right now,
+[00:29] particularly when you've got two super
+[00:31] strong models out that are like
+[00:34] absolutely amazing, but take ages to
+[00:36] create anything amazing. [gasps] So, I
+[00:38] have Opus 5.6 opened up inside Claude.
+[00:42] Then I have GPT 6.3 Astra, and they're
+[00:46] kind of like coding outside by side
+[00:47] building out different stuff.
+[00:49] And then one thing that I've set up
+[00:50] recently and I would recommend this to
+[00:53] anyone is I basically have, I have a Mac
+[00:56] Mini and a Mac Studio, and I basically
+[00:58] have a portal online where I can sign
+[01:00] into those, and they're actually in a a
+[01:02] totally different country than I
+[01:05] normally live in. So, right now I'm back
+[01:06] in in the UK. And the great thing about
+[01:09] that is that you can basically have like
+[01:12] four different agents, four different
+[01:14] coding sessions operating pretty much
+[01:17] 24/7, and you can kind of like move in
+[01:20] and out of them, which brings me to what
+[01:22] I think is like it's a ridiculous skill
+[01:25] to have.
+[01:27] It's something that a year ago I
+[01:28] wouldn't have, you know, recommended to
+[01:30] anyone. But I would say one of the
+[01:32] number one skills that you can have
+[01:34] right now is literally spinning plates.
+[01:38] [gasps] So, for example, if you look at
+[01:40] AI agents, like one thing that I've
+[01:42] found, and you probably found the same,
+[01:43] he's out enough. He's he's off now. Uh,
+[01:46] one thing that I've found is basically
+[01:49] like the ability to switch between going
+[01:53] from one conversation to the next one,
+[01:55] to another project, to another project.
+[01:58] It Number one, it takes a lot of
+[02:01] Number two, it's very hard for your
+[02:02] brain to process. I actually feel like
+[02:03] it's a muscle where, like, the first few
+[02:05] times I did it, not that great. Over a
+[02:07] few months, I get better and better. Now
+[02:09] I'm at the point where I can like I can
+[02:11] have a play it over here, then I'm
+[02:13] moving Claude over here. I've got like
+[02:15] five different sessions over on this
+[02:17] Claude code session. My point here is
+[02:19] like the
+[02:21] it's almost like work right now
+[02:27] isn't about deep work. It's about the
+[02:29] ability to max out your agents and what
+[02:33] they're doing across multiple things. So
+[02:35] like, for example, I'll have I'll have
+[02:36] multiple different conversations that
+[02:38] are creating different uh I have I'll
+[02:42] have multiple conversations that are
+[02:44] creating like, for example, some videos.
+[02:45] Then I'll have like 6.3 Astra and
+[02:47] that'll be creating some carousels for
+[02:49] Instagram, maybe like 10 at a time. And
+[02:51] then I'm like QCing it, telling it it's
+[02:53] not good enough, coming back in 30
+[02:54] minutes, working on something else, then
+[02:56] moving over here and doing something
+[02:57] else. And so it's almost like shiny
+[03:00] object syndrome
+[03:02] or like the ability to fragment your
+[03:04] attention across everything and still
+[03:06] keep it organized works really well
+[03:08] right now. And one thing that I it kind
+[03:10] of reminds me of is [gasps] like back in
+[03:14] the day, and I say back in the day,
+[03:15] probably about two or three years ago, I
+[03:17] hired I hired like literally about 15 or
+[03:19] 20 different VAs and an amazing SOP that
+[03:22] they worked through, and they would just
+[03:24] create content on like multiple
+[03:25] different websites that we owned with
+[03:27] ChatGPT.
+[03:28] And so it was a similar sort of
+[03:28] conversation, except like instead of
+[03:28] talking to VAs and having like multiple
+[03:28] Upwork conversations where I'm like,
+[03:28] hey, this isn't good enough, this needs
+[03:29] to improve.
+[03:39] Okay, get this published, add a few more

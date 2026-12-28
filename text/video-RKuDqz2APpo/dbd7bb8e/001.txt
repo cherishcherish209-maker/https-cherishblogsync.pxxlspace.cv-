@@ -1,0 +1,100 @@
+【来源：官方自动字幕（RKuDqz2APpo.en-orig.json3），第1次尝试成功】
+[00:00] Google Anti-Gravity just opened my
+[00:02] Obsidian notes, and this is what it
+[00:04] built. A jellyfish lamp you can wake up
+[00:07] under the sea. Four little paper worlds,
+[00:10] one for every candle in a shop. A desk
+[00:12] where customer messages float in like
+[00:14] bottles. Even a launch film, and nobody
+[00:17] touched a camera. All of it started
+[00:20] here, in the memory galaxy, where every
+[00:22] star is one note. When Anti-Gravity
+[00:25] needs something, it lifts the note right
+[00:27] out of the sky. Obsidian is free.
+[00:29] Anti-Gravity has a free plan, and they
+[00:32] both live inside one agent OS.
+[00:34] By the end, you'll know how to give
+[00:36] Anti-Gravity a memory of your business,
+[00:38] so what it builds looks like yours. And
+[00:41] I'll change one single line in one note,
+[00:43] and you'll see a whole ocean change
+[00:45] color because of it. Then we'll walk
+[00:47] through the rest of the agent OS floor
+[00:49] by floor. Come on in. First, a quick
+[00:52] experiment. Tide Light is a made-up
+[00:54] online store, and it sells one thing, a
+[00:57] lamp shaped like a jellyfish.
+[00:59] I asked Anti-Gravity for a launch page,
+[01:01] and I gave it nothing else. This is what
+[01:04] came back. It's gorgeous. There's just
+[01:07] one problem. That isn't the lamp. It put
+[01:10] three jellyfish inside a big glass tube.
+[01:13] It made up five light settings, and it
+[01:15] wrote about a product nobody sells. You
+[01:18] can't blame it because it had never met
+[01:19] the business.
+[01:21] Now, here's the same job with the
+[01:22] store's notes open. One glass dome, 11
+[01:26] threads of light, and a round oak base,
+[01:28] exactly like the notes say. Same AI, and
+[01:31] the only difference is what it was
+[01:33] allowed to read. So, if your AI pages
+[01:36] look lovely, but they could belong to
+[01:38] anybody, this is the missing piece. So,
+[01:41] where do those notes live? Obsidian is
+[01:43] an app for writing notes, and a vault is
+[01:46] simply a folder of them on your
+[01:48] computer.
+[01:49] Plain text files, which means any AI can
+[01:51] read them. This vault has 110 notes in
+[01:55] it, and it's all demo data, so you can
+[01:57] look as closely as you like.
+[01:59] Normally, you'd see a down the side or a
+[02:01] flat web of gray dots. One of our
+[02:04] members asked how to get past exactly
+[02:06] that. They said, mine is just a flat 2D
+[02:09] map.
+[02:10] So, here's the version with the lights
+[02:12] on. Each arm of the galaxy is a topic.
+[02:15] Each bright star is a note, and the thin
+[02:17] lines are the links between them. Click
+[02:19] an arm and you fly along it. Click a
+[02:22] star and the note opens, ready to read
+[02:24] or change. It's the same file Obsidian
+[02:27] uses, so when you save it here, it's
+[02:29] saved there too. That purple crystal in
+[02:32] the middle is Obsidian, holding it all
+[02:34] together. A busy arm is something you've
+[02:36] written lots about, and a quiet one is a
+[02:39] friendly nudge to write a bit more. And
+[02:41] at the bottom, there's one box and it
+[02:43] asks what we should build. Want this
+[02:45] galaxy over your own notes? It's inside
+[02:48] the AI Profit boardroom. You get the
+[02:50] agent OS, the agents, the skills, every
+[02:53] prompt from today, the automation
+[02:55] template, training, and a 30-day
+[02:57] roadmap. There are coaching calls, over
+[02:59] 3,900 members, and lessons on making
+[03:02] videos like this. Search code AIPB185.
+[03:06] The link is in the comments and
+[03:08] description or go to
+[03:09] aiprofitboardroom.com.
+[03:11] Now, let's watch it work. The job is the
+[03:14] winter launch page for Tidelight.
+[03:16] Anti-gravity gets the vault as a folder
+[03:19] and it chooses what to open. There goes
+[03:21] the first one, the colors, midnight
+[03:23] ocean, teal, and violet with one warm
+[03:26] coral.
+[03:27] Then how Tidelight talks, quiet and
+[03:30] kind, like the children are asleep. Then
+[03:32] the three tides and how the lamp works.
+[03:35] Then the questions shoppers keep asking.
+[03:38] Every card you see is a file it really
+[03:40] opened in the order it opened them. I
+[03:43] ran the first builds from the command
+[03:44] line into the same workspace, so this is
+[03:47] a replay of that run sped up. And when
+[03:50] it has what it needs, all that light
+[03:52] pours into the middle and the page

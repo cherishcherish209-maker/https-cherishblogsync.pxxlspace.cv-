@@ -1,0 +1,100 @@
+[03:59] everyday work alongside other people who
+[04:01] are learning
+[04:02] Now, back to GLM 5.4. A testing group
+[04:06] called Artificial Analysis runs its own
+[04:08] checks separate from Z.ai. On their main
+[04:11] score, GLM 5.3 got 32.
+[04:15] GLM 5.4 got 42. That's a real jump from
+[04:19] one version to the next, but 42 puts it
+[04:22] just below the middle of the group they
+[04:24] compare it with. It is not sitting at
+[04:26] the very top.
+[04:27] Another independent tester called AI
+[04:29] Code King ran it on their own test. It
+[04:32] came seventh out of 19 models, and it
+[04:35] was the best open weight model on that
+[04:37] list. So, it's a strong step up.
+[04:39] But treat that size claim as Z.ai's
+[04:42] claim for now. So, what is it actually
+[04:44] for? Z.ai built it for coding and for
+[04:47] something they call generalized coding.
+[04:49] That just [gasps] means using code to
+[04:51] make things that aren't normal software.
+[04:53] Think 3D models, think mechanical
+[04:56] designs, think games and visual effects.
+[04:59] You describe the thing, the model writes
+[05:01] code, and the code builds it. And
+[05:03] because it can see, you could share a
+[05:05] screenshot of an error and ask what went
+[05:07] wrong, or show it a sketch of an app and
+[05:09] ask for a first version. Whatever it
+[05:11] makes, check it. A confident answer can
+[05:14] still be wrong. Now, how do you get it?
+[05:17] The easy way is to skip the download.
+[05:19] You can use GLM 5.4 through Z.ai's own
+[05:23] chat. There's also their coding plan and
+[05:26] an API, which is a way to plug the model
+[05:28] into your own tools. The other way is to
+[05:31] run it yourself. And this is where I
+[05:32] need to be really straight with you. The
+[05:34] download is about 780 gigabytes. To run
+[05:38] it, you need powerful data center chips.
+[05:40] Your laptop will not do it. A gaming
+[05:43] computer won't either.
+[05:44] If your tech team has that hardware,
+[05:46] Z.ai lists four tools for serving it, SG
+[05:50] Lang, VLLM, Token Speed, and
+[05:53] Transformers. And read the license.
+[05:55] There's an extra rule for very large
+[05:57] companies that sell access to models.
+[05:59] Okay, remember that catch I promised?
+[06:01] It's the waiting. This model always
+[06:04] thinks before it answers. You can't
+[06:06] switch the thinking off. You can set it
+[06:08] to low, high, or max, and max is the
+[06:11] default. Z.ai
+[06:13] says themselves that it can get stuck
+[06:15] thinking in very long loops.
+[06:17] That AI code king test showed it too. At
+[06:20] max, the whole test took GLM 5.4 431
+[06:25] minutes. Gemini 4 Neon did it in 109.
+[06:29] That's about four times as long. So
+[06:31] here's what I do. Start on low for small
+[06:34] jobs like fixing a sentence or
+[06:36] explaining an error. Move up to high
+[06:38] when the job has a few steps.
+[06:40] Save max for the hard problems where
+[06:42] you're happy to wait. Break big jobs
+[06:44] into small ones. Ask for a plan first
+[06:47] and read it and test it on your own
+[06:50] work. Give it a task you do every week,
+[06:52] then compare it with your usual model.
+[06:54] That will tell you more than any score.
+[06:57] And before you go, there's a window
+[06:58] right now where most business owners
+[07:00] haven't figured this out yet, and that
+[07:02] window won't stay open forever. So use
+[07:05] it to learn. Inside the AI Profit
+[07:07] boardroom, daily tutorials help you keep
+[07:09] up with updates like this one. Four
+[07:11] weekly coaching calls let you ask about
+[07:13] your own setup.
+[07:15] The prompt library gives you starting
+[07:16] prompts to copy and adjust so you're not
+[07:19] staring at a blank box. And the member
+[07:21] map shows you where other members are so
+[07:23] you can find people to learn alongside.
+[07:25] Link in the description or go to
+[07:27] aiprofitboardroom.com.
+[07:29] If you want the full process, the SOPs,
+[07:32] and over 100 AI use cases like this one,
+[07:35] join the AI Success Lab. It's our free
+[07:37] community. Links in the comments and
+[07:39] description. You'll get all the video
+[07:41] notes from this episode so you can go
+[07:43] back over open weights, the loop, and
+[07:46] the thinking levels without rewinding.
+[07:48] It's a place to learn how to use AI in
+[07:50] your everyday work alongside other
+[07:52] people who are learning too. It's free
+[07:54] to join, so grab the notes, try one idea

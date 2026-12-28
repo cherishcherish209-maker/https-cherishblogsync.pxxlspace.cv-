@@ -1,0 +1,96 @@
+[19:04] stuck in your head.
+[19:05] If you build software, keep a running
+[19:08] note of what customers ask for in their
+[19:10] own words. Then ask, what came up most
+[19:12] this month? That's your roadmap and you
+[19:15] didn't have to build a spreadsheet for
+[19:16] it. If you make content, talk through
+[19:19] your idea out loud first. You'll explain
+[19:21] it better than you'd write it. Then ask
+[19:24] Apollo to give you back your best
+[19:25] sentence. It's usually the opening line.
+[19:28] Pick the one that sounds like you're
+[19:29] weak. You might have a few doubts, so
+[19:33] let's go through them. First, I don't
+[19:35] want an AI reading my private notes.
+[19:38] That's a fair worry, so don't give him
+[19:41] everything. Make a new empty folder and
+[19:43] connect only that. The files stay on
+[19:46] your computer, but when you ask a
+[19:48] question, the matching notes do get sent
+[19:51] to the AI service you're signed in with,
+[19:53] so keep anything sensitive out of that
+[19:55] folder.
+[19:56] Second, isn't this hard to set up? The
+[19:59] room itself is one folder and one line
+[20:02] to start it. The live voice runs through
+[20:04] the ChatGPT login you've already got
+[20:07] using a tool called Codex.
+[20:09] The thinking behind Muse and Astros runs
+[20:11] through Hermes. If you can follow a
+[20:13] recipe, you can do this. And if you get
+[20:16] stuck, paste the error into the chat and
+[20:18] ask what it means. And third, what if he
+[20:21] gets something wrong? He
+[20:23] sometimes. In one of my tests, he told
+[20:26] me he couldn't see a decision and then
+[20:28] gave me the right answer in the very
+[20:30] next sentence. So, here's my habit.
+[20:33] For anything that leaves the building,
+[20:35] look at the page that comes forward,
+[20:37] read the note, then hit send. Apollo
+[20:40] remembers. You decide. Here's how to get
+[20:43] going with Hermes agent Apollo this
+[20:46] week.
+[20:47] Step one, get Obsidian and make one new
+[20:50] vault. Call it whatever you like. Step
+[20:52] two, write five notes and keep them
+[20:55] short. Who you help, what you offer,
+[20:58] what people always ask, who you're
+[21:00] working with, and what you've decided
+[21:02] lately. That's enough to feel the
+[21:04] difference. Step three, connect that
+[21:07] folder to Agent OS. Open the Apollo
+[21:10] vault and ask it one question you
+[21:12] already know the answer to. That way,
+[21:14] you'll see if it's reading the right
+[21:16] page. Step four, for the next seven
+[21:19] days, say one thing to him every
+[21:21] evening. Remember that, and then
+[21:23] whatever happened. It takes 10 seconds.
+[21:26] On day eight, press morning brief. And
+[21:29] don't try to move 10 years of notes over
+[21:31] on the first day. That's how these
+[21:33] things die. Start tiny and let it grow
+[21:36] by talking.
+[21:37] And if you'd like some help getting
+[21:39] there, come and join us in the AI Profit
+[21:41] boardroom. You get the Apollo vault
+[21:43] ready to run, the Muse and Astro setup,
+[21:46] the agents, the skills and prompts,
+[21:48] the automation template, the training, and
+[21:51] the 30-day roadmap.
+[21:53] You can ask about your own notes on the
+[21:54] coaching calls, get new tutorials every
+[21:57] day, and learn alongside more than 3,900
+[22:00] members. And if you've been wondering
+[22:02] how to make videos like this with no
+[22:04] camera, that system is in there too.
+[22:07] The code to search for is Apollo 1225.
+[22:10] The link is in the comments and
+[22:12] description, or go to
+[22:13] aiprofitboardroom.com.
+[22:16] So that's Hermes agent Apollo.
+[22:18] You talk and he talks back. He can act,
+[22:21] whisper, translate, and practice the
+[22:24] hard conversations with you. Muse brings
+[22:26] him ideas that have already worked.
+[22:29] Astros brings him what's moving today,
+[22:31] and the vault means you only ever have
+[22:33] to say something once.
+[22:35] So here's my question for you. If you
+[22:37] could ask Hermes agent Apollo one thing
+[22:39] about your own business tomorrow
+[22:41] morning, what would it be? Tell me in
+[22:43] the comments. I'll see you in the next
+[22:45] one.

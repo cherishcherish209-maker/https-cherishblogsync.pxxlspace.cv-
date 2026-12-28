@@ -1,0 +1,100 @@
+【来源：官方自动字幕（K3MYUI-F_Ag.en-orig.json3），第1次尝试成功】
+[00:00] New Hermes agent 1.1.0
+[00:02] is insane. Is your AI agent still stuck
+[00:05] on one computer? Still clicking one tiny
+[00:08] step at a time? Still waiting around for
+[00:10] it to talk back? That just changed, and
+[00:12] one setting change could catch you out.
+[00:15] Today, I'll show you what's new in
+[00:17] Hermes agent 1.1.0
+[00:19] and who it's for.
+[00:21] Near the end, there's one thing to check
+[00:23] before you update. Don't skip it. Hermes
+[00:26] agent is an open source AI agent made by
+[00:29] New Research. A normal chatbot mostly
+[00:31] talks.
+[00:32] An agent can also do things like search
+[00:34] the web, work with files, and run tasks
+[00:37] on your computer. The big idea is that
+[00:39] it remembers. It can also save how it
+[00:41] solved a problem as a skill.
+[00:43] A skill is like a recipe card. Next
+[00:46] time, it follows the card instead of
+[00:48] starting from zero. You can use it in a
+[00:50] desktop app, in a terminal, on your
+[00:52] phone, or in chat apps like Telegram and
+[00:54] Slack.
+[00:55] So what's new? Version 1.1.0
+[00:59] came out on December 23rd, 2026. New
+[01:02] calls it the marquee release.
+[01:04] More than 850 people have helped build
+[01:07] Hermes since version 1.0. It also
+[01:10] bundles the smaller updates since 1.0,
+[01:13] so you may already have some of this.
+[01:15] Expect video editing, one agent on many
+[01:17] computers, faster computer use and voice
+[01:20] chat, and shared projects. It's called
+[01:23] computer use. This is where Hermes moves
+[01:25] the mouse and types for you. Before, it
+[01:28] had to stop and think before every
+[01:30] single click. Now, it can plan up to 16
+[01:33] clicks and key presses in one go. It
+[01:36] checks each button before it presses it.
+[01:38] And if a screen is slow to load, it
+[01:40] waits. New ran one small drawing test on
+[01:43] Linux. The time went from 337 seconds
+[01:46] down to 132.
+[01:48] That's their test on one task, so your
+[01:51] results may be different. Computer use
+[01:54] works on Mac, Windows, and Linux. You do
+[01:57] need to turn it on first. Now, voice
+[01:59] chat. The new live voices are in the
+[02:01] desktop app. You talk, Hermes listens,
+[02:04] and it talks back. The old wait for the
+[02:07] first words was about 9 to 12 seconds.
+[02:09] Nu says it's now about 1 to 2 seconds.
+[02:12] And you can keep talking while it works.
+[02:14] Ask it to research something. Then,
+[02:16] change your mind halfway. Tell it to go
+[02:18] a different way or to stop.
+[02:20] When it needs your okay for something,
+[02:22] it can ask you out loud. There are four
+[02:24] live voice options: GPT Live, Grok
+[02:27] Voice, Gemini Live, and 11 Labs
+[02:30] Realtime.
+[02:31] Each one needs its own sign-in or key,
+[02:33] so check which one you can use. If
+[02:35] you're updating from an older setup, you
+[02:37] may need to switch live voice on in the
+[02:39] voice settings. Next up is video. You
+[02:43] can give Hermes a photo of a person, a
+[02:45] product, or a place and ask it to make a
+[02:47] video from it. You can add a short clip
+[02:49] or some audio to guide it. You can pick
+[02:51] the first frame and the last frame. You
+[02:54] can ask for camera moves. You can also
+[02:56] plan a storyboard with up to six shots.
+[02:58] Okay, quick pause before I show you the
+[03:00] next part. We've got a 30-day Hermes
+[03:03] agent roadmap inside the AI Profit
+[03:05] Boardroom. It gives you an order to
+[03:07] learn things in, so you're not guessing
+[03:09] what to try next. You just saw how much
+[03:11] changed in computer use alone. A clear
+[03:14] path helps you learn these pieces one at
+[03:16] a time.
+[03:17] There are also four coaching calls every
+[03:19] week. If your setup breaks or a setting
+[03:22] in Hermes makes no sense, bring it to a
+[03:24] call. You can ask your question and get
+[03:26] help getting unstuck. That way, you keep
+[03:29] learning and keep building better
+[03:31] workflows. Link in the description or go
+[03:33] to aiprofitboardroom.com.
+[03:35] And if you'd like a free place to start,
+[03:38] join the AI Success Lab. It's our free
+[03:40] community for learning AI alongside
+[03:42] other people. Inside, you'll find the
+[03:45] full process, the SOPs, and over 100 AI
+[03:48] use cases. SOPs are just step-by-step
+[03:51] instructions you can follow.

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（Z2Nt8iKZ1Mk.en-orig.json3），第1次尝试成功】
+[00:00] Cursor CLI just got insanely powerful.
+[00:03] That's not clickbait. OpenAI quietly
+[00:06] pushed out version 0.178.0,
+[00:10] and it changes how this tool actually
+[00:12] works.
+[00:13] Here's the thing. Up until now, Cursor
+[00:15] was like a helper you had to talk to
+[00:17] every few minutes. You gave it a small
+[00:20] job, it did the job, then it stopped and
+[00:22] waited for you again.
+[00:24] This update breaks that pattern
+[00:26] completely. Let me explain what Cursor
+[00:28] even is, quick, for anyone who's never
+[00:31] touched it. Cursor is OpenAI's coding
+[00:34] agent.
+[00:35] You type what you want built right in
+[00:37] your terminal, and it writes the code,
+[00:39] runs it, and fixes mistakes. Think of it
+[00:42] like having a worker sitting at your
+[00:43] computer who actually listens.
+[00:46] Now, the first change. New chats in
+[00:49] Cursor now default to a new model called
+[00:51] GPT-6.3
+[00:54] Astra. If your account doesn't already
+[00:56] have a model picked, this is the one
+[00:58] you'll get. And there's a neat little
+[01:00] feature alongside it called Try in this
+[01:02] thread. That lets you test a different
+[01:05] model for just one conversation without
+[01:07] touching your normal settings, so you
+[01:09] can experiment without messing anything
+[01:11] up.
+[01:12] Simple, but useful. Now, here's where it
+[01:15] actually gets interesting. Two new
+[01:17] commands just landed. They're called
+[01:19] slash goal and slash persistent.
+[01:22] Think about it like this. Before, Cursor
+[01:25] was like an employee who needed a new
+[01:27] instruction every five minutes. Now,
+[01:30] with slash goal, you can give it one big
+[01:33] objective, and it works toward that
+[01:35] objective the whole time.
+[01:37] Not one task, one mission. And slash
+[01:40] persistent takes it further. It lets
+[01:42] Cursor keep working on something
+[01:44] complicated for a long stretch instead
+[01:47] of treating every single message like a
+[01:49] brand new tiny request.
+[01:51] OpenAI themselves said persistent tasks
+[01:54] can run for over a day in the right
+[01:57] situation. That's not every single task,
+[02:00] but it shows you the direction this is
+[02:01] heading. Here's a simple way anyone
+[02:04] could use this. Say you run a business
+[02:06] and you want a tool that tracks your
+[02:08] leads. Instead of asking for one tiny
+[02:11] piece at a time, you give Codex one
+[02:13] goal.
+[02:14] Build me a lead tracker with customer
+[02:16] names, their status, and a way to search
+[02:19] them. Then you let it work. And while
+[02:21] it's working, there's a feature called
+[02:23] tab steering.
+[02:25] This lets you jump in and redirect it
+[02:27] mid-task, even while it's quiet in the
+[02:29] background. So if halfway through you
+[02:32] decide, actually, make the mobile
+[02:34] version better, you just tell it.
+[02:37] You don't have to start over. You guide
+[02:39] it like you'd guide a person halfway
+[02:41] through a job. All right, quick pause
+[02:43] here before I show you the next part,
+[02:45] because this next feature ties straight
+[02:47] into something we teach inside the AI
+[02:49] Profit boardroom.
+[02:51] We've actually built a 30-day Codex
+[02:53] roadmap for members. Day one is setting
+[02:56] up your first goal and getting
+[02:58] persistent mode running safely. Day two
+[03:01] is learning to steer a task mid-run
+[03:04] without breaking it.
+[03:05] Day three is connecting Codex to a real
+[03:08] project, like a lead tracker or an
+[03:10] internal tool. We run four coaching
+[03:13] calls every week where members bring
+[03:15] their actual Codex setups and get help
+[03:18] live. And a lot of them are already
+[03:20] running this exact stack for their own
+[03:22] businesses. Link in the description or
+[03:24] go to aiprofitboardroom.com.
+[03:27] Okay, let's keep going because there's
+[03:29] more here.
+[03:30] Next up is something small but genuinely
+[03:33] helpful. The slash status command now
+[03:36] shows your monthly usage if you're on a
+[03:38] supported plan. It also gives you two
+[03:41] warnings.
+[03:42] One shows up when you're getting close
+[03:43] to your limit. The second shows up when

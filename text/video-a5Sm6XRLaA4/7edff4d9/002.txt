@@ -1,0 +1,97 @@
+[04:13] Tell Jarvis a fact, starting with the
+[04:15] words remember that. He saves it to a
+[04:17] file on your Mac. It joins the galaxy as
+[04:19] a new red dot, so it's still there after
+[04:22] a restart. But memory is only half of
+[04:24] what makes this more than a chatbot.
+[04:27] The other half is tools. On a model that
+[04:30] supports tools like Qwen 2.5, Jarvis can
+[04:34] do things as well as talk. A tool call
+[04:37] just means he runs a small action
+[04:38] instead of only writing text.
+[04:40] He can set a timer, write a note, and
+[04:43] open apps on your Mac. A timer shows up
+[04:46] at the top and counts down. When it
+[04:48] ends, he tells you out loud. A note
+[04:50] becomes a new markdown file and a new
+[04:52] dot in the galaxy.
+[04:54] Say open calendar and calendar opens.
+[04:57] Every tool call shows up in the
+[04:59] transcript on the right in amber, the
+[05:01] tool name, what it was given, and what
+[05:03] came back. At the top, there's a privacy
+[05:05] bar. It says offline. It counts every
+[05:08] call to a local model. Cloud calls stay
+[05:11] at zero and data sent stays at zero
+[05:14] bytes.
+[05:15] Now the big question. What Mac do you
+[05:17] need? The model files tell you. In
+[05:19] Ollama, Qwen 2.5 at 7 billion is 4.7
+[05:24] gigabytes.
+[05:25] Gemma 3 at 4 billion is 3.3. GPT OSS 20B
+[05:30] is about 14. On my 16 gigabyte Mac, the
+[05:34] 4 and 7 billion models feel smooth. The
+[05:37] 20 billion model runs, but it fills most
+[05:40] of the memory, which is why its bar is
+[05:42] orange. More unified memory, which is
+[05:45] the memory your Mac's chip shares, lets
+[05:47] you load a bigger brain. Here's how to
+[05:49] run it. First, install Ollama from
+[05:53] ollama.com.
+[05:54] Then pull three models in your terminal.
+[05:57] Ollama pull Qwen 2.5:7b.
+[06:01] Ollama pull Gemma 3:4b
+[06:04] and Ollama pull MX by Embed large, which
+[06:07] powers the second brain. Then go into
+[06:09] the Jarvis folder and type
+[06:11] nodeserver.js.
+[06:13] Open your browser at localhost using the
+[06:15] port the project gives you. You'll see
+[06:18] the boot sequence, then the dashboard.
+[06:20] And if you want it ready to go, Jarvis
+[06:22] local core is inside Agent OS.
+[06:25] Here's what I'd do in your first 10
+[06:27] minutes. Open the brain folder and drop
+[06:29] in a few notes. Your business, your
+[06:31] goals, your clients, your content plan,
+[06:34] your team, your weekly routine.
+[06:37] Plain markdown files. They show up in
+[06:39] the galaxy as soon as Jarvis starts.
+[06:42] Then ask about your goals and watch the
+[06:44] write note light up. Tell him three
+[06:46] facts about how you work, starting each
+[06:48] one with remember that.
+[06:51] Now he knows you. To talk instead of
+[06:53] type, hold the space bar or click the
+[06:55] mic and let go when you're done. Two
+[06:58] quick tips. One, pick your model by the
+[07:01] cards. If you want timers, notes, and
+[07:04] apps, choose a model that can use tools.
+[07:06] Two, check the Amber tool calls in the
+[07:09] transcript and the privacy bar at the
+[07:11] top. That's how you see exactly what
+[07:13] Jarvis did and that nothing left your
+[07:15] Mac.
+[07:16] So that's Jarvis local core, a local
+[07:19] brain with Ollama, a local voice with
+[07:22] Cocoro, and tools for timers, notes, and
+[07:26] apps, all on your own Mac. You can use
+[07:29] this tool inside Agent OS too. Right
+[07:31] now, there's a window where most
+[07:33] business owners haven't figured this out
+[07:35] yet, and that window won't stay open
+[07:37] forever. The way to get ahead is to
+[07:40] learn the tool.
+[07:41] Inside the AI Profit boardroom, you get
+[07:43] daily tutorials so you learn a little
+[07:45] each day. Four coaching calls every week
+[07:48] where you can bring your questions about
+[07:50] Agent OS, a prompt library so you start
+[07:53] from working prompts instead of a blank
+[07:55] page, and the member map so you can see
+[07:58] who else is learning alongside you. The
+[08:00] full Agent OS zip file is in there,
+[08:02] ready to install with a complete 30-day
+[08:05] roadmap. Link in the description or go
+[08:07] to aiprofitboardroom.com
+[08:10] and come join us.

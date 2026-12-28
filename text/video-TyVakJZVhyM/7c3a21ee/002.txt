@@ -1,0 +1,100 @@
+[04:09] emails, and your reviews. For us, that's
+[04:13] the AI Profit boardroom page, three
+[04:15] emails we sent, and what our members
+[04:17] say. Now, give it a job. Open the chat
+[04:20] settings, pick custom. Then type this:
+[04:24] you are the marketing helper for the AI
+[04:26] profit boardroom. Only use my sources.
+[04:29] If you don't know, say so. That last
+[04:32] line is small, but it matters a lot.
+[04:35] It tells the AI not to guess. Then go to
+[04:38] Agent OS and ask Claude for this. Use my
+[04:41] business brain notebook. Plan 30 days of
+[04:44] posts for the AI profit boardroom. Show
+[04:47] how AI automation saves people time.
+[04:50] Match the way my emails sound. Now you
+[04:53] have a plan that sounds like you, not
+[04:55] like a robot in a suit. Number two, the
+[04:58] video machine. Say we run a coaching
+[05:01] call. We take the notes from that call
+[05:03] and drop them in a notebook. Then we ask
+[05:05] for this. Turn these notes into five
+[05:08] short video ideas about AI automation.
+[05:11] For each one, give me a hook, a
+[05:13] 60-second script, and three slides. One
+[05:16] call goes in, five video ideas come out.
+[05:19] Then Claude can ask the notebook for a
+[05:21] video too.
+[05:22] You hit pull and it shows up in Agent OS
+[05:25] with your other stuff. You can even pick
+[05:27] the look, paper, whiteboard, anime. Yes,
+[05:31] you can turn your call notes into anime.
+[05:34] What a time to be alive. Number three,
+[05:37] the spy. Don't worry, it's the legal
+[05:39] kind. Gemini notebook has a thing called
+[05:42] deep research. You ask a question, it
+[05:45] makes a plan.
+[05:46] It reads lots of sites, then it writes
+[05:49] you a report. Here's what I'd ask. Find
+[05:52] five AI communities for business owners.
+[05:55] Show what each one offers. Show who it's
+[05:58] for, then list 10 things none of them
+[06:01] talk about. Those could be your next 10
+[06:03] videos. And inside OS, there's an agent
+[06:06] called Oracle. It checks the news and
+[06:09] looks at other businesses too. Then it
+[06:11] saves a report to your shared brain so
+[06:14] your other agents can use it.
+[06:16] See what's going on here? Each piece
+[06:19] feeds the next one. Hold that thought
+[06:21] because it gets really good at number
+[06:23] six. Number four, the help desk. Do
+[06:27] people ask you the same thing over and
+[06:28] over? Where's the login? How do I start?
+[06:32] Put your guides in a notebook. Then tell
+[06:34] it this, you are the help desk for the
+[06:37] AI Profit boardroom. Only answer from
+[06:40] our guides. If the answer isn't there,
+[06:42] say so and tell them who to ask. Now
+[06:45] your team can ask the notebook first.
+[06:47] You can also turn those guides into
+[06:49] flashcards and quizzes. It's like
+[06:51] school, but with no school dinner.
+[06:54] Number five, the number nerd. This is
+[06:57] where the new cloud computer shines.
+[07:00] You know those messy sheets? Blank rows,
+[07:03] dates all over the place, one column
+[07:06] just called stuff. Drop it in. Then ask
+[07:09] for this. Clean this sheet. Show me
+[07:11] where new AI Profit boardroom members
+[07:14] come from. Show me the trend each week.
+[07:16] Give me two charts and a short summary
+[07:19] in Excel. It writes the code. It runs
+[07:22] the code. You get the charts and the
+[07:24] sheet. One tip, always check the numbers
+[07:27] before you use them. AI is smart, but it
+[07:30] can still get things wrong.
+[07:32] So can Dave. We check Dave's work too.
+[07:35] Now, number six. This is where it all
+[07:38] comes together, the content engine. We
+[07:41] do SEO, so this one is close to my
+[07:43] heart.
+[07:44] First, run deep research on one topic.
+[07:47] Let's say AI automation for small
+[07:49] business. Next, ask for this. Write an
+[07:53] SEO plan for this topic. List the
+[07:55] questions people ask. Give me the
+[07:57] headings and show me the source for each
+[08:00] fact. Then ask for the blog post as a
+[08:03] Word doc. Then the slides.
+[08:06] Then a sound version so people can
+[08:09] listen in the car. And here's where
+[08:11] Agent OS wins. It has a task board. You
+[08:14] put each job on a card. One for the
+[08:17] blog, one for the slides, one for the
+[08:19] emails. Your agents pick up the cards
+[08:22] and work at the same time. Then they
+[08:25] save what they did in the shared brain.
+[08:27] So next time, they have more to work
+[08:29] with. That's not a chatbot. That's a
+[08:32] team. So how do you start today? Step

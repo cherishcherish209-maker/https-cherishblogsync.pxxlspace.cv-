@@ -1,0 +1,100 @@
+【来源：官方自动字幕（TyVakJZVhyM.en-orig.json3），第1次尝试成功】
+[00:00] Google just turned Gemini Notebook into
+[00:03] an AI agent. Yep, the app that read your
+[00:06] notes can now do your homework. Today,
+[00:09] I'm going to show you how to plug it
+[00:11] into our agent OS.
+[00:12] It's big, it's easy, and it's a little
+[00:15] bit nuts. You drop in your files, out
+[00:18] come docs, slides, charts, and videos.
+[00:21] It's like having a team that never asks
+[00:23] who ate their lunch.
+[00:25] And wait until you see what happens when
+[00:27] Claude takes the wheel. So here's the
+[00:29] deal. You may know this app as Notebook
+[00:32] LM. Google gave it a new name. Now it's
+[00:35] called Gemini Notebook.
+[00:37] But the name is the boring part. The big
+[00:40] part is this. Each notebook can now get
+[00:43] its own safe computer in the cloud. It
+[00:46] can write code. It can run code. It can
+[00:48] make real files for you. That's cool on
+[00:51] its own, but on its own, it's still one
+[00:54] more tab. And you have too many tabs. I
+[00:57] can feel it from here.
+[00:59] So today, we fix your tab mess. We put
+[01:02] Gemini Notebook in one place with all
+[01:04] your other AI agents. That place is
+[01:07] called Agent OS. And I'll show you how
+[01:10] to get ours so you don't have to build
+[01:12] it.
+[01:13] Okay, what is Agent OS? Think of a TV
+[01:17] remote. One remote, lots of channels.
+[01:20] Agent OS is the remote for your AI.
+[01:23] It's one screen on your computer. Claude
+[01:25] is there, Hermes is there, Open Claude
+[01:28] is there. You pick one, you type, and it
+[01:31] gets to work. And here's the part I
+[01:33] love. They share one brain. We use an
+[01:36] app called Obsidian for that. It's just
+[01:38] a folder of notes. Your agents can read
+[01:40] it. They can add to it, too. So you
+[01:42] don't have to tell each AI the same
+[01:44] thing 10 times. You know that feeling.
+[01:47] It's like calling tech support. Hi, yes,
+[01:50] it's me again. Now, where does Gemini
+[01:53] Notebook fit in? It's the library. It
+[01:56] holds your facts. Agent OS is the boss.
+[02:00] gets things done with those facts.
+[02:02] Inside Agent OS, there's a notebook
+[02:05] panel. You can see all your notebooks
+[02:06] there. You can see your chats, your
+[02:09] sources, and each thing your notebook
+[02:11] has made.
+[02:12] Then there's a button called pull. You
+[02:14] click it. The file lands on your
+[02:16] computer. No digging, no hunting, no
+[02:20] folder called final final version nine.
+[02:22] But the best bit isn't the button, it's
+[02:25] who else can use it. I'll get to that in
+[02:27] a second. Quick pause before I show you
+[02:30] the next part. If you want our Agent OS,
+[02:32] you can just get it from us. You don't
+[02:34] have to build it. It's inside the AI
+[02:36] Profit boardroom. You get the full zip
+[02:39] file ready to install. That's the one
+[02:41] screen for all your agents, the shared
+[02:44] brain setup, and the link to your
+[02:46] notebooks. It's all in there. We've also
+[02:48] got a 30-day Agent OS roadmap to go with
+[02:51] it. Week one, you set up your notebooks
+[02:54] and plug them in. Week two, you add
+[02:57] Claude, Hermes, and OpenClaw.
+[02:59] Week three, you run it on real work.
+[03:02] Week four, you hand it to your team. So
+[03:05] you never sit there thinking, what now?
+[03:08] You just do the next step. You also get
+[03:10] four coaching calls every week, so if
+[03:13] you get stuck, you can ask. And members
+[03:15] are already using this exact tool. Link
+[03:18] in the description or go to
+[03:20] aiprofitboardroom.com.
+[03:23] Right, back to the good stuff. Who else
+[03:25] can use your notebooks? Claude can.
+[03:28] Agent OS links Claude to your notebooks,
+[03:31] so Claude can see them. It can read
+[03:33] what's inside. And it can tell your
+[03:35] notebook to make things, a video, a
+[03:37] slide deck, a mind map, a sound show,
+[03:40] like a mini podcast.
+[03:42] So you talk to one agent, that agent
+[03:44] talks to the other one, and you sit
+[03:46] there with a cup of tea. Let me show you
+[03:48] how I'd use this to grow the AI profit
+[03:51] boardroom. You can copy each one for
+[03:53] your own business. Number one, the
+[03:56] business brain. This is the one to build
+[03:59] first. All the others get better when
+[04:01] you have it. Make one notebook, call it
+[04:04] business brain. Then add five things:
+[04:07] your offer page, three of your best

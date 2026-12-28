@@ -1,0 +1,100 @@
+【来源：官方自动字幕（OQbiFSM7FY8.en-orig.json3），第1次尝试成功】
+[00:00] The world of cold coffee and mysterious
+[00:02] calendar invites one brave new manager
+[00:05] faces their very first Monday. Armed
+[00:08] with biscuits, courage, and a very
+[00:10] patient smile, they just might survive
+[00:13] and win the team before lunch.
+[00:16] >> That was Hermes agent Apollo, and nobody
+[00:19] wrote that line for him. I asked for a
+[00:21] movie trailer about a manager's very
+[00:23] first Monday, and he made it up on the
+[00:25] spot. [music] He can whisper. He can
+[00:27] switch languages halfway through a chat.
+[00:30] They'll even pretend to be the person
+[00:31] you're nervous about talking to so you
+[00:33] can practice first. But the clever part
+[00:36] is what happens after you stop talking.
+[00:38] Tell him something once, out loud, and
+[00:40] it becomes a page in your notes. Close
+[00:43] everything. Come back in a brand new
+[00:44] conversation, ask about it, and he
+[00:47] knows.
+[00:48] And he isn't on his own in there. Next
+[00:50] door is Muse, who comes up with ideas
+[00:52] from things that already work. And
+[00:54] there's Astros, who watches your topic
+[00:56] and tells you what's moving today.
+[00:58] Muse's idea became this set of posts.
+[01:01] The one Astros found became a short
+[01:03] film, and Apollo did the voice himself.
+[01:05] You'll hear it. All of it lives inside
+[01:07] Agent OS on one screen. By the end of
+[01:10] this video, you'll know how to talk to
+[01:12] Hermes agent Apollo, how to connect him
+[01:14] to your Obsidian notes, and what to say
+[01:17] to him first. Let's get into it. Quick
+[01:20] introductions, because there are four
+[01:22] names here and they're easy to mix up.
+[01:24] Hermes is an AI agent. It's free, it's
+[01:27] open source, and it comes from a team
+[01:29] called Noös Research. You give it a job
+[01:32] in normal words, and it goes and does
+[01:34] the job.
+[01:35] Agent OS is the dashboard. It's the
+[01:37] building where your agents, your notes,
+[01:39] and your work all live together. Apollo
+[01:42] is the voice. He's how you talk to
+[01:44] Hermes inside Agent OS without typing.
+[01:48] And Obsidian is a free app for notes.
+[01:50] Every note is a plain file sitting in a
+[01:53] folder on your own computer. That detail
+[01:55] matters a lot later. To test this
+[01:58] properly, I needed a business, I made
+[02:01] one up. It's called Brightfold, and it
+[02:03] coaches people who've just become
+[02:05] managers. The names and the notes are
+[02:07] invented. The conversations you'll hear
+[02:09] are real, recorded live, and I've only
+[02:11] trimmed the waiting.
+[02:13] Here's me saying hello and telling him
+[02:15] how I'd like him to sound.
+[02:16] >> Apollo, from now on speak in a deep,
+[02:19] low, male, British butler voice. Now
+[02:22] introduce yourself in one sentence.
+[02:24] >> Good evening. I'm Apollo, your voice
+[02:27] first assistant for turning ideas into
+[02:29] progress, whether that's talking things
+[02:31] through, researching, writing, coding,
+[02:34] or working with what's on your screen.
+[02:37] >> Now, why talk at all when you could
+[02:39] type? Think about where your best ideas
+[02:42] turn up, in the car, on a walk, halfway
+[02:45] through making a coffee. You think, I'll
+[02:47] write that down later.
+[02:48] And later, it's gone. Typing needs a
+[02:51] desk, a screen, and two free hands.
+[02:54] Talking needs none of that. So the gap
+[02:57] between having the thought and saving
+[02:59] the thought gets very, very small.
+[03:02] Before I show you more, everything in
+[03:04] this video is waiting for you inside the
+[03:06] AI Profit Boardroom. You get the Apollo
+[03:09] vault you're about to see, Muse and
+[03:11] Astros, the skills, every prompt, the
+[03:14] automation template, the training, and a
+[03:17] 30-day roadmap to get Hermes agent
+[03:19] Apollo talking to your own notes.
+[03:22] You'll save time every day, and you can
+[03:24] bring your questions to live coaching
+[03:26] calls with more than 3,900
+[03:28] members building beside you. You'll also
+[03:31] learn how to make videos like this one.
+[03:33] Search the classroom for Apollo 1225.
+[03:37] The link is in the comments and
+[03:38] description, or go to
+[03:39] aiprofitboardroom.com.
+[03:42] Right, let's find out what his voice can
+[03:44] do.
+[03:45] In Agent OS, you open the Hermes room
+[03:48] and you pick Apollo. You press real

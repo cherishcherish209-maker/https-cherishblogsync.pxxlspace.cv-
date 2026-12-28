@@ -1,0 +1,14 @@
+【来源：官方自动字幕（Gpiw3HlFLGA.en-orig.json3），第1次尝试成功】
+[00:00] Google AI Studio just got new updates.
+[00:03] Your app can now show you who's showing
+[00:05] up. Every published app gets its own
+[00:08] analytics tab. You see visits, where
+[00:10] people came from, and what device they
+[00:12] used.
+[00:13] It even shows when your app is throwing
+[00:15] errors. There's also a new database
+[00:18] viewer built right in. Open it to see
+[00:20] what people typed into your app, then
+[00:22] fix it on the spot.
+[00:24] And you can now publish up to 10 apps at
+[00:27] no cost, up from two.

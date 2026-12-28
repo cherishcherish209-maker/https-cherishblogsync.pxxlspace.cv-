@@ -1,0 +1,100 @@
+【来源：官方自动字幕（TDqI7-3sqY4.en-orig.json3），第1次尝试成功】
+[00:00] OpenDevin can now edit files like Claude
+[00:02] Code. That's the update. That's the
+[00:04] whole video. If you've used an AI chat
+[00:07] before, you know how it normally goes.
+[00:09] You ask a question, it gives you words
+[00:12] back. You copy those words. You do the
+[00:14] work yourself. That's it. That's
+[00:17] chatting. OpenDevin just broke that
+[00:19] pattern. Now, an AI coworker inside
+[00:22] OpenDevin can open a real file. It can
+[00:25] read what's in it. It can change it. It
+[00:27] can save it. Then it can move to the
+[00:29] next file and do the same thing. No
+[00:32] copying, no pasting. It just works on
+[00:35] the thing directly.
+[00:36] Here's the simple way to think about it.
+[00:38] A chatbot tells you what to do.
+[00:41] OpenDevin can go do it. Let me back up
+[00:43] for a second because some of you have
+[00:45] never touched OpenDevin before.
+[00:48] OpenDevin is built by a team called
+[00:50] CoPilotKit. Think of it like a
+[00:52] workspace, not one single chatbot. A
+[00:55] workspace where you can set up different
+[00:57] AI coworkers, give each one a job, and
+[01:00] let them use tools to get that job done.
+[01:03] Each coworker gets its own little
+[01:05] computer, its own files, its own
+[01:08] browser, its own command line. That's
+[01:11] new. Most AI tools don't give you that.
+[01:13] And here's a detail that matters.
+[01:15] OpenDevin can plug into other AI systems
+[01:18] too. Claude's agent tools, LangChain,
+[01:22] Google's agent tools. So it's not locked
+[01:24] into one brand of AI. You choose what
+[01:27] powers your coworker. Okay, now let's
+[01:30] get into what actually changed. There
+[01:32] are five things worth knowing. I'll go
+[01:34] through all five, but stay with me
+[01:36] because the third one is the reason I
+[01:38] made this video.
+[01:39] First one, your AI coworker can now hand
+[01:42] you answers as charts, tables, and
+[01:45] little summary cards, not walls of text,
+[01:48] actual visuals you can read in two
+[01:50] seconds.
+[01:51] Say you run a community and you want a
+[01:53] quick look at how many new members
+[01:55] joined each week. Ask for it, and
+[01:57] instead of a paragraph, you get a
+[02:00] showing the trend and a card summarizing
+[02:02] the big takeaway. That's the difference
+[02:04] between reading and just knowing. Second
+[02:08] one. You can now drop files and links
+[02:11] straight into a conversation and keep
+[02:13] working with them. Give your AI coworker
+[02:15] a document and a web page and ask it to
+[02:18] compare the two. It keeps both right
+[02:20] there in the chat, so you're not hunting
+[02:22] for files later. Now, here's the one I
+[02:25] actually want to slow down on.
+[02:27] Third update. Your AI coworker can edit
+[02:31] real files on its own, like Claude Code
+[02:34] does. If you've never heard of Claude
+[02:36] Code, here's the one line version. It's
+[02:39] a tool where an AI doesn't just suggest
+[02:41] a code change, it opens the actual file
+[02:44] and makes the change itself. Open
+[02:46] Interpreter just brought that same kind
+[02:48] of ability into its own workspace.
+[02:51] Quick pause here before I show you the
+[02:52] next part, because this is exactly the
+[02:55] kind of update we map out inside the AI
+[02:57] Profit Boardroom. We've actually built a
+[03:00] 30 day Open Interpreter roadmap for
+[03:02] this.
+[03:02] Day one is just getting your first AI
+[03:05] coworker set up and pointed at a real
+[03:07] folder. Day two is teaching it to build
+[03:10] a simple page from scratch, the same way
+[03:13] I just showed you.
+[03:14] Day three is layering in the chart and
+[03:16] table responses so it reports back on
+[03:19] real numbers, not just text. We run four
+[03:22] coaching calls every single week where
+[03:24] members bring their exact Open
+[03:26] Interpreter setup and get help live.
+[03:28] And there are already members in there
+[03:30] running this file editing feature on
+[03:32] real clients and business projects right
+[03:34] now. Link in the description or go to
+[03:37] aiprofitboardroom.com.
+[03:39] Picture this. You've got a folder with a
+[03:41] web page in it, a file for the layout, a
+[03:45] file for the colors, a file for the
+[03:47] behavior. You tell your Open Interpreter
+[03:49] coworker, build me a landing page for
+[03:51] the AI Profit Boardroom. Make it clear.
+[03:54] Make it show people what they'll get.

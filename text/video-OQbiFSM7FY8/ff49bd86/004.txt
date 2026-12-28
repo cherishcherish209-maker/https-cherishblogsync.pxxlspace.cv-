@@ -1,0 +1,100 @@
+[11:30] pictures came after, one for each line.
+[11:33] And that sentence in the middle is
+[11:34] something a nervous manager could
+[11:36] genuinely use this afternoon. So that's
+[11:39] the content side. Muse for what lasts,
+[11:41] Astros for what's new, and Apollo to
+[11:44] give it a voice.
+[11:46] Now for the piece that ties it all
+[11:48] together. Every AI chat has the same
+[11:51] weakness. You explain your business, you
+[11:53] get a lovely answer, you close the
+[11:55] window, and tomorrow you're a stranger
+[11:57] again.
+[11:58] So the problem was never how clever the
+[12:00] AI is. The problem is where your
+[12:03] knowledge lives. At the moment, it's
+[12:05] probably spread across old chats, a
+[12:07] notes app, some emails, and the back of
+[12:09] your own head.
+[12:10] Obsidian fixes the first half of that.
+[12:13] gives your notes a home. They're plain
+[12:15] files in a folder you own. If you
+[12:17] stopped using every AI tool tomorrow,
+[12:20] you'd still have them. You can link
+[12:22] notes together, too. So, a customer
+[12:24] links to their project, and the project
+[12:26] links to the decision you made about it.
+[12:28] After a while, it stops looking like a
+[12:30] list and starts looking like a brain.
+[12:33] But there's a catch, and if you've ever
+[12:35] tried this, you know what it is.
+[12:37] You stop writing things down. It works
+[12:39] for a week, and then life happens. So, I
+[12:42] gave the notes a voice. This is the
+[12:45] Apollo Vault. It's a new room in Agent
+[12:47] OS, and I built it for this video. Every
+[12:50] white page is a real note in the folder.
+[12:53] The colors are the folders, the threads
+[12:55] are the links between them, and the sun
+[12:57] in the middle is Apollo. You can drag it
+[12:59] around, zoom in, and click on any page
+[13:02] to read the whole thing. Then you've got
+[13:04] two buttons, ask and remember. That's
+[13:07] the entire system. You take something
+[13:09] out or you put something in. Let's take
+[13:12] something out first.
+[13:14] Here's a question that would normally
+[13:15] take you 10 minutes of digging. What did
+[13:18] we decide and why? What did I decide
+[13:21] about the workbook? Have a look in my
+[13:23] notes.
+[13:24] >> Certainly, sir. You decided to drop the
+[13:27] printed workbook because members weren't
+[13:29] opening it. Instead, every member was to
+[13:32] get a two-minute replacement.
+[13:34] >> He gave me the decision and the reason.
+[13:37] And if you look at the room, the page he
+[13:39] used comes forward. That matters. You're
+[13:42] never just trusting a voice. You can see
+[13:44] the exact note the answer came from, and
+[13:46] you can open it and read it yourself.
+[13:48] If the answer isn't in your notes, he
+[13:50] should say so. I tested that as well. I
+[13:53] asked the room about something that
+[13:54] wasn't in there, and it told me there
+[13:56] was nothing about it yet. That beats a
+[13:59] confident guess.
+[14:00] Let's try a wider one. This one's about
+[14:02] the whole business. Have a look in my
+[14:04] notes. What do people ask us about most
+[14:07] and how many times?
+[14:09] >> Checking your notes now, sir.
+[14:12] The most common question is how to
+[14:15] feedback without sounding harsh? Asked
+[14:18] 31 times this autumn.
+[14:20] >> 31 times. That's a real count from the
+[14:23] notes, and it's also your next piece of
+[14:26] content sitting there waiting.
+[14:28] So ask him about people before a call.
+[14:31] Ask him what you promised. Ask what you
+[14:33] learned last time you ran an event.
+[14:35] Anything you once knew and can't quite
+[14:37] reach. Now let's put something in.
+[14:40] Picture this. You've just come off the
+[14:42] phone. The customer said yes. You've got
+[14:45] 30 seconds until the next thing.
+[14:48] Normally that lands on a sticky note or
+[14:50] nowhere at all.
+[14:52] Remember that Priya said yes. She wants
+[14:54] eight places in a private group starting
+[14:57] in February.
+[14:58] >> Noted.
+[14:59] >> One word back and it's done. Now watch
+[15:02] what happened in the room. A new page
+[15:04] flew out of the sun. It gave itself a
+[15:07] title. It picked its own folder, and it
+[15:09] linked itself to Priya because there was
+[15:12] already a note about her. I didn't open
+[15:14] an app, choose a folder or type a single
+[15:17] letter. And this is a real file. If I

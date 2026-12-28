@@ -1,0 +1,100 @@
+[03:47] that, you can both look at the line.
+[03:50] Below that, every person has their own
+[03:52] list with a day next to each job. Then
+[03:54] there's the part I'd have missed. Five
+[03:56] things nobody actually settled, like who
+[03:59] picks the final headline. And at the
+[04:01] bottom is the follow-up email, written
+[04:03] and waiting. You read it, change a word
+[04:06] if you like, and send it yourself. If
+[04:08] you run an agency, count the calls you
+[04:10] had last week.
+[04:11] Now, count how many ended with, can
+[04:13] somebody send around the notes? Third
+[04:16] job, and shop owners will feel this one.
+[04:18] It's a stock list with 124 rows. Some of
+[04:22] them say small, some say S, M, L, and
+[04:25] some just say S with a stray space after
+[04:28] it. Half the names are shouting in
+[04:30] capitals and a few rows are in there
+[04:32] twice.
+[04:33] I made that mess on purpose and I kept
+[04:35] my own answer sheet so I could mark the
+[04:37] homework. Watch what happens when I
+[04:39] press tidy it. Each row gets fixed on
+[04:42] the left, then slides over to the clean
+[04:44] side.
+[04:45] Seven repeats merged, 27 names tidied,
+[04:48] 89 sizes fixed. That leaves 117 clean
+[04:53] lines, and when I check them against my
+[04:54] answer sheet, every one was right.
+[04:57] But look at what it left alone. Four
+[04:59] products had stock below zero and six
+[05:02] had no photo. There's no way to know the
+[05:05] real answer from the list, so it didn't
+[05:07] make one up. It put them in a short pile
+[05:09] called you decide. That's what you want
+[05:11] from any helper. Fix what's certain and
+[05:14] ask about the rest. So, how do you ask
+[05:17] for work like that?
+[05:18] It takes four short lines and you can
+[05:21] use them for almost any admin job. Line
+[05:24] one, hand over the whole mess. Don't
+[05:27] tidy it first because tidying is the
+[05:29] job.
+[05:30] Line two, say what you want to be
+[05:32] holding at the end. One page, one list,
+[05:35] or one email ready to send. Line three,
+[05:38] ask it to show where each thing came
+[05:40] from.
+[05:41] Line four, tell it to ask you instead of
+[05:44] guessing. Here it is for the week.
+[05:46] Here's my messy note. Turn it into one
+[05:48] clear week with the three most urgent
+[05:51] jobs at the top.
+[05:52] Show me the line each job came from. If
+[05:55] something's missing or doesn't add up,
+[05:57] ask me. Keep that somewhere handy and
+[05:59] swap the week for a proposal, a reply,
+[06:02] or a list of returns.
+[06:04] Do one a day for a week and level one is
+[06:06] yours. You'll know it's time to move up
+[06:08] when you catch yourself asking for the
+[06:10] same thing every Monday. At that point,
+[06:13] you don't need another answer. You need
+[06:15] a tool. Which is level two. Build
+[06:18] something. People call this vibe coding.
+[06:21] You describe a tool in normal words and
+[06:23] Claude writes the code.
+[06:25] I'll show you three and read you the ask
+[06:27] behind each one. The full briefs are in
+[06:29] the member pack. Here's the first. Make
+[06:32] me a packing table screen for my team.
+[06:35] Big orders, big pictures, tap to tick
+[06:37] each thing into the box and don't let us
+[06:39] close a box if something's missing.
+[06:42] And this is what Opus 5.6 made. Ada's
+[06:45] order is on the left with an empty box
+[06:47] in the middle. Tap the moss pot and it
+[06:49] flies in. Tap the wrong one and it
+[06:52] bounces back out and tells you why.
+[06:54] Now I'll try to close the box early. It
+[06:57] won't let me because the cork base is
+[06:59] still on the shelf. In it goes, the lid
+[07:01] shuts and there's a cheerful little
+[07:03] packing note. Then the next order slides
+[07:06] in. Think about what one wrong parcel
+[07:08] does to your week. The unhappy message,
+[07:11] the return, the second trip to the post.
+[07:14] This catches it while the box is still
+[07:16] open.
+[07:17] Tool number two is for agencies. This
+[07:19] was the ask. Build a room where my
+[07:22] client can see this week's posts,
+[07:24] approve them or tell us what to change,
+[07:26] and I can see what's waiting.
+[07:28] So here's the client side. Four posts
+[07:31] looking the way they'd look online. If
+[07:33] they like one, they press approve and a
+[07:35] stamp comes down on it. If they don't,
+[07:38] they click the exact spot on the picture

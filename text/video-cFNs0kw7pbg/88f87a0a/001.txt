@@ -1,0 +1,100 @@
+【来源：官方自动字幕（cFNs0kw7pbg.en-orig.json3），第1次尝试成功】
+[00:00] These new Claude code updates are
+[00:02] absolutely insane. What if the best time
+[00:05] to ask your AI a question is right when
+[00:07] it's busy? Most of us think we have to
+[00:09] wait or hit stop and lose the whole run.
+[00:13] Turns out you don't have to do either.
+[00:15] And that's just one of the new Claude
+[00:17] code updates. Stick around because
+[00:19] there's one limit hiding in the first
+[00:21] update that most people will miss, and
+[00:23] I'll show you exactly what it is before
+[00:25] we finish.
+[00:26] Let's start with what's new. Claude code
+[00:28] just got two sets of updates and they
+[00:31] point in the same direction. Less
+[00:33] waiting around and less babysitting.
+[00:35] Update one is for the Claude code
+[00:37] desktop app. It can now answer your
+[00:39] messages while it's still working. You
+[00:41] can ask how it's going or add a request
+[00:43] and Claude replies quickly without
+[00:45] interrupting the task. Anthropic says
+[00:47] it's rolling out now, so make sure you
+[00:49] update the app.
+[00:51] Update two is a batch of upgrades to
+[00:54] projects in Claude code. The Claude devs
+[00:56] team said they've been shipping lots of
+[00:58] these over the past few weeks. We're
+[01:00] talking auto mode, approvals, storage,
+[01:03] voice, notifications, and local threads.
+[01:07] Before we go through them, you need to
+[01:08] know how a project is set up because
+[01:10] everything builds on it. A project has a
+[01:13] coordinator. You talk to the
+[01:14] coordinator. It hands work out to
+[01:17] parallel threads, and each thread is its
+[01:19] own Claude code session with its own
+[01:22] copy of your repo and its own git
+[01:24] branch. First, the desktop update.
+[01:27] Here's what it fixes. Before this, if
+[01:29] you sent a message while Claude was
+[01:31] busy, it just waited in line. It only
+[01:33] got delivered after the current turn
+[01:35] ended. And if you pressed escape to get
+[01:37] Claude's attention, you stopped the run.
+[01:39] Now you can check in without stopping
+[01:41] anything. Ask what it's doing, ask why
+[01:44] it picked an approach, or add something
+[01:46] new. Claude answers and the task keeps
+[01:49] going. Think about how often you've
+[01:51] wondered if Claude is heading the right
+[01:53] way. Before, you had two choices, wait
+[01:56] or stop it.
+[01:57] Now you get a third choice. You just
+[01:59] ask. That keeps the run alive and it
+[02:02] keeps you in the loop the whole time.
+[02:04] Now, let's talk about how that mid-task
+[02:06] chat actually works because this is the
+[02:09] part I teased. Claude code does this
+[02:11] through a side channel that was already
+[02:13] in the tool called /btw. When you ask a
+[02:16] side question, Claude answers from
+[02:18] what's already in the session. That's
+[02:20] the key. So here's the limit I
+[02:22] mentioned. It's great for questions
+[02:24] Claude can answer from what it already
+[02:26] knows in that session, like, what's your
+[02:28] plan? Or why did you do that?
+[02:31] It's not meant for questions that need
+[02:33] brand new work. If your question needs
+[02:35] Claude to run a new tool call or read a
+[02:37] fresh file, a side question isn't the
+[02:40] right place for it. So the simple rule
+[02:42] is this, use it to check in and steer.
+[02:45] Don't use it to start a whole new job.
+[02:47] Now, let's get into projects, starting
+[02:50] with auto mode.
+[02:51] Auto mode lets threads keep going
+[02:53] through routine steps without asking you
+[02:55] to approve every single action. The
+[02:58] Claude Devs team says interruptions have
+[03:00] dropped about 40% since early December,
+[03:03] and it still pauses when a step looks
+[03:05] risky.
+[03:06] Quick pause before I show you the next
+[03:07] part. If you want to get good at Claude
+[03:09] code faster, we have a 30-day Claude
+[03:12] code roadmap inside the AI Profit
+[03:14] boardroom. It's built to take you
+[03:16] through the tool step by step, so you're
+[03:18] never guessing what to learn next.
+[03:20] There are also four coaching calls every
+[03:22] week. So when you get stuck on something
+[03:24] like auto mode or running parallel
+[03:26] threads, you can ask and get unstuck.
+[03:28] It's a simple way to practice what you
+[03:30] just learned instead of just watching.
+[03:32] Link in the description or go to
+[03:34] aiprofitboardroom.com.

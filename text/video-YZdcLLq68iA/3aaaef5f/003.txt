@@ -1,0 +1,100 @@
+[07:40] and leave a note right there.
+[07:42] Now flip the switch at the top and
+[07:44] you're on the agency side. You can see
+[07:46] what's approved, what's still waiting,
+[07:48] and every note has turned into a job
+[07:50] with a tick box.
+[07:52] Think about how this usually goes.
+[07:54] There's an email with four pictures
+[07:55] attached, then a reply that says, love
+[07:58] the second one, but can the thing on the
+[08:00] left be bigger? Which thing? Whose left?
+[08:03] With this, the note is stuck to the
+[08:06] thing and Miko looks very pleased
+[08:08] whenever something gets approved. Tool
+[08:10] number three is for your customers. I
+[08:13] asked for this. Let shoppers build their
+[08:15] own shelf in 3D and see it glow.
+[08:18] You pick a pot, then you pick a plant,
+[08:21] and it drops onto the shelf and lights
+[08:23] up. Every pot in here is a real 3D model
+[08:26] drawn live in the browser. You can turn
+[08:29] the whole shelf around to look at it.
+[08:31] Slide it from day to night and the room
+[08:33] changes with it. Click a pot and it goes
+[08:36] amber because now it's thirsty. And if
+[08:38] you can't choose, press surprise me and
+[08:41] it fills the shelf for you.
+[08:43] A normal shop page asks people to
+[08:45] imagine the thing in their home. Here,
+[08:47] they've already arranged it before
+[08:49] they've scrolled down. You could do the
+[08:51] same with candles, lamps, trainers on a
+[08:53] rack, or a gift box people fill
+[08:55] themselves.
+[08:56] Here's the recipe for level two. Start
+[08:59] with who's going to use it. My teen, my
+[09:02] client, my shoppers. Then say the one
+[09:05] job it has to do.
+[09:07] Then add the one thing that must never
+[09:10] happen. For the packing table, that was
+[09:12] closing a box with something missing.
+[09:14] That last line is the one people leave
+[09:16] out and it does most of the work.
+[09:19] Once it's built, use it like a grumpy
+[09:21] customer. Press the wrong button, leave
+[09:23] a box empty, open it on your phone. When
+[09:26] something's off, you don't fix the code,
+[09:28] you just say what you saw. The note
+[09:30] covers the picture on my phone. Move it
+[09:32] underneath. Keep going until it feels
+[09:35] right. And then use it for a week with
+[09:37] made-up orders before any real customer
+[09:39] touches it. And please don't build 10
+[09:42] tools. Build one for the job that
+[09:44] annoyed you most this month. Now for the
+[09:47] big one, level three. By this point,
+[09:50] you've got answers in one place, tools
+[09:52] in another, and you're the person
+[09:53] running between them.
+[09:55] An agent operating system brings it
+[09:57] under one roof. Your agents, your notes,
+[10:00] your tools, and all the finished work
+[10:02] live together and they can use each
+[10:04] other.
+[10:05] This one's called Agent OS and it runs
+[10:08] on my own computer. This is HQ, is the
+[10:11] whole system drawn as a tower. Every
+[10:14] floor does something different. Down
+[10:16] here are the agents with Claude, Hermes,
+[10:18] and the rest of the team. Go up to
+[10:20] content and there's a studio for videos,
+[10:23] ads, thumbnails, and carousels. Go up
+[10:25] again to memory and that's the notes
+[10:28] every agent can read, so you're not
+[10:29] explaining your business from scratch
+[10:31] each morning.
+[10:32] You don't have to use all of it. Most
+[10:34] days, you only need the front door. And
+[10:36] the front door is Jarvis. This is Claude
+[10:39] Opus 5.6 with ears and a voice.
+[10:43] My side is my own cloned voice, and the
+[10:46] answers are the real ones it gave. I've
+[10:48] only trimmed the waiting. So, you've
+[10:50] been out all day. You get back and
+[10:53] instead of opening six tabs, you ask.
+[10:56] Jarvis, I've been out all day. What
+[10:58] needs me first?
+[11:00] >> Nor comes first. Their pot arrived, but
+[11:02] the light won't come on, and it's a
+[11:04] present for Saturday. After that, a
+[11:06] hotel buyer wants 30 pots and asked for
+[11:09] photos.
+[11:09] Then four agency jobs are waiting for
+[11:11] your approval. [gasps] The shop's looked
+[11:13] after itself nicely with 52 orders
+[11:15] overnight. I've drafted a reply to Nor
+[11:17] for you to check.
+[11:19] >> Listen to the order it chose.
+[11:21] The person with a present for Saturday
+[11:23] came first. The big order came second,
