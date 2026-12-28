@@ -1,0 +1,10 @@
+S1: Claude just killed personal trainers.
+S1: So you can now connect Claude to your Apple Health and it builds you a personalized workout plan every single day based on your real data.
+S1: So let me show you exactly how to set this up in the next 30 seconds.
+S1: Just come over to Claude, choose Projects, create a new project and call it Fitness Coach. Then under Instructions paste in this master prompt.
+S1: And if you want this prompt, just follow me and drop Fitness in the comments and I'll shoot it over to you.
+S1: Then just open the Claude app on your phone and hit allow when it asks for your Apple Health.
+S1: Now whenever you ask anything inside that project, Claude pulls your real health data like your steps, your sleep, and your heart rate and builds you a full workout plan and puts it straight into your calendar.
+S1: Here's the craziest part though. It actually adjusts to your body.
+S1: So if I only slept four hours, it swaps my heavy lifting day for an active recovery day and even moves it on my calendar.
+S1: So if you want the full setup guide for this and that master prompt, just follow me and drop Fitness in the comments and I'll shoot it over to you.

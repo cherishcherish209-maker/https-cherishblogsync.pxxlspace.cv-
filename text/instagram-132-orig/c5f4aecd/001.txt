@@ -1,0 +1,5 @@
+S1: People are now using ChatGPT's newest model to 3D print house keys from a single photo and they actually work.
+S1: So this guy took two photos of his key and asked ChatGPT 6.3 Astra to rebuild them in 3D.
+S1: ChatGPT then rebuilt the entire key in Blender.
+S1: Then he 3D printed it, went ahead and stuck it inside of his lock and the thing actually turned.
+S1: So are we cooked or is this a fluke? Let me know in the comments and follow for more AI.

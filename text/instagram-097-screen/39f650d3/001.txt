@@ -1,0 +1,100 @@
+本週大事 | 12/22
+兩天寫好 我用不到
+OpenAI 最新 GPT-Ada
+你還不能用
+Claude 倒是免費升級了
+AI POST NEWS
+AI POST
+70 個 AI 只打兩千字
+GPT-Ada | OpenAI 內部實例
+70 個左右的 AI 代理人
+工程師自己只打了 2,069 個字
+它還會設計晶片、做遊戲、教機器人彈鋼琴
+只給受邀企業
+誰能用 GPT-Ada？
+AMD
+Shopify
+Epic Games
+目前只開放給 AMD、Shopify 這些受邀的企業
+百萬數學題 解了一半
+BSD 猜想 | OpenAI 內部模型
+懸賞 100 萬美元
+解了一半
+內部模型把一個百萬美元的數學難題解了一半
+Opus 5.6 跑分第一
+Claude Opus 5.6 也上線了
+綜合跑分第一，價格沒漲
+免費版 也升級
+Sonnet 5.6
+60 張投影片、17 張圖表都能生成
+問這題 會換舊模型
+Expanding our safeguards on AI research
+Published Dec 18, 2026
+By Sam McCandlish...
+We're expanding safeguards... block research on pretraining...
+Trying to restrict research confuses us.
+NVIDIA AI @NVIDIAAI
+輝達的 AI 帳號就貼出黃仁勳，說這讓我們很困惑
+GPT-6.2 Cyber 會補漏洞
+OpenAI 的 GPT-6.2 Cyber
+First-party code Third-party open source Peripheral vend
+illustrative code void rx(Frame f) { uint8_t buf[8]; memcpy(buf, f.data, f.len); emit(buf, f.len); }
+確認過的資安團隊才能用
+黃仁勳：用免費的
+99% 的資安工作 用免費的開放模型就好
+一張照片 做 3D 頭
+Google 開源了數位人的 3D 頭
+GNM
+INPUT LANDMARKS
+GNM FIT OVERLAY GNM FIT 3/4 VIEW
+但要用別人的臉 先問過本人
+同樣分數 成本 1/3
+Gemini Helium
+Introducing Gemini Helium
+Dec 18, 2026
+Bringing best-in-class intelligence...
+Gemini Helium 分數 跟 Opus 5.5 一樣 成本大約三分之一
+用講的 打進 App
+按住右邊的 Command 講話
+Running five minutes late, start without me.
+Claude 電腦版
+Skydive 12/26 前用
+ChatGPT 的 Skydive
+Windows 也支援了
+12/26 前先用一次
+躺著 讀論文
+Skydive | 矽谷101 實測的用法
+「往下捲一點，標重點」
+這段是論文重點
+但也要記得，它拿到的是你 dots 的權限
+你關機 它還在做
+The biggest upgrade to Gemini Live yet
+有自己的雲端電腦，你關機它也能做事
+Planning your route
+AI 可以 直接回信嗎
+明天的直播｜對方來信
+不好意思，明晚八點的直播，可
+行事曆有空，可是攝影棚只租到九點
+Scheduling it
+只改 最後五秒
+Google Flow 可以只改影片的最後五秒
+Google Flow | 60 秒的影片
+原本的 前 55 秒
+改過的 前 55 秒
+驗證碼 五分鐘失效
+聲音也能複製
+本人 AI 複製的
+請對方念這段驗證碼 4827 就失效
+可以請對方念一段五分鐘就失效的驗證碼
+中信 10 家 AI 嚮導
+中國信託 | 分行 AI 嚮導
+10 家分行 現在就有
+60 家分行 明年預計
+明年要到 60 家
+AI 怎麼看（觀點）
+能不 能 早點下班？
+8 倍
+有投資人預測，明年 AI 會加速八倍
+AI 先提醒你 攝影棚只租到 九點
+啟示：先別送出
+放手讓它做 查資料 擬草稿

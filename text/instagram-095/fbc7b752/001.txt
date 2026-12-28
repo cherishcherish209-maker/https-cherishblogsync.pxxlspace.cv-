@@ -1,0 +1,4 @@
+S1: 你会对 ChatGPT 说 please 和 thank you 吗？因为如果你这样做，应该稍微小心。宾州州立大学的研究人员发现，礼貌甚至不能让你得到更好的回答。最礼貌的问题实际上得分最差。OpenAI 的 CEO 甚至说，说 please 和 thank you 已经让 OpenAI 花了几千万美元。
+S1: 下面是你应该改做、来得到最佳回答的确切做法。来到 ChatGPT，点你的个人资料，再点设置，再点个性化，在自定义指令下粘贴这段。Skip the pleasantries and flattery. Answer first, then explain. No filler or hedging, and if I'm wrong, tell me straight.（跳过客套和奉承。先回答，再解释。不要填充词或含糊其辞，如果我错了，直接告诉我。）然后点保存，之后的每个回答都会直截了当。
+S1: 关键技巧来了。在任何真正重要的问题之前，只需加上，be blunt. I don't need you to be nice. I need you to be right.（直说。我不需要你客气。我需要你正确。）ChatGPT 随后就会给出好回答。
+S1: 如果你想要我完整的 ChatGPT 使用指南，就关注我并在评论里留 chat，我会发给你。
