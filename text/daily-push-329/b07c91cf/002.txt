@@ -1,0 +1,34 @@
+7:42 But the case is worth watching for two [music] reasons.
+7:45 First, it's a signal of where organized opposition [music] to Frontier AI is
+7:50 heading, from regulatory lobbying toward direct legal action.
+7:55 Second, the plaintiffs are [music] nonprofits rather than competitors or
+7:59 governments, which gives the case a different character than typical tech
+8:03 litigation. At the New York Times Deal Book Summit on November 18th, reported
+8:07 on November 24th. Dan Hendricks called for an indefinite
+8:12 pause on the largest frontier training runs.
+8:15 Max Hodak, [music] on the same panel, argued that actually enforcing a ban
+8:19 like that would require [music] an exhaustive surveillance state over the
+8:22 internet. That exchange, pause versus the cost of
+8:26 enforcing a pause, is, [music] in my read, the argument the policy debate
+8:31 keeps circling back to. Here's the week's thesis.
+8:34 Levant Alpege released [music] a Riemann proof built over what he describes as
+8:39 about six weeks of work with Claude, and the Lean community certified the
+8:43 statement and the proof the next day. Amazon signed an agreement for
+8:48 Descartes' optimization technology, with Descartes' team joining Amazon at a
+8:53 price reported around $7.5 billion. GitHub Copilot deprecated three models
+8:59 across most of its surfaces, with narrow exceptions, [music]
+9:02 after a month of notice. LangChain raised $300 million
+9:08 and put [music] a tool governance layer into public beta.
+9:11 And four nonprofits [music] are asking a California court to stop five named
+9:16 companies from going past their current leading models. The pattern,
+9:20 a formally verified proof of a 167-year-old
+9:24 problem done with an AI in the loop. A multibillion-dollar bet on making the
+9:30 compute underneath it cheaper. A developer tool clearing models out of
+9:34 its picker [music] a month after posting notice. Governance tooling raising at a
+9:39 $3 billion valuation. [music] And a lawsuit asking a court to stop five
+9:44 named companies from building anything [music] more advanced than their current
+9:48 leading models. Both things can be true. AI is genuinely capable of things it
+9:53 couldn't do a year ago, and the speed [music] of that progress
+9:57 is producing legitimate concern. The debate over what to do about that is
+10:02 the defining story of the next few years. Happy Thanksgiving. See you
+10:06 Monday.
