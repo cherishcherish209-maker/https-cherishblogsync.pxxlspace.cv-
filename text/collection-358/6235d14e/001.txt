@@ -1,0 +1,100 @@
+【来源：官方自动字幕（I_qQsf6rKiQ.en-orig.json3），第1次尝试成功】
+[00:03] Welcome everyone to "Toronto Bu Duoluo.
+[00:05] " As we mentioned before, I'm currently
+[00:07] working on free nodes, right? For
+[00:09] everyone to use permanently for free.
+[00:11] Now, our mobile application has arrived
+[00:14] on schedule, and I am currently rolling
+[00:16] it out to beta testers.
+[00:18] By the end of this month, I will fulfill
+[00:20] my promise to open the public beta,
+[00:22] allowing 1,000 people to register, and
+[00:25] then gradually adding 150 to 250 people
+[00:27] each month. Alright, without further ado
+[00:29] , as promised, let's first take a look
+[00:31] at the open-source project on my GitHub
+[00:33] . I am using a wrapper software. If you
+[00:35] scroll down and see this image, you
+[00:37] shouldn't be strangers to it; I believe
+[00:39] you are all very familiar with Hiddify.
+[00:41] Why did I choose Hiddify? Because
+[00:43] Hiddify has a particularly great feature
+[00:45] : you can directly add free Warp nodes
+[00:47] within it. This means that after you've
+[00:49] used up the traffic from my nodes, you
+[00:51] can still use Warp nodes for free, all
+[00:53] integrated into one piece of software.
+[00:55] Checking in, registering, logging in,
+[00:58] getting nodes, updating info—everything
+[01:00] is consolidated into this one app.
+[01:03] That is the reason why I chose it. First
+[01:05] , let's click on Simplified Chinese to
+[01:07] take a look at the original software.
+[01:08] Okay, you can see what the Hiddify app
+[01:10] is. The Hiddify app is a free,
+[01:12] open-source, ad-free proxy and VPN
+[01:14] client, supporting Android, iOS, Windows
+[01:17] , macOS, and Linux. It is supported on
+[01:19] all platforms, which means my custom
+[01:21] wrapper software will soon support all
+[01:23] platforms as well.
+[01:25] It will be permanently free, with no
+[01:27] data collection, no ads, and no
+[01:29] interruptions—absolutely free for
+[01:31] everyone to use forever.
+[01:33] As you can see, it is built on Sing-Box
+[01:35] , supports almost all protocols and
+[01:37] subscription formats, and can be used
+[01:39] with any proxy panel, including Hiddify
+[01:41] . Right, you can see the main features:
+[01:43] one app covers all devices, free
+[01:45] configuration software, no need for your
+[01:47] own server, and you can connect using
+[01:48] built-in free Warp and these
+[01:49] configuration files. Multiple protocols
+[01:51] , supports almost all protocols on the
+[01:53] market, supports all subscription modes
+[01:56] , automatic server selection, extra
+[01:58] security and proxy unlocker options, VPN
+[02:00] or mode configuration details, 31
+[02:02] languages, and dark/light themes.
+[02:03] Hiddify is suitable for servers and
+[02:05] computers without a desktop environment
+[02:07] , open-source, community-driven, and
+[02:09] already listed on official app stores.
+[02:11] You can see it's available on the Apple
+[02:12] App Store, Google Play, and it's listed
+[02:14] on the Microsoft Store as well. You can
+[02:16] see all the software package formats
+[02:18] below; it supports Android, iOS, Windows
+[02:20] , MacOS, and Linux. Scrolling further
+[02:22] down, you can find the installation and
+[02:24] tutorials. Our website has step-by-step
+[02:26] illustrated guides for all types of
+[02:28] devices on how to install and use the
+[02:29] Hadessy app, along with all the
+[02:31] tutorials and videos. Then there is the
+[02:33] translation; it supports 31 mainstream
+[02:35] world languages, including Simplified
+[02:37] Chinese, Traditional Chinese, Russian,
+[02:38] and Ukrainian—it even supports these
+[02:40] niche languages. Alright, so, first
+[02:43] let's talk about which country Hadessy
+[02:45] is rumored to have been developed in.
+[02:48] As I recall, or rather in my opinion, it
+[02:50] was created by a netizen from Iran.
+[02:54] It’s said that people in Iran created it
+[02:56] ; back when Hadessy first launched in
+[02:57] beta, it came out of Iran specifically
+[02:59] for users in that region. It was very
+[03:02] popular when it first came out, and I
+[03:03] believe users who knew about Hadessy
+[03:05] back then know it was extremely popular
+[03:06] both in Iran and in our Chinese YouTube
+[03:08] circumvention community. Okay, we can
+[03:09] scroll further down and see the donation
+[03:11] and support section; it’s also
+[03:12] completely free. Right, and what is the
+[03:14] second reason I chose it?
+[03:16] It's that if you add ads to it, or
+[03:18] include information harmful to users, it

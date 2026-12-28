@@ -1,0 +1,100 @@
+[06:49] Enter your email here. Since it's in
+[06:51] beta, enter your invitation code, then
+[06:53] enter your email verification code, set
+[06:54] a password, and your registration is
+[06:56] complete. After finishing registration,
+[06:58] you'll reach the login page. Enter your
+[07:00] account details here and click "Login."
+[07:05] Great, it shows login successful and is
+[07:07] importing nodes. Okay, we are now logged
+[07:10] in. You can see at the top it says "
+[07:11] Toronto Not Many," which is my channel
+[07:13] name. "Freedom is not a crime,
+[07:15] everything is free." My biggest wish is
+[07:17] for no one to ever need a VPN. I promise
+[07:19] : no data collection, no ads, and no
+[07:21] shady backdoors. There's a daily
+[07:24] check-in feature. You get 50MB of data
+[07:26] for every check-in. If you check in
+[07:28] daily, you'll get 1.5 GB of data per
+[07:30] month, plus an extra 200MB if you check
+[07:33] in for seven consecutive days, all for
+[07:35] free forever.
+[07:37] Now, click on "Toronto Not Many," and
+[07:39] you'll see our subscription profile.
+[07:42] Click "Connect" here. Then click "Allow
+[07:44] ."
+[07:46] Click "OK."
+[07:48] Alright, it's finding the route. It has
+[07:50] automatically selected Hong Kong, which
+[07:53] is 371ms, while Japan is 392ms. Since
+[07:55] I'm in Kazakhstan, and this server is
+[07:57] optimized for China, it isn't optimized
+[07:59] for Kazakhstan, which is why the latency
+[08:01] here is so high. Let's select Hong Kong
+[08:03] , then click "Back."
+[08:06] We are connected now.
+[08:09] Let's open YouTube to see if it loads
+[08:11] properly for everyone.
+[08:13] Alright, as you can see, opening YouTube
+[08:15] is no problem at all. The speed here in
+[08:17] Kazakhstan is quite tight because my
+[08:18] current bandwidth is capped at one
+[08:20] megabit; it’s restricted, nothing I can
+[08:21] do about that. It’s not my server node
+[08:23] that’s capped, it’s my own network
+[08:25] connection here in Kazakhstan that’s
+[08:27] been throttled because I’ve used too
+[08:28] much data. Alright, as you can see. Now
+[08:30] let’s exit and open an IP detection
+[08:32] website to show you what our IP looks
+[08:34] like.
+[08:35] I won’t open a ping test since that
+[08:37] takes too long, so let’s just open any
+[08:40] site here; I’ll open ipkk.com, let’s
+[08:42] click it.
+[08:44] Alright, you can see the location is in
+[08:46] Hong Kong, and it shows as a data center
+[08:48] IP, which is non-native, as you can see
+[08:50] .
+[08:51] These are all just running tests, they
+[08:53] are all just running tests. As I
+[08:55] mentioned, this is an optimized network
+[08:57] route, not a residential or native IP
+[08:59] service.
+[09:00] Using residential or native IPs is far
+[09:02] too expensive and unsustainable.
+[09:06] I can only provide you with a
+[09:07] high-quality network, meaning that even
+[09:09] during evening peak hours, my nodes will
+[09:11] be significantly faster and much more
+[09:13] secure than other providers.
+[09:16] Alright, as you can see.
+[09:19] Now let's exit and open Gemini to see if
+[09:21] it loads properly; let's click on Gemini
+[09:23] .
+[09:24] Alright, as you can see, Gemini opens up
+[09:27] just fine. Now let’s exit and open
+[09:29] ChatGPT to check it out; let’s click on
+[09:32] ChatGPT. Alright, as you can see,
+[09:34] ChatGPT also opens up normally. You can
+[09:36] see it is also able to open normally.
+[09:39] Now let’s exit and open, what’s it
+[09:40] called?
+[09:42] Telegram, to see if it can be opened
+[09:44] normally. Alright, as you can see,
+[09:46] Telegram can also be accessed normally.
+[09:48] Now let’s test our Japan node; we’ll
+[09:50] click on Hong Kong, then click on Japan
+[09:52] , and with that, it’s switched.
+[09:54] Then we exit, open the browser to check
+[09:56] our IP, and refresh the page here.
+[10:01] Okay, you can see it’s now switched to a
+[10:03] Japanese IP, which is a data center IP,
+[10:05] not residential, but it uses an
+[10:07] optimized network. Japan is optimized
+[10:09] for all three major carriers. If you’re
+[10:11] a Mobile or Unicom user, I recommend
+[10:13] Japan. If you’re a Telecom user, I
+[10:15] recommend Hong Kong, as Hong Kong uses
+[10:17] top-tier CN2 GIA lines, while Japan uses

@@ -1,0 +1,100 @@
+[06:09] . At this stage, this tutor is already
+[06:11] quite handy. But for adults, the biggest
+[06:13] hurdle is procrastination. If I had to
+[06:15] rely on myself to open the app every day
+[06:17] , I probably wouldn't last more than a
+[06:18] few days, so I just had him take the
+[06:20] initiative to teach me. I gave him
+[06:22] instructions: Start a new lesson for me
+[06:23] every morning at 8 a.m. First, review
+[06:25] the sentences I got wrong, then teach
+[06:27] three new ones across three rotating
+[06:29] scenarios, save them to my space, and
+[06:31] send me a reminder. He immediately
+[06:33] created a scheduled task called "My
+[06:35] English Tutor Daily Lesson," set for 8
+[06:37] a.m. every day, starting tomorrow
+[06:39] morning. The second lesson happens to be
+[06:41] about communicating with my child's
+[06:43] teacher. Once it's ready, he will remind
+[06:45] me in this chat, and the audio will be
+[06:47] attached as well. At the time, I wanted
+[06:49] to see how it worked, so I clicked "Run
+[06:51] " immediately. The interface showed it
+[06:52] was successful, but when I looked at the
+[06:54] space on the right, it was strange—
+[06:56] there was no second lesson. I thought
+[06:57] something went wrong and asked it
+[06:59] directly what happened. Its explanation
+[07:01] surprised me. It turns out it's a
+[07:03] built-in anti-duplication rule: if there
+[07:05] is already a lesson for today, it won't
+[07:07] add a new one, but will only send a
+[07:09] review reminder. So, the "success"
+[07:10] message meant it had finished running
+[07:12] according to that rule. It also asked if
+[07:15] I wanted to start the second lesson now
+[07:16] or wait until tomorrow morning.
+[07:19] I chose to wait until 8:00 AM tomorrow.
+[07:22] The next evening, I opened Muse and saw
+[07:24] a little blue dot next to the tutor chat
+[07:27] . When I clicked in, I saw the message
+[07:29] had been sent at 8:01 AM. The first
+[07:32] sentence was "Good morning, time for
+[07:34] class." Instead of teaching new content
+[07:36] right away, it first listed the three
+[07:38] sentences I got wrong yesterday, asking
+[07:40] me to say them again, with the one to
+[07:42] practice first labeled at the top. After
+[07:44] finishing those three, it officially
+[07:46] started the second lesson: communicating
+[07:48] with my child's teacher, teaching
+[07:49] another three very practical sentences.
+[07:51] To talk to the teacher, start with "
+[07:53] Could I talk to you for a few minutes
+[07:55] about my child?" To ask about their
+[07:57] performance, say "How is my child doing
+[07:59] in class?" Finally, ask what parents
+[08:01] care about most: "Is there anything I
+[08:03] can do at home to help?""Is there
+[08:05] anything I can do at home to help?"
+[08:07] Because it started with a review of the
+[08:09] sentences I got wrong, this audio is 104
+[08:11] seconds long. Let's take a listen.
+[08:13] >> Good morning. Let's first review the
+[08:15] three sentences from your error log that
+[08:16] you haven't mastered yet. Practice this
+[08:18] one first. Remember "I'd like to"—don't
+[08:20] skip "to," and make sure there's an "an
+[08:22] " before "appointment."
+[08:25] >> I'd like to make an appointment for my
+[08:27] son.
+[08:30] >> Now when I open the space, the second
+[08:32] lesson is already there. "Communicating
+[08:34] with my child's teacher" has also
+[08:35] automatically become the previous lesson
+[08:37] . Once you've mastered a sentence in
+[08:39] your error log, just click "Mastered"
+[08:41] below it. It will turn gray and move to
+[08:43] the end of the list.
+[08:45] The number of unmastered sentences
+[08:47] dropped from three to two, which gives a
+[08:49] great sense of accomplishment, like
+[08:51] clearing tasks. At this point, parents
+[08:53] might ask: "Can my child practice
+[08:55] directly with Muse?" The answer is no.
+[08:57] Muse's terms of service clearly state it
+[08:59] cannot be used by anyone under 18.
+[09:01] However, we can do it differently: the
+[09:03] child doesn't need to log in at all; the
+[09:04] parent can set up the lessons. The child
+[09:06] just listens to the prepared audio and
+[09:08] looks at the flashcards. I opened a new
+[09:10] chat and told it that my child is six
+[09:12] years old, and this week the school is
+[09:15] teaching five sight words: see, look,
+[09:17] like, can, and the. I asked it to create
+[09:20] a one-minute children's audio lesson,
+[09:22] using a gentle and slightly slower
+[09:23] female English voice. Each word should
+[09:25] be read twice, followed by a short

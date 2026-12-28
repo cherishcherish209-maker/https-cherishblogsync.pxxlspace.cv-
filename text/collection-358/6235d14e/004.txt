@@ -1,0 +1,72 @@
+[10:19] premium tri-network lines, which are
+[10:20] very balanced. Alright, let’s back out
+[10:23] now and open Gemini with the Japan node
+[10:25] to take a look. I’ll close the entire
+[10:27] Gemini app in the background just to be
+[10:29] thorough.
+[10:30] Opening Gemini. Okay, as you can see, it
+[10:33] opens normally. Now let’s back out and
+[10:35] open ChatGPT.
+[10:37] I’ll close ChatGPT as well and reopen it
+[10:39] . Yeah, okay, you can see that ChatGPT
+[10:42] also opens normally.
+[10:44] It opens just fine.
+[10:46] Now let’s back out, close Gemini again,
+[10:48] and open YouTube to check.
+[10:50] You can see that YouTube also opens
+[10:52] normally. Let’s scroll down. The speed
+[10:54] is a bit slow because my local
+[10:56] connection is throttled to 1 Mbps, not
+[10:58] because the node is slow. You can see it
+[11:00] loads normally, as you can see. Alright
+[11:02] , let’s back out now.
+[11:04] This is the "wrapper" software I
+[11:06] mentioned.
+[11:07] While the name might sound a bit off,
+[11:09] I’ll be honest with you: I use wrapper
+[11:11] software to make things more convenient
+[11:13] for everyone.
+[11:14] Oh, right, I forgot to mention, let’s
+[11:16] turn off this node and click the plus
+[11:18] sign.
+[11:19] If you run out of data on my node, you
+[11:21] can click the plus sign here, then click
+[11:23] "Free."
+[11:25] Here you can select V2, the V2 profile,
+[11:27] and this second configuration file, then
+[11:29] select the third one. We’ll select V2
+[11:31] here, then click continue. Great, the
+[11:33] configuration file has been added
+[11:35] successfully, as you can see. Now let’s
+[11:36] turn on the connection. It’s finding a
+[11:38] route, as you can see. There are so many
+[11:40] nodes; let’s give it a moment. It’s
+[11:41] registering now.
+[11:43] Once registration is complete, it will
+[11:45] test the latency and sort them by the
+[11:47] lowest latency.
+[11:50] Okay, as you can see, this is the
+[11:52] nearest one, meaning the lowest latency
+[11:54] . Is this Austria or Latvia? Doesn’t
+[11:56] matter, we’ll just select it; it’s
+[11:58] connected normally now. Let’s open
+[11:59] YouTube again to see if it works.
+[12:03] You can see that YouTube opens just fine
+[12:05] , wouldn't you agree? Don't you think so
+[12:07] ?
+[12:08] So, what score would you give this
+[12:10] wrapper app?
+[12:11] On a scale of one to ten, how would you
+[12:13] rate it?
+[12:14] Feel free to leave your rating in the
+[12:16] video comment section.
+[12:18] And if you run into any issues while
+[12:20] using my nodes or this proxy software,
+[12:22] please feel free to give me feedback.
+[12:26] You're also welcome to chat with me by
+[12:28] joining my TG group, where I hold random
+[12:30] giveaways every month.
+[12:33] Some prizes are huge, some are small,
+[12:35] but at the very least, I give away nodes
+[12:37] . Thanks for watching this video, and
+[12:39] I'll see you in the next one.

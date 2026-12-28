@@ -1,0 +1,100 @@
+[03:20] will automatically delete the software
+[03:22] itself.
+[03:25] In other words, it is relatively safe
+[03:27] and stable by nature, plus it doesn't
+[03:29] collect any data or insert any ads,
+[03:31] which makes for a very strong user
+[03:33] experience.
+[03:35] Alright, we've said enough, right? Let
+[03:38] me show you the software I’ve prepared.
+[03:40] As you can see here, there's the Android
+[03:42] APK. Currently, it's just the Android
+[03:44] version, and the total size is 428MB,
+[03:47] which includes tests for various formats
+[03:49] .
+[03:50] Next, each installation package contains
+[03:52] four or five sub-packages, each
+[03:54] averaging about 60 to 70MB in size,
+[03:55] meaning you just need to select the one
+[03:58] matching your architecture to install it
+[04:00] .
+[04:01] Alright, so some friends will definitely
+[04:03] ask, how did you set up this software
+[04:05] and this node? Well, you definitely need
+[04:07] to have your own server. My server uses
+[04:09] an optimized network route purchased
+[04:11] through Ewok. But my current setup is
+[04:13] acting up, so in mid-January, I'll be
+[04:16] switching servers. Once my current
+[04:18] subscription expires, there might be two
+[04:20] or three days of downtime, but don't
+[04:22] worry—I'm just reconfiguring.
+[04:24] The current node is clearly routing
+[04:26] inefficiently, so when I pay to switch
+[04:28] nodes next month, I'll upgrade to a
+[04:30] premium route for everyone to use for
+[04:32] free forever.
+[04:34] First, let's log into our Ewok account
+[04:36] so I can show you how much I pay each
+[04:38] month. Alright, as you can see, I have
+[04:40] two active servers: one in Osaka, Japan
+[04:43] , and one in Hong Kong.
+[04:45] Let me show you how much I’ve spent;
+[04:47] click on "Billing," then click on "My
+[04:49] Invoices." See here?
+[04:51] The Japan server is $ 12 a month, and
+[04:53] the Hong Kong one is also $ 12 a month,
+[04:56] totaling $ 24 monthly.
+[05:00] $ 24 is about 170 RMB, so rounding up,
+[05:03] it’s roughly 200 RMB per month.
+[05:08] As you can see, I spend 200 RMB every
+[05:10] month on these servers to provide free,
+[05:12] permanent access for everyone. If you
+[05:14] haven't subscribed to my YouTube or
+[05:16] Telegram channels yet, make sure to do
+[05:18] so now, because public testing opens at
+[05:19] the end of the month, and you'll want to
+[05:21] grab a spot to sign up for permanent
+[05:23] free access.
+[05:25] But for those who don't get a spot,
+[05:26] don't worry—as I said, I will be adding
+[05:29] more capacity gradually.
+[05:31] Anyway, enough rambling, right? How did
+[05:33] I set it all up? It's actually built
+[05:35] using MuseAI. I’m sure those familiar
+[05:38] with MuseAI know how incredibly powerful
+[05:40] it is; it can take over tasks for you
+[05:42] and save you a lot of time, though if
+[05:43] you don't keep an eye on it, it might
+[05:45] mess things up.
+[05:47] But if you monitor it and get everything
+[05:49] set up right, you'll realize it's truly
+[05:51] fantastic and incredibly powerful.
+[05:53] Alright, enough talk.
+[05:55] Let’s stop stalling and get to the test
+[05:56] .
+[05:58] I’ll switch to my phone screen now to
+[06:00] show you how the app opens and runs,
+[06:02] along with how well it loads YouTube and
+[06:04] how the node performs.
+[06:06] Okay, I'm on my phone now. Let's swipe
+[06:09] up and find the app I just built.
+[06:11] I won't show you the open-source proxy
+[06:13] site again since I already showed you
+[06:15] that at the beginning of the video.
+[06:18] Let's open the app directly.
+[06:20] Alright, by default, we aren't logged in
+[06:22] .
+[06:23] Let's click "Log out," then "Sign in or
+[06:25] Sign up."
+[06:27] If you already have an account, log in
+[06:29] here; if not, click "No account?
+[06:32] Sign up" at the bottom.
+[06:33] Let's click that.
+[06:35] It currently requires an invitation code
+[06:37] because we are in closed beta. However,
+[06:39] by the end of this month—that is, in
+[06:41] about seven days—the public beta will
+[06:43] open, and you won't need an invitation
+[06:45] code; registration will be based on
+[06:47] remaining availability.

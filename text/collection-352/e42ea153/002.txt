@@ -1,0 +1,100 @@
+[03:57] beats 2,000 random businesses
+[04:00] everywhere.
+[04:01] Owners talk to each other, and one happy
+[04:03] client in a niche is the best
+[04:06] advertisement you will ever get. Step
+[04:08] two, build the demo first before you
+[04:11] pitch. This is the whole trick, so do
+[04:14] not skip it. Do not walk in with slides
+[04:17] about what a chatbot [music] could do.
+[04:19] Walk in with a working chatbot already
+[04:22] trained on that business's own website,
+[04:24] [music] their services, their prices,
+[04:26] their opening hours, their booking
+[04:28] rules.
+[04:29] Then ask the owner [music] to try to
+[04:31] break it. Here is how you build it. Take
+[04:34] the prospect's website [music] and their
+[04:35] most common questions. Feed those pages
+[04:38] and answers into a chatbot platform.
+[04:41] Test it with the 20 questions a real
+[04:44] customer would ask, fix [music] every
+[04:46] wrong answer, and set the one rule that
+[04:48] matters. When the bot does not know, it
+[04:52] says so, [music] takes a name and
+[04:53] number, and hands over to a human. The
+[04:56] tools are boring and cheap, which is
+[04:58] [music] exactly what you want. Chatbase
+[05:01] is one option. Its hobby plan is $40 a
+[05:04] month on monthly billing or [music] 32
+[05:07] billed yearly with 700 message credits.
+[05:11] Its basic plan is 150 a month or 120
+[05:15] billed yearly with 4,000 credits. Tidio
+[05:19] is the other name you will hear with its
+[05:21] Lyro AI agent.
+[05:24] Starter with Lyro is $39 a month billed
+[05:27] monthly or 33 billed annually for 50
+[05:30] conversations. Growth starts at $75 a
+[05:34] month for 100 conversations.
+[05:36] Notice the units are different. Chatbase
+[05:38] counts message [music] credits, Tidio
+[05:41] counts conversations, so compare
+[05:43] carefully before you commit. And watch
+[05:46] the add-ons. On Chatbase, extra credits
+[05:48] are $40 per thousand, and removing their
+[05:52] branding costs another $99 a month. The
+[05:56] headline [music] price is the floor, not
+[05:58] the bill. For a first demo, the entry
+[06:00] plan is enough. You are not buying
+[06:03] software, you are
+[06:05] proof. [music]
+[06:06] One working demo answering one real
+[06:08] business's real questions is worth more
+[06:11] than a month of cold messages promising
+[06:14] that it could. One warning, because it
+[06:16] will save you a client. Never demo with
+[06:19] invented answers. If the bot quotes a
+[06:22] price the business does not charge or
+[06:25] promises an appointment that does not
+[06:27] exist, the owner will never trust it
+[06:30] again.
+[06:30] Train it only on what the business has
+[06:33] published and show the owner exactly
+[06:35] where every answer came from. Step
+[06:38] three, pricing. The model that works is
+[06:41] a setup fee plus a monthly care fee.
+[06:44] Never a one-off build because the bot
+[06:47] needs watching and watching is the job.
+[06:50] Here are reported examples so you can
+[06:53] sanity check your number.
+[06:54] Published agency guides for a simple FAQ
+[06:57] and lead capture bot, one channel,
+[07:00] answers from the website, captures
+[07:02] contact details, hands off to a human.
+[07:05] Put setup roughly between $500 and
+[07:08] $1,500
+[07:10] with monthly care between $150 [music]
+[07:13] and $400.
+[07:14] For a managed service where you also
+[07:16] handle booking or CRM connections and
+[07:19] monthly updates, reported retainers
+[07:22] commonly land between $200 and $500 a
+[07:25] month.
+[07:26] >> [music]
+[07:26] >> Bigger builds with integrations go
+[07:28] higher, but that is not your first sale.
+[07:31] Your first sale is the simple bot done
+[07:34] well. So, a [music] sane starter offer
+[07:36] looks like this. $500 to set it up, $250
+[07:41] a month to [music] run it. That is an
+[07:43] example, not a promise. Your niche and
+[07:46] your city decide the real number. Now,
+[07:49] check your floor before you quote. The
+[07:51] platform might cost you $40 a month.
+[07:54] Your time to review conversations,
+[07:57] update answers, and send a monthly
+[07:59] report might be two hours.
+[08:01] >> [music]
+[08:01] >> If your fee does not cover the platform,
+[08:04] the usage, and your time with room to
+[08:07] spare, you are not running a business,

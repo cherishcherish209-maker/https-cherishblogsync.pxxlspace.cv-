@@ -1,0 +1,100 @@
+[03:01] >> I'd like to make an appointment to see a
+[03:03] doctor, please.
+[03:08] >> It specifically pointed out that the
+[03:10] three shadowing pauses are a full three
+[03:12] seconds each. Click the three-dot icon
+[03:14] on the far right of the audio to
+[03:16] download it as an MP3, so you can listen
+[03:18] anytime, whether you're commuting or
+[03:20] cooking.
+[03:24] Now that I have the material and the
+[03:25] audio, I hit an old problem: learning in
+[03:27] a chat window means the history gets
+[03:29] longer and longer. Once lessons pile up
+[03:31] , they're impossible to find—it’s like
+[03:34] stuffing loose handouts into a backpack
+[03:36] . So, I just had it create a dedicated "
+[03:38] Space" and named it "My English Tutor."
+[03:41] I put the three sentences and audio for
+[03:43] each lesson in there, along with an
+[03:45] error log to record my mistakes and
+[03:47] remind me which sentence to practice
+[03:48] next.
+[03:49] It took about five minutes to set up the
+[03:52] Space. You can see the layout is very
+[03:54] clear. Right at the top, highlighted
+[03:55] like a marker pen, is the "Practice Next
+[03:57] " section, followed by the progress of
+[03:59] the three scenarios. The doctor's
+[04:00] appointment lesson is already underway,
+[04:02] while the other two haven't started yet
+[04:03] . Further down are the specific lessons
+[04:05] . The audio allows for seeking and speed
+[04:06] control, every sentence includes an
+[04:08] explanation, and you can individually
+[04:09] flag sentences you aren't comfortable
+[04:10] with for your next practice session. At
+[04:12] the very bottom is the error log, which
+[04:14] is still empty.
+[04:15] It said that once I start speaking and
+[04:17] make mistakes, it will record them there
+[04:19] .
+[04:20] Since the Space is ready and the error
+[04:21] log is empty, let's try making a few
+[04:23] mistakes on purpose. To make it easier
+[04:25] for you to see the effect, I've put the
+[04:27] chat on the left and the Space on the
+[04:28] right. I asked it to play the role of a
+[04:30] clinic receptionist and practice booking
+[04:31] a doctor's appointment with me in
+[04:33] English, one sentence at a time. If I
+[04:34] make a mistake, he gives me a hint in
+[04:36] Chinese first instead of the answer.
+[04:37] After all, if a teacher just feeds you
+[04:38] the answers, you won't remember them;
+[04:40] you only truly learn when you correct
+[04:41] them yourself. He gets into character
+[04:43] immediately: "Good morning, City Clinic
+[04:45] , how can I help you?" I simulated the
+[04:47] broken English many people blurt out
+[04:49] when nervous, purposely saying, "I want
+[04:51] make appointment for my son, he have a
+[04:53] fever." See? He didn't just correct me;
+[04:55] he gave two hints. First, I missed a
+[04:57] small word after "want" and one before "
+[04:59] appointment." I just used the phrase
+[05:01] from Lesson 1: "I'd like to make an..."
+[05:03] Second, the verb after "he" needed to
+[05:05] change form. Following his hint, I
+[05:07] corrected it to: "I'd like to make an
+[05:09] appointment for my son. He has a fever.
+[05:11] " He said, "Right, exactly," and then
+[05:13] immediately asked how old my son was. I
+[05:15] purposely left out the plural and
+[05:17] replied, "six year old." He immediately
+[05:19] prompted me that "year" needs the plural
+[05:21] form. Once I changed it to "years," the
+[05:23] receptionist readily gave me a slot for
+[05:25] 10 a.m. tomorrow, and the mock call was
+[05:27] finished. Here is the main point—the
+[05:29] next scene is exactly what I want you to
+[05:31] see most. After the call, I told him, "
+[05:33] Class dismissed," and asked him to add
+[05:35] the sentences I got wrong today to the "
+[05:36] Error Log." Watch the right side of the
+[05:38] screen; the interface changes instantly
+[05:40] . The "Practice Next" section at the top
+[05:42] updated to the sentence I struggled with
+[05:44] most today, and three new entries
+[05:46] appeared in the "Error Log" below. Each
+[05:48] entry crossed out my original sentence,
+[05:49] wrote the correct version below, and
+[05:51] even used red text to highlight exactly
+[05:53] where I went wrong. For example, with "
+[05:55] he have a fever," he noted that "he" is
+[05:57] the third person, so it must be followed
+[06:00] by "has," not "have." As soon as I
+[06:02] finished practicing in the chat on the
+[06:03] left, it was recorded in the space on
+[06:05] the right. No need to take notes by hand
+[06:07] or switch back and forth between screens

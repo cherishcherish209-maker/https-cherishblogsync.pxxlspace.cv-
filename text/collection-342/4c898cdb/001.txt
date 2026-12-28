@@ -1,0 +1,100 @@
+【来源：官方自动字幕（A808qQ-YLKU.en-orig.json3），第1次尝试成功】
+[00:00] Have you ever had this experience:
+[00:01] you’ve used a vocabulary app for a
+[00:03] hundred or two hundred days, and you
+[00:05] nail every multiple-choice question—but
+[00:07] when you actually live abroad or deal
+[00:08] with foreign clients, the phone rings,
+[00:10] they say "Hello," and your mind goes
+[00:12] blank, leaving you unable to squeeze out
+[00:14] a complete sentence. Why does this
+[00:16] happen? Because doing multiple-choice
+[00:17] questions is practicing for a test, not
+[00:19] practicing how to speak. So, what if you
+[00:21] had a private English tutor who knew
+[00:22] exactly where you need English in your
+[00:24] daily life, provided a one-or-two-minute
+[00:26] bilingual audio lesson every morning,
+[00:28] and practiced real-world scenarios with
+[00:29] you? If you make a mistake, it adds it
+[00:31] to a "wrong sentence" log and reviews it
+[00:33] with you at the start of the next lesson
+[00:34] . It could even squeeze in a quick
+[00:36] English lesson for your kids—doesn't
+[00:37] learning English suddenly feel like
+[00:39] something you can actually achieve?
+[00:40] Hello everyone, welcome to San Shao Tech
+[00:43] . In this video, I’ll walk you through
+[00:45] my own process, step-by-step, showing
+[00:47] you how to train such a truly useful
+[00:49] private English tutor from scratch.
+[00:53] Anyone who has lived abroad knows that
+[00:55] the hardest part isn't memorizing words
+[00:57] , but the nervousness of facing specific
+[00:59] situations. So the first step in
+[01:00] training your tutor isn't to ask for a
+[01:02] vocabulary list, but to tell it exactly
+[01:04] where you need to use English. I started
+[01:07] a new chat and sent it just one
+[01:08] paragraph. I live abroad, and the three
+[01:10] things I use English for most are making
+[01:12] phone calls, seeing a doctor,
+[01:13] communicating with my children's
+[01:15] teachers, and discussing collaboration
+[01:16] with foreign clients. Each lesson should
+[01:18] only teach three useful sentences, with
+[01:20] explanations provided in Chinese. What’s
+[01:22] interesting is that it didn't ask any
+[01:23] unnecessary follow-up questions; it just
+[01:24] jumped straight into the first lesson:
+[01:25] calling to make a doctor's appointment.
+[01:27] The three sentences it taught were very
+[01:29] practical. Once connected, start by
+[01:30] saying, "I'd like to make an appointment
+[01:32] to see a doctor, please." It even added
+[01:34] a note that in English, "I'd like to" is
+[01:36] much more polite than saying "I want to
+[01:38] ." It's just like the difference between
+[01:39] "I'd like to book an appointment" and "
+[01:41] I want to book" in Chinese. The second
+[01:42] sentence asks if there are any openings
+[01:44] this week? "Do you have anything
+[01:45] available this week?" The third sentence
+[01:47] is a lifesaver: if the person on the
+[01:48] other end speaks too fast, just say, "
+[01:50] Could you please speak a little more
+[01:52] slowly? I'm still learning English." The
+[01:54] detail that surprised me most was that
+[01:56] it also prepared the audio for shadowing
+[01:58] , reading each sentence twice. And it
+[02:00] even used Aria, the American female
+[02:01] voice I had chosen before, slowed down
+[02:03] to 85%speed—keep in mind, I didn't
+[02:05] mention anything about voice in the chat
+[02:07] ; it remembered all of that on its own.
+[02:11] But pure English shadowing isn't enough
+[02:13] . Imagine you're commuting or cooking in
+[02:15] the kitchen; you can't stare at a screen
+[02:18] to read Chinese explanations. I want it
+[02:20] to feel like having a tutor right there
+[02:22] beside me as soon as I put on my
+[02:23] headphones.
+[02:25] So, I assigned this tutor a fixed pair
+[02:27] of voices. I asked it to add Chinese
+[02:30] explanations using the "snackbalcony"
+[02:32] voice, while keeping the English with "
+[02:35] aria" slowed down to 85%. After every
+[02:37] English sentence, I added a three-second
+[02:39] pause for shadowing, followed by one
+[02:41] final repetition at normal speed. I also
+[02:43] made sure to specify that these two
+[02:44] voices should be used for all future
+[02:46] lessons. It quickly returned a 72-
+[02:48] second audio clip. Let’s listen to a
+[02:49] portion of it.
+[02:51] >> Lesson one: Calling to make a doctor's
+[02:53] appointment. First sentence: "I want to
+[02:55] book a doctor's appointment." Say this
+[02:57] when the call connects. Remember, "make
+[02:59] an appointment" is how you say "book a
+[03:01] visit."
