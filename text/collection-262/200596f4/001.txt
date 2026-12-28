@@ -1,0 +1,3 @@
+Setting up Musemail gives your Muse no access to your Gmail, your Outlook, or any other inbox you own. Your Muse's mailbox is its own. It receives at its own address. It sends from its own address with your approval, and its contents live in the mail tab where you can read every word of it. Between those two mailboxes, there is no pipe.
+
+There is a person, you, carrying chosen messages across and an approval tab on everything that leaves. Can it send as me? No, it sends as itself with your yes. Musemail is not a door into anything of yours. It is an address of your Muse's own.

@@ -1,0 +1,3 @@
+Here's the finished thing first, so you can watch the build with the end already in mind. On screen is one tidy workspace for one repeating job. At the top sit two short files. Below them sit six folders numbered in the order the work actually moves. A person who has never seen this job before can open the top file, read for 1 minute, and tell you what the job is, where it stands right now, and what happens next.
+
+Arrive, sort, make, check, deliver, file. Six honest stages, and most repeating jobs have all six, whether you name them or not. You are not inventing a system. You are filling in six folders whose jobs are already decided. Six folders, two files, one current map line.
