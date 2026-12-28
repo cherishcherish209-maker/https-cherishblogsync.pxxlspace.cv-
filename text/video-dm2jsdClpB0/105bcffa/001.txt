@@ -1,0 +1,100 @@
+【来源：官方自动字幕（dm2jsdClpB0.en-orig.json3），第1次尝试成功】
+[00:00] OpenAI's new GPT-Ada model is absurd.
+[00:04] Did OpenAI just build an AI you're not
+[00:06] allowed to touch? Go check your ChatGPT
+[00:08] menu. It's not there. Yet it's already
+[00:11] designing computer chips. So who gets to
+[00:13] use it? And where does that leave you?
+[00:15] Today I'll show you what this new model
+[00:17] is, what it can do, and how it works.
+[00:20] Then I'll tell you who can actually get
+[00:22] in. And stick around because there's a
+[00:24] safety detail that helps explain why the
+[00:26] door is mostly shut. Let's start with
+[00:29] the basics. The new model is called
+[00:31] GPT-Ada.
+[00:32] OpenAI showed it to the world on
+[00:34] December 21st, 2026. The name comes from
+[00:38] Ada Lovelace. She was a math expert back
+[00:41] in the 1800s. She imagined that a
+[00:43] machine built to do sums could one day
+[00:45] write music. That's a big idea for
+[00:48] someone who had never seen a modern
+[00:49] computer. And OpenAI picked her name on
+[00:52] purpose. Now, here's what makes this
+[00:54] launch different. Most of the time, a
+[00:56] new model shows up and you go try it.
+[00:58] Not this time. GPT-Ada comes through a
+[01:01] brand new program called OpenAI Voyager.
+[01:04] Think of Voyager like an early access
+[01:06] club. But it's a small club. It's for a
+[01:09] select group of companies and research
+[01:11] teams.
+[01:11] Those groups get to try new AI powers
+[01:14] before most people do. They can also
+[01:16] work with OpenAI to build brand new
+[01:18] ones. Some of those may be made just for
+[01:20] that one partner. And GPT-Ada is the
+[01:23] very first model inside that club.
+[01:25] So what should you expect from it? Don't
+[01:27] expect a friendlier chat buddy. This one
+[01:29] is pointed at hard technical work.
+[01:31] OpenAI talks about things like designing
+[01:34] chips, writing software, making games
+[01:37] and animation, controlling robots,
+[01:40] helping engineers design physical parts.
+[01:42] It even lists science work like studying
+[01:45] space and tiny particles. That's a
+[01:48] widespread. And OpenAI says it's still
+[01:50] figuring out everything this model can
+[01:52] do. So when you hear people say they
+[01:54] know exactly where this goes, be
+[01:56] careful. Even the people who built it
+[01:58] are still exploring. In a moment, I'll
+[02:00] walk you through how it actually works.
+[02:02] It's simpler than you think. Okay, so
+[02:04] how does GPT Ada work? First, it's
+[02:07] what's called a reasoning model. That
+[02:09] just means it thinks before it answers.
+[02:11] It doesn't blurt out the first thing. It
+[02:13] works through the problem, then replies.
+[02:16] Second, you can give it more than words.
+[02:19] It can take in text, pictures, and
+[02:21] sound.
+[02:22] What comes out is text. But remember,
+[02:25] code is text too, and code can build a
+[02:28] lot of things. Third, you can choose how
+[02:31] hard it thinks. A small job can get a
+[02:33] little thinking. A big job can get much
+[02:36] more. There's also something called
+[02:37] persistent mode. In plain words, the
+[02:40] model gets a set amount of time to keep
+[02:42] working. So it doesn't just try once and
+[02:44] stop. It can try, look at what happened,
+[02:47] and build on that. It's like the
+[02:49] difference between a quick guess and a
+[02:51] full afternoon at your desk. Fourth, it
+[02:54] can work in teams.
+[02:55] You may have heard the word agent. An
+[02:57] agent is an AI that does steps for you,
+[03:00] not just talks. With GPT Ada, you can
+[03:03] have lots of agents working on one big
+[03:05] job.
+[03:06] But first, a quick pause before I show
+[03:08] you the next part. Inside the AI Profit
+[03:10] boardroom, we've got a 30-day AI
+[03:12] roadmap. It gives you a clear order to
+[03:15] follow, so you're not guessing what to
+[03:16] learn next. There are also four coaching
+[03:19] calls every week. If you get stuck
+[03:21] setting up a task or your AI keeps
+[03:23] giving you weak answers, bring it to a
+[03:26] call and get help working through it.
+[03:28] And with AI moving toward bigger jobs,
+[03:30] giving clear instructions is a skill to
+[03:32] practice now. Link in the description or
+[03:34] go to aiprofitboardroom.com.
+[03:37] And fifth, there's where it lives.
+[03:39] Voyager customers can use it in Codex,
+[03:41] which is OpenAI's coding tool. They can
+[03:44] also use it through the API, which is

@@ -1,0 +1,100 @@
+[03:46] how software plugs into the model, and
+[03:48] they can use it through partner
+[03:49] platforms.
+[03:50] There's one more path, too. Some
+[03:52] partners don't run it themselves.
+[03:54] Instead, OpenAI's researchers run the
+[03:57] experiments for them. Now you know how
+[03:59] it works. Let's look at what it's done
+[04:01] so far.
+[04:02] One heads up first. These results come
+[04:04] from OpenAI and its partners. Most of
+[04:06] them haven't been checked by outside
+[04:08] groups, so treat them as early claims,
+[04:10] not settled facts. Here's the chip one.
+[04:13] OpenAI asked it to design a computer
+[04:15] processor from a written description. At
+[04:17] its highest thinking setting, 90% of the
+[04:20] designs passed all three of OpenAI's
+[04:23] checks. The passing ones averaged an
+[04:25] estimated five times the speed of the
+[04:27] reference design. GPT-6.3
+[04:30] Astra, OpenAI's main public model,
+[04:33] averaged about two times in the same
+[04:35] test.
+[04:36] Then there's software. One engineer used
+[04:38] about 70 GPT-4 agents over two days.
+[04:42] They built a JavaScript engine, which is
+[04:44] the part that runs code on many
+[04:46] websites.
+[04:47] It passed over 98% of more than 99,000
+[04:51] tests. OpenAI also says a team of these
+[04:54] agents made GPT-6.3
+[04:56] Astra run over 30% faster in Codex in
+[05:00] terms of how much it can get through.
+[05:02] So, one AI helped speed up another AI.
+[05:06] Read that again because it's a big deal.
+[05:08] Now, robots. In one test, a robot
+[05:11] playing piano was missing 12 out of 59
+[05:14] notes. In under 20 minutes, it was
+[05:16] playing all 59 correctly. There's car
+[05:19] design, too. Working with Mazda, an
+[05:21] early version of the model cut drag by
+[05:23] 9.3% on a CX-5 in computer tests.
+[05:27] Drag is the air pushing back on a car.
+[05:30] And that was in a simulation, not on the
+[05:32] road. And then there are games. A small
+[05:35] team used it to turn a world from a film
+[05:37] called Critters into a game you can
+[05:39] play.
+[05:40] OpenAI also showed a rally car scene
+[05:42] made in Blender, a free 3D tool, with
+[05:45] the sounds created through code. See the
+[05:48] pattern? These aren't one-line answers.
+[05:50] They're long jobs with lots of steps
+[05:52] where the AI has to keep going and keep
+[05:54] checking. That's the real shift here.
+[05:57] The question is moving from what can AI
+[05:59] tell me to what can AI work through with
+[06:02] me. Now, let's talk about that safety
+[06:04] detail I mentioned. OpenAI has a system
+[06:06] for rating how risky its models could
+[06:09] be. On cyber security, GPT-4 hits the
+[06:12] top level, called critical.
+[06:14] That means it's very strong with
+[06:16] computer security tasks, and that kind
+[06:18] of skill could do harm in the wrong
+[06:20] hands. It also rates high for biology
+[06:23] and chemistry, and high for helping
+[06:25] improve AI itself.
+[06:26] GPT-6.3
+[06:28] Astra has those same ratings, so this
+[06:31] isn't totally new ground. But it helps
+[06:34] explain why OpenAI is careful about who
+[06:37] gets in. OpenAI says it has safeguards
+[06:39] in place, like training the model to
+[06:41] refuse harmful requests and watching for
+[06:43] misuse. So who can use this new update?
+[06:46] Right now, it's invite only. It's for
+[06:49] approved companies and research
+[06:51] organizations through OpenAI and its
+[06:53] cloud partners. To get in, you have to
+[06:55] pass eligibility checks. You have to be
+[06:58] in a supported location, and you have to
+[07:00] agree to extra rules on top of the
+[07:03] normal ones. OpenAI says access depends
+[07:05] on the problem you want to solve and the
+[07:07] powers you need. There's a form on the
+[07:10] OpenAI Voyager page where organizations
+[07:12] can register interest. Filling it in
+[07:14] doesn't mean you're in. If you're a solo
+[07:16] creator or a small business owner, you
+[07:19] most likely won't be using GPT-4 this
+[07:21] week. And that's okay. OpenAI says it
+[07:24] plans to bring many of these powers to
+[07:26] its widely available models later.
+[07:28] It hasn't given a date, so I won't guess
+[07:31] one. But you can get ready today. Here's
+[07:33] how. Pick one job you do every week that
+[07:36] has a lot of steps. Maybe it's
+[07:38] researching a topic, then writing about

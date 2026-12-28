@@ -1,0 +1,100 @@
+[03:36] This exact living playbook system is
+[03:39] inside too, with the agent, the vault
+[03:41] template, every prompt, and the
+[03:43] automation template. And we run four
+[03:46] coding calls every week. So if Hermes or
+[03:48] your Obsidian setup gets stuck, you can
+[03:50] bring it to a call and work through it.
+[03:52] Link in the description or go to
+[03:54] aiprofitboardroom.com.
+[03:56] And if you're just getting started, join
+[03:58] the AI Success Lab. It's our free
+[04:00] community, so it's an easy to begin.
+[04:03] Inside, you'll find the full process,
+[04:05] the SOPs, and over 100 AI use cases like
+[04:09] this one. You'll also get all the video
+[04:11] notes from this episode. That way, you
+[04:13] don't have to keep pausing and rewinding
+[04:15] to catch every step. Just open the
+[04:17] notes, go back over the setup at your
+[04:19] own pace, and try it with your own
+[04:21] files. Then pick another use case and
+[04:23] keep building from there. The links are
+[04:25] in the comments and description. Okay,
+[04:28] back to the build. In my build, you
+[04:30] approve those changes inside Agent OS.
+[04:33] Then the real notes update, the version
+[04:35] number goes up, and a changelog records
+[04:37] what changed, when, and which call it
+[04:40] came from. The next person who takes a
+[04:42] call works from the new version. It can
+[04:44] also write the next steps and draft your
+[04:46] follow-up messages. These are drafts. A
+[04:49] person reads them and presses send.
+[04:51] Now, how do you set this up? Install
+[04:53] Obsidian and make your vault. Install
+[04:56] Hermes and add the Obsidian connector. I
+[04:59] also made a separate Hermes profile for
+[05:01] this job, so it has its own memory and
+[05:03] settings. Put your call transcript in
+[05:05] the calls folder, run Hermes from inside
+[05:07] the vault, and give it this prompt. A
+[05:09] new call transcript just landed. Read it
+[05:12] and every note in the playbook folder.
+[05:14] Find what this call teaches the team.
+[05:16] For each lesson, pick the exact line
+[05:18] that should change and write the
+[05:20] improved line. Do not edit the playbook.
+[05:23] Write your changes into the proposals
+[05:25] folder with the old line, the new line,
+[05:27] and why.
+[05:28] Then write next steps and draft
+[05:30] follow-ups. Drafts only, never send
+[05:32] anything. Now the second build and that
+[05:35] member question. Is it safe to give
+[05:37] Telegram write access to your vault?
+[05:40] Telegram is just a chat app on your
+[05:41] phone, and your vault holds your
+[05:44] business brain. So I built a vault
+[05:46] concierge, a helper you can message from
+[05:48] your phone.
+[05:49] It answers from your notes and tells you
+[05:51] which note it used so you can check it.
+[05:53] It's read only by default. If you ask it
+[05:56] to change something, it sends a proposal
+[05:58] to Agent OS and waits for your approval.
+[06:01] Here's how I locked it. Each time a
+[06:03] message comes in, Hermes works on a
+[06:05] locked copy of the vault where every
+[06:07] file is set to read only. So if the AI
+[06:10] slips up, the computer itself blocks the
+[06:12] write. To be clear, that's my own setup.
+[06:15] The connector alone doesn't create that
+[06:17] lock. So read from your phone and
+[06:19] approve any changes yourself. And keep
+[06:22] anything truly private out of the
+[06:24] folders the concierge can read.
+[06:26] The third build is about training.
+[06:28] Hermes has a learn command. Point it at
+[06:30] a folder, a web page, or your notes, and
+[06:33] it turns them into a reusable skill. So
+[06:35] take a training course your team never
+[06:37] opens and ask Hermes for short skill
+[06:40] notes. Each one says when to use it,
+[06:42] lists a few simple steps, and ends with
+[06:45] a check. The Obsidian skills can link
+[06:47] each note back to your playbook. Put it
+[06:50] all together and you get a team brain.
+[06:52] Obsidian's graph view shows your notes
+[06:54] as dots joined by lines so you can see
+[06:57] how it all connects. This works beyond
+[06:59] buyer calls, too. Run it on seller calls
+[07:01] to improve your answers to tough
+[07:03] questions.
+[07:04] Use closing calls to keep your checklist
+[07:06] up to date. Now, you might have some
+[07:08] doubts. I'm not technical. If you can
+[07:11] make a folder, type one line, and paste
+[07:13] a prompt, you can start.
+[07:15] What if it writes something wrong in my
+[07:17] playbook? The prompt tells it not to

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（f6sgExo0bP0.en-orig.json3），第1次尝试成功】
+[00:00] Muse shared spaces just changed
+[00:02] everything. Picture this: you open up an
+[00:05] AI tool, you tell it what you want, it
+[00:07] builds you a little workspace, a
+[00:09] tracker, a planner, a board. That part
+[00:12] already happened a few weeks ago. But
+[00:14] here's what just happened this week.
+[00:16] Meta said you can now invite other
+[00:19] people into that same workspace. Your
+[00:21] team can jump in. They can edit it. They
+[00:24] can build it [clears throat] with you at
+[00:25] the same time. And that's not even the
+[00:28] biggest part. Meta also said your AI
+[00:31] agent can now talk to someone else's AI
+[00:33] agent, not through you, directly, agent
+[00:37] to agent. Stick with me because by the
+[00:40] end of this, you're going to see exactly
+[00:42] how this applies if you run a business,
+[00:44] if you run a team, or if you're just
+[00:46] trying to get more done with less
+[00:48] stress.
+[00:49] Let's slow down for a second because a
+[00:51] month ago, this same tool could only do
+[00:54] one thing. It could build you a private
+[00:57] space just for you.
+[00:59] A shopping list, a trip planner, a gift
+[01:02] tracker. Useful, but lonely. Only one
+[01:05] person could touch it. Now, a few weeks
+[01:08] later, that single player tool just
+[01:10] became multiplayer. And on top of that,
+[01:13] the AI agents themselves got a way to
+[01:15] coordinate with each other. That's two
+[01:18] big jumps back to back in under two
+[01:20] months. That's a fast pace.
+[01:23] And it tells you something. The
+[01:25] companies building these tools are
+[01:27] racing to make AI less of a solo
+[01:29] assistant and more of a shared teammate.
+[01:32] So let's break down what actually
+[01:34] launched.
+[01:35] There are two separate pieces here, and
+[01:37] I want you to keep them separate in your
+[01:38] head because people are already mixing
+[01:40] them up online. The first piece is
+[01:43] called shared spaces.
+[01:45] Think of a space as a little custom tool
+[01:48] Muse builds for you just by you
+[01:50] describing what you want. A gift
+[01:52] tracker, a trip board, a concert
+[01:54] planner.
+[01:55] Before, only you could see it and edit
+[01:58] it. Now, you can invite people in. They
+[02:01] can add things. They can change things.
+[02:04] Everyone sees the updates at the same
+[02:06] time. The second piece is called Muse
+[02:09] Network.
+[02:10] This one is different and honestly, it's
+[02:13] the one that matters more long term.
+[02:15] Muse Network lets your personal AI agent
+[02:18] connect with the AI agent that belongs
+[02:20] to someone you trust.
+[02:22] Your agent and their agent can then talk
+[02:24] to each other. They can compare
+[02:26] schedules, they can pass along
+[02:28] information. They can handle the back
+[02:30] and forth so you don't have to.
+[02:32] So, shared spaces is people working
+[02:35] inside one shared board. Muse Network is
+[02:38] AI agents working with other AI agents
+[02:41] behind the scenes. Different tools, same
+[02:44] idea. Less doing everything alone. Now,
+[02:47] here's the part I actually want to dig
+[02:49] into because this is the detail that
+[02:51] explains why this matters.
+[02:54] Think about how most teams work right
+[02:56] now. Someone has an idea, they put it in
+[02:58] a group chat. Someone else replies in a
+[03:01] different thread. Someone forgets to
+[03:03] check the group chat. Someone asks the
+[03:05] same question that was already answered
+[03:07] 3 days ago. That's not a system. That's
+[03:10] just noise with deadlines attached.
+[03:13] Quick pause before I show you the next
+[03:14] part.
+[03:15] Inside the AI Profit Boardroom, we've
+[03:18] already built a 30-day roadmap just for
+[03:20] shared AI workspaces like this one. Day
+[03:23] one, you set up your first shared space
+[03:26] and invite your team in.
+[03:27] Day two, you connect your app so it
+[03:30] updates itself in the background. Day
+[03:32] three, you build your first agent to
+[03:35] agent style workflow for scheduling or
+[03:37] follow-ups. We walk through all of it
+[03:40] live on four coaching calls every single
+[03:43] week and members are already running
+[03:45] this exact stack for their own content
+[03:47] and client work right now.
+[03:49] Link in the description or go to

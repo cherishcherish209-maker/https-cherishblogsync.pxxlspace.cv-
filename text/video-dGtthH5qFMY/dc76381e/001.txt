@@ -1,0 +1,16 @@
+【来源：官方自动字幕（dGtthH5qFMY.en-orig.json3），第1次尝试成功】
+[00:00] Anti-gravity on your phone is wild. With
+[00:03] the new Google Anti-gravity app, you can
+[00:05] run AI agents straight from your phone.
+[00:08] Remote agents do the work without your
+[00:09] laptop. Your phone buzzes when an agent
+[00:12] gets stuck or finishes. You can preview
+[00:15] your app right on your screen. Change
+[00:17] your mind halfway and just send a new
+[00:19] instruction. Approve or block key
+[00:21] actions with a tap.
+[00:23] Connect GitHub and check exactly what
+[00:25] changed in your code. It can even work
+[00:27] with Gmail, Docs, Sheets, and Slides.
+[00:31] One screen shows which agents are
+[00:33] running, done, or waiting on you.

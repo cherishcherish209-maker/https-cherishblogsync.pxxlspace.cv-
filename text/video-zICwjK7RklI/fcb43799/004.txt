@@ -1,0 +1,100 @@
+[11:34] this month. They get a different thank
+[11:36] you because they've earned it.
+[11:38] That's four jobs that normally sit in
+[11:40] four different places, and you'd miss at
+[11:42] least one of them on a busy day. Here's
+[11:45] another bot for the same kind of shop.
+[11:47] This is Store Titan. The tall beams of
+[11:49] light are your best sellers. The boxes
+[11:52] glowing red are about to run out. You
+[11:54] don't have to read a spreadsheet to
+[11:55] understand it. Red box, order more. And
+[11:58] when you want people to buy the thing,
+[12:00] there's Pixel.
+[12:02] This one makes ads. It put a sample
+[12:04] jacket on a stage and flew eight
+[12:06] different ad ideas in around it. Now
+[12:08] you're choosing from eight ideas, and
+[12:10] that's a lot easier than staring at a
+[12:12] blank page. Content bots are where
+[12:15] Grokbot really shows off. You give this
+[12:17] one a single idea, a cozy autumn evening
+[12:21] for a shop that sells candles.
+[12:23] The idea glows, it bursts, and out come
+[12:27] four finished pieces, a reel, a
+[12:29] carousel, some stories, and a pin. One
+[12:32] idea in, four pieces out, and they all
+[12:35] say the same thing in their own way.
+[12:38] This is a bot called Reel. It wrote a
+[12:40] carousel for a coach and hung every
+[12:42] slide in a gallery you can walk round.
+[12:45] The hook says, your clients don't want
+[12:47] 10 hours of you.
+[12:48] That's a good hook. Then there's
+[12:50] Kitsune, named after the fox with nine
+[12:53] tails. It plans a video in nine scenes.
+[12:56] The fox runs off and every tail leaves a
+[12:59] scene card behind it.
+[13:00] Pick one person to help, say your
+[13:02] promise in one line, and on it goes. You
+[13:05] could get the same plan as a list, but I
+[13:08] bet you'd remember the fox. And that's
+[13:10] the trick to steal here.
+[13:12] When you ask a bot for a plan, ask it to
+[13:14] show you the plan as a place. You'll
+[13:16] spot what's missing much faster. Now, a
+[13:19] quick one that could save you a lot of
+[13:21] waste. A lot of people set up their bots
+[13:24] to check for things on a timer. Check
+[13:26] the inbox every five minutes, check the
+[13:29] orders every 10, check the reviews every
+[13:31] hour. So a bot called Token Saver built
+[13:34] this to show what that adds up to.
+[13:37] Five towers. Every time one flashes, a
+[13:40] bot has woken up to look for something.
+[13:42] And watch the number at the top. 840
+[13:45] checks in one day.
+[13:47] Most of them found nothing. Then it
+[13:49] flips the switch. The towers go sleep.
+[13:52] Now a tower wakes up when something
+[13:54] really happens. An email arrives, an
+[13:57] order comes in, somebody fills in your
+[13:59] form.
+[14:00] Same five jobs, 80 runs. In this
+[14:02] example, that's about 90% less work for
+[14:05] the same result. So before you build
+[14:08] another bot, look at the ones you've
+[14:10] got. If it's waking up to check, see if
+[14:12] it can wait to be told. This is the one
+[14:15] for anybody who wants to be found by AI.
+[14:18] People ask Grok and ChatGPT what to buy
+[14:21] now. So, where do those answers come
+[14:23] from?
+[14:24] A bot called Source Map drew it as a
+[14:26] galaxy. Every star is a source. The
+[14:29] bright gold ones are the ones that
+[14:31] matter most. And the camera flies you
+[14:33] from star to star so you can see where
+[14:35] you need to show up.
+[14:37] This is Search Agent OS. It's an answer
+[14:40] engine system built inside Grok bot. And
+[14:43] it's got friends. Question Miner fills a
+[14:45] football pitch with the questions buyers
+[14:47] ask. Every light is a question. Mention
+[14:50] Radar puts the scores up on the big
+[14:52] screen. It asked eight buyer questions
+[14:54] about a made-up skincare brand and
+[14:56] counted who got named. The made-up brand
+[14:59] got zero, which is fair enough because
+[15:01] it doesn't exist. But now you can see
+[15:03] who does get named and how often. Then
+[15:06] Answer Writer writes the missing
+[15:08] answers. It gives you a clear question,
+[15:10] a straight answer, and the reason behind
+[15:12] it, ready for a person to check before
+[15:15] it goes on the site. Find the question,
+[15:17] see who gets named, write a better
+[15:19] answer. Then check again next month. No
+[15:22] bot can promise you'll be the name that
+[15:24] comes up, but if your website never
+[15:26] answers the question, you've made it

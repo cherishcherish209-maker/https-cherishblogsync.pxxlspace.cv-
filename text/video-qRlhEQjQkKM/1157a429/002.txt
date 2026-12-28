@@ -1,0 +1,100 @@
+[04:03] back with six fixes. One was to leave
+[04:06] out a customer's name until the owner
+[04:07] said yes. Another was to stop making up
+[04:11] roof check steps.
+[04:12] Once the plan passed, a builder bot made
+[04:15] the real things. I got a website with a
+[04:17] 3D sunrise, a carousel with seven cards,
+[04:21] and three adverts with moving 3D scenes.
+[04:25] But looking good is not the same as
+[04:27] being true. So, a critic bot marks
+[04:30] everything out of 10. One advert scored
+[04:33] a four. It had taken a customer's
+[04:35] review, changed the words, and written
+[04:38] it like a real quote.
+[04:40] The line came out and the score went up
+[04:42] to eight. You never want to put words in
+[04:44] a customer's mouth. There was another
+[04:47] slip, too. One draft made the warranty
+[04:50] sound wider than it was.
+[04:52] So the bot saved a new rule. Every claim
+[04:55] has to match the facts word for word.
+[04:58] Then comes the gate. Anything that sends
+[05:01] or posts has to stop and wait for your
+[05:04] yes. So the replies and the email sit
+[05:06] there as drafts. Before anything goes,
+[05:09] it asks for what it still needs. Things
+[05:12] like a real phone number or whether it
+[05:15] can use someone's words.
+[05:16] Don't rely on a chat message alone for
+[05:18] this. Grokbot has a setting called auto
+[05:21] review where you can add your own ask
+[05:24] first rules. Add one for sending and one
+[05:27] for posting.
+[05:28] Does this agent OS improve itself? In
+[05:31] [snorts] one simple way. It saves a
+[05:33] lesson from each review and the next
+[05:35] thing it makes has to follow it. It's
+[05:38] learning from notes.
+[05:39] It is not rewriting its own code. And
+[05:42] you still need to look. In my demo, the
+[05:45] critic read the code for the pages, but
+[05:47] it did not watch them run. The first
+[05:49] website also looked plain, so I sent it
+[05:52] back.
+[05:53] You don't need any code for that. Just
+[05:54] say what you want changed. Does it only
+[05:57] work for solar? It runs on your facts,
+[05:59] so it isn't tied to one trade. But be
+[06:02] careful.
+[06:03] I only tried level one on a second
+[06:05] made-up business, a dog groomer. It said
+[06:08] one thing nobody had told it, and I
+[06:11] haven't tested this on a real business
+[06:13] or sent anything to real people.
+[06:16] So what changes for you? Right now, you
+[06:18] might open a blank chat, explain your
+[06:21] business again, and check every word on
+[06:23] your own. With an agent OS, your facts
+[06:26] are saved and one bot checks another.
+[06:29] Is this only for tech people? Every
+[06:31] level is built with messages. If you can
+[06:33] send a text, you can give this a go. And
+[06:36] what if it does something silly? It
+[06:38] might.
+[06:39] The editor, the critic, and the gate
+[06:41] lower the risk, but you're still the
+[06:43] boss. Here's what you can do this week.
+[06:46] Step one, make one bot. Give it a page
+[06:49] about your business. Say what you do,
+[06:51] who you help, and what it must never
+[06:54] say. Step two, give it today's questions
+[06:57] from customers. Ask it to draft replies
+[07:00] and read every one.
+[07:02] Step three, when it gets something
+[07:04] wrong, tell it to remember the fix. Say
+[07:07] the right fact in one short line. Step
+[07:10] four, once you trust level one, add
+[07:13] editor.
+[07:14] That one bot can save you a lot of
+[07:16] checking. Go one level at a time. A
+[07:18] small setup you understand beats a big
+[07:21] one you don't. Tell me in the comments,
+[07:23] which level would you set up first?
+[07:26] And before you go, there's a window
+[07:28] right now where most business owners
+[07:30] haven't figured this out yet. That
+[07:32] window won't stay open forever. So get
+[07:34] ahead on learning it inside the AI
+[07:37] Profit Boardroom. You get the full Agent
+[07:39] OS zip file ready to install and the
+[07:42] complete 30-day roadmap. You get daily
+[07:45] tutorials so you can learn one new step
+[07:47] at a time.
+[07:48] You get full coaching calls every week
+[07:51] so you can ask about your own setup. You
+[07:53] get a prompt library so you're not
+[07:55] staring at a blank box, and you get the
+[07:58] member map so you can find other
+[07:59] members. Link in the description or go
+[08:02] to aiprofitboardroom.com.

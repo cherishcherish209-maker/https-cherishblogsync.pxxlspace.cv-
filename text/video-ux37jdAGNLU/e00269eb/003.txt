@@ -1,0 +1,100 @@
+[07:52] tread bite? See the base move? One drop
+[07:55] reveals it. Those titles are short on
+[07:58] purpose. You read one in a blink, and
+[08:01] then you watch it happen. Now the lights
+[08:03] along the top move to motion. Three
+[08:05] scenes get coded at the same time, and I
+[08:08] do mean coded. There's no stock video in
+[08:11] here. Astra writes a small webpage for
+[08:13] each slide, and the page draws the
+[08:16] picture live.
+[08:17] Watch the speaker. The cone pushes and a
+[08:20] ring of sand jumps outward. Look at the
+[08:22] grain in the wood and the brass edge
+[08:24] around the cone. All of that is code.
+[08:27] Because it's code, you can change it
+[08:29] later without starting again. Ask for a
+[08:31] darker wood, a slower ring, or your own
+[08:34] product color. Then comes the part I
+[08:36] asked you to stay for.
+[08:37] The studio takes six photos of the
+[08:40] finished scene spread across the five
+[08:42] seconds. It hands them back to Astra and
+[08:44] asks what a tough art director would
+[08:46] fix. Here's the skincare scene on the
+[08:49] first try. A bottle, a drop, and a soft
+[08:52] purple room. And here it is after Astra
+[08:55] looked at its own photos. The room is
+[08:57] deeper. There are tiny bubbles in the
+[08:59] glass, and the drop opens into a round
+[09:02] pool with ripples running out.
+[09:04] Nobody told it to do that. It saw the
+[09:06] photos and it made the call. You can use
+[09:09] the same trick anywhere. Whenever an AI
+[09:12] makes something you look at, give it a
+[09:13] photo of the result and ask what it
+[09:16] would fix.
+[09:17] Then two more scenes. A travel backpack
+[09:20] tucks in its own straps and folds down
+[09:22] into its front pocket. And one tap on a
+[09:25] spacebar sends a wave of light across a
+[09:27] keyboard.
+[09:28] If you sell products, think about what
+[09:30] your product does in five seconds. A lid
+[09:33] that clicks, a fabric that stretches, or
+[09:36] a box that opens. That's your slide.
+[09:39] You're looking for one action people can
+[09:41] see. When the scenes are done, you go to
+[09:43] review. This is the whole carousel in a
+[09:46] phone, exactly as people will see it.
+[09:49] Swipe through it yourself. Read every
+[09:51] line and watch every scene twice. Then
+[09:54] talk to it. I wanted the shoe to arrive
+[09:57] sooner, so I picked slide one and typed
+[09:59] that.
+[10:00] Bring the shoeing sooner and make the
+[10:02] sole bigger. Astra opens that one scene,
+[10:05] makes the change, takes new photos, and
+[10:08] checks it again. The other slides stay
+[10:11] as they were. That's how you'd work with
+[10:13] a designer. One slide, one clear note. A
+[10:16] good note says what you see and what you
+[10:18] want instead.
+[10:20] Make it pop is hard to act on. Bring the
+[10:22] shoe in sooner is easy. And when it's
+[10:25] right, tick the box that says you've
+[10:27] swiped every slide. The next buttons
+[10:29] stay locked until you do.
+[10:31] Then press export and each slide becomes
+[10:34] a finished video at the right size for
+[10:36] Instagram. That's the tall shape, so it
+[10:39] fills more of the screen than a square
+[10:41] post.
+[10:42] Every frame gets drawn fresh at full
+[10:44] size, so the small details stay sharp.
+[10:47] Music goes on at the end. Use something
+[10:49] original or something you have the
+[10:51] rights to use. Let's run a second one
+[10:54] because one good result could be luck.
+[10:56] This time, the idea is five things
+[10:59] GPT-6.3 Astra can do now. I pasted in
+[11:02] the facts from OpenAI, picked a
+[11:04] different brand, and changed the word to
+[11:06] Astra.
+[11:07] Watch what it does with dry facts.
+[11:10] Better websites turns into a cold orange
+[11:13] soda can crashing onto a web page with
+[11:15] slices of citrus flying out behind it.
+[11:18] Following a storyboard turns into three
+[11:20] pencil sketches and a paper plane that
+[11:22] flies the path they draw. Natural
+[11:25] movement turns into an iron ball
+[11:27] smashing through a wall of ice.
+[11:29] Hearing and seeing turns into a
+[11:31] drumstick hitting a cymbal as the sound
+[11:33] wave peaks. And working for hours turns
+[11:36] into a tiny wooden town that gets built
+[11:38] while day turns to night.
+[11:40] Every one of those came from a sentence
+[11:42] that would put you to sleep on its own.
+[11:44] So, here's a prompt you can take with

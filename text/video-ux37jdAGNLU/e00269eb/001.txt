@@ -1,0 +1,100 @@
+【来源：官方自动字幕（ux37jdAGNLU.en-orig.json3），第1次尝试成功】
+[00:00] GPT 6.3 Astra can now make your
+[00:02] Instagram carousels, and every slide
+[00:05] moves. A trail shoe [music] kicks up red
+[00:08] dust. A wooden speaker sends rings
+[00:11] through the sand.
+[00:12] One pink drop falls and a whole skincare
+[00:15] launch opens up around [music] it. Astra
+[00:17] made each of these scenes from a single
+[00:19] sentence inside my Agent OS.
+[00:22] Today, you're getting the full tour.
+[00:24] You'll see the real carousels on my own
+[00:27] Instagram and why people save them.
+[00:29] You'll walk through the rooms that find
+[00:31] the ideas, write the posts, and answer
+[00:33] the comments. Then you'll watch Astra
+[00:35] build two new carousels from a blank
+[00:38] box. Stay for the part where it takes
+[00:40] photos of its own work, decides it can
+[00:42] do better, and goes back in.
+[00:44] By the end, you'll know how to turn one
+[00:46] idea into a swipable post for your store
+[00:49] or your agency. Let's open it up. This
+[00:51] is the showreel in Carousel Studio. It's
+[00:54] a new tab in the Claude section of the
+[00:56] Agent OS, and it's full of posts from my
+[00:59] real accounts. Start with this one. A
+[01:01] robot hand presses a fingertip into wet
+[01:04] sand and draws a heart.
+[01:06] Swipe and a flat floor plan rises off
+[01:08] the paper until you're standing in the
+[01:11] room. Swipe again and a hand reaches out
+[01:13] at a rainy bus stop and lands on a
+[01:15] steering wheel. When I checked, that
+[01:18] carousel had passed 10,000 views with
+[01:21] 213 saves and 118 shares. A save means
+[01:25] somebody wants to come back and use it.
+[01:28] Next, build your own Jarvis. Each slide
+[01:31] adds one ability, a voice, then a
+[01:33] memory, then a job it can repeat, then a
+[01:36] finish line, then an art studio.
+[01:38] You could draw that plan on a napkin,
+[01:40] and that's why it works. And here's the
+[01:43] big one, a thousand free skills. You fly
+[01:46] between the gears of a watch, ride
+[01:48] inside a wave, and see a team of bots
+[01:50] light up like a city. Some of those
+[01:52] scenes were made by other creators, so
+[01:55] their names sit right there on the
+[01:56] slide. Do that every time you show
+[01:58] someone else's work. look at what all of
+[02:01] these share. The cover shows several
+[02:03] scenes in a few seconds, so your thumb
+[02:06] stops. The headline has a name people
+[02:08] know, a number they can check, and
+[02:10] something they want.
+[02:12] Inside, every slide has one big number,
+[02:15] one short title, one line of text, and
+[02:17] one moving picture. You could turn the
+[02:20] sound off, cover the words, and still
+[02:22] get it.
+[02:23] Here's a quick test for your own posts.
+[02:25] Look at your last one for 2 seconds,
+[02:27] then look away. Can you say what it was
+[02:29] about? If you can't, make the picture
+[02:32] simpler or make the title shorter.
+[02:35] Fix that before you make another one.
+[02:37] Then the last slide asks for one word in
+[02:39] the comments. So the rule for this whole
+[02:42] system is simple. Show the thing working
+[02:45] and keep the words short. If you want
+[02:47] this studio for your own business, it's
+[02:49] in the AI Profit Ballroom. You get the
+[02:51] agent OS, carousel studio, the agents,
+[02:54] the skills, every prompt, the automation
+[02:57] template, training, coaching calls, and
+[02:59] a 30-day roadmap.
+[03:01] Over 3,900
+[03:03] members are inside, and you can learn to
+[03:05] make videos like this too. Search code
+[03:07] AIPB 186. The link is in the comments
+[03:10] and description or go to
+[03:12] aiprofitballroom.com.
+[03:14] So why use Astra for this job? OpenAI
+[03:17] released GPT-6.3
+[03:19] Astra this month inside ChatGPT and
+[03:22] Codex. Codex is OpenAI's app for getting
+[03:26] real work built and is the engine behind
+[03:28] this studio.
+[03:29] OpenAI tested it on 855
+[03:32] website requests. Reviewers picked
+[03:35] Astra's version over the last Astra
+[03:37] nearly four times out of five. OpenAI
+[03:40] also says it follows a storyboard more
+[03:42] closely and that things move more
+[03:44] naturally. That matters here because a
+[03:47] carousel slide is a tiny film. It has a
+[03:50] start, a surprise, and an ending, all
+[03:53] inside 5 seconds.
+[03:54] Astra can listen to audio and watch

@@ -1,0 +1,100 @@
+[03:54] own film, noticed a kettle floating in
+[03:56] mid-air, and made that scene again.
+[03:59] Video Studio is S tier. Next, the AI
+[04:03] boardroom bot. You bring it one real
+[04:05] decision and five bots argue about it.
+[04:08] They vote and you get the minutes and a
+[04:10] job list. Every job waits for your yes.
+[04:13] AI boardroom is A tier. Cerberus has
+[04:16] three heads and they sort your inbox
+[04:18] into three piles. It drafts a reply
+[04:20] where one is needed and it sends nothing
+[04:23] on its own. Cerberus is A tier. Now the
+[04:27] semantic engine. In one run, it went
+[04:29] through search data for 10 websites and
+[04:31] grouped it into 19 topics. Then it found
+[04:34] a page that had been shown more than
+[04:36] 80,000 times in search and almost nobody
+[04:39] clicked it. Semantic engine is S tier.
+[04:43] News takes one idea and splits it into a
+[04:45] carousel, a set of stories, a short
+[04:47] video, and an ad. The pieces still need
+[04:50] a look before they go out. News is B
+[04:52] tier. Northlight OS remembers your
+[04:55] business and sends you a report every
+[04:57] morning. In one run, it told the owner
+[04:59] that bookings in one town had dropped
+[05:01] from four to one.
+[05:03] Northlight OS is A tier. Hydra takes
+[05:06] your weakest ad away and two new
+[05:08] versions grow back in its place. It
+[05:10] works best paired with the critic. Hydra
+[05:12] is B tier.
+[05:14] AI Search Galaxy asks the AI assistants
+[05:17] about your business the same way your
+[05:18] customers do. It asked 40 times and nine
+[05:21] of the answers named the business. AI
+[05:24] Search Galaxy is B tier.
+[05:26] Jarvis voice reads your morning brief
+[05:28] out loud like a butler. In my run, 31
+[05:31] bots reported in overnight and 10
+[05:34] decisions were waiting. Jarvis voice is
+[05:36] B tier. The TV producer takes today's
+[05:39] numbers and writes the rundown for a
+[05:40] whole channel of shows about your
+[05:42] business. It sounds like a gimmick, but
+[05:44] you'll actually watch your numbers when
+[05:46] they come as a show. TV producer is A
+[05:48] tier. Closer writes a reply to every
+[05:51] customer who gets in touch. Closer is A
+[05:53] tier. The four angle ad set gives you
+[05:56] four completely different ads from one
+[05:58] offer.
+[05:58] Run all four and the numbers tell you
+[06:00] which angle your customers care about.
+[06:03] Four angle ad set is S tier. And the
+[06:05] last spot on the board is Mission
+[06:07] Control, the best one. You give it one
+[06:10] goal. It writes the plan, a reviewer bot
+[06:12] sends back six fixes, and a builder bot
+[06:15] makes the website, the carousel, and the
+[06:17] ads. A critic bot scores all of it, and
+[06:20] nothing goes out until it passes the
+[06:22] gate and you say yes. Mission Control is
+[06:25] S-tier. So that's the board. Seven
+[06:27] S-tier bots led by Mission Control and
+[06:30] Octo alone in D-tier. Now, here's the
+[06:33] old way most people do this. You hear
+[06:35] about a new bot and you lose your
+[06:37] weekend setting it up. It looks great,
+[06:39] and on Monday, it does nothing for your
+[06:41] business.
+[06:42] Here's the new way. You start with an
+[06:44] S-tier bot. You give it one real job
+[06:46] from your week. You read what it makes,
+[06:48] and only when it's saving you time, you
+[06:51] add the next one. One more thing to
+[06:53] know. All your Grok bots share the same
+[06:55] cloud computer, so keep it small and add
+[06:57] things slowly. Here's what you can do
+[06:59] this week. Step one, pick the one job
+[07:02] that eats most of your week.
+[07:04] Step two, find the bot on this board
+[07:06] that does that job. Step three, build it
+[07:09] and give it your real details. Step
+[07:12] four, read everything it makes before it
+[07:14] goes anywhere, one bot at a time.
+[07:17] So, why Agent OS? Agent OS is our
+[07:20] dashboard that brings your AI tools
+[07:22] together in one place. You can use Grok
+[07:25] bot inside Agent OS, which is what we
+[07:27] did in this video. And Agent OS uses
+[07:30] Obsidian as a memory layer, so your
+[07:32] notes and business details stay in one
+[07:34] place. Right now, there's a window where
+[07:37] most business owners haven't figured
+[07:38] this out yet, and that window won't stay
+[07:41] open forever. Inside the AI Profit
+[07:43] Boardroom, you get daily tutorials as
+[07:45] new bots land. You get four coaching
+[07:48] calls every week where you bring your

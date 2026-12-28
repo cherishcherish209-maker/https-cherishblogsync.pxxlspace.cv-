@@ -1,0 +1,100 @@
+【来源：官方自动字幕（zICwjK7RklI.en-orig.json3），第1次尝试成功】
+[00:00] Grokbot's Superbots built every single
+[00:02] thing you're about to see. 50 little
+[00:05] workers on floating islands, a [music]
+[00:07] tower with a different bot on every
+[00:09] floor, a city where lightning strikes
+[00:12] when a hot lead comes in, a [music]
+[00:13] vault that lights up when an order
+[00:15] lands, and a galaxy that maps the places
+[00:18] AI looks for answers. I didn't draw any
+[00:21] of this. I typed a message and a Grokbot
+[00:24] built it. And behind the pretty
+[00:25] pictures, they're doing jobs. One
+[00:28] planned a whole product launch. One
+[00:30] caught 16 mistakes before I saw them.
+[00:33] And one talks like me and tells people
+[00:35] it's an AI. Stay to the end and I'll
+[00:37] give you the exact messages so you can
+[00:39] build your first Superbot this week.
+[00:42] Come on in. So, what's a Superbot?
+[00:45] Grokbot is an app where you make your
+[00:47] own AI helpers. You give each one a
+[00:50] name, a job, and a few rules. Then you
+[00:53] message it the way you'd message
+[00:55] somebody at work.
+[00:56] A normal bot answers you. A Superbot
+[00:59] does a job from start to finish, hands
+[01:02] you something you can open, and waits
+[01:03] for your yes. Here's the best example
+[01:06] I've got.
+[01:07] This bot is called Fleet Control. I gave
+[01:10] it one job, to launch a raincoat. The
+[01:13] shop is made up. It's called Puddle Jump
+[01:15] and it sells a bright yellow raincoat
+[01:17] for kids.
+[01:18] Fleet Control didn't write the launch
+[01:20] itself. It passed the workout to eight
+[01:23] other bots and each of those runs its
+[01:25] own department. Blaze wrote the ad. Real
+[01:28] wrote the video script. Echo wrote the
+[01:31] presenter script. Quill wrote the
+[01:33] announcement. Compass did the search
+[01:35] page. Magnet did the sign up box.
+[01:38] Cart did the shop page and Shake made
+[01:40] the checklist for signing it all off.
+[01:42] One message from me, eight finished
+[01:45] drafts back. Then I asked for something
+[01:47] a bit cheeky.
+[01:49] I said, now build our agent OS as one
+[01:52] file. Make the front page a sunset with
+[01:55] 50 cute little characters on eight
+[01:57] islands. And about 20 minutes later,
+[02:00] came back. This is Fleet OS. Every
+[02:03] island is a department. Every character
+[02:06] is a job. The nine with gold rings are
+[02:08] real bots, and the other 41 are rolls
+[02:11] they can grow into.
+[02:12] Watch what happens when I send the fleet
+[02:14] a goal. The islands light up. Little
+[02:17] cards fly from one team to the next.
+[02:20] Click an island and you can see who
+[02:22] works there. On the ads island, there's
+[02:24] a hook writer, an offer analyst, and
+[02:26] somebody whose whole job is testing the
+[02:28] pictures. Over here is the results wall.
+[02:31] That's the real ad, the real script, and
+[02:34] the real shop page all in one place.
+[02:36] And this is approvals. Every piece sits
+[02:39] here until I tick it. That's the bit
+[02:41] that lets you sleep at night. It's one
+[02:44] file. You double-click it and it opens.
+[02:47] If you'd like this running in your own
+[02:48] business, that's what we build together
+[02:50] in the AI Profit boardroom. You get the
+[02:53] super bots, the skills, every prompt,
+[02:56] the automation template, the training,
+[02:58] and a 30-day roadmap so your first one
+[03:00] is working quickly.
+[03:02] Stuck? Bring it to a coaching call.
+[03:04] There are over 3,900
+[03:06] of us building, and you can learn to
+[03:08] make videos like this one too. PolaRank
+[03:10] also does a free AI visibility audit,
+[03:13] and the backlink game plan shows the
+[03:15] links you're missing.
+[03:16] Search the classroom for Superbots 1225.
+[03:19] The link is in the comments and
+[03:21] description, or go to
+[03:22] aiprofitboardroom.com.
+[03:24] Next up is Marketing Jarvis. You know
+[03:27] Jarvis, the calm voice in the ear who's
+[03:30] already done the thing you were about to
+[03:32] ask for. This one runs a marketing team.
+[03:35] I gave him an order in plain English.
+[03:37] Launch the winter hoodie drop for North
+[03:39] Peak Apparel, which is a sample online
+[03:42] store. And I gave him the facts. It's
+[03:44] called the Ridge Hoodie, heavy brushed
+[03:46] fleece, oversized, four colors, a
+[03:49] limited first run, and free returns

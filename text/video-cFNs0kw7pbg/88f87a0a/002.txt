@@ -1,0 +1,100 @@
+[03:36] All right, back to the updates. Here's
+[03:39] something worth knowing. That 40% number
+[03:41] is about how often you get interrupted.
+[03:44] It doesn't tell us anything about code
+[03:46] quality or finish rates, so treat it as
+[03:48] a good sign, not a full report card.
+[03:51] Next, approvals. This one saves a lot of
+[03:54] jumping around. When a thread needs
+[03:56] permission, that request now shows up in
+[03:58] the coordinator conversation. You can
+[04:00] look at it and approve it right there
+[04:02] without opening the blocked thread.
+[04:04] Also, if you've already made a clear
+[04:06] choice in the conversation, it counts as
+[04:08] an approval, so you get asked fewer
+[04:10] times about the same action.
+[04:13] Third, notifications. Every notification
+[04:16] now tells you which thread sent it and
+[04:18] what it's asking for. So when something
+[04:20] pings you, you know right away if it
+[04:23] matters.
+[04:24] That sounds small, but when you're
+[04:25] running several threads at once, it's
+[04:27] the difference between guessing and
+[04:29] knowing.
+[04:30] Fourth, storage. Project storage went up
+[04:34] five times, from 10 gigabytes to 50
+[04:36] gigabytes. That's on Max, Ultra, Team,
+[04:39] and Enterprise plans. If you're on a
+[04:42] different plan, I'd check your own
+[04:43] account because the post only lists
+[04:45] those four. Fifth, voice.
+[04:48] You can now talk to a project and get
+[04:50] spoken results back. I want to be
+[04:52] straight with you here. The sources I
+[04:53] have don't explain how to switch it on,
+[04:55] and they don't say which plans get it,
+[04:58] so check inside your own app.
+[05:00] Sixth, local threads. Anthropic made
+[05:02] reliability fixes for threads that run
+[05:04] on your own machine. On Mac, there's
+[05:07] also offline queuing. That means
+[05:09] requests can wait in line while your Mac
+[05:11] session is offline.
+[05:12] The write-up I found doesn't say what
+[05:14] happens to that queued work when you
+[05:16] reconnect, so I won't guess. And one
+[05:18] more. An in-app browser was mentioned as
+[05:21] part of this batch, too. There aren't
+[05:23] many details out yet, so I'll keep an
+[05:24] eye on it.
+[05:26] Now let's talk about how the parallel
+[05:27] part really works, because it matters
+[05:29] when you start using this. Each thread
+[05:32] has its own copy of your repo and its
+[05:34] own branch, so threads aren't stepping
+[05:36] on each other while they work.
+[05:38] When the branches get combined, any
+[05:40] overlapping edits show up as normal Git
+[05:43] merge conflicts. So there's no magic
+[05:45] here. If two threads change the same
+[05:47] lines, you resolve it the same way you
+[05:50] always would.
+[05:51] That's good news, honestly. It means
+[05:53] your usual Git habits still apply. So
+[05:55] who can use all this? Here's what we
+[05:57] know. The desktop update is for the
+[05:59] Claude code desktop app, and Anthropic
+[06:02] says to update the app to get it. The
+[06:04] storage boost is for Max, Ultra, Team,
+[06:07] and Enterprise. For the rest, the posts
+[06:10] don't give a plan list for each feature,
+[06:12] so the safest move is to update your app
+[06:14] and look inside.
+[06:16] Now, how do you actually get started?
+[06:18] Here's what I'd do. Step one, update the
+[06:21] desktop app. That's the only way to get
+[06:23] the mid-task chat. Step two, next time
+[06:26] Claude is working on something, try a
+[06:28] quick check-in.
+[06:29] Ask what it's doing right now. See how
+[06:31] it answers without stopping the run.
+[06:33] Step three, if you use Projects, look at
+[06:36] how your approvals show up in the
+[06:37] coordinator conversation.
+[06:39] Try approving from there instead of
+[06:41] opening each thread. Here's how I see
+[06:43] the two updates together. The desktop
+[06:45] chat helps you stay in control of one
+[06:48] session. The Projects upgrades help you
+[06:50] stay in control of many threads at once.
+[06:53] One keeps you informed while Claude
+[06:55] works. The other keeps you from getting
+[06:57] pulled away so quickly. Both are about
+[06:59] spending less time waiting and more time
+[07:02] deciding. So, to sum it up, two updates,
+[07:05] one direction.
+[07:06] The desktop app now answers you while it
+[07:08] works, and Projects now interrupts you
+[07:11] less, collects approvals in one place,

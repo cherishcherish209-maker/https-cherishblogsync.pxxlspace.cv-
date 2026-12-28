@@ -1,0 +1,100 @@
+[03:39] so treat it as an example and not a
+[03:41] promise. My tip is to try more than one
+[03:44] style. Keep the topic close and change
+[03:47] the format. Then let your own numbers
+[03:49] tell you what your audience likes. Now
+[03:51] for the part that usually takes ages,
+[03:54] editing. Once you've recorded, you drop
+[03:56] the video into the system. Claude gets
+[03:58] to work on it. It builds the motion
+[04:00] design, which means the moving text,
+[04:03] shapes, and graphics that explain what
+[04:05] you're saying. It writes your captions,
+[04:07] too. If you don't like the first
+[04:09] version, you can click edit again and it
+[04:11] will redo the video.
+[04:12] You can also change the captions
+[04:14] yourself before anything goes out.
+[04:16] Always read them. Names and tool words
+[04:18] are easy to get wrong. The edits in this
+[04:21] demo were made with Claude Opus 5.5.
+[04:24] Since then, Anthropic has released
+[04:25] Claude Opus 5.6 on December 21st.
+[04:29] Anthropic says the new one is better at
+[04:32] visual work. That matters for a job like
+[04:34] this, but test it on your own videos and
+[04:36] judge for yourself.
+[04:37] When you watch your edit back, check the
+[04:39] first 3 seconds. Is the text easy to
+[04:42] read on a phone? Does the picture match
+[04:44] the words? If not, edit it again. Your
+[04:47] video is ready.
+[04:48] Now, let's get it out into the world.
+[04:51] This is where Blotato comes in. Blotato
+[04:53] has an API. An API is just a way for one
+[04:57] tool to talk to another. You add your
+[04:59] Blotato API key to the system, then you
+[05:01] add the ID for each account you want to
+[05:04] post to.
+[05:04] Treat that key like a password. Don't
+[05:07] share it on screen. Blotato can publish
+[05:09] to 13 platforms. That includes
+[05:11] Instagram, TikTok, YouTube, Facebook,
+[05:14] LinkedIn, and X.
+[05:16] Some need one extra detail. Facebook
+[05:18] needs a page ID and Pinterest needs a
+[05:21] board ID. Also, check that your Blotato
+[05:23] plan includes API access. Now, here's
+[05:27] that check I promised you. When a post
+[05:29] is sent to Blotato with no time and no
+[05:31] slot set, it publishes right away. So if
+[05:34] you want it to go out later, make sure a
+[05:36] time is set. You can also use the next
+[05:38] free slot once you've set up a posting
+[05:40] calendar. Check this before you hit
+[05:42] send. Start with one account. Schedule
+[05:45] one test post. Make sure it shows up
+[05:47] where you expect. Then add your other
+[05:49] channels. Posting is only half the job.
+[05:51] The next part is learning. The system
+[05:54] tracks your posts and ranks them. You
+[05:56] can sort by views, likes, comments, or
+[05:58] newest. Blotato collects stats on eight
+[06:01] platforms, including Instagram, TikTok,
+[06:04] and YouTube. LinkedIn stats aren't
+[06:06] included, so check those on LinkedIn
+[06:08] itself. Here's what that looked like for
+[06:10] Julian. He saw that one group of videos
+[06:12] wasn't doing as well as another. When he
+[06:15] compared them, he felt the editing and
+[06:17] visual hooks were weaker on the lower
+[06:19] ones. That gave him a clear thing to
+[06:21] improve next. A visual hook is what
+[06:23] grabs the eye in the first moment.
+[06:25] So don't just ask which video won, ask
+[06:28] why. Look at the topic, the opening
+[06:30] line, the first picture, and the style.
+[06:33] Then change one thing at a time so you
+[06:35] know what made the difference.
+[06:37] Also, give new accounts some time. A
+[06:39] brand new channel may look quiet next to
+[06:41] an older one. That doesn't mean your
+[06:43] video was bad. Remember the comment idea
+[06:45] from the script? This is where it pays
+[06:47] off. Manyato can send a direct message
+[06:50] when someone comments on your post. Say
+[06:52] your video asks people to comment the
+[06:54] word guide. When they do, Manyato can
+[06:57] message them the link to the guide you
+[06:59] promised.
+[06:59] This works on Instagram professional
+[07:01] accounts and Facebook pages. It does not
+[07:04] work for TikTok messages. There are a
+[07:06] few things to know. You choose the post
+[07:09] or every post.
+[07:10] The list for picking one post only shows
+[07:12] posts published through Manyato. By
+[07:15] default, your keyword needs to be at the
+[07:17] start or the end of the comment as a
+[07:19] whole word.
+[07:20] There's also a contains option that
