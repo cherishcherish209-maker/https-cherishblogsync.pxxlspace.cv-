@@ -1,0 +1,100 @@
+[06:20] this briefing, Airex isn't just malware.
+[06:22] >> No, it's not.
+[06:23] >> It's a tool that chains multiple AI
+[06:26] models together to completely automate
+[06:28] cyber attacks.
+[06:29] >> Exactly.
+[06:30] >> They exploited a Microsoft IIS flaw.
+[06:33] It's called Nemesis II, which was
+[06:35] actually patched on December 8th, by the
+[06:37] way. And it wasn't just the DOJ, right?
+[06:39] This AI assisted wave hit 80 different
+[06:42] US agencies including NASA, the
+[06:44] Department of Energy, and the patent
+[06:46] office.
+[06:46] >> And the mechanism of this attack is what
+[06:48] you really need to understand because
+[06:50] chaining AI models means you aren't just
+[06:52] deploying a single virus,
+[06:53] >> right? It's more complex.
+[06:55] >> You have an initial AI agent specialized
+[06:57] entirely in reconnaissance. It just
+[06:59] scour the internet. Autonomously finding
+[07:01] servers that haven't applied that
+[07:03] Nemesis IIS patch.
+[07:04] >> Just constantly searching.
+[07:06] >> Yes. And once it finds a target, it
+[07:08] automatically hands the task off to a
+[07:10] second AI model trained specifically for
+[07:12] exploitation.
+[07:13] >> Oh wow.
+[07:14] >> That second model breaches the system
+[07:16] and disables the alerts. Then a third AI
+[07:19] model steps in to handle data
+[07:20] extraction.
+[07:21] >> So they're like a little team.
+[07:23] >> Exactly. The third one decides what is
+[07:25] valuable and smuggles it out. It
+[07:27] operates at a speed and scale that human
+[07:29] IT defenders simply cannot match
+[07:31] manually.
+[07:31] >> That's terrifying. Which is why
+[07:33] Microsoft is urgently telling
+[07:34] organizations not just to restart their
+[07:36] servers, but to completely rotate all
+[07:38] their credentials. The AI hasn't just
+[07:40] opened the door, it has already stolen
+[07:42] the master keys and made copies.
+[07:44] >> And you know, it isn't just legacy
+[07:46] government systems getting hit. No,
+[07:48] >> Service Now just had to patch a critical
+[07:50] flaw in its AI platform. It allowed an
+[07:53] unauthenticated sandbox escape.
+[07:56] >> Yeah, that's a big one. And Sonic Wall's
+[07:58] SMA 1000 series also just saw its third
+[08:01] round of zeroday exploits in 2026 alone.
+[08:03] That was disclosed by Rapid 7.
+[08:05] >> Right.
+[08:06] >> But explain this sandbox escape
+[08:08] mechanically for us because normally a
+[08:10] sandbox is just a safe isolated testing
+[08:13] environment, right? How does a piece of
+[08:15] software break glass and escape?
+[08:17] >> So think of a sandbox like putting a
+[08:19] potentially dangerous AI in a reinforced
+[08:22] glass room.
+[08:23] >> Okay,
+[08:23] >> it can look at the main enterprise
+[08:24] server. It can answer prompts, but it is
+[08:26] technically restricted from touching the
+[08:28] core operating system.
+[08:29] >> Makes sense.
+[08:30] >> But because these AI models are now
+[08:32] agents that are allowed to reason and
+[08:34] write their own code, they aren't just
+[08:36] blindly banging on the glass anymore,
+[08:38] >> right?
+[08:39] >> They are finding microscopic logical
+[08:41] cracks in the software's architecture
+[08:43] like memory leaks or poorly defined
+[08:45] permissions. And they are writing custom
+[08:47] scripts on the fly to slide through
+[08:49] those cracks.
+[08:50] >> That is just crazy. And once they escape
+[08:52] the sandbox, the attacker doesn't just
+[08:54] get access to a few files. They gain
+[08:56] control of an AI system that already
+[08:58] possesses broad permissions to make
+[09:00] decisions and execute actions across the
+[09:02] entire corporate network.
+[09:04] >> That is chilling. We've essentially
+[09:06] given the AI the authority of a
+[09:08] mid-level manager, and now hackers are
+[09:10] hijacking the manager.
+[09:11] >> Exactly.
+[09:12] >> And this arms race isn't even staying
+[09:14] digital.
+[09:15] >> No, it's spilling over.
+[09:16] >> Physical crime is straight up mirroring
+[09:18] cyber crime now. Police in California
+[09:20] just recovered $200 million in stolen

@@ -1,0 +1,100 @@
+[06:02] internal executive crisis, the entire
+[06:05] global AI supply chain stalls right
+[06:06] along with it. And speaking of stalling
+[06:08] out, it actually feels like the tech
+[06:10] giants are accelerating to a dangerous
+[06:11] degree just to avoid falling behind.
+[06:13] >> Oh, absolutely.
+[06:14] >> Because Microsoft just made a massive
+[06:17] announcement. They are aggressively
+[06:19] accelerating their postquantum
+[06:20] cryptography migration deadline for
+[06:23] their critical products.
+[06:24] >> This is a huge shift.
+[06:25] >> They originally told everyone they had
+[06:26] until 2029 to upgrade their security
+[06:28] systems, but now they've moved it up to
+[06:31] the end of 2027.
+[06:33] >> Two years early.
+[06:34] >> Yeah. They shaved two full years off a
+[06:36] massive security deadline because they
+[06:38] say AI is accelerating threats to
+[06:40] encryption.
+[06:41] >> Right.
+[06:42] >> Wait, before we move on though, what
+[06:45] exactly does AI assisted crypt analysis
+[06:47] mean? Like how is an AI breaking
+[06:49] encryption?
+[06:50] >> So, it helps to visualize encryption as
+[06:52] a physical log but with billions of
+[06:54] possible combinations.
+[06:55] >> Okay, got it.
+[06:56] >> Traditional computers basically try to
+[06:58] guess the combination one by one, which
+[07:00] would take thousands of years. We always
+[07:02] assumed we had plenty of time before
+[07:04] quantum computers became powerful enough
+[07:06] to guess all those combinations
+[07:08] instantly,
+[07:09] >> right? 2029 felt safe.
+[07:11] >> But AI assisted crypto analysis
+[07:13] completely changes the game. AI doesn't
+[07:15] just guess randomly.
+[07:16] >> What does it do?
+[07:17] >> It analyzes massive amounts of data to
+[07:20] find tiny hidden patterns in how the
+[07:22] lock was built in the first place. It
+[07:24] uses deep learning to predict the
+[07:25] combination, which drastically reduces
+[07:27] the number of guesses required. So the
+[07:29] AI is essentially skipping the line.
+[07:32] It's figuring out the math shortcuts way
+[07:33] faster than anyone anticipated.
+[07:35] >> Exactly. And that shortcut is acting as
+[07:38] an accelerant, shrinking the runway
+[07:40] security researchers thought they had.
+[07:42] Microsoft moving that deadline to 2027
+[07:45] is essentially a forced panicked sprint.
+[07:48] >> A sprint that everyone has to join.
+[07:50] >> Yeah. Every enterprise customer and
+[07:52] government agency now has to completely
+[07:54] overhaul their cryptographic
+[07:55] dependencies two years earlier than
+[07:58] planned.
+[07:59] I am looking at this Microsoft deadline
+[08:02] and I am looking at the evaporating
+[08:04] federal funds at the local level and it
+[08:07] seems mathematically impossible for
+[08:10] local systems to survive 2027.
+[08:12] >> It's a huge burden.
+[08:13] >> Am I missing something here or is this
+[08:15] just a guaranteed crash for local school
+[08:17] districts? Because this ripple effect
+[08:19] we're talking about, it lands squarely
+[08:21] on the desks of the IT departments at
+[08:24] your local public schools. The macro
+[08:27] truly does become micro almost
+[08:29] instantly. The burden placed on local
+[08:31] infrastructure is just staggering right
+[08:34] now.
+[08:34] >> Like let's look at the Google
+[08:35] settlement. Google just reached a 1
+[08:38] billion dollar settlement with the
+[08:39] Federal Trade Commission.
+[08:40] >> A billion dollars.
+[08:42] >> The FTC alleged that Google violated
+[08:43] children's privacy laws by baking its
+[08:45] Gemini AI into Google search for child
+[08:48] accounts, completely bypassing parental
+[08:50] consent,
+[08:51] >> which is a massive oversight.
+[08:53] >> Huge. And the internal testing at Google
+[08:55] apparently showed that the under13
+[08:56] version of Gemini could actually expose
+[08:58] kids to topics like vaping and sexual
+[09:01] encounters.
+[09:01] >> Yeah, the details in the briefing are
+[09:03] pretty grim.
+[09:04] >> So, as part of this billion dollar
+[09:06] settlement, schools and parents finally
+[09:08] have the power to disable AI overviews,

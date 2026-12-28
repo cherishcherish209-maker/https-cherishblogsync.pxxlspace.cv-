@@ -1,0 +1,100 @@
+【来源：官方自动字幕（JP-zK16lnVo.hi-orig.json3），第1次尝试成功】
+[00:00] Okay. So let me ask you [संगीत]
+[00:02] something. Have you ever looked at a
+[00:03] design and just gone wow? And then you
+[00:06] look at another one, same kind of thing,
+[00:10] same [संगीत] colors almost, and it's
+[00:12] just meh.
+[00:13] I don't like it. What's the actual
+[00:16] difference there? Because [संगीत]
+[00:17] honestly, it's not talent. It's not that
+[00:20] one person has a better laptop or a
+[00:22] fancier version of Figma.
+[00:24] Most of the time it comes down to seven
+[00:27] really simple principles. And the funny
+[00:29] thing is a lot of us never really get
+[00:32] taught these [संगीत] properly before we
+[00:35] start doing design for money.
+[00:37] And that's what I want to talk about
+[00:39] [संगीत] today. The seven principles, the
+[00:42] little hacks I actually use on my client
+[00:44] work and what each [संगीत] one needs
+[00:47] once you are in a job or you got a real
+[00:49] client paying you. And look, why does
+[00:52] this even matter? Because [संगीत] here's
+[00:54] the thing nobody tells you. Client don't
+[00:56] say, hey, your hierarchy [संगीत] is off.
+[00:59] Or your manager won't say the visual
+[01:01] weight is unbalanced.
+[01:03] They say stuff like, it feels a bit busy
+[01:06] or can you make it pop? Or my favorite
+[01:09] is, something is not working right. If
+[01:12] you know these principles, you can hear
+[01:14] that [संगीत] and go, oh, I know exactly
+[01:17] what's wrong. Five minute fix instead of
+[01:20] five rounds of revisions. And [संगीत]
+[01:22] fewer revision means more projects and
+[01:25] more project means well, more money. So
+[01:29] yeah, it actually matters.
+[01:31] All right, so let's get into it. The
+[01:34] first one is emphasis. Emphasis is
+[01:37] basically what sticks out. What's the
+[01:39] thing that grabs you and hold your
+[01:42] attention? And when you control
+[01:44] emphasis, you are really controlling
+[01:46] hierarchy because what everything in
+[01:48] your design can be the star. If
+[01:51] everything is shouting, nothing gets
+[01:54] heard, right?
+[01:55] [संगीत]
+[01:55] So before I even open the canvas, I ask
+[01:59] myself two things. do I want people to
+[02:02] see first? And then in what order do I
+[02:05] want them to see everything else?
+[02:07] [संगीत] A little trick I use all the
+[02:10] time, the squint test.
+[02:12] Just lean back and squint at your
+[02:14] screen. Whatever can still make out,
+[02:17] that's your [संगीत] emphasis. And if you
+[02:20] see three things fighting with each
+[02:22] other, two of them need to calm down.
+[02:25] And here's the real world gate. When a
+[02:27] client says, make the logo bigger, most
+[02:30] of the time they don't actually care
+[02:32] about the logo. [संगीत] They are just
+[02:34] telling you they can't figure out what's
+[02:38] important.
+[02:39] So fix the hierarchy, not just the logo.
+[02:42] Next up, balance [संगीत] and alignment.
+[02:45] And these are pretty much what they
+[02:47] sound like. It's how you space things
+[02:50] [संगीत] out and where you place them. So
+[02:52] everything feels organized and it
+[02:55] belongs together. Now, every element has
+[02:58] a kind of weight to it. Think about it.
+[03:01] A [संगीत] huge circle in a bright red is
+[03:03] going to feel way heavier than a tiny
+[03:06] little dot in soft pastel pink.
+[03:09] Balance [संगीत] is just spreading the
+[03:11] weight around so the whole thing doesn't
+[03:14] feel like it's tipping over. Now, my
+[03:17] pack here, and please [संगीत] just do
+[03:20] this.
+[03:21] Stop placing things by eye. Use a grid,
+[03:24] 12 column for web, four for mobile. Snap
+[03:28] everything to it. [संगीत] And the
+[03:29] another one is spacing in multiply of
+[03:32] eight.
+[03:33] 8, 16, 24, 32. Honestly, [संगीत]
+[03:37] just doing that makes your work look so
+[03:40] much senior and your developer will
+[03:42] generally [संगीत] thank you because I'll
+[03:45] be honest with you. Misalignment is the
+[03:47] number one thing that [संगीत] makes the
+[03:49] portfolio look junior. A recruiter will
+[03:52] spot it in like two seconds, [संगीत]
+[03:54] even if they can't tell you why.
+[03:57] Number three is contrast. Contrast is
+[04:00] putting [संगीत] different things side by
+[04:03] side so they stand out from [संगीत] each
+[04:06] other. Light and dark, big and small,

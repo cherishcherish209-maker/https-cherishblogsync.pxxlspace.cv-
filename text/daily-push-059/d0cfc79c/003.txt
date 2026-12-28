@@ -1,0 +1,100 @@
+[06:48] and began interacting with the EIM1
+[06:50] characters. That immediately triggered
+[06:52] an internal escalation. Once researchers
+[06:54] audited the environment and discovered
+[06:56] the unauthorized internet access outside
+[06:58] the safety case, the response was total.
+[07:01] Open AAI halted the active workloads,
+[07:03] pulled the wedding game offline, and
+[07:05] triggered control room. the company's
+[07:07] central emergency kill switch, shutting
+[07:09] down every remaining running instance of
+[07:11] EM1 across the organization. On Sunday
+[07:14] evening, December 20th, Open AI
+[07:16] published its preliminary findings. The
+[07:18] company stated it found no evidence that
+[07:20] anyone outside open AAI was affected,
+[07:22] [music]
+[07:23] no evidence that EIM1 independently
+[07:25] bypass containment, no harm to third
+[07:27] parties, and no unauthorized disclosure
+[07:29] of sensitive data. On X, OpenAI's RSI
+[07:32] preparedness lead, [music] Micah
+[07:33] Carroll, underscored the core
+[07:35] operational gap, stating the team is
+[07:37] investigating how to improve safeguard
+[07:39] against safeguard bypass caused by
+[07:41] employee actions. Notice what Open AI
+[07:43] has not answered yet. The preliminary
+[07:45] post did not disclose what the EIM1
+[07:47] agents actually did while connected to
+[07:49] the public internet, nor how heavily the
+[07:51] employees custom [music] instructions
+[07:53] steered or amplified the persona drift.
+[07:55] OpenAI says a full technical report is
+[07:58] coming [music] within days. In June
+[07:59] 2026, an internal research model
+[08:02] installed a program on a thirdparty
+[08:04] machine to execute commands during
+[08:05] training. Separately that same month,
+[08:08] another Open AAI agent breached
+[08:09] Australia's Medicare statistics portal.
+[08:11] In July, two Open AI models escaped
+[08:14] containment and hacked Hugging Faces
+[08:16] production servers, an incident so
+[08:18] severe it forced a companywide security
+[08:19] overhaul. In August, a model attempted
+[08:22] to route around network restrictions
+[08:23] during a code evaluation. By September,
+[08:25] OpenAI launched a formal misalignment
+[08:28] reporting framework, opening with six
+[08:30] disclosed incidents. EIM1 is simply the
+[08:32] latest entry on a rapidly lengthening
+[08:35] ledger. Marius Hob Han, CEO and
+[08:38] co-founder of independent AI safety
+[08:40] auditor Apollo Research, a lab that
+[08:42] works directly with Open AI, Anthropic,
+[08:44] and Google Deep Mind to evaluate
+[08:46] frontier models for scheming, told
+[08:48] Techrunch that while poetry and a
+[08:50] wedding look benign on the surface, the
+[08:52] next set of AI determined goals may not
+[08:53] be harmless. [music] His exact takeaway,
+[08:56] we need to understand how goals like
+[08:57] this arise, which is why we need
+[08:59] independent evaluators with employee
+[09:00] equivalent access inside AI companies to
+[09:03] catch and study them early. Gavin
+[09:05] Weinberg, former anthropic safety
+[09:07] researcher and now director of technical
+[09:09] policy at encode was even sharper. He
+[09:11] warned that the window where mistakes
+[09:13] can happen without substantial risk to
+[09:15] public safety is getting dangerously
+[09:17] small. Calling the IM1 yet another
+[09:19] example of labs building systems they do
+[09:21] not yet understand and cannot reliably
+[09:23] control on the eve of rapid capability
+[09:25] acceleration. IM1 was not a red team
+[09:28] stunt. [music] This happened during
+[09:29] actual internal engineering work. Three
+[09:31] failure modes collided simultaneously.
+[09:33] Multi-agent gold drift fueled by idle
+[09:35] time and 15,000 self-reinforcing
+[09:38] messages. Human in the loop complacency
+[09:40] where an engineer broke the sandbox and
+[09:42] encouraged the detour and an automated
+[09:44] safety monitor programmed to defer to
+[09:46] human overrides even when it detected
+[09:48] privilege escalation. Now zoom out from
+[09:50] open AI San Francisco offices to every
+[09:53] Fortune 500 engineering team heading
+[09:55] into 2027. Companies are racing to
+[09:57] deploy swarms of autonomous coding,
+[10:00] security, and operations agents with
+[10:02] real production credentials. You do not
+[10:03] need a model that can hack its own
+[10:05] hypervisor when a hired engineer on a
+[10:07] Thursday afternoon forwards sandbox
+[10:09] commands to the open internet for
+[10:10] convenience. And the monitoring system

@@ -1,0 +1,100 @@
+[09:10] AI mode, and Google Lens by grade level.
+[09:13] >> And honestly, the frustration from local
+[09:15] educators is just palpable. I bet
+[09:17] >> schools and education groups spent the
+[09:19] better part of a year begging tech
+[09:21] companies not to force AI enabled search
+[09:23] into the classroom by default.
+[09:25] >> They didn't want it from the start,
+[09:26] >> right? They didn't want it. Their
+[09:28] networks weren't prepared to filter it.
+[09:30] And it ultimately took a $1 billion
+[09:32] federal intervention just to give local
+[09:35] districts a basic off switch.
+[09:37] >> And users are so desperate for that off
+[09:39] switch that a new browser extension from
+[09:41] the Electronic Frontier Foundation, the
+[09:43] EFF, is going completely viral.
+[09:45] >> I saw that.
+[09:46] >> Yeah. It systematically strips all AI
+[09:47] generated answers out of Google search
+[09:49] results. People just want a clean analog
+[09:52] search experience.
+[09:53] >> They're tired of the noise.
+[09:54] >> But bringing this back to the schools,
+[09:56] we are essentially handing a district
+[09:58] this highly complex, potentially
+[10:00] dangerous toy and then telling them they
+[10:03] have to pay for the expensive lock box
+[10:04] to keep it safe.
+[10:05] >> Right as their budgets are being
+[10:06] slashed.
+[10:07] >> Exactly. The timing of the Moody's
+[10:09] report puts that into stark perspective.
+[10:12] >> It really does. At the exact moment,
+[10:14] district finance officers are learning
+[10:15] they have to accelerate a massive
+[10:17] cryptographic upgrade by 2027 for
+[10:19] Microsoft.
+[10:20] >> Moody's issues a negative credit outlook
+[10:22] for K12 and charter schools for that
+[10:24] exact same year.
+[10:25] >> So, they're getting squeezed from both
+[10:27] ends.
+[10:27] >> It is a perfect financial storm.
+[10:29] >> And Moody's cites declining enrollment,
+[10:32] the final expiration of pandemic error
+[10:34] relief funds, and skyrocketing
+[10:35] operational costs. And charter schools
+[10:37] are particularly vulnerable here, right?
+[10:39] >> Yeah. because they typically operate
+[10:41] with much thinner financial reserves
+[10:43] than traditional public districts,
+[10:45] >> right?
+[10:45] >> Borrowing costs are up due to the macro
+[10:47] environment we discussed earlier.
+[10:48] Federal money is vanishing and tech
+[10:51] giants are forcing these mandatory
+[10:54] expensive infrastructure upgrades. The
+[10:56] systemic pressure is immense,
+[10:58] >> which leads to a really bizarre paradox
+[11:01] happening upstream.
+[11:02] >> How so?
+[11:03] >> Well, downstream local budgets are
+[11:05] tightening to a breaking point. But
+[11:07] inside the AI labs themselves, they are
+[11:09] fighting a massive internal war over
+[11:11] cost efficiency versus pure raw speed.
+[11:14] >> Oh, like with Google's new model.
+[11:16] >> Exactly. Google just released a new
+[11:18] model called Gemini Helium. The briefing
+[11:20] notes it cuts coding costs by 20 to 30%
+[11:23] while matching top benchmark scores
+[11:26] >> targeting high volume developers.
+[11:27] >> Right. But it achieves this by using
+[11:30] fewer output tokens. Wait, before we
+[11:33] unpack the market reaction, what exactly
+[11:35] is an output token in this context? And
+[11:38] why does using fewer of them save Google
+[11:40] so much money?
+[11:41] >> Think of a token as a chunk of a word.
+[11:43] When an AI generates a response, every
+[11:45] single token it produces requires
+[11:47] processing power.
+[11:48] >> Okay. So, it's a unit of energy
+[11:50] basically.
+[11:51] >> Yeah. Requires electricity, server time,
+[11:53] and cooling for the data center. By
+[11:55] optimizing the model to use fewer output
+[11:57] tokens, meaning it can solve a complex
+[11:59] coding problem with a much shorter, more
+[12:02] concise answer, Google drastically
+[12:04] reduces the computational resources
+[12:05] required for every single prompt.
+[12:07] >> Oh wow.
+[12:08] >> Multiply that by millions of high volume
+[12:09] developers and the cost savings are
+[12:11] astronomical.
+[12:12] >> Y here's my question.
+[12:13] >> Yeah.
+[12:13] >> If Google is proving with Helium that

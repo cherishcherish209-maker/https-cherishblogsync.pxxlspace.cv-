@@ -1,0 +1,100 @@
+[03:23] >> Yeah.
+[03:23] >> And if that server goes down or I don't
+[03:25] know if the biometric system gets
+[03:26] corrupted, the peace treaty literally
+[03:28] freezes in place.
+[03:30] >> That is the exact mechanism at play
+[03:32] here. And when you realize that nation
+[03:34] states are now entirely dependent on
+[03:36] this digital infrastructure to perform
+[03:38] basic state functions, you start to
+[03:39] understand why political battles over
+[03:41] funding these systems are becoming so
+[03:43] well severe.
+[03:44] >> Okay. Yeah.
+[03:45] >> Take Belgium for example, right?
+[03:46] >> Their prime minister Barta just resigned
+[03:48] over a massive budget deadlock.
+[03:51] >> Okay. Hold on. I need to push back there
+[03:52] for a second. Sure. Because a government
+[03:54] collapsing over spending cuts and
+[03:55] pension reforms. That's standard
+[03:57] European politics, right?
+[03:58] >> Used to be. Yeah. So, how does a fight
+[04:00] over pensions threaten the digital
+[04:02] infrastructure we are talking about?
+[04:04] Isn't a budget freeze just, you know, a
+[04:05] temporary pause on new projects?
+[04:07] >> Well, not anymore. While pensions and
+[04:09] spending cuts are what grant the
+[04:10] headlines, this fiscal gridlock directly
+[04:13] impacts the operational budgets of the
+[04:15] state's digital enforcement systems.
+[04:17] >> Oh, wow.
+[04:18] >> Specifically, the tax authorities,
+[04:20] modern tax enforcement, customs, civil
+[04:22] registries, they are not static
+[04:24] databases anymore,
+[04:25] >> right? They require constant expensive
+[04:27] cyber security updates, server
+[04:29] maintenance, cloud hosting fees.
+[04:30] >> So they need a constant cash flow.
+[04:33] >> Exactly. When a government cannot pass a
+[04:35] budget, it essentially starves its own
+[04:37] digital spine. It's a systemic
+[04:39] vulnerability.
+[04:40] >> Wow.
+[04:41] >> The exact same type of data
+[04:43] infrastructure that makes a prisoner
+[04:44] swap possible. It requires massive
+[04:47] sustained funding to maintain. When the
+[04:49] funding stops, the state's ability to
+[04:51] function and enforce its laws in the
+[04:52] modern era begins to erode in real time.
+[04:55] >> So, the institution is really only as
+[04:56] strong as its IT budget.
+[04:58] >> That's the reality.
+[04:59] >> And we are seeing these stress tests on
+[05:01] state systems everywhere, even outside
+[05:03] of purely digital infrastructure.
+[05:05] >> Oh, absolutely.
+[05:06] >> Like in the Philippines, the Senate just
+[05:09] had to drastically adjust its schedule
+[05:11] to vote on an impeachment trial for Vice
+[05:13] President Sar Duterte.
+[05:15] >> Right. Over conduct allegations.
+[05:17] >> Exactly. which she strongly denies of
+[05:19] course, but if convicted, she would be
+[05:21] the most senior official removed there
+[05:23] in recent memory.
+[05:24] >> It's a huge deal.
+[05:25] >> It is, and it highlights this intense
+[05:28] fragility right now. Whether it's a
+[05:30] political crisis in Manila, a budget
+[05:32] collapse in Brussels, or a war zone in
+[05:34] Eastern Europe, the stability of a
+[05:36] nation relies on its institutions and
+[05:38] its data just holding together.
+[05:40] >> Which uh brings us to a terrifying
+[05:42] intersection.
+[05:43] >> Oh boy. Because if nation states and
+[05:45] global security are this rigidly
+[05:47] dependent on digital systems, what
+[05:50] happens when those very systems become
+[05:52] the target of unprecedented automated
+[05:55] attacks,
+[05:55] >> right?
+[05:56] >> Because the nature of the threat has
+[05:57] evolved. We aren't talking about a lone
+[05:59] hacker in a basement writing scripts
+[06:01] anymore.
+[06:02] >> No, we are talking about a full-on AI
+[06:04] arms race.
+[06:05] >> Yeah.
+[06:05] >> Hackers just breached a legacy US
+[06:08] Justice Department alert system. They
+[06:10] copied files, employee phone numbers,
+[06:12] text communications,
+[06:14] >> and how they did it is the scary part.
+[06:16] >> Yeah. They did it using something called
+[06:18] Air Text. And from what I'm reading in
