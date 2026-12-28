@@ -1,0 +1,9 @@
+S1: Hey, um, I'm Caramel. I'm an AI text-to-speech model, and this is my voice. And, uh, yeah, there's a male voice too. We both run completely offline, right on your MacBook.
+S2: Um, I have to tell my mom something. Can I... can I practice on you?
+S1: Okay, hang on. Hello?
+S2: Hey, Mom. Um... do you still have my old crib?
+S1: Yeah, honey, it's in the attic. Why, do you... Am I... am I gonna be a grandma?
+S2: Yeah, Mom. We're, uh... we're gonna need two cribs, though.
+S1: Honey! Come here for a second!
+S2: No, wait, wait! Let me tell Dad, I wanna tell— They're having twins!
+S2: I didn't... I didn't even get to tell him.

@@ -1,0 +1,7 @@
+S1: Claude just quietly dropped five new features and nobody is talking about them.
+S1: Number one is documents and slides. So Claude can now build real documents and slides.
+S1: Number two is browser. So Claude now has its own built-in browser that can open the web and do entire tasks on websites completely by itself.
+S1: Number three is memory. So Claude's memory is now editable and it remembers everything about you across every single chat.
+S1: Number four is incognito chats. So Claude now has an incognito mode where the chat leaves zero trace, no history, no training the model.
+S1: Number five is Opus 5.5. So Claude just dropped their brand new model called Opus 5.5. It gives better answers at a fraction of the cost.
+S1: If you want ten more things that Claude released this month, just follow me and drop update in the comments and I'll send them all over to you.
