@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>日落餘暉 · cherish 追踪空间同步博客</title>
 <meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
@@ -38,49 +38,45 @@ h2.list-title{font-size:18px;margin:26px 0 4px}
 .badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
-/* 两级折叠分组（日期 → 频道/账号/分类） */
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
 details.grp{margin:14px 0 4px}
 details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
-details.grp>summary::-webkit-details-marker{display:none}
 details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
 details.grp[open]>summary::before{content:"▾"}
 details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
-details.sub{margin:2px 0 2px 10px}
-details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
-details.sub>summary::-webkit-details-marker{display:none}
-details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
-details.sub[open]>summary::before{content:"▾"}
-details.sub>summary .cnt{font-size:12.5px;font-weight:400}
-.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
-.more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
-article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
-article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
-article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
 article li{margin:5px 0}
 blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
-.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
 @media(max-width:520px){
- .strip{min-height:88px;padding:9px 10px;gap:10px}
- .strip .thumb,.strip .ph{width:80px}
- .strip h3{font-size:14.5px}
- .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
  .hero h1{font-size:22px}article h1{font-size:21px}
- details.sub{margin-left:4px}
 }
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
@@ -104,7 +100,7 @@ footer a{color:var(--accent)}
 <p>#picture  #beautiful #color  #focus #capture #moment #hdr #fishing #釣魚 #discoverwithalpha #SonyTW_Alpha #攝影  #台灣 #sonytaiwan #sonyalpha #discover_taiwan</p>
 <blockquote>中文转写稿待补/无语音转写（图片帖或无口播，空间内暂无转写）。</blockquote>
 </article>
-<div class="pager"><a href="345-345.html">← .</a><span></span></div>
-<footer>更新时间：2026-12-27 12:34 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+<div class="pager"><a href="345-345.html">← .</a></div>
+<footer>更新时间：2026-12-28 09:33 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>

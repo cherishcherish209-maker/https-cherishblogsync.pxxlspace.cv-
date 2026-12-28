@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>里程碑 get 🥺😭 · cherish 追踪空间同步博客</title>
 <meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
@@ -38,49 +38,45 @@ h2.list-title{font-size:18px;margin:26px 0 4px}
 .badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
-/* 两级折叠分组（日期 → 频道/账号/分类） */
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
 details.grp{margin:14px 0 4px}
 details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
-details.grp>summary::-webkit-details-marker{display:none}
 details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
 details.grp[open]>summary::before{content:"▾"}
 details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
-details.sub{margin:2px 0 2px 10px}
-details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
-details.sub>summary::-webkit-details-marker{display:none}
-details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
-details.sub[open]>summary::before{content:"▾"}
-details.sub>summary .cnt{font-size:12.5px;font-weight:400}
-.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
-.more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
-article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
-article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
-article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
 article li{margin:5px 0}
 blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
-.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
 @media(max-width:520px){
- .strip{min-height:88px;padding:9px 10px;gap:10px}
- .strip .thumb,.strip .ph{width:80px}
- .strip h3{font-size:14.5px}
- .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
  .hero h1{font-size:22px}article h1{font-size:21px}
- details.sub{margin-left:4px}
 }
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
@@ -103,9 +99,53 @@ footer a{color:var(--accent)}
 <h2>文案全文</h2>
 <p>里程碑 get 🥺😭</p>
 <p>謝謝親子天下 @cw_parenting &amp; NTSRL 的肯定！</p>
-<details class="grp"><summary>中文转写稿<span class="cnt">757 字</span></summary><div class="transcript"><p>S1: 這本是一個里程碑式的合作影片，我只是想要單純地跟你分享一個喜悅。</p><p>S1: 最有力量的學習，是創造自己的答案。我在書裡面寫到了兩個我很想跟你分享的點。</p><p>S1: 學習不是從A直接到B，而是要從A到B，中間經過C、D、E、F、G。</p><p>S1: 第二個我想跟你分享的觀點是，創造自己的答案。當一個人把知識消化與反芻，知識才經過了消化與反芻，逐漸成為了他的能力與價值。</p><p>S1: 現在AI今時今日非常發達，在那個出問題之後，就複製那個想法下來，它就得到到什麼？它其實並沒有幫助他。</p><p>S2: 這不是一個葉配或是合作影片，我只是想要跟輕抱，跟你分享一下我人生第一次寫書的喜悅。我在書裡面寫到兩個我在學習途中遇到的學習，是創造自己的答案。最有力量的學習，是創造自己的答案。知識與技巧固然重要，但一個人在學習途中經歷了什麼，從疑惑、緊張到願意嘗試，再到終於做出來的成就感，同樣值得我們重視。我在推薦序裡面寫到兩個，一個是A到B的過程，而是讓A到B的過程是有趣的。讓A到B有趣，但是不舒服的，受傷而不會截肢呢？受到太大的挫折或是刺激，進而放棄了學習這件事情。其實就是不好的，所以作為一個老師，我們要適當的給挑戰，或是給予他支持。這並沒有幫助他，這其實並沒有幫助他，他可能不知道怎麼走，他怎麼知道路，不會走。我相信很有力量的學習，是創造自己的答案。當一個人把別人的答案，經過消化與反芻，知識才經過了消化與反芻，逐漸成為了他的能力與價值。教育不是填鴨，在那個出題跟答題之後，就複製那個想法下來，它獲得得到什麼？它就獲得得到這個模式，自成一格的狀態模式。在每一次學習過程中，都可以去思考，我要怎麼樣把現在我的生活跟工作，去跟新來的這些東西去跟新來的這些東西連結。學習需要一個舞台，讓人有機會做出自己的選擇，也從他人的回應中，重新認識自己。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">509 字</span></summary><div class="transcript"><p>或是合作影片</p><p>跟你想要單純地</p><p>分享一個喜悅</p><p>最有力量的學習，是創造自己的答案</p><p>我在書裡面寫到了兩個</p><p>我很想跟你分享的點</p><p>第一個是技巧固然重要</p><p>但是在學習途中經歷了什麼</p><p>在學習途中遭遇了什麼</p><p>再到終於做出來的成就感</p><p>我一直不是覺得要到B</p><p>就是要從A直接到B</p><p>而是要從A到B的過程</p><p>是有趣的</p><p>讓人有參與感</p><p>但是不會受傷的</p><p>受傷而不會截肢呢？</p><p>受到太大的挫折或是刺激</p><p>進而放棄了學習這件事情</p><p>其實就是不好的</p><p>我的老師角色我們要適當的給挑戰</p><p>或是牽著他的手</p><p>硬生生地把他從A拖到B</p><p>這其實並沒有幫助他</p><p>他可能不知道怎麼走</p><p>他怎麼知道路，不會走</p><p>我相信很有力量的點是</p><p>是創造自己的答案</p><p>當一個人把知識消化與反芻</p><p>知識才經過了消化與反芻</p><p>逐漸成為了他的能力與價值</p><p>現在AI今時今日非常發達</p><p>在那個出問題之後</p><p>就複製那個想法下來</p><p>登入這個，操作這個</p><p>它就得到到什麼</p><p>它其實並沒有幫助他</p><p>當你回到職場的時候</p><p>過可能兩三天</p><p>自己原本的工作模式</p><p>在每一次學習過程中</p><p>都可以去思考</p><p>我要怎麼樣把舊有的學習</p><p>去跟現在的生活跟工作</p><p>新進來的這個知識</p><p>去跟未來這些東西連結</p><p>學習需要一個舞台</p><p>讓人有機會做自己的選擇</p><p>也從他人的回應中</p><p>重新認識自己</p></div></details>
+<details class="grp tr-lazy" data-chunks='["../text/instagram-316/332f9f2c/001.txt"]'>
+<summary>中文转写稿<span class="cnt">757 字</span></summary>
+<a href="316-里程碑-get.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details><details class="grp tr-lazy" data-chunks='["../text/instagram-316-screen/7e05a51a/001.txt"]'>
+<summary>画面文字<span class="cnt">509 字</span></summary>
+<a href="316-里程碑-get.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
 </article>
 <div class="pager"><a href="315-男友們-這堂課真的要認真學起來.html">← 📣 男友們！這堂課真的要認真學起來！🤣</a><a href="317-用-Claude-拆解頂尖創作者的剪片流程.html">用 Claude 拆解頂尖創作者的剪片流程！ →</a></div>
-<footer>更新时间：2026-12-27 12:34 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2026-12-28 09:33 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
