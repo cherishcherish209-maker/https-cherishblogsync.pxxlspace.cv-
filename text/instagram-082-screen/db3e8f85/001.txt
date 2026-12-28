@@ -1,0 +1,57 @@
+Claude can hack your TV and remove ads 🤯
+Here's my TV model: Xiaomi Mi TV 4A
+Searching your Wi-Fi for the TV...
+Found Xiaomi Mi TV 4A • connected
+Turning off ads and junk apps...
+Sponsored ad-banner
+Shopping row
++ 23 more
+✓ 25 turned off
+Done. Your TV has no more ads.
+PEOPLE
+NOW
+CLAUDE
+HACK
+TVS
+Vibe coded my parents' TV this afternoon!
+It was showing a sponsored ad before you could even get to Netflix.
+Gave Claude Code the model number, it found the TV on wifi, removed 25 Xiaomi packages and wrote a new launcher.
+Looks like an Apple TV now lol
+POSTED
+GAVE
+MODEL
+NUMBER
+FOUND
+WIFI
+REMOVED
+25
+SPONSORED
+JUNK
+APPS
+BEFORE
+AFTER
+EVEN
+BUILT
+HOME
+LOOKS
+LIKE
+How to set it up 👉
+BEST
+PART
+YOU
+ACTUALLY
+FREE
+RIGHT
+HOW
+SET
+UP
+https://github.com/Gathin23/cleanyourtv
+EXACTLY
+ALL
+DO
+COME
+OVER
+CHOOSE
+CODE
+TOP
+CORNER

@@ -1,0 +1,8 @@
+S1: Here are three AI agents you need to build right now that can massively boost your productivity.
+S1: The first one is a prospecting agent. It finds companies that fit your ideal customer and even suggests a reason to reach out to each one.
+S1: The second one is an email agent. It's gonna turn all of that research into a personalized intro email you can review and send.
+S1: And the third one is a follow-up agent. It's gonna flag the conversations that have gone quiet and drafts the next email based on where you left off.
+S1: And here's the craziest part. Once you've set these agents up, you can actually have them running in the background while your laptop's closed.
+S1: All you have to do is come over to Bluehost Agent Hosting, pick the Claude Code setup, and in one click you get your own server with Claude Code ready to go.
+S1: From there, you can configure your agents to work around the clock and handle the repetitive tasks that you don't want to do.
+S1: So if you wanna set these up for your business, just drop Agent in the comments and I'll DM you the link.

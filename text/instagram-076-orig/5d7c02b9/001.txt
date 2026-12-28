@@ -1,0 +1,8 @@
+S1: For research, this is bad, this is good, this one's insane.
+S1: For presentations, nope, maybe, yes.
+S1: For travel, this is horrible, this is decent, this one's incredible.
+S1: For complicated decisions, absolutely not, okay, use this one.
+S1: For meetings, this one's okay, this one's decent, this one will change your life.
+S1: For typing, this is a waste of time, you can get away with this one, this one will save you ten hours a week.
+S1: For building apps and websites, please never use this, this one's decent, this one will change your life.
+S1: For learning more about AI, just follow MavGPT and comment stack and I'll send you my full AI stack for 2026.

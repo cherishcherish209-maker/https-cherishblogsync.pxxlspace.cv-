@@ -1,0 +1,8 @@
+S1: What happens when you ask Claude to wipe your entire digital identity off the internet?
+S1: I tried this and it actually removed me from hundreds of websites.
+S1: So first you're going to want to open up Claude and say, search the internet for everything you can find about me. List every data broker and people search site that's exposing my personal info, and give me the exact opt out link for each one.
+S1: And the results were terrifying. It literally found sites I've never heard of showing my address and phone number.
+S1: Now you're going to want to stay in the same chat and say, write me the exact removal request to send to each one. Claude is then going to write out a custom removal request for every single site.
+S1: On the left, you want to choose customize, then connectors, search for Google Chrome, then connect it. Then you want to say, now use Chrome to go to every one of those sites and submit the removal request for me. Claude is then going to open up its own browser and submit the entire list while you just sit there.
+S1: You want to say, now recheck every site every week and resubmit anything that gets ignored until I'm completely gone. And Claude is going to build you a routine that runs every single week until your identity is wiped for good.
+S1: So if you want all four of these prompts and more, just follow me and drop erase in the comments and I'll shoot them over to you.

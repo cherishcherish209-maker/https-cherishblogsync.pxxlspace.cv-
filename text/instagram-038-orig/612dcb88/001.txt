@@ -1,0 +1,7 @@
+S1: Claude just dropped the most powerful AI model on the entire planet. It's called Opus 5.6 and it beats Fable 5.2 and Opus 5.5 in every single head-to-head on the benchmarks.
+S1: So here are four of the biggest upgrades. First, this person uploaded the blueprints for a house that they were building and Claude turned them into a 3D model that they actually 3D printed.
+S1: Second, it used a computer to solve this insanely hard jigsaw puzzle five times out of five and the old model never even finished it.
+S1: And third, look at this insane open world game that someone built. They used Higgsfield MCP to generate the characters, cars, and the scenery and Claude made it all 3D in Blender. And fourth, look at this insane open world game that someone built. They used Higgsfield MCP to generate the characters, cars, and the scenery and Claude made it all 3D in Blender.
+S1: And this one, you can actually do on your own as well. All you have to do is connect Higgsfield to Claude with a custom connector and there's even a free trial.
+S1: Then you just pick Opus 5.6, upload a photo of a warship and paste in this prompt. And finally, here's the output where you can see Higgsfield's game in action and watch what happens when I hit that ship right there.
+S1: So if you want to try this model out for yourself, just drop Opus in the comments and I'll send you that prompt along with the free trial link.

@@ -1,0 +1,6 @@
+S1: If you type slash humanize into Claude, it finds everything in your writing that sounds like AI and rewrites it so it reads like a real person wrote it.
+S1: If you type slash stop slop, it strips out the phrases and sentence rhythm that makes people instantly know AI wrote it.
+S1: If you type slash no ai slop, it checks everything you write for AI phrasing and rewrites it in whatever tone you pick.
+S1: And if you type slash avoid ai writing, it checks everything you write for AI phrasing and rewrites it in whatever tone you pick.
+S1: And if you type slash unslop and give it a few things you've written yourself, it learns your voice and writes exactly like you.
+S1: So if you want a hundred more human codes for your Claude, just follow me and drop human in the comments and I'll shoot them all over to you.
