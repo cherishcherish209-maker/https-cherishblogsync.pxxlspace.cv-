@@ -1,0 +1,6 @@
+S1: Here are five secret codes for Claude. Number one is slash stealth. Just put this before your prompt and Claude is going to mimic your writing style so that the output actually sounds human.
+S1: Number two is XRAY. Just put this at the end of your prompt and Claude is going to see through the surface of your question to find out what is really going on.
+S1: Number three is slash tripwire. Just put this before your prompt and Claude is going to identify one small thing about your idea that could blow everything up.
+S1: Number four is RICE. Just put this at the end of your prompt and Claude is going to score every idea by reach, impact, confidence, and effort so you know exactly what to prioritize.
+S1: Number five is slash crowbar. Just put this at the start of your prompt and Claude is going to force open a problem that you're having from a completely unexpected angle.
+S1: If you want a hundred more of these Claude codes, make sure to follow me and drop codes in the comments and I'll shoot them over to you.

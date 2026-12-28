@@ -1,0 +1,11 @@
+S1: Here are 10 secret codes for ChatGPT. Number one is Steelman.
+S1: Number two is slash assumptions. Just type at the start of your prompt and ChatGPT is going to list every hidden assumption it's answer is based on.
+S1: Number three is Rank. Just type at the end of your prompt and ChatGPT is going to rate every opinion against each other and tell you the single best one.
+S1: Number four is slash checklist. Just type at the end of your prompt and ChatGPT is going to turn any answer into a step-by-step checklist you can actually follow.
+S1: Number five is Forecast. Just type this before any decision and ChatGPT is going to map out the three most likely outcomes so you can choose before you commit.
+S1: Number six is slash risks. Just put this at the end of your prompt and ChatGPT is going to serve as every single way this could go wrong before you commit.
+S1: Number six is slash risks. Just put this at the end of your prompt and ChatGPT is going to serve as every single way this could go wrong before you commit.
+S1: Number eight is slash gaps. Just type this at the end of your prompt and ChatGPT is going to tell you all the important things you forgot to ask but absolutely should have.
+S1: Number nine is Devil's Advocate. Just type this at the end and ChatGPT is going to take the opposing side of what you just said and poke holes in it.
+S1: Number ten is slash summarize. Just type this at the end of any long answer or document and ChatGPT is going to compress the entire thing into just key points.
+S1: If you want a hundred more of these secret codes for your ChatGPT, just follow me and comment list and I'll shoot them over to you.

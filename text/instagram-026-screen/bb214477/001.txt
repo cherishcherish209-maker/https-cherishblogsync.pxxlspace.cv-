@@ -1,0 +1,33 @@
+Stop saying please to ChatGPT 😳
+DO
+SAY
+THANK
+CHATGPT
+YOU
+CAREFUL
+Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy (short paper)
+impolite prompts consistently outperformed polite ones
+Table 2. Average accuracy and range across 10 runs for five different tones
+Very Polite 80.8 [80, 82]
+Polite 81.4 [80, 82]
+Neutral 82.2 [82, 84]
+Rude 82.8 [82, 84]
+Very Rude 84.8 [82, 86]
+tomie @tomi... Apr 16, 2025 I wonder how much money OpenAI has lost in electricity costs from people saying "please" and "thank you" to their models.
+Sam Altman @sama tens of millions of dollars well spent-- you never know 9:15 AM · Apr 17, 2025 683.6K Views
+Do this instead 👉
+SO
+EXACTLY
+WHAT
+ANSWERS
+OVER
+PROFILE
+SETTINGS
+PERSONALIZATION
+CUSTOM INSTRUCTIONS
+Skip the pleasantries and flattery. Answer first, then explain. No filler or hedging, and if I'm wrong, tell me straight.
+ChatGPT custom instructions updated
+Here's the trick 👉
+Be blunt. I don't need you to be nice. I need you to be right. Should I quit my job to go full-time on my Etsy shop? It's making $2,100 a month.
+Not yet.
+Follow and comment "Chat" and I'll DM you
