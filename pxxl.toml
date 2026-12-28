@@ -1,0 +1,67 @@
+version = 1
+
+[[headers]]
+source = "/"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/index.html"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/youtube-collections/"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/youtube-collections/index.html"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/youtube-collections/yesterday/:path*"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/youtube-collections/yesterday.json"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/youtube-collections/yesterday.md"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/data.json"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/index.md"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/llms.txt"
+[headers.headers]
+Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+source = "/text/:path*"
+[headers.headers]
+Cache-Control = "public, max-age=31536000, immutable"
+
+# Only hashed continuation pages at the root or one section deep.
+[[headers]]
+source = "/:page([a-z0-9-]+[.][0-9a-f]{8}[.]p[0-9]{2,}[.]html)"
+[headers.headers]
+Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+source = "/:section/:page([a-z0-9-]+[.][0-9a-f]{8}[.]p[0-9]{2,}[.]html)"
+[headers.headers]
+Cache-Control = "public, max-age=31536000, immutable"

@@ -2,7 +2,7 @@
 
 追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（257/346 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-共 346 条，更新时间 2026-12-27 12:34 CST。
+共 346 条，更新时间 2026-12-28 09:33 CST。
 
 - [今年冬天去不了東京迪士尼，他叫 AI 做了一座給自己逛 🏰](001-今年冬天去不了東京迪士尼-他叫-AI-做了一座給自己逛.md)（2026-12-26，@aiposthub）— 日本网友用ChatGPT的GPT-6.3 Astra耗时12小时生成可逛的东京迪士尼，又重做旧版园区。
 - [Comment “Job” and I’ll send you all 4 links 👇](002-Comment-Job-and-I-ll-send-you-all-4-links.md)（2026-12-26，@mavgpt）— 推荐4项可写进简历的免费AI认证，涵盖Claude、ChatGPT、生成式AI与AI视频，评论“Job”可获取全部链接。

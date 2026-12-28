@@ -1,38 +1,40 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-27 12:14 CST
+更新时间：2026-12-28 09:33 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
-## [YouTube 收集](youtube-collections/index.md)（399 条）
+[昨日新增](youtube-collections/yesterday/index.html) · [昨日 JSON](youtube-collections/yesterday.json) · [昨日 Markdown](youtube-collections/yesterday.md)
+
+## [YouTube 收集](youtube-collections/index.md)（402 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [不到1小时！我把中国谷歌号硬改成美区：免扫码用Antigravity，直通谷歌AI Pro！](youtube-collections/001-不到1小时-我把中国谷歌号硬改成美区-免扫码用Antigravity-直通谷歌AI-Pro.md)（2026-12-26）
-- [MUSE + 10 万次Keenable 搜索 api，进阶版教程](youtube-collections/002-MUSE-10-万次Keenable-搜索-api-进阶版教程.md)（2026-12-26）
-- [抖音小站，注册+游戏制作+上架，完整教程](youtube-collections/003-抖音小站-注册-游戏制作-上架-完整教程.md)（2026-12-26）
-- [不要错过！免费领3台服务器共1.5GB内存，Botkeep圣诞活动赶快领取！](youtube-collections/004-不要错过-免费领3台服务器共1-5GB内存-Botkeep圣诞活动赶快领取.md)（2026-12-26）
-- [闲鱼虚拟电商，一个月轻松2万+，小白也能做！！](youtube-collections/005-闲鱼虚拟电商-一个月轻松2万-小白也能做.md)（2026-10-27）
+- [🔥 2026最新TikTok起号教程！从手机刷机到静态IP配置，保姆级演示！小白也能养出“天选号”！(附独家工具推荐)](youtube-collections/collection-406.md)（收集于 2026-12-27）
+- [荳荳要「這樣揉」？1G竟超有感覺！讓女生更快高潮a訣竅就在這！ 性致聊研究室 20231222 #1G老濕 #卡卡老師  @1g317](youtube-collections/collection-405.md)（收集于 2026-12-27）
+- [打造自动收入，保姆级拆解闲鱼虚拟资料项目玩法第一课](youtube-collections/collection-404.md)（收集于 2026-12-27）
+- [不到1小时！我把中国谷歌号硬改成美区：免扫码用Antigravity，直通谷歌AI Pro！](youtube-collections/001-不到1小时-我把中国谷歌号硬改成美区-免扫码用Antigravity-直通谷歌AI-Pro.md)（收集于 2026-12-27）
+- [MUSE + 10 万次Keenable 搜索 api，进阶版教程](youtube-collections/002-MUSE-10-万次Keenable-搜索-api-进阶版教程.md)（收集于 2026-12-27）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（447 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（460 条）
 
-追踪 147 个频道，全部 300 条追踪视频（按日期→频道折叠），含概括、要点与全文转写稿，频道名单在最后。
+追踪 160 个频道，全部 300 条追踪视频，含概括、要点与全文转写稿。
 
-- [寰宇新聞 頻道（@globalnewstw）](youtube-tracking/001-寰宇新聞-頻道-globalnewstw.md)（2026-12-27）
-- [加密伊奇狗哥 （@djcapser12111）](youtube-tracking/002-加密伊奇狗哥-djcapser12111.md)（2026-12-27）
-- [DailyBuddyAI（@dailybuddyai）](youtube-tracking/003-DailyBuddyAI-dailybuddyai.md)（2026-12-27）
-- [Julian Goldie SEO（@juliangoldieseo）](youtube-tracking/004-Julian-Goldie-SEO-juliangoldieseo.md)（2026-12-26）
-- [老秦说AI和油管（@forrestqin）](youtube-tracking/005-老秦说AI和油管-forrestqin.md)（2026-12-26）
+- [Gemini Notebook Just Became a POWERFUL AI Agent!](youtube-tracking/video-VBc0VVCcJ-M.md)（2026-12-28）
+- [NEW Claude Opus 5.6 Anime is Absolutely WILD!](youtube-tracking/video-pkgFNBcOW_s.md)（2026-12-28）
+- [0开卡费白嫖海外手机卡！实测注册Google秒过，长期保号全攻略](youtube-tracking/video-_Fd3nT4gvuc.md)（2026-12-28）
+- [月入34万美元！25岁女生一行代码没写，用AI两天做出原型，上线60天年化超400万 #Shorts](youtube-tracking/video-QRGEx714vWA.md)（2026-12-28）
+- [NEW Hermes Agent OS Is ABSURD!](youtube-tracking/video-nIKf5-ULm8E.md)（2026-12-28）
 
-## [每日 YouTube 推送](daily-push/index.md)（399 条）
+## [每日 YouTube 推送](daily-push/index.md)（409 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [2026 圣诞跨年，双旦限量福利合集，特价 VPS + 免费流量重置，0 门槛抽奖 + 地板价年费 VPS + 学生认证 AI 订阅](daily-push/001-2026-圣诞跨年-双旦限量福利合集-特价-VPS-免费流量重置-0-门槛抽奖-地板价年费-VPS-学生认证-AI-订阅.md)（2026-12-27）
-- [不出国、不去港澳，也有必要提前办这两种证件吗？很多人还不知道！ | 护照 | 港澳通行证 | 提前办证](daily-push/002-不出国-不去港澳-也有必要提前办这两种证件吗-很多人还不知道-护照-港澳通行证-提前办证.md)（2026-12-27）
-- [我摊牌了，我爸从小教我把妹｜脱单｜把妹｜搭讪｜约炮｜男性成长｜dating in china](daily-push/003-我摊牌了-我爸从小教我把妹-脱单-把妹-搭讪-约炮-男性成长-dating-in-china.md)（2026-12-27）
-- [Chemistry From Zero: The Only 5 Ideas You Need](daily-push/004-Chemistry-From-Zero-The-Only-5-Ideas-You-Need.md)（2026-12-27）
-- [K.T. - This Christmas (official Audio)](daily-push/005-K-T---This-Christmas-official-Audio.md)（2026-12-27）
+- [星艦43號兩節全接回！但1.9萬片隔熱瓦傷情仍未公開？](daily-push/001-星艦43號兩節全接回-但1-9萬片隔熱瓦傷情仍未公開.md)（2026-12-28）
+- [如何发行自己的加密支付卡？RIVER SaaS 发卡系统演示｜标准版最快7天部署！#muse   #电脑挖矿 #挖矿 #万事达卡片 #万事达](daily-push/002-如何发行自己的加密支付卡-RIVER-SaaS-发卡系统演示-标准版最快7天部署-muse-电脑挖矿-挖矿-万事达卡片-.md)（2026-12-28）
+- [无限免费注册MUSE的方法 及免费领取30亿TOKEN的方法 2027版 #muse](daily-push/003-无限免费注册MUSE的方法-及免费领取30亿TOKEN的方法-2027版-muse.md)（2026-12-28）
+- [ALL OF PHYSICS taught in 21 Minutes](daily-push/004-ALL-OF-PHYSICS-taught-in-21-Minutes.md)（2026-12-28）
+- [Indigo Marlee – Picture Perfect (Official Audio)](daily-push/005-Indigo-Marlee-Picture-Perfect-Official-Audio.md)（2026-12-28）
 
 ## [Instagram 追踪](instagram/index.md)（346 条）
 
