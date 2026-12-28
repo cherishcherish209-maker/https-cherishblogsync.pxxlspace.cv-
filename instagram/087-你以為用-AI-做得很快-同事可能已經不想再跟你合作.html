@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>你以為用 AI 做得很快，同事可能已經不想再跟你合作 😶 · cherish 追踪空间同步博客</title>
 <meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
@@ -38,49 +38,45 @@ h2.list-title{font-size:18px;margin:26px 0 4px}
 .badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
-/* 两级折叠分组（日期 → 频道/账号/分类） */
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
 details.grp{margin:14px 0 4px}
 details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
-details.grp>summary::-webkit-details-marker{display:none}
 details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
 details.grp[open]>summary::before{content:"▾"}
 details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
-details.sub{margin:2px 0 2px 10px}
-details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
-details.sub>summary::-webkit-details-marker{display:none}
-details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
-details.sub[open]>summary::before{content:"▾"}
-details.sub>summary .cnt{font-size:12.5px;font-weight:400}
-.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
-.more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
-article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
-article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
-article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
 article li{margin:5px 0}
 blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
-.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
 @media(max-width:520px){
- .strip{min-height:88px;padding:9px 10px;gap:10px}
- .strip .thumb,.strip .ph{width:80px}
- .strip h3{font-size:14.5px}
- .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
  .hero h1{font-size:22px}article h1{font-size:21px}
- details.sub{margin-left:4px}
 }
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
@@ -119,9 +115,53 @@ footer a{color:var(--accent)}
 <p>報名連結 👉 https://luma.com/5cujwjqd</p>
 <p>想報名，留言「爛稿」，我把報名連結傳給你 👇</p>
 <p>#AI郵報 #AI #workslop #職場 #企業AI</p>
-<details class="grp"><summary>中文转写稿<span class="cnt">388 字</span></summary><div class="transcript"><p>S1: 你以為用 AI 很快，同事可能已經不想再跟你合作。</p><p>S1: BetterUp 和史丹佛社群媒體實驗室調查了一千零四位美國全職上班族，四成上個月收過同事用 AI 做的東西。</p><p>S1: 看起來很完整，其實沒什麼幫助，每收到一次平均要花快兩個小時處理。</p><p>S1: 四十二趴的人對對方沒那麼信任，將近三分之一以後比較不想再跟對方合作，一半以上承認自己送出去的也可能是這樣。</p><p>S1: 我們讀者調查，有跟同事合作的人裡，七十六點五趴收過同事用 AI 做、要自己收拾的內容。</p><p>S1: 啟示：AI 能讓東西很快做好，但交出去的品質，最後影響的還是大家對你的信任。</p><p>S1: 我覺得交出去之前，先自己看過一遍，再標清楚哪些地方要對方確認。</p><p>S1: 十二月三十號下午兩點，AI 郵報有場免費線上講座，名額有限要審核，會聊員工變有效率了，為什麼公司沒拉開差距？想報名留言爛稿，我把報名連結傳給你。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">3268 字</span></summary><div class="transcript"><p>AI郵報 線上講座 | 12/30</p><p>你用 AI 交的稿</p><p>同事可能 不想再跟你合作</p><p>42% 對你沒那麼信任</p><p>AI POST NEWS</p><p>資料：Mixkit</p><p>同事可能 不想再跟你合作</p><p>你以為用 AI 很快，同事可能已經不想再跟你合作</p><p>1,004 位美國上班族</p><p>“The hidden cost of AI “workslop” — and how leaders can fix it</p><p>By Marielle Leon</p><p>September 29, 2025 - 6 MIN READ</p><p>Jump to section</p><p>How common is workslop?</p><p>The hidden tax of AI misuse</p><p>More than wasted time: damaged trust and relationships</p><p>What leaders can do to reduce workslop</p><p>Workslop spreads when AI work loses context and accountability.</p><p>Moving beyond workslop</p><p>BetterUp 跟史丹佛社群媒體實驗室的調查</p><p>問了一千多位美國全職上班族</p><p>40%上個月收過 AI 爛稿</p><p>Our September 2025 survey of 1,004 full-time U.S. desk workers revealed that:</p><p>• 40% of employees believe they&#x27;ve received workslop in the last month.</p><p>• On average, workers estimate that 15.4% of the work they receive is AI workslop.</p><p>• Managers are more exposed: 54% report receiving workslop, compared with 38.5% of individual contributors.</p><p>• More than half (53%) admit that at least some of the work they themselves send may be workslop.</p><p>In other words, workslop is circulating in every direction — sideways between peers (40%), up the chain to managers (19%), and down from leaders to their teams (16%).</p><p>The hidden tax of AI misuse</p><p>Workslop isn&#x27;t just annoying — it&#x27;s expensive.</p><p>Employees reported spending an average of 1 hour and 51 minutes dealing with each instance of workslop, about 20 minutes longer than if the sender had done the work themselves. When translated into real costs, that wasted effort equates to an &quot;invisible tax&quot; of $186 per month per employee.</p><p>For an organization of 10,000 workers, that adds up to over $9 million in lost productivity every year.</p><p>上個月收過同事用 AI 做的東西</p><p>看起來很完整，其實沒什麼幫助</p><p>每次處理 快 2 小時</p><p>每收到一次，平均要花快兩個小時處理</p><p>42%沒那麼信任對方</p><p>And the reputational damage is real. About half of employees who received workslop said they viewed the sender as less creative, capable, and reliable. Forty-two percent saw them as less trustworthy, and over a third viewed them as less intelligent. Nearly one in three employees said they&#x27;d be less likely to want to work with that person again.</p><p>Receiving workslop negatively impacts our relationships and changes perceptions of colleagues</p><p>CREATIVE CAPABLE RELIABLE INTELLIGENT TRUSTWORTHY</p><p>收到的人裡面，有百分之四十二，對對方變得沒那麼信任</p><p>近 1/3不想再合作</p><p>將近三分之一的人，以後比較不想再跟對方合作</p><p>一半以上承認自己也會</p><p>自己送出去的內容裡，也有些可能是這樣</p><p>讀者調查 76.5%收過要收拾的</p><p>AI 產出也有「品質稅」</p><p>有協作對象的 340 人中，76.5%過去一個月收過需要自行檢查、修改或重做的同事 AI 產出。</p><p>遇到 AI 產出不如自己做的次數</p><p>0 次 21.1%</p><p>1-2 次 43.6%</p><p>3 次以上 35.4%</p><p>Q9 單選，n=427，回顧過去一個月。</p><p>不同 AI 使用方式，省時比例差多少？</p><p>即興取用組 14.3%，固定流程組 18.4%，Agent/串接組 31.5%，多 Agent 架構組 50.9%。這是不同組別的自陳結果。</p><p>每週省下至少 5 小時的組內比例</p><p>即興取用 (n=98) 14.3%</p><p>固定流程 (n=76) 18.4%</p><p>Agent/串接 (n=200) 31.5%</p><p>多 Agent 架構 (n=53) 50.9%</p><p>有跟同事合作的人裡</p><p>百分之七十六點五收過同事用 AI 做、要自己收拾的內容</p><p>啟示</p><p>AI 能讓東西很快做好</p><p>但交出去的品質</p><p>最後影響的還是大家對你的信任</p><p>AI 怎麼看（觀點）</p><p>我覺得交出去之前，先自己看過一遍</p><p>再標清楚哪些地方要對方確認</p><p>12/30 14:00 免費線上講座</p><p>不公平優勢</p><p>員工更有效率了，為什麼公司沒有拉開差距？</p><p>張哲維 Davin</p><p>葉議方 Ivan</p><p>12.30 WED 14:00-16:00</p><p>Zoom 上 • 免費報名</p><p>AI 時代的不公平優勢｜員工更有效率了，為什麼公司沒有拉開差距？</p><p>Hosted by AI郵報</p><p>Wednesday, December 30</p><p>2:00 PM - 4:00 PM GMT+8</p><p>Zoom</p><p>Registration</p><p>Approval Required</p><p>Your registration is subject to host approval.</p><p>Welcome! To join the event, please register below.</p><p>Request to Join</p><p>十二月三十號下午兩點</p><p>AI 郵報有場免費線上講座</p><p>名額有限要審核，會聊員工變有效率了</p><p>為什麼公司沒拉開差距？</p><p>活動資訊</p><p>日期：2026/12/30（三）14:00–16:00</p><p>形式：Zoom Webinar 線上直播</p><p>費用：免費，名額有限，以完成報名審核者優先</p><p>會後提供限時重播，僅限報名者觀看</p><p>留言「爛稿」</p><p>想報名，留言「爛稿」，我把報名連結傳給你</p><p>AI POST</p><p>用科技讓生活更好</p></div></details>
+<details class="grp tr-lazy" data-chunks='["../text/instagram-087/93ce585a/001.txt"]'>
+<summary>中文转写稿<span class="cnt">388 字</span></summary>
+<a href="087-你以為用-AI-做得很快-同事可能已經不想再跟你合作.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details><details class="grp tr-lazy" data-chunks='["../text/instagram-087-screen/81b09c28/001.txt"]'>
+<summary>画面文字<span class="cnt">3268 字</span></summary>
+<a href="087-你以為用-AI-做得很快-同事可能已經不想再跟你合作.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
 </article>
 <div class="pager"><a href="086-新生弗利萨-悟空教弗大力练功.html">← 《新生弗利萨｜悟空教弗大力练功》🥊</a><a href="088-What-kind-of-abilities-can-a-person-develop-at-work-that-wil.html">What kind of abilities can a p →</a></div>
-<footer>更新时间：2026-12-27 12:14 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2026-12-28 09:33 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>兩天，一位工程師，大約 70 個 AI 代理人，寫出一個程式引擎。 · cherish 追踪空间同步博客</title>
 <meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
@@ -38,49 +38,45 @@ h2.list-title{font-size:18px;margin:26px 0 4px}
 .badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
 .tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
-/* 两级折叠分组（日期 → 频道/账号/分类） */
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
 details.grp{margin:14px 0 4px}
 details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
-details.grp>summary::-webkit-details-marker{display:none}
 details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
 details.grp[open]>summary::before{content:"▾"}
 details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
-details.sub{margin:2px 0 2px 10px}
-details.sub>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--muted);padding:6px 2px;display:flex;align-items:center;gap:8px}
-details.sub>summary::-webkit-details-marker{display:none}
-details.sub>summary::before{content:"▸";color:var(--accent);font-size:11px}
-details.sub[open]>summary::before{content:"▾"}
-details.sub>summary .cnt{font-size:12.5px;font-weight:400}
-.more-btn{display:block;margin:22px auto 0;padding:10px 34px;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:15px;cursor:pointer}
-.more-btn:hover{border-color:var(--accent);color:var(--accent)}
 .crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
 article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
-article .cover{width:100%;border-radius:14px;margin:16px 0 4px}
-article .player{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
-article .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
 article h2{font-size:18px;margin:28px 0 8px}
 article p{margin:10px 0}
 article ul{padding-left:22px}
 article li{margin:5px 0}
 blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
 .orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
 .pager a{color:var(--accent);max-width:48%}
-.transcript p{margin:4px 0;font-size:14.5px;color:var(--muted)}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 footer a{color:var(--accent)}
 @media(max-width:520px){
- .strip{min-height:88px;padding:9px 10px;gap:10px}
- .strip .thumb,.strip .ph{width:80px}
- .strip h3{font-size:14.5px}
- .badge{max-width:76px;font-size:11px;padding:1px 7px}
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
  .hero h1{font-size:22px}article h1{font-size:21px}
- details.sub{margin-left:4px}
 }
 </style></head><body>
 <header class="top"><div class="top-in">
 <div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
-<nav><a href="../index.html">首页</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a></nav>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">Instagram 追踪</a></div>
@@ -122,9 +118,53 @@ footer a{color:var(--accent)}
 <p>留言「本週大事」，完整的電子報傳給你。</p>
 <p>（旁白為 AI 生成語音，封面和辦公室畫面是 AI 生成。畫面：OpenAI、Anthropic、Google、NVIDIA、No Priors）</p>
 <p>#AI郵報 #本週大事 #ClaudeOpus56 #GPTAda #Gemini #AI新聞</p>
-<details class="grp"><summary>中文转写稿<span class="cnt">1501 字</span></summary><div class="transcript"><p>S1: 兩天就寫好，我用不到。這是 OpenAI 的新模型 GPT-Ada，但你我都還用不到。</p><p>S1: 一位工程師帶著大約七十個 AI 代理人，自己只打了兩千多個字，它還會設計晶片、做遊戲、教機器人彈鋼琴。</p><p>S1: 目前只開放給 AMD、Shopify 這些受邀的企業。</p><p>S1: 內部模型把一個百萬美元的數學難題解了一半。</p><p>S1: Claude Opus 五點六也上線了，綜合跑分第一，價格沒漲。免費用戶的預設模型換成 Sonnet 五點六。</p><p>S1: 問這題會換舊模型。Anthropic 開始擋怎麼訓練大型語言模型的研究問題，輝達的 AI 帳號就貼出黃仁勳說，這讓我們很困惑。</p><p>S1: GPT 六點二 Cyber 會補漏洞，確認過的資安團隊才能用。黃仁勳說，九十九趴的資安工作，用免費的開放模型就好。</p><p>S1: Google 開源了數位人的三 D 頭，一張照片就能做，可以商用。用別人的臉，先問過本人。</p><p>S1: Gemini Helium 分數跟 Opus 五點五一樣，成本大約三分之一。</p><p>S1: Claude 電腦版，按住右邊的 Command 講話，字直接打進正在用的 App。</p><p>S1: ChatGPT 的 Skydive 支援 Windows，有試用資格的人，十二月二十六號前先用一次可以多拿一輪額度。</p><p>S1: Dots 和 Gemini Live，你關機掛斷以後，它還會繼續做。有自己的雲端電腦，你關機它也能做事。</p><p>S1: 那 AI 可以直接回信嗎？比如對方問明天的直播，行事曆有空，可是攝影棚只租到九點。</p><p>S1: Google Flow 可以只改影片的最後五秒。我會把前面五十五秒疊起來比對。</p><p>S1: 聲音也能複製，確認是不是本人，可以請對方念一段五分鐘就失效的驗證碼。</p><p>S1: 中信十家分行有 AI 嚮導，明年要到六十家。</p><p>S1: 有投資人預測，明年 AI 會加速八倍。能不能早點下班？要寄出去的，要付錢的，請它準備好，先別送出。</p><p>S1: 十二月三十號免費線上講座，新課早鳥，配音課最早截止十二月二十三號中午。留言本週大事，完整的電子報傳給你。</p><p>S2: 兩天就寫好，我用不到。這是 OpenAI 的新模型 GPT-Ada，但你我都還用不到。一位工程師帶著大約七十個 AI 代理人，自己只打了兩千多字，它就會設計晶片、做遊戲、教機器人彈鋼琴。目前只開放給 AMD、Shopify 這些受邀的企業。內部模型把一個百萬美元的數學難題解了一半。Claude Opus 五點六也上線了，綜合跑分第一，價格沒漲。免費用戶預設換成 Sonnet 五點六。Anthropic 開始擋怎麼訓練大型語言模型的研究問題，輝達 AI 帳號說讓我們很困惑。GPT 六點二 Cyber 會找漏洞、會修，只給審核過的資安團隊。黃仁勳說九十九趴的資安工作用免費的開放模型就好。Google 開源 GNM，一張照片做三 D 頭，可以商用，用別人的臉先問過本人。Gemini Helium 分數跟 Opus 五點五一樣，成本大約三分之一。Claude 電腦版，按住右邊的 Command 講話，字直接打進正在用的 App。ChatGPT 的 Skydive 支援 Windows，有試用資格的人十二月二十六號前先用一次可以多拿一輪額度。dots 和 Gemini Live，你關機掛斷以後它還會繼續做。Google Flow 可以只改影片的一小段。聲音能複製，確認本人可以請對方念一段五分鐘就失效的驗證碼。中信十家分行有 AI 嚮導，明年要到六十家。我自己的分法，查資料擬草稿放手讓它做，要寄出去的要付錢的請它準備好先別送出。</p></div></details><details class="grp"><summary>画面文字<span class="cnt">2018 字</span></summary><div class="transcript"><p>本週大事 | 12/22</p><p>兩天寫好 我用不到</p><p>OpenAI 最新 GPT-Ada</p><p>你還不能用</p><p>Claude 倒是免費升級了</p><p>AI POST NEWS</p><p>AI POST</p><p>70 個 AI 只打兩千字</p><p>GPT-Ada | OpenAI 內部實例</p><p>70 個左右的 AI 代理人</p><p>工程師自己只打了 2,069 個字</p><p>它還會設計晶片、做遊戲、教機器人彈鋼琴</p><p>只給受邀企業</p><p>誰能用 GPT-Ada？</p><p>AMD</p><p>Shopify</p><p>Epic Games</p><p>目前只開放給 AMD、Shopify 這些受邀的企業</p><p>百萬數學題 解了一半</p><p>BSD 猜想 | OpenAI 內部模型</p><p>懸賞 100 萬美元</p><p>解了一半</p><p>內部模型把一個百萬美元的數學難題解了一半</p><p>Opus 5.6 跑分第一</p><p>Claude Opus 5.6 也上線了</p><p>綜合跑分第一，價格沒漲</p><p>免費版 也升級</p><p>Sonnet 5.6</p><p>60 張投影片、17 張圖表都能生成</p><p>問這題 會換舊模型</p><p>Expanding our safeguards on AI research</p><p>Published Dec 18, 2026</p><p>By Sam McCandlish...</p><p>We&#x27;re expanding safeguards... block research on pretraining...</p><p>Trying to restrict research confuses us.</p><p>NVIDIA AI @NVIDIAAI</p><p>輝達的 AI 帳號就貼出黃仁勳，說這讓我們很困惑</p><p>GPT-6.2 Cyber 會補漏洞</p><p>OpenAI 的 GPT-6.2 Cyber</p><p>First-party code Third-party open source Peripheral vend</p><p>illustrative code void rx(Frame f) { uint8_t buf[8]; memcpy(buf, f.data, f.len); emit(buf, f.len); }</p><p>確認過的資安團隊才能用</p><p>黃仁勳：用免費的</p><p>99% 的資安工作 用免費的開放模型就好</p><p>一張照片 做 3D 頭</p><p>Google 開源了數位人的 3D 頭</p><p>GNM</p><p>INPUT LANDMARKS</p><p>GNM FIT OVERLAY GNM FIT 3/4 VIEW</p><p>但要用別人的臉 先問過本人</p><p>同樣分數 成本 1/3</p><p>Gemini Helium</p><p>Introducing Gemini Helium</p><p>Dec 18, 2026</p><p>Bringing best-in-class intelligence...</p><p>Gemini Helium 分數 跟 Opus 5.5 一樣 成本大約三分之一</p><p>用講的 打進 App</p><p>按住右邊的 Command 講話</p><p>Running five minutes late, start without me.</p><p>Claude 電腦版</p><p>Skydive 12/26 前用</p><p>ChatGPT 的 Skydive</p><p>Windows 也支援了</p><p>12/26 前先用一次</p><p>躺著 讀論文</p><p>Skydive | 矽谷101 實測的用法</p><p>「往下捲一點，標重點」</p><p>這段是論文重點</p><p>但也要記得，它拿到的是你 dots 的權限</p><p>你關機 它還在做</p><p>The biggest upgrade to Gemini Live yet</p><p>有自己的雲端電腦，你關機它也能做事</p><p>Planning your route</p><p>AI 可以 直接回信嗎</p><p>明天的直播｜對方來信</p><p>不好意思，明晚八點的直播，可</p><p>行事曆有空，可是攝影棚只租到九點</p><p>Scheduling it</p><p>只改 最後五秒</p><p>Google Flow 可以只改影片的最後五秒</p><p>Google Flow | 60 秒的影片</p><p>原本的 前 55 秒</p><p>改過的 前 55 秒</p><p>驗證碼 五分鐘失效</p><p>聲音也能複製</p><p>本人 AI 複製的</p><p>請對方念這段驗證碼 4827 就失效</p><p>可以請對方念一段五分鐘就失效的驗證碼</p><p>中信 10 家 AI 嚮導</p><p>中國信託 | 分行 AI 嚮導</p><p>10 家分行 現在就有</p><p>60 家分行 明年預計</p><p>明年要到 60 家</p><p>AI 怎麼看（觀點）</p><p>能不 能 早點下班？</p><p>8 倍</p><p>有投資人預測，明年 AI 會加速八倍</p><p>AI 先提醒你 攝影棚只租到 九點</p><p>啟示：先別送出</p><p>放手讓它做 查資料 擬草稿</p><p>寄出去的 要付錢的 準備好 先別送出</p><p>12/30 免費講座</p><p>12/30 免費 線上講座</p><p>AI 時代的 不公平優勢</p><p>AI 到底省了多少時間</p><p>新課 早鳥</p><p>Gemini × Antigravity 新手實戰</p><p>早鳥到 1/6 中午</p><p>Obsidian 筆記課 早鳥到 12/24 中午</p><p>ChatGPT 任務課 早鳥到 12/30 中午</p><p>Make × Claude 課 早鳥到 1/1 中午</p><p>配音課 最早截止 12/23 中午</p><p>留言 本週大事</p><p>留言「本週大事」，完整的電子報傳給你</p></div></details>
+<details class="grp tr-lazy" data-chunks='["../text/instagram-097/0f05920b/001.txt"]'>
+<summary>中文转写稿<span class="cnt">1501 字</span></summary>
+<a href="097-兩天-一位工程師-大約-70-個-AI-代理人-寫出一個程式引擎.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details><details class="grp tr-lazy" data-chunks='["../text/instagram-097-screen/39f650d3/001.txt", "../text/instagram-097-screen/39f650d3/002.txt"]'>
+<summary>画面文字<span class="cnt">2018 字</span></summary>
+<a href="097-兩天-一位工程師-大約-70-個-AI-代理人-寫出一個程式引擎.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
 </article>
 <div class="pager"><a href="096-木葉萬事屋07-山中花店的情聖審訊課.html">← 《木葉萬事屋07｜山中花店的情聖審訊課》💐</a><a href="098-Comment-Board-and-I-ll-send-you-the-setup-guide.html">Comment “Board” and I’ll send  →</a></div>
-<footer>更新时间：2026-12-27 12:14 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2026-12-28 09:33 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>
