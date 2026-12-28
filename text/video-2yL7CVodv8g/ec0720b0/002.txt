@@ -1,0 +1,100 @@
+[04:02] They a tiny [music] model. We tried
+[04:04] small ones first. One of them wrote down
+[04:07] what it was going to do and then didn't
+[04:09] do it. We've all worked with that guy.
+[04:12] What worked was a much bigger model. It
+[04:14] needs about 24 gigs of memory. So if
+[04:17] your laptop already sounds like a plane
+[04:19] taking off, don't use this way for big
+[04:22] jobs.
+[04:23] Way number two is a site called
+[04:25] OpenRouter. It runs the models for you
+[04:27] so your computer can be old. Make an
+[04:30] account. Look for models with the word
+[04:32] free at the end of the name.
+[04:34] Pick one that says it can use tools.
+[04:37] That bit matters because Claude code
+[04:39] needs tools to do real work. Then you
+[04:42] get a key. Treat that key like your
+[04:45] house key. Don't post it. Don't show it
+[04:47] on a call. OpenRouter has a page that
+[04:50] shows you the lines to copy [music] for
+[04:51] Claude code. Copy them just as they are,
+[04:54] even the one that looks empty. It's
+[04:56] meant to be empty. Now the catch. New
+[05:00] accounts get 50 free requests a day and
+[05:03] 20 a minute, and one job can use up a
+[05:06] few of those.
+[05:07] One more thing. Some free models can
+[05:09] keep what you send them. So don't put
+[05:11] private client stuff in there. Use your
+[05:14] own computer for that. So one way needs
+[05:16] a strong computer.
+[05:18] One has a daily limit. What if you don't
+[05:20] want either? That's way number three.
+[05:22] Back in Agent OS, free Claude code can
+[05:25] plug into something called OmniRouter.
+[05:28] OmniRouter is a free tool that links you
+[05:30] to hundreds of AI providers. Lots of
+[05:33] them have a free option. When one runs
+[05:35] out, it hops to the next one. You don't
+[05:37] have to sit there and swap them by hand.
+[05:40] Free options do change a lot, so check
+[05:42] what's live on the day. But you're not
+[05:44] stuck with just one, and you can still
+[05:46] point the same tab at the model on your
+[05:48] own computer. [music] Same tab, same
+[05:51] chat. You just pick the brain. Now for
+[05:53] the fun part. Let's give it some real
+[05:56] jobs. Job one is a landing page. I go to
+[06:00] the free Claude code tab and I type
+[06:02] this.
+[06:03] Design a new landing page for AI Profit
+[06:05] [music] Boardroom. Show the value of AI
+[06:08] automation. Explain how our community
+[06:11] helps people get more customers, leads,
+[06:13] and traffic.
+[06:15] Add a big headline, three boxes, and one
+[06:18] clear button. Do not make up any numbers
+[06:21] or reviews. See that last line? Always
+[06:24] add that line. AI loves to make up a
+[06:26] happy customer called Sarah.
+[06:29] Sarah is not real. Don't put Sarah on
+[06:31] your page. Then hit enter and give it a
+[06:34] minute. When we ran a landing page job
+[06:36] like this on our own computer, it took
+[06:38] about 2 minutes and 20 seconds. The page
+[06:41] popped up in the workspace. Nice
+[06:43] headline, neat boxes, big button,
+[06:46] nothing broken. And it can go bigger
+[06:48] than one page. We've used free Claude
+[06:51] code to build a full website for the AI
+[06:54] Profit Boardroom. A homepage, a services
+[06:57] page, and a blog. Just don't ask a small
+[07:00] free brain for 10 pages in one go. It
+[07:03] gets lost. Ask for one page. [music]
+[07:06] Check it. Then ask for the next. Job two
+[07:09] is where it went wrong. This is the one
+[07:11] I told you about at the start. Say you
+[07:14] want a weekly report for your community.
+[07:16] You put your numbers in a file. Then you
+[07:18] type this. Read this file. Build one
+[07:22] report page for the AI Profit Boardroom.
+[07:24] Add a chart that draws itself and three
+[07:27] big numbers at the top. Under each one,
+[07:30] tell me what changed this week. We ran a
+[07:32] report job like that with a file of
+[07:34] sample numbers. It took about 7 minutes.
+[07:37] And it looked [music] great.
+[07:38] The chart moved. The numbers counted up.
+[07:41] It'd be so easy to just send it. Then we
+[07:44] added up the visits by [music] hand. The
+[07:46] real total was 19,345.
+[07:51] The page said 18,345.
+[07:54] It was off by 1,000.
+[07:57] And it didn't even blink. So here's the
+[07:59] habit. Before you share anything, check
+[08:02] the big numbers against your file.
+[08:04] That's it. 10 seconds. Then tell it the
+[08:06] one thing to fix. We said the visits
+[08:09] total should be 19,345.

@@ -1,0 +1,2 @@
+S1: Script, File, Sync.
+S2: POV：人生第一副AI眼鏡。AI即時翻譯，而且都會留檔、摘要。可以直接遠端控制Claude。還可以Vibe Code自己開發App。例如：大台北公車即時動態。而且超輕力，可以戴一整天。

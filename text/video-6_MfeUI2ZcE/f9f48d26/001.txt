@@ -1,0 +1,100 @@
+【来源：官方自动字幕（6_MfeUI2ZcE.en-orig.json3），第1次尝试成功】
+[00:00] This is Agent OS with Google [music]
+[00:02] Search Console plugged into it. Every
+[00:04] planet is something people typed into
+[00:06] Google. The closer it sits to the sun,
+[00:08] the higher you show up. Green ones have
+[00:11] a page.
+[00:12] Pink ones don't. That's somebody
+[00:14] searching and you've got nothing to give
+[00:16] them. So I pressed one button and four
+[00:19] agents went [music] to work. One read
+[00:21] the numbers, one picked the search, one
+[00:23] wrote the page, and one tried to catch
+[00:26] the writer out.
+[00:27] Then they stopped and waited for me. I
+[00:30] asked for one change. I pressed approve
+[00:32] and this page was live about two minutes
+[00:34] after I started. And watched the planet
+[00:37] pink to green.
+[00:39] Then the rest of Agent OS picked up that
+[00:41] same idea and turned it into pictures, a
+[00:44] short video, and a client report. By the
+[00:46] end of this video, you'll know how to
+[00:48] connect Google Search Console to Agent
+[00:50] OS, how to run the search crew, and
+[00:52] which three jobs to give it first. Let's
+[00:55] get into it. First, why bother plugging
+[00:58] Google Search Console into anything?
+[01:00] Search Console is free and it comes from
+[01:03] Google. It tells you what people
+[01:05] searched, how often they saw you, and
+[01:07] how often they clicked. And most of us
+[01:10] open it, see a wall of rows, feel
+[01:12] slightly guilty, and close it again. I
+[01:15] get why. The report tells you what
+[01:17] happened. It never tells you what to do
+[01:19] on Monday.
+[01:20] So the usual way goes like this. You
+[01:22] export a file, you sort a spreadsheet,
+[01:25] you open a chat, explain your whole
+[01:27] business, paste in the rows and ask for
+[01:29] a page.
+[01:30] Then you copy that somewhere else and
+[01:32] hope it's true. Agent OS does it in one
+[01:35] place. The numbers, your notes, the
+[01:38] agents, and the finished page all live
+[01:40] in the same building.
+[01:42] The connection is four steps and you do
+[01:44] them once. Step one, in Google's own
+[01:47] cloud console, you switch on the Search
+[01:50] Console API. Step two, you create a
+[01:53] sign-in for a desktop app and you
+[01:55] download one small file. Step three, you
+[01:58] put that file in your Agent OS folder
+[02:00] and you run the connect script. Step
+[02:02] four, your browser opens, you sign into
+[02:05] Google and you approve it. And look at
+[02:07] the words on that approval.
+[02:09] Read only. Agent OS can look at your
+[02:12] search numbers and it can't change a
+[02:14] single thing in your search console. The
+[02:16] key stays on your computer too. From
+[02:19] then on, you open the room and your
+[02:21] searches are there.
+[02:22] Today, the room is running on sample
+[02:24] data, so nobody's private numbers are on
+[02:26] screen. The company's called Nodlark.
+[02:29] It's made up and it sells proposal
+[02:31] software to consultants and small
+[02:33] agencies. The searches are invented. The
+[02:36] agents, the writing, the checks and the
+[02:38] website are all running for real on my
+[02:41] machine. So look out for the yellow
+[02:43] label that says sample data. Connect
+[02:45] your own site and it goes away. If you'd
+[02:48] like this in your own business, here's
+[02:50] where to get it. First, find out if AI
+[02:52] already recommends you. Polrank has a
+[02:55] free AI visibility audit. It asks
+[02:57] ChatGPT and Gemini your buyer's
+[03:00] questions and shows you who they name.
+[03:02] If links are holding you back, get the
+[03:04] backlink game plan too. And the whole
+[03:06] Search OS is inside the AI Profit
+[03:09] Boardroom. The agents, the skills, every
+[03:11] prompt, the automation template, the
+[03:13] training and a 30-day roadmap. More than
+[03:16] 3,900 people are building in there, so
+[03:19] you've got help when you're stuck.
+[03:21] You'll also learn how to make videos
+[03:22] like this one. Search the classroom for
+[03:25] Search OS 1225. The link is in the
+[03:27] comments and description or go to
+[03:30] aiprofitboardroom.com.
+[03:32] Right, back to the solar system. This is
+[03:35] the new room and it's called Search OS.
+[03:38] The sun in the middle is your website.
+[03:41] The first ring is the top three on
+[03:43] Google.
+[03:43] That's where you want to live. The next

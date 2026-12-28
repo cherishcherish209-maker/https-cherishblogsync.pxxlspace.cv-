@@ -1,0 +1,100 @@
+[04:22] this prompt. Design a new landing page
+[04:25] for the AI Profit boardroom that
+[04:27] converts, shows the amazing value of AI
+[04:30] automation, and explains all the
+[04:32] benefits of our AI automation community
+[04:35] to get more customers, leads, and
+[04:37] traffic.
+[04:38] That is it, one prompt. This works well
+[04:41] because Helium is strong at web
+[04:43] development. Remember that code arena
+[04:45] score? This is where it shows up. You
+[04:48] get a full page fast, and because it
+[04:50] uses fewer tokens, you get it back
+[04:52] quicker.
+[04:53] Here is a second idea. Use the long
+[04:56] context window. 1 million tokens is
+[04:59] huge. You can paste in a big pile of
+[05:02] notes like old emails, member questions,
+[05:05] or a long transcript. Then say, read all
+[05:09] of this and tell me the top questions
+[05:11] people ask about the AI profit
+[05:13] boardroom. Then write one short answer
+[05:16] for each. Now you have a full FAQ in
+[05:19] minutes. That job used to take hours.
+[05:22] And here is a third idea. Because Helium
+[05:25] is good at presentations, ask it to
+[05:27] create a presentation that explains how
+[05:29] AI automation can save a small business
+[05:32] owner time every week.
+[05:34] Made simple and clear for the AI profit
+[05:36] boardroom. You get a clean structure you
+[05:39] can use right away. Okay, now remember
+[05:42] that setting I told you about? It is the
+[05:44] thinking level and it is important.
+[05:47] Helium has five thinking levels,
+[05:49] minimal, low, medium, high, and extra
+[05:53] high. Here is the catch. The default is
+[05:56] high, not medium. So, if you do nothing,
+[05:59] the model thinks hard every time. That
+[06:02] is great for hard problems, but it can
+[06:04] take longer on simple jobs. So, set it
+[06:07] yourself. Use minimal for simple stuff
+[06:10] like sorting or labeling things. Google
+[06:13] brought minimal thinking back for fast
+[06:15] routing and high volume jobs. Use medium
+[06:18] for quick builds like that landing page,
+[06:20] and use X high when the job is really
+[06:23] hard, like tough coding with agents.
+[06:25] Match the level to the job.
+[06:27] That is how you save time and tokens.
+[06:31] Now, let me tell you the developer
+[06:32] changes because if you use the API,
+[06:34] these can trip you up. First, set the
+[06:37] thinking level yourself and do not rely
+[06:40] on the default.
+[06:41] Second, remove temperature, top P, and
+[06:44] top K from your requests. Helium does
+[06:47] not support those sampling settings
+[06:49] anymore, so leaving them in may cause
+[06:51] errors.
+[06:52] Third, explicit context caching is not
+[06:55] supported, which means no cache contents
+[06:58] and no caches create. But the good news
+[07:01] is that implicit caching runs on its
+[07:03] own. It kicks in on prompts that are
+[07:05] 4,096
+[07:07] tokens or longer, and it gives you a 95%
+[07:11] discount on cached input. So, if you
+[07:13] send the same big prompt again and
+[07:15] again, it gets cheaper by itself.
+[07:18] Fourth, if you need outputs longer than
+[07:20] 64,000 tokens, turn background to true
+[07:24] and raise max output tokens above
+[07:26] 65,536.
+[07:30] That is how you get really long outputs.
+[07:32] And fifth, every token you use is
+[07:35] billed. That includes thinking tokens,
+[07:38] and it includes the model's own internal
+[07:41] grounding instructions. So, keep an eye
+[07:43] on your usage. Now, the price. Helium is
+[07:46] $1.50 per 1 million input tokens and
+[07:50] $7.50
+[07:52] per 1 million output tokens.
+[07:54] That output price includes thinking
+[07:56] tokens, and that is why the thinking
+[07:59] level matters so much. A lower level
+[08:02] means fewer thinking tokens, and fewer
+[08:04] thinking tokens means a smaller bill. If
+[08:07] you leave it on high for every little
+[08:09] task, you pay for a lot of thinking you
+[08:11] do not need. So who should switch? If
+[08:14] you use the API a lot, switch. If you
+[08:17] build agents, switch. If you run lots of
+[08:19] tasks at once, switch. Helium was made
+[08:23] for parallel sub-agents, which means
+[08:25] many small AI workers running at the
+[08:27] same time.
+[08:28] For automation, that is a big deal.
+[08:31] Think about it. One worker could write
+[08:33] email drafts for the AI profit

@@ -1,0 +1,100 @@
+[03:49] aiprofitboardroom.com.
+[03:51] Okay, agent number five writes local
+[03:54] pages. Type, write a local page for
+[03:56] every town in my list. Use my real facts
+[03:59] for each town and don't make anything
+[04:01] up. Copying page and swapping the town
+[04:04] name can count as spam with Google, so
+[04:07] you give one true fact per town. A
+[04:10] checker compares the pages and rewrites
+[04:12] any that sound too alike.
+[04:14] No fact for a town? It skips it and asks
+[04:17] you. Agent number six is the internal
+[04:19] link fixer. Say, fix the internal links
+[04:22] on my site. Show me the map. Tell me
+[04:24] which pages are orphans. Then add the
+[04:27] links and back everything up first. An
+[04:29] orphan is a page that no other page
+[04:31] links to. It's hard for people to find
+[04:34] and harder for Google, too.
+[04:36] Hermes backs up every file before it
+[04:39] touches it, so you can undo a change you
+[04:41] don't like. When I ran this on the test
+[04:43] roofing site, the advice post about roof
+[04:45] moss was an orphan, and so was the about
+[04:48] page.
+[04:48] Hermes found pages that already talked
+[04:51] about those topics and added links right
+[04:53] inside the sentences. Agent number seven
+[04:56] is the schema writer. Schema is a bit of
+[04:59] code that tells search engines what a
+[05:01] page is.
+[05:02] Say, write schema for every page of my
+[05:05] site. Use only my real business details.
+[05:08] Check it, then add it. You give it your
+[05:10] business name, address, and phone
+[05:12] number, and it picks the right type for
+[05:14] each page.
+[05:16] It never invents a star rating because
+[05:18] fake ratings can get you in trouble with
+[05:20] Google. Agent number eight is the
+[05:22] competitor gap dashboard. Type, compare
+[05:25] my site with these competitors. Show me
+[05:28] the dashboard. Then tell me the 10 pages
+[05:30] I should build first and why. It reads
+[05:33] their public pages, respects their rules
+[05:35] for automated visitors, and shows what
+[05:38] you're missing.
+[05:39] It cuts the junk and gives a reason for
+[05:41] each page. It can't tell you their
+[05:43] traffic. Now here's number nine, the AI
+[05:46] visibility tracker. Say, track where I
+[05:49] show up in AI answers against my rivals.
+[05:52] Then write the questions your customers
+[05:54] really ask without your brand name.
+[05:57] Hermes checks each answer for your name
+[05:59] and saves the result so you can compare
+[06:01] next week.
+[06:02] You can add AI tools you're logged into
+[06:04] like ChatGPT or Gemini, though I haven't
+[06:07] tested those two. AI answers can change,
+[06:10] so treat each check as a snapshot. Agent
+[06:13] number 10 is the backlink prospect list.
+[06:16] A backlink is another website linking to
+[06:18] yours. Type this. Find link prospects
+[06:22] for my business. Check their real, read
+[06:24] the best 10, and draft a personal email
+[06:26] to each one, and don't send anything.
+[06:29] Hermes looks for resource pages, local
+[06:32] lists, industry groups, and blogs that
+[06:34] take guest posts. It checks each site is
+[06:37] live, finds the contact page, and writes
+[06:39] an email that mentions something true
+[06:41] about that site.
+[06:43] You read every one and you decide. You
+[06:45] might have a few doubts. I'm not techie.
+[06:48] You start each job with plain English,
+[06:50] and if something breaks, Hermes can read
+[06:53] the error and try to fix it.
+[06:55] Will this get me to number one on
+[06:56] Google? Nobody can promise that,
+[06:59] including me. Will it break my website?
+[07:01] The agents work on files on your
+[07:03] computer and nothing goes live until you
+[07:06] publish it.
+[07:07] So here's your plan for this week. Set
+[07:09] up Hermes and connect a model. Run a
+[07:11] site audit and fix the three biggest
+[07:13] things. Check your search console file
+[07:16] for your biggest leak. Then write down
+[07:18] one true fact about each town you cover.
+[07:21] Do one job at a time and read what comes
+[07:23] back. That's all 10 and you can use them
+[07:26] inside Agent OS.
+[07:28] Before you go, there's a window right
+[07:30] now where most business owners haven't
+[07:32] figured this out yet, and that window
+[07:34] won't stay open forever. This is your
+[07:37] chance to get ahead on learning it.
+[07:39] Inside the AI Profit Boardroom, you get
+[07:41] the full Agent OS zip file ready to

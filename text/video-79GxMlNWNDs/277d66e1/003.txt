@@ -1,0 +1,100 @@
+[07:40] are four parts to the message, and I'd
+[07:42] like you to steal them.
+[07:44] Part one is the job. Show me the people
+[07:46] who need a reply today. Part two is the
+[07:49] place. Make it a lighthouse at night,
+[07:52] and every lit window is one person.
+[07:55] Part three is what moves. The brighter
+[07:58] the window, the warmer the lead, and the
+[08:00] beam sweeps past. And part four is the
+[08:03] camera.
+[08:04] Drift slowly around the tower and stop
+[08:06] at each window long to read it. Then
+[08:09] finish with the one rule that keeps you
+[08:11] safe. Only draft the replies and wait
+[08:14] for my yes. That's it. If the first
+[08:17] version comes back flat, tell it what's
+[08:19] missing in normal words. Say it's too
+[08:21] dark, the text is too small, or slow the
+[08:24] camera down. Try your own version
+[08:26] tonight. If you sell plants, each order
+[08:29] could be a seed in a greenhouse. If you
+[08:31] run an agency, each client could be a
+[08:34] boat coming into harbor. Now for the
+[08:36] second half, and this is where it all
+[08:38] comes together.
+[08:40] This is my agent OS. Think of it as one
+[08:43] front door for every AI you use running
+[08:46] on your own computer. Down the side are
+[08:48] the rooms, and we're going into the one
+[08:51] marked Claude.
+[08:52] In here, Claude is running on Opus 5.6,
+[08:55] the newest Opus, which only came out a
+[08:58] few days ago. Anthropic says it's better
+[09:01] at building things you can look at and
+[09:03] better at checking its own work.
+[09:05] So I gave it a proper test. I put 12
+[09:08] little films of those Grokbot pages into
+[09:10] a folder. Then I typed this. Build me a
+[09:14] gallery I can walk through.
+[09:16] Hang everyone as a huge living picture
+[09:19] in a grand hall at golden hour. Tall
+[09:21] windows, a polished stone floor, warm
+[09:24] sunlight with dust in it, and a brass
+[09:26] nameplate under each one.
+[09:28] I pressed send and I left it alone.
+[09:31] About 6 minutes later, this is what it
+[09:34] had built. Look at the floor and how the
+[09:36] light lands on it.
+[09:38] Every picture on these walls is still
+[09:40] moving. The camera walks up to one,
+[09:42] waits, and strolls onto the next.
+[09:45] There's the lighthouse and there's the
+[09:46] tower.
+[09:47] One AI made the art and another one
+[09:50] built the museum. And if you're
+[09:52] thinking, that's lovely, Julian, but
+[09:54] what would I use it for? Hang your
+[09:56] products in it or your client results
+[09:58] and send people the link. Next, a job
+[10:01] every online store has. You've got one
+[10:04] product and you need people to stop and
+[10:06] look at it. So I asked Opus 5.6 for a
+[10:10] launch scene for a made-up shop called
+[10:12] Oak and Echo. They sell a single wooden
+[10:15] speaker. I didn't give it a photo. It
+[10:17] had to build the speaker itself from the
+[10:19] wood grain to the woven front. And then
+[10:22] I asked for the good bit. Every piece
+[10:24] drifts apart and hangs there in the air.
+[10:27] You can see the driver, the magnet, the
+[10:29] circuit board, and the battery. Each one
+[10:32] gets a thin line and a plain label. Then
+[10:35] it all slides back together and the dial
+[10:37] turns last. A scene like this answers
+[10:40] the question every shopper has, which
+[10:42] is, is this thing any good inside?
+[10:45] And because it's code instead of a
+[10:46] finished film, you can change it by
+[10:48] asking, make the wood darker, swap the
+[10:51] headline, slow it down. You could do the
+[10:53] same with a backpack, a candle, or a
+[10:55] pair of trainers. Here's one for anybody
+[10:58] whose inbox is a bit of a mess. I told
+[11:01] Opus 5.6 about an agency that answers
+[11:04] client emails all day, and I asked it to
+[11:07] show me what sorting them feels like.
+[11:09] So, there's a desk, first thing in the
+[11:11] morning, buried in letters. One of them
+[11:14] lifts up and folds itself into a paper
+[11:16] plane. Then off it goes, across the room
+[11:19] and into a wooden slot.
+[11:21] Urgent, reports, approvals, new work,
+[11:24] and the best one of all, can wait. Then
+[11:27] the rest take off together and the desk
+[11:29] slowly clears until there's one letter
+[11:32] left next to a cup of tea.
+[11:34] Now, you wouldn't use this to answer
+[11:36] your emails. You'd use it to explain
+[11:38] what you do. Put it at the top of your
+[11:40] website or open a sales call with it. It

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（3v5newsBK1Y.en-orig.json3），第1次尝试成功】
+[00:00] Google AI Studio just got a new default
+[00:02] model, and it replaced the old one in
+[00:05] only one month. It is faster, it is
+[00:08] cheaper, it uses way fewer tokens.
+[00:11] Stay with me because there is one
+[00:13] setting that can break your setup and
+[00:16] most people will miss it. Let's get into
+[00:18] it. On December 18th, 2026, Google made
+[00:21] Gemini Helium the new default model in
+[00:24] Google AI Studio.
+[00:26] The model ID is Gemini Helium. It
+[00:28] replaces Gemini Hydrogen, and Hydrogen
+[00:31] only came out one month ago. That is
+[00:34] fast. Google is moving quick right now,
+[00:37] and the default model matters because it
+[00:39] is the one you get when you open the
+[00:41] tool. Most people never change it. They
+[00:43] just start typing. So whatever Google
+[00:46] picks is what most builders will use
+[00:48] every day. Here is the big idea. Helium
+[00:51] is built for big workloads, parallel
+[00:54] sub-agents, and complex everyday tasks.
+[00:57] It matches Hydrogen's top intelligence
+[00:59] score, but it uses over 40% fewer output
+[01:02] tokens to do it. Same brains, way less
+[01:05] typing. That means faster answers and it
+[01:08] means a smaller bill if you use the API.
+[01:11] I will show you the exact prices in a
+[01:13] minute, but first, I want to show you
+[01:15] the speed numbers because they are wild.
+[01:18] Google says Helium finishes coding turns
+[01:21] up to two times faster at the X high
+[01:23] setting. On agent tasks, it finishes in
+[01:26] 43% less median time and it is 17% less
+[01:31] per task. So it is faster and cheaper at
+[01:34] the same time.
+[01:35] That almost never happens. Usually, you
+[01:38] have to pick one. And I'm going to show
+[01:39] you how to use all of this to grow the
+[01:42] AI profit boardroom. But first, let me
+[01:45] tell you about that setting I mentioned.
+[01:46] I'll get to it soon. Let's do the quick
+[01:49] facts. Helium has a context window of
+[01:51] 1,048,576
+[01:55] tokens, which is about 1 million.
+[01:57] That space is shared across your
+[02:00] your thinking, and your output, so it
+[02:02] all counts. The default output cap is
+[02:05] 65,536
+[02:07] tokens per request, which is a lot of
+[02:10] text in one go.
+[02:11] And it is open to everyone. It is on the
+[02:14] free tier and the paid tier. You can use
+[02:16] it in AI Studio and the Gemini API. It
+[02:20] is also in the Gemini app, anti-gravity,
+[02:23] workspace, and AI mode in search.
+[02:26] Now, if you want to learn how to save
+[02:28] time and automate your business with AI
+[02:30] tools like Gemini Helium, check out the
+[02:33] AI Profit Boardroom. It is our paid AI
+[02:36] automation community where you get
+[02:39] training, workflows, and a place to ask
+[02:41] questions, so you do not have to figure
+[02:44] it out alone. Inside, we show you how to
+[02:47] use AI tools to automate research,
+[02:49] content, and documents. We help you
+[02:52] actually build these systems out, save
+[02:55] time, and set up AI automation.
+[02:57] You get simple systems you can copy and
+[03:00] use. The link is in the comments and
+[03:02] description. Okay, back to Helium. Let's
+[03:05] talk benchmarks because the numbers are
+[03:08] strong.
+[03:08] On the Artificial Analysis Intelligence
+[03:11] Index, Helium scores 55 at X high.
+[03:15] Hydrogen scored 50. That is a nice jump.
+[03:18] On HLE Diamond, which is a very hard
+[03:21] test, Helium hits 64.7%.
+[03:25] For coding, it gets even better. On the
+[03:28] Code Arena WebDev leaderboard from
+[03:30] Arena, Helium scores 1,755
+[03:34] and Hydrogen scored 1,699.
+[03:38] That is a 56 point climb, and Google
+[03:41] says it is the fastest model in the top
+[03:43] 10 there. So, it is smart and it is
+[03:46] quick. That is a rare mix.
+[03:48] Here is the one that matters if you do
+[03:50] business work. On a test called AA
+[03:53] Briefcase, Helium ranks number four
+[03:55] overall. It scores 1,753
+[03:59] Elo, which is 190 points higher than
+[04:02] Hydrogen. It does best on presentation
+[04:05] tasks and analytical tasks. So, it is
+[04:08] good at slides and it is good at
+[04:10] breaking down data.
+[04:12] That is real office work. That is the
+[04:15] stuff you and I do every day. Now, let
+[04:17] me show you how to use it. Open AI
+[04:20] Studio with Helium selected and paste in
