@@ -1,0 +1,100 @@
+[0:00] It's 10 at night. The electricity bills
+[0:02] just landed on your phone and right
+[0:04] under it sits a folder of saved videos
+[0:07] like this one with nothing started.
+[0:09] Here's the sum that should have come
+[0:10] first. A million dollars a year is only
+[0:14] ever a price times count. At one firm's
+[0:17] own printed price, the count is 560
+[0:20] clients. At another firm's, it's seven.
+[0:23] Nobody looks after 560 clients on their
+[0:26] own. Seven you could know by name. That
+[0:30] gap is where a million stops being a
+[0:32] fantasy and turns into a count. And what
+[0:35] takes you from one end to the other is
+[0:37] what I want you to see. I ran all five
+[0:39] of these jobs in Claude code, which is
+[0:41] the part of Claude that does the work on
+[0:43] your computer.
+[0:44] Four of them on sample shops I set up, a
+[0:47] dog groomer and a bike repair shop. And
+[0:49] nothing you'll see is my income. So
+[0:52] you'll get five businesses, what each
+[0:54] one sells, who pays for it, the price a
+[0:57] firm already charges, and the count that
+[0:59] price takes.
+[1:01] Somebody wrote under one of these lists
+[1:03] that it feels like a 100 doors and not
+[1:06] knowing which one to pick. I don't think
+[1:08] that's laziness. So before we're done,
+[1:11] I'll pick one door, I'll give you the
+[1:13] reason, and I'll tell you the first
+[1:15] thing to do with it.
+[1:16] The five are in order by what one client
+[1:19] is worth in a year at that firm's own
+[1:21] price. Smallest first.
+[1:23] First, the follow-up desk. Think of a
+[1:26] roofer, a dental clinic, a dog groomer.
+[1:29] Questions come in all day by chat, by
+[1:32] form, by email, and a lot of them wait
+[1:35] far too long for an answer. You sell the
+[1:37] owner a desk where every question gets a
+[1:40] proper answer in minutes, and you keep
+[1:42] it running. They pay monthly. The lowest
+[1:45] done for you price I found was Botsify,
+[1:48] a chatbot company, at $149 a month. So a
+[1:52] million a year is 560 clients. When I
+[1:56] ran this for the groomer, there were 13
+[1:58] chats waiting.
+[1:59] Claude first the shop's rules down as a
+[2:01] skill, which is just a plain text file
+[2:04] of instructions it follows every time.
+[2:06] Then it answered six from the owner's
+[2:09] own notes and handed seven back to her,
+[2:11] each with the reason in under two
+[2:13] minutes. My favorite was tiny. Somebody
+[2:16] wanted teeth brushing on its own. Her
+[2:18] notes say nail trims are offered on its
+[2:22] own or with any service and teeth
+[2:24] brushing only with any service.
+[2:28] So it wouldn't promise it and passed it
+[2:30] to her. And the skill has a line in it
+[2:32] that I didn't write. If the note is
+[2:34] silent, the answer is a handoff, not a
+[2:37] guess. That's most of this business in
+[2:39] one sentence. Second, websites for local
+[2:42] shops. It's paid by the year and Web FX,
+[2:46] a web agency, publishes a survey where
+[2:48] freelancers charge between about $1,000
+[2:51] and $5,000 a year per business. Take the
+[2:54] top 5,000 and the million is 200
+[2:58] clients.
+[3:00] For this one, look at it from the bike
+[3:01] shop owner's side. He'd written one page
+[3:04] of notes, his prices, his hours, what he
+[3:07] fixes. Two and a half minutes later, he
+[3:10] had a one page site that had already
+[3:12] been opened in a real browser with every
+[3:15] price and his opening hours checked
+[3:17] against his notes. And staple to it, 10
+[3:19] questions only he can answer. Is ready
+[3:22] in two working days a promise you want
+[3:24] in writing? Your notes had no postcode,
+[3:27] no email, and no photo. So the page has
+[3:30] none. Third, the content retainer.
+[3:33] There's a consultant or a clinic owner
+[3:35] who knows their subject cold and will
+[3:37] never sit down and write a post. So they
+[3:40] record themselves talking once a week
+[3:42] and you turn that into the clips, the
+[3:44] posts, and the newsletter monthly again.
+[3:48] Vitch Jobs, an editing service, sells 16
+[3:51] short videos a month for $495
+[3:54] and that's 169 clients for the million.
+[3:58] This is one of the two runs that went
+[4:00] wrong.
+[4:01] So I'll start there.
+[4:03] I gave it a top video and asked for a
+[4:05] few captioned clips. The first cuts came
+[4:08] back with no captions at all and no
+[4:10] error message, which is the worst kind
