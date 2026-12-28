@@ -1,0 +1,6 @@
+S1: Is it possible to make ChatGPT's writing pass every single AI detector?
+S1: I tried this and my text literally came back as zero percent AI generated.
+S1: So first you're going to want to go to ChatGPT and say, go to Wikipedia and look up the page on signs of AI writing and turn every pattern on it into one permanent instruction that makes everything you write sound completely human.
+S1: ChatGPT is then going to pull every tell like em dashes, filler phrases and that robotic tone and write the rules to avoid every one of them.
+S1: And now here's the trick. You're going to want to copy whatever it gives you, go to settings, then personalization and paste it into your custom instructions. And now ChatGPT is going to remember it for good so anything you write comes back as zero percent AI generated.
+S1: So if you want the full guide for humanizing your text inside of ChatGPT just follow me and drop human in the comments and I'll send it over to you.

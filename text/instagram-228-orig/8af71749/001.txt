@@ -1,0 +1,7 @@
+S1: What happens when you ask ChatGPT to find all the money that people owe you?
+S1: I tried this and it literally found money that I'd completely forgotten about.
+S1: So first you're going to want to go over to ChatGPT on the left choose plugins then connect your Gmail. Then start a chat at Gmail and then say go through my email and find every refund I was promised that never actually arrived, every deposit that was never returned, and everything I paid for that never showed up.
+S1: ChatGPT is then going to dig through years of your inbox and come back with the money that people owe you. I tried this and it literally found money that I'd completely forgotten about.
+S1: Then you're going to want to stay in the same chat and say now write the exact follow up for each one that actually gets me my money back. And ChatGPT will actually write polite emails that companies can't ignore.
+S1: Here's the trick that actually makes the difference. If you're on Mac you want to connect the Apple Messages plugin and then say now find every time someone told me they'd pay me back and never did. ChatGPT is then going to go through years of your messages, find all the times you're owed money, and then actually write replies that get the money back.
+S1: So if you want all these prompts just follow me and drop money in the comments and I'll shoot them over to you.
