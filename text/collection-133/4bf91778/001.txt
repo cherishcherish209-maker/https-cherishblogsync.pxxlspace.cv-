@@ -1,0 +1,100 @@
+Learn Muse.
+>> Every day out starts the same way. One
+tab for the weather, one for the drive.
+One for the museum hours, one for lunch,
+one for parking, and one review page you
+opened by accident and now feel
+committed to.
+An hour later, you know a lot of facts
+and still do not have a plan because
+nobody checked the facts against each
+other. The museum closes an hour after
+you arrive.
+The market you wanted ends before the
+drive does. Rain lands exactly when the
+outdoor part starts. None of those
+problems is hard. They are just
+invisible while each fact lives in its
+own tab.
+Tonight, we put the whole day in one
+place and check it as one thing. Times,
+distance, cost, weather, and a backup
+option, all tested against each other
+before anyone gets in a car.
+Our practice day is a sample built for
+this lesson, and every place, price, and
+forecast in it is invented. Two adults,
+one Saturday, one nearby town we will
+call Riverbend, 42 miles away.
+The wish list has five stops, a morning
+market, a small history museum, lunch
+somewhere local, a river walk, and a
+bakery on the way out of town. The
+limits are just as specific.
+Leave after 9:00 in the morning, home by
+5:30. Keep the whole day under $140.
+And the sample forecast says 58 degrees
+and dry until mid-afternoon with rain
+likely after 3:00.
+That is the raw material. Five wishes,
+three limits, one forecast. The job is
+to turn it into a single timeline that
+survives contact with opening hours,
+drive times, and weather, and to know in
+advance what changes if the rain arrives
+early.
+Everything is sample data, so you can
+run this exact workflow on real Saturday
+without putting your real plans on
+screen. The first instruction is not
+where to go. It is what the day has to
+respect.
+Muse writes the limits down before it
+touches a single place. Departure
+window, home buy time, budget ceiling,
+total driving you are willing to do, and
+anything that is non-negotiable, like a
+step-free route or a hard lunch
+reservation.
+Watch why the order matters on our
+sample. Home by 5:30 with a 55-minute
+drive means leaving Riverbend by 4:30 at
+the latest, and that one fact quietly
+shapes everything before it.
+The bakery cannot be a 5:00 stop. The
+Riverwalk cannot drift into the evening.
+Most broken day plans were built in the
+wrong order. Places first, limits
+discovered later, one disappointment at
+a time. Limits first turns the rest of
+the planning into arithmetic. Every
+candidate stop either fits inside the
+frame or it does not, and you find out
+at the kitchen table instead of in a
+parking lot.
+Now the places get checked and the word
+that matters is together. For each stop,
+Muse pulls the same four facts, opening
+hours for that specific day, how long
+people actually stay, distance from the
+previous stop, and what it costs.
+Then it lays those facts against the
+forecast, hour by hour, not as a daily
+summary. Run that on the sample and the
+day starts arranging itself.
+The market runs 8:00 to noon, so it has
+to be first. The museum opens at 11:00
+and most visits run about an hour, so it
+slots in second.
+The Riverwalk is the only fully outdoor
+stop and the rain is forecast after
+3:00, so the Riverwalk belongs early in
+the afternoon, not at the end. The
+bakery closes at 4:00, which makes it
+the last stop with room to spare.
+Notice what did not happen. Nobody
+ranked these places by reviews or chased
+the best lunch in three counties. The
+checks simply removed every order that
+could not work, and the order that
+remained was obvious.

@@ -1,0 +1,5 @@
+Silent mode, there is no silent mode as such, but set the volume to zero and it still listens and transcribes for later. And there is no wake word. The charm wakes through the fingerprint sensor on the side, which you can turn off. Echo cancellation is great, he says.
+
+It does not cut itself off mid sentence and it transcribed conversations in his car cleanly sitting next to him, knowing when to ignore the parts that did not matter. His biggest use case is driving. It sits on his center console and he talks through tasks on the road. He prefers it to the phone app there because the app has latency over his car's Bluetooth.
+
+His second use case is working in the garage and the case everyone kept asking about in his photo. He designed it himself, printed it himself, and wears the charm on a belt clip he made, like a pager. He may post the files on Maker World.

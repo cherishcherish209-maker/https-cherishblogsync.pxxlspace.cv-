@@ -1,0 +1,5 @@
+Quick vocabulary because this term does real work. Most frontier models are rented. You send your words to a company's computers, the model answers, and the model itself never leaves their building. An open weight model is handed over.
+
+The weights are the model's trained insights, the numbers that make it behave the way it does. And when a company publishes them, you can download the model, run it on your own hardware, adjust it for your own work, and even build a product on it. Ergo's license allows exactly that, commercial use included under Amazon's acceptable use policy. Meta pioneered this lane at scale with Llama, years of releases that let anyone build on a serious model without renting it.
+
+Read that sentence again with Meta in the room. The open lane just got a second American giant, and it announced itself by saying the lane looked empty.

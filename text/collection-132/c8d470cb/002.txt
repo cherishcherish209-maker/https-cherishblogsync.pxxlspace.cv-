@@ -1,0 +1,100 @@
+study session, or a guided workout. More
+voices across more languages is not
+decoration here. It is the difference
+between a feature people try once for
+the novelty and a tool a household or a
+team actually keeps using. It also
+raises the comparison this audience
+already knows well. A voice is not just
+sound. It is pacing, timing, and
+judgment about when to speak at all.
+Now, the meter, because OpenAI published
+one, and it is refreshingly specific in
+the API, GPT-live-.2
+costs 5 cents per minute for active
+audio, 7 cents per minute while video is
+shared, and 2 cents per minute on
+standby build per second. Do the small
+math out loud. A 10-minute voice call is
+50 cents of session time. Add video for
+the whole call and it is.70.
+An hour of live video help is $4.20
+before anything else. And that before
+anything else is the honest catch.
+Backend model and tool usage bill
+separately. So the live layer is not the
+whole invoice for an app that delegates
+real work. For chat GPT subscribers, the
+picture is simpler. This is now the
+default voice model on the paid plans
+listed earlier, not a separate add-on
+purchase named in the announcement. For
+builders, though, per minute pricing
+changes the design question. Every extra
+minute of charming conversation is a
+line item. Every idle session left on
+standby still ticks at 2 cents a minute.
+And a good product will have to earn its
+talking time the way a good meeting
+earns its length. One more open AI move
+landed the same day. and regular viewers
+will feel the echo. On December 15, this
+channel covered Skydive, the mode where
+ChatGpt watches a computer screen and
+acts on spoken or typed instructions. It
+launched on Mac first. Coverage quoting
+OpenAI's updated Skydive post and help
+center now confirms Skydive is available
+in the chat GPT desktop app for Windows
+as of December 18, 4 days later with a
+gradual roll out. The same update
+carries a holiday trial. Eligible Plus
+and Business Standard users can try
+Skydive for up to one free hour per week
+until January 2nd, 2027 at 10:00 a.m.
+Pacific. Put the two stories side by
+side and the pattern is clear enough to
+name. One release gives Chat GPT eyes
+and a voice that can use them live on a
+phone. The other gives it hands-on, the
+most common desktop system in the world.
+Eyes, voice, and hands are no longer
+three separate demos. They are becoming
+one product direction shipped in pieces
+four days apart. It helps to place this
+next to the voice race already running
+on this channel. Earlier this week,
+voice stopped being a feature inside one
+app and started becoming a layer other
+products rent, cast, and direct.
+GPT-live
+1.2 pushes from the other direction. The
+voice layer now brings its own eyes to
+the call inside the most widely used AI
+app in the world. That does not settle
+who wins voice. It does raise the bar
+for everyone. From this week forward, a
+serious voice assistant will be judged
+on three things at once. Can it see the
+situation? Can it time its speech like a
+considerate partner? And can it hand
+work to a stronger brain without
+breaking the conversation? Any voice
+that fails one of those three will feel
+old very quickly. So what should you
+actually believe today? Believe the
+availability because OpenAI published
+who gets it, where it works, and what it
+costs. And those are checkable in your
+own app and in the developer pricing
+page. Believe the direction because live
+video, screen sharing, delegation, and a
+Windows computer agent in one week is a
+pattern, not a coincidence. Hold the
+performance claims at arms length until
+independent hands have run real tasks
+through it. OpenAI's own developer
+guidance is candid that sampled video
+can miss brief movements and misread
+small text and launch coverage notes it
+may treat a skipped step as completed.

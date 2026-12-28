@@ -1,0 +1,3 @@
+The third way is the agent, and this one changes the shape of the work. Picture a personal assistant you can send out on errands. You do not walk up to a desk and chat. You hand the assistant a job with the result you want, and the assistant goes and does it, then comes back with the work done.
+
+An errand has steps out in the world. Look something up, check something, write something down, put things in order, maybe use more than one tool along the way. Send the assistant, check what comes back. That is the agent.

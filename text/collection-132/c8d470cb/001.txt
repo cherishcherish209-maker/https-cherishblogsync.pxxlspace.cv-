@@ -1,0 +1,100 @@
+Learn Muse
+chat. GPT can see you now. Not from a
+photo you upload and wait on live while
+you are talking while it is talking
+back. On December 18, OpenAI released
+GPT live-1.2,
+a voice model that can listen, speak,
+and see at the same time. And that one
+sentence changes what a voice assistant
+is for. Point a phone camera at a
+leaking valve, a flat pack panel, or a
+street sign in a language you do not
+read. And the conversation no longer has
+to stop. So you can describe the scene.
+The scene is in the conversation. Stay
+with me because OpenAI also put a meter
+on it. 5 cents a minute. And in the same
+week, it gave its computer agent a much
+bigger door to walk through on Windows.
+Here is what happened from OpenAI's own
+announcement. First, GPT live-1.2 brings
+live video and screen sharing to chat.
+GPT voice. It extends what OpenAI calls
+its full duplex architecture to video,
+which means it keeps processing speech
+and video while it decides when to
+respond instead of taking turns like a
+walkie-talkie. Open AAI names three
+plain uses. Troubleshoot a problem. Get
+step-by-step help assembling furniture
+or translate signs while traveling. It
+is now the default voice model for plus
+pro business and enterprise users in
+chat GPT and in codeex and it powers
+voice calls with your dot. Free and go
+plans get a lighter sibling GPT-live.2
+quip for voice and chat GPT. Live video
+and screen sharing themselves are for
+the paid tiers in that first list. On
+iOS or Android, you start a voice
+conversation. Tap the video icon in the
+top right for your camera or open the
+plus menu during the conversation and
+choose share screen. Open AAI also says
+turning on video will not use up your
+allowance any faster for plus, pro, and
+business users. That is the launch. No
+rumor, no leak, a dated official post
+with the model name on it. The phrase
+full duplex sounds like marketing until
+you break it into a kitchen table test.
+An older voice system mostly worked in
+turns. You talk, it waits, it answers,
+you talk again. A full duplex system can
+listen while it speaks and watch while
+it listens. So, it can notice you have
+turned the panel over, interrupt itself,
+or stay quiet while you finish a
+sentence. OpenAI says this version is
+also better at reasoning through what
+you say and following spoken
+instructions, including how much detail
+to give and when to chime in. That
+second part matters more than it sounds.
+A helper that narrates every bolt for 10
+minutes is not helping. And a helper
+that answers too early cuts across the
+one detail you were about to add.
+Developers even get a new control for
+that timing in the API called speech
+eagerness which adjusts how quickly the
+model responds. And when a request gets
+too complex for the live conversation
+layer, the model can delegate the harder
+reasoning to frontier models behind it.
+So the voice keeps the conversation
+moving while heavier thinking happens in
+the background. OpenAI says the model
+tied for first or scored highest on four
+of five video benchmarks and scored
+highest on four or five voice
+benchmarks. Label that honestly. Those
+are OpenAI's launch evaluations, not an
+independent verdict. And this channel
+treats launch week scoreboards as a
+ceiling to test, not a promise to
+repeat. There is also a casting change.
+Chat GPT adds 15 voices, bringing the
+total to 41 voices across 11 languages.
+And OpenAI says conversations sound more
+natural and expressive with more
+consistent accents across languages. In
+the API, developers get 10 new voices,
+bringing that total to 40. Why count
+voices in a news special? Because a live
+helper lives or dies on whether people
+can stand listening to it while their
+hands are busy. A voice you trust for a
+two-minute question can become
+unbearable during a 40-minute repair, a
