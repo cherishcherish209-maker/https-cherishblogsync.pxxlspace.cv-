@@ -1,0 +1,100 @@
+[00:02] Happy New Year, old friend. I never
+[00:02] Happy New Year, old friend. I never stopped listening.
+[00:03] stopped listening. >> December is one of the easiest months to
+[00:05] >> December is one of the easiest months to make money online, and today I'm going
+[00:07] make money online, and today I'm going to show you exactly how I do it using
+[00:09] to show you exactly how I do it using AI.
+[00:10] AI. But first, take a look at this.
+[00:13] But first, take a look at this. >> Henry to Sam, you there?
+[00:20] Loud and clear, partner. Happy New Year.
+[00:20] Loud and clear, partner. Happy New Year. [laughter]
+[00:25] Every New Year, midnight, same
+[00:25] Every New Year, midnight, same frequency. Promise?
+[00:27] frequency. Promise? Promise.
+[01:13] Henry to Sam, you there?
+[01:13] Henry to Sam, you there? Happy New Year, old friend.
+[01:15] Happy New Year, old friend. I never stopped listening.
+[01:17] I never stopped listening. >> That entire short film, I created it
+[01:20] >> That entire short film, I created it with AI. The characters, the scenes, the
+[01:22] with AI. The characters, the scenes, the voices, even the sound of the radio
+[01:24] voices, even the sound of the radio static.
+[01:25] static. No camera, no actors, and no editing
+[01:28] No camera, no actors, and no editing software. Just one conversation in
+[01:30] software. Just one conversation in Claude. And did you notice the Brightwiq
+[01:32] Claude. And did you notice the Brightwiq batteries Leo used to bring that old
+[01:34] batteries Leo used to bring that old radio back to life? That's called
+[01:36] radio back to life? That's called product placement. A battery brand like
+[01:38] product placement. A battery brand like Brightwiq would happily pay $300 or more
+[01:41] Brightwiq would happily pay $300 or more to have its product featured in a story
+[01:42] to have its product featured in a story like this because people don't just skip
+[01:44] like this because people don't just skip past it, they feel the story.
+[01:47] past it, they feel the story. And before we get started, here's a
+[01:48] And before we get started, here's a little New Year gift from me to you. Use
+[01:50] little New Year gift from me to you. Use the code HIGGSGIFT_75
+[01:53] the code HIGGSGIFT_75 to get up to 75% off Higgsfield, the
+[01:56] to get up to 75% off Higgsfield, the tool I'm going to use in today's
+[01:57] tool I'm going to use in today's tutorial. But here's the catch. This
+[01:59] tutorial. But here's the catch. This offer is only available to the first
+[02:01] offer is only available to the first 1,000 people. So if you want to take
+[02:03] 1,000 people. So if you want to take advantage of it, grab it now. You'll
+[02:05] advantage of it, grab it now. You'll find the link in the description below.
+[02:07] find the link in the description below. And make sure you stay with me until the
+[02:08] And make sure you stay with me until the end because I'm going to show you
+[02:10] end because I'm going to show you exactly how much it cost me to create
+[02:12] exactly how much it cost me to create this entire episode. Trust me, the
+[02:14] this entire episode. Trust me, the number will surprise you. So, why is
+[02:16] number will surprise you. So, why is this the perfect time to start? Because
+[02:18] this the perfect time to start? Because we're now just about 20 days away from
+[02:20] we're now just about 20 days away from New Year, and this is one of the biggest
+[02:22] New Year, and this is one of the biggest opportunities of the year.
+[02:24] opportunities of the year. Everyone is looking for gifts and
+[02:25] Everyone is looking for gifts and emotional content. Brands need holiday
+[02:28] emotional content. Brands need holiday advertisements to promote their
+[02:29] advertisements to promote their products. Parents want something
+[02:31] products. Parents want something personal and special for their kids, and
+[02:33] personal and special for their kids, and viewers are binge watching short dramas
+[02:35] viewers are binge watching short dramas like this every single night. And here's
+[02:37] like this every single night. And here's where things get really interesting.
+[02:39] where things get really interesting. There are three different ways you can
+[02:40] There are three different ways you can make money with this type of video.
+[02:42] make money with this type of video. Number one, views. You can publish these
+[02:45] Number one, views. You can publish these episodes on your own YouTube channel,
+[02:46] episodes on your own YouTube channel, and emotional holiday stories like these
+[02:48] and emotional holiday stories like these have huge potential to get shared and
+[02:50] have huge potential to get shared and watched by thousands of people. Number
+[02:52] watched by thousands of people. Number two, product placement. You simply
+[02:55] two, product placement. You simply feature a brand's product inside your
+[02:56] feature a brand's product inside your story, just like the Brightwick
+[02:58] story, just like the Brightwick batteries you saw earlier, and the brand
+[03:00] batteries you saw earlier, and the brand pays you to showcase its product. And
+[03:02] pays you to showcase its product. And number three, sell the entire format.
+[03:04] number three, sell the entire format. Some brands already have their own
+[03:06] Some brands already have their own mascots or characters. You can create
+[03:08] mascots or characters. You can create the same type of short drama using their
+[03:10] the same type of short drama using their mascot as one of the characters, and
+[03:12] mascot as one of the characters, and they pay you to produce the entire
+[03:14] they pay you to produce the entire video. But here's the best part. You can
+[03:16] video. But here's the best part. You can start creating these videos today, and
+[03:18] start creating these videos today, and whatever works for you this December,
+[03:20] whatever works for you this December, you can continue selling throughout the
+[03:22] you can continue selling throughout the entire next year. Father's Day, Ramadan,
+[03:25] entire next year. Father's Day, Ramadan, Eid, Christmas, every holiday is another
+[03:28] Eid, Christmas, every holiday is another opportunity to create a new story and
+[03:30] opportunity to create a new story and make money. All right, let's get started
+[03:32] make money. All right, let's get started and build our first AI short drama.
+[03:34] and build our first AI short drama. Everything we're going to do happens in
+[03:36] Everything we're going to do happens in one place, Claude. All we need to do is
+[03:39] one place, Claude. All we need to do is connect Higgsfield to Claude just once,
+[03:41] connect Higgsfield to Claude just once, and after that, Claude will handle all
+[03:43] and after that, Claude will handle all the work for us. First, go to customize,
+[03:46] the work for us. First, go to customize, then click connectors. Next, click add
+[03:48] then click connectors. Next, click add and choose add custom connector. Now,
+[03:51] and choose add custom connector. Now, paste this link, mcp.higgsfield.ai/mcp.
+[03:58] After that, simply sign in using your
+[03:58] After that, simply sign in using your Higgsfield account, and that's it. Your
+[04:00] Higgsfield account, and that's it. Your connection is ready. The entire process
+[04:02] connection is ready. The entire process takes 30 seconds. Now, the first thing I
+[04:05] takes 30 seconds. Now, the first thing I always do is check what I have
+[04:06] always do is check what I have available. And look at this. Claude
+[04:09] available. And look at this. Claude shows me exactly how many credits I
+[04:11] shows me exactly how many credits I have, around 20,400 credits on the Ultra

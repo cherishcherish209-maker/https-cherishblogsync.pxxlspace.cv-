@@ -1,0 +1,100 @@
+[0:00] In a new study, people with low
+vitamin D slept 23 fewer minutes a night.
+[0:04] Is low vitamin D stealing your sleep?
+[0:07] If it is, the fix sounds
+cheap and easy: a pill.
+[0:11] A Johns Hopkins team led by Diefei
+Chen reported the finding in The Journals
+[0:15] of Gerontology in 2026.
+[0:18] They studied 460 healthy,
+well-educated adults aged 40
+[0:22] and up, with an average age of 71.
+[0:25] Each person gave a blood sample and
+wore a wrist tracker for about a week.
+[0:29] The tracker estimates sleep
+from how still your wrist is.
+[0:33] Each dot here is one of those 460 people.
+[0:36] The 35 people below 20 nanograms
+per milliliter, the line the study
+[0:40] called deficient, are the coral dots.
+[0:43] That 23-minute headline
+rests on those 35 people.
+[0:46] By the end, the answer
+about that pill will be clear.
+[0:49] The first clue is in how
+the other 425 people slept.
+[0:56] So how did the other 425 people sleep?
+[0:59] The Hopkins team sorted everyone
+into three groups by blood level.
+[1:03] If you're finding this useful,
+subscribing helps us make more of these.
+[1:07] Below 20 nanograms per
+milliliter counted as deficient.
+[1:11] Twenty to 30 counted as insufficient, and
+above 30 counted as normal.
+[1:16] The chart compares the first two
+groups with that normal group.
+[1:19] On average, people in this study
+slept about 6.7 hours a night.
+[1:24] People below 20 slept about 23
+minutes less than people above
+[1:28] 30.
+[1:28] Now look at the thin
+line through that bar.
+[1:30] It's the 95 percent confidence
+interval, the range of results the data
+[1:35] can support.
+[1:35] It runs from 4 minutes
+less to 42 minutes less.
+[1:39] It's that wide because only 35
+people started in the group.
+[1:42] The gap was still statistically
+significant, with a p value of
+[1:46] 0.018.
+[1:47] The middle group tells a different story.
+[1:50] Those 105 people, between 20 and
+30, slept about 3 minutes less,
+[1:55] and their line crosses zero.
+[1:57] That's not a statistically significant
+difference from people above 30.
+[2:01] You may have heard the gap
+called nearly 30 minutes.
+[2:04] The study's estimate is 23,
+[2:06] somewhere between 4 and 42.
+[2:09] Why does the middle group matter for you?
+[2:11] This study gives no sleep
+reason to push a level of 25 up
+[2:15] past 30.
+[2:17] Shorter sleep showed up only
+below 20, and its size is uncertain.
+[2:20] But a count of minutes doesn't say
+which part of the night went missing.
+[2:28] Which part of the night actually changed?
+[2:30] A wrist tracker gives two
+different measures of waking.
+[2:33] The drawing shows both on one made-up
+night, so these bars are an illustration,
+[2:36] not study data.
+[2:38] The gaps, in coral,
+are times you're awake.
+[2:41] Add every gap together, and you
+get time awake after falling asleep.
+[2:44] Take one gap alone, and its
+length is the wake bout length.
+[2:48] In the Hopkins study, total time awake
+after falling asleep had no link with
+[2:52] vitamin D.
+[2:52] The p value was 0.855.
+[2:56] What did change was the
+length of each wake-up.
+[2:58] With higher vitamin D, each wake-up
+was about 16 to 17 seconds shorter.
+[3:03] The average wake-up here lasted under two
+minutes, so that's a change you'd never
+[3:07] notice.
+[3:07] That means this study found no sign that
+lower vitamin D goes with more total time
+[3:11] awake after falling asleep.
+[3:13] Falling asleep was mixed, too.
+[3:15] Only one of four comparisons linked
+vitamin D to falling asleep faster.

@@ -1,0 +1,100 @@
+[12:16] choose a version of Google search that
+[12:17] is entirely stripped of AI overviews, AI
+[12:21] mode, and lens.
+[12:22] >> Right?
+[12:22] >> It reverts back to just traditional web
+[12:24] images and video tabs.
+[12:26] >> If we connect this to the bigger
+[12:27] picture, the 1 billion dollar FDC
+[12:29] settlement isn't an isolated event.
+[12:31] >> No, it's really not.
+[12:32] >> Right now, four US states are actively
+[12:35] suing OpenAI and Anthropic, seeking
+[12:37] independent safety checks and halts to
+[12:39] high-risisk model releases. Yeah.
+[12:42] >> What we are seeing is society attempting
+[12:44] to legally regain agency. The technology
+[12:48] moved so incredibly fast that it
+[12:50] bypassed standard regulatory frameworks
+[12:51] entirely.
+[12:52] >> And now we're playing catch-up.
+[12:53] >> Exactly. Now state governments and
+[12:55] federal agencies are stepping in with
+[12:56] massive financial penalties because the
+[12:58] public is demanding the mechanical right
+[13:01] to opt out.
+[13:02] >> And we are seeing it at the very local
+[13:04] level too.
+[13:05] >> No, definitely. School districts like
+[13:07] Martinsville City in Virginia and
+[13:09] multiple districts in North Dakota are
+[13:10] finally adopting formal board approved
+[13:13] classroom AI policies.
+[13:14] >> It's about time,
+[13:15] >> right? They are setting strict ground
+[13:17] rules for academic integrity and data
+[13:19] privacy to formalize what was already
+[13:22] happening wildly in the background.
+[13:24] >> Yeah.
+[13:24] >> Because deploying unrestricted AI in
+[13:26] middle schools was essentially handing a
+[13:28] teenager the keys to a sports car before
+[13:30] they'd even taken driver's ed.
+[13:32] >> That's a great way to put it.
+[13:33] >> Now the schools are finally building the
+[13:34] guardrails. And those guardrails are
+[13:37] deeply necessary because we are still
+[13:39] struggling to understand the mechanics
+[13:40] of how this technology actually impacts
+[13:42] human psychology and the learning
+[13:44] process.
+[13:45] >> Which brings us to that study.
+[13:47] >> Yes, there was a massive fascinating
+[13:49] trial conducted by Ed and Google Deep
+[13:51] Mind in the UK with over a thousand
+[13:53] students.
+[13:54] >> Okay.
+[13:54] >> They tested AI math tutors against human
+[13:57] tutors.
+[13:57] >> I read this and the results were
+[13:59] completely counterintuitive.
+[14:00] >> They really were. The AI math tutors
+[14:03] matched the human tutors on follow-up
+[14:04] questions. Reviewers actually approved
+[14:07] 94.7% of the AI's draft messages without
+[14:10] changing a single word.
+[14:11] >> So, the quality was there.
+[14:12] >> Yeah. No factual errors or harmful
+[14:14] content slipped through the AI side any
+[14:16] more than the human side. But neither
+[14:19] the AI tutor nor the human tutor
+[14:21] improved standardized test scores over
+[14:23] just static traditional math practice.
+[14:26] >> Which highlights a crucial disconnect
+[14:28] between the technological capability of
+[14:30] an AI and the cognitive psychology of
+[14:33] human learning.
+[14:34] >> Right?
+[14:35] >> Just because an AI can generate a
+[14:36] mechanically perfect conversational
+[14:38] explanation of a geometry problem
+[14:40] doesn't mean the human brain is primed
+[14:41] to absorb it.
+[14:43] >> Interesting.
+[14:44] >> In fact, the study showed a gender
+[14:46] divide. girls did slightly better with
+[14:48] the tutoring while boys actually did
+[14:50] worse compared to static practice.
+[14:52] >> So what does this all mean? Because
+[14:54] wait, I don't buy the researchers theory
+[14:56] on this.
+[14:57] >> Which part?
+[14:58] >> They suspect that for some students
+[15:00] being pulled into a conversation about a
+[15:02] math problem reads as a signal of
+[15:04] failure.
+[15:05] >> Yes.
+[15:05] >> But why isn't the whole selling point of
+[15:07] a chatbot that it's supposed to be
+[15:09] judgmentf free?
+[15:10] >> In theory, sure. So, why would getting

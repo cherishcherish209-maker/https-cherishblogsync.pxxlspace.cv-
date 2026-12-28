@@ -1,0 +1,100 @@
+[5:51] education paradox we are seeing globally
+[5:53] and right here in the US.
+[5:55] >> It's everywhere.
+[5:56] >> Let's look globally first. In the Congo,
+[5:59] that same insecurity slowing the Ebola
+[6:01] response has also completely closed
+[6:03] schools across the outbreak zone.
+[6:05] Families are just being forced to choose
+[6:07] between physical health and their
+[6:08] children's education,
+[6:09] >> which is an impossible choice.
+[6:11] >> It really is. And there is zero digital
+[6:14] safety net there. Like there is no
+[6:16] remote learning infrastructure to fall
+[6:18] back on.
+[6:18] >> Nothing.
+[6:19] >> And in Ukraine, that holiday ceasefire
+[6:21] we mentioned, it isn't just military
+[6:23] strategy. It provides this incredibly
+[6:25] brief, desperate window for districts to
+[6:28] physically repair damaged school
+[6:30] buildings before the deep winter sets
+[6:31] in.
+[6:32] >> Right. And those are profound physical
+[6:34] squeezes on education. But when we pivot
+[6:36] to the United States, we see a massive
+[6:38] digital squeeze.
+[6:39] >> Yeah, this new report is wild.
+[6:41] >> It really is. A brand new report from
+[6:43] the Center for Internet Security just
+[6:44] revealed that 51% of US schools and
+[6:47] districts experienced a cyber incident
+[6:49] this past year.
+[6:50] >> 51%. That's half.
+[6:52] >> Over half. That is over 11,600 escalated
+[6:55] incidents nationwide.
+[6:58] And 34% of them faced actual operational
+[7:00] disruptions. Meaning what exactly?
+[7:03] >> Meaning schools literally had to shut
+[7:04] down or cancel classes because their
+[7:05] networks were completely locked.
+[7:07] >> And the main culprit behind all this
+[7:09] disruption, fishing.
+[7:10] >> Yeah.
+[7:11] >> 87% of the time the breach happens
+[7:13] simply because someone somewhere clicks
+[7:15] a bad link in an email.
+[7:16] >> Just a single click.
+[7:18] >> Yet despite half the schools in the
+[7:20] country getting hit, the report shows
+[7:21] only 9% of districts have a fully
+[7:24] implemented cyber security strategy.
+[7:26] >> 9%. and a mere third have formal
+[7:28] policies regarding the use of artificial
+[7:30] intelligence,
+[7:31] >> which is absolutely terrifying when you
+[7:33] consider the structural reality of a
+[7:35] public school. Education is no longer
+[7:37] just about curriculum. It is a primary
+[7:39] battleground for digital defense.
+[7:41] >> Right. Because think of the scale.
+[7:43] >> Exactly. A high school might have 2,000
+[7:45] students, hundreds of teachers,
+[7:47] administrators, and they're all bringing
+[7:48] their own personal phones and laptops
+[7:50] onto the network.
+[7:51] >> Nightmare for an IT guy.
+[7:53] >> Total nightmare. It is a highly
+[7:55] decentralized environment with thousands
+[7:57] of entry points. But public schools are
+[7:59] structurally underfunded for it. They
+[8:02] hold incredibly sensitive data, medical
+[8:05] records, social security numbers,
+[8:06] financial details,
+[8:07] >> but they don't have the budgets to
+[8:09] protect it.
+[8:10] >> No, they completely lack the enterprise
+[8:12] level defense budgets of say a bank or a
+[8:15] major tech company.
+[8:16] >> Here's where it gets really interesting
+[8:18] though. You contrast that massive
+[8:19] vulnerability with what is happening at
+[8:21] the other end of the education spectrum
+[8:23] and the disparity is just staggering.
+[8:25] >> The Dartmouth thing.
+[8:26] >> Yes. Look at Dartmouth College. They
+[8:28] just announced a partnership with
+[8:29] Anthropic, which is the AI research lab
+[8:31] behind the Claude model and AWS, which
+[8:34] is Amazon's massive cloud computing
+[8:36] branch.
+[8:36] >> Huge players,
+[8:37] >> right? And Dartmouth is giving their
+[8:39] entire campus access to cloud for
+[8:41] education. They are positioning
+[8:43] themselves as the first Ivy League
+[8:45] institution to launch an AI assistant at
+[8:48] this institutional scale just
+[8:50] integrating it into research and writing
+[8:52] across the board.

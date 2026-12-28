@@ -1,0 +1,100 @@
+[8:52] >> It is a massive deployment of bleeding
+[8:55] edge capability like truly next level.
+[8:57] >> But hold on. If we look at this side by
+[8:59] side, aren't we essentially handing out
+[9:02] digital jetpacks to students at
+[9:03] Dartmouth while 51% of our public
+[9:06] schools can't even afford a digital
+[9:08] deadbolt for their front doors?
+[9:10] >> That is the exact disparity. It's a tale
+[9:12] of two digital cities. And if public
+[9:14] schools are getting breached this
+[9:15] easily, just because someone opens a
+[9:17] fake email, it really forces us to look
+[9:19] at the attackers.
+[9:20] >> Who is actually doing this,
+[9:22] >> right? Who is launching these attacks?
+[9:23] And why are they succeeding with such
+[9:25] basic tactics?
+[9:26] >> Well, this pulls us into the broader
+[9:28] cyber security wars happening behind the
+[9:29] scenes because international law
+[9:31] enforcement actually just secured a
+[9:33] pretty major victory on this front.
+[9:35] >> Yeah, Operation Dystopia.
+[9:36] >> Operation Dystopia. They pulled off this
+[9:38] massive coordination that completely
+[9:41] dismantled the Akira ransomware group.
+[9:43] And Akira has been brutal.
+[9:45] >> Oh, absolutely brutal.
+[9:46] >> Over the last 2 years, they are the ones
+[9:48] who have been hitting hospitals and
+[9:50] schools, draining tens of millions of
+[9:52] dollars from these essential, highly
+[9:55] vulnerable victims.
+[9:56] >> And you know, to understand why this
+[9:57] takedown is such a big deal, you really
+[9:58] have to understand how ransomware works.
+[10:00] >> Figure it down for us.
+[10:01] >> Sure. So, these groups break into a
+[10:03] network like a school district for
+[10:04] example, and they encrypt everything.
+[10:06] They scrambled the data so the school
+[10:08] can't access its own files, its own
+[10:09] grades, its own payroll,
+[10:11] >> right?
+[10:11] >> And then they demand millions in
+[10:13] cryptocurrency for the decryption key.
+[10:15] But Operation Dystopia, they seized over
+[10:17] 300 servers and domains tied to Aira and
+[10:20] made a key arrest in Romania,
+[10:22] >> which is huge.
+[10:23] >> It proves that when international law
+[10:25] enforcement coordinates, they can
+[10:26] actually dismantle these decentralized
+[10:28] digital cartels.
+[10:29] >> But of course, any celebration there is
+[10:31] immediately undercut by this terrifying
+[10:33] reminder of our broader vulnerability.
+[10:35] >> Always is. Security researchers just
+[10:37] uncovered a massive campaign they are
+[10:39] calling Soft Seal. Hackers found a flaw
+[10:42] in a Microsoft 365 tenant and they use
+[10:45] it to perfectly spoof over 100 major
+[10:48] brands.
+[10:49] >> Okay, so let's break down what a tenant
+[10:51] actually is because it sounds really
+[10:53] obscure, but it's vital.
+[10:54] >> Yeah, it's a weird term.
+[10:55] >> Think of Microsoft 365 as this massive
+[10:58] secure city. And a tenant is basically
+[11:01] an individual apartment building inside
+[11:03] that city where a company stores all its
+[11:05] emails and files.
+[11:07] >> Okay, that makes sense.
+[11:08] >> What these hackers did was find a
+[11:09] vulnerability in one specific building's
+[11:12] utility closet essentially. And somehow
+[11:14] they used it to forge the master keys
+[11:16] for the entire city's mail system,
+[11:18] >> which is insane.
+[11:20] >> And the result was devastating. For
+[11:22] months, these hackers bypassed standard
+[11:24] email defenses, these things called SPF,
+[11:27] Demar, and ARC checks. the alphabet soup
+[11:29] of security,
+[11:30] >> right? To put it simply, these protocols
+[11:32] are the digital bouncers of the
+[11:34] internet. Their entire job is to check
+[11:35] if an email's return address is
+[11:37] genuinely from who it claims to be,
+[11:39] >> right?
+[11:40] >> And the hackers just walked right past
+[11:41] them. Microsoft is reportedly fixing it
+[11:44] now, but for months, these fishing
+[11:46] emails looked 100% legitimate to the
+[11:48] security filters,
+[11:49] >> which goes right back to why fishing is
+[11:51] the number one vector for those schools
+[11:52] we were talking about.
+[11:53] >> Exactly. I mean, if the hackers can

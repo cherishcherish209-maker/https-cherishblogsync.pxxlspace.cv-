@@ -1,0 +1,100 @@
+[09:23] Nvidia AI chips.
+[09:24] >> Incredible.
+[09:25] >> The thieves literally rammed the
+[09:26] security escorts and led police on a
+[09:29] wild tractor trailer freeway chase.
+[09:31] >> Like a movie.
+[09:32] >> Yeah. Silicon is effectively the new
+[09:34] gold bullion. The hardware required to
+[09:36] run these AI models has become so
+[09:38] valuable that we are seeing modern-day
+[09:40] stage coach robberies on the interstate.
+[09:42] What's fascinating here is that it is
+[09:44] the infrastructure of a new gold rush
+[09:46] and the hardware is just as fiercely
+[09:49] contested as the software.
+[09:50] >> Yeah,
+[09:51] >> but we have to look at how the tech
+[09:53] industry is attempting to defend itself,
+[09:54] >> right?
+[09:55] >> Google DeepMind just shipped Gemini
+[09:57] Titanium through their Fair Wind Beacon
+[09:59] early access program.
+[10:00] >> Okay,
+[10:00] >> this is a Frontier AI model built
+[10:02] specifically to find software
+[10:04] vulnerabilities and simulate attacks so
+[10:07] defenders can patch them before tools
+[10:09] like Artex find them. Wait, I have to
+[10:11] push back here.
+[10:12] >> Okay.
+[10:12] >> Are we just building a terrifying closed
+[10:15] loop system?
+[10:16] >> What do you mean?
+[10:17] >> Well, if the hackers are using chained
+[10:19] AI like Artex to automate attacks and
+[10:22] the defenders are using Gemini Titanium
+[10:24] to automate defense, aren't we just
+[10:25] watching machines fight machines at
+[10:27] light speed?
+[10:28] >> Basically, yeah.
+[10:29] >> Is it actually sustainable to rely on AI
+[10:31] models to fix the very vulnerabilities
+[10:33] that other AI tools are exploiting?
+[10:35] Well, it is a completely valid concern,
+[10:37] but mechanically it is currently the
+[10:39] only viable strategy
+[10:41] >> really.
+[10:41] >> Yeah. Human cognition simply cannot
+[10:43] scale to monitor millions of lines of
+[10:45] code being probed by automated bots
+[10:47] millions of times a second.
+[10:48] >> That's true.
+[10:49] >> You need an automated immune system to
+[10:51] fight an automated virus. But what is
+[10:54] truly promising is how the defense is
+[10:56] organizing right now.
+[10:57] >> Oh, what are they doing?
+[10:59] >> Anthropic just released something called
+[11:00] agent skills. It is an open standard
+[11:03] that lets developers write portable
+[11:04] instructions for AI tools.
+[11:06] >> Okay.
+[11:06] >> And it's already integrated into VS
+[11:08] Code, GitHub, and Cursor.
+[11:10] >> So, if I understand that correctly, it
+[11:12] means you don't have to rewrite your
+[11:13] security rules for every single AI
+[11:15] platform separately.
+[11:16] >> Exactly. It signals a necessary move
+[11:19] away from walled gardens.
+[11:20] >> That's huge.
+[11:21] >> If defense is going to work against
+[11:22] something as fluid as Artex, the good
+[11:24] guys need shared standards. They need
+[11:26] their defensive AI agents to communicate
+[11:29] and share threat protocols seamlessly
+[11:31] across different platforms regardless of
+[11:33] who built the AI.
+[11:34] >> Okay, so we are talking about AI models
+[11:36] aggressively breaking out of enterprise
+[11:38] sandboxes and security networks.
+[11:40] >> Yes,
+[11:40] >> but what happens when we voluntarily let
+[11:42] them out of the sandbox in environments
+[11:44] where they are completely unchecked.
+[11:45] >> That's a huge problem.
+[11:46] >> Which brings us to our schools and a
+[11:49] massive regulatory and cultural
+[11:51] backlash. Yeah, the reckoning in
+[11:52] education and child safety is happening
+[11:54] much faster and much more aggressively
+[11:57] than Silicon Valley anticipated. And
+[11:59] >> look at this Federal Trade Commission
+[12:00] settlement. Google just agreed to a
+[12:02] record 1 billion settlement because they
+[12:05] rolled out Gemini AI to users under 13
+[12:08] without securing parental consent.
+[12:10] >> A massive child privacy violation.
+[12:12] >> Yeah. And the tangible result is that
+[12:14] K12 schools and soon parents can finally
