@@ -1,0 +1,100 @@
+[07:46] >> First serve and we're underway.
+[07:57] >> I'll be honest with you, this is
+[07:58] probably the best 3D model I have ever
+[08:00] seen an AI model actually create for the
+[08:03] DualSense wireless controller from
+[08:05] PlayStation 5. This is where it created
+[08:07] it entirely from scratch. The level of
+[08:10] detail, the smooth interactions, as well
+[08:12] as how responsive this controller
+[08:14] actually is. It just looks really great
+[08:17] in terms of how it was able to code out
+[08:19] all of these different elements from the
+[08:21] lighting, the actual responsiveness of
+[08:23] the buttons, as well as the back view,
+[08:25] which even has the logo and the small
+[08:27] little text that is actually imprinted
+[08:30] on the actual controller itself.
+[08:32] The overall visual quality is solid and
+[08:34] genuinely impressive. Now, here is a
+[08:37] list of different front ends that I had
+[08:39] the GPT 6.3 Astra generate, and I truly
+[08:42] love all of these. It just has this new
+[08:45] taste that we haven't really seen from
+[08:47] any other model. The design, all of the
+[08:49] different movements, like the ones you
+[08:52] see over here with this block landing
+[08:54] page that it had actually generated
+[08:56] quite thoroughly. You can see that it
+[08:58] implemented different animations and
+[09:00] typographies or with a couple of these
+[09:02] other different front ends, like when
+[09:04] you are requesting it to create a SaaS
+[09:06] landing page.
+[09:07] It just adds in a lot of different
+[09:09] things that you wouldn't really see
+[09:11] other models actually generate. I truly
+[09:13] love that it has perfected this specific
+[09:16] domain because as you all know, most of
+[09:18] the previous OpenAI models truly lacked
+[09:21] this particular taste. And it is
+[09:23] something that has perfected it in my
+[09:25] opinion with this specific model. It may
+[09:28] be a lot more expensive than other
+[09:29] models, but it does do a better job in
+[09:32] almost all of the refined outputs that
+[09:35] you see over here in this specific
+[09:37] domain. So really good job from OpenAI
+[09:40] in terms of perfecting this specific
+[09:42] domain. Just take a look at this
+[09:44] incredible scene that GPT 6.3 Astra
+[09:46] created in Blender.
+[09:48] Not only did it generate the visuals,
+[09:50] the lighting, and the animations, but it
+[09:53] also created the accompanying sound
+[09:55] effects. It is combined with its new
+[09:57] native audio and video understanding
+[09:59] capabilities.
+[10:00] This really just shows how far
+[10:01] multimodal AI has come, especially with
+[10:04] these newer frontier models. OpenAI
+[10:06] truly cooked with this model and I just
+[10:08] love the actual output. There a couple
+[10:11] things that are a bit flawed, but
+[10:13] obviously that is not going to be
+[10:14] perfect with every single model. It is
+[10:17] going to get refined as we get better
+[10:19] models over time.
+[10:21] Now, what's really interesting is that
+[10:23] OpenAI has also revealed that they
+[10:25] already have a more powerful unreleased
+[10:27] model internally, which is obvious for
+[10:30] any AI lab. GPT-6.3 Astra scores 171.8
+[10:35] on their ECI benchmark, up 1.7 points
+[10:38] from GPT-6.2 Astra, with public model
+[10:41] capabilities improving at a rate of 13.2
+[10:44] points per year.
+[10:45] And considering Anthropic revealed
+[10:47] yesterday that its internal progress has
+[10:49] accelerated to 32.3 points per year, I'm
+[10:52] really curious to see where OpenAI's
+[10:54] unreleased internal model actually sits
+[10:56] on this chart. If you want the best AI
+[10:59] tools, workflows, and drops before
+[11:01] everyone else, join my free newsletter
+[11:03] with a link in the description below,
+[11:04] which is completely free. Now, let's
+[11:07] take a look at a couple of these
+[11:08] different SVGs. Like, for example, this
+[11:11] painting that it had actually created in
+[11:13] SVG. It is hard to believe that this is
+[11:15] a painting that was created in SVG, and
+[11:18] it's crazy that it mimics an actual
+[11:21] painting style in SVG.
+[11:23] You would think that it would be
+[11:25] perfect, but it kind of mimics it with
+[11:27] the actual artistic composition with all
+[11:30] of these different elements with this
+[11:32] specific painting. It looks really good,
+[11:34] and it just shows how intelligent this
+[11:36] model actually is in taking your prompt

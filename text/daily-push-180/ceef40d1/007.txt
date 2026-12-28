@@ -1,0 +1,46 @@
+[22:22] homes look more appealing and increasing
+[22:24] their perceived value. But what if we
+[22:25] could an app that does this in seconds
+[22:28] and then get real estate agencies to pay
+[22:30] us for virtually staging their
+[22:31] properties? Well, I've written a prompt
+[22:33] here in Claude asking it to build an app
+[22:35] called Room Stager for real estate
+[22:38] agents. Okay, it's getting to work. The
+[22:41] moment of truth. Let's test it out. I'll
+[22:44] upload a photo of an empty room and then
+[22:47] let's pick luxury.
+[22:50] And look at that. I mean, that is
+[22:52] clearly the same room, but the decor
+[22:54] makes it look so much more desirable. So
+[22:57] just how easy is it to make money with
+[22:59] AI app building? For learning curve, I'm
+[23:02] going to have to say two to three
+[23:05] months. Building the app is the quick
+[23:07] bit, as you've just seen. What takes the
+[23:08] time is testing it, fixing whatever
+[23:11] breaks by telling the AI what's wrong,
+[23:13] and finding people who will actually use
+[23:15] it. For AI does, I'd say 70
+[23:19] percent. Your 30 percent is coming up
+[23:21] with an idea people actually want to
+[23:23] use, making sure everything works
+[23:25] properly, and getting it in front of
+[23:26] them. Startup capital is around $39
+[23:31] a month. $20 a month for Claude's pro
+[23:34] plan and then $19 a month for
+[23:36] Higgsville's starter plan, which should
+[23:37] give you enough credits for this one.
+[23:39] And the tool stack is obviously just
+[23:42] two. And finally, for competition, I'm
+[23:45] going to say low. Now, AI app builders
+[23:48] are becoming more popular, but I think
+[23:50] we're still early when it comes to
+[23:52] people using them to create useful tools
+[23:53] for businesses. If you want to see me
+[23:55] actually try out an AI side hustle and
+[23:57] document the real results, I'll leave
+[23:59] that video right up there. But don't
+[24:01] click on it just yet. Make sure to
+[24:03] subscribe if you want to grow your
+[24:04] wealth, okay? I'll see you over there.

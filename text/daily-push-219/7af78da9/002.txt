@@ -1,0 +1,100 @@
+[03:54] around six times fewer output tokens. It
+[03:57] also leads in scientific reasoning,
+[03:59] significantly improves in knowledge
+[04:01] work, and nearly fable 5.2 encoding. Its
+[04:04] personality has considerably been a lot
+[04:07] warmer and more imaginative while
+[04:09] maintaining very low AI slop.
+[04:11] Its design taste is a lot better and
+[04:14] finally we have a better model with this
+[04:16] particular taste. Now, it's not an
+[04:19] improvement across every single domain.
+[04:21] His hallucination rate has increased and
+[04:23] automation performance has slightly
+[04:25] declined. Interestingly, the new
+[04:27] persistent reasoning mode scores a 63,
+[04:30] one point below max reasoning despite
+[04:32] costing three times as much. Overall,
+[04:34] the biggest selling point here is that
+[04:36] you're getting near fable like
+[04:37] intelligence at a fraction of the cost.
+[04:39] Three steps to selling Christmas
+[04:41] wrapping paper on TikTok shop using AI.
+[04:44] This segment is sponsored by Printify
+[04:46] and wrapping paper is one of the
+[04:48] products that you can sell straight to
+[04:49] TikTok shop with them. Gift wrapping
+[04:52] videos take off every December and on
+[04:54] TikTok shop, the video is the shop
+[04:56] window. People buy right from the clip.
+[04:59] Step one, design it with AI.
+[05:01] Printify's free AI image generator is
+[05:03] built into the product creator. Type a
+[05:06] prompt, pick a style and you've got an
+[05:08] original pattern. Skip characters and
+[05:10] logos. Search wrapping paper in Printify
+[05:13] and drop the pattern on. Production
+[05:15] starts at 806 a roll plus shipping and
+[05:17] nothing upfront. Step two, connect your
+[05:20] TikTok shop. It's for US sellers right
+[05:22] now.
+[05:23] Publish the listing straight from
+[05:24] Printify and order a sample first. Step
+[05:27] three, launch it with the video. Film
+[05:29] yourself wrapping a gift, tag the
+[05:31] product and pin it to your order by
+[05:33] date. Try a before and after or a three
+[05:36] second unroll. The honest mats. As an
+[05:39] example, sell a roll for $24.99
+[05:42] plus shipping and after Printify's cost
+[05:44] and TikTok shop referral fees, you can
+[05:46] actually keep about 1462 before taxes.
+[05:50] So, Printify prints and ships every
+[05:52] order. Just post early and check their
+[05:55] holiday cutoff dates because the paper
+[05:57] has to arrive before the gifts do. So,
+[05:59] start on Printify for free with the
+[06:01] links in the description below. The best
+[06:02] time to build is now. Another [snorts]
+[06:05] addition to GPT-6.3 Astra is its new
+[06:08] reasoning mode called persistent. This
+[06:10] allows Astra to continuously work
+[06:12] towards a goal, reconsider its
+[06:14] assumptions, learn from its mistakes,
+[06:16] and improve with each attempt. What's
+[06:19] crazy is that Astra can work
+[06:20] autonomously for up to 24 hours on
+[06:23] complex tasks like game development,
+[06:25] large scale code migrations, or even
+[06:28] monitoring long running processes.
+[06:30] Open AI is slowly rolling out to plus
+[06:33] pro business enterprise and EDU users in
+[06:35] Chat GPT and Codex and the API at the
+[06:38] same price as the GPT 6.2 Astra and you
+[06:41] can access it right now.
+[06:43] This is actually very cool and unique.
+[06:45] GPT-6.3 Astra can process audio directly
+[06:49] as tokens, allowing it to understand
+[06:51] tone, emotion, and background sounds
+[06:54] without relying on transcriptions.
+[06:56] It can also encode multiple video frames
+[06:58] together, making video analysis faster,
+[07:01] cheaper, and more efficient. What's even
+[07:03] more impressive is that it can
+[07:05] selectively revisit specific moments at
+[07:07] a higher frame rate to capture subtle
+[07:10] details it might have initially missed.
+[07:12] Just take a look at this demo. GPT-6.3
+[07:15] Astra was given an AI generated video of
+[07:19] a tennis rally from a single camera
+[07:21] angle. By combining the sound of each
+[07:23] racket hit with the visual movement of
+[07:26] the ball, Astra reconstructed its entire
+[07:29] trajectory in 3D, even generating a new
+[07:32] camera perspective showing how high and
+[07:34] the ball actually cleared the net as
+[07:37] well as exactly where it bounced. This
+[07:39] really just showcases how powerful
+[07:40] native audio and visual understanding
+[07:43] can be, especially within the Astra
+[07:45] model.

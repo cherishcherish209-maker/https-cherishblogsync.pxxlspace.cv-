@@ -1,0 +1,100 @@
+[08:04] models generate these videos through
+[08:06] code is just mind-boggling to me. And
+[08:09] 6.3 Astra truly did a great job in
+[08:12] almost all of the different aspects of
+[08:14] this small little clip it where it
+[08:16] showcases obviously the main object of
+[08:18] the dragon, but you can see the small
+[08:21] little elements like the background as
+[08:23] well as the movement, as well as the
+[08:26] different textures that you can see with
+[08:28] all of the different components.
+[08:30] Moving forward, Google just announced
+[08:32] something absolutely incredible for AI
+[08:34] Ultra subscribers, making subscriptions
+[08:37] even more valuable because you can now
+[08:39] access your Google personal AI Ultra
+[08:41] subscription to access Gemini 4 models
+[08:44] directly within third-party coding tools
+[08:46] and agents, including Open Code, Open
+[08:49] Claw, Hermes Agent, Amp, OMP, Pi, and
+[08:53] Versa's FX.
+[08:55] Now, what's even better is that during
+[08:57] the 30-day pilot program, Google is
+[08:59] providing subscribers with an additional
+[09:01] monthly bonus quota that has zero impact
+[09:03] on your existing usage limits within the
+[09:05] Gemini app, Google AI Studio, or Google
+[09:08] Anti-Gravity. Essentially, you're
+[09:10] getting additional usage at no
+[09:12] additional cost while having the freedom
+[09:14] to utilize Gemini models within your
+[09:16] preferred coding environments. This is
+[09:18] something I've always wanted to see from
+[09:20] Google for quite some time, and we have
+[09:22] been talking about it for some time as
+[09:24] well within my last couple of videos,
+[09:26] and it's really great to see that they
+[09:28] have started with this temporary pilot,
+[09:30] which they could make a permanent change
+[09:32] to.
+[09:33] If you want the best AI tools,
+[09:35] workflows, and drops before everyone
+[09:37] else, join my free newsletter with a
+[09:39] link in the description below, which is
+[09:40] completely free. Speaking of Google, it
+[09:43] seems like they are silently testing
+[09:45] multiple new Gemini 4 checkpoints within
+[09:47] the code arena because a hidden Gemini 4
+[09:50] neon checkpoint was recently spotted
+[09:52] that wasn't listed in Arena's public
+[09:54] model catalog.
+[09:55] Interestingly, it was created on
+[09:57] December 7th, 18 days after the original
+[10:00] public neon checkpoint. Alongside this,
+[10:03] a new Gemini 4 carbon checkpoint had
+[10:05] also surfaced. This is with both models
+[10:08] showcasing nearly identical HTML styling
+[10:11] and trivia responses both passed a 98
+[10:14] token vocabulary probe and scored a
+[10:17] perfect 10 out of 10 on SimpleQA.
+[10:19] While there's no obvious confirmation
+[10:21] that either of these checkpoints is
+[10:22] Krypton or Cobalt, it's becoming
+[10:24] increasingly apparent that Google is
+[10:26] silently testing newer models behind the
+[10:28] scenes. But what's more interesting with
+[10:31] all of this is that there is another
+[10:33] model that not a lot of people actually
+[10:34] know about from Google, which is
+[10:36] expected to release under the name
+[10:38] Gemini 4 Gallium, which had been spotted
+[10:40] recently. Just take a look at this
+[10:42] incredible detailed voxel pagoda that it
+[10:45] had generated in a single shot, and
+[10:47] based on these early previews and its
+[10:49] visual coding capabilities, it appears
+[10:51] to be on par with Gemini 4 Neon. I truly
+[10:54] do not know where Gallium will fit, and
+[10:56] I don't know what the whole plan is with
+[10:59] Google and all of these models being
+[11:00] released so quickly, but it is just
+[11:03] great to see that they are launching so
+[11:05] many new models after being on a hiatus
+[11:07] the majority of the year. Google has
+[11:08] also introduced the Gemini agent
+[11:10] directly inside Google Workspace. This
+[11:13] is integrating across Gmail, Docs, Chat,
+[11:16] and Calendar. Rather than simply
+[11:18] answering questions or generating
+[11:20] content, this is an intelligent Gemini
+[11:22] agent that will handle the multi-step
+[11:24] tasks alongside you and your team.
+[11:27] And it's going to help streamline the
+[11:28] workflow without having to switch
+[11:30] between different apps. This is really
+[11:32] nice to see because it's going to be
+[11:33] really helpful for teams as well as
+[11:36] people who are inside the entire
+[11:38] workspace ecosystem, and it provides
+[11:40] them a more agentic environment to

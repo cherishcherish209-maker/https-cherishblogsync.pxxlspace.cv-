@@ -1,0 +1,100 @@
+[16:49] the Claude models like Fable in
+[16:52] recreating these zombies clones.
+[16:54] Now, this is where I'd requested to
+[16:56] create a Minecraft clone. Now, I didn't
+[16:58] use as much time to actually focus on
+[17:01] creating all the different features, but
+[17:03] it actually did a pretty decent job in
+[17:05] creating a pretty cool and artistic view
+[17:07] of this game with the sound effects as
+[17:10] well as the different physics and the
+[17:12] game mechanics has been fully thoroughly
+[17:14] drawn out in code. The sheeps, the mobs,
+[17:17] everything seems to be functioning
+[17:19] perfectly as I had requested. The drop
+[17:22] animation doesn't seem to work, which is
+[17:24] just one small little feature that I
+[17:26] should have refined, but in a single
+[17:27] shot, I did a pretty decent job.
+[17:29] It actually did this quite fast as well
+[17:32] cuz it did this in about 10 minutes,
+[17:34] which is kind of incredible to see that
+[17:36] this model is able to output this level
+[17:38] of detail this quickly. Now, that's one
+[17:40] thing I've noticed about this model. It
+[17:42] does a very quick job in getting these
+[17:44] outputs done. If you are to put it at a
+[17:46] higher reasoning, it will get it done
+[17:48] faster as well as it will spend more
+[17:51] time in getting the overall structure
+[17:53] refined to the best output that you're
+[17:56] looking for.
+[17:58] Now, to give you guys my two cents on
+[18:00] GPT-63 Astra, I think this is genuinely
+[18:04] an impressive upgrade. While the jump in
+[18:06] raw intelligence might not look like a
+[18:08] massive gain on paper, it is definitely
+[18:12] a great improvement with its design
+[18:14] taste, coding, creativity, and
+[18:16] multimodal understanding.
+[18:17] And it is something that I would use for
+[18:19] complex projects over the Fable 5.2,
+[18:22] especially with the new usage as well as
+[18:25] how efficient and fast it is. What
+[18:27] stands out to me is its ability to build
+[18:29] these complex projects end to end with
+[18:31] the new persistent mode from generating
+[18:34] incredibly detailed blender scenes to
+[18:36] developing these interactive games and
+[18:38] beautiful front end designs. It feels
+[18:40] more alive, more capable, and an
+[18:43] all-rounded model that we truly haven't
+[18:45] seen from Open AI in quite some time.
+[18:47] This persistent reasoning mode,
+[18:49] particularly, is going to be a huge step
+[18:50] towards autonomous agents that can
+[18:52] handle hours of complex work with
+[18:55] minimal human intervention.
+[18:56] It's better than Claude Fable 4.2 across
+[18:59] the board in my personal opinion. It
+[19:02] does rank slightly behind it on certain
+[19:04] benchmarks, but for me, I find it to be
+[19:06] better than Fable 5.2.
+[19:08] But also considering its cost efficiency
+[19:11] and faster inference and native audio
+[19:13] and video understanding and the three
+[19:15] times more usage, it makes it a
+[19:18] compelling alternative than any other
+[19:19] model. But that doesn't mean that Open
+[19:21] AI is going to keep this lead because we
+[19:22] have some pretty incredible models
+[19:23] coming fairly soon. We have the new
+[19:24] Krypton model from Gemini as well as the
+[19:25] Opus and Sonic checkpoints, which I
+[19:26] unfortunately believe will be better
+[19:27] than this model as in terms of
+[19:28] performance as well as in terms of
+[19:29] efficiency.
+[19:39] But regardless, Open AI is back and
+[19:42] they're making a comeback, which is the
+[19:43] most important thing, and I truly
+[19:45] believe they will make a greater
+[19:46] comeback later next year. That's about
+[19:49] you guys for today's video. I hope you
+[19:51] enjoyed it and got some sort of value. I
+[19:53] would really, really appreciate it guys,
+[19:55] if you guys can go ahead and just simply
+[19:56] like this video and subscribe as it
+[19:58] truly supports me and allows me to make
+[19:59] videos for you guys on a day-to-day
+[20:01] basis.
+[20:02] But with that thought guys, I hope you
+[20:03] enjoyed today's video. Make sure you go
+[20:04] ahead and take a look at the World of AI
+[20:06] Insider School community as well as our
+[20:08] benchmark tool, the second channel. Make
+[20:11] sure you go ahead and take a look at the
+[20:12] newsletter, join our Discord, follow me
+[20:14] on Twitter, and lastly, make sure you
+[20:15] guys subscribe, turn on notification
+[20:17] bell, like this video, and please take a

@@ -1,0 +1,100 @@
+[11:38] and creating that artistic view that you
+[11:40] had requested. Not just that, this is
+[11:43] the New York City uh painting that we
+[11:46] had requested it to create, and it did a
+[11:48] great job in creating this SVG with the
+[11:50] day and night cycle, the reflections,
+[11:52] the animations, everything has been
+[11:54] intelligently created. Not just that, I
+[11:57] had requested it to create our famous
+[11:59] falcon riding in a bike SVG. This is
+[12:02] something that it did quite well with.
+[12:04] Even the butterfly SVG. This is a pretty
+[12:06] unique design taste that it had actually
+[12:09] implemented with this specific one. Even
+[12:11] the lava lamp. Everything just looks a
+[12:13] lot better than everything that we have
+[12:15] previously seen with the GPT-6.2 Astra.
+[12:18] Now, what's even more impressive about
+[12:20] this reconstruction of London's historic
+[12:23] Crystal Palace is that it was built
+[12:25] using Astra's new persistent reasoning
+[12:28] mode.
+[12:28] This model was simply instructed to
+[12:30] create a photorealistic reconstruction
+[12:32] using any necessary references and
+[12:35] documents that it even found and
+[12:37] analyzed real human footage to recreate
+[12:40] this realistic animation of the
+[12:42] conductor and people waving.
+[12:44] Astra spent around 4 hours building the
+[12:47] entire scene, followed by over 10 hours
+[12:50] rendering individual 4K frames using
+[12:53] Blender's cycles and their actual
+[12:55] rendering engine.
+[12:56] The only human intervention was
+[12:58] requesting a revision of the conductor's
+[13:01] animation. But this is just insane. This
+[13:04] whole demonstration just showcases how
+[13:07] great AI is at long horizon autonomous
+[13:10] work. Obviously, it is only for an
+[13:13] animation, but imagine what you can do
+[13:14] with code migrations, for example. But
+[13:17] not just that, it even used native video
+[13:19] and audio with this specific output,
+[13:21] which is just nuts. If you like this
+[13:24] video and would love to support the
+[13:25] channel, you can consider donating to my
+[13:28] channel through the Super Thanks option
+[13:30] below, or you can consider joining our
+[13:32] private Discord where you can access
+[13:34] multiple subscriptions to different AI
+[13:36] tools for free on a monthly basis, plus
+[13:39] daily AI news and exclusive content,
+[13:41] plus a lot more.
+[13:43] This model absolutely kills it with 3D
+[13:45] design. Just take a look at this short
+[13:47] little film that it had actually
+[13:49] recreated.
+[15:09] >> Now, this is just so funny. Matt Schumer
+[15:11] had essentially used the GPT-6.3 Astra
+[15:14] to create this destruction game, and he
+[15:16] actually created a small little server
+[15:18] to have everyone actually join in, and
+[15:20] it was absolute mayhem. You can see so
+[15:23] many people shooting so many different
+[15:25] things, and it is just insane that
+[15:27] GPT-6.3 Astra created the server as well
+[15:30] as creating this game. And it is
+[15:32] something that it did in a single shot.
+[15:35] This destruction game, the fact that
+[15:37] this model was able to build something
+[15:38] like this from a single prompt and
+[15:40] intelligently show you how the physics
+[15:43] as well as the mechanisms work, and then
+[15:44] fully coding it all out is just nuts.
+[15:49] Now, using the GPT-6.3 Astra on extra
+[15:52] high reasoning, I told it to create this
+[15:54] Call of Duty Zombies clone, and this is
+[15:56] something that it did in a single HTML
+[15:58] file that runs in the browser. Every
+[16:00] texture, every zombie, every gun, and
+[16:03] every sound effect has been generated in
+[16:05] code. This doesn't fully recreate
+[16:08] exactly the same sort of style as COD,
+[16:11] but you can see that it did add in a new
+[16:13] artistic view that kind of resembles
+[16:16] other sorts of games. You're holding
+[16:18] new relay station up against these
+[16:20] different waves of zombies. It is
+[16:23] something that did a great job encoding
+[16:25] out the overall uh dynamic of the game.
+[16:28] It added in a lot of the features like
+[16:30] the perks as well as different sorts of
+[16:32] weapons, animations, sound effects, and
+[16:35] overall it did a pretty decent job in
+[16:37] creating this overall structure for this
+[16:39] game. And it is up there in terms of the
+[16:42] quality that we've seen any other model
+[16:45] actually generating this Call of Duty
+[16:47] Zombies clone as in other models like

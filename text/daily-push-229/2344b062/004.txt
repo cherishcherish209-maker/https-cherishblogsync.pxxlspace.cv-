@@ -1,0 +1,100 @@
+[11:42] actually use these different AI agents
+[11:44] to carry out your work.
+[11:46] Moving over to Qwen, it looks like we
+[11:48] are seeing a new Qwen 4 family model
+[11:50] releasing fairly soon called Qwen 4 Air.
+[11:53] Now, this model was recently spotted in
+[11:56] a new pull request within Qwen's
+[11:57] computer use repository alongside some
+[12:00] preliminary benchmark scores. It
+[12:02] reportedly achieved a score of 80.11
+[12:06] on OPC bench, a benchmark evaluating
+[12:08] computer use capabilities compared to
+[12:10] GPT-6.1 Soul's 84.74
+[12:13] score and DeepSeek version 4.1 flashes
+[12:17] 71.72 score. However, these are
+[12:20] preliminary results across different
+[12:22] numbers of tasks, so it's not a direct
+[12:24] comparison just yet.
+[12:25] And guys, to be honest, it could be the
+[12:27] flash model cuz this could be a codename
+[12:30] that they have for it, but who knows?
+[12:32] Maybe they released a new model as well.
+[12:34] Moving over to Anthropic, it seems like
+[12:36] the previous Sonnet and Opus next
+[12:38] checkpoints are making their way back
+[12:40] into Claude code sessions, provided that
+[12:42] you're lucky enough to get routed to
+[12:44] them.
+[12:45] Leo had mentioned that he was routed to
+[12:46] Sonnet next for roughly two days before
+[12:48] being switched back to Haiku next. Even
+[12:51] with Sonnet selected, he also expressed
+[12:54] frustrations with the inconsistent
+[12:55] performance of Opus 3.5, especially
+[12:58] considering he's paying for the Ultra
+[13:00] subscription. But the results people are
+[13:02] getting with these newer checkpoints
+[13:04] continue to blow me away. In this
+[13:06] particular example, Sonnet 5.6 was
+[13:08] tasked to create an immersive 3D world
+[13:11] from the perspective of a turtle
+[13:12] traveling through different biomes
+[13:14] before ultimately entering a black hole.
+[13:17] Now, before I even showcase this, how do
+[13:19] people even think about these prompts?
+[13:20] It's kind of funny. I just had requested
+[13:23] my Sonnet next checkpoint to create the
+[13:26] Chernobyl uh short film, but these guys
+[13:29] got some crazy ideas and I got to give
+[13:31] it to them cuz it did create an absolute
+[13:33] masterpiece.
+[13:34] It is one prompt that was sent in. It
+[13:37] spent about 114 minutes of generation
+[13:39] time and just $8.95
+[13:43] in costs, which is kind of nuts.
+[13:45] Everything was built entirely using
+[13:46] Three.js. No external assets were used.
+[13:49] So, just watch this clip as to what it
+[13:51] was actually able to create.
+[14:38] [music]
+[14:43] >> If you like this video and would love to
+[14:45] support the channel, you can consider
+[14:47] donating to my channel through the Super
+[14:49] Thanks option below, or you can consider
+[14:51] joining our private Discord where you
+[14:53] can access multiple subscriptions to
+[14:55] different AI tools for free on a monthly
+[14:57] basis, plus daily AI news and exclusive
+[15:00] content, plus a lot more.
+[15:03] I don't know when we're going to get
+[15:04] this checkpoint, but I desperately need
+[15:06] it if these are the results that we're
+[15:08] getting from it. And now that GPT-6.3
+[15:11] Astra is releasing this month, it looks
+[15:13] like Anthropic may also be releasing
+[15:16] something else to compete with it.
+[15:17] I don't know, that's just my
+[15:18] speculation, but it definitely looks
+[15:20] like both of the labs, even actually
+[15:23] Gemini should be releasing a new model
+[15:25] fairly soon. Now, with these
+[15:27] checkpoints, it's kind of also
+[15:28] fascinating how rapidly large language
+[15:31] models are improving generating videos
+[15:33] entirely through code. As I have been
+[15:35] showcasing throughout the past couple of
+[15:37] months, these models, these new
+[15:39] checkpoints are able to actually create
+[15:41] some incredible videos just through
+[15:43] code. I wouldn't be surprised if this is
+[15:45] starting to put competitive pressure
+[15:48] like what Chat is saying on traditional
+[15:49] AI video companies like Higgsfield or
+[15:52] many of the other brands that are out
+[15:53] there, especially on video generation
+[15:55] becoming increasingly cheaper with these
+[15:57] models.
+[15:58] Now, just take a look at this comparison
+[16:00] that Chat had recreated with SeaDance
+[16:02] 2.5 and Claude Opus writing Blender code

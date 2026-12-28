@@ -1,0 +1,100 @@
+[03:54] probe, which is suggesting that this
+[03:55] isn't just simply a GPT OSS or an
+[03:59] inkling model. Now, according to the AI
+[04:01] tracker, it matches the signature of
+[04:03] OpenAI's post GPT 6.1 frontier models.
+[04:06] And the timing is obviously interesting
+[04:08] here because if this stealth model
+[04:10] appeared within Code Arena at 8:08 p.m.
+[04:15] EST on the exact same time OpenAI
+[04:17] accidentally exposed and subsequently
+[04:19] removed references to GPT 6.3 Astra from
+[04:22] its Codex enterprise page. It is
+[04:24] definitely a likelihood that they are
+[04:27] working on a release fairly soon.
+[04:29] Even Polymarket reportedly has a 59%
+[04:32] probability of OpenAI unveiling its next
+[04:35] Astra model today. What's funny about
+[04:38] this entire situation is that OpenAI
+[04:40] received quite a bit of criticism for
+[04:42] the GPT 6.2 Astra.
+[04:44] And if GPT 6.3 Astra does release today,
+[04:48] it would represent one of OpenAI's
+[04:50] fastest frontier model follow-ups ever,
+[04:52] coming just 23 days after its
+[04:54] predecessor.
+[04:55] And this is exactly why I've always told
+[04:58] people to never count out OpenAI. OpenAI
+[05:01] recently showcased some incredibly
+[05:03] promising results from its internal
+[05:05] model trained on simulation and
+[05:07] optimization tasks across fluid
+[05:09] dynamics, structural mechanics, as well
+[05:12] as robotics. When evaluated on unseen
+[05:15] problems involving car drag reduction,
+[05:18] bicycle frame optimization, and robotic
+[05:21] hand design, the internal model's mean
+[05:23] reward nearly doubled from 0.26 to 0.52
+[05:27] as its test time compute increased.
+[05:30] Meanwhile, GPT-6 Astra and GPT-6.2 Astra
+[05:33] remained relatively flat, hovering
+[05:35] between 0.21 and 0.29. Essentially, this
+[05:39] internal model is demonstrating a
+[05:41] significantly greater ability to
+[05:42] translate additional thinking and
+[05:44] computational resources into better
+[05:47] solutions for complex real-world
+[05:49] engineering problems. OpenAI described
+[05:51] this research as unlocking exciting
+[05:53] frontier capabilities for its next
+[05:55] generation of models. Now, I really want
+[05:57] to showcase some of the early previews
+[05:59] that this model was able to actually
+[06:01] generate.
+[06:02] Before we keep going, today's video is
+[06:04] sponsored RunPod, and the timing is
+[06:07] perfect because a lot of you have been
+[06:10] asking how to run Amazon Argo yourself.
+[06:13] Argo has 1.1 trillion parameters, and
+[06:16] even with the 4-bit version, it is over
+[06:19] 600 gigs, so it won't fit on a normal
+[06:22] GPU.
+[06:23] But RunPod just added on-demand NVIDIA
+[06:26] B300s with no reservation and no sales
+[06:29] call. You open RunPod's Argo template,
+[06:33] pick 4 B300s, and hit deploy. In
+[06:36] RunPod's own test, the model took about
+[06:39] 12 minutes to load, and then they
+[06:40] connected a coding agent and had Argo
+[06:43] build a complete one-page website in 4
+[06:46] minutes.
+[06:47] At today's price of $37.16
+[06:50] an hour for 4 B300s, that's about $2.50
+[06:55] for a build itself, or about $10 with
+[06:59] the load time included.
+[07:00] B300s are available on demand right now,
+[07:03] so hit the link in the description below
+[07:05] and deploy Argo on RunPod. Now, this is
+[07:08] kind of funny. Two checkpoints up
+[07:10] against each other. You have the Opus
+[07:12] 5.6 as well as this new GPT 6.3 Astra
+[07:16] checkpoint. Both of these models were
+[07:18] tasked with creating a 3D frost blade, a
+[07:20] 3D object using high reasoning.
+[07:23] Opus generated a blade with 293,000
+[07:26] triangles using just 94 KB of code with
+[07:30] procedural carving every rune. And then
+[07:32] you have Astra, which generated a
+[07:34] massive 5 million polygon asset, which
+[07:37] is weighing about 157 megabytes. Two
+[07:40] completely different approaches to the
+[07:42] same task.
+[07:43] One was prioritizing procedural
+[07:45] efficiency, and the other one was
+[07:47] prioritizing the actual quality and the
+[07:49] visual depth of this blade. Now, this is
+[07:52] pretty cool. This is a 12-second snippet
+[07:55] where it was requested to create this
+[07:57] dragon scene, and it's just insane that
+[07:59] this is all being done purely through
+[08:02] code, cuz the fact that we're having
