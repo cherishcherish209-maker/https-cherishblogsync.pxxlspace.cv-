@@ -1,0 +1,71 @@
+[03:38] It converts the concentrated column load
+[03:40] into a widely distributed bearing
+[03:42] pressure that the soil can safely
+[03:44] support. But if the surface soil is
+[03:47] loose or weak, a wide pad will just
+[03:49] sink.
+[03:50] In those conditions, the load has to
+[03:52] bypass the weak layer entirely using
+[03:55] deep foundations such as piles. This
+[03:58] diagram shows two deep foundation
+[04:00] mechanics.
+[04:01] An end bearing pile transfers load by
+[04:03] resting its tip directly on rock. A
+[04:06] friction pile never touches rock.
+[04:08] Instead, its holding capacity develops
+[04:10] along the sides.
+[04:12] The physical bond between the concrete
+[04:14] shaft and the ground grips the pile,
+[04:16] resisting downward force. Adding depth
+[04:19] to a foundation doesn't automatically
+[04:21] add strength. A foundation only works if
+[04:23] its specific transfer mechanism, whether
+[04:26] that is bearing pressure, tip
+[04:28] resistance, or shaft friction, perfectly
+[04:30] matches the local geology.
+[04:32] A perfectly engineered load path can be
+[04:35] destroyed in an afternoon on site. If a
+[04:38] plumber cuts through a concrete beam to
+[04:39] route a pipe, they physically sever the
+[04:41] shear transfer required to move the load
+[04:44] to the column.
+[04:45] Architectural alterations are just as
+[04:47] dangerous. Look at this floating column
+[04:49] in the wireframe. Instead of continuing
+[04:51] all the way to the foundation, the
+[04:53] vertical column stops short and rests
+[04:55] entirely on a horizontal beam.
+[04:57] Mechanically, this floating column takes
+[04:59] a massive accumulated axial load and
+[05:02] slams it into the center of a flexural
+[05:04] member as a point load. The beam is
+[05:06] forced into extreme bending and nodal
+[05:08] displacement it cannot handle.
+[05:10] Altering the structural path on site
+[05:12] doesn't make the loads go away. It
+[05:14] violently redirects hundreds of
+[05:16] kilonewtons of force into members that
+[05:18] have zero engineered capacity to carry
+[05:20] them.
+[05:20] When a frame is built correctly, the
+[05:23] energy flows through it in a single
+[05:25] uninterrupted motion. The weight hits
+[05:28] the roof slab, translates out to the
+[05:30] perimeter beams, drops straight down the
+[05:32] columns, spreads out through the
+[05:34] footings, and fades safely into the
+[05:36] ground grid.
+[05:37] To make that journey, the weight
+[05:39] undergoes four distinct mathematical
+[05:41] conversions. An area load is squeezed
+[05:44] into a line load, concentrated into a
+[05:46] point load, pushed downward as axial
+[05:49] compression, and finally released as
+[05:51] bearing pressure.
+[05:53] Every calculation for the thickness of
+[05:54] steel and concrete serves a single
+[05:57] purpose, maintaining an unbreakable
+[05:59] chain of custody for every ounce of
+[06:01] weight a building carries.
+[06:04] >> [music]
+[06:10] [music]

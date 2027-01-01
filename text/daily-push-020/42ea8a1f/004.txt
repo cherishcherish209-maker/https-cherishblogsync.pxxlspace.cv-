@@ -1,0 +1,100 @@
+[10:48] It's a pretty irresistible offer. And
+[10:50] this is a dashboard example of what it
+[10:53] could potentially look like. So this
+[10:55] Grockbot is going to do all of this for
+[10:57] you, right? And build all of this out.
+[10:59] And the offer is really simple. Free
+[11:01] dead quote audit to monthly retainer. So
+[11:04] how much money is sitting on the table
+[11:05] right now? You get the Grockbot to go
+[11:07] in, audit everything, put it in a nice
+[11:10] dashboard and show you there's 47 grand
+[11:13] on the table here.
+[11:14] Uh I'll go and bring in all that money
+[11:16] for you, just give me 10%, fair? Who's
+[11:18] going to say no to that? You charge them
+[11:20] $500 a month or you do the performance.
+[11:23] I would suggest performance.
+[11:24] Uh roofers, HVAC, fence crews sending,
+[11:27] you know, 20 plus quotes a month. These
+[11:29] guys put out quotes dozens a day
+[11:32] sometimes for for the decent ones. And
+[11:34] so you can find them on Google Maps, you
+[11:36] can cold call them, you can go door
+[11:38] knocking, you can send cold emails, you
+[11:40] can send them loom videos. The best way
+[11:42] is to to call them, I found. But you
+[11:45] basically ask for a 90-day CSV, no
+[11:49] passwords. You clean and rank it by
+[11:51] dollar amount, and this is what the
+[11:53] Grockbot will do. And then you draft all
+[11:55] of the follow-up sequences and then the
+[11:57] Grockbot will just send out everything
+[11:59] automatically to the right people. It'll
+[12:01] personalize them based on the quotes and
+[12:03] the job and the time of the year and
+[12:05] wherever they're located. Everything
+[12:07] will look super personalized. And then
+[12:09] the owner approves and bills everybody.
+[12:12] It's another winner here because it's
+[12:15] very easy to start. You don't need
+[12:17] access to the website, they just need to
+[12:18] send you a list of leads. It requires
+[12:21] zero dollars, just Google Sheets and
+[12:23] Grokbot.
+[12:24] So your $30 a month Grokbot subscription
+[12:27] uh and then Google Sheets. And then and
+[12:29] actually Grokbot's having a um a deal at
+[12:32] the moment. If you know somebody, which
+[12:34] is another reason that you should join
+[12:36] uh the Dopamine Digital School group
+[12:38] because [gasps] uh I'm going to put out
+[12:40] a post uh currently. By the way, we
+[12:43] having a a giveaway here that I'm going
+[12:44] to pick out uh later today. So Grokbot's
+[12:47] having a uh special right now where
+[12:49] they're giving away two weeks free, I
+[12:51] believe, if somebody refers you. So I'm
+[12:53] going to put a post here and everyone's
+[12:54] going to put their referral codes and
+[12:56] you can go and get two weeks for free in
+[12:58] Grokbot inside the Dopamine Digital
+[13:00] group. There's 21,000 members here,
+[13:02] guys. Like these are all real human
+[13:04] beings and the reason is that I do this
+[13:06] every day. I drop exclusive stuff. The
+[13:08] classroom is full of juicy, juicy
+[13:11] goodness. This is all the free stuff, by
+[13:13] the way. This is not even the paid stuff
+[13:14] I'm showing you. So imagine how good the
+[13:16] paid stuff is. All right, so the quote
+[13:18] recovery Grokbot is going to be in the
+[13:20] premium group, the first link. And then
+[13:23] this entire prompt that I'm going to
+[13:24] leave for you is going to be in the
+[13:26] first link that's going to be in the
+[13:27] Dopamine Digital School group. So go
+[13:30] check that out if you want to duplicate
+[13:32] that. Number four is a same day trade
+[13:35] estimator. So an owner is only is
+[13:38] usually the only person who knows how to
+[13:39] price jobs. So quotes can take days. If
+[13:43] you load their pricing rules into
+[13:44] Grokbot, so a job photo comes in and it
+[13:47] becomes a branded same day quote. Now
+[13:50] people are charging like an install of
+[13:52] 2K to do all of the training. You could
+[13:54] do that for free, which is going to be
+[13:56] much more compelling and then a simple
+[13:58] $500 a month to keep it going. But if
+[14:01] you can do quoting and estimating, so
+[14:03] getting pricing knowledge out of the
+[14:05] owner's head, so drawings and specs turn
+[14:08] into accurate accurate quotes the same
+[14:10] day, that is really compelling and
+[14:12] valuable to an owner and they will pay
+[14:14] $500 a all day for that. So it could
+[14:17] look something like this. Um the person
+[14:21] sends in a picture of what they need
+[14:23] done, right? And it feeds it through a
+[14:25] bunch of different rules that you've set

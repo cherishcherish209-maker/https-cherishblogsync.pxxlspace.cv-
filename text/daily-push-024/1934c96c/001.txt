@@ -1,0 +1,100 @@
+【来源：官方自动字幕（cdQdWtvVfN8.en-orig.json3），第1次尝试成功】
+[00:02] [music]
+[00:05] >> Capture the weight of everything inside
+[00:07] and on top of it, and deliver that
+[00:09] weight safely into the ground. That
+[00:11] weight moves through the structure along
+[00:13] specific routes. Gravity loads pull
+[00:16] straight down from the roof to the soil,
+[00:18] but lateral forces, like wind, follow a
+[00:21] different path, hitting the side of the
+[00:23] building, pushing through the floor
+[00:25] plates, and traveling down the coarse
+[00:27] shear walls.
+[00:28] In both cases, the structure behaves
+[00:30] like a continuous chain. If you break a
+[00:33] single link, the load doesn't disappear.
+[00:35] It simply finds another route, usually
+[00:37] transferring into structural elements
+[00:39] that were never designed to hold it.
+[00:41] To know if a building will stand, you
+[00:43] cannot just verify the strength of one
+[00:45] isolated beam or column. You have to map
+[00:48] and protect the integrity of the entire
+[00:50] continuous route.
+[00:52] The floor slab is the first point of
+[00:54] contact. It absorbs the dead weight of
+[00:56] finishes and the live weight of people
+[00:58] and furniture, receiving these forces as
+[01:01] a broad area load measured in
+[01:03] kilonewtons per square meter.
+[01:05] How the slab transfers this load depends
+[01:07] on its geometry. The ratio between its
+[01:10] long span and short span determines how
+[01:12] it bends. If the dimensions force it to
+[01:14] bend in two directions, we call it a
+[01:16] two-way slab.
+[01:18] Notice these 45 degree yield lines
+[01:20] forming on the screen. They physically
+[01:23] divide the slab's surface, carving that
+[01:25] uniform area load into specific
+[01:27] triangular and trapezoidal sections.
+[01:30] As the slab bends, those geometric
+[01:32] sections press outward. They convert the
+[01:35] broad area load into a highly
+[01:37] concentrated line load resting directly
+[01:39] along the adjacent perimeter beams.
+[01:42] The beam now takes over. It takes this
+[01:44] incoming line load, adds it to the heavy
+[01:47] dead weight of its own concrete, and
+[01:49] bends under the combined flexure.
+[01:51] Watch how the load vectors flow along
+[01:53] this beam. The bending action forces all
+[01:56] that collected weight away from the
+[01:58] center and to the
+[01:59] ends, transferring it downward as shear
+[02:02] reactions directly into the column
+[02:04] joints. Through this process, the slabs
+[02:06] and beams act as a massive funneling
+[02:08] system.
+[02:09] They successfully translate a wide
+[02:11] distributed surface weight into highly
+[02:13] concentrated vertical transfer points.
+[02:16] The columns catch those concentrated
+[02:18] shear point loads from the ends of the
+[02:19] beams.
+[02:20] Their mechanical job is to push that
+[02:22] weight straight down toward the earth as
+[02:24] axial compression. Look at the load
+[02:26] tally on this interior column. A roof
+[02:29] column only has to hold the roof, but as
+[02:31] the load pulses downward, each floor
+[02:34] adds a new set of beam reactions.
+[02:36] By the time you reach the ground floor,
+[02:38] that bottom column is carrying the
+[02:39] cumulative sum of every level above it.
+[02:43] Let's apply this to the foundation size.
+[02:45] If that ground floor column delivers a
+[02:47] total accumulated base load of 660 kN
+[02:51] and the soil has a safe bearing capacity
+[02:54] of 200 kN per square meter, how much
+[02:56] footprint do you need?
+[02:58] You divide the total load by the bearing
+[03:00] capacity. 660 divided by 200 gives us a
+[03:03] required foundation footprint of 3.3
+[03:06] square meters. This arithmetic of
+[03:08] cumulative loading governs our
+[03:10] structural sizing.
+[03:11] >> [gasps]
+[03:11] >> It is exactly why ground floor columns
+[03:14] and footings must be dimensionally
+[03:15] larger than the framing at the top of
+[03:17] the building. The foundation sits at the
+[03:20] very end of the load path.
+[03:22] Its sole purpose is to receive that
+[03:24] massive concentrated axial load from the
+[03:26] column and spread it out so it matches
+[03:29] the bearing capacity of the earth. In a
+[03:31] shallow spread footing, like the ones in
+[03:33] this excavation pit, the wide concrete
+[03:36] pad acts like a snowshoe.

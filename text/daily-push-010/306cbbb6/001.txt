@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 07:01:58 CST｜转写成功 2027-01-01 07:07:37 CST】
+【来源：官方自动字幕（dzY3VmpP8kc.en-orig.json3），第1次尝试成功】
+[00:00] This page did not exist a few minutes
+[00:02] ago. A small cafe could use it today.
+[00:05] Sell two of these at $50 each and you
+[00:08] have your first $100.
+[00:11] I'll show you the whole job. What to
+[00:14] sell, how to build it, what to write to
+[00:17] the owner, and what to do when they say,
+[00:20] can you change this?
+[00:28] Welcome to Nomads TV. First, the honest
+[00:31] part. Plot does not pay you. People pay
+[00:34] you when you solve a problem for them.
+[00:37] So I can't promise you $100 and nobody
+[00:40] else can either. What I can give you is
+[00:42] one small plan that you can start today
+[00:45] without writing any code. Here is the
+[00:47] math. You don't need a thousand
+[00:49] customers. You need two people who pay
+[00:52] $50 or four who pay 25.
+[00:55] That's the whole target. It's small on
+[00:57] purpose because the first sale is the
+[01:00] hardest one. So what do you sell? Most
+[01:03] beginners say, I do AI.
+[01:05] Nobody wakes up wanting to buy that.
+[01:08] Others say, I make websites. That's
+[01:10] better, but it sounds big, slow and
+[01:13] expensive. Try this instead. Your menu
+[01:16] on every phone with one tap to call you.
+[01:19] A cafe owner understands that in 3
+[01:21] seconds. It's one page. It has the menu,
+[01:24] the opening hours, the address and a
+[01:26] button. The same idea works for a
+[01:29] barber, a car wash, a tailor or a
+[01:31] cleaning service.
+[01:32] My first tip, pick one type of business
+[01:35] and stick with it. Your second page will
+[01:37] be much easier because you already know
+[01:39] the questions. Now, who needs this page?
+[01:43] Open the map on your phone and look at
+[01:45] businesses near you. You're looking for
+[01:47] four signs. One, people leave good
+[01:50] reviews, so the business is alive. Two,
+[01:53] there is no website or the link is
+[01:55] broken.
+[01:56] Three, the menu is only a blurry photo.
+[01:59] Four, there's a phone number so you can
+[02:02] reach the owner. Write down 10 names,
+[02:05] not a hundred. 10 that you really looked
+[02:07] at. If you can walk to them, even
+[02:09] better, because a face is harder to
+[02:12] ignore than a message.
+[02:13] For this video, I use a cafe that I made
+[02:16] up called Marigold Corner. I don't want
+[02:20] to put a real owner on the internet
+[02:22] without asking. Let's do the job. The
+[02:24] mistake here is to type, make me a
+[02:26] website. You'll get something pretty and
+[02:29] empty. So first, I let Claude interview
+[02:32] me. I ask for the eight most important
+[02:34] questions for the owner. Short enough
+[02:37] for a 5 minute phone call.
+[02:42] Look at that.
+[02:43] What should visitors do? What are the
+[02:45] opening hours? Which items and at what
+[02:48] prices? My favorite is number five. What
+[02:51] do regulars love about the place?
+[02:53] Because the answer often becomes the
+[02:55] headline. Send these to the owner or
+[02:58] read them out on the phone. Now you
+[03:00] sound prepared because you are.
+[03:04] Here are the answers from my made up
+[03:05] cafe. The name, the address, the hours,
+[03:08] and nine things on the menu with prices.
+[03:11] Then I add the rules that matter.
+[03:13] Easy to read on a small phone, a large
+[03:16] button to call, and use only the facts I
+[03:19] gave you. If something is missing, write
+[03:22] missing. That last part is important.
+[03:25] Without it, a pitch like this can end up
+[03:27] with fake reviews or a fake award, and
+[03:30] your customer would be the one in
+[03:32] trouble. I press enter and Claude writes
+[03:35] the page.
+[03:36] You can see the real time on this claim.
+[03:45] 48 seconds. There's the name, the menu,
+[03:48] and a big button to call.
+[03:52] Now look at the bottom.
+[03:54] Missing city, missing holiday hours. I
+[03:57] forgot to give those answers and Claude
+[04:00] did not invent them. It tells what to
+[04:03] ask. That is exactly what you want when
+[04:06] somebody else's business is on the page.
+[04:10] Most people would send it now. Don't.
+[04:12] This next step is the difference between
+[04:15] a hobby and something people pay for. I
+[04:17] give the missing answers. Then I write,
+[04:20] now be a hungry customer with an old
+[04:23] phone in a hurry in bright sunlight.
+[04:26] Tell me the five things that would annoy

@@ -1,0 +1,100 @@
+[14:27] and you've sat down with the owner and
+[14:29] built into this Grockbot. And then it
+[14:31] says, this is how much it's going to be
+[14:33] and then they send the quote out. And
+[14:34] then your follow-up Grockbot will, which
+[14:37] you can upsell by the way, which is like
+[14:39] I try to keep these all in a similar
+[14:41] category so you could go you could go in
+[14:43] with one Grockbot and then upsell all
+[14:45] the other services and all of a sudden
+[14:47] you've got one person who was a free
+[14:50] trial or a free client and now they're
+[14:52] paying you three, four, $5,000 a month
+[14:54] because you're bringing them an extra
+[14:56] 50, 60k in revenue. It's a no-brainer.
+[14:58] So you offer a free 60-second sample
+[15:00] quote, retainer for fencing, contract,
+[15:03] roofing contractors. You just have one
+[15:05] 45-minute phone call. If you want to
+[15:09] just have Grockbot join the call and
+[15:11] take down all the transcript of the
+[15:13] notes, then you can do that as well. And
+[15:15] in fact, I gave away, where is it? I
+[15:18] think it's this one. I [gasps] gave away
+[15:21] one of my custom Grockbots. So I give
+[15:23] away 27 different Grockbots here and
+[15:25] then here I give away my note taker,
+[15:28] which I have built from scratch, by the
+[15:30] way.
+[15:31] So you can literally just go here, add
+[15:33] to Grockbot. Everything is in this
+[15:35] group, guys. If you're not in here, what
+[15:36] on earth are you doing? You are you are
+[15:38] missing out big, big time. So fences,
+[15:42] concrete, flooring, HVAC, anything that
+[15:45] takes several days and it's a little bit
+[15:47] complex to quote, you can use this
+[15:50] Grockbot here.
+[15:51] So you have a call with the owner and
+[15:54] you get the Heathcliff note taker here
+[15:57] to join that call so it takes all the
+[15:59] notes and it understands their business
+[16:00] better than you do.
+[16:02] And then you put all of those pricing
+[16:04] rules into a sheet, you build the
+[16:06] estimator bot or you just use the plug
+[16:08] and play one that I've created. [gasps]
+[16:10] Um and then you host a branded quote UI
+[16:13] on Vercel. It's all free. And then the
+[16:15] owner checks and sends everything and
+[16:17] they just send out a stripe link. It's
+[16:18] pretty beautiful. So, it's not as
+[16:20] compelling as the other ones cuz there's
+[16:22] a little bit of a complexity. You have
+[16:25] to codify the owner's pricing math and
+[16:27] there may be a bit of pushback, but it
+[16:30] requires
+[16:31] Grokbot, Google Sheets and Vercel. You
+[16:33] can do all of that for free. This is 30
+[16:35] bucks, but you can get it two weeks free
+[16:37] in the Dopamine [gasps] Digital group.
+[16:38] I'm going to post that later. Uh you can
+[16:40] make a lot of money here though. If you
+[16:42] take all of this pain uh and suffering
+[16:45] out of the owner's brain, it's going to
+[16:47] make you a lot of money. Now, it's not
+[16:49] going to make you a lot of money really
+[16:51] fast, but it certainly has a uh
+[16:53] long-term potential. Is it as good as
+[16:55] the other ones? Potentially not, but
+[16:57] this is maybe something I would sell as
+[16:59] the third or fourth thing in the series
+[17:01] of upsells here.
+[17:03] So, you can either get the estimator
+[17:05] Grokbot in the first link or I'm going
+[17:07] to leave this prompt in the free group
+[17:10] in the second link. And finally, the
+[17:12] founder ghostwriter. So, founders want a
+[17:15] personal brand and I think in 2027, the
+[17:18] most valuable thing that you can have is
+[17:20] a personal brand and I don't think it's
+[17:22] that difficult to convince anybody. If
+[17:24] you're a roofer, a contractor, a
+[17:26] builder, whatever you do, if you sell
+[17:28] anything to other human beings in this
+[17:31] world, you need to have some kind of
+[17:33] personal brand. Otherwise, why will
+[17:34] people trust you?
+[17:35] AI is sloppifying everything, right? And
+[17:39] everything is being outsourced to
+[17:41] overseas. People want to do business
+[17:42] with people and they want to trust you.
+[17:44] And so, personal branding is so
+[17:46] important and you need to create content
+[17:48] for that personal brand. So, this bot is
+[17:50] going to help uh create that content and
+[17:53] post it on LinkedIn X for people who
+[17:56] have zero time. So, you just feed
+[17:57] Grokbot podcasts, calls, whatever they
+[18:00] have, and it's going to edit everything

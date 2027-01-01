@@ -1,0 +1,100 @@
+【来源：官方自动字幕（-4zsjyRtaiA.en-orig.json3），第1次尝试成功】
+[00:00] Indian courts [music] are deploying
+[00:02] artificial intelligence to clear over 50
+[00:04] million pending cases. [music]
+[00:06] Plus, Google restricts autonomous agents
+[00:09] on ad manager and deep [music] mind
+[00:10] explains why human jobs remain secure.
+[00:13] This is morning briefing on daily token
+[00:15] AI updates.
+[00:17] Indian courts are turning to advanced
+[00:19] artificial [music] intelligence tools to
+[00:21] tackle an overwhelming backlog of more
+[00:24] than 50 million [music] pending legal
+[00:26] cases. System developers created
+[00:28] targeted applications [music] like
+[00:29] Adelat AI and YAI AI to help presiding
+[00:33] judges process [music]
+[00:34] complex documentation faster and manage
+[00:37] administrative schedules. Court
+[00:39] administrators hope these automated
+[00:41] legal assistants will unclog severely
+[00:43] burdened judicial [music] dockets across
+[00:45] India allowing legal teams to review
+[00:48] evidence and deliver quicker decisions.
+[00:50] Our read high volume public judicial
+[00:52] systems are emerging as crucial
+[00:54] realworld [music] testing environments,
+[00:56] proving whether specialized software can
+[00:59] safely accelerate complex [music]
+[01:01] bureaucratic workflows without
+[01:02] sacrificing accuracy.
+[01:05] Google announced that autonomous AI
+[01:07] agents will [music] need explicit
+[01:09] permission to access its ad manager
+[01:11] platform starting in January 2027.
+[01:14] Google Ads already [music] enforces
+[01:16] comparable operating restrictions,
+[01:18] though Google clarified that the update
+[01:20] does not represent a [music] complete
+[01:22] blanket ban. The rule prevents
+[01:24] unauthorized digital agents from
+[01:26] autonomously buying or managing major
+[01:29] commercial advertising placements
+[01:31] [music] without manual corporate
+[01:32] oversight. The bigger picture, major
+[01:35] platforms are establishing strict
+[01:36] [music] boundaries to prevent autonomous
+[01:39] software from spending corporate media
+[01:40] budgets without verified authentication.
+[01:43] Coming up, new theoretical research from
+[01:46] Google DeepMind [music] reveals why
+[01:47] human teamwork is keeping your job
+[01:49] secure for now.
+[01:52] Google DeepMind researchers published a
+[01:54] theoretical model showing that
+[01:55] artificial intelligence [music] has
+[01:57] failed to uphand the global economy
+[01:59] because individual models remain
+[02:01] terrible at working [music] together.
+[02:03] While state-of-the-art systems excel at
+[02:05] standalone individual [music] tasks,
+[02:07] they struggle with complex group
+[02:09] coordination, leaving human workers with
+[02:11] a major operational advantage. [music]
+[02:13] The researchers call this human edge
+[02:16] mosaic intelligence, which represents
+[02:18] the unique ability of human teams
+[02:20] [music] to combine diverse skills and
+[02:22] solve multifaceted organizational
+[02:24] challenges. [music] Here is what most
+[02:27] coverage misses. Benchmarks evaluating
+[02:29] single models fail to capture workplace
+[02:32] reality, where economic value depends
+[02:34] far more on team collaboration than
+[02:36] isolated problem solving.
+[02:39] Google DeepMind [music] is deploying
+[02:41] specialized cryp analysis safeguards to
+[02:43] prevent its latest Gemini models, Carbon
+[02:46] and Neon, from being used to break
+[02:48] common digital encryption.
+[02:50] >> [music]
+[02:50] >> The company updated its safety policies
+[02:52] after internal findings indicated that
+[02:54] advanced artificial intelligence
+[02:56] reasoning increases the vulnerability of
+[02:59] [music] traditional cryptographic
+[03:00] systems to malicious cyber attacks. The
+[03:03] security update comes [music] as
+[03:05] government agencies like the National
+[03:06] Security Agency and SISA urge
+[03:09] organizations to accelerate their
+[03:11] transition [music] toward quantum
+[03:13] resistant encryption standards. I read,
+[03:16] "Frontier AI developers are recognizing
+[03:18] that highlevel reasoning capabilities
+[03:20] create immediate [music] cyber security
+[03:22] risks, forcing preemptive restrictions
+[03:25] on public model capabilities before
+[03:27] protocols break down.
+[03:29] An extensive analysis of 1.4 million

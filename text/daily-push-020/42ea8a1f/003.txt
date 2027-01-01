@@ -1,0 +1,100 @@
+[07:21] fan of performance models, but you can
+[07:23] see that Corey is saying that the AI
+[07:25] concierge is fantastic. Keith here is
+[07:28] suggesting that you can charge uh $1,500
+[07:30] a month, which I believe is what he
+[07:32] charges.
+[07:32] This is kind of what it looks like,
+[07:34] right? So on their website, you can
+[07:36] install this. Grok can do this very
+[07:38] quickly. So you don't have to change
+[07:40] their whole entire website. You
+[07:41] basically just drop
+[07:43] drop this little chatbot here. And all
+[07:45] of a sudden, now you have people
+[07:47] replying to you have Grokbot replying to
+[07:50] potential leads. So an easy 400 to
+[07:52] $1,500 a month.
+[07:54] Uh you offer a free live demo to
+[07:56] retainer for local trades, roofers,
+[07:58] clinics, static websites and no instant
+[08:01] quote helper. Again, these guys are
+[08:03] pretty backwards with a lot of their
+[08:04] tech, so this shouldn't be that
+[08:06] difficult.
+[08:07] This is going to take you 30 minutes in
+[08:08] Grogbot using Grogbot and something
+[08:10] called Vercel. Each client is going to
+[08:12] take you just a couple of hours really
+[08:14] to fulfill and you should be closing at
+[08:17] 30%.
+[08:17] So if you can get enough people on the
+[08:19] phone, you'll close one in three. Now,
+[08:22] roofers, med spas, dealers, clinics with
+[08:24] dead contact forms, those are all
+[08:27] fantastic.
+[08:28] So you scrape the site, you build the
+[08:29] widget with this Grogbot, you deploy the
+[08:32] live preview and then you pitch and then
+[08:33] you embed just like a little line of
+[08:36] code into their website so you don't
+[08:37] have to rebuild nothing.
+[08:39] And uh this is going to bring you a lot
+[08:42] of money. It's going to be uh relatively
+[08:45] easy to start. It might be slightly more
+[08:47] difficult than the previous one because
+[08:48] it requires you to actually like get
+[08:50] them to install a piece of code or give
+[08:52] them or get them to give you access to
+[08:55] the website.
+[08:57] Uh and then it's fantastic long-term
+[08:59] potential here because you can basically
+[09:01] own that little chatbot. So I've built a
+[09:03] concierge Grogbot that I'm going to
+[09:05] leave inside the AI System Society. But
+[09:08] if you want to do this for free, here is
+[09:10] the prompt that basically I have reverse
+[09:12] engineered the No, it's not going to be
+[09:14] exactly the same, all right? But it's
+[09:15] going to be really, really, really
+[09:17] close. And so I want to give you guys it
+[09:19] for free. You just need to change the uh
+[09:21] orange stuff around to be specific to
+[09:25] the business and the person that you are
+[09:27] serving here. All right, but number
+[09:28] three is unanswered quote follow-up. So
+[09:32] there [gasps] is so, so, so much
+[09:34] opportunity in contractors sending
+[09:37] quotes and then just going quiet. They
+[09:39] don't know how to sell, they don't know
+[09:40] how to market, they don't know how to do
+[09:41] any tech stuff. They just know how to do
+[09:44] their their their trade. They know how
+[09:46] to be a great plumber, they know how to
+[09:47] be a great technician, they know they
+[09:49] know how to be a great builder or a
+[09:52] bricklayer or whatever, but they can't
+[09:54] do all the other admin stuff or they're
+[09:56] pretty terrible at it usually.
+[09:58] A lot of the time all it takes is a
+[10:00] Grogbot sitting in the back end to go,
+[10:03] hey, do you want that thing after day
+[10:05] two? Hey, do you want that thing after
+[10:07] day seven? And then follow up for 21
+[10:09] days and all of a sudden you have an
+[10:11] avalanche more of of money. And if you
+[10:14] really want to get creative with it, you
+[10:16] can just charge on commission or
+[10:18] performance. So you can say, I'll
+[10:20] install all of that, just give me a
+[10:22] piece of all the jobs that come in
+[10:24] directly from my bot's outreach and
+[10:27] follow up. So that's what I suggested
+[10:28] here. 10% of recovered jobs, which is a
+[10:31] lot of money. So this guy here is saying
+[10:34] the same same thing, right? Stop selling
+[10:36] AI, sell found money. You have 25 quotes
+[10:40] nobody followed up on. That's $50,000.
+[10:42] You want me to chase them for you? I'll
+[10:44] do it all for you. Just give me a a
+[10:46] percentage of the money that I bring in.
