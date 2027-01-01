@@ -1,0 +1,9 @@
+S1: What happens when you ask ChatGPT why your phone is so slow? I tried this and it found out that my phone was
+S1: secretly slowing itself down on purpose. So first you're going to want to mirror your iPhone to your computer.
+S1: Just click iPhone Mirroring in your dock, type in your phone's passcode, and now your whole phone shows up right on your screen.
+S1: Then you're going to open up ChatGPT on your Mac and click the new Skydive button at the bottom left.
+S1: Say, go on my iPhone and find out exactly what's slowing it down and fix it. Skydive is then going to follow your instructions
+S1: and actually go and click around your phone for you while you do absolutely nothing. And mine found five apps running in the background all day that I wasn't even using.
+S1: And now here's the trick. You want to say, now go check my battery and tell me if my phone is slowing itself down. Skydive then told me that my phone was actually slowing itself down on purpose so it didn't randomly shut off.
+S1: And that was because my battery health was down to 79%. So instead of spending thousands of dollars on a new phone, I just needed a new battery.
+S1: So if you want the exact prompts that I used for this, just drop phone in the comments and I'll shoot them all over to you.

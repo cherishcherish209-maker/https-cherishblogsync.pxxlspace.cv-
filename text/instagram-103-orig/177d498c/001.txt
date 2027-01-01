@@ -1,0 +1,9 @@
+S1: You can now have Claude hack into your Wi-Fi and find every single device that's connected to it.
+S1: I tried this myself and it literally found two random devices using my network.
+S1: Here's exactly how to do it in the next 30 seconds.
+S1: First you want to come over to Claude, choose code, then say log into my router and show me every device connected to my Wi-Fi right now.
+S1: It's then going to ask you for a router password which is usually the sticker on the back. Claude is then going to pull every single device on your network, your phones, your TV, your speakers.
+S1: Now here's the trick. You want to say tell me what each one of these devices actually is and flag anything you can't identify. Claude is then going to match up every device it knows is yours and on mine it actually flagged two that I had no idea who they belong to but they were connected to my network.
+S1: Here's the bonus to actually protect yourself. You want to say block anything I confirm isn't mine and secure my network for good so no one can hack into it.
+S1: Claude worked for three minutes and locked down your network.
+S1: If you want my free setup guide for this, just follow me and drop Wi-Fi in the comments and I'll send it over to you.

@@ -1,0 +1,6 @@
+S1: This is crazy. So ChatGPT can now tell you exactly where any photo was taken.
+S1: So you can now literally upload any photo like an old vacation picture, family photo, and it'll find the exact spot in the world where it was taken.
+S1: Just come over to ChatGPT, upload the photo, make sure Ultra is turned on, and then say, tell me exactly where this was taken. Use every single clue in the picture and then tell me how you figured it out.
+S1: ChatGPT isn't going to analyze the entire photo and look for the buildings, plants, signs, shadows, and walk you through how it narrowed it down.
+S1: And I tested this on a photo from my travels and it literally found the exact street.
+S1: So if you want to do this yourself and want the full prompt, just follow me and drop detective in the comments and I'll shoot it over to you.

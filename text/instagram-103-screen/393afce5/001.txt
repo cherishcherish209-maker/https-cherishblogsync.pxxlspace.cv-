@@ -1,0 +1,39 @@
+Claude can now hack into your Wi-Fi 🤯
+2 devices I can't identify
+Unknown device
+android-7f3c2a91 · 192.168.1.57
+Connected
+Unknown device
+ESP_8D41C2 · 192.168.1.63
+Connected
+Here's exactly how 👇
+Hey there, Maverick
+How can I help you today?
+Found your router (NETGEAR Nighthawk).
+To log in, I need your router password.
+It's usually printed on the sticker on the back of the router.
+Every device on your Wi-Fi right now:
+Maverick's iPhone Apple
+Work iPhone Apple
+Living Room TV Android TV
+Sonos Beam Sonos
+Echo Dot Amazon
+MacBook Pro Apple
+iPad Apple
+Ring Doorbell Ring
+Nest Thermostat Google
+PS5 Sony
+Here's the trick 👉
+12 of them are yours:
+Maverick's iPhone Apple ✓ Yours
+...
+⚠ 2 devices I can't identify
+Neither matches anything you own, but both are connected to your Wi-Fi right now. Want me to block them?
+Bonus prompt 👀
+Done. Your network is locked down.
+Blocked the 2 unknown devices
+New Wi-Fi password with WPA3
+Changed your router password
+Turned off WPS and remote access
+Updated the router's firmware
+Follow and comment "Wi-Fi" and I'll DM you
