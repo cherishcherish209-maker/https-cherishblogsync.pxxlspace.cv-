@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>【免重装免DFU】macOS更新进度条闪退回退/提示空间不足？外置硬盘双系统坑惨MacBook Pro：单机清理iSCPreboot(disk0s1)隐藏引导分区98%爆满实录！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>【免重装免DFU】macOS更新进度条闪退回退/提示空间不足？外置硬盘双系统坑惨MacBook Pro：单机清理iSCPreboot(disk0s1)隐藏引导分区98%爆满实录！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-30</span><span>追踪视频·有什么好玩playfulsoul</span></div>
+<div class="player-facade"><img src="https://i.ytimg.com/vi/OMmRuptSSu8/hqdefault.jpg" loading="lazy" alt=""><button type="button" class="play-btn" data-vid="OMmRuptSSu8" aria-label="播放视频">▶</button></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=OMmRuptSSu8" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>作者分享 MacBook Pro 长期无法升级 macOS 的排查：无论在线更新还是完整安装包，重启进苹果 Logo 界面后进度条快速闪过、提示空间不足并回退到原版本（26.3.x），直到本地跑 ComfyUI 的模型依赖 macOS 27 以上才彻底解决、升到 27.4 Beta。祸根是换机时把前一台 Mac mini 的系统装在外置硬盘、长期双系统使用且外置系统自动更新失败。核心原因是 ISC 启动引导器空间不足：无论硬盘多大，disk0s1 固定只有 576MB，单系统约占 273MB 引导空间本够用，但第二套系统会占满临时空间且通常不自动释放，作者当时占用率达 98%。网上常见解法是找第二台较新的 Mac 进 DFU 恢复，或重装系统，作者称普通重装也解决不了 ISC 容量不足。他的单机解法是把“ISC 启动器容量不足”问题交给 AI（如 ChatGPT、Antigravity）结合本机实际核对 UUID、生成精准删除命令，再关机长按电源键进恢复模式，在恢复模式终端删除隐藏区多余文件后重启；常规桌面终端无法操作。操作前务必备份，以防系统打不开或资料丢失。（转写为本地识别未校对）</p>
+<h2>要点</h2>
+<ul>
+<li>症状：硬盘空间充足，在线更新/完整安装包均在苹果 Logo 进度条闪退、提示空间不足并回退 26.3.x</li>
+<li>触发排查：ComfyUI 模型依赖 macOS 27 以上，解决后成功升级到 27.4 Beta</li>
+<li>祸根：前一台 Mac mini 系统装外置硬盘、长期双系统，外置系统自动更新失败埋下隐患</li>
+<li>根因：disk0s1 固定 576MB，单系统引导约 273MB；第二套系统占满且不释放，占用率达 98%</li>
+<li>常见解法局限：找第二台 Mac 进 DFU 很麻烦，普通重装也清不掉 ISC 隐藏区残留</li>
+<li>单机解法：把 ISC 容量不足问题交给 AI 核对 UUID 生成精准删除命令，进恢复模式终端删除后重启</li>
+<li>注意：常规桌面终端无法操作；删除前务必备份，防误删当前系统引导</li>
+</ul>
+<details class="grp tr-lazy" data-chunks='["../text/video-OMmRuptSSu8/05284046/001.txt"]'>
+<summary>全文转写稿<span class="cnt">3108 字</span></summary>
+<a href="video-OMmRuptSSu8.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
+</article>
+<div class="pager"><a href="video-gOb1ioGbxA4.html">← 力暘光電案一審宣判！藍營轟「法院是民進黨開的」｜#寰宇新聞@</a><a href="video-tcZaaaf4mm4.html">主播台轉戰政壇? 劉方慈證實接獲民進黨徵詢｜#寰宇新聞@gl →</a></div>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

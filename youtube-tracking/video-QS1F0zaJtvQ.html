@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>借我15分钟...你能学会个屁！恐怖的进度条才配得上Google AI 生态10大工具（附开源插件） · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>借我15分钟...你能学会个屁！恐怖的进度条才配得上Google AI 生态10大工具（附开源插件）</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-30</span><span>追踪视频·可乐AI实验室</span></div>
+<div class="player-facade"><img src="https://i.ytimg.com/vi/QS1F0zaJtvQ/hqdefault.jpg" loading="lazy" alt=""><button type="button" class="play-btn" data-vid="QS1F0zaJtvQ" aria-label="播放视频">▶</button></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=QS1F0zaJtvQ" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>谷歌 AI会员只用&lt;20%，点数额度显卡视频 API赠金独立池浪费。介绍生态10工具接入开源 Chrome插件中控台站起来蹬 GitHub，额度冗余结合实际出点子开工具任务，进阶技巧入中控。AI非光卷模型算力，Claude代码跑分强，个人开发者产品经理超级个体需查资料代码界面海报视频配乐营销一订阅生态天子剑非庶人剑。1 AI Studio试模型 API单页游戏，审美产出胜 Agent写页设计图，调好下载代码长线重构。Build拖参考截图自然语言，勿自定字号风格颜色破坏设计一致，渲染交互自然语言改视觉下载。隐藏福利 AI Pro月送10美元 API赠金 Ultra40 200送100，12月滚动累积须领。开通付费账单 Billing预付选项目余额&gt;0赠金抵扣充5押金余额&gt;0优先每月赠金不动本金，充40港币显400多港币赠金 API任何地方 key优先赠送。支出页设月上限小避免扣信用卡，中控提醒，复制免费 API领后不月底清零。AI温度计 DeepSeek改 Gemini免费，量化优先会员附赠完退付费。图片视频音频。Gemini Decision文本图像音频视频 PDF校准是否评分，似 JEV布尔评分多模态强，置信输入 REST JS Python一般 JS格式 Model Input问题，Antigravity调 AI解析，替代 JEV用免费赠金完退 JEV。2 Gemini生态大脑，旧印象北美大豆包快聊天幻觉干不动刷新，10月中旬12月下旬 DeepMind倍速推牌桌中央，去版本号4元素命名。Carbon碳旗舰最强推理复杂工程长期深度，Neon氖性价比代码深入分析不差太多速度快八九成用，Carbon深 bug Neon找不到复杂广度推理多上下文 Agent子管线插件资料。Helium氦日常文案非代码替代淘汰 Hydrogen氢。元素因3.1 Pro强3.5 3.8少用优先高版本，元素独立特性甜点区选活非大贵，日常代码 Neon强。任务模式边聊边改对话，步骤清跨应用网页多动作重活交走长期对话管理任务，后台并行多步自主代理非定时。跨应用整理交付页面文稿 PDF表格 PPT，浏览器桌面本地 Chrome手机云隔离登录密码填，定时条件监控 GitHub进化调优 Gmail商单咨询重点资讯英伟达蒸馏规则金十可卸，抢票非秒级官方。网页 APP额度 Antigravity分开刷新3小时42分。3 Gemini Notebook原 NotebookLM非编程爱普通门槛性价比跃迁，1-2小时学陌生包括编程，几十论文网页 YouTube锁定资料幻觉低，一键双人播客视频讲解导图 PPT信息图闪卡测验摸七八。7月升级 Gemini主对话双向 @Notebook读，独立云安全沙盒后台写运行 Python，示例微型太阳耐热金属。长期项目长对话几十轮上下文重切新前存 Notebook标注日期时间新对话引入接管调整，时间线外挂大脑记忆。资料多幻觉非零，复杂分 Notebook模块功能，杂事会议同本检索稀释注意力，未来子笔记本。4 Colab冷门 UI笔记本云显卡，内置 Gemini装 Python库训练机器学习，微调训练短期算力。代码执行更改运行时免费连，本地 DeepSeek数据算力慢 Colab装开源微调问推荐训练产微调数据存本地 Drive中断及时保存默认参数。量化图形游戏 UI人物二次元云训练参数本地省算力，直接千问生图开源生图视频云消耗点数独立浪费。数据自备大模型 GitHub生成训练代码。打开 Gemini沟通。免费15G T4，Pro月200算力22G L4 100小时，Ultra100刀2000 H100，每批90天失效，GPU连按小时扣完手动断开，中控试接状态。5 Antigravity工程编程 Agent王者上期拆解，综合碾压 Claude Code。Claude CLI上时代割裂模型顶尖工具黑框 Cowork拉胯，Antigravity代码实时可视预览 MCP Firebase后端 Agent工作台高阶可视方案。技巧主线冒有价值点或幻觉灵感不打断右键切侧边栏分支深挖证明证伪不影响主线灵感不丢双线心流。CLI黑框淘汰庶人剑可视阻心流创造直觉，极快已知幻觉小发现不了问题创造意外，伟哥心脏意外，AI编程非精准执行同命令不一灵感拓展，黑框既定浪费创造，可视预览微调 thinking灵感侧边分支好方案，CLI淘汰 IDE已被 Agent淘汰，程序员专业感。6 Code Wiki沧海遗珠几万行开源 DeepSeek Claude翻目录抓不住调用链，公开仓库链接拆可视架构模块文章对话不懂好，十分钟摸半年十年骨架。Antigravity GitHub搜量化权威商业仓库 Code Wiki架构参考，免费无额度中控快捷入口。7 Stitch自然语言纯 UI免费攻略一句话截图出图，进阶一键 Figma甲方品牌 VI设计师细抠，自带 MCP免费 Figma席位，Antigravity插件装 MCP Agent项目设计截图定稿，丢参考 URL竞品截图生成 design.md，谷歌 Stitch Skills15官方 Stitch Loop，design入前端 Stitch拓展 Antigravity转组件配色间距风格不偏设计工程，免费中控入口。8 Pomelli产品包装神器独立一人产品上线包装宣发外包海报 Banner短片贵慢 AI抠费时，AI泡沫温度计网址丢扒配色字体调性卖点品牌基因一分钟统一海报社媒营销，12月免费短宣传视频静态图节奏短视频一人市场部。9 Google Flow Vibe视频自然语言非咒语抽盲盒浏览器视频工作室，阴阳五行玄学科普一句话风格方案参考图生成完整有声。网页剪映样式图片视频语音角色虚拟上传素材库 @调用跨镜头风格主体锁，语音原生音效对白同出。自然语言改生成上传实拍光影增删拖对话框历史留档不覆盖，Extend顺延 Agent拆镜头变体，静态参考有声动态不切换剪映。10 Flow Music Vibe音乐本月15 Lyria4自然语言氛围纯音乐上传参考哼编曲改单乐器。十工具接入免费开源中控。绝招个人设定档案接入免费 Gemini API Key，额度不知干啥 AI按设定风格爱好告诉工具做啥 Notebook学技能，Colab100多算力过期量化今晚 A100开源策略回测，Flow几百额度上线工具15秒宣发，生活学习研究副业产品，零门槛问题填赠送 API建设定免费额度指挥用透全家桶冗余生态自循环天子王道，链接置顶。会员还有 Drive相册 Gmail日历文档 Sheets Slides办公原生 Gemini每天用简单未列。链路查资料代码界面宣传视频监控额度一账号闭环，跑分季度洗牌单一招式，工具无缝可视心流，Claude会打讲势力背景生态。</p>
+<h2>要点</h2>
+<ul>
+<li>会员&lt;20%独立额度浪费，10工具入开源站起来蹬</li>
+<li>AI Studio审美 API赠金设上限 Decision多模态判断</li>
+<li>Gemini元素 Carbon Neon Helium，任务模式后台代理</li>
+<li>Notebook锁定资料播客导图时间线外挂记忆</li>
+<li>Colab云显卡微调算力90天完手动断开</li>
+<li>Antigravity可视分支碾压CLI，Code Wiki架构</li>
+<li>Stitch Figma MCP design.md，Pomelli品牌海报视频</li>
+<li>Flow自然语言视频 Flow Music Lyria4，个人设定额度参谋</li>
+</ul>
+<details class="grp tr-lazy" data-chunks='["../text/video-QS1F0zaJtvQ/3385bf64/001.txt", "../text/video-QS1F0zaJtvQ/3385bf64/002.txt", "../text/video-QS1F0zaJtvQ/3385bf64/003.txt", "../text/video-QS1F0zaJtvQ/3385bf64/004.txt", "../text/video-QS1F0zaJtvQ/3385bf64/005.txt", "../text/video-QS1F0zaJtvQ/3385bf64/006.txt", "../text/video-QS1F0zaJtvQ/3385bf64/007.txt", "../text/video-QS1F0zaJtvQ/3385bf64/008.txt", "../text/video-QS1F0zaJtvQ/3385bf64/009.txt", "../text/video-QS1F0zaJtvQ/3385bf64/010.txt", "../text/video-QS1F0zaJtvQ/3385bf64/011.txt", "../text/video-QS1F0zaJtvQ/3385bf64/012.txt", "../text/video-QS1F0zaJtvQ/3385bf64/013.txt", "../text/video-QS1F0zaJtvQ/3385bf64/014.txt", "../text/video-QS1F0zaJtvQ/3385bf64/015.txt", "../text/video-QS1F0zaJtvQ/3385bf64/016.txt", "../text/video-QS1F0zaJtvQ/3385bf64/017.txt", "../text/video-QS1F0zaJtvQ/3385bf64/018.txt", "../text/video-QS1F0zaJtvQ/3385bf64/019.txt", "../text/video-QS1F0zaJtvQ/3385bf64/020.txt"]'>
+<summary>全文转写稿<span class="cnt">53489 字</span></summary>
+<a href="video-QS1F0zaJtvQ.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
+</article>
+<div class="pager"><a href="video-7bQZqk6dSaI.html">← 白嫖住宅IP！Cloudflare 宝藏项目，手把手带你免费</a><a href="video-ygwRr9udadQ.html">3.7 V 的電池，怎麼推出 5 V？｜電力電子 22 →</a></div>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
