@@ -1,50 +1,50 @@
 # cherish 追踪空间同步博客
 
-更新时间：2026-12-28 09:33 CST
+更新时间：2027-01-01 11:23 CST
 
 本站是 cherish 的 YouTuber 追踪、Instagram 追踪、抖音追踪、每日推送等空间的静态同步镜像（文章库式呈现，人看 HTML 文章页，AI 读 Markdown/JSON）。源数据在 Muse 空间内；本站同步标题、原链接、时间、概括、要点、分类与全文转写稿（待补的如实标注）。
 
 [昨日新增](youtube-collections/yesterday/index.html) · [昨日 JSON](youtube-collections/yesterday.json) · [昨日 Markdown](youtube-collections/yesterday.md)
 
-## [YouTube 收集](youtube-collections/index.md)（402 条）
+## [YouTube 收集](youtube-collections/index.md)（443 条）
 
 cherish 星标收集的 YouTube 视频，含概括、要点与全文转写稿。
 
-- [🔥 2026最新TikTok起号教程！从手机刷机到静态IP配置，保姆级演示！小白也能养出“天选号”！(附独家工具推荐)](youtube-collections/collection-406.md)（收集于 2026-12-27）
-- [荳荳要「這樣揉」？1G竟超有感覺！讓女生更快高潮a訣竅就在這！ 性致聊研究室 20231222 #1G老濕 #卡卡老師  @1g317](youtube-collections/collection-405.md)（收集于 2026-12-27）
-- [打造自动收入，保姆级拆解闲鱼虚拟资料项目玩法第一课](youtube-collections/collection-404.md)（收集于 2026-12-27）
-- [不到1小时！我把中国谷歌号硬改成美区：免扫码用Antigravity，直通谷歌AI Pro！](youtube-collections/001-不到1小时-我把中国谷歌号硬改成美区-免扫码用Antigravity-直通谷歌AI-Pro.md)（收集于 2026-12-27）
-- [MUSE + 10 万次Keenable 搜索 api，进阶版教程](youtube-collections/002-MUSE-10-万次Keenable-搜索-api-进阶版教程.md)（收集于 2026-12-27）
+- [AWS 免费账户注册 2026：全程国内环境，新入口免绑卡 vs 传统入口自选区域，两种注册方式全流程](youtube-collections/collection-448.md)（收集于 2026-12-30）
+- [2027最新邮箱部署教程|用Muse搭域名邮箱：不用服务器，还能当Muse登录邮箱|快来尝试下吧](youtube-collections/collection-447.md)（收集于 2026-12-30）
+- [Muse邮箱必备：免费域名注册并托管 Cloudflare|人人都可领的免费域名|AI时代必备|ccwu.cc默认10年](youtube-collections/collection-446.md)（收集于 2026-12-30）
+- [甲骨文注册总卡“abc”？一次讲清选区、账单地址、实体借记卡与避开这9个大坑｜一个机场](youtube-collections/collection-445.md)（收集于 2026-12-30）
+- [Muse注册又卡住了？验证码收不到、地区不支持、邀请码失效！5大注册难题一次讲透 | Muse注册 | Muse注册失败 | 验证码 | 邀请码](youtube-collections/collection-444.md)（收集于 2026-12-30）
 
-## [YouTuber 追踪](youtube-tracking/index.md)（460 条）
+## [YouTuber 追踪](youtube-tracking/index.md)（468 条）
 
-追踪 160 个频道，全部 300 条追踪视频，含概括、要点与全文转写稿。
+追踪 168 个频道，全部 300 条追踪视频，含概括、要点与全文转写稿。
 
-- [Gemini Notebook Just Became a POWERFUL AI Agent!](youtube-tracking/video-VBc0VVCcJ-M.md)（2026-12-28）
-- [NEW Claude Opus 5.6 Anime is Absolutely WILD!](youtube-tracking/video-pkgFNBcOW_s.md)（2026-12-28）
-- [0开卡费白嫖海外手机卡！实测注册Google秒过，长期保号全攻略](youtube-tracking/video-_Fd3nT4gvuc.md)（2026-12-28）
-- [月入34万美元！25岁女生一行代码没写，用AI两天做出原型，上线60天年化超400万 #Shorts](youtube-tracking/video-QRGEx714vWA.md)（2026-12-28）
-- [NEW Hermes Agent OS Is ABSURD!](youtube-tracking/video-nIKf5-ULm8E.md)（2026-12-28）
+- [Stop Asking Twice: Pulse, the Protocol That Makes Your Muse Decide the Same Way Every Time](youtube-tracking/video-FvEGc3c7Dfg.md)（2027-01-01）
+- [Google Antigravity's Swarm Mode Is INSANE! (9 AI Agents, 1 Prompt)](youtube-tracking/video-v-PJAo4m-_E.md)（2027-01-01）
+- [Zscaler CEO支招网络安全防御](youtube-tracking/video-wUwfaFx7X-8.md)（2027-01-01）
+- [NEW MAGI-2 AI Video Is CRAZY GOOD! 🤯](youtube-tracking/video-wv5FJ417tfg.md)（2027-01-01）
+- [🔴Live／【跨年特別直播】2027 跨年不間斷！全球各地慶祝倒數馬拉松 | #寰宇新聞](youtube-tracking/video-QPfLvgJzj4Q.md)（2027-01-01）
 
-## [每日 YouTube 推送](daily-push/index.md)（409 条）
+## [每日 YouTube 推送](daily-push/index.md)（449 条）
 
 每天 10 条精选视频（3 条点赞领域 + 7 条破圈/追踪），含概括、要点与全文转写稿。
 
-- [星艦43號兩節全接回！但1.9萬片隔熱瓦傷情仍未公開？](daily-push/001-星艦43號兩節全接回-但1-9萬片隔熱瓦傷情仍未公開.md)（2026-12-28）
-- [如何发行自己的加密支付卡？RIVER SaaS 发卡系统演示｜标准版最快7天部署！#muse   #电脑挖矿 #挖矿 #万事达卡片 #万事达](daily-push/002-如何发行自己的加密支付卡-RIVER-SaaS-发卡系统演示-标准版最快7天部署-muse-电脑挖矿-挖矿-万事达卡片-.md)（2026-12-28）
-- [无限免费注册MUSE的方法 及免费领取30亿TOKEN的方法 2027版 #muse](daily-push/003-无限免费注册MUSE的方法-及免费领取30亿TOKEN的方法-2027版-muse.md)（2026-12-28）
-- [ALL OF PHYSICS taught in 21 Minutes](daily-push/004-ALL-OF-PHYSICS-taught-in-21-Minutes.md)（2026-12-28）
-- [Indigo Marlee – Picture Perfect (Official Audio)](daily-push/005-Indigo-Marlee-Picture-Perfect-Official-Audio.md)（2026-12-28）
+- [台北故居清拆前 走進李敖書房－ BBC News 中文](daily-push/001-台北故居清拆前-走進李敖書房-BBC-News-中文.md)（2027-01-01）
+- [【AI教學】Claude 設計系統完整攻略：Claude 設計系統怎麼建、怎麼改、怎麼套用？一步一步教你從零開始](daily-push/002-AI教學-Claude-設計系統完整攻略-Claude-設計系統怎麼建-怎麼改-怎麼套用-一步一步教你從零開始.md)（2027-01-01）
+- [磁吸殼會把手機磁化嗎｜Google地圖指北針歪掉的真相](daily-push/003-磁吸殼會把手機磁化嗎-Google地圖指北針歪掉的真相.md)（2027-01-01）
+- [Baalbek | The 800-Tonne Stones in the Temple Wall](daily-push/004-Baalbek-The-800-Tonne-Stones-in-the-Temple-Wall.md)（2027-01-01）
+- [Young Walinja ft. Queen Bola – Happy New Year, Happy Birthday 2027 (Official Audio)](daily-push/005-Young-Walinja-ft-Queen-Bola-Happy-New-Year-Happy-Birthday-20.md)（2027-01-01）
 
-## [Instagram 追踪](instagram/index.md)（346 条）
+## [Instagram 追踪](instagram/index.md)（430 条）
 
-追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（257/346 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
+追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（337/430 条）、原文转写稿与画面文字，无语音/图片帖如实标注。
 
-- [今年冬天去不了東京迪士尼，他叫 AI 做了一座給自己逛 🏰](instagram/001-今年冬天去不了東京迪士尼-他叫-AI-做了一座給自己逛.md)（2026-12-26）
-- [Comment “Job” and I’ll send you all 4 links 👇](instagram/002-Comment-Job-and-I-ll-send-you-all-4-links.md)（2026-12-26）
-- [What’s the best way to nourish yourself richly?](instagram/003-What-s-the-best-way-to-nourish-yourself-richly.md)（2026-12-26）
-- [撞球、炒菜、海浪，這些聲音全部都是 AI 做的 🔊](instagram/004-撞球-炒菜-海浪-這些聲音全部都是-AI-做的.md)（2026-12-26）
-- [38條社會運行潛規則](instagram/005-38條社會運行潛規則.md)（2026-12-26）
+- [機器人跑半馬贏過人類紀錄，AI 自己駭進別家公司，都是 2026 年的事 😳](instagram/001-機器人跑半馬贏過人類紀錄-AI-自己駭進別家公司-都是-2026-年的事.md)（2026-12-31）
+- [2027](instagram/002-2027.md)（2026-12-31）
+- [I really hope that girls will be able to do the math for themselves by the time they turn ](instagram/003-I-really-hope-that-girls-will-be-able-to-do-the-math-for-the.md)（2026-12-31）
+- [Comment “Trade” and I’ll send you the guide 👇](instagram/004-Comment-Trade-and-I-ll-send-you-the-guide.md)（2026-12-31）
+- [Comment “Vision” and I’ll send you all the prompts 👇](instagram/005-Comment-Vision-and-I-ll-send-you-all-the-prompts.md)（2026-12-31）
 
 ## [抖音追踪](douyin/index.md)（18 条）
 
