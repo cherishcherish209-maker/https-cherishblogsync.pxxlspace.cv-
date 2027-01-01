@@ -1,0 +1,100 @@
+[0:02] Four hundred and fifty million years after the Big Bang, the universe was a baby.
+[0:06] It was only three point three percent of its current age.
+[0:10] There were no galaxies like ours. No Sun. No Earth.
+[0:13] Nothing you know existed yet.
+[0:15] And in that baby universe, something was already shining. A tiny red dot.
+[0:21] Smaller than a single pixel of light in the deepest picture ever taken.
+[0:26] And it should not have been there at all.
+[0:30] Because if this dot is what scientists think it might be,
+[0:33] then a black hole — a monster
+[0:35] that takes billions of years to grow — was already feeding,
+[0:39] only 450 million years after everything began.
+[0:42] That is like finding a grown man in a photograph of a newborn baby.
+[0:47] So here is the one huge question this video answers.
+[0:50] What lit up the universe first —
+[0:53] and how did the first black holes form in only 450 million years?
+[0:57] Stay with me, because the answer is not settled.
+[1:01] And the test that will settle it has not happened yet.
+[1:06] Let us start with the dot itself. Its name is CW-LRD-z10.
+[1:10] The name is a code, and every part of it tells you something.
+[1:16] CW stands for COSMOS-Web, the big sky survey that found it.
+[1:20] LRD stands for little red dot.
+[1:22] And z10 tells you its distance — its redshift is 10.36.
+[1:26] Redshift is how astronomers measure how far away a thing is,
+[1:30] and how far back in time we are seeing it.
+[1:33] The higher the number, the further back.
+[1:36] Ten point three six is the highest number ever measured for a little red dot.
+[1:42] What does that number mean in plain words?
+[1:45] It means the light from this dot has been travelling to us for almost the whole age
+[1:50] of the universe.
+[1:51] We are seeing it as it was, 450 million years after the Big Bang.
+[1:55] The universe today is about 13.8 billion years old.
+[1:59] So this dot comes from a time
+[2:01] when the universe was only three point three percent of its current age.
+[2:05] Ninety-six point seven percent of cosmic history had not happened yet.
+[2:11] And here is why that matters.
+[2:12] Little red dots are already a mystery.
+[2:15] They are tiny, extremely red,
+[2:16] and packed into a space far smaller than a galaxy should be.
+[2:20] And now the most distant one ever found is also the earliest one ever found.
+[2:24] It pushes the mystery back to almost the very beginning.
+[2:28] If it is a black hole, then black holes were already there, almost from the start.
+[2:33] If it is a galaxy, then galaxies were already packed and burning,
+[2:37] almost from the start.
+[2:38] Either way, something was moving far too fast.
+[2:42] This dot was not found by luck.
+[2:44] It was found by the most powerful telescope humans have ever built,
+[2:48] and by a young scientist who was looking in exactly the right place.
+[2:53] The telescope is the James Webb Space Telescope — JWST.
+[2:56] It sees in infrared light, the kind of light
+[2:59] that can travel across the whole universe without being lost.
+[3:02] Its golden mirror is six and a half metres wide, and it floats a million
+[3:07] and a half kilometres from Earth, staring into the dark.
+[3:11] The search was part of a programme called COSMOS-Web,
+[3:14] one of the biggest surveys JWST has ever run.
+[3:18] It maps a huge patch of sky in deep detail,
+[3:20] using two of Webb's instruments together.
+[3:23] NIRCam takes the pictures.
+[3:25] MIRI sees the longer, redder wavelengths — the heat-glow of the most distant things.
+[3:31] In December 2025, a small red speck appeared in the data.
+[3:35] It was strange enough to follow up.
+[3:37] So the team pointed JWST at it again, and again, until the distance was pinned down.
+[3:43] The lead scientist was Takumi Tanaka,
+[3:45] a doctoral student at the Kavli Institute for the Physics
+[3:49] and Mathematics of the Universe, at the University of Tokyo.
+[3:53] He worked with an international team, including John Silverman.
+[3:58] On the 24th of November 2026,
+[4:00] their paper appeared in The Astrophysical Journal Letters,
+[4:04] one of the most respected journals in astronomy. The title is "EMBER:
+[4:09] A Little Red Dot Candidate at z_spec = 10.36 in the Seed Black Hole Era".
+[4:14] And in the first days of December, the news spread around the world.
+[4:19] A student, a telescope, and a dot from the dawn of time.
+[4:25] To understand why this dot matters, you need to know what a little red dot is.
+[4:30] And the honest truth is, nobody knows.
+[4:32] That is what makes them so exciting.
+[4:35] JWST first spotted them in 2022, in its very first deep pictures of the universe.
+[4:40] Small red specks, hundreds of them, scattered across the sky.
+[4:45] Since then, astronomers have found hundreds more.
+[4:48] They are tiny — so compact that even Webb cannot see their shape.
+[4:52] They are extremely red, which means their light is stretched and dimmed by distance,
+[4:58] or hidden behind dust.
+[4:59] And they are bright — far too bright for something so small.
+[5:04] Most of them are seen between 500 million and 3 billion years after the Big Bang.
+[5:09] Then, after about a billion years or more, they fade away.
+[5:13] They seem to belong to the young universe only.
+[5:16] The young universe made them.
+[5:18] The older universe does not.
+[5:20] So what are they?
+[5:21] For three years, astronomers have argued.
+[5:24] And the argument comes down to two suspects.
+[5:27] That is our next chapter.
+[5:29] But first — if you are enjoying this story, subscribe and tap the bell,
+[5:33] because on Monday the 7th of December,
+[5:35] NASA reveals the first images from the Roman Space Telescope — the telescope
+[5:40] that photographs one hundred times more sky than Hubble in a single picture.
+[5:45] That is our next video, and you will not want to miss it.
+[5:49] Suspect number one: a black hole.
+[5:52] Not an ordinary black hole, but a young one, growing fast,
+[5:56] wrapped in a thick cocoon of gas and dust.
+[5:59] The gas feeds the black hole.
+[6:02] The black hole heats the gas.

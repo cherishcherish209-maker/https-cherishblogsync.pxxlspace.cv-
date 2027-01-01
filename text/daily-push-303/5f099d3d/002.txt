@@ -1,0 +1,22 @@
+[6:38] Your challenge: why did he resign?
+[6:40] If the king goes to c7, White has a checkmate in one move.
+[6:45] If it goes to e8, there's another one.
+[6:48] Find both.
+[6:55] King to c7: bishop to d8 is checkmate.
+[6:58] King to e8: rook to d8 is checkmate.
+[7:01] Ten moves, and the player who broke the most principles had to resign.
+[7:07] The first of these two finishes is now known as Réti's mate.
+[7:13] Before your first real game, three rules from the official FIDE laws.
+[7:18] First, if you touch one of your own pieces on purpose, you must move it,
+[7:23] if it can move.
+[7:24] Second, to straighten a piece on its square without moving it, say "I adjust" first.
+[7:30] And third, you can resign.
+[7:32] It ends the game immediately.
+[7:35] Let's review.
+[7:36] To start a game well: develop your knights and bishops toward the center,
+[7:41] castle early, keep your queen back for now, and don't move the same piece twice.
+[7:47] And in Réti against Tartakower, you saw what happens to a player who forgets.
+[7:53] In Lesson Seven, the last lesson of this course,
+[7:55] you'll learn to read and write chess moves, so you can keep your own games.
+[8:00] Subscribe, and you won't miss it.
+[8:02] See you on the board.
