@@ -1,0 +1,7 @@
+S1: What happens when you give ChatGPT your resume and tell it to make it impossible to ignore? I tried this and it literally landed me six interviews in 24 hours.
+S1: First you want to come over to ChatGPT, upload your resume and job description and then say act as the hiring manager who's already exhausted from reading 300 resumes today. Give my resume the six second scan. You actually give real ones and tell me the exact moment you stopped reading and why.
+S1: This is going to expose the real reason that your resume is getting ghosted.
+S1: Now you want to stay in the exact same chat and say now rewrite my experience section so that it survives that six second scan. Every bullet has to open with a result not a responsibility. Use the Google XYZ formula and cut out anything that sounds like everyone else.
+S1: Now here's the most important part. Say act as an ATS bot filtering me out before a human ever sees this. Give me a match score out of 100 and the exact keywords that are silently auto-rejecting me.
+S1: ChatGPT is then going to fix those for you so your resume jumps the queue. And now for the final prompt you want to say rewrite my resume using loss aversion. Make the company feel like they're losing something by not hiring me.
+S1: ChatGPT is then going to hand you back your resume that's basically impossible to ignore. So if you want all these prompts and more just follow me and comment resume and I'll shoot it over to you.
