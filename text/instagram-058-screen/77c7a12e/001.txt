@@ -1,0 +1,54 @@
+兩天做出一款單車遊戲
+用 ChatGPT 做的
+你也能做工作小工具
+AI郵報
+X 網友實測 | GPT-6.3 Astra
+畫面：X @Split82
+兩天做出 單車遊戲
+用 ChatGPT 做出一款真的 能玩的城市下坡單車遊戲
+參考 YouTube 做出模擬
+My second test of ChatGPT Astra 6.3. This time I tried to recreate urban downhill bike racing, based on youtube videos. The result is fully playable simulation (quite realistic in some way). Took about two days to make.
+他用 GPT-6.3 Astra
+參考 YouTube 影片
+做出可以自己操控的騎乘模擬
+有些地方 還滿真實
+他自己說，有些地方還滿真實的
+同樣做法 做工作小工具
+你不一定要做遊戲，但同樣的做法
+可以做出你工作上要用的小工具
+先寫規格 定好驗收條件
+關鍵是先寫一份清楚的規格，把規則和驗收條件都定好
+瀏覽器實測
+檢查項目 結果
+遊戲直接開啟 通過
+完整載入及啟動 60.02 秒
+連擊、重載、最高分保存 通過
+流暢度測試 約 54-59 FPS
+手機觸控反應 約 59 FPS
+外部資源請求 0
+第 11 站 做看房紀錄網頁
+第十一站
+做工具：給非工程師的 Codex
+課程第 11 站
+帶你用 Codex 從零做 一個看房紀錄小網頁
+看房紀錄
+學校附近 A 9,300 12 分
+捷運站附近 B 8,200 25 分
+第十一站完成：製作工具
+1 Codex 任務與規範說明書
+2 看房紀錄網頁一次完成
+3 功能測試與優化一次
+4 撰寫並讀取 AGENTS.md
+5 Ask for approval：等待中
+學會寫 AGENTS.md
+也學會驗收功能
+領取 AGENTS.md 範本
+第一步 小工具
+先寫「規工計畫書」，把需求寫清楚，再交給 Codex
+我私訊傳給你一份 AGENTS.md 範本
+報名連結也會一併附上
+早鳥到 12/30 中午
+早鳥到十二月三十號中午截止，過了就恢復原價
+留言「做工具」
+AI POST
+內容為 AI 生成語音

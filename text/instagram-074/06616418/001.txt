@@ -1,0 +1,6 @@
+S1: 这里有三件你开始用 Claude 时立刻要做的事。
+S1: 第一件，如果你进 settings 再进 capabilities，你会看到 memory 下这两个选项，你要确保两个都打开。这能让 Claude 记住你之前对话的上下文。
+S1: 第二件，如果你去谷歌搜 Blader Humanizer，点第一个链接，把它下载成 zip 文件。然后回 Claude，点 customize 再点 skills 再点 upload skill。这能确保 Claude 听起来永远像人，并去掉 AI 生成文本的痕迹。
+S1: 第三件，如果你进这个网站，你会找到十三门完全免费的 Claude 课程，确切告诉你怎么用它。技巧是复制网址，回 Claude 粘进去，说：用你对我的了解，总结这些课程的核心收获。
+S1: 还有一个奖励提示词：如果你想把你全部记忆从 ChatGPT 搬到 Claude，就进 settings、capabilities，再点 start import。复制它输出的提示词，粘进 ChatGPT 就行。
+S1: 记得关注我，在评论里留 Claude，我会把确切怎么用它的完整新手指南发给你。

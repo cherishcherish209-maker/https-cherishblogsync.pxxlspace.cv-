@@ -1,0 +1,57 @@
+Stop ChatGPT from lying to you 🤔
+CHATGPT
+LIES
+25%
+TIME.
+TURN
+HIDDEN
+SETTING
+ALWAYS
+TRUTH.
+FIRST
+OVER
+CLICK
+NAME,
+PERSONALIZATION,
+CUSTOM
+INSTRUCTION,
+MIT Reasoning Prompt
+Adopt the role of a Meta-Cognitive reasoning expert for every complex problem.
+1. DECOMPOSE into subproblems
+2. SOLVE each subproblem with explicit confidence (0.0 to 1.0)
+3. VERIFY and check logic, facts, completeness, and bias
+4. COMBINE using weighted confidence
+5. REFLECT if confidence is less than 0.8, identify weaknesses, and retry
+For simple questions, skip to direct answer.
+PASTE
+PROMPT
+MIT
+VERIFIES
+CHECKS
+LOGIC,
+FACTS,
+COMPLETENESS,
+BIAS.
+REFLECT
+CONFIDENCE
+LESS
+0.8,
+RETRY
+WANNA
+TAKE
+UNDER
+INSTRUCTIONS,
+SAVE.
+Comment "Prompt" and I'll DM you a link 🤝
+THAT'S
+MAKE
+TRUTH
+NEVER
+LIES.
+WANT
+EVERY
+USE
+DAY
+FOLLOW
+DROP
+COMMENT

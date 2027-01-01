@@ -1,0 +1,8 @@
+S1: ChatGPT lies to you 25% of the time.
+S1: Turn on this hidden setting to force it to always tell the truth.
+S1: First come over to ChatGPT then click on your name then personalization and under custom instruction
+S1: you're gonna want to paste in this prompt from MIT which makes sure ChatGPT verifies and checks logic facts completeness and bias
+S1: and then it's gonna reflect and if the confidence score is less than 0.8 it's gonna retry that output.
+S1: So you're gonna want to take that and paste it in under custom instructions and click save.
+S1: So that's how you make sure that ChatGPT always tells the truth and never lies.
+S1: If you want this prompt along with every other prompt that I use every single day just make sure to follow me and drop a comment saying prompt and I'll send it over to you.

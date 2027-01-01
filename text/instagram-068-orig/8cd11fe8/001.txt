@@ -1,0 +1,8 @@
+S1: You can now connect Claude directly to Robinhood and it can actually manage your portfolio and make trades for you.
+S1: So Robinhood just launched something called Agentic Trading and it gives Claude access to its own dedicated investing account that it can actually trade inside of.
+S1: So here's how to set it up. First you want to Google Robinhood MCP Claude, click on the first link, scroll down to the bottom. Then go to Claude, go to customize, connectors, add custom connector, paste it in, sign in.
+S1: Sign into your Robinhood account. So now Claude can actually see your entire portfolio, your buying power, your positions, everything.
+S1: So I said analyze my portfolio and tell me where I'm overexposed. And Claude actually gave me a full breakdown.
+S1: Then I want you to rebalance me so I'm not sitting at 80% in one stock. And then when you give it the green light, Claude can actually go and place real trades for you.
+S1: Here's the part that actually makes this reasonable. It can actually trade inside of its own separate account, not your main one. So now Claude can actually see your entire portfolio, your buying power, your positions, everything. And you have to approve everything before it happens.
+S1: So if you want the full setup guide for this, just follow me and comment trade and I'll shoot it over to you.

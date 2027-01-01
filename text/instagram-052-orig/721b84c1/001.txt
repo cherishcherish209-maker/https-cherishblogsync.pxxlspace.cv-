@@ -1,0 +1,6 @@
+S1: I turned an hour of work into five minutes by showing ChatGPT how I do it once.
+S1: I book work trips constantly and every single time I have to compare a bunch of different hotels near my meeting. So I book work trips constantly and every single time I have to compare a bunch of different hotels near my meeting.
+S1: Then I just recorded my screen once and talked through all the rules out loud. Like under $250 a night, walking distance from my meeting, and no resort fees. Then I just gave GPT 6.3 Astra the recording and asked it to build me a tool that does this for every trip from now on.
+S1: I even tried the same thing with GPT 6.2 and I gave both models the exact same screen recording and prompt. 6.2 took well over an hour to build whereas 6.3 did it in about 20 minutes.
+S1: And once it's built, it works forever. So on my very next trip, it actually caught a resort fee at one hotel and found another one that fit my rules. So I just checked the total on the hotel's own website and then booked it.
+S1: Now think about how many things you do over and over again at work that you can turn into your own software just by showing ChatGPT how you do it once. So if you want to try it out for yourself, just drop Astra in the comments and I'll send you the step-by-step workflow.

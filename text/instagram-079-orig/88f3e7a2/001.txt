@@ -1,0 +1,6 @@
+S1: If you upload a video into Claude and then type slash tier list, it's gonna build you a tier list
+S1: and put every tool you mention into its right spot. If you type slash over the shoulder
+S1: these before and after numbers are gonna pop up right behind you. If you type slash grade wipe
+S1: it's gonna relight and color grade your entire video. If you type slash glass graph
+S1: it's gonna add this glass style panel whenever you mention a percentage. To make these, just head over to Claude
+S1: choose add custom connector, type in this URL right here, which is gonna officially connect Higgsfield to Claude. Just comment effects and I'll send you the full setup for this plus 200 more codes

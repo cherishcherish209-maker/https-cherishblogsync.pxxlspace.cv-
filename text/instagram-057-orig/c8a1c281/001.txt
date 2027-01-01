@@ -1,0 +1,10 @@
+S1: last player standing
+S2: all alone little healer
+S3: you will not kill my allies
+S4: miss me
+S3: i need seven seconds
+S4: i'll give you eight
+S1: spike defused
+S3: why eight
+S4: my turn
+S1: victory

@@ -1,0 +1,8 @@
+S1: 你现在可以把 Claude 直接连到 Robinhood，它真的能管理你的投资组合、替你交易。
+S1: Robinhood 刚推出了一个叫 Agentic Trading 的东西，它给 Claude 一个专属投资账户，Claude 可以在里面真的交易。
+S1: 设置方法是这样。先谷歌 Robinhood MCP Claude，点第一个链接，滚到底部。然后去 Claude，进 customize、connectors、add custom connector，粘进去，登录。
+S1: 登录你的 Robinhood 账户。这样 Claude 就能看到你整个投资组合、购买力、持仓，全部都能看到。
+S1: 我说，分析我的投资组合，告诉我哪里过度暴露了。Claude 真的给了我一份完整拆解。
+S1: 然后我说，帮我再平衡，别让我 80% 都压在一只股票上。然后你给它开绿灯，Claude 就能真的去替你下真实交易。
+S1: 让这件事变得合理的部分是：它是在它自己独立的账户里交易，不是你的主账户。所以现在 Claude 能看到你整个投资组合、购买力、持仓，全部都能看到。而且一切发生之前都得你批准。
+S1: 想要这套完整设置指南，就关注我，评论 trade，我发给你。

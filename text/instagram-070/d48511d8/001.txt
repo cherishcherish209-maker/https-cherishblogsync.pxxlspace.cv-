@@ -1,0 +1,8 @@
+S1: 写邮件，别用 Gmail，用 Claude。
+S1: 头脑风暴，别再用 Google Docs，用 ChatGPT。
+S1: 做研究，别再用 Google，用 Perplexity。
+S1: 做 AI 图片，别再用 Nano Banana，用 ChatGPT Image 2。
+S1: 做 AI 视频，别用 Runway，用 Higgsfield。
+S1: 建应用和网站，别再用 Replit，直接用 Codex。
+S1: 打字，求你别再用键盘了，直接用 Whisper Flow。
+S1: 学更多 AI，别再买课了，直接关注我。

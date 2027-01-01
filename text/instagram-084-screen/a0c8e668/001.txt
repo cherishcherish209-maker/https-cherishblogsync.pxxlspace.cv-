@@ -1,0 +1,43 @@
+拍得到聲音的相機
+貓一叫 畫面就亮
+這台相機拍得到聲音 貓一叫 畫面就亮起來 電路板是 AI 設計的
+亮的地方 就是聲音跑出來的位置
+64 顆麥克風
+正面排了 64 顆麥克風
+中間一個鏡頭 接上手機就能看
+聊三輪 就送去做
+作者說 他用 AI 設計電路板
+只聊了三輪 就送去工廠做
+自己動手 約 3 小時
+I built a camera than can see sound using 64 microphones. It's open source.
+I built the whole thing -including mechanical and software- in about 3 hours of unskilled labor, with Backplane.
+And rly anybody could have done it, I detail everything here.
+Hardware has become 100x more
+100 美元 比 4,000
+價格（作者整理）
+這台的主要材料 約 100 美元
+市面上同類的產品 4,000 美元以上
+工廠用來 找漏氣
+工廠怎麼用（作者的示意圖）
+一照就知道哪裡漏
+這種相機 工廠會拿來找漏氣 一照就看得出是從哪裡漏的
+他本來 就很會
+他自己在留言裡說的
+1 他是電機工程師
+2 也是那套工具的團隊
+也是那套 AI 工具團隊的人
+啟示
+以前 卡在不會畫電路板
+現在 先做一片出來試
+以前想做一個硬體 常常卡在不會畫電路板 現在可以先做一片出來試
+AI 怎麼看（觀點）
+AI 的觀點
+1 第一次先做一兩片
+2 通電測過
+3 沒問題再多做
+第一次先做一兩片就好 通電測過再多做
+留言 貓叫
+設計檔都公開在網路上 想看的留言「貓叫」 我傳給你
+留言「貓叫」
+旁白為 AI 生成語音 (V0A1)
+AI POST

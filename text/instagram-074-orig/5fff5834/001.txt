@@ -1,0 +1,6 @@
+S1: Here are three things you need to do immediately when you start using Claude.
+S1: Number one is if you come over to your settings then capabilities you're going to see these two options on your memory you're going to want to make sure both of them are toggled on. This is going to allow Claude to remember the context from your previous chats.
+S1: Second is that if you come over to Google and search for Blader Humanizer then click the first link you're going to want to download that as a zip file. Then come back over to Claude click on customize then skills then upload skill. This is going to make sure that Claude always sounds like a human and it's going to remove signs of AI generated text.
+S1: Third is that if you come over to this website you're going to find thirteen completely free Claude courses that tell you exactly how to use it. The trick is to copy the URL then come back over into Claude paste it in and say use the context you know about me to summarize the core learnings of these courses.
+S1: And a bonus prompt is that if you want to move all your memory from ChatGPT to Claude just come over to settings capabilities and then start import. Just copy the prompt output and paste it into ChatGPT.
+S1: Make sure to follow me and drop Claude in the comments and I'll send you a full beginner's guide on exactly how to use it.

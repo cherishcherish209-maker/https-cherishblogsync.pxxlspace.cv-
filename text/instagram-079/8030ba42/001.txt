@@ -1,0 +1,6 @@
+S1: 如果你把一段视频上传进 Claude，输入 /tier list，它就会给你建一个分级表，
+S1: 把你提到的每个工具放进它该在的位置。如果你输入 /over the shoulder，
+S1: 这些前后对比数字就会直接出现在你身后。如果你输入 /grade wipe，
+S1: 它会给你的整段视频重新打光并调色。如果你输入 /glass graph，
+S1: 每当你提到百分比，它就会加上这种玻璃风格面板。要做这些，直接去 Claude，
+S1: 选 add custom connector，输入这里这个网址，这会正式把 Higgsfield 连到 Claude。评论 effects，我会把这套完整设置加另外 200 个代码发给你。

@@ -1,0 +1,8 @@
+S1: For writing emails, don't use Gmail, use Claude.
+S1: For brainstorming, stop using Google Docs, use ChatGPT.
+S1: For research, don't use Google anymore, use Perplexity.
+S1: For making AI images, stop using Nano Banana and use ChatGPT Image 2.
+S1: For making AI videos, don't use Runway, use Higgsfield.
+S1: For building apps and websites, stop using Replit and just use Codex.
+S1: For typing, please stop using your keyboard and just use Whisper Flow.
+S1: For learning more about AI, stop buying courses and just follow me.

@@ -1,0 +1,8 @@
+S1: ChatGPT 有 25% 的时间在对你撒谎。
+S1: 打开这个隐藏设置，强制它永远说真话。
+S1: 先进 ChatGPT，点你的名字，再点 personalization，在 custom instruction 下面，
+S1: 你要粘进这个来自 MIT 的提示词，它确保 ChatGPT 核验并检查逻辑、事实、完整性和偏见，
+S1: 然后它会反思，如果置信分数低于 0.8，它会重试那个输出。
+S1: 所以你要把那个拿过来，粘到 custom instructions 下面，点 save。
+S1: 这样就能确保 ChatGPT 永远说真话、永远不撒谎。
+S1: 想要这个提示词，加上我每天用的其他每一个提示词，记得关注我，评论 prompt，我发给你。

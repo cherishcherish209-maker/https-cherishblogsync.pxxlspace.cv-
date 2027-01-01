@@ -1,0 +1,7 @@
+S1: You can now connect Claude directly to Meta and the result may have just killed ad agencies.
+S1: You can now add Meta ads as a custom connector inside of Claude where it can create ads, manage campaigns, and look at all of your analytics.
+S1: Let me show you how to set this up in the next 30 seconds. First you want to google Facebook ads MCP and then click on the first link. Then scroll down and copy this link right here.
+S1: Now you want to come over to Claude and then go to customize, then connectors, then choose add custom connector. Just name it Meta ads and paste in that link right here.
+S1: Now if I say find trends in my ads this week that I would've never found myself, Claude is going to pull that data directly from your ad account.
+S1: And if you combine this with the Higgsfield MCP, you can literally just upload your product image and then say create 10 static ads using Higgsfield and then use the images to create a high converting campaign inside my meta ad account. And literally design the entire campaign to be as high converting as possible.
+S1: If you want a full guide on exactly how you can set this up, make sure you follow me and drop Meta in the comments and I'll send it over to you.
