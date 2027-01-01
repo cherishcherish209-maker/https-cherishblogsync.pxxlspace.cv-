@@ -1,0 +1,51 @@
+[08:52] publish by owner's adjudication. The
+[08:55] fail was never rewritten as a pass. That
+[08:58] pair of lines is the whole philosophy in
+[09:00] miniature. The system stays honest and
+[09:03] the user stays in charge. Homework. And
+[09:06] it is a thinking exercise, not a
+[09:09] building project. Tonight, name the one
+[09:12] decision your agent makes over and over.
+[09:14] The retry that runs away, the alert that
+[09:17] cries wolf, the check you reexplain
+[09:20] every week. Then run it through the
+[09:22] test. Is it finite? Can you bound the
+[09:25] inputs? Can you fix the list of actions?
+[09:28] And do you already know the rule? If it
+[09:30] passes all four, write it down as a
+[09:33] policy. inputs with ranges, actions in a
+[09:36] fixed list, rules in order, an else
+[09:39] line, and a guard for the one answer
+[09:41] that must never slip through. If it
+[09:44] fails the test, that is a finding, too.
+[09:46] That decision belongs to a person, and
+[09:49] the honest move is to build the
+[09:50] escalation, not the automation. Either
+[09:53] way, you stop improvising. Two ways to
+[09:56] get the working files, both in the
+[09:58] Learnmuse store at
+[09:59] learnmuse.mmyshopify.com
+[10:02] linked in the description. First, the
+[10:04] pulse protocol kit. All nine starter
+[10:07] policies in readable source, the full
+[10:10] guide, the templates, and the decision
+[10:12] log and escalation ledger. Every run
+[10:14] lands in everything this video described
+[10:17] ready to run tonight. Second, the whole
+[10:20] stack the way this channel runs it. The
+[10:22] complete learn muse upgrade package.
+[10:25] That is the three parts together. ICM
+[10:28] holding the truth, pulse enforcing the
+[10:30] decisions, and Phineium reading the web
+[10:33] fast and verified. Plus the extras that
+[10:35] make the system easy to start. the quick
+[10:38] start guide, three workflow templates
+[10:40] for creators, students, and small
+[10:42] businesses, the evaluation kit with five
+[10:45] repeatable tests, the super dreaming
+[10:47] add-on, and the sweep maintenance
+[10:49] command. One package, the full system.
+[10:53] Your Muse is not inconsistent because it
+[10:55] is careless. It is inconsistent because
+[10:57] nobody wrote the decisions down. Write
+[11:00] one down tonight.

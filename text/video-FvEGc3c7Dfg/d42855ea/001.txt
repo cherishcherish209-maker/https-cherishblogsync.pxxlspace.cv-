@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 06:50:30 CST｜转写成功 2027-01-01 06:54:04 CST】
+【来源：官方自动字幕（FvEGc3c7Dfg.en-orig.json3），第1次尝试成功】
+[00:03] [music]
+[00:07] Learn Muse.
+[00:10] >> Ask your muse the same question twice
+[00:12] and you can get two different answers.
+[00:14] Ask it to retry a failed job and it
+[00:17] might retry forever or give up on the
+[00:20] first try. It pings you about things
+[00:22] that do not matter and stays silent
+[00:24] about the one thing that did. None of
+[00:27] that is a knowledge problem. Your muse
+[00:29] is smart enough. The problem is that
+[00:31] nobody ever wrote down how it should
+[00:33] decide. So, it improvises every single
+[00:36] time. And improvisation does not repeat.
+[00:40] This video is about the fix. This
+[00:42] channel runs, a tiny protocol called
+[00:44] pulse, which takes the decisions your
+[00:47] agent makes over and over and turns each
+[00:49] one into a short file that can be
+[00:51] checked completely before it ever runs.
+[00:54] By the end, you will know the one test a
+[00:57] decision has to pass, the four parts of
+[00:59] every run, and how to write your first
+[01:01] policy tonight. Pulse is a small
+[01:04] language for decisions, not for
+[01:06] programs. A pulse policy is a short file
+[01:10] that does exactly one job. Given bounded
+[01:13] inputs and a fixed list of actions, it
+[01:15] picks one action, nothing else. It
+[01:18] cannot loop. It cannot call anything. It
+[01:21] cannot improvise because there is
+[01:23] nowhere in the file for improvisation to
+[01:25] live. That smallness is the whole point.
+[01:28] You can read any policy in this video
+[01:31] top to bottom in under a minute. And
+[01:33] because the file is small and the inputs
+[01:36] are bounded, every decision it can ever
+[01:38] make can be listed in a table and
+[01:40] checked in advance, all of them by an
+[01:43] independent checker. You do not trust a
+[01:46] policy because it sounds right. You
+[01:48] trust it because every row of its table
+[01:50] was verified before it ran. Not every
+[01:53] decision deserves a policy and pulse
+[01:56] starts with a test to sort them. A
+[01:58] decision becomes a policy when it passes
+[02:01] four checks. First, it is finite. The
+[02:04] same decision comes up again and again
+[02:06] in the same shape. Second, the inputs
+[02:09] are bounded. Each one is a count, a
+[02:12] state, or a measurement with a declared
+[02:14] range. So nothing outside that range can
+[02:17] ever be handed in. Third, the actions
+[02:20] are fixed. A short list written down in
+[02:22] advance and the policy may only ever
+[02:26] answer with one of them. Fourth, and
+[02:28] this is the one people skip, the rule is
+[02:31] yours. You, the person who owns the
+[02:33] outcome, already know what should happen
+[02:36] in each case. Pulse does not invent your
+[02:39] judgment. It writes your judgment down
+[02:41] so it gets applied the same way every
+[02:44] time, including at 2 in the morning when
+[02:46] nobody is watching. And when a decision
+[02:49] fails the test, that is not a dead end.
+[02:52] It means the decision belongs to a
+[02:54] person and Pulse's job changes. Escalate
+[02:57] it to that person with the evidence
+[02:59] attached. Every pulse run has four
+[03:02] parts, always in the same order. Gather.
+[03:05] A script collects the inputs, the
+[03:07] counts, the states, the measurements.
+[03:09] The script never decides anything. It
+[03:11] only reports. Decide. The policy reads
+[03:15] the inputs and picks exactly one action.
+[03:18] The first matching rule wins. And a
+[03:20] guard can veto an action the rules would
+[03:22] otherwise allow. Cross check. An oracle,
+[03:26] a second implementation written
+[03:28] independently from the policy's stated
+[03:30] intent, verifies the decision table. If
+[03:33] the oracle and the policy ever disagree,
+[03:36] the run is void. It does not matter
+[03:39] which one looked right. A disagreement
+[03:41] means something is wrong and wrong means
+[03:44] stop. Then act or escalate. The agent
+[03:47] carries out the action or files an
+[03:49] escalation with the evidence attached.
+[03:52] Either way, the run lands in the
+[03:54] decision log. So a month later, you can
+[03:56] ask what happened and get a receipt
+[03:58] instead of a shrug. Gather, decide,
+[04:01] crosscheck, act, or escalate. That
+[04:04] rhythm is the entire machine. Here is a
+[04:08] real policy, the sign-in policy from the
+[04:11] starter pack, and it fits on one screen.
+[04:14] It takes four inputs, each with a range,
+[04:16] whether the user is verified 0 or 1,

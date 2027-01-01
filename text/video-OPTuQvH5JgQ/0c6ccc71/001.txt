@@ -1,0 +1,100 @@
+【来源：官方自动字幕（OPTuQvH5JgQ.en-orig.json3），第1次尝试成功】
+[00:03] [music]
+[00:07] Learn Muse. [music]
+[00:10] Ask Chat GPT to sort out a messy group
+[00:12] chat and it hands you a beautiful
+[00:14] answer, a neat summary, a tidy list,
+[00:18] everything spelled out right there in
+[00:19] the chat window. Then you copy it, you
+[00:22] paste it, you open your calendar, your
+[00:24] reminders, your files, and you carry out
+[00:27] every step yourself. Now, ask Muse the
+[00:30] same thing with the same accounts
+[00:31] connected and the list lands where lists
+[00:34] live, the dates land on the calendar,
+[00:36] and the follow-ups get drafted for your
+[00:38] approval. Same question, two very
+[00:41] different endings. This special runs
+[00:44] three everyday jobs through both tools,
+[00:46] start to finish, on the same sample
+[00:48] material, and grades the only thing that
+[00:51] matters on a busy day. at the end what
+[00:54] is actually done and what is still
+[00:56] sitting in a chat window waiting for
+[00:58] you. No benchmark charts, no
+[01:00] intelligence contest, just work and
+[01:03] where the work ends up. First, the rules
+[01:06] of this comparison because fairness is
+[01:08] the whole point. Every job in this video
+[01:11] uses sample data. one invented volunteer
+[01:14] named Alex who is organizing a
+[01:17] neighborhood park cleanup with a group
+[01:19] chat, a set of meeting notes, and a
+[01:22] Saturday to plan. Nothing real is on
+[01:24] screen and you can copy every move
+[01:27] safely. Second, this is a channel about
+[01:30] Muse, so the home team advantage is real
+[01:33] and the honest way to handle it is to
+[01:35] grade workflow, not smarts. We are not
+[01:38] asking which model writes the prettier
+[01:41] paragraph. We are asking what each tool
+[01:43] does with the job after the paragraph.
+[01:46] Third, every capability mentioned here
+[01:48] is documented by the company that makes
+[01:51] the tool and the sources are linked in
+[01:53] the description. Where a feature needs a
+[01:56] paid plan, a connected account, or a
+[01:58] permission you grant, the narration says
+[02:01] so out loud. And fourth, chat GPT gets
+[02:04] its full strength here, including its
+[02:06] agent mode. No straw men. If chat GPT
+[02:10] wins a round, this video says so in so
+[02:13] many words. And if a round is a tie, it
+[02:16] gets called a tie. Job one, the message
+[02:19] wall. The job this channel taught in
+[02:21] lesson 20. Alex's cleanup has a group
+[02:24] chat of 40ome messages, supply offers,
+[02:27] two time changes, a long debate about
+[02:30] coffee, and three people volunteering
+[02:32] for jobs nobody wrote down. In chat GPT,
+[02:35] Alex pastes the thread and asks for a
+[02:38] to-do list. The answer is genuinely
+[02:40] good. Owners are named, deadlines are
+[02:43] pulled out. The coffee debate is
+[02:45] correctly ignored. It is also at that
+[02:48] moment a paragraph. Alex still has to
+[02:51] move every item into a task app, attach
+[02:53] the dates, and chase the people who
+[02:55] never confirmed. ChatGpt answered. The
+[02:58] carrying is still Alex's. Now, the same
+[03:01] thread in Muse with Alex's accounts
+[03:04] connected and permission granted. Muse
+[03:06] reads the same messages, builds the same
+[03:09] list, and then the list goes to work.
+[03:11] Items land in a task list with the dates
+[03:14] attached. A draft message goes back to
+[03:16] the group confirming who owns what, and
+[03:19] the two open questions get flagged
+[03:21] instead of buried. Alex approves the
+[03:24] send before anything goes out because
+[03:26] Muse asks first at the steps that
+[03:28] matter. Notice too what did not happen
+[03:31] in either run. Nobody learned a new app.
+[03:34] Nobody wrote a prompt with special
+[03:36] syntax. And nobody did anything a first
+[03:39] week user could not do. The ask was
+[03:42] identical in plain words both times.
+[03:45] Count the endings. One tool produced
+[03:48] text about the work. The other moved the
+[03:50] work. That is the argument of this whole
+[03:53] video in miniature. And it repeats. Job
+[03:56] two. meeting notes into next steps.
+[03:59] Alex's cleanup committee met for an hour
+[04:02] and the notes are the usual swamp. Half
+[04:05] sentences, names without tasks, and one
+[04:07] decision about the rain recorded three
+[04:10] different ways. Paste it into chat GPT.
+[04:13] The notes come back as a clean summary
+[04:15] with action items listed, and it reads
+[04:17] beautifully. It also lives in the chat.
+[04:20] the follow-up message to the committee,

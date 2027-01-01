@@ -1,0 +1,100 @@
+[02:57] states quite clearly that it's off by
+[02:59] default. Honestly, I really don't
+[03:00] understand what Alibaba’s product
+[03:02] managers were thinking—why leave such a
+[03:04] core, essential feature turned off by
+[03:05] default? What’s even more annoying is
+[03:07] that if you use a third-party platform,
+[03:09] the name might be different; some call
+[03:11] it "preciseedit," while others just turn
+[03:12] it on for you in the background by
+[03:14] default. So, if you’ve tried this model
+[03:16] before and thought it was just "meh,"
+[03:17] don't jump to conclusions—go back and
+[03:19] check if that switch was actually turned
+[03:21] on. Of course, I have to pour some cold
+[03:23] water on this: flipping the switch
+[03:24] doesn't mean everything is perfect. In
+[03:26] that same test, after turning the switch
+[03:28] on, they asked it to change the shop
+[03:29] sign at the entrance to a carpet. The
+[03:31] sign changed, but the wooden steps at
+[03:32] the door disappeared along with it. When
+[03:34] asked to change the character's brooch
+[03:36] to silver, the belt buckle also turned
+[03:38] silver. To put it simply, it can lock
+[03:39] the specific areas you measure, but
+[03:41] judging by these cases, it still tends
+[03:43] to accidentally affect areas that are
+[03:45] too close or have similar textures. Also
+[03:47] , one thing must be clear: the so-called
+[03:49] 100 or 500 consecutive rounds of
+[03:50] modification are currently just official
+[03:52] demos. The most we've been able to find
+[03:54] from third-party tests is 25 rounds.
+[03:56] When the company shows off its muscles,
+[03:57] we should just take it with a grain of
+[03:58] salt. When it comes to actual project
+[04:00] work, don't count on using it for
+[04:02] hundreds of consecutive edits. Let's pit
+[04:04] it against its peers and see where it
+[04:06] really stands. First, look at the
+[04:08] human-rated Arena leaderboard. In
+[04:09] single-image editing, it scored 1481
+[04:11] points, tying for third—118 points
+[04:14] higher than its own 2.1 version. However
+[04:16] , it just hit the board, so the vote
+[04:17] count is low, and the score may still
+[04:19] change later. Also, note that this score
+[04:21] doesn't tell you how it performs with
+[04:22] successive edits. What if you edit it 20
+[04:24] times in a row? An AI platform actually
+[04:26] ran a comparison, taking the same
+[04:27] magazine cover and changing the model's
+[04:29] outfit 20 times consecutively. After
+[04:31] running it, NanoBanana 3 ended up with
+[04:33] skin full of color noise. The model's
+[04:35] originally hazel eye turned directly
+[04:37] into a reddish-brown.
+[04:38] As for Queen, the freckles, skin tone,
+[04:40] and original eye color were all
+[04:42] preserved.
+[04:43] Looking at the face alone, it's
+[04:45] impressive, but it has plenty of issues
+[04:47] .
+[04:50] The original blue background slowly
+[04:50] turned gray, a small white flower from a
+[04:51] previous outfit inexplicably stayed in
+[04:51] the background, and the smallest line of
+[04:52] English text misspelled "winter" as "
+[04:52] weimer."
+[04:55] More importantly, its performance is
+[04:57] inconsistent and somewhat relies on luck
+[04:59] . Running the same 20 edits twice, the
+[05:01] deviation was 10.5 the first time and
+[05:03] jumped to 27.3 the second time. For
+[05:05] comparison, NanoBanana 3 was 9.6, and
+[05:08] the most stable was GPTImage 2.6, with a
+[05:10] deviation of only 5.5. Next, let's look
+[05:12] at text rendering, which is prone to
+[05:14] failure. The test scenario was a night
+[05:16] market street with signs in 10 different
+[05:18] languages. Queen got seven right, but
+[05:20] missed Korean, Arabic, and Hindi. The
+[05:22] other two services got all 10 signs
+[05:24] correct. The good news is that for our
+[05:25] most used languages, Chinese and English
+[05:27] , it didn't make mistakes this time. If
+[05:29] its stability and multilingual
+[05:30] capabilities can't beat the competition
+[05:31] , why should we consider it? The reason
+[05:33] is simple: it’s cheap and generates
+[05:35] images quickly. Generating a 1K image
+[05:37] costs only 1.2 cents per API call, while
+[05:39] NanoBanana 3 costs 3.4 cents, and GPT
+[05:41] High-Res costs 5.3 cents—nearly three to
+[05:44] four times as much. Drawing a new image
+[05:46] from scratch takes it just over 20
+[05:48] seconds, while GPT takes over 45 seconds
+[05:50] . However, the difference isn't as
+[05:51] significant when it comes to image

@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 06:27:47 CST｜转写成功 2027-01-01 06:33:38 CST】
+【来源：官方自动字幕（NgetrHSlBAQ.en-orig.json3），第1次尝试成功】
+[00:00] Paperclip plus Hermes agent is absurd.
+[00:03] How many AI chats do you have open right
+[00:05] now? And which one is actually doing
+[00:07] your work? What if they had a boss? A
+[00:09] boss that isn't you? I'll show you
+[00:11] inside AgentOS.
+[00:13] Today, you'll see how to run a team of
+[00:14] AI agents with Paperclip and Hermes. And
+[00:17] later, I'll tell you about the thing our
+[00:19] CEO agent did that nobody asked it to
+[00:22] do. Let's start with the problem.
+[00:24] Most of us use AI one chat at a time.
+[00:27] You open a chat, then another one. Soon,
+[00:30] you've got 20 tabs and you're copying
+[00:32] and pasting between them all day. You're
+[00:34] the messenger.
+[00:36] Then your laptop restarts and you're
+[00:37] setting it all up again. An AI agent
+[00:40] team works differently. Each agent has
+[00:42] one job. The jobs connect to one goal.
+[00:45] The tasks sit on a board where you can
+[00:47] see them. So you stop managing chats and
+[00:49] you start managing work. So what are
+[00:51] Paperclip and Hermes? Paperclip is an
+[00:54] open source app for managing AI agents.
+[00:57] Open source means the code is public and
+[00:59] you can run it yourself.
+[01:00] Think of it as the office. It holds your
+[01:02] org chart, your task board, your
+[01:05] schedules, and your limits. Hermes agent
+[01:07] is the worker. It's an open source AI
+[01:10] agent made by Nous Research. It can use
+[01:12] tools to do real tasks. It remembers
+[01:15] things from one session to the next, and
+[01:17] it can save what it learns as skills so
+[01:19] it can use them again. Paperclip has a
+[01:21] built-in connector for Hermes.
+[01:23] That connector is called an adapter. You
+[01:26] install Hermes on the same computer,
+[01:28] pick the Hermes adapter for an agent,
+[01:30] and that agent now runs on Hermes, and
+[01:32] you're not locked in.
+[01:34] Paperclip also works with other agents
+[01:36] like OpenCrow and Claude Code. So one
+[01:39] team can have different workers in
+[01:40] different seats. The easy way to
+[01:42] remember it is this. Paperclip manages,
+[01:45] Hermes does.
+[01:47] Okay, let's build this team. Picture a
+[01:49] small company. At the top, there's a
+[01:51] CEO. Under the CEO, you might have a
+[01:54] CTO who looks after the tech and a CMO who
+[01:56] looks after marketing.
+[01:58] Under them, you've got engineers,
+[02:00] marketers, and operations people. In
+[02:02] Paperclip, every one of those can be an
+[02:05] AI agent. Each agent gets a name, a
+[02:08] role, a title, and a boss. That last
+[02:10] part matters. The boss line tells you
+[02:13] who reports to who, so work can be
+[02:15] passed down the chain. You can click on
+[02:17] any agent and see what it's been doing.
+[02:19] You can see its tasks, its recent runs,
+[02:22] and what it's working on.
+[02:24] You can also run more than one company,
+[02:26] so you could keep your agency in one and
+[02:28] a side project in another with separate
+[02:30] agents and tasks. Start small though. A
+[02:33] CEO and two helpers is plenty.
+[02:36] In our setup, the CEO agent is called
+[02:38] Ada, and the marketing officer is called
+[02:41] Ogilvy. Ogilvy wrote a full two-week
+[02:43] email sequence. The plan and the emails
+[02:46] were sitting right there on the task.
+[02:48] Now, how do you tell this team what to
+[02:50] do? You give the CEO one clear goal.
+[02:53] Here's an example. Ask Ada to grow your
+[02:56] community. Tell her to find the main
+[02:58] things people search about AI
+[03:00] automation. Quick pause before I show
+[03:02] you the next part. We've got a 30-day
+[03:04] Agent OS roadmap. It's inside the AI
+[03:07] Profit Boardroom along with the full
+[03:09] Agent OS zip file ready to install.
+[03:11] Agent OS is our own dashboard, and you
+[03:14] can use Paperclip and Hermes inside it.
+[03:16] The roadmap is complete, so you have a
+[03:18] path to follow as you learn it instead
+[03:20] of guessing what to try next. There are
+[03:22] also four coaching calls every week. If
+[03:25] your Hermes agent won't connect or your
+[03:27] team gets stuck, bring it to a call and
+[03:29] share your screen. Link in the
+[03:31] description or go to
+[03:32] aiprofitboardroom.com.
+[03:34] And if you'd rather start free, come
+[03:36] into the AI Success Lab. It's our free
+[03:38] community, and it's a good first step if

@@ -1,0 +1,100 @@
+[04:20] signin attempts 0 to 9, the account tier
+[04:23] 0 to three, and a risk score 0 to four.
+[04:27] It can answer with exactly four actions:
+[04:30] allow, challenge, deny, or lock. The
+[04:33] rules read in order. Five or more
+[04:35] attempts locks the account no matter
+[04:38] what else is true because that rule is
+[04:40] read first. A verified user whose risk
+[04:43] sits at or under their tier is allowed
+[04:46] in. A verified user above that line gets
+[04:50] a challenge. Risk at the top of the
+[04:52] scale is denied and an else line catches
+[04:55] everything the rules did not name. So
+[04:58] the policy always answers. Underneath
+[05:00] sits one guard. Even if a rule said
+[05:03] allow, the guard vetos it unless the
+[05:06] user is verified and under the attempt
+[05:08] limit. Before this policy ever ran, the
+[05:12] checker enumerated all 400 combinations
+[05:14] of its inputs and confirmed the rules
+[05:17] cover everyone with no contradictions.
+[05:20] 400 decisions checked before the first
+[05:23] one was ever made. The starter pack
+[05:25] ships nine policies and together they
+[05:28] cover the decisions a working agent
+[05:30] makes every day. Login controls signins.
+[05:33] Retry bounds the retries so a failing
+[05:36] job stops instead of spinning. Submit
+[05:39] gates anything sent or filed in your
+[05:41] name. Space decides sharing and storage
+[05:44] calls. Publish gate stands between
+[05:47] finished work and the publish button.
+[05:49] Alert filter runs the alert bar.
+[05:52] launches and real changes alert. Routine
+[05:54] noise files quietly and anything
+[05:57] unconfirmed holds instead of crying
+[05:59] wolf. AB verdict reads comparison tests
+[06:02] on a schedule. No verdict before day
+[06:05] three, a verdict at day seven only with
+[06:08] a clear margin. Salewatch speaks exactly
+[06:11] once when the first paid order lands and
+[06:14] stays quiet otherwise. And drift check
+[06:16] is the maintenance policy, the one that
+[06:18] keeps a project's files true over time.
+[06:21] Now add up the verification. 400
+[06:24] combinations for login, 360 for retry,
+[06:28] all the way up to 9,100 for drift check.
+[06:32] Across the nine policies, the checker
+[06:34] verified 17,59
+[06:37] input combinations before any of them
+[06:39] ran. The kit also ships each policy
+[06:42] compiled into blood form for places
+[06:44] where a decision has to run fast with no
+[06:47] interpreter. 17,59.
+[06:50] That number is what trust looks like
+[06:53] when it is counted instead of claimed.
+[06:56] Pulse does not stand alone and it is
+[06:58] worth one minute on what it stands on.
+[07:01] This channel runs on ICM, the
+[07:04] interpretable context methodology from
+[07:06] Jake Van Clee and David McDermott, a
+[07:09] folder system that holds the truth about
+[07:11] a project, the brief, the decisions, the
+[07:14] standards in files. A chat can reload
+[07:17] instead of remember. ICM remembers.
+[07:20] Pulse decides. The folder says what is
+[07:23] true. The policies say what happens
+[07:25] next. And they live inside the project
+[07:28] folder they govern. So the rules travel
+[07:30] with the work. If you saw our video on
+[07:33] why your chat is forgetting, that was
+[07:36] the truth layer. This video is the
+[07:38] enforcement layer. Truth without
+[07:41] enforcement drifts. Enforcement without
+[07:44] truth is just confident guessing.
+[07:46] Together they are the stack. this
+[07:48] channel is built on. Here is one real
+[07:51] run from this channel on December 30th.
+[07:54] A finished video reached the publish
+[07:56] gate. The gather script measured all 13
+[07:59] production gates. 12 passed, one failed.
+[08:03] The failing gate was the motion audit,
+[08:05] which read zero movement because the
+[08:07] video stills are static by design. The
+[08:10] gate had been written in an era when our
+[08:13] videos used Zoom and it was now failing
+[08:15] a video for obeying a newer rule. The
+[08:18] policy decided block. That is the policy
+[08:21] doing its job because an unadjudicated
+[08:24] fail never publishes. Not even when
+[08:26] everyone suspects the gate itself is the
+[08:29] problem. The escalation went to the owner
+[08:31] with the receipt attached. Which
+[08:33] gate failed, what it measured, and why
+[08:36] the measurement misled. In this case,
+[08:38] the owner watched the video, confirmed
+[08:41] it was right, and adjudicated. And here
+[08:44] is the part that matters. The log
+[08:46] recorded both facts permanently. Gate
+[08:49] result fail as measured. Decision

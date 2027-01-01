@@ -1,0 +1,94 @@
+[05:52] editing. Changing an outfit takes it 37
+[05:54] seconds, GPT takes 46 seconds, and
+[05:56] NanoBanana 3 is actually the fastest at
+[05:58] 28 seconds.
+[06:00] In my view, if you work in e-commerce,
+[06:02] gaming, or art—areas that require
+[06:04] massive output and repeated fine-tuning
+[06:06] —this translates to real money saved.
+[06:08] But before you really decide to use it,
+[06:10] there are three pitfalls you need to be
+[06:11] aware of. The first trap: the actual
+[06:13] cost of editing images is higher than
+[06:15] the listed price. Looking at the
+[06:16] international pricing, 1K images are
+[06:17] eight cents each; seems cheap, right?
+[06:19] But when you edit an image, you have to
+[06:21] upload the original, and the system
+[06:22] charges another five cents. So, the
+[06:23] actual cost per edit is thirteen cents.
+[06:26] You get ten credits upon signing up, but
+[06:27] since uploading the original counts too
+[06:29] , you'll actually run out after five
+[06:30] edits. They’ve certainly done their math
+[06:32] well. The second trap: it still can't
+[06:34] handle small text. A designer shared a
+[06:36] comparison of a web design, and the
+[06:38] small text was basically a blurry mess.
+[06:40] The most absurd part is that it even
+[06:42] printed color codes directly onto the
+[06:44] navigation bar. So, for those hoping it
+[06:46] can generate precise layouts, don't hold
+[06:48] your breath just yet. The third trap,
+[06:49] and the one most asked about in the
+[06:51] official comments section. It’s not
+[06:53] open-source. We checked the official
+[06:55] post, and out of 111 replies, a full 55
+[06:58] were asking when the model weights would
+[07:00] be released. The previous 2.1 version
+[07:02] could be run locally, but this 3.5
+[07:04] version currently only has a cloud API.
+[07:06] This has definitely disappointed many
+[07:08] users who were looking forward to free
+[07:09] local processing. If, after hearing this
+[07:11] , you still think it’s worth a try for
+[07:13] continuous editing, keep these four
+[07:15] steps in mind. Step one: Go to settings
+[07:18] and turn on the "consistentedit" switch
+[07:20] . Step two: Back up your original images
+[07:22] ; save a new copy after every edit,
+[07:24] don't overwrite. Step three: Don't be
+[07:26] lazy with prompts; explicitly list every
+[07:28] single element in the image that
+[07:29] shouldn't change. A platform once tested
+[07:31] it by asking to change only the cap and
+[07:33] gold thread to black, explicitly keeping
+[07:35] the bottle, text, lighting, and
+[07:36] background as is, but they missed the
+[07:38] small leaf, which ended up turning black
+[07:40] too. Step four: Zoom in to check the
+[07:42] image every few rounds. Once you notice
+[07:44] the image getting blurry or breaking,
+[07:46] immediately revert to the last good
+[07:47] version; don't keep editing a corrupted
+[07:49] file. Also, a quick reminder: if you
+[07:51] need a transparent background, save it
+[07:52] for the very last step, because that
+[07:54] feature and the "consistentedit" switch
+[07:56] cannot be turned on at the same time.
+[07:57] Finally, my own take: no tool is
+[07:59] perfectly flawless; it all depends on
+[08:01] your use case and budget. If you
+[08:03] frequently need to edit portraits or
+[08:05] swap product images and want to save
+[08:07] money, Kunimage 3.5 is currently a very
+[08:09] cost-effective and practical tool. But
+[08:11] if your image contains several foreign
+[08:12] languages, or the requirements are
+[08:14] extremely strict where not a single
+[08:15] detail can be wrong, don't hesitate—
+[08:16] using GPT first will save you a lot of
+[08:18] trouble. Back to those two images at the
+[08:20] beginning: one was ready for delivery,
+[08:21] while the other had to be scrapped and
+[08:23] redone. The difference between them was
+[08:25] actually just that one switch that's off
+[08:26] by default. So next time you find a new
+[08:28] model hard to use, don't be so quick to
+[08:30] complain; try exploring the settings,
+[08:32] and you might just solve the problem.
+[08:34] When you're using AI to edit images,
+[08:36] what's the one thing you're most afraid
+[08:38] of it messing with? Feel free to share
+[08:39] in the comments, and I'll see you in the
+[08:41] next one.

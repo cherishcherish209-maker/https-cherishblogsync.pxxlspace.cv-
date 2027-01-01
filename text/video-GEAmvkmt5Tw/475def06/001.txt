@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 07:21:51 CST｜转写成功 2027-01-01 07:25:47 CST】
+【来源：官方字幕(transcript-api)（transcript-api），第1次尝试成功】
+[00:00] Take a look at these two images on
+[00:01] screen. They use the same model, the
+[00:03] same prompts, and both were edited 16
+[00:05] times in a row. Look at the one on the
+[00:06] left; it’s still clean after the edits.
+[00:08] Then look at the right—the walls are
+[00:10] distorted, the colors are bleeding, and
+[00:11] it’s basically a mess. Where is the
+[00:13] problem? It actually comes down to one
+[00:15] switch. And the most frustrating part is
+[00:17] that this switch is turned off by
+[00:19] default. This is Qwen-Image 3.5, the
+[00:21] image model Alibaba just released on
+[00:23] December 30th. The official demo is
+[00:24] incredibly impressive. They changed the
+[00:26] Mona Lisa's outfit 500 times, yet her
+[00:28] smile and hands remain perfectly
+[00:30] consistent. According to the official
+[00:31] claims, even after over 100 rounds of
+[00:33] edits, as long as you don't ask it to
+[00:34] change a specific area, it will hold it
+[00:36] steady. Seeing this, I bet you’re just
+[00:38] like me, full of questions. If we use it
+[00:40] ourselves, can it really handle that
+[00:41] many edits? If we just flip that switch
+[00:43] , will the image really stop falling
+[00:45] apart? Compared to the current
+[00:47] NanoBanana 3 or GPT, which one should we
+[00:49] actually use? Hello everyone, and
+[00:51] welcome to Shan Shao Tech. The images
+[00:53] and data in today’s video come from
+[00:54] official demos, third-party reviews, and
+[00:56] user tests. I’ve labeled all sources on
+[00:58] screen, so let’s get straight to the
+[01:00] results. Before we talk about the tests
+[01:02] , let’s spend half a minute on why using
+[01:04] AI to edit images used to ruin them over
+[01:06] time. Because for most models on the
+[01:08] market, their so-called "editing" is
+[01:09] actually just redrawing the entire image
+[01:11] from scratch. You might only ask it to
+[01:13] change an outfit, but it ends up
+[01:15] repainting the face, the background, and
+[01:17] all the text on the image too. After one
+[01:19] or two edits, it’s hard to tell, but
+[01:21] once you hit three or five, the face
+[01:23] changes and the text becomes blurry.
+[01:24] It’s just like making photocopies of
+[01:26] photocopies; the more times you print it
+[01:28] , the messier it gets. Alibaba’s new
+[01:30] Qwen-Image 3.5 is specifically designed
+[01:32] to cure this exact problem. In the
+[01:34] official launch video, they write an
+[01:36] address on a piece of cardboard, adding
+[01:38] one character at a time up to 65 times,
+[01:40] and the initial characters still look
+[01:42] exactly the same. Netizens have also
+[01:43] tested it: they merged a person with a
+[01:45] teahouse, then edited it three times—
+[01:47] adding snow, changing the character into
+[01:49] a red cheongsam, and finally adding an
+[01:50] oil-paper umbrella. After three rounds
+[01:52] of edits, the four characters "Wan Qing
+[01:53] Teahouse" on the sign in the background
+[01:55] remained perfectly intact. Plus, it can
+[01:57] reference up to 10 images at once. Take
+[01:58] this game character for example: helmet
+[02:00] , shield, cloak, owl—nine items in total
+[02:02] —and it equipped them all at once, only
+[02:04] adding a tiny bit of an extra horn. The
+[02:06] control is truly impressive. If it’s
+[02:08] that powerful, what’s up with that
+[02:10] broken image at the beginning? Back to
+[02:11] that test: the ones conducting it were a
+[02:13] platform specializing in AI tools for
+[02:15] gaming. They took an image of a
+[02:17] blacksmith shop and one of a ranger,
+[02:18] modifying each 16 times in a row,
+[02:20] explicitly stating in the prompts every
+[02:21] single time: do not change anything else
+[02:23] . And the result? With that switch
+[02:25] turned off, the color deviation in the
+[02:27] areas that weren't supposed to change
+[02:28] hit 37. To give you some context, zero
+[02:30] means no change at all, and 255 means
+[02:32] it’s completely different. In fact, by
+[02:34] the eighth modification, the noise and
+[02:36] weird colors in the image were already
+[02:38] obvious; they ran it again, and it still
+[02:40] fell apart. But as soon as you flip that
+[02:42] switch, the effect changes immediately.
+[02:44] In the two areas specifically measured,
+[02:46] the wine rack and the lion head, color
+[02:48] deviation dropped to zero. As for the
+[02:50] ranger’s face, 98.95%of the pixels were
+[02:52] identical to the original image. This
+[02:54] switch is called "consistentedit" in the
+[02:56] API, and the official documentation
