@@ -1,0 +1,6 @@
+S1: Claude 刚干掉了 Facebook Marketplace。你现在可以给家里任何东西拍张照，Claude 会在一周内替你卖掉，甚至替你和买家谈判。
+S1: 下面是接下来 30 秒的确切设置方法。先来到 Claude，选 code，然后粘贴这里的链接并说安装这个技能。这会给 Claude 13 个 Facebook Marketplace 技能，每个都做不同的事。
+S1: 这样当你给它家里任何东西的照片时，它会替你写好整个商品 listing，甚至查那件东西最近在你所在地区实际卖了多少钱，这样你永远不会定价太低。
+S1: 它还会把你拍的照片变成专业的产品照，让你的 listing 排在最前面。现在是关键技巧。你要点左侧的 plugins，再点 connectors，连接 Google Chrome。
+S1: 然后对 Claude 说，翻看我的 Marketplace 消息，和每个买家谈判争取你能拿到的最高价，并和出价最高的人约好取货。Claude 随后会进入你的 Marketplace 消息，替你和每个买家谈判、守住你的价格，这样你再也不用应付压价了。
+S1: 如果你想要完整的设置指南，就关注我并在评论里留 Marketplace，我会把你需要的一切都发给你。

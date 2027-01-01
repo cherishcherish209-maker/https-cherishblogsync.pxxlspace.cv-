@@ -1,0 +1,7 @@
+S1: What happens when you ask Claude to get you a raise? I tried this and I went from making eighty thousand dollars to a hundred and twenty thousand dollars.
+S1: First you're going to want to come over to Claude, click Plugins on the left, search Gmail and connect it.
+S1: Then just open a new chat and say, here's my job title, my city and what I make. Find out exactly what people in my role are getting paid right now and tell me if I'm underpaid.
+S1: Claude is then going to come back with your real market number and tell me if I'm underpaid. Then you just want to stay in the same chat and say, now go through my email and pull out every win I had this year, every problem that I fixed and every time someone thanked me.
+S1: Claude is then going to build a paper trail of your own value and it finds things you completely forgot you did.
+S1: Here's the trick. You want to say, now write the exact script for the raise conversation, including every pushback my boss could give and exactly what I say back. Claude is then going to write the whole thing word for word so there's nothing your boss can say that you're not ready for.
+S1: If you want to do this yourself and want all my prompts, just follow me and drop raise in the comments and I'll shoot them over to you.

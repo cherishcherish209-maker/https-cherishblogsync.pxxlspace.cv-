@@ -1,0 +1,2 @@
+S1: 写听起来像真人写的东西？Claude。争论一个决策？Claude。解释简单的事？ChatGPT。学难的主题？Gemini。写脚本？Claude。快速研究？Gemini。问随机的生活问题？ChatGPT。把零散想法变成计划？ChatGPT。了解当下的互联网？Grok。求职申请？Claude。想内容创意？ChatGPT。找当前趋势？Grok。改进简历？Claude。更快学 AI？
+S1: 关注 MavGPT，每天看 AI 小技巧。

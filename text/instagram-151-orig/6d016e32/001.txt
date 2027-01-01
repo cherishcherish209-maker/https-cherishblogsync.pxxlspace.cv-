@@ -1,0 +1,5 @@
+S1: If you've used ChatGPT in the past seven days, you need to watch this video. Because there are three hidden privacy settings in ChatGPT that almost nobody checks and they take about 30 seconds to fix.
+S1: So first you want to click your name, then settings, then data controls. Then you just want to go to shared links and anyone with one of those links can still open it and make sure to delete all of them.
+S1: Then you just want to go to security and login and log out of all devices because you're probably still logged in on computers that you haven't touched in months.
+S1: And now here's the final one that actually protects your privacy. Just come to settings, then data controls, and turn off improve the model for everyone. This is going to stop ChatGPT from sharing your chats and using it to train its models.
+S1: So if you want my full list of privacy settings for ChatGPT, just follow me and drop privacy in the comments and I'll shoot them all over to you.
