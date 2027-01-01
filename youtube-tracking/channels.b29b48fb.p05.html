@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>追踪频道名单 · 第 5 页 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap"><div class="hero"><h1>追踪频道名单</h1><p>共 168 个频道</p><div class="actions"><a href="index.html">追踪视频</a></div></div><a class="strip" href="122-ZEY择一情感-zeydate.html"><div class="ph">Y</div><div class="body"><h3>ZEY 择一情感（@zeydate）</h3><p>空间内已导入 22 条视频，最新视频 2026-12-27。</p><div class="meta"><span>2026-12-27</span><span>ZEY 择一情感</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="116-Teyir科技-teyir-com.html"><div class="ph">Y</div><div class="body"><h3>Teyir科技（@teyir-com）</h3><p>空间内已导入 23 条视频，最新视频 2026-12-27。</p><div class="meta"><span>2026-12-27</span><span>Teyir科技</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="channel-UCnhwYrZgS9Tm2GS6P4wJ2Ig.html"><div class="ph">Y</div><div class="body"><h3>林sasa在上海（@linsasa-liu）</h3><p>空间内已导入 21 条视频，最新视频 2026-12-27。</p><div class="meta"><span>2026-12-27</span><span>林sasa在上海</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="010-艾伦技术工坊-masteralanlab.html"><div class="ph">Y</div><div class="body"><h3>艾伦技术工坊（@masteralanlab）</h3><p>空间内已导入 16 条视频，最新视频 2026-12-26。</p><div class="meta"><span>2026-12-26</span><span>艾伦技术工坊</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="012-Seven科技生活-7techlife.html"><div class="ph">Y</div><div class="body"><h3>Seven科技生活（@7techlife）</h3><p>空间内已导入 18 条视频，最新视频 2026-12-26。</p><div class="meta"><span>2026-12-26</span><span>Seven科技生活</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="036-爱折腾的折纸-zztinkerlab.html"><div class="ph">Y</div><div class="body"><h3>爱折腾的折纸（@zztinkerlab）</h3><p>空间内已导入 6 条视频，最新视频 2026-12-26。</p><div class="meta"><span>2026-12-26</span><span>爱折腾的折纸</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="047-瑞恩情感TV-ryan91pro.html"><div class="ph">Y</div><div class="body"><h3>瑞恩情感TV（@ryan91pro）</h3><p>空间内已导入 25 条视频，最新视频 2026-12-26。</p><div class="meta"><span>2026-12-26</span><span>瑞恩情感TV</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="050-壹启项目拆解社-壹启项目拆解社.html"><div class="ph">Y</div><div class="body"><h3>壹启项目拆解社（@壹启项目拆解社）</h3><p>空间内已导入 6 条视频，最新视频 2026-12-25。</p><div class="meta"><span>2026-12-25</span><span>壹启项目拆解社</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="052-兼爱情感-jianaiqinggan.html"><div class="ph">Y</div><div class="body"><h3>兼爱情感（@jianaiqinggan）</h3><p>空间内已导入 15 条视频，最新视频 2026-12-25。</p><div class="meta"><span>2026-12-25</span><span>兼爱情感</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="053-无人知晓的Luke-lukevoidx.html"><div class="ph">Y</div><div class="body"><h3>无人知晓的Luke（@lukevoidx）</h3><p>空间内已导入 15 条视频，最新视频 2026-12-25。</p><div class="meta"><span>2026-12-25</span><span>无人知晓的Luke</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="055-薛定谔船长-captain-wu.html"><div class="ph">Y</div><div class="body"><h3>薛定谔船长（@captain-wu）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-25。</p><div class="meta"><span>2026-12-25</span><span>薛定谔船长</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="060-亚蕾克斯-Alex-Suen-alexsuen.html"><div class="ph">Y</div><div class="body"><h3>亚蕾克斯 · Alex Suen（@alexsuen）</h3><p>空间内已导入 18 条视频，最新视频 2026-12-25。</p><div class="meta"><span>2026-12-25</span><span>亚蕾克斯 · Alex Suen</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="077-林恩环球记-daoyanlinen.html"><div class="ph">Y</div><div class="body"><h3>林恩环球记（@daoyanlinen）</h3><p>空间内已导入 16 条视频，最新视频 2026-12-24。</p><div class="meta"><span>2026-12-24</span><span>林恩环球记</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="080-小文智能日记-小文智能日记.html"><div class="ph">Y</div><div class="body"><h3>小文智能日记（@小文智能日记）</h3><p>空间内已导入 15 条视频，最新视频 2026-12-24。</p><div class="meta"><span>2026-12-24</span><span>小文智能日记</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="098-Porter科技迷-porter-tech.html"><div class="ph">Y</div><div class="body"><h3>Porter科技迷（@porter-tech）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-23。</p><div class="meta"><span>2026-12-23</span><span>Porter科技迷</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="channel-UCIl1nWLhMDxMyXIL7Sf8rVw.html"><div class="ph">Y</div><div class="body"><h3>吉豆茄（@jidouqie）</h3><p>空间内已导入 12 条视频，最新视频 2026-12-23。</p><div class="meta"><span>2026-12-23</span><span>吉豆茄</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="100-贝吉塔Again-0xjackkk.html"><div class="ph">Y</div><div class="body"><h3>贝吉塔Again™（@0xjackkk）</h3><p>空间内已导入 19 条视频，最新视频 2026-12-23。</p><div class="meta"><span>2026-12-23</span><span>贝吉塔Again™</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="102-Whyke实验室-whykelab.html"><div class="ph">Y</div><div class="body"><h3>Whyke实验室（@whykelab）</h3><p>空间内已导入 6 条视频，最新视频 2026-12-23。</p><div class="meta"><span>2026-12-23</span><span>Whyke实验室</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="104-一人工廠-AI-研究所-onemanfactoryai.html"><div class="ph">Y</div><div class="body"><h3>一人工廠 - AI 研究所（@onemanfactoryai）</h3><p>空间内已导入 9 条视频，最新视频 2026-12-23。</p><div class="meta"><span>2026-12-23</span><span>一人工廠 - AI 研究所</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="107-Hola-Slashie-斜槓說-holaslashie9810.html"><div class="ph">Y</div><div class="body"><h3>Hola Slashie 斜槓說（@holaslashie9810）</h3><p>空间内已导入 16 条视频，最新视频 2026-12-22。</p><div class="meta"><span>2026-12-22</span><span>Hola Slashie 斜槓說</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="110-不一样的强哥-qgshare.html"><div class="ph">Y</div><div class="body"><h3>不一样的强哥（@qgshare）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-22。</p><div class="meta"><span>2026-12-22</span><span>不一样的强哥</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="111-半路极客-halfgeek.html"><div class="ph">Y</div><div class="body"><h3>半路极客（@halfgeek）</h3><p>空间内已导入 24 条视频，最新视频 2026-12-22。</p><div class="meta"><span>2026-12-22</span><span>半路极客</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="113-江川枫-Maple-江川枫.html"><div class="ph">Y</div><div class="body"><h3>江川枫·Maple（@江川枫）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-21。</p><div class="meta"><span>2026-12-21</span><span>江川枫·Maple</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="117-谛都山Didushan-didushan.html"><div class="ph">Y</div><div class="body"><h3>谛都山Didushan（@didushan）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-21。</p><div class="meta"><span>2026-12-21</span><span>谛都山Didushan</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="120-SofM-Blog-sofmblog.html"><div class="ph">Y</div><div class="body"><h3>SofM Blog（@sofmblog）</h3><p>空间内已导入 2 条视频，最新视频 2026-12-20。</p><div class="meta"><span>2026-12-20</span><span>SofM Blog</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="121-七七行銷筆記-77mediabook.html"><div class="ph">Y</div><div class="body"><h3>七七行銷筆記（@77mediabook）</h3><p>空间内已导入 15 条视频，最新视频 2026-12-20。</p><div class="meta"><span>2026-12-20</span><span>七七行銷筆記</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="123-安迪跨境-Andy-Cross-Border-andycrossborder.html"><div class="ph">Y</div><div class="body"><h3>安迪跨境 Andy Cross Border（@andycrossborder）</h3><p>空间内已导入 30 条视频，最新视频 2026-12-19。</p><div class="meta"><span>2026-12-19</span><span>安迪跨境 Andy Cross Border</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="125-多米数字空间-domidigitalspace.html"><div class="ph">Y</div><div class="body"><h3>多米数字空间（@domidigitalspace）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-19。</p><div class="meta"><span>2026-12-19</span><span>多米数字空间</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="126-大娱大乐分享-bigsharing.html"><div class="ph">Y</div><div class="body"><h3>大娱大乐分享（@bigsharing）</h3><p>空间内已导入 17 条视频，最新视频 2026-12-19。</p><div class="meta"><span>2026-12-19</span><span>大娱大乐分享</span></div></div><span class="badge">追踪频道</span></a><a class="strip" href="127-Ai星码解说-aixingma.html"><div class="ph">Y</div><div class="body"><h3>Ai星码解说（@aixingma）</h3><p>空间内已导入 15 条视频，最新视频 2026-12-18。</p><div class="meta"><span>2026-12-18</span><span>Ai星码解说</span></div></div><span class="badge">追踪频道</span></a><div class="pager"><a href="channels.html">首页</a><a href="channels.b29b48fb.p04.html" rel="prev">上一页</a><span>第 5 / 6 页</span><a href="channels.b29b48fb.p06.html" rel="next">下一页</a></div>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
