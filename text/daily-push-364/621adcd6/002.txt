@@ -1,0 +1,100 @@
+7:52 Balmer break on its own would be a puzzle. A break this deep in an object
+7:56 this red, this early is a shout. It says the light is not coming from a
+8:01 spread-out crowd of stars. It says the light is coming from something small,
+8:05 something wrapped in hydrogen, something whose atmosphere is thick enough to
+8:09 carve a cliff into its own spectrum. The break alone does not name the object,
+8:14 but it narrows the field to a handful of possibilities. And the next clue,
+8:18 written in the hydrogen lines themselves, narrows it further still. A
+8:22 spectrum is a fingerprint, and the lines in it name the gas that made them.
+8:27 In the spectrum of Mon BH star one, the hydrogen lines tell a story that a crowd
+8:32 of ordinary stars cannot tell. The brightest of them, a line called H
+8:37 beta, is not sharp and narrow the way starlight usually is. It is smeared
+8:42 wide, spread across a huge range of speeds, about 3,036
+8:47 km per second from one edge to the other.
+8:50 That width means the gas making the line is moving violently, some of it rushing
+8:56 toward us, some of it rushing away at thousands of kilometers every second.
+9:01 Speed like that needs gravity like that. Gas does not move at 3,000 km per second
+9:06 by accident, and it does not move that fast around a star.
+9:10 Only a deep gravitational well, a very heavy object packed into a very small
+9:16 space, can whip gas around at those speeds.
+9:19 The broad H beta line is the classic signature of gas orbiting close to a
+9:24 black hole, heated and stirred as it falls inward.
+9:28 And here it appears in an object that already looked impossible from its color
+9:32 and its break. There is a second hydrogen clue, and it
+9:35 points the same way. The spectrum shows H gamma in absorption, hydrogen drinking
+9:41 in light at that wavelength, and Balmer absorption appears in several
+9:45 transitions at once. Absorption like that comes from a thick
+9:48 atmosphere of hydrogen gas sitting in front of the light source, gas dense
+9:52 enough and turbulent enough to carve dark lines into the spectrum.
+9:56 A normal galaxy does not show absorption this strong. A dense envelope of gas
+10:01 around a feeding black hole, the team thinks, might.
+10:04 Then comes the clue that rules out the most ordinary explanation of all. The
+10:08 spectrum is almost free of metals, the heavier elements like oxygen and carbon
+10:12 that stars forge and scatter over time. In a mature galaxy, those elements leave
+10:17 bright lines all through the spectrum. Here they are barely there. light is
+10:21 dominated by hydrogen and helium, the two lightest elements, the raw material
+10:26 the universe was born with. That fits a young pristine object and it
+10:30 fits an envelope of nearly pure hydrogen gas, not a galaxy full of generations of
+10:35 stars. Put the three clues together and the
+10:38 picture sharpens. A deep Balmer break, a violently broad
+10:41 hydrogen line, strong hydrogen absorption, and almost no metals. Each
+10:46 clue on its own could be argued away. Together they point away from stars and
+10:50 towards something else, something small, dense, hydrogen rich, and violently
+10:55 stirred. The question is no longer whether the
+10:58 object is strange. The question is how big it is and the
+11:01 answer to that question is stranger still because the size of this object
+11:05 breaks the idea of a star completely. Stars have sizes and those sizes have
+11:09 limits. The Sun is about 1.4 million kilometers across.
+11:13 The largest stars known are about a thousand times wider than the Sun, great
+11:18 bloated giants that would swallow the orbits of the inner planets if you
+11:21 dropped one into our solar system. Mon BH Star 1 appears to be bigger than that
+11:26 and the way it is bigger turns a star into something else entirely. The team's
+11:30 model puts the glowing envelope of this object at roughly 10 to 100 astronomical
+11:35 units across with the paper's own schematic showing about 40. An
+11:40 astronomical unit is the distance from the Earth to the Sun, so 40 of them
+11:44 reaches roughly out to where Pluto orbits, a glowing ball of gas on the
+11:49 scale of a planetary system shining like a single star. Seen from Earth, it is a
+11:54 point of light less than 100 parsecs across in the images with no shape to
+11:59 resolve at all. A normal star cannot be that big and shine that bright because a
+12:04 star's light comes from fusion in its core and fusion has a speed limit set by
+12:09 the star's own weight. Make a star bigger and it cools, it thins out. It
+12:13 falls apart. The envelope in this model is not held together by fusion at all.
+12:18 It is held together by gravity and it is lit from within by something else,
+12:22 something far heavier and far smaller than the envelope itself. That something
+12:27 in the team's reading is a black hole of about 100,000 solar masses, with the
+12:31 model allowing a range from roughly 100,000 up to about 10 million. Even at
+12:36 the low end, that is a monster by the standards of black holes born from dying
+12:40 stars, which weigh only a few tens of suns. At the high end, it is heavier
+12:44 than the black hole at the heart of many whole galaxies today. And it sits, the
+12:48 model suggests, inside a dense, turbulent cocoon of hydrogen gas, tens
+12:53 of astronomical units across, wrapped in that wider envelope. The scale is what
+12:58 makes the name black hole star feel earned rather than poetic. A star is a
+13:02 ball of gas that shines. This object appears to be a ball of gas that shines
+13:07 on the scale of a solar system, with a black hole where a star's core should
+13:10 be. The gas is nearly free of dust, which matters because dust would redden
+13:14 the light in a different way and leave its own marks, and the team sees almost
+13:18 none of it. The envelope radiates, the model says, like the atmosphere of a
+13:22 star, smooth and steady, while the power behind it comes from gas falling into
+13:27 the black hole. Size, brightness, and spectrum all point
+13:30 to the same conclusion, and that conclusion needs a name, a mechanism,
+13:34 and a careful look at how such a thing could even exist. So what is a black
+13:39 hole star in plain language? And how could such a thing work without breaking
+13:44 physics? Start with the two parts and keep them
+13:47 separate in your mind. The first part is the black hole, a dark object about
+13:52 100,000 times the mass of the sun feeding on gas.
+13:56 The second part is the cocoon, a thick envelope of hydrogen gas wrapped around
+14:00 it, dense, turbulent, and almost completely free of dust.
+14:05 The black hole provides the power. The cocoon provides the face, the glowing
+14:09 surface we actually see. The gas in that cocoon is extreme by any
+14:14 ordinary standard. The team's modeling puts its density at
+14:18 about 100 billion particles in every cubic centimeter,
+14:23 far denser than the gas in any normal star-forming cloud.
+14:27 And it churns with a turbulent speed of about 500 km per second.
+14:32 It glows, it absorbs, and it shapes the spectrum into the cliff and the broad
+14:36 lines we have already seen. The team tested their reading against
+14:41 close to a million computer models of glowing gas.
+14:44 And the model that fit best was this one,
+14:47 a black hole inside a dense hydrogen atmosphere.
+14:50 The dust, or rather the lack of it, is a clue in itself.
+14:54 Earlier attempts to explain the little red dots leaned heavily on dust,
+14:58 with models calling for more than two magnitudes of dimming by dust to make

@@ -1,0 +1,100 @@
+15:02 the colors work. This object needs almost none, only
+15:05 about 0.15 magnitudes, a tiny amount.
+15:10 A nearly dust-free envelope fits the light far better than a dusty galaxy
+15:15 does. And it changes the whole story because
+15:18 it means the red color comes from the gas itself, not from a veil of dust in
+15:22 front of it. The engine at the center may be breaking
+15:25 a speed limit, and that is part of the point.
+15:28 A black hole has a maximum feeding rate called the Eddington limit, where the
+15:32 pressure of its own light pushes back against the gas trying to fall in.
+15:37 Feed faster than that, and the light should blow the food away.
+15:41 In dense gas like this, the team thinks a black hole may be able to feed faster
+15:46 than that limit, a state called super-Eddington accretion, because the
+15:50 gas is so thick that the light cannot easily escape to push it away.
+15:55 The result is an object that looks like a star and behaves like nothing a star
+15:59 can be. Its outer layers radiate like the
+16:03 atmosphere of a star, smooth and steady, while the power behind the glow comes
+16:07 from gas falling into a black hole, not from fusion in a core.
+16:12 The light is real, the size is real, the spectrum is real. The black hole inside
+16:17 is the team's best explanation for all three, and it is an explanation that if
+16:21 it holds turns a single red dot into a whole new class of object.
+16:26 One red dot would be a curiosity. Hundreds of them are a crisis, and that
+16:30 is where this discovery may matter most. When the James Webb Space Telescope
+16:34 began sending back its first pictures in 2022, astronomers found something they
+16:38 had not expected. Scattered through the first billion years of the universe were
+16:42 hundreds of small red sources, compact, bright in red light, faint in blue, just
+16:48 like M B H S R 1. They called them little red dots, and at first nobody
+16:53 knew what they were. The early guesses were dramatic, and
+16:56 they got more dramatic as the data piled up. Some teams thought the dots were
+16:59 galaxies that had grown impossibly fast, packed with stars far too early, and the
+17:04 press began calling them universe breakers, galaxies that broke the rules
+17:08 of how fast the universe could build. By 2024, a different reading had taken
+17:13 hold. Some of the dots showed signs of feeding black holes, and teams began
+17:17 calling them baby quasars, young versions of the brilliant beacons
+17:21 powered by supermassive black holes. M B H S R 1 may offer one explanation for
+17:26 all of them. If the little red dots are black hole
+17:29 stars, each one a black hole wrapped in a dense hydrogen cocoon, then the dots
+17:33 are neither impossible galaxies nor ordinary quasars.
+17:37 They are something in between and something new. The team thinks the dots
+17:41 may be black hole stars sitting inside brighter host galaxies.
+17:46 The cocoon doing the glowing while the host galaxy adds its own light around
+17:51 it. That picture fits the colors, it fits the spectra, and it fits the
+17:55 numbers because the dots are common enough that a new class of object, not a
+18:00 rare freak, is what the data seems to demand.
+18:03 If that picture is right, two things astronomers thought they knew would have
+18:08 to change. First, the black hole masses measured
+18:11 for the little red dots may have been overestimated by orders of magnitude
+18:16 because the old models blamed the light on a much heavier black hole
+18:20 or on a dusty galaxy, when a smaller black hole in a thick cocoon could do
+18:25 the same job. Second, the heavy dust corrections
+18:29 applied to those objects before may simply be wrong because this object
+18:34 shows that a red dot can be read without much dust at all.
+18:38 Both corrections point the same way towards smaller black holes, less dust,
+18:44 and a younger, stranger universe than the first reading suggested.
+18:48 There is a telling clue sitting right next to Mom BH Star 1.
+18:53 A brighter neighbor galaxy holding roughly 3 billion suns' worth of stars
+18:58 sits at the same redshift, close enough that the two should merge
+19:02 in about 100 million years. Add their light together, the team
+19:06 found, and the combined spectrum looks just
+19:09 like a typical little red dot. One object may be the cleanest example
+19:13 of the class, and its neighbor may show how the class hides inside ordinary
+19:18 galaxies. The little red dots are not the only mystery this object may touch.
+19:22 There is an older, deeper one, and it has haunted astronomy for more than 20
+19:26 years. The first quasars, the brilliant beacons
+19:29 powered by black holes of a billion suns or more, were already shining within the
+19:33 first 700 million years of the universe. A billion suns in 700 million years,
+19:40 starting from nothing. How did anything grow that fast?
+19:44 The problem is one of time, and time is brutally simple.
+19:47 A black hole born from a dying star weighs only a few tens of suns.
+19:51 To reach a billion suns, it must swallow gas almost without pause for hundreds of
+19:56 millions of years at or near the fastest rate physics allows.
+20:00 Slow down for a while, run out of gas, or get blown clear by your own light,
+20:05 and the math stops working. The early quasars looked so massive, so
+20:09 early, that astronomers began calling them problematic quasars
+20:13 because the problem was not the observations,
+20:16 the problem was the clock. Mom BH Star 1 may show a way through the
+20:20 clock if the model holds.
+20:24 A black hole of about 100,000 suns, already in place only 660 million years
+20:29 after the Big Bang, is a head start.
+20:33 It is not a light seed, a small black hole struggling upward from a dead star.
+20:38 It is a heavy seed or something close to one. A black hole that began big,
+20:43 wrapped in the dense gas it needs to keep feeding. Start at 100,000 suns
+20:48 instead of a few tens, and the mountain shrinks. The black hole needs far less
+20:53 growth and far less time to reach a billion. The dense gas matters as much
+20:58 as the head start. In the cocoon model, the black hole feeds inside gas so thick
+21:04 that its own light cannot easily blow the food away, which may let it feed
+21:08 faster than the Eddington limit for a long time. A black hole that can feed
+21:12 above the limit inside a cocoon that keeps the gas coming can grow at a pace
+21:17 a naked black hole cannot match. The cocoon may be a feeding machine as well
+21:22 as a disguise. None of this is proven by one object, and the team is careful to
+21:27 say so. The paper does not by itself settle where the first supermassive
+21:31 black holes came from, and one candidate cannot carry a whole theory. What it
+21:36 does, if the reading is right, is show that the ingredients exist this early in
+21:41 this universe. A heavy black hole, dense gas, fast feeding, all in one place.
+21:48 Only 660 million years after the beginning, the ingredients were there.
+21:53 The question is whether the universe used them, and the answer to that
+21:56 question is still open because the object itself may yet turn out to be
+21:59 something else. This is the chapter where the story could still fall apart,
+22:03 and it deserves to be told plainly because a discovery this strange earns
+22:07 its doubt. The black hole star is a model, a best
+22:11 reading of one object's light, and one object plus a model is not proof.

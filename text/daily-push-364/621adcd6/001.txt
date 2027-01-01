@@ -1,0 +1,100 @@
+0:00 A single point of red light shines with the power of about 100 billion stars,
+0:06 and no star in the universe can do that. It sits in one of the deepest pictures
+0:10 ever taken of the early universe, a tiny red dot among thousands of faint
+0:15 galaxies. It is bright in red and infrared light,
+0:19 yet it all but vanishes in bluer light. The light left its home only 660 million
+0:25 years after the Big Bang, and it traveled for about 13 billion years to
+0:29 reach us. When the James Webb Space Telescope finally caught it, the object
+0:34 turned out to be the reddest source in a whole field of early galaxies.
+0:38 Astronomers have given it a name, JADES-GS-z13-0.
+0:42 The paper that announced it appeared in Nature in August 2026 under the title "A
+0:48 Gas-Enshrouded and Gas-Reddened Black Hole at Cosmic Dawn." The work had first
+0:54 appeared as a preprint in March 2025 alongside a companion candidate called
+0:59 The Cliff, a second black hole star reported at a later era of the universe.
+1:05 The team behind it thinks this red dot may be a black hole star, a black hole
+1:10 wrapped in a thick cocoon of hydrogen gas, glowing like a star while the black
+1:15 hole at its heart feeds. If that reading is right, the light we see does not come
+1:20 from nuclear fusion at all. It comes from a black hole about 100,000 times
+1:25 the mass of the sun, buried inside a cloud of gas.
+1:29 That idea had lived only in theory for years. Astronomers had imagined such
+1:34 objects, strange hybrids that look like stars but are powered by black holes,
+1:39 and they had wondered whether the early universe might be full of them.
+1:42 Now, Webb may have found one, not as a guess on paper, but as a real object
+1:48 with a real spectrum, a real color, and a real place in the sky. The difference
+1:53 matters. A theory can be argued about forever, an object has to be explained,
+1:58 and this one refuses to fit easy explanations.
+2:01 Look at the numbers again, because they are what make the objects so hard to
+2:05 ignore. A normal star has a hard limit on how much light it can pour out, a
+2:10 limit set by its own weight and heat. This object appears to shine about 100
+2:15 billion times brighter than that limit allows for any single star.
+2:19 Something else must be paying the bill, and the only engine astronomers know
+2:23 that can pay it is a black hole, feeding fast on the gas around it. There is a
+2:28 catch, and the team that found it says so openly. This is one object, and the
+2:33 black hole star is a model, a best reading of the light, not a proven fact.
+2:39 Other explanations were considered and set aside, but the picture is still new,
+2:43 and the authors describe it as evolving very rapidly. The team that found M BH
+2:48 star one was not looking for a black hole star at all.
+2:52 They were hunting for the first galaxies, the earliest islands of stars
+2:56 to form after the Big Bang, and their survey had a name that gave the whole
+3:00 game away, mirage or miracle. In the first few hundred million years,
+3:06 galaxies should have been small, faint, and young. Yet Webb kept finding bright
+3:11 ones, galaxies that looked too big and too mature for their age.
+3:16 Were those bright galaxies real, true miracles of early star formation, or
+3:21 were they mirages, something else dressed up to look like a galaxy?
+3:25 That question shaped everything about the survey.
+3:28 The team pointed Webb at a patch of sky called the UDS field, a small window
+3:33 about 250 square arc minutes across. They were looking for light from the
+3:38 first few hundred million years, stretched by the expansion of the
+3:42 universe into the red and infrared, where Webb sees best.
+3:46 A real early galaxy would show one pattern of colors, a mirage would show
+3:50 another, and telling them apart would take careful work.
+3:54 Rohan Naidu led the work. He was a Hubble fellow and a
+3:59 fellow at the Massachusetts Institute of Technology when the work was done, and
+4:03 he now works at the University of Hawaii Institute for Astronomy. His co-authors
+4:08 included Jorryt Matthee, Robert Cimco, and Wendy Sun. And the team knew the
+4:13 brightest objects in their field would be the most suspicious ones. A bright
+4:17 object may be a galaxy that formed impossibly fast, or it may be something
+4:22 else wearing a galaxy's colors. MOM BH star one stood out at once, and it stood
+4:28 out by being red. In the survey's images, it was the reddest source in the
+4:33 whole field, more than two and a half magnitudes redder than its neighbors in
+4:37 the colors the team measured. It shone clearly in the reddest infrared
+4:41 pictures, yet it faded to almost nothing in bluer light, dropping away so steeply
+4:47 that it looked like a different kind of object altogether. A normal early galaxy
+4:52 does not behave like that. A dusty galaxy can look red, but dust leaves its
+4:57 own fingerprints, and this object showed almost none of the dust astronomers
+5:02 would expect. The survey's name turned out to be prophetic in a way nobody had
+5:06 planned. The object was not a miracle galaxy, and it was not quite a mirage
+5:11 either. It was something third, something the survey had not been built
+5:15 to find, hiding in plain sight among the galaxies it had been built to count. The
+5:20 team had gone looking for the first galaxies, and they had found a candidate
+5:25 for a new kind of object instead. To understand why they trusted that strange
+5:29 conclusion, you have to look past the color and into the light itself, because
+5:33 the spectrum of this object holds a clue deeper than any astronomer had seen
+5:38 before. Color can lie, and astronomers know it. So the team did what you do
+5:42 when a color looks wrong. They split the light apart. On the 15th of December
+5:47 2024, Webb's near-infrared spectrograph stared at MOM BH star one for four and a
+5:53 half hours, spreading its faint light into a spectrum, a rainbow with the
+5:57 brightness measured at every wavelength. They also added an hour and a half of
+6:02 older archival spectra taken a year earlier to strengthen the picture. What
+6:07 came back was not a normal galaxy spectrum. It was a spectrum with a cliff
+6:11 in it. The cliff has a name, the Balmer break. It is a sharp drop in brightness
+6:16 at a particular wavelength, caused by hydrogen gas soaking up light. In most
+6:21 galaxies, the drop is gentle, a step down. In this object, the drop is a
+6:26 plunge. Across the break, the brightness falls by more than a factor of 20, a
+6:31 break strength of about 7.7, the deepest Balmer break ever observed at any
+6:36 redshift in any object anywhere. Nothing else in the record comes close, and the
+6:42 depth of that drop is the first hard clue that this is not an ordinary
+6:46 galaxy. Think of it like a curtain. On one side of the break, the light pours
+6:51 through, bright and red. On the other side, the light is swallowed, almost
+6:55 gone. A curtain that thick means a huge amount of hydrogen gas sits between us
+7:00 and whatever is shining, gas dense enough to drink in the light at exactly
+7:04 the wavelengths hydrogen absorbs. A normal galaxy stars are spread out,
+7:09 and their light escapes easily. This object's light has to fight its way out
+7:14 through a wall of hydrogen, and most of it loses. The redshift of the object
+7:18 pins down when that fight was happening. The light is stretched so far toward the
+7:23 red that astronomers read its redshift as 7.7569,
+7:28 which places it only 660 million years after the Big Bang.
+7:33 That is the era of cosmic dawn, when the first stars and galaxies were still
+7:37 switching on, and the universe was less than 5% of its present age. Whatever
+7:42 this object is, it was already shining, already red, already strange before the
+7:47 universe had time to build the big mature galaxies we see today. A deep
