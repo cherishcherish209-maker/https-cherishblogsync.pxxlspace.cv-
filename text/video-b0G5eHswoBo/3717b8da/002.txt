@@ -1,0 +1,100 @@
+[03:36] question to a call. You just learned how
+[03:38] one harness can hold many models. The
+[03:41] next step is practicing it. Link in the
+[03:43] description or go to
+[03:44] aiprofitboardroom.com.
+[03:47] And if you'd like to start with
+[03:48] something free, join the AI Success Lab.
+[03:51] It's our free community for people who
+[03:53] are learning to use AI in their daily
+[03:55] work. You'll find the video notes there,
+[03:57] so you don't have to scribble down words
+[03:59] like harness and open weight while I
+[04:01] talk. You can read them at your own
+[04:03] speed, then try one idea at a time. It's
+[04:05] a simple way to keep learning after this
+[04:07] video ends. You don't need to be a
+[04:09] developer to look around and get
+[04:11] curious. The links are in the comments
+[04:13] and description. Okay, back to the
+[04:15] homework problem. It can also read the
+[04:17] instruction files you may already have
+[04:19] in your project called agents.md
+[04:22] or claude.md.
+[04:23] Those are simple text files where you
+[04:25] write your rules, things like always run
+[04:28] the tests or don't touch this folder.
+[04:30] And if you're coming from Claude code or
+[04:32] Codex, there's an import option. It can
+[04:35] bring over your chats, your skills, and
+[04:37] your remote MCP servers. MCP is a
+[04:40] standard way to plug outside tools into
+[04:43] an AI. It connects to tools like GitHub,
+[04:46] Linear, Slack, Datadog, Sentry, and
+[04:49] Vercel, too.
+[04:50] So, what could you ask it to do?
+[04:52] Perplexity's own page shows jobs like
+[04:54] fixing a date bug and adding a test so
+[04:56] it doesn't come back, or adding a file
+[04:59] preview to a dashboard.
+[05:00] These are small, clear jobs with an
+[05:03] obvious finish line. That's where I'd
+[05:05] start. Don't ask it to rebuild your
+[05:07] whole app on day one. Pick one bug, say
+[05:10] what's broken, say what fix looks like,
+[05:12] ask for a test. Then have a second model
+[05:15] review the diff before you accept
+[05:16] anything. There's also a feature called
+[05:19] teammates. These are agents that stick
+[05:21] around and handle ongoing jobs.
+[05:23] Perplexity has ready-made ones for
+[05:25] things like reviewing code, watching for
+[05:27] errors in your live app, and summing up
+[05:29] what needs your attention.
+[05:31] They can report back and draft pull
+[05:33] requests, but merges and deploys wait
+[05:36] for a person to approve. Just know that
+[05:38] these ready-made teammates are on the
+[05:40] Max and Enterprise plans. Now, here's
+[05:42] that limited window I mentioned.
+[05:44] Perplexity says you can code with
+[05:46] DeepSeek V4.1 Flash and Amazon Urgo 1.0
+[05:50] with no usage charge until January 31st,
+[05:54] 2027.
+[05:55] This is for people on the Pro, Max, and
+[05:57] Enterprise plans, so you do need a paid
+[06:00] plan. But Amazon Urgo may not be on
+[06:02] Enterprise plans. It works in the Mac
+[06:04] app, the Windows app, and the command
+[06:06] line tool. You pick the model from the
+[06:08] model menu or type slash model in the
+[06:11] command line. There's one catch. The
+[06:13] deal only covers the model when it's the
+[06:15] orchestrator. That means it's the lead
+[06:18] model running the job. If it hands part
+[06:20] of the work to a different model, like
+[06:22] Claude or GPT, that part still counts
+[06:25] against your usage.
+[06:26] So if you have one of those plans, this
+[06:28] is a nice time to practice. Try the same
+[06:31] small task with one of these models as
+[06:32] the lead. Look at the diff. See what it
+[06:35] got right and what you had to fix.
+[06:37] Here's your simple plan. First, pick one
+[06:40] small job. Second, write down what done
+[06:43] looks like. Third, let one model build
+[06:46] it. Fourth, let another model check it.
+[06:49] And fifth, read the changes yourself.
+[06:52] The AI can help you move faster, but
+[06:54] you're still in charge. Right now,
+[06:56] there's a window where most business
+[06:58] owners haven't figured this out yet, and
+[07:00] that window won't stay open forever. So
+[07:02] get ahead on learning the tool inside
+[07:04] the AI Profit Boardroom. Our daily
+[07:07] tutorials walk you through AI tools and
+[07:09] workflows so you keep up as things
+[07:11] change. Four coaching calls every
+[07:14] give you a place to ask about your own
+[07:15] setup when something isn't clicking. The
+[07:18] prompt library gives you starting points

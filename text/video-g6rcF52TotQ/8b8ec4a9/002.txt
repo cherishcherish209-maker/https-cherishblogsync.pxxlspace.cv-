@@ -1,0 +1,100 @@
+[03:36] job, it hands it to a worker. A worker
+[03:38] is a second agent that does the hands-on
+[03:40] part in its own workspace. The bot also
+[03:43] tracks the job. You'll see it move from
+[03:45] planned to in progress to closed. If it
+[03:48] needs you, it shows up under a heading
+[03:50] called needs you. That's great for big
+[03:52] jobs. You can see what's happening. You
+[03:54] can check the changes before you keep
+[03:56] them. But for a quick fix, it can be a
+[03:58] lot. So, Orca is adding two switches.
+[04:01] The first is called use worker agents.
+[04:04] Turn it off and your bot does the code
+[04:06] work itself. The second is called track
+[04:09] tasks and questions. Turn it off and
+[04:12] your bot just talks to you in the chat.
+[04:14] No task list to manage. Orca says this
+[04:16] gives you instant replies. You'll be
+[04:18] able to set these for all your bots at
+[04:20] once or for just one bot. So one helper
+[04:22] can stay quick and chatty while another
+[04:24] keeps careful track of bigger work.
+[04:27] Now, the catch I promised you. The
+[04:29] release notes for January 4th to 26th
+[04:32] say you can use these switches now. But
+[04:34] people went looking and couldn't find
+[04:35] them. One Orca maintainer replied and
+[04:38] confirmed it. The switches did not make
+[04:40] it into that version on desktop or on
+[04:42] phone. So don't spend your afternoon
+[04:44] digging through menus. They're not there
+[04:46] yet. The maintainer says they're already
+[04:48] in the main code and will arrive in the
+[04:49] next release. If you can't wait, there's
+[04:52] a way today. The command line part did
+[04:54] ship. The command is Orca bot set, then
+[04:57] code work set to self and questions set
+[04:59] to chat. A command line is just a window
+[05:02] where you type instructions. If that
+[05:04] sounds scary, wait for the switches.
+[05:06] Before you flip anything, know what
+[05:08] you're giving up. The worker is what
+[05:10] keeps code changes in a separate copy of
+[05:12] your project. Take the worker away and
+[05:14] the bot can change your main project
+[05:16] folder directly. So save your work
+[05:18] first. Using Git, which is a tool that
+[05:20] keeps a history of your files, is a
+[05:22] smart move here. And turning off
+[05:24] tracking means you lose that tidy list.
+[05:26] If you ask for five things, it's on you
+[05:28] to remember all five. So here's the
+[05:31] simple way to choose. Is it small and
+[05:33] are you sitting right there? Let the bot
+[05:35] do it itself. Is it big, risky, or
+[05:38] something you'll walk away from? Keep
+[05:39] the worker and the tracking on. You can
+[05:41] also have your bot ask before it acts.
+[05:44] It's called ask for approval. I turn
+[05:46] that on while you're still learning what
+[05:47] your bot does. There are a few other
+[05:49] handy things in this release, too. You
+[05:51] can send a task from GitLab, Linear, or
+[05:54] Jira straight to a bot. Those are tools
+[05:56] teams use to keep track of work. So you
+[05:58] don't need to copy and paste the whole
+[06:00] task into a chat. In chat, you can hold
+[06:03] shift and tap the up or down arrow to
+[06:05] change how hard the model thinks. More
+[06:07] thinking can help with a tricky problem.
+[06:09] Less is fine for a simple one. If your
+[06:11] bot asks a question and it's scrolled
+[06:13] out of view, Orca now shows it near the
+[06:15] button that jumps you to the newest
+[06:17] message, so it's harder to miss.
+[06:19] There's also built-in support for two
+[06:21] more coding agents, MuseCode and ZCode.
+[06:24] And Orca says startup, chat, and
+[06:27] terminals got faster. So what should you
+[06:29] do first?
+[06:30] Start by updating Orca, then turn on
+[06:33] unified sidebar and try one chat with no
+[06:35] project. Ask it something simple, like
+[06:38] how to plan a small web page. Next, make
+[06:40] one bot and give it a low risk job.
+[06:43] Ask it to read through some notes and
+[06:45] write a short summary. Watch how it
+[06:47] handles it with the default settings.
+[06:49] When the new switches land, ask a second
+[06:51] bot the same kind of thing with both
+[06:53] switches off. Then compare. Which one
+[06:55] feels easier to follow? Which one gives
+[06:57] you the control you want? Don't change
+[06:59] everything at once. One setting, one
+[07:02] job, then look at what happened. That's
+[07:04] how you really learn a tool. There's a
+[07:06] window right now where most business
+[07:08] owners haven't figured this out yet, and
+[07:10] that window won't stay open forever.
+[07:13] This is a good time to get ahead on

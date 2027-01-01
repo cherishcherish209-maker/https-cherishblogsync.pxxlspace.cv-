@@ -1,0 +1,16 @@
+【来源：官方自动字幕（_fOSLnMhImg.en-orig.json3），第1次尝试成功】
+[00:00] This OpenRouter update is wild. Inworld
+[00:03] just joined OpenRouter, and it came in
+[00:05] loud. One login gets you models from
+[00:08] Meta, Google, DeepSeek, and more.
+[00:11] Meta's MuseGlimmer 1.5 reads your screen
+[00:14] and finishes tasks step by step.
+[00:17] DeepSeek V4.1 Flash writes code for you.
+[00:20] Many of Inworld's models offer zero data
+[00:23] retention.
+[00:24] So pick the right AI for every job. One
+[00:27] door just opened to a whole AI toolbox.
+
+## 中文翻译稿
+
+[00:00] 这次OpenRouter更新很疯狂。Inworld刚加入OpenRouter，来势汹汹。一次登录得Meta、Google、DeepSeek等模型。Meta的MuseGlimmer 1.5读你屏幕逐步完成任务。DeepSeek V4.1 Flash为你写代码。Inworld许多模型提供零数据保留。所以为每项工作选对AI。一扇门刚打开整个AI工具箱。

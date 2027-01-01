@@ -1,0 +1,70 @@
+[19:08] occasionally improved it past the point
+[19:10] of use.
+[19:11] >> So here's how to do this over a weekend.
+[19:13] On the first evening, install Hermes,
+[19:16] choose your model, make the profile, and
+[19:18] write the sole file. Then talk to him in
+[19:21] text until he sounds right to you,
+[19:23] because everything else sits on top of
+[19:25] that.
+[19:26] The next morning, run the orb prompt and
+[19:29] the voice prompt in that order, and get
+[19:31] him to say good morning. In the
+[19:33] afternoon, add the dashboard and put
+[19:35] your own desk file in. Then tell him 10
+[19:38] things worth remembering.
+[19:41] >> I'd like to be finished by Sunday lunch.
+[19:44] >> And on the last day, add the jobs and
+[19:46] give him just one.
+[19:48] Pick something you do every week,
+[19:50] something with a clear finish, like a
+[19:52] report, a set of replies, or a short
+[19:54] video. Run it, correct it, run it again.
+[19:58] When you'd be happy to put your name on
+[20:00] it, move on to the next.
+[20:02] >> One job at a time. Very sensible.
+[20:05] >> And if you'd rather start from a
+[20:07] finished Jarvis than an empty folder,
+[20:09] join us in the AI Profit boardroom. The
+[20:12] orb, the voice, the dashboard, the
+[20:14] prompts, the job skills, the automation
+[20:17] template, the training, and the 30-day
+[20:19] roadmap are all there, plus live
+[20:21] coaching.
+[20:22] It's also where we teach how to make
+[20:24] videos like this. Search code AIPB212
+[20:28] and you'll land on this build. The link
+[20:30] is in the comments and description or go
+[20:32] to aiprofitboardroom.com.
+[20:35] So that's your own Jarvis with Hermes
+[20:37] agent. He has a brain, an orb, a voice,
+[20:40] a dashboard, a memory, and a few jobs
+[20:43] he's already done today.
+[20:45] Tell me in the comments what you'd have
+[20:47] him remember first, because that says a
+[20:49] lot about how you work. Thanks for
+[20:51] watching, and I'll let him finish.
+[20:54] That's everything for today, Jarvis.
+[20:56] Any last words?
+[20:58] >> Very good. Thursday is the launch and
+[21:02] Friday stays quiet. The window question,
+[21:05] Priya's mint, and Lantern Lee's report
+[21:08] are the ones still waiting on you.
+
+## 中文翻译稿
+
+[00:00] Jarvis，你醒了吗？我醒了，桌子准备好了。用Hermes Agent可以搭自己的Jarvis，今天从空文件夹拼一个。Hermes免费开源，在自己电脑上运行，负责思考。到最后你会有会听会说的光球、自动填的仪表盘、记得上周交代的管家。你会看到他看客户照片找问题、把表格变客户报告、一句话做发布视频，还会关掉重开问他记得什么。我尽量不让我们丢脸。
+[00:49] 计划是Jarvis六件，一件件加。大脑是Hermes，然后光球、语音、仪表盘、记忆、真实任务。四件由Hermes自己做：贴提示词，它写代码，浏览器打开看。记忆和日程已在Hermes内，只需显示。仪表盘是两个虚构业务的演示桌：Mossbox卖自浇水桌面花园，Paper Crane Studio是内容机构。你的桌子是一个小文件，可随时换。六件，我数了两遍。
+[01:47] 第一件大脑。Hermes来自Nous Research，官网一行安装，Mac/Linux与Windows各一行。装完输入hermes model选思考模型，有ChatGPT或Grok套餐可登录。本构建ChatGPT模型写应用，Grok负责说话。听说脑子很好。给Jarvis独立profile，即独立助手，有自己的记忆、人格、日程，学到的不混。soul文件是纯英文页，写他是谁：冷静干练，一两短句，只用给定事实，绝不谎称说过没说的话。改三词就能变开朗。我请求你别改。此时能思考但只有文本窗，要给他身体。现成构建在AI Profit Boardroom，含成品、人格文件、全部提示词、任务技能、自动化模板、培训、30天路线图，约3900成员与教练答疑，也教做这类视频，搜AIPB212。
+[03:43] 第二件光球。空文件夹加一条提示词，像对设计师描述：白热核心内有东西动、数千小光点壳流动、细环如精密仪器转动。我要帽子，给了环。提示词最有用的是情绪：只转的光球是屏保，这个要用无言告诉状态。休息时慢呼吸，你说话壳打开倾身，思考光向内螺旋环对齐，说话随实际声音动，页面测每刻音量与深浅明亮，外圈条即显示。这是我安静，这是我带点信念说话。文件夹还有agents文件，Hermes每步前读的家规：颜色、最小字号、布局、禁忌。没有它每条提示词做出略不同应用，有它第四步仍像第一步。若只借一个想法，借这个。
+[05:19] 第三件语音，关键是等待。Boardroom成员的Jarvis语音回复很慢。我本想道歉，但要等太久。原因是AI写完整答案才转声音，你在沉默中经历两个慢过程。本构建首句一完成就送语音，同时写第二句，总时长不变但开口早得多。Jarvis，今天Mossbox最常见问题？马上。31条中19条问无窗房间能用吗。仪表盘测每轮首词时间。Hermes需几秒醒来思考，所以先说短句如稍等，正式答案随后，你不会怀疑没听见。聆听在本机用免费Whisper，语音不外送转文字。说话可选免费英音无需账号，或接已有语音服务更顺滑。这位是现成库语音。现成？我更愿称准备充分。
+[07:05] 第四件仪表盘，提示词一条规则最重要：每面板须显示真实东西。很容易让AI做未来屏却满是无意义数字，周二就不看了。逐个开：左上今日读desk文件列待办，下方记忆显示Hermes真笔记与满度环；右上工作每任务一张卡带预览，下方日程列他自做任务；底部三读数：回复速度、就绪技能数、记忆用量。今天什么等我？很好，五件：Mossbox31条消息19问无窗、Priya垂头薄荷、周四香草发布无视频；Paper Crane欠Lanternly报告；你11点3点有电话。这刻不再是漂亮灯光秀，他读了你能看的清单，挑出19人问的和真到期任务。你本可自己读，也可去冲咖啡。面板与他同步，页面每3秒检查。
+[08:41] 第五件记忆，Hermes不用你建。每profile两小笔记，一关于工作一关于你，纯文本可打开删行。故意短，最多几页，只记要紧不拖旧对话。靠说话添加，如告诉新助手：记住，我们从不周五发帖，Mossbox客户受不了术语。稍等，两条都记。看左面板，新行是刚写笔记，小火花是光球交接。此后每问都带这规则，不必再说。建成后值得花10分钟告诉他客户偏好、休息日、业务禁忌、三大客户等小事。我也记得你说的字体，不必展开。
+[09:57] 第六件工作，只会聊天的Jarvis很快无聊。你让做东西，他先答应，再后台启动第二个Hermes干活，自有文件夹，只准读写文件，不能发送、不能运行程序。给真任务：客户Priya买桌面花园，薄荷垂头，只发照片。Priya发了薄荷照片，看看怎么回事，写回复。正在看，我看Priya薄荷并起草回复。工作时窗口逐步显示，他打开照片，真看图，Hermes能读图不是猜消息。回复已备好供你读，未发送。成品一侧照片标问题，另一侧回复。开店者知多少消息只有图片。他可能错，一张照片植物可多病，所以发出前你读，批准按钮为此。
+[11:27] 第二任务给机构。Paper Crane客户Lanternly，月底要把表格变报告。表格8行，每周帖子、访问、注册数，只给这些。按数字写Lanternly十二月报告，做得能给老板看。很好，我按数字写，备好给老板。这项久，可离开，问别的或走开，后台继续，好了他开口。Lanternly十二月报告已备审，含源数字与计算，未发送。细看：比较十二月与十一月，画周趋势，指出最出力帖子。每数字来自8行，任务规则要求展示算式可用计算器核。报告发客户前我总核，漂亮报告里错数字仍是错。机构每月做许多，报告各异步骤相同，步骤是他擅长。
+[12:56] 第三任务发布视频。Mossbox香草套装周四上市，页面上线无人做帖。口头brief：做香草套装发布视频，15秒竖屏手机用，大意是无窗房间也能长。稍等，我做15秒手机视频，围绕无窗生长。他有三张产品图、三条事实、品牌外观，须据此建片。代码写成，每词每动可后改不重来。15秒Mossbox香草发布预览已备审，未发布。竖屏15秒手机用。最常用的是改版，首版几乎非终版。不开编辑器不写新提示词，只说困扰：喜欢，但开场黑暗让光自己亮。马上，我改黑暗开场光自亮。15秒视频现黑暗开场暖光自亮，备审。旧版还在，他改前复制，可试想法不喜欢退回，更敢大胆。
+[14:42] 仪表盘还有日程未用。目前只在你说话时工作，Hermes内置调度器，给时间不在桌前也做。每个工作日7点半读桌子备晨报。很好，工作日7点半晨报备好。右侧是Hermes内真定时任务，也可打命令，说出来 nicer。电脑须开机、后台服务运行，否则错过。商店可周一查常见问题，机构可月末起草每客户报告。先一个，用一周，再加下一个。现在 promised 测试：早先告诉他一事，看是否记住。我关页面、停程序、从零重启。Jarvis，香草套装周四发布，那周哪天发帖？让我看。周四发布发，周内隔天发，除周五。我们从不周五发。没人提醒，规则在笔记里，他自己取用答另一问题。这就是聊天窗与助手区别，聊天窗每天是陌生人。不是魔法，讲清边界：他记得保存的，不等于你说过的一切。真重要说记住，再瞥面板确认。说记住我就记。
+[16:45] 让他成为你的，你大概不卖桌面花园。三文件可改，皆纯文本。第一desk：业务名、几条真事实、外观、今日待办，可手打或让Hermes从已有表格填。一成员只想要无店无机构的纯Jarvis，公平，清空列表即得。无业务，真安宁。第二soul，礼貌所在。第三job rules，我会花最多时间，写好工作样子：我们要求每页一个大意、隔房间可读字、无编造事实。每次给错，加一行，下任务不再犯。合理范围内，先生。也可改外观，要绿光球、慢点、笔记本小仪表盘，Hermes编辑他写的文件。我想绿色很适合我。
+[18:06] 构建前须知：任务不快，短答几秒，报告视频数分钟，卡上见真时间。模型重要，小免费模型聊天好却难设计页面；这里快模型说话，强模型大任务。在你电脑运行，开机才醒。想全天候有人放常开小机器，那是好第二项目，别从那开始。只知文件夹内，不读真收件箱真商店。Hermes可连其他应用，后逐个加。先文件，你能看见他看见的，无可弄坏。我从没弄坏，只偶尔改进到不能用。
+[19:11] 周末计划：第一晚装Hermes、选模型、建profile、写soul文件，文本聊到声音对，因一切在其上。次晨依次跑光球与语音提示词，让他说早安。下午加仪表盘放自己desk文件，告诉他10件值得记。我想周日午饭前完成。最后一天加任务只给一个，选每周做、完成明确的，如报告、回复集、短视频。跑、纠正、再跑，愿意署名再下一个。一次一任务，很明智。若想从成品而非空文件夹开始，加入AI Profit Boardroom，光球、语音、仪表盘、提示词、任务技能、自动化模板、培训、30天路线图、直播教练都在，也教做这类视频，搜AIPB212。
+[20:35] 这就是你自己的Jarvis配Hermes：大脑、光球、语音、仪表盘、记忆、今天已做几项任务。评论告诉我你先让他记什么，那很说明你工作方式。谢谢观看，让他收尾。今天就这些，Jarvis，最后的话？很好。周四发布，周五安静。窗户问题、Priya薄荷、Lanternly报告仍等你。

@@ -1,0 +1,100 @@
+[15:27] For a store, that could be a Monday look
+[15:29] at which questions keep coming up. For
+[15:31] an agency, it could be a first draft of
+[15:34] every client report on the last day of
+[15:36] the month.
+[15:37] Start with one, live with it for a week,
+[15:39] and then add the next. Now for the test
+[15:42] I promised at the start. We told him
+[15:44] something earlier, and I want to know
+[15:46] whether it's stuck. So I've closed the
+[15:49] page, stopped the program completely,
+[15:51] and started the whole thing again from
+[15:53] nothing.
+[15:55] Jarvis, the herb kit launches on
+[15:57] Thursday.
+[15:58] Which day should we post about it that
+[16:00] week?
+[16:01] >> Let me look. Post on Thursday for the
+[16:04] launch, then every other day that week
+[16:07] except Friday.
+[16:08] We never post on a Friday.
+[16:11] >> Nobody reminded him. That rule was in
+[16:13] his notes. He picked it up on his own,
+[16:16] and he used it to answer a question
+[16:18] about something else. That's the
+[16:20] difference between a chat window and an
+[16:22] assistant. A chat window starts every
+[16:24] day as a stranger. It isn't magic, so
+[16:28] let's be clear about where the edges
+[16:30] are.
+[16:31] He remembers what he's saved, which
+[16:33] isn't the same as everything you've ever
+[16:35] said. If something really matters, say
+[16:38] the word remember and then glance at the
+[16:40] panel to check it's there.
+[16:42] >> Say remember and I shall.
+[16:45] >> Let's talk about making it yours because
+[16:48] you probably don't sell desk gardens.
+[16:50] There are three files to change and
+[16:52] they're all plain text.
+[16:55] The first is the desk. It holds the
+[16:57] names of your businesses, a few true
+[16:59] facts about each, how they look, and
+[17:02] what's waiting today. You can type that
+[17:04] by hand or ask Hermes to fill it in from
+[17:06] a spreadsheet you already keep.
+[17:09] One member told us they just wanted a
+[17:11] plain Jarvis with no store and no agency
+[17:14] in it. And that's fair. Empty the list
+[17:16] and that's exactly what you've got.
+[17:19] >> No business at all.
+[17:20] How restful.
+[17:22] >> The second file is the soul, which we've
+[17:24] already met, and that's where his
+[17:26] manners live. The third is the job rules
+[17:29] and it's the one I'd spend the most time
+[17:31] on.
+[17:32] It says what good work looks like. Ours
+[17:35] asks for one big idea on each page, text
+[17:38] you can read from across the room, and
+[17:40] no made up facts.
+[17:42] Every time he gives you something that
+[17:43] isn't right, add one line to that file
+[17:46] and he won't make the same mistake on
+[17:47] the next job.
+[17:49] >> Within reason, sir.
+[17:52] >> You can also change how he looks. Ask
+[17:54] for a green orb or a slower one or a
+[17:57] smaller dashboard for your laptop and
+[17:59] Hermes will edit the same files it wrote
+[18:01] in the first place.
+[18:03] >> I suspect I would look rather well in
+[18:05] green.
+[18:06] >> There are a few things you should know
+[18:08] before you build this. The jobs aren't
+[18:11] quick. A short answer comes back in
+[18:13] seconds, but the report and the video
+[18:15] took minutes and you can see the real
+[18:18] times on the cards.
+[18:19] The AI model you pick matters as well,
+[18:22] because a small free model can chat
+[18:24] perfectly well and still struggle to
+[18:26] design a page. So here, a quick model
+[18:29] does the talking, and a stronger one
+[18:31] takes the bigger jobs.
+[18:33] It also runs on your computer, so it's
+[18:36] only awake when your computer is. If you
+[18:38] want him around the clock, people do put
+[18:40] Hermes on a small machine that stays on,
+[18:43] and that's a good second project, but I
+[18:45] wouldn't start there.
+[18:47] And he only knows what's in the folder.
+[18:50] He isn't reading your real inbox or your
+[18:52] real shop in this build. Hermes can
+[18:55] connect to other apps, and you can add
+[18:57] that later, one at a time.
+[18:59] I'd start with files though, because you
+[19:01] you can see everything he can see, and
+[19:03] there's nothing for him to break.
+[19:05] >> I have never broken anything. I have

@@ -1,0 +1,100 @@
+[03:39] description or go to
+[03:40] aiprofitboardroom.com.
+[03:43] Piece two is the orb. We start with an
+[03:46] empty folder and one prompt. And the
+[03:48] prompt describes the thing the way you'd
+[03:50] describe it to a designer. There's a
+[03:52] white hot core with something moving
+[03:55] inside it, a shell of thousands of tiny
+[03:58] lights flowing around that, and a set of
+[04:00] thin rings turning like a precise old
+[04:03] instrument.
+[04:05] >> I asked for a hat, I was given rings.
+[04:08] >> The most useful part of the prompt is
+[04:10] the moods, because an orb that only
+[04:13] spins is a screensaver.
+[04:15] This one has a job, which is to tell you
+[04:17] what Jarvis is doing without a single
+[04:20] word. When he's resting, it breathes
+[04:22] slowly. When you talk, the shell opens
+[04:25] and leans towards you.
+[04:27] When he's thinking, the lights spiral
+[04:29] inwards and the rings line up. When he
+[04:32] speaks, the whole thing moves with his
+[04:34] voice. And I mean with the actual sound,
+[04:37] because the page measures how loud each
+[04:40] moment is and how deep or bright it is.
+[04:42] That's what the bars around the outside
+[04:44] are showing.
+[04:46] >> This is me being quiet, and this, with
+[04:48] slightly more conviction, is me making a
+[04:51] point.
+[04:53] >> There's one more file in that folder
+[04:54] worth knowing about, and it's called
+[04:56] agents. It's a page of house rules that
+[04:59] Hermes reads before every step. The
+[05:02] colors, the smallest text size, what
+[05:04] goes where, and what never to do.
+[05:06] Without it, every new prompt gives you a
+[05:09] slightly different app, and with it,
+[05:11] step four still looks like it belongs
+[05:13] with step one. If you only borrow one
+[05:15] idea from this video for your own
+[05:17] projects, that's a good one to take.
+[05:19] Piece three is the voice, and the thing
+[05:22] to get right here is the weight. A
+[05:24] member of the AI Profit boardroom asked
+[05:26] about exactly this. They had a Jarvis
+[05:29] running on Hermes, and it worked, but
+[05:31] the voice replies were really slow.
+[05:35] >> I would have apologized, but it would
+[05:37] have taken a while.
+[05:39] >> Here's why that happens. Normally, the
+[05:41] AI writes the whole answer. Then the
+[05:44] whole answer gets turned into sound, and
+[05:47] only then do you hear anything.
+[05:49] So you sit in silence while two slow
+[05:51] things happen one after the other. In
+[05:54] this build, the first sentence goes to
+[05:56] the voice the moment it's finished,
+[05:58] while Hermes is still writing the second
+[06:00] one. The answer takes just as long to
+[06:02] complete, but he starts talking much
+[06:04] sooner, and that's the part you notice.
+[06:08] Jarvis, what's the most common question
+[06:10] at Mossbox today?
+[06:12] >> On it.
+[06:13] 19 of the 31 messages ask the same
+[06:16] thing. Does it work in a room with no
+[06:19] window?
+[06:20] >> You can see the time to his first word
+[06:22] on the dashboard because the page
+[06:24] measures every real turn.
+[06:26] Hermes still needs a few seconds to wake
+[06:29] up and think. So, he says something
+[06:31] short straight away, like, one moment,
+[06:34] and the proper answer follows, which
+[06:36] means you're never sitting there
+[06:37] wondering if he heard you.
+[06:39] The listening happens on your own
+[06:41] computer using a free speech program
+[06:43] called Whisper, so your voice isn't sent
+[06:46] away to be turned into text. For the
+[06:48] speaking, you've got a choice. There's a
+[06:50] free British voice that needs no account
+[06:52] at all, and if you already use a voice
+[06:55] service, you can plug that in for
+[06:56] something smoother. This one is a
+[06:59] ready-made library voice.
+[07:01] >> Ready-made? I prefer to say
+[07:04] well-prepared.
+[07:05] >> Piece four is the dashboard, and the
+[07:07] prompt for it has one rule that matters
+[07:10] more than the rest.
+[07:11] Every panel has to show something real.
+[07:14] It's very easy to ask an AI for a
+[07:16] futuristic screen and get a wall of
+[07:18] numbers that mean nothing, and you'd
+[07:20] stop looking at it by Tuesday.
+[07:23] So, let's switch the panels on one at a
+[07:25] time. On the left is today, which reads

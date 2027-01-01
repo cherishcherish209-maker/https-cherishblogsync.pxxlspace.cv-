@@ -1,0 +1,100 @@
+[03:47] simple step-by-step guides. You'll find
+[03:50] over 100 AI use cases so you can get
+[03:53] ideas for your own work.
+[03:55] And you'll get the video notes from this
+[03:56] episode so you don't have to pause and
+[03:58] scribble down every setting. It's a
+[04:00] great next step if Anti-Gravity is new
+[04:03] you. The links are in the comments and
+[04:05] description. So, if step three looks
+[04:07] wrong, you say so before the agent
+[04:09] builds the wrong thing. With remote
+[04:11] control, you can also watch an agent use
+[04:13] a web browser.
+[04:15] If a site needs you to sign in, you can
+[04:17] take over on your phone, do it yourself,
+[04:19] and hand control back. Now, that setting
+[04:22] I warned you about. When you use remote
+[04:24] agents, the default mode is called
+[04:27] Turbo.
+[04:27] In Turbo, the agent runs commands in its
+[04:30] cloud space without asking you first.
+[04:33] That's fast, but you might not want
+[04:35] that, especially when you're still
+[04:36] learning. The other choice is called
+[04:39] Request Review. The agent still works,
+[04:42] but it stops and asks you before
+[04:44] sensitive actions. To switch, open
+[04:47] Settings, then Permissions, and set your
+[04:49] remote preset to Request Review.
+[04:52] Do that before your first run. Remote
+[04:54] control is different. It copies whatever
+[04:56] your computer is already set to, so
+[04:59] check your computer's setting too. Now,
+[05:01] let's go back to the bus seat. How do
+[05:03] you get an app online from your phone?
+[05:05] There's a plugin called Anti-Gravity
+[05:07] Apps. A plugin is an add-on that gives
+[05:10] your agent a new skill. This one lets
+[05:12] the agent build a web app and put it
+[05:14] online using Google Cloud.
+[05:16] You start a remote agent's chat and ask
+[05:18] it to build and deploy your app. Deploy
+[05:21] just means put it live. The first time,
+[05:24] it asks you to connect Google Cloud.
+[05:27] Then you confirm your project and you
+[05:29] get back a web link you can open. It can
+[05:31] also add a database so your app
+[05:33] remembers things. And it can add Google
+[05:36] sign-in. That could be a team lunch poll
+[05:38] or a simple focus timer. Those are the
+[05:41] kinds of examples Google suggests. But
+[05:43] here's the catch. Anti-Gravity Apps
+[05:46] needs a personal Google account with
+[05:48] Google AI Pro or Ultra.
+[05:50] Work and school accounts don't qualify.
+[05:53] It only works in remote agents, and your
+[05:55] region and Google Cloud history can
+[05:57] affect what you get, so check that
+[05:59] first. Also remember, that link is
+[06:02] public. Anyone with it can reach your
+[06:05] Open it yourself, test the sign-in, and
+[06:08] check what people can see before you
+[06:09] share it. There's one more upgrade, and
+[06:12] it's a big deal if English isn't your
+[06:14] first language.
+[06:15] Anti-Gravity is now in 30 languages. The
+[06:18] desktop app picks up your computer's
+[06:20] language when it starts. That includes
+[06:23] Japanese, Korean, Spanish, Portuguese,
+[06:26] French, German, Hindi, Vietnamese, and
+[06:29] both kinds of written Chinese.
+[06:32] Want a different one? Go to settings,
+[06:34] then appearance, then language. It
+[06:36] switches without a restart. If you don't
+[06:38] see it yet, update the app. So here's
+[06:41] where to start. Install the app, change
+[06:43] that remote permission to request
+[06:45] review. Then give one agent one small
+[06:48] task. Read the plan, leave one comment,
+[06:51] check the result.
+[06:53] Once that feels easy, try a swarm on
+[06:55] something bigger. Now, there's a window
+[06:57] right now where most business owners
+[06:59] haven't figured this out yet, and that
+[07:01] window won't stay open forever. This is
+[07:04] a great time to get ahead on learning
+[07:06] it. Inside the AI Profit Boardroom, you
+[07:08] get daily tutorials so you can keep
+[07:11] learning as tools like Anti-Gravity
+[07:13] change. You get four weekly coaching
+[07:15] calls where you can ask about your setup
+[07:17] and get unstuck. There's a prompt
+[07:19] library so you have a starting point
+[07:21] when you don't know what to type. And
+[07:23] there's the member map so you can find
+[07:25] other people who are learning too.
+[07:27] Link in the description or go to
+[07:28] aiprofitboardroom.com.
+[07:30] If you want the full process, the SOPs,
+[07:33] and over 100 AI use cases like this one,

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（Xg_lrgWPVDA.en-orig.json3），第1次尝试成功】
+[00:00] Jarvis, are you awake?
+[00:03] >> I'm [music] awake. The desk is ready
+[00:04] when you are.
+[00:06] >> You can build your own Jarvis with
+[00:08] Hermes agent, and today we're putting
+[00:11] one together from an empty folder.
+[00:13] Hermes is free and open source. It runs
+[00:16] on your own computer, [music] and it
+[00:17] does the thinking behind everything
+[00:19] you're about to see. By the end, you'll
+[00:22] have an orb that listens and talks back,
+[00:25] a dashboard that fills itself in, and a
+[00:27] butler who remembers what you told him
+[00:29] last week.
+[00:30] You'll see him look at a customer's
+[00:31] photo and work out what went wrong.
+[00:34] You'll see him turn a plain spreadsheet
+[00:36] into a client report and make a launch
+[00:38] video from one spoken sentence.
+[00:40] And stay for the part where we close
+[00:42] everything, open it again, and ask him
+[00:44] what he remembers.
+[00:46] >> I shall try not to embarrass us both.
+[00:49] >> Here's the plan.
+[00:50] A Jarvis has six pieces, and we'll add
+[00:53] them one at a time so you can always see
+[00:55] what changed. First comes the brain,
+[00:57] which is Hermes agent. Then the orb, so
+[01:00] there's something to talk to. Then the
+[01:02] voice, then the dashboard, then the
+[01:04] memory, and last of all, the real jobs.
+[01:08] Four of those pieces are made by Hermes
+[01:10] itself.
+[01:11] You paste in a prompt, it writes the
+[01:13] code, and you open a page in your
+[01:15] browser to see what you've got. The
+[01:17] other two, memory and the schedule, are
+[01:19] already inside Hermes, so all we do is
+[01:22] put them on screen where you can see
+[01:24] them.
+[01:25] One thing before we start. Everything on
+[01:27] this dashboard is a demo desk for two
+[01:30] made up businesses. Mossbox is an online
+[01:32] store that sells little desk gardens
+[01:35] that water themselves, and Paper Crane
+[01:37] Studio is a content agency.
+[01:39] Your own desk is one small file, and you
+[01:42] can swap it whenever you like.
+[01:44] >> Six pieces. I counted twice.
+[01:47] >> So, piece one is the brain.
+[01:50] Hermes agent comes from a lab called
+[01:52] Nous Research, and you install it with
+[01:54] one line that you copy from their
+[01:56] website. There's a line for Mac and
+[01:58] Linux and a separate one for Windows.
+[02:00] When it's finished, you type Hermes
+[02:02] [gasps] model and choose which AI does
+[02:04] the thinking. If you already have a
+[02:07] ChatGPT or a Grok plan, you can sign in
+[02:09] with that.
+[02:10] In this build, a ChatGPT model wrote the
+[02:13] app and Grok is answering when you hear
+[02:15] him talk.
+[02:17] >> I'm told it's a very good brain.
+[02:20] >> Next, we give Jarvis a home of his own.
+[02:23] In Hermes, that's called a profile,
+[02:25] which means a separate assistant with
+[02:27] its own memory, its own personality, and
+[02:30] its own schedule. So whatever Jarvis
+[02:32] learns stays with Jarvis and it won't
+[02:35] get mixed up with anything else you use
+[02:37] Hermes for.
+[02:38] Then comes the part that makes him feel
+[02:40] like a person. Every profile has a file
+[02:43] called soul and it's a page of plain
+[02:45] English that says who he is.
+[02:48] Ours says he's calm and dry. He speaks
+[02:50] in one or two short sentences. He only
+[02:53] uses facts he's been given and he never
+[02:55] claims to have said something when he
+[02:57] hasn't.
+[02:58] You can write whatever you like in
+[03:00] there. If you'd rather have a cheerful
+[03:01] Jarvis, you change three words.
+[03:04] >> I would ask you not to.
+[03:07] >> At this point, he can already think, but
+[03:10] all you have is text in a window. So
+[03:12] let's give him a body. If you'd like
+[03:14] this one ready to go, I've put the whole
+[03:16] build inside the AI Profit boardroom.
+[03:19] You get the finished Jarvis, his
+[03:20] personality file, every prompt, the job
+[03:23] skills, the automation template, the
+[03:25] training, and a 30-day roadmap.
+[03:28] About 3,900 members are in there with
+[03:31] coaching calls when you get stuck.
+[03:32] You'll also learn how to make videos
+[03:34] like this one. Search code AIPB212.
+[03:38] The link is in the comments and

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（a4fuRHjBeSw.en-orig.json3），第1次尝试成功】
+[00:00] Hermes agent Apollo is absolutely wild.
+[00:04] Would you ask your computer to whisper?
+[00:06] Sounds a bit odd, right? What if it
+[00:08] could argue with you too, on purpose?
+[00:11] And what if it still remembered you
+[00:12] tomorrow? You need to see what's sitting
+[00:15] inside Agent OS. Today, it's Hermes
+[00:18] agent Apollo. It's available inside
+[00:20] Agent OS, and we're using it in this
+[00:22] video.
+[00:23] Stick around because I'll show you how
+[00:25] to rehearse a scary chat and how one
+[00:28] spoken sentence can turn into a real
+[00:30] note. So, Apollo is a voice you can talk
+[00:34] to. You can ask him to whisper or switch
+[00:36] languages. He can even play the person
+[00:39] you're nervous about so you can practice
+[00:41] first. But the clever part happens after
+[00:44] you stop talking.
+[00:45] You can tell him something out loud and
+[00:47] it becomes a page in your notes. Let's
+[00:49] clear up some names because they're easy
+[00:51] to mix up. Hermes is an AI agent. That
+[00:55] means you give it a job in normal words
+[00:57] and it goes and does the job. It's free,
+[00:59] it's open source, and it comes from a
+[01:01] team called New Research. Agent OS is
+[01:04] the dashboard. It's where your agents,
+[01:06] your notes, and your work live together.
+[01:09] Apollo is the voice. He's how you talk
+[01:12] to Hermes inside Agent OS without
+[01:14] typing. And Obsidian is a free app for
+[01:17] notes. Every note is a plain file in a
+[01:20] folder on your own computer.
+[01:22] Remember that because it matters a lot
+[01:24] in a minute. So why talk at all? Think
+[01:27] about where your ideas show up. In the
+[01:29] car, on a walk, halfway through making a
+[01:32] coffee.
+[01:33] You think, I'll write that down later.
+[01:35] And later, it's gone. Right, let's talk
+[01:38] about that voice. Inside Agent OS, you
+[01:40] open the Hermes room and pick Apollo.
+[01:43] You press real time, allow the
+[01:44] microphone, and start talking.
+[01:47] There's no wake word to learn. You can
+[01:48] ask for a movie trailer voice. Then ask
+[01:51] for the same story as a soft bedtime
+[01:53] whisper.
+[01:55] You can also switch to another language
+[01:56] like Spanish just by asking. His voice
+[01:59] can drift as the chat goes on, so tell
+[02:01] him how you want him to sound and tell
+[02:03] him how long to talk, like give me one
+[02:06] sentence. Tone is hard to judge in
+[02:09] writing, so ask Apollo to read your
+[02:12] email back like a friend would, then
+[02:14] like someone in a hurry. You can also
+[02:16] use that voice to rehearse. Apollo can
+[02:19] play a tough client or an interviewer.
+[02:21] Tell him to stay in character, then
+[02:23] finish with this. Stop now and tell me
+[02:25] one thing I did well and one thing to
+[02:28] change.
+[02:29] Next, meet two helpers you can also use
+[02:31] inside Agent OS. Muse finds the idea.
+[02:35] You give her a channel in your topic,
+[02:36] and she writes fresh ideas shaped like
+[02:38] the ones already pulling people in.
+[02:41] She also shows you where the pattern
+[02:42] came from. Astros finds the topic. You
+[02:46] give him the words your customers search
+[02:47] for, and he checks what's fresh.
+[02:50] He puts topics in order and suggests
+[02:52] titles and an opening line. Muse looks
+[02:55] at what has worked. Astros looks at
+[02:57] what's happening now. Then you can ask
+[02:59] Apollo for a short voiceover.
+[03:01] Quick pause before I show you the next
+[03:03] part. If you want this setup for
+[03:05] yourself, come into the AI Profit
+[03:07] boardroom. The full Agent OS zip file is
+[03:10] in there, ready to install with a
+[03:12] complete 30-day roadmap.
+[03:14] The roadmap helps you get Apollo talking
+[03:16] to your own notes. You also get the
+[03:18] Apollo vault, Muse, and Astros, the
+[03:21] skills, the prompts, and the training.
+[03:24] And there are four coaching calls every
+[03:26] week. So if your microphone or your
+[03:27] notes folder gets you stuck, you can
+[03:29] bring that exact problem and ask. Link
+[03:32] in the description or go to
+[03:33] aiprofitboardroom.com.
+[03:36] And if you want the full process, the
+[03:38] SOPs, and over 100 AI use cases like
+[03:41] this one, join the AI Success Lab. It's
+[03:44] our free community. Links in the
+[03:46] comments and description. You'll get all

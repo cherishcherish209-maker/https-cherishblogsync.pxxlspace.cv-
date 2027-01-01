@@ -1,0 +1,100 @@
+[03:49] the video notes from this episode plus
+[03:51] access to the community. The notes help
+[03:53] you go back over what Apollo does
+[03:55] without scrubbing through the video
+[03:57] again.
+[03:57] SOPs are simple step-by-step guides you
+[04:00] can follow. So if you're new to AI
+[04:02] agents, it's an easy place to begin. You
+[04:05] can learn at your own pace, pick one use
+[04:07] case and try it. Come and join us. Now,
+[04:11] the memory.
+[04:12] Sick of explaining your business in new
+[04:14] chats again and again? Your notes can
+[04:17] help with that. In Agent OS, there's a
+[04:19] room called the Apollo Vault. Every page
+[04:22] you see is a real note from your folder.
+[04:25] You get two buttons, ask and remember.
+[04:28] Ask, what did we decide about the
+[04:30] workbook and why? The page he used comes
+[04:33] forward so you can open it and check.
+[04:35] And if the answer isn't in your notes,
+[04:37] he should tell you. To add something,
+[04:39] say, remember that. Then say what
+[04:42] happened. A new page appears. You can
+[04:45] edit it in Obsidian or press undo. The
+[04:48] room doesn't edit the notes you wrote. I
+[04:50] tested this with a made up business. I
+[04:52] said to remember that Priya wants eight
+[04:54] places in a private group starting in
+[04:56] February.
+[04:57] Then I closed everything, started a new
+[05:00] conversation and asked for the latest on
+[05:02] her. He gave me the places and the month
+[05:05] and added from an older note that she
+[05:06] was waiting on an outline and proposal.
+[05:09] So, new things join up with old things.
+[05:12] There's a morning brief button too,
+[05:13] which tells you what matters today.
+[05:15] Here's how the circle fits. You say an
+[05:18] idea and it lands in the vault.
+[05:20] Muse gives it a shape. Astros tells you
+[05:22] if it's timely. Apollo helps you talk it
+[05:25] through. Then you tell him how people
+[05:27] replied. The old way, you have a thought
+[05:30] and lose it. The new way, you say it
+[05:32] when you think it and your notes keep
+[05:34] it. If you're a coach, talk to him after
+[05:37] each session. If you run an agency, use
+[05:39] him for handovers.
+[05:41] If you build software, note what
+[05:43] customers ask for. If you make content,
+[05:45] talk your idea through out loud first.
+[05:48] Now, you might have some doubts. I don't
+[05:51] want AI reading my private notes.
+[05:53] Fair. Connect a new empty folder only.
+[05:56] Your files stay on your computer, but
+[05:58] your voice and any matching notes go to
+[06:01] the AI service you're signed in with. So
+[06:03] keep sensitive things out.
+[06:05] Isn't setup hard? The room is one folder
+[06:08] and one line to start it. The live voice
+[06:11] uses Codex with your ChatGPT login. Muse
+[06:14] and Astros think through Hermes.
+[06:16] If you get an error, paste it into a
+[06:18] chat and ask what it means. What if he
+[06:21] gets something wrong? He will sometimes.
+[06:24] So before anything goes out, read the
+[06:26] page he used.
+[06:27] Want to start this week? One, make a new
+[06:30] vault in Obsidian. Two, write five short
+[06:33] notes about your work. Three, connect
+[06:35] that folder to AgentOS and ask something
+[06:38] you already know.
+[06:39] Four, every evening for seven days, say
+[06:42] remember that and share one thing. On
+[06:45] day eight, press morning brief. That's
+[06:47] why I say AgentOS is the new generation.
+[06:51] Your voice, your agents, and your notes
+[06:53] sit in one place. You don't have to
+[06:55] juggle it all in your head. You just
+[06:57] talk, check, and decide. There's a
+[07:00] window right now where most business
+[07:02] owners haven't figured this out yet.
+[07:04] And that window won't stay open forever.
+[07:07] So get ahead on learning it inside the
+[07:09] AI Profit Boardroom. The full AgentOS
+[07:12] zip file is ready to install with our
+[07:15] complete 30-day roadmap.
+[07:17] Daily tutorials build your skills one
+[07:19] step at a time. Four weekly coaching
+[07:21] calls are where you ask about your setup
+[07:23] and get unstuck. The prompt library
+[07:26] gives you words to start with.
+[07:29] And the member map shows you where other
+[07:30] members are so you can find people near
+[07:32] you. Link in the description or go to
+[07:34] aiprofitboardroom.com.
+[07:37] If you want the full process, the SOPs,
+[07:39] and over 100 AI use cases like this one,
+[07:43] join the AI Success Lab. It's our free

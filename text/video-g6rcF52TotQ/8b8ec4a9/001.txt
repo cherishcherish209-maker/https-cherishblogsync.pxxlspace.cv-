@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 08:42:35 CST｜转写成功 2027-01-01 08:45:57 CST】
+【来源：官方自动字幕（g6rcF52TotQ.en-orig.json3），第1次尝试成功】
+[00:00] This upcoming Orca AI update is absurd.
+[00:03] Why does your AI call in a helper for
+[00:05] one tiny job? You ask something small,
+[00:08] now you're waiting, and a task list is
+[00:10] growing. Orca is about to let you say
+[00:12] stop. Orca shared a sneak peek of three
+[00:15] changes. Some of it is already out, but
+[00:17] one part isn't in the app yet, even
+[00:19] though the release notes say it is. I'll
+[00:21] show you which part and what you can do
+[00:23] about it today.
+[00:24] First, what is Orca? It's an app from a
+[00:27] company called Stably AI. It's a place
+[00:30] to run AI coding agents side by side. A
+[00:33] coding agent is an AI that can work on
+[00:35] files and code for you. You bring the
+[00:37] one you already use, like Claude Code or
+[00:39] Codex. Orca is free and open source.
+[00:42] Open source means anyone can read the
+[00:44] code behind it. It runs on Mac, Windows,
+[00:47] and Linux.
+[00:48] There are also apps for iPhone and
+[00:50] Android, so you can reply to your agents
+[00:52] when you're away from your desk. Each
+[00:53] task can get its own workspace. Think of
+[00:56] it as a separate copy of your project.
+[00:58] One agent works in one copy, another
+[01:00] agent works in another copy, so they
+[01:02] don't step on each other. Then there are
+[01:04] Orca bots. A bot is a helper with a name
+[01:07] that takes on jobs for you. You can ask
+[01:09] it in the Orca app. You can also reach
+[01:12] it from places like Slack, Discord,
+[01:14] Telegram, GitHub, or Linear. A bot can
+[01:17] start on a schedule, too.
+[01:19] Say, every weekday at 9:00, a new email
+[01:21] can start one. So can a failed check on
+[01:24] your code. It works on your own
+[01:25] computer, so that computer has to be
+[01:27] awake. If you want it working around the
+[01:29] clock, you can pair a box that stays on.
+[01:32] Now, here's the first change. You can
+[01:34] start a chat without picking a project
+[01:36] first. Before, work in Orca was built
+[01:39] around projects and workspaces. That
+[01:41] makes sense for code. It feels heavy
+[01:43] when you just have a question. With the
+[01:45] new start page, you type what you want
+[01:47] and go. It's live in version 1.4.326,
+[01:51] which came out on December 28th. But you
+[01:53] won't see it right away. It's marked
+[01:55] experimental and it's turned off. I'll
+[01:57] give you the exact clicks in a moment.
+[01:59] Quick before I show you the next part.
+[02:02] Inside the AI Profit Boardroom, we've
+[02:04] got a 30-day roadmap for building with
+[02:05] AI agents, one step at a time. There are
+[02:08] four coaching calls every week. So, if a
+[02:11] setting like this has you stuck, you can
+[02:13] bring your question and get help. What
+[02:15] you just learned is the start. The
+[02:17] roadmap helps you turn it into a simple
+[02:19] way of working. Link in the description
+[02:21] or go to aiprofitboardroom.com.
+[02:24] We also have the AI Success Lab. It's
+[02:26] our free community. It's a good place to
+[02:28] start if you're new to AI agents. You'll
+[02:30] find the video notes from this episode
+[02:32] there, so you don't have to scribble
+[02:33] down every setting while you watch.
+[02:36] You can read them at your own pace, then
+[02:37] try the steps one at a time. The links
+[02:39] are in the comments and description.
+[02:41] Come and learn with us. Okay, here's how
+[02:43] to turn it on. Open Orca, go to
+[02:46] Settings, click Experimental, then turn
+[02:49] on Unified Sidebar. That one switch area
+[02:52] gives you both the new sidebar and the
+[02:54] new start page. And that brings us to
+[02:56] change number two, the cleaner sidebar.
+[02:59] A thread is just one conversation. A
+[03:01] workspace is where the work on your
+[03:03] files happens. The new view puts your
+[03:05] threads and workspaces in one list, so
+[03:08] you have one place to look when you want
+[03:10] to jump back into something.
+[03:11] That sounds small, but think about how
+[03:13] you work. You start a question here, you
+[03:16] start a fix there. Later, you can't
+[03:18] remember where anything went. One list
+[03:20] means less hunting. Just remember the
+[03:22] word experimental.
+[03:24] Things may change and you might hit
+[03:26] rough edges. You can turn it off again
+[03:28] in the same spot. Now the change I think
+[03:30] matters most, more control over your
+[03:33] bots.
+[03:34] By default, when a bot gets a coding

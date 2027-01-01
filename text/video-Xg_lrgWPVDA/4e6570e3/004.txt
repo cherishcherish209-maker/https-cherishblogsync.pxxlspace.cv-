@@ -1,0 +1,100 @@
+[11:22] So, you read it before it goes anywhere
+[11:25] and that's what the approve button is
+[11:26] for. The second job is for the agency.
+[11:30] Paper Crane has a client called
+[11:31] Lanternly and at the end of the month,
+[11:34] somebody has to turn a spreadsheet into
+[11:36] a report.
+[11:37] The spreadsheet has eight rows with the
+[11:39] number of posts, visits and signups for
+[11:42] each week, and that's all he's going to
+[11:44] get. Write Lanternly's December report
+[11:47] from the numbers. Make it something
+[11:49] they'd be proud to show their boss.
+[11:52] >> Very good. I'll write Lanternly's
+[11:55] December report from the numbers, ready
+[11:57] for their boss.
+[11:59] >> This one takes longer, so you can leave
+[12:02] him to it. You can ask him something
+[12:04] else while he works or walk away because
+[12:06] the job carries on in the background and
+[12:09] you'll speak up when it's ready.
+[12:11] >> Lanternly's December report is ready for
+[12:13] your review with the source numbers and
+[12:16] calculations included and nothing sent.
+[12:20] >> So, let's look at it properly.
+[12:22] He's compared December with November,
+[12:24] drawn the weeks so you can see where
+[12:26] things picked up, and named the post
+[12:28] that did the most work. Every number on
+[12:30] this page comes from those eight rows,
+[12:33] and the job rules make him show the sum
+[12:35] he used so you can check it with a
+[12:37] calculator. I'd always do that before a
+[12:39] report goes to a client because a wrong
+[12:42] number in a beautiful report is still a
+[12:44] wrong number. If you run an agency,
+[12:47] think about how many of these you make.
+[12:49] The report is different for each client,
+[12:52] but the steps are the same, and the
+[12:54] steps are what he's good at. Job three
+[12:56] is a launch video. Mossbox has a herb
+[12:59] kit coming out on Thursday. The page is
+[13:01] live and nobody has made anything to
+[13:04] post. So, here's the whole brief set out
+[13:07] loud. Make the launch video for the herb
+[13:10] kit.
+[13:11] 15 seconds, upright, made for phones.
+[13:14] The big idea is that it grows in a room
+[13:16] with no window.
+[13:19] >> One moment. I'll make the 15-second
+[13:21] phone video for the herb kit built
+[13:24] around growing with no window.
+[13:27] >> He's got three product pictures, three
+[13:29] facts about the product, and the look of
+[13:31] the brand, and he has to build the film
+[13:34] out of those. It's written in code,
+[13:36] which means every word and every
+[13:38] movement can be changed later without
+[13:40] starting again.
+[13:42] >> Your 15-second Mossbox herb kit launch
+[13:45] preview is ready for review with nothing
+[13:48] posted.
+[13:50] >> It's upright, it's 15 seconds, and it's
+[13:53] made for a phone.
+[13:54] And that brings us to the bit you'll use
+[13:56] most because the first version is hardly
+[13:59] ever the final one. You don't open an
+[14:01] editor and you don't write a new prompt.
+[14:04] You just say what's bothering you.
+[14:07] I like it, but open in the dark and let
+[14:10] the light come on by itself.
+[14:12] >> Right away. I'll reopen it in the dark
+[14:16] and let the light come on by itself.
+[14:19] Your 15 second Moss box video now opens
+[14:22] in darkness and lets the warm light come
+[14:25] on by itself, ready for your review.
+[14:30] >> The old version is still there too,
+[14:32] because he copies it before he touches
+[14:34] anything. So you can try an idea,
+[14:36] dislike it, and go back. That makes it a
+[14:39] lot easier to ask for something bold.
+[14:42] There's one more thing on the dashboard
+[14:43] that we haven't used, and it's the
+[14:45] schedule. So far, he only works when you
+[14:48] talk to him. Hermes has a built-in
+[14:51] scheduler though, which means you can
+[14:53] give him a time and he'll do the job
+[14:55] whether you're at the desk or not.
+[14:58] Every weekday at half past seven, read
+[15:00] the desk and have my morning brief
+[15:02] ready.
+[15:04] >> Very good. Every weekday at half past
+[15:06] seven, your morning brief will be ready.
+[15:10] >> And there it is on the right. That's a
+[15:12] real scheduled job inside Hermes, and
+[15:15] you could have made the same one by
+[15:16] typing a command, but it's nicer to just
+[15:19] say it. Your computer does have to be on
+[15:22] and the Hermes background service has to
+[15:24] be running, or he'll miss his moment.
