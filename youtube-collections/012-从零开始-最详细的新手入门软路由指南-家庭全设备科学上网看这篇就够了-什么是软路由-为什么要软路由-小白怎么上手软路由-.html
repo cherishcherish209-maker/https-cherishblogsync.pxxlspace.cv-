@@ -86,17 +86,23 @@ footer a{color:var(--accent)}
 <div class="player-facade"><img src="https://i.ytimg.com/vi/JfSJmPFiL_s/hqdefault.jpg" loading="lazy" alt=""><button type="button" class="play-btn" data-vid="JfSJmPFiL_s" aria-label="播放视频">▶</button></div>
 <a class="orig-btn" href="https://www.youtube.com/watch?v=JfSJmPFiL_s" target="_blank" rel="noopener">打开原链接</a>
 <h2>概括</h2>
-<p>这是一期面向零基础新手的软路由入门指南，先讲家庭科学上网存在的问题、什么是软路由以及软路由与硬路由的区别，再演示 OpenWRT 固件选择、系统安装、连接与配置。视频后半段还会将原硬路由恢复为无线 AP 并安装插件，最终初步实现家庭全设备科学上网，适合想一次搞懂上手流程的人。</p>
+<p>新手软路由入门全流程：软路由即能装软件的路由器，在路由器上跑代理可让全家设备免装工具科学上网，解决电视盒子、VR头显等无法装代理的痛点。设备须双网口以上，新手建议小主机而非刷硬路由（防变砖）；对比R2S、红米AX6000、X86小主机。固件推荐ImmortalWrt纯净版（软件源插件丰富），不用他人编译固件防夹带；讲解EXT4/SQUASHFS、EFI/legacy选择，用Rufus等写盘到SD卡/U盘启动。配置：找LAN口进LuCI、关IPv6、设密码、桥接多余网口、WAN与LAN避同网段、光猫改桥接由软路由PPPoE拨号避双重NAT、原硬路由改无线AP。最后装argon主题、ttyd及PassWall/HomeProxy/OpenClash三款代理插件并演示导入节点订阅启用，下期讲旁路由。</p>
 <p>频道：不良林（）</p>
 <h2>要点</h2>
 <ul>
-<li>概念科普：什么是软路由、为什么需要软路由，以及主路由、旁路由等基础问题</li>
-<li>固件与刷机：如何选择合适的 OpenWRT 固件，并完成系统安装</li>
-<li>配置实操：连接和配置 OpenWRT，并将硬路由恢复为无线 AP</li>
-<li>插件落地：为 OpenWRT 安装插件，初步实现家庭全设备科学上网</li>
-<li>定位明确：从零开始的新手向详细指南，简介附有教程链接和软路由系列视频</li>
+<li>软路由在网关层跑代理，全家设备连上即可科学上网，无需逐台装工具</li>
+<li>设备至少双网口；新手用小主机，刷硬路由有变砖和Flash容量限制风险</li>
+<li>固件选ImmortalWrt纯净版，插件后装；他人编译固件有夹带私货安全风险</li>
+<li>SQUASHFS支持恢复出厂，EXT4不能；X86选combined IMG.GZ并按主板选EFI/legacy</li>
+<li>写盘到SD卡/U盘启动，X86需在BIOS把USB设为第一启动项</li>
+<li>配置先关IPv6，LAN/WAN不能同网段，改LAN IP有90秒回滚保护</li>
+<li>光猫改桥接、软路由PPPoE拨号避免双重NAT；原硬路由改无线AP恢复全屋网络</li>
+<li>PassWall、HomeProxy、OpenClash同一时间只能运行一款，导入节点/订阅后启用</li>
 </ul>
-<blockquote>转写稿待补（空间内尚未补齐）。</blockquote>
+<details class="grp tr-lazy" data-chunks='["../text/collection-392/bb0c64a2/001.txt", "../text/collection-392/bb0c64a2/002.txt", "../text/collection-392/bb0c64a2/003.txt", "../text/collection-392/bb0c64a2/004.txt", "../text/collection-392/bb0c64a2/005.txt", "../text/collection-392/bb0c64a2/006.txt", "../text/collection-392/bb0c64a2/007.txt", "../text/collection-392/bb0c64a2/008.txt", "../text/collection-392/bb0c64a2/009.txt", "../text/collection-392/bb0c64a2/010.txt", "../text/collection-392/bb0c64a2/011.txt", "../text/collection-392/bb0c64a2/012.txt"]'>
+<summary>全文转写稿<span class="cnt">23040 字</span></summary>
+<a href="012-从零开始-最详细的新手入门软路由指南-家庭全设备科学上网看这篇就够了-什么是软路由-为什么要软路由-小白怎么上手软路由-.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
 </article>
 <div class="pager"><a href="011-一個人20分鐘跑通-AI-短漫劇製作全流程-人物一致性搞定-50集系列連續劇也能做-最全最細-AI-真人短劇保姆級教程-.html">← 一個人20分鐘跑通 AI 短漫劇製作全流程！人物一致性搞定，</a><a href="013-Muse-视频额度不够用-muse2api-多账号轮流生成实测-一号一轮-4-段-30-秒.html">Muse 视频额度不够用？muse2api 多账号轮流生成实 →</a></div>
 <script>
@@ -137,6 +143,6 @@ document.querySelectorAll('.tr-lazy').forEach(group=>{
   btn.addEventListener('click',more);
 });
 </script>
-<footer>更新时间：2026-12-28 09:33 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
 给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
 </div></body></html>

@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 08:25:55 CST｜转写成功 2027-01-01 08:33:32 CST】
+【来源：官方自动字幕（wv5FJ417tfg.en-orig.json3），第2次尝试成功】
+[00:00] New Magi 2 AI video is crazy good. Still
+[00:04] adding sound to your AI videos by hand?
+[00:06] Stop for a second. What if the voice
+[00:08] showed up with the picture? The
+[00:10] footsteps, too. What if your character
+[00:12] kept the same face?
+[00:13] You need to see this today. Today we're
+[00:15] using Magi 2 inside Agent OS, and you
+[00:18] can use it inside Agent OS, too. I'll
+[00:21] show you the studio I built around it,
+[00:22] the simple way to write your prompts,
+[00:24] and the one line that helps your mascot
+[00:26] stay the same.
+[00:28] So what is Magi 2? It's a new video
+[00:31] model from a company called Sand AI.
+[00:33] They announced it on the 24th of
+[00:35] November. Here's the simple version. You
+[00:37] type what you want to see. Magi 2 makes
+[00:39] the picture and the sound at the same
+[00:42] time. So when a person talks, their lips
+[00:44] move with the words. You can get sound
+[00:47] effects, room noise, and music, too, all
+[00:49] in one go.
+[00:50] The videos can be 1080p. That's nice and
+[00:53] sharp. And each one can be 4 seconds
+[00:55] long all the way up to 30 seconds. So
+[00:58] one go can be a whole short video. There
+[01:01] are three ways to use it. The first is
+[01:03] text to video. You write it and it makes
+[01:05] it from nothing. The second is image to
+[01:08] video. You give it a picture and that
+[01:10] picture becomes the first frame. Then it
+[01:12] starts to move. The third is reference
+[01:15] to video. You show it things you want it
+[01:17] to remember. You can add up to 10
+[01:19] pictures plus some video and audio
+[01:21] clips, so your mascot or your product
+[01:23] can show up in a brand new scene.
+[01:26] There's fresh news, too. At the end of
+[01:28] December, Sand AI put a version online
+[01:30] to download. It tops out at 720p, needs
+[01:34] huge computer power, and business use
+[01:36] needs written permission.
+[01:37] So I connect to it through key.ai, which
+[01:40] gives you one key for lots of AI models.
+[01:42] Then I plugged it into Agent OS. That's
+[01:45] where Magi Studio lives. Okay, let's
+[01:48] open the studio.
+[01:49] The steps sit on the left. A big video
+[01:51] player sits in the middle. Your queue is
+[01:54] on the right. That's just a line of
+[01:55] videos waiting to be made. A little
+[01:57] light pulses while one is cooking and
+[02:00] solid when it's ready. There are four
+[02:02] systems to pick from. Think of each one
+[02:04] like a recipe. You give it an idea and
+[02:06] it turns that idea into a batch of
+[02:08] videos.
+[02:09] Each video gets its own prompt, length,
+[02:12] and shape. The first recipe is real
+[02:14] factory. This is for you if you know you
+[02:16] should post more, but filming every day
+[02:19] sounds awful.
+[02:20] You type one idea. It turns that idea
+[02:22] into three tool videos in three styles.
+[02:25] One is a person talking to the camera.
+[02:28] One is a street question where a host
+[02:30] asks and someone answers. And one is a
+[02:33] tiny story. Same message, three ways to
+[02:35] watch it. Now, the prompts. This part
+[02:38] can save you a lot of redoing. Think of
+[02:41] Magi 2 like an actor reading a script.
+[02:43] You want to be very clear. So I write
+[02:45] every prompt in three parts. Part one is
+[02:48] the picture. Who is there? Where are
+[02:51] they? What does the camera do? Part two
+[02:53] is the words. Put them inside quote
+[02:56] marks. That tells the model these words
+[02:58] should be said out loud. Quick pause
+[03:00] before I show you the next part. If you
+[03:02] want this exact setup, it's inside the
+[03:04] AI Profit boardroom. The full agent OS
+[03:07] zip file is in there, ready to install.
+[03:10] You also get Magi Studio, all four video
+[03:13] systems, and every prompt. We've built
+[03:15] out a complete 30-day roadmap to go with
+[03:17] it, so you know what to work on next
+[03:19] instead of guessing.
+[03:21] And there are four coaching calls every
+[03:23] week. So if your prompt comes out weird
+[03:25] or your mascot keeps changing, bring it
+[03:27] to a call and get help. Link in the
+[03:29] description or go to
+[03:30] aiprofitboardroom.com.
+[03:32] And if you'd like to start with our free
+[03:34] community, that's the AI Success Lab.
+[03:37] You can learn AI there next to other
+[03:39] people who are figuring it out too. It

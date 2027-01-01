@@ -1,0 +1,100 @@
+[03:41] has the SOPs, which are simple
+[03:43] step-by-step instructions. It has over
+[03:45] 100 AI use cases. And you'll find the
+[03:48] video notes from this episode so you can
+[03:50] look back at the three-part prompt
+[03:52] whenever you need it. That way, you
+[03:54] don't have to remember it all while you
+[03:55] watch. The links are in the comments and
+[03:57] description. Part three starts with the
+[03:59] word sound. Then you list what you want
+[04:02] hear. A clear voice, a quiet room, soft
+[04:05] footsteps. I end with continuing to the
+[04:08] very last frame to help stop the sound
+[04:11] from dropping out early. Want two camera
+[04:13] angles in one video? Write shot one,
+[04:15] then hard cut to shot two. A hard cut
+[04:19] just means it jumps straight to the next
+[04:20] view. The second recipe is launch
+[04:23] teaser.
+[04:24] A teaser is a short video that gets
+[04:26] people curious about something new. You
+[04:28] give it a screenshot of your product and
+[04:30] it builds a moving scene around it.
+[04:32] Here's what I saw when I tried it with
+[04:33] my own Agent OS screenshots. In one
+[04:36] video, the big text stayed sharp, but
+[04:39] the small banner text at the top melted
+[04:41] into nonsense letters. So tell the model
+[04:44] to keep the text sharp and unchanged.
+[04:46] Then read every word on the screen
+[04:48] before you post. If it looks wobbly, use
+[04:51] that video as a background and put your
+[04:53] real screenshot on top. The third recipe
+[04:55] is mascot micro drama.
+[04:57] A micro drama is a very short series.
+[05:00] Each episode ends on a little hook, so
+[05:02] people want the next one. The hard part
+[05:04] is keeping your star the same. New
+[05:06] episode, new face.
+[05:08] That breaks the story. So I made two
+[05:10] reference pictures first. One was Nova,
+[05:13] a little round robot with an orange
+[05:15] scarf. The other was Maya, a creator in
+[05:18] a yellow sweater.
+[05:19] All three episodes came out with the
+[05:21] same robot, the same woman, and the same
+[05:23] studio, and even the scarf matched.
+[05:26] Here's that line I told you about. In
+[05:28] every episode, say, keep the robot from
+[05:30] the first reference exactly the same.
+[05:33] Then do the same for your other
+[05:34] characters. Don't just attach the
+[05:36] picture. Tell the model what it must not
+[05:38] change. The more clear you are about the
+[05:41] colors, the eyes, and the clothes, the
+[05:43] better your chances.
+[05:44] The fourth recipe is faceless B-roll.
+[05:47] [gasps] B-roll is the extra footage you
+[05:49] show while a voice is talking. You give
+[05:51] it lines from your script and it turns
+[05:53] each line into its own six second shot.
+[05:56] Think of a phone lighting up or lights
+[05:59] switching on in a studio. You get shots
+[06:01] made for your words, so you spend less
+[06:03] time digging for clips that almost fit.
+[06:06] There's also a showcase tab. That's your
+[06:08] playground. Try a slow product shot, a
+[06:11] speaker on a stage, or one long camera
+[06:13] move from a laptop up to the stars.
+[06:16] So why does all this matter? Think about
+[06:19] how you make one short video today. You
+[06:21] write it, you set up a camera, you film
+[06:23] it again because you tripped on a word,
+[06:25] you fix the sound.
+[06:27] Then you edit it all together. With Magi
+[06:30] Studio, you type one idea, pick a
+[06:32] recipe, and press run. The videos land
+[06:35] in your gallery with sound already in
+[06:37] them. You watch them and keep the good
+[06:39] ones. You still bring the idea and the
+[06:41] taste. Here are some ways you could use
+[06:43] it. If you're a coach, take one lesson
+[06:45] you teach all the time and make it into
+[06:48] three short videos.
+[06:49] If you run a podcast, make a short
+[06:52] moving opener with two hosts at their
+[06:53] mics. If you teach a course, turn a
+[06:56] screenshot of your lesson's page into a
+[06:58] teaser before you open the doors.
+[07:00] If you write a newsletter, turn your
+[07:02] main point into a 30-second video for
+[07:04] people who skip emails. Now, copy my
+[07:06] settings. For reels, I use 9x16, which
+[07:10] is the tall phone shape, at about 10
+[07:12] seconds.
+[07:13] For B-roll, 16x9, the wide shape, at 6
+[07:17] seconds. Short shots are easier to cut.
+[07:20] For micro dramas, tall, at 12 seconds.
+[07:23] That leaves room for two lines of
+[07:24] talking. For teasers, wide, at 8 to 10
