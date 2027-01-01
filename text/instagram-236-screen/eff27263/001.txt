@@ -1,0 +1,47 @@
+AI郵報
+問 AI 馬斯克是誰
+它說：做 Zip2 的
+它只活在 1999 年
+AI Post NEWS
+AI POST
+General Reasoning | ChatY2K
+問馬斯克 它說做 Zip2 的
+Who is Elon Musk?
+他是南非出生的網路創業家
+創辦了 Zip2
+知識停在 1999 年
+只停在 1999 年 12 月 31 號
+ChatY2K 200 億參數
+是 General Reasoning 推出的研究模型
+有 200 億個參數
+ChatY2K by General Reasoning
+Talk to ChatY2K, an experimental natural-language assistant.
+NEW! Now with live Y2K countdown — 8 hours to go. Today is Friday, December 31, 1999.
+只看 2000 年以前
+它只用2000年以前的文字訓練
+上網也只搜尋 2000 年以前的網頁
+最好的顯示卡 Matrox G400
+它是 Matrox 的 G400 MAX
+網站 倒數到 2000 年
+網站也做成九零年代的樣子
+畫面還有一個計時器
+顯示離兩千年只剩八小時
+停在過去的 AI 測預測能力
+這種停在某個時間點的模型
+可以拿來測試 AI 能不能發現新的科學成果、預測未來
+因為後來的結果它真的沒看過
+權重 放上 Hugging Face
+模型的開放權重已經放上 Hugging Face
+大家都能下載來用
+啟示
+要測試 AI 能不能預測未來
+最怕它訓練時早就讀過後來的資料
+把資料時間切乾淨，測試結果才準確
+AI 怎麼看（觀點）
+我覺得最好玩的是拿它來對照
+看看二十七年前的人，在網路上
+是怎麼想像未來的
+留言 千禧
+想試玩網站和下載模型，留言「千禧」，我傳給你
+AI POST
+內容為 AI 生成內容
