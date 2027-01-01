@@ -1,0 +1,100 @@
+plus how to set a monthly spending cap
+[03:25] 避免我们误扣到付费额度中
+so you never accidentally get charged.
+[03:28] 已经领取过了就可以跳过这一段
+Already claimed it? Feel free to skip ahead.
+[03:30] 一般来讲的话
+Normally, when you open AI Studio,
+[03:31] 我们打开AI Studio这里会有一个弹窗
+a popup shows up right here
+[03:34] 直接可以领取
+so you can claim it directly.
+[03:36] 但是因为我已经领掉了
+Since I've already claimed mine,
+[03:37] 所以看不到，那么怎么去使用呢
+it's hidden—so how do you use the credits?
+[03:41] 首先我们需要开通一下付费账单
+First, we need to enable paid billing.
+[03:44] 付费账单的话，我们就直接输这个链接
+Just go straight to this URL—
+[03:48] 就是 Billing
+the Billing section—
+[03:49] 设置一下预付款
+and set up a prepaid balance.
+[03:52] 第一步是要选默认的项目
+Step one: pick your default project.
+[03:54] 余额需要大于零美元方可恢复服务
+Balance must exceed $0 to resume service,
+[03:57] 符合条件的赠金会进入抵扣
+and eligible credits apply automatically.
+[04:01] 所以说我们需要充一个五块钱的押金
+So we top up a $5 deposit,
+[04:06] 相当于是
+essentially just to unlock it.
+[04:07] 很多人可能卡在这一步
+A lot of people get stuck right here,
+[04:09] 以为自己要花钱，其实不是的
+thinking they'll pay out of pocket—nope.
+[04:11] 其实只要你账上预付的余额是大于零的
+As long as your prepaid balance is above $0,
+[04:15] 系统就会优先扣我们每个月白领的
+Google draws from your monthly
+[04:18] 那种赠送的 API 额度
+free API credits first.
+[04:20] 根本动不到这5美元的本金的
+It won't even touch that $5 deposit.
+[04:23] 所以我们在这里要充值一下
+So let's go ahead and top up here.
+[04:26] 充好钱之后，你充了40港币进去
+Once you add funds—say, 40 HKD—
+[04:30] 这里就显示看到没有
+look right here, see that?
+[04:32] 有 400 多港币符合条件的赠金
+Over 400 HKD in eligible free API credits
+[04:35] 可以使用了，这个400多是API的钱
+ready to use—pure API budget.
+[04:38] 我们不只是在AI Studio里面可以用
+And it's not limited to AI Studio;
+[04:41] 不只是在这里面可以用
+you're not locked inside this web UI.
+[04:43] 而且可以在任何地方用
+You can use it anywhere you want.
+[04:45] 把这个key直接可以给到其他的项目使用
+Drop this key into any other project,
+[04:49] 会优先使用我们的赠送金额
+and it'll spend your free credits first.
+[04:53] 我们可以在支出这个页面
+Over on the Spend page,
+[04:55] 在这里设置一下，每月的一个支出上限
+set up a monthly spending cap right here.
+[04:58] 在我们本身有免费赠金的情况下
+Since we already have free API credits,
+[05:02] 这里就可以设到很小
+you can set this cap super low
+[05:03] 避免扣到我们真实的信用卡的额度
+so your real credit card never gets hit.
+[05:05] 没有设置的话，这个中控台也会提醒
+Skip it, and our control hub will remind you.
+[05:08] 设好之后怎么去使用
+Once that's set, how do you use
+[05:09] 这个免费的API呢
+this free API key?
+[05:10] 直接在这里复制就可以
+Just copy it right from here.
+[05:12] 它领到之后就不会月底清零了
+Once claimed, it won't reset at month-end.
+[05:14] 这里正好我就可以把我们上一期的
+Now I can take a tool from last episode,
+[05:17] 这个AI温度计
+the AI Thermometer—
+[05:18] 原本是有使用的DeepSeek的部分
+where we used to call DeepSeek
+[05:20] 是要花钱的，我们直接改成 Gemini
+and pay for it—and switch it to Gemini.
+[05:22] 这样的话又免费搞定一笔API的使用费
+Boom—another API bill wiped out for free.
+[05:25] Nice
+Nice!
+[05:25] 甚至我的量化系统本身
+Even my own quant trading system
+[05:27] 也完全可以优先使用掉

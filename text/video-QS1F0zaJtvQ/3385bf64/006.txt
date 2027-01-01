@@ -1,0 +1,100 @@
+which used to be Hydrogen.
+[09:09] 至于谷歌为什么取名
+As for why Google chose
+[09:11] 要用这个元素周期表
+the periodic table for naming,
+[09:13] 我的看法
+here's my take on it:
+[09:14] 我觉得他们纯粹是不想要引入数字
+I think they just wanted to ditch numbers.
+[09:17] 为什么不想引入数字
+Why avoid version numbers?
+[09:18] 因为谷歌的3.1 Pro版本
+Because Google's 3.1 Pro
+[09:20] 一直比3.5 3.8要强，很多很多
+has always been way stronger than 3.5 or 3.8.
+[09:23] 但是你对用的少的人来讲的话
+Yet for casual users,
+[09:25] 他肯定优先用版本号高的
+they always pick the higher number,
+[09:27] 比如3.5 3.8，一用一个不吱声
+like 3.5 or 3.8—one try and you're speechless.
+[09:29] 所以基于解决这个问题
+So to solve that exact problem,
+[09:31] 他们可能就整个命名体系，全部换掉了
+they likely overhauled the whole naming system.
+[09:33] 我感觉直接用元素名
+Using element names directly
+[09:35] 其实是告诉开发者
+is basically telling developers:
+[09:36] 不要用老的版本号去认为
+don't use old version numbers to judge
+[09:38] 谁大谁小谁厉害
+which one is bigger or stronger.
+[09:40] 因为每一个元素，代表一种独立的特性
+Each element has distinct traits
+[09:42] 还有甜点区，你干什么活
+and its own sweet spot. Pick by task,
+[09:44] 去选什么元素，而不是一律选大的贵的
+not always the biggest, priciest one.
+[09:47] 这个是谷歌和其他厂商的模型
+Between Google and other model labs,
+[09:50] 最大最大的一个不同
+that's the single biggest difference.
+[09:51] 这个也是需要我们用的时候
+It's also something you really need
+[09:52] 一定要注意，并不是越大越强的越好
+to remember: bigger isn't always better.
+[09:55] 日常写代码
+For everyday coding,
+[09:56] 的的确确就是 Neon 更强一点
+Neon truly is the stronger pick.
+[09:59] 模型讲清楚之后再来说
+Now that models are clear, let's cover
+[10:00] 最容易被忽略的一个功能吧
+the most overlooked feature of all:
+[10:03] 任务模式
+Task Mode.
+[10:04] 上期虽然有过介绍，但不够细
+I touched on it before, but not deeply.
+[10:06] 这里再明确的讲一下，什么情况下
+So let's clearly break down when
+[10:09] 要用任务模式，什么情况下
+to use Task Mode, and when
+[10:10] 用对话模式
+to stick with Chat Mode.
+[10:12] 判断标准呢，也比较简单
+The rule of thumb is pretty simple:
+[10:13] 就是那种需要你坐在屏幕前
+if you need to sit at your screen
+[10:16] 跟他边聊边改的，就要用对话模式
+and iterate back and forth, use Chat Mode.
+[10:19] 那些步骤清楚，需要跨应用
+If the steps are clear, span multiple apps
+[10:21] 或者跨网页，跑一大堆动作的
+or web pages, and run tons of actions—
+[10:23] 甚至那种，你把这个重型的活交完
+or heavy jobs where you hand it off,
+[10:26] 就走人去干点别的
+walk away to do something else,
+[10:27] 让他自动在那跑的，就切任务模式
+and let it run solo—switch to Task Mode.
+[10:30] 或者是需要长期进行对话管理的
+Or chats that need long-term management—
+[10:32] 一律任务模式
+always go with Task Mode.
+[10:33] 任务模式并不是简单的定时提醒
+Task Mode isn't just a scheduled reminder.
+[10:36] 它是把Gemini变成一个
+It turns Gemini into an autonomous agent
+[10:38] 能够在后台并行
+that works in parallel in the background
+[10:39] 跑多步流程的自主代理
+across complex multi-step workflows.
+[10:42] 目前我的实测下来
+From my own hands-on testing so far,
+[10:43] 我感觉干的比较好的事情，主要有三类
+it really shines at three main things.
+[10:46] 第一当然就是跨应用的整理
+First, organizing across apps
+[10:48] 并且直接交付成品文件

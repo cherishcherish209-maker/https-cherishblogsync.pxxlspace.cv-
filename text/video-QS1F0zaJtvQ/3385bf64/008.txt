@@ -1,0 +1,100 @@
+I've been grinding so hard, man—
+[12:28] 他昨天好像又刷新了
+and it somehow reset again yesterday.
+[12:31] 三个小时四十二分钟，又会完全刷新
+Full reset in 3 hours and 42 minutes.
+[12:36] 很烦一个都用不掉这额度
+Annoying—I can't even burn through it.
+[12:39] 那聊完这个Gemini
+With Gemini covered,
+[12:42] 下一个绕不开的工具
+the next must-have tool
+[12:43] 当然是Gemini Notebook
+is of course Gemini Notebook,
+[12:45] 也就是大家熟悉的NotebookLM
+the tool you know as NotebookLM—
+[12:47] 现在改名了
+it's been rebranded now.
+[12:48] 这是非编程人员最爱的工具
+Non-coders absolutely love this one.
+[12:51] 而且在我看来，它是整个生态里
+To me, across the whole ecosystem,
+[12:53] 普通人门槛最低，最有性价比
+it's the easiest, highest-value tool
+[12:56] 而且能最简单的帮助人
+that helps everyday people
+[12:58] 实现这个跃迁的工具
+make a huge leap—
+[13:00] 不管是认知跃迁，还是能力跃迁
+a leap in mindset or a skill level-up.
+[13:02] 它几乎可以让你在
+It practically lets you
+[13:03] 一到两个小时之内
+within just one to two hours
+[13:05] 学会任何陌生领域的新知识
+get up to speed on any brand-new field,
+[13:07] 包括编程在内，为什么这么说呢
+coding included. Why do I say that?
+[13:10] 因为你只要把一个
+Because you just toss in dozens
+[13:11] 陌生行业的几十份的论文，网页链接
+of papers, web links, or
+[13:14] 或者是YouTube的
+high-quality YouTube videos
+[13:16] 高质量视频丢进去
+from any unfamiliar field.
+[13:17] 它就可以严格锁定
+It locks strictly onto
+[13:18] 你喂的这一批资料来回答
+the exact sources you fed it,
+[13:20] 把AI的幻觉压到很低
+keeping AI hallucinations super low.
+[13:22] 更屌的是，它可以一键
+Even wilder, with one click it turns
+[13:23] 把这些枯燥的资料，大量的资料
+piles of dry, dense material
+[13:26] 变成双人音频播客，视频讲解
+into two-host podcasts, video guides,
+[13:29] 思维导图，PPT演示稿信息图
+mind maps, slide decks, infographics,
+[13:31] 甚至复习的闪卡
+and even study flashcards.
+[13:33] 听一遍播客，扫一眼导图，做几道测验
+Listen once, skim a map, take a quiz—
+[13:36] 一到两个小时
+in just one or two hours,
+[13:37] 确实就能够把一个全新的领域
+you can genuinely grasp the bulk
+[13:39] 摸个七七八八
+of a completely new field.
+[13:41] 而且今年它7月份升级之后
+And after its July upgrade this year,
+[13:43] 新版Notebook
+the new Notebook added
+[13:44] 补上了两块非常高效的能力
+two seriously powerful capabilities.
+[13:46] 第一就是它和Gemini
+First, it now has two-way sync
+[13:48] 主对话打通了双向同步
+with the main Gemini chat.
+[13:49] 你在这个Gemini里面，可以直接打
+Right inside Gemini, you can type
+[13:51] @Notebook 读取里面的资料
+@Notebook to pull in your sources.
+[13:53] 第二这个Notebook
+Second, every Notebook now comes
+[13:55] 现在都有独立的云端安全，沙盒容器了
+with its own secure cloud sandbox.
+[13:58] 也就是说，它现在真的能在后台直接写
+Meaning it can actually write and run
+[14:01] 并且运行 Python 的代码
+Python code right in the background.
+[14:02] 这就是新版的功能
+That's what's new in this update.
+[14:05] 想象一下
+Imagine this:
+[14:06] 你现在正坐在自家客厅的沙发上
+you're sitting on your living room couch,
+[14:09] 在你的面前，就是茶几的正中央
+and right above your coffee table,
+[14:11] 悬浮了一颗微型的太阳

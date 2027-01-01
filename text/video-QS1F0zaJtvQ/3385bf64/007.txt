@@ -1,0 +1,100 @@
+and delivering ready-to-use files.
+[10:50] 不管是页面还是测试文稿
+Whether it's web pages, test docs,
+[10:53] 或者是供你打包去下载的PDF
+bundled downloadable PDFs,
+[10:55] 表格甚至是PPT，成品很厉害
+spreadsheets, or decks—the output rocks.
+[10:59] 第二它可以直接替你开浏览器干活
+Second, it opens a browser to work for you.
+[11:02] Gemini的桌面
+On desktop, Gemini can control
+[11:03] 可以调你本地的Chrome
+your local Chrome directly.
+[11:05] 手机端可以走云端隔离的一个浏览器
+On mobile, it uses an isolated cloud browser.
+[11:08] 你只要在登录或者填密码的时候
+You only step in when it needs a login
+[11:10] 给它填一下就可以
+or password entered for it.
+[11:12] 第三就是定时和条件监控
+Third: scheduled and trigger monitoring.
+[11:15] 甚至可能很多人不知道
+A lot of people don't even realize:
+[11:17] 它除了任务模式
+Task Mode doesn't just run
+[11:18] 除了可以定时跑一些任务之外
+scheduled jobs on a timer—
+[11:20] 你也可以去进化
+you can run system evolutions too.
+[11:21] 任务模式可以直接看到你的GitHub的
+Task Mode can read your GitHub directly.
+[11:24] 也就是说
+That means if you want
+[11:25] 你要跑你的系统的进化或者调优的话
+to evolve or tune your own system,
+[11:27] 在Gemini里面
+you can do that right inside
+[11:28] 网页版里面同样可以进行
+the Gemini web app as well.
+[11:30] 而且还支持Gmail的监控
+It also supports monitoring your Gmail.
+[11:31] 像我的邮箱里面
+For example, whenever my inbox
+[11:33] 收到一些商单的咨询的话
+gets a sponsorship inquiry,
+[11:34] Gemini就会提醒我
+Gemini alerts me right away.
+[11:35] 而且他还可以帮我们
+On top of that, it can track
+[11:37] 做一些重点资讯的监控
+key news and updates for us.
+[11:39] 比如英伟达老黄的
+Like NVIDIA's Jensen Huang
+[11:40] 这一波的恩恩怨怨
+and all his latest industry drama—
+[11:41] 每一次他都可以提醒
+it flags every update for you.
+[11:43] 然后各种重要的数据
+And for critical market data,
+[11:44] 它甚至可以蒸馏之后，再推给我们
+it can distill it before pushing alerts.
+[11:46] 所以说金十数据，这种东西
+So apps like Jin10 Data?
+[11:48] 你们可以卸载，Gemini他也能做得到
+Go ahead and uninstall them—Gemini does it.
+[11:51] 而且他会进行一个
+Even better, it runs upfront
+[11:53] 前置的 AI 蒸馏
+AI distillation first,
+[11:53] 根据你设定给他的规则
+following the exact rules you set.
+[11:56] 已经够强了对不对
+Pretty wild already, right?
+[11:58] 还有高招，他还可以
+Wait, there's more—for example,
+[12:00] 比如现在年底了对不对
+since it's year-end right now,
+[12:01] 他还可以帮我们抢票
+it can even help us grab tickets.
+[12:04] 当然他这种抢票，他达不到那种秒级
+Sure, it can't do millisecond sniping.
+[12:06] Gemini 官方自己也说了
+Even Google's Gemini team admits
+[12:08] 就达不到这种监控程度
+it's not built for that level of speed.
+[12:10] 但是至少还是能帮帮忙的
+Still, it can definitely lend a hand.
+[12:13] 大家有兴趣可以去实验一下
+Give it a try if you're curious.
+[12:15] 总之一个字强
+In short: ridiculously powerful.
+[12:17] 而且网页版APP版的额度
+Plus, web and mobile quotas
+[12:19] 跟Antigravity还是分开的
+are separate from Antigravity.
+[12:21] 我在这里蹬完，Antigravity 蹬
+Burn through here, then grind Antigravity;
+[12:23] 那边蹬完，Gemini 蹬，可以不停地蹬
+done there, back to Gemini—just keep pedaling.
+[12:26] 蹬到现在，我他妈的

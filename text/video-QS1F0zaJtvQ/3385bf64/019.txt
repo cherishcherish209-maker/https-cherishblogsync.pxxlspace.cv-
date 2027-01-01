@@ -1,0 +1,100 @@
+to suggest exactly which tool to open
+[33:05] 然后做一个什么
+and what to make with it
+[33:07] 比如你可以打开Notebook
+Like opening Notebook
+[33:08] 学习一项新技能等等
+to pick up a brand-new skill
+[33:10] 通过这种方式来作为一个辅助的引导者
+Acting as your personal guide,
+[33:15] 告诉我们这些额度怎么样去用
+it shows you how to spend every credit
+[33:17] 比如你Colab
+Say your Colab account
+[33:18] 还有100多算力单位马上过期
+has 100+ compute units about to expire
+[33:19] 那结合我现在在做量化
+Knowing I'm into quant trading right now,
+[33:21] 建议今晚直接拉一块 A100
+it suggests spinning up an A100 tonight
+[33:23] 跑某个开源项目的策略回测
+to backtest an open-source strategy
+[33:25] 或者看到你Flow里面
+Or it spots that you still have
+[33:26] 还有几百个的额度没有动
+hundreds of unused credits in Flow
+[33:28] 那建议你顺手给这个上线的小工具
+and suggests making a quick
+[33:31] 做一个 15 秒的宣发短片
+15-second promo clip for your new tool
+[33:34] 等等等等
+And so on and so forth
+[33:34] 从生活学习研究
+From daily life, learning, and research
+[33:37] 到搞副业赚钱做产品
+to side hustles, revenue, and shipping apps,
+[33:39] 方方面面全能覆盖
+it covers every angle of your life
+[33:40] 你可以先零门槛地
+With zero friction, you just
+[33:42] 把这些问题回答完
+answer a few quick setup questions,
+[33:43] 再填写我们送的AI额度
+enter your free AI credits,
+[33:46] 建好这个设定
+and save your profile
+[33:47] 反过来用这个免费的API额度
+Then that free API quota turns around
+[33:49] 指挥你用透谷歌的全家桶
+to help you max out Google's entire suite—
+[33:51] 里面所有的冗余算力和额度，以及工具
+every spare credit, GPU unit, and tool
+[33:54] 这才是生态真正的自循环的降维打击
+A self-looping ecosystem on another level,
+[33:57] 做真正的天子之剑，王道之剑
+the true Emperor's Sword, the King's Way
+[34:00] 链接我会放在评论区置顶
+I'll pin the link in the comments below
+[34:03] 其实今天虽然只讲了10个AI产品
+Sure, we only covered 10 AI tools today,
+[34:06] 但在AI的会员订阅里面
+but inside your AI subscription,
+[34:08] 还有很多是非常好用的工具，比如网盘
+there's way more great stuff—like cloud storage,
+[34:12] Google Drive的网盘，相册备份
+Google Drive, Google Photos backup,
+[34:13] Gmail谷歌日历，还有文档Sheets
+Gmail, Google Calendar, Docs, Sheets,
+[34:16] Slides这一套一套的办公套件
+and Slides—the entire office suite
+[34:18] 都是很有用
+They're all super useful
+[34:19] 而且跟Gemini是原生打通的
+and natively connected to Gemini
+[34:21] 但因为这些东西，我们每天都在用
+Since we already use those every single day,
+[34:23] 而且也没有什么太多的技巧，太简单了
+and they're too simple to need fancy tricks,
+[34:25] 所以就没有额外去列出来介绍了
+I left them off today's main list
+[34:28] 总之回头看一眼
+Anyway, step back and look at
+[34:30] 刚才我们走过的整条链路，从查资料
+this whole pipeline—from research,
+[34:32] 写代码画界面，到做宣传出视频
+coding, and UI design to promos and video,
+[34:35] 再加上每天监控我们的额度
+plus tracking our credits every single day
+[34:37] 一个谷歌账号，全部闭环
+One Google account closes the whole loop
+[34:39] 模型跑分，每个季度都在洗牌
+Model benchmarks reshuffle every quarter
+[34:41] 今天谁第一，明天谁反超
+Who's #1 today gets passed tomorrow
+[34:43] 本质
+At the end of the day,
+[34:44] 不过就是单一招式的胜负，但真正做事
+that's just a single move. For builders
+[34:47] 想把事做成的人来说
+who actually want to ship and get results,
+[34:49] 工具之间如果不能无缝咬合

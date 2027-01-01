@@ -1,0 +1,100 @@
+[04:04] We'll copy this prompt over,
+[04:06] Generate.
+[04:07] Done.
+[04:07] Let's open it.
+[04:23] MAGI 2.5 really does excel at big scenes.
+[04:25] This giant wave is terrifying.
+[04:26] But it feels like it ends too soon.
+[04:28] So let's click Extend Video.
+[04:30] Select the video to extend.
+[04:32] You can upload a file here.
+[04:33] Select it,
+[04:34] then add a prompt:
+[04:36] Floodwater swallows the entire city,
+[04:37] with striking detail.
+[04:38] Here you can choose to extend
+[04:39] forward or backward.
+[04:41] We'll choose backward extension.
+[04:42] Click Generate.
+[04:43] Done—let's open it.
+[05:00] Picking up right from the last clip,
+[05:01] just as the prompt says,
+[05:02] floodwater indeed swallows the whole city,
+[05:03] with striking detail.
+[05:06] Next, let's try Happy Wan Prime.
+[05:07] We'll paste in this realistic prompt,
+[05:10] set it to 10 seconds to match the prompt,
+[05:13] and pick 1080P.
+[05:14] Generate.
+[05:15] Let's see what Happy Wan Prime produced.
+[05:17] Help me,
+[05:27] Happy Wan Prime launched on December 8.
+[05:29] It can narrate one scene continuously,
+[05:31] reducing the need to stitch segments together.
+[05:32] Character textures and micro-expressions are more stable and refined.
+[05:35] It's great for ads under 30 seconds, short videos,
+[05:38] and short shots that demand strong character consistency.
+[05:41] Next, let's try the new Kling 4.5 Preview.
+[05:44] Kling 4.5 Preview can draft at 480P first.
+[05:47] It supports up to 45 seconds.
+[05:48] We'll copy this 30-second prompt over
+[05:51] and set the duration to 30 seconds.
+[05:53] This time, let's do text-to-image first.
+[05:54] Take the orange cat's prompt,
+[05:56] copy it,
+[05:57] click Image in Higgsfield,
+[05:59] paste the prompt,
+[06:00] select a model,
+[06:01] like Nano Banana,
+[06:02] and click Generate.
+[06:03] Done—download it for later.
+[06:05] Now generate the calico cat's
+[06:06] Generate.
+[06:07] This one's the calico cat.
+[06:08] Download it for later.
+[06:09] Here, change the name to
+[06:10] the matching name, calico cat.
+[06:12] Back here,
+[06:13] click Reference Image.
+[06:14] Reference image.
+[06:15] Upload file.
+[06:16] Upload these two cats.
+[06:18] Uploaded.
+[06:19] Click Generate.
+[06:20] Here's a tip from my experience:
+[06:21] if you're generating people,
+[06:23] I'd suggest not using 480P,
+[06:24] because facial features get blurry.
+[06:26] But for cute pets like this,
+[06:27] you can absolutely test with 480P first.
+[06:29] Done—let's download and watch.
+[06:33] Freeze frame.
+[06:34] Watch closely,
+[06:35] this is called a freeze frame.
+[06:36] Time is frozen.
+[06:37] Bullet time.
+[06:38] Time stands still,
+[06:39] the camera orbits around.
+[06:40] Oh my goodness,
+[06:40] look at you, you silly thing.
+[06:42] Reverse playback—time runs backward.
+[06:44] Honey, how did I get back?
+[06:46] It's all because you couldn't keep your hands off it.
+[06:47] All you do all day is show off.
+[06:49] Oh no, here we go again.
+[06:51] This is called a dolly zoom.
+[06:52] The background pulls away.
+[06:54] What are you looking at?
+[06:55] So what if I'm looking?
+[06:56] Over-cranked slow motion.
+[06:57] The action slows down.
+[07:00] Again?
+[07:01] Kling 4.5 Preview's prompt limit goes up to 16,000 tokens.
+[07:04] It's ideal for writing storyboards,
+[07:06] shot order, and narrative pacing.
+[07:07] And for dialogue interaction,
+[07:09] lip-sync accuracy—
+[07:10] it does all of that really well.
+[07:11] Once the draft looks good,
+[07:12] we can click to upgrade to 1080P.
+[07:16] Freeze frame.

@@ -1,0 +1,100 @@
+to modify any video clip
+[30:47] 不管刚生成的片段
+Whether it's a freshly generated clip
+[30:48] 还是你自己上传的实拍素材
+or your own uploaded real-world footage,
+[30:50] 你觉得哪里光影不对
+if the lighting looks off somewhere
+[30:52] 或者想增删一些元素
+or you want to add or remove elements,
+[30:54] 直接拖进对话框
+just drag it into the chat box
+[30:55] 自然语言说人话，让他改就行了
+and tell it what to fix in plain English
+[30:57] 每次改动都会在历史记录里面留档
+Every change gets saved in version history,
+[30:59] 他不会覆盖原片的
+so it never overwrites your original
+[31:01] 第三单条片段不够长的时候
+Third, when a single clip is too short,
+[31:03] 可以直接点Extend，往后顺延动作
+just hit Extend to continue the action
+[31:06] 或者是让内置的Agent帮你拆镜头
+Or have the built-in Agent break down shots
+[31:09] 比如出几个变体等等
+and spin up multiple variations for you
+[31:12] 从静态参考图，到做成有声的动态成片
+From static reference art to final voiced video,
+[31:15] 全程可以不切换软件
+you never have to switch apps once
+[31:17] 不需要打开剪映
+No need to even open CapCut
+[31:18] 最后一个就第十个工具，Flow Music
+Last up, tool number ten: Flow Music
+[31:22] 上面既然可以，Vibe Coding 视频
+Since we already have Vibe Coding videos,
+[31:25] 当然也可以，Vibe Coding 音乐了
+of course we get Vibe Coding music too
+[31:26] 就在这个月15号
+Just on the 15th of this month,
+[31:28] 谷歌把它最新的，Lyria 4 模型
+Google plugged its latest Lyria 4 model
+[31:31] 接进了这个 Flow Music，现在你不光
+into Flow Music. Now you can not only
+[31:34] 可以用自然语言，描述氛围啊
+describe a vibe in natural language
+[31:36] 直接描述氛围，直接出纯音乐
+and generate instrumental tracks on the spot,
+[31:38] 甚至能上传参考音频
+you can even upload reference audio
+[31:40] 或者自己哼一段，让它去编曲
+or hum a melody and let it arrange a song
+[31:42] 都是可以的
+It handles all of that
+[31:43] 生成完还能单独改里面的，某一件乐器
+Afterward, you can edit a single instrument
+[31:46] 我靠牛逼
+Whoa, that's insane
+[32:17] 以上介绍的十款工具呢
+All ten tools I just showed you
+[32:19] 就全部接入到我们
+are now wired straight into our
+[32:20] 免费开源的中控台了
+free, open-source control hub
+[32:22] 最后我带来一个绝招
+Finally, I've got one killer trick left,
+[32:24] 呼应我们开场的，那个超级辅助功能
+tying back to that super-assistant from earlier
+[32:28] 就是我们平时，最尴尬的痛点是什么
+Think about our biggest awkward pain point:
+[32:30] 不是没有工具，而是看着账上
+It's not lacking tools—it's staring at
+[32:32] 还剩一堆快过期的，算力额度
+a pile of expiring compute credits,
+[32:35] 点数赠金等等等等
+bonus quotas, and free allowances
+[32:37] 空了一大堆额度
+tons of unused credits sitting idle,
+[32:38] 但是我们脑子嗡嗡的，不知道要干啥
+while our brains blank out on what to build
+[32:41] 才能把这些额度用完
+to actually use them all up
+[32:42] 所以呢我给这个中控台
+So inside this control hub,
+[32:44] 加了一个个人设定档案
+I built a personal profile feature
+[32:46] 并且呢你可以接入
+And you can plug in
+[32:47] 一开始在AI Studio里面说的
+what we talked about in AI Studio:
+[32:50] 这个免费的，Gemini API Key
+your free Gemini API Key
+[32:51] 当你不知道这些额度可以用来干什么的时候
+Whenever you're unsure how to spend credits,
+[32:55] AI就可以根据你的个人设定
+the AI reads your personal profile,
+[32:58] 根据你的风格需求
+your workflow style, your goals,
+[33:00] 或者是一些爱好倾向
+and your personal interests
+[33:02] 来告诉你，你现在可以用这个工具

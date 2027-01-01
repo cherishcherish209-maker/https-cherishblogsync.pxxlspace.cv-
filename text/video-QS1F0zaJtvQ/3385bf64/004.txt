@@ -1,0 +1,100 @@
+can prioritize burning through
+[05:29] 每个月会员的附赠额度
+these monthly free API credits first,
+[05:30] 而不需要再外接其他的 API
+without hooking up other paid APIs.
+[05:32] 免费额度用完之后
+Once the free quota runs out,
+[05:33] 再兜底退化使用付费额度就可以了
+it just falls back to a paid endpoint.
+[05:37] 除此之外呢
+Beyond free credits,
+[05:37] AI Studio还有很多很多好用的功能
+AI Studio is packed with handy tools:
+[05:40] 比如做图片做视频，生成音频
+generating images, videos, and audio—
+[05:43] 这些大家可以自行去尝试
+definitely worth trying out yourself.
+[05:46] 尤其还有一个，就是这个
+One hidden gem in particular
+[05:48] 我相信很多人不知道
+that I bet most people don't know about:
+[05:49] Gemini Decision
+Gemini Decision.
+[05:51] 它这是干什么的呢
+What does it actually do?
+[05:53] 用于对文本图像
+Across text, images,
+[05:54] 音频视频和PDF进行校准的
+audio, video, and PDFs, it makes
+[05:57] 是或否选择和评分标准决策
+calibrated yes/no and rubric decisions.
+[06:00] 是不是很熟悉
+Does that sound familiar?
+[06:02] 对，它跟 JEV 差不多
+Yep, it's a lot like JEV—
+[06:05] 都是快速进行逻辑判断，布尔判断
+built for fast logic and boolean checks,
+[06:10] 以及评分判断的模型
+as well as structured scoring.
+[06:11] 但同时呢，它又比 JEV 要强得多
+Yet it's way stronger than JEV,
+[06:15] 因为它是多模态
+because it's natively multimodal:
+[06:16] 对图片音频视频也可以进行判断
+it evaluates images, audio, and video too.
+[06:19] 这怎么用呢，跟 JEV 差不多
+How do you use it? Same idea as JEV.
+[06:22] 都是类似于这种，你看yes or no
+Look—simple yes-or-no calls
+[06:25] 以及做抉择，都是包含置信度的
+and choices, complete with confidence scores
+[06:28] 还有评分的可能性的
+and scoring capabilities.
+[06:30] 它的输入也是支持三种
+It also supports three interfaces:
+[06:34] REST、JS 还有 Python
+REST, JS, and Python.
+[06:36] 我们一般用JS就可以了
+We usually just stick with JS.
+[06:37] 它输入也是有格式的
+Its input follows a clean format—
+[06:39] 你看Model Input，然后问题
+Model Input first, then your question.
+[06:41] 当然这里我们简单的看一下就行了
+Of course, we just need a quick glance here,
+[06:44] 因为直接用Antigravity写代码
+because when coding in Antigravity,
+[06:46] 或者调用的时候，你跟AI说
+or wiring up calls, you just tell AI:
+[06:47] 我们要调这个Decision去进行判断
+"Call Gemini Decision for this check."
+[06:50] AI自己会解析这些东西的
+AI handles the parsing all by itself.
+[06:52] 不管是发还是收，都是会自动做的
+Both requests and responses run automatically.
+[06:54] 不需要我们去深入研究
+No need to dig into the docs yourself.
+[06:56] 我们只需要知道，这个Decision模型
+All you need to know is Gemini Decision
+[06:58] 是跟JEV差不多
+works a lot like JEV—
+[06:59] 是帮我们快速对一个抉择进行判断
+giving fast pass/fail decisions
+[07:02] 以及打分
+and structured scores
+[07:03] 包含置信度的这么一个东西就可以了
+backed by confidence levels.
+[07:06] 这样的话我们同样在项目中
+That way, inside our own projects,
+[07:07] 让Decision来替代JEV
+we can swap out JEV for Decision
+[07:09] 就可以依然用到谷歌
+and keep tapping into Google's
+[07:11] 每个月免费赠送的API额度了
+monthly free API credits—
+[07:13] 用完再去退化成JEV
+falling back to JEV once they run out.
+[07:16] 那以上这些了
+So that pretty much wraps up
+[07:17] 谷歌 AI Studio 的功能就差不多介绍完了

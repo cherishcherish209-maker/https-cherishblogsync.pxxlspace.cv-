@@ -1,0 +1,31 @@
+【转写开始 2027-01-01 09:09:27 CST｜转写成功 2027-01-01 09:10:04 CST】
+【来源：官方字幕(transcript-api)（transcript-api），第1次尝试成功】
+[00:01] Your phone's IMEI has 15 digits, and
+[00:03] each digit has a different purpose.
+[00:06] The first eight digits are the TAC, the
+[00:09] Type Allocation Code. GSMA allocates
+[00:11] these to brand owners, and they indicate
+[00:14] the brand and model.
+[00:16] Within the TAC, there are two parts: the
+[00:18] Reporting Body Identifier and the Type
+[00:21] Identifier. After that comes a six-digit
+[00:24] serial number. The manufacturer puts a
+[00:26] unique one on every device, and the last
+[00:29] digit is a check digit calculated from
+[00:31] the others.
+[00:34] That is why an IMEI shows the device
+[00:36] model, but it does not reveal who
+[00:39] purchased it.
+[00:40] According to GSMA rules, brand owners
+[00:43] apply for a TAC, and a new TAC is needed
+[00:46] for every million units.
+[00:48] If a phone is lost, the IMEI comes in
+[00:51] handy. To block it on CEIR, you need a
+[00:53] police complaint, an FIR, or a lost
+[00:56] report. Once blocked, the device stops
+[00:59] working on all networks, and if used
+[01:01] with any SIM, details are shared with
+[01:03] the police.
+[01:05] So, the IMEI is the device's identity,
+[01:07] not yours, and if lost, that same
+[01:08] identity gets it blocked.

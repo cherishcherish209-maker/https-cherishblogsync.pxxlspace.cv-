@@ -1,0 +1,100 @@
+Best of all, it's free—zero quota used.
+[25:14] 我在中控台里面，接一个快捷入口就行
+I just add a shortcut in my control hub;
+[25:16] 点一下直接跳进解析的页面
+one click jumps straight to the breakdown,
+[25:18] 就可以生效了
+and you're good to go.
+[25:20] 前面呢基本都是在讲
+Everything so far has focused on
+[25:22] 模型的能力和编程相关的东西
+model capabilities and coding tools.
+[25:24] 那接下来讲一下这个设计Stitch
+Next, let's talk UI design with Stitch.
+[25:28] 这个工具呢，也不用吹得太过的
+No need to overhype this tool:
+[25:30] 它其实就是一个用自然语言
+it's simply a free tool for pure UI design
+[25:32] 做纯粹的UI设计的免费工具
+driven by natural language.
+[25:35] 这个工具的攻略很多
+There are tons of tutorials out there—
+[25:37] 大家随便刷能刷到一大批
+scroll your feed and you'll find plenty.
+[25:39] 但是攻略呢，很多都只演示到
+Most guides, though, only go as far as
+[25:42] 打一句话，然后出一张图
+typing a prompt to get one mockup,
+[25:44] 或者丢一张参考截图
+or dropping in a reference screenshot
+[25:45] 出一张图这个阶段
+to generate a single screen.
+[25:46] 其实它真正有工程价值的
+Where it truly has engineering value
+[25:50] 是以下三个，我认为比较进阶的玩法
+is in these three more advanced workflows.
+[25:53] 第一当然是
+First, of course,
+[25:54] 它可以一键导出到 Figma
+one-click export straight to Figma.
+[25:55] 因为不管你跟AI怎么沟通交流
+Because no matter how much you chat with AI,
+[25:58] 它总有可能达不到你的设计预期
+It might still fall short of your design vision
+[26:01] 甚至说有时候，你本身接到的
+Or sometimes, the client project
+[26:03] 这个甲方的项目
+you're working on already has
+[26:05] 就是有他公司的品牌色和独有的VI的
+its own brand colors and visual identity
+[26:07] 你不管怎么跟Stitch聊
+No matter how much you prompt Stitch,
+[26:09] 他都理解不了的
+it just won't fully get it
+[26:10] 这个时候
+That's when you can
+[26:11] 我们把这个初版一键导入到 Figma 里面
+import the first draft into Figma in one click
+[26:14] 然后用团队里面的专业设计师
+Then your team's pro designers
+[26:16] 在Figma里面再接着去调整细节
+can jump into Figma to refine the details
+[26:18] 去细抠这个是非常丝滑的
+Fine-tuning from there is super seamless
+[26:21] 第二他自带Stitch的MCP
+Second, it comes with its own Stitch MCP
+[26:22] 而且不要钱，妈的 Figma，你要配MCP
+for free. Damn, with Figma's MCP,
+[26:24] 还得要席位
+you still have to pay for a seat
+[26:25] 我靠，垃圾
+Seriously, what garbage
+[26:26] 我们在Antigravity里面
+Inside Antigravity, you can
+[26:28] 可以直接以插件的形式
+add it directly as a plugin,
+[26:30] 一键装上这个MCP，并且调用上
+install the MCP in one click, and call it
+[26:32] 然后呢你在 Antigravity 里面
+Then right inside Antigravity,
+[26:34] 直接跟 Agent 聊天就行了
+just chat directly with the Agent
+[26:35] 让他去根据我们的项目，去进行设计
+Have it design based on our project,
+[26:38] 然后你看着这些截图
+then just review the screenshots
+[26:40] 一张一张定稿就行了
+and sign off on them one by one
+[26:42] 第三也是最被低估的，就是Stitch
+Third, and most underrated: with Stitch,
+[26:45] 你可以直接丢任何参考网站的URL
+you can drop in any reference site's URL
+[26:48] 也可以是竞品的截图
+or even a competitor's screenshot
+[26:50] 它可以一键生成一份
+In one click, it generates
+[26:51] 给AI看的design.md的设计规范文件
+a design.md spec file made for AI
+[26:55] 再配合我们谷歌官方开源的
+Pair that with Google's official open-source
+[26:57] Stitch Skills，这个GitHub上

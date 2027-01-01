@@ -1,0 +1,100 @@
+Normally when you're coding,
+[21:32] AI经常会在推进主线的过程中
+the AI is moving down the main thread,
+[21:34] 冷不丁给你冒出一个
+and out of nowhere it drops a
+[21:36] 非常有价值的点，你觉得很有用
+super valuable insight you love.
+[21:37] 有时候甚至，这个可能是幻觉
+Sometimes it might even be a spark
+[21:40] 产出的灵感
+born from a hallucination—
+[21:41] 但是这个灵感真的有用，遇到这种情况
+yet the idea genuinely works. When that hits,
+[21:44] 我们可以在不打断主线的情况下
+without derailing the main thread,
+[21:46] 继续开分支去跑，这个幻觉分支
+you can fork a branch to explore that spark.
+[21:50] 右键这一步
+Right-click that step,
+[21:51] 然后点切到侧边栏
+then click "branch to sidebar".
+[21:54] 它自然就会走出一个分支
+It spins off a separate branch
+[21:56] 把这个灵感顺藤摸瓜地去深挖
+to follow that thread and dig deeper,
+[21:58] 不管是证明还是证伪都可以
+whether to prove or disprove it.
+[22:00] 关键是不影响主线，灵感也不会丢
+Main thread stays intact; no idea is lost.
+[22:03] 这一套双线并行的操作
+This dual-track parallel workflow
+[22:05] 功能是非常屌的
+is an absolute game-changer.
+[22:07] 对帮助你快速进入和维持心流很有效
+It's huge for hitting and keeping flow state.
+[22:11] 回到刚才的那个讨论，为什么我认为
+Back to my earlier point: why do I think
+[22:14] Claude Code的那种
+Claude Code's style of
+[22:15] CLI 的模式现在已经过时了
+CLI workflow is already obsolete?
+[22:17] 以及其实谷歌自己，也有它自己的
+And Google actually has its own
+[22:20] Gemini CLI，为什么不单独拿出来说
+Gemini CLI—so why didn't I dedicate
+[22:23] 去介绍 CLI 这个工具呢
+a section to CLI tools here?
+[22:26] 因为我认为这种，黑框命令行的工具
+Because I believe black-box command-line tools
+[22:29] 终究是会被时代所淘汰的
+will inevitably be left behind by history.
+[22:31] CLI 就是上个时代的，这种庶人剑
+The CLI is a commoner's blade from a past era.
+[22:34] 它不够优质的可视化功能
+Its weak visual feedback
+[22:37] 会严重阻碍心流
+severely disrupts your flow state—
+[22:38] 而且最重要的是，阻碍你的创造性直觉
+and worst of all, kills creative intuition.
+[22:41] 它当然能够极快的，解决已知问题
+Sure, it solves known problems blazingly fast,
+[22:43] 甚至幻觉比Agent要小很多
+even hallucinating far less than Agents.
+[22:46] 但它发现不了问题，创造不了意外
+It can't spot new issues or spark surprises.
+[22:48] 而真正好的东西往往是从意外而来的
+And the truly great things come from accidents.
+[22:51] 20世纪最伟大的发明是什么
+Greatest invention of the 20th century?
+[22:53] 当然是伟哥了
+Viagra, obviously!
+[22:54] 而伟哥是研究治疗心脏病时带来的意外
+And Viagra was a heart-drug research accident.
+[22:57] 男性之光是来自于一场意外
+Men's greatest gift came from an accident.
+[23:01] AI编程最有用的能力
+The most valuable power of AI coding
+[23:02] 本身就不是替你精准执行
+isn't executing your specs with precision,
+[23:04] 因为它同一个命令
+because run the exact same prompt twice,
+[23:06] 跑起来可能执行都不会一样
+and it won't even execute the same way.
+[23:08] 它没办法精准执行一个
+It can't reliably execute a rigid,
+[23:10] 你早就想好的既定任务
+predefined task you already mapped out.
+[23:12] 它的能力重在灵感与拓展
+Its real strength is inspiration and exploration.
+[23:14] 面对一个黑框，你只能解决既定问题
+In a black box, you only solve fixed tasks,
+[23:17] 把AI最具创造性的一面
+wasting the single most creative side
+[23:20] 全部都浪费掉了
+of what AI has to offer.
+[23:21] 而在高质量的可视化工作台里面
+Inside a high-craft visual workbench,
+[23:23] 边看预览边微调
+tweaking things live as you preview,
+[23:25] 甚至去看它的thinking过程

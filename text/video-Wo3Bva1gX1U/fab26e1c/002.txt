@@ -1,0 +1,100 @@
+[03:51] 100 AI use cases. It's a good place to
+[03:54] see how other tools fit into your daily
+[03:56] work and to learn alongside people who
+[03:58] are figuring this out too. The link is
+[04:00] in the comments and the description. The
+[04:02] second thing I tried was this. Build a
+[04:05] realistic 3D basketball game with
+[04:07] shooting mechanics, scoring, opponents,
+[04:10] and smooth animations.
+[04:12] This one is much harder. A dashboard can
+[04:14] look good while sitting still. A game
+[04:17] has to behave. So check the shot first.
+[04:19] Does the ball fly in a curve and drop
+[04:21] like a real ball? Does it bounce off the
+[04:23] rim and the backboard or slide right
+[04:25] through them? Then check the score. It
+[04:28] should only count when the ball goes
+[04:29] down through the hoop. After that, watch
+[04:31] the opponents. Do they try to block you
+[04:34] or just stand there like cones? And move
+[04:37] around a lot because that's when jerky
+[04:39] animation shows up. Why is this a good
+[04:41] test? Because every part depends on
+[04:43] another part. The physics, the camera,
+[04:46] the controls, and the score all have to
+[04:49] agree. If one is off, you feel it right
+[04:51] away. So fix one thing at a time. Say,
+[04:54] the ball goes through the rim. Please
+[04:56] fix that. That works far better than
+[04:58] saying, make it better. The third thing
+[05:01] I tried was this. Create a futuristic 3D
+[05:04] laser puzzle where players rotate
+[05:06] mirrors to guide laser beams toward
+[05:08] targets.
+[05:09] This is my favorite kind of test because
+[05:11] it can't hide behind pretty lights. The
+[05:14] rules have to be right. When you rotate
+[05:16] a mirror, the beam should change
+[05:18] straight away. It should bounce off at a
+[05:20] matching angle.
+[05:21] Walls should stop it. A target should
+[05:23] only light up when the beam really hits
+[05:25] it. Then ask the big question. Can the
+[05:28] level be solved? An AI can draw a lovely
+[05:31] puzzle with no possible answer. So play
+[05:33] it all the way through. Turn every
+[05:35] mirror. Try to break it. That tells you
+[05:38] whether the model followed the logic or
+[05:40] only copied the look. And that's the
+[05:42] lesson from all three builds. The first
+[05:44] tests design. The second tests movement.
+[05:48] The third tests rules. Run all three and
+[05:51] you learn far more than you would from a
+[05:53] score on a chart.
+[05:54] So why does this matter? You can try
+[05:56] ideas without writing every line
+[05:58] yourself, then decide [gasps] what's
+[06:00] worth building properly. Who needs this?
+[06:03] Small business owners testing ideas,
+[06:05] people learning to code, teachers and
+[06:07] creators making lessons people can play
+[06:09] with, and developers trying a new model
+[06:12] on a small task first.
+[06:14] It's not perfect. Tencent says it's
+[06:16] still weaker at jobs that jump between
+[06:18] many apps and at some specialist work,
+[06:21] so check what it makes. And look at AI
+[06:23] now at days.
+[06:25] Tencent had HY4 flash out in November,
+[06:28] and now here's 4.1. So don't try to
+[06:30] learn every model. Learn the skill
+[06:32] underneath. Say what you want clearly,
+[06:35] test it, and fix one thing.
+[06:37] Now, here are my two pro tips. Tip one,
+[06:41] plan before you build. OpenCode has a
+[06:43] plan agent that looks things over
+[06:45] without editing your normal project
+[06:47] files.
+[06:48] Type /agents and pick plan. Ask how it
+[06:51] would make your game. Read the plan,
+[06:53] then switch to build. It's much easier
+[06:55] to fix a plan than a pile of code.
+[06:58] Tip two, give every build its own empty
+[07:02] folder. The build agent can use its
+[07:04] tools without asking much, so keep it
+[07:06] away from important files. And if a
+[07:08] change makes things worse, type /undo to
+[07:11] step back.
+[07:12] There's a window right now where most
+[07:14] business owners haven't figured this out
+[07:15] yet, and that window won't stay open
+[07:17] forever. This is a good time to get
+[07:19] ahead on learning these tools. Inside
+[07:22] the AI Profit Boardroom, there are daily
+[07:24] tutorials so you can keep up as tools
+[07:27] change.
+[07:27] There are four coaching calls every week
+[07:29] where you can ask about your own
+[07:31] OpenCode build and get help when you're
+[07:33] stuck. There's a prompt library so

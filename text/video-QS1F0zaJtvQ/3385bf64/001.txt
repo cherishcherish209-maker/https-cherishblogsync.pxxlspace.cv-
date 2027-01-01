@@ -1,0 +1,100 @@
+【来源：官方人工字幕（QS1F0zaJtvQ.zh.json3），第1次尝试成功】
+[00:00] 很多人开了谷歌 AI 的会员
+Many people subscribe to Google AI,
+[00:01] 但其实只用了不到 20% 的能力
+yet use under 20% of what's included.
+[00:04] 剩下的点数、额度、显卡算力、视频
+Points, GPU compute, video, free API credits—
+[00:08] API 赠金等独立额度池都白白浪费了
+all these separate quota pools go to waste.
+[00:12] 那今天这期视频就带大家把谷歌生态里
+Today I'll walk you through 10 great tools
+[00:15] 10 款非常好用的工具介绍一遍
+across the Google ecosystem, all unified
+[00:18] 并把它们接入开源的 Chrome 插件中控台
+in an open-source Chrome extension control hub.
+[00:22] 让AI在每当你手中额度有冗余的时候
+Whenever you have leftover quota on hand,
+[00:25] 结合你的实际情况，给你出点子
+AI looks at your setup and pitches ideas,
+[00:28] 然后告诉你此时此刻
+telling you right then and there
+[00:29] 最适合去开哪个工具
+which tool is best to open,
+[00:31] 做什么任务或研究
+and what task or research to run—
+[00:32] 避免这些独立额度池的浪费
+so none of your separate quota pools go unused.
+[00:35] 同时每一个工具
+On top of that, for every single tool,
+[00:36] 我会根据我自身的使用经验
+I've built my hands-on experience,
+[00:38] 有哪些进阶的小技巧和用法
+advanced tips, and power-user tricks
+[00:40] 都会做到这个中控台里面
+straight into this control hub
+[00:42] 供大家去参考
+for you to reference anytime.
+[00:43] 中控台的名字就叫站起来蹬
+This control hub is called "Stand Up & Pedal."
+[00:45] 源码全都开源放在了 GitHub
+All the code is open-source on GitHub.
+[00:48] 大家看完直接拿去用就可以了
+Watch the video, grab it, and start using it.
+[00:50] 正如我封面所展示的那样，现在的AI
+Just like my thumbnail shows, AI today
+[00:53] 已经不是光卷模型能力的时候
+isn't just a race over raw model capability
+[00:56] 也不是光卷算力的时候了
+or brute-force compute anymore.
+[00:57] 说实话单论写代码
+Honestly, purely for writing code
+[00:59] 或者单论某一次的评测跑分
+or winning a single benchmark test,
+[01:01] Claude是非常能打的
+Claude is a total powerhouse.
+[01:03] 但是对于真实的使用场景来讲
+But in real-world daily workflows—
+[01:05] 像个人开发者，产品经理
+for indie devs, product managers,
+[01:07] 或者一个人干一支队伍的超级个体
+or one-person-army solo builders—
+[01:09] 你本来需要的
+what you actually need
+[01:10] 就不是一个孤零零的打手
+isn't one lone hired gun,
+[01:12] 而是一套从查资料写代码画界面
+but one full suite: research, code, UI,
+[01:14] 做宣传海报，到出视频配乐营销
+posters, videos, music, and marketing—
+[01:18] 等等等等，全部打通的，一个订阅
+all connected under a single plan
+[01:20] 最好全部包圆的一个生态
+covering everything in one ecosystem.
+[01:22] 因为匹夫之剑再强
+No matter how sharp a lone fighter's sword is,
+[01:24] 也抵不过天子剑，那我们做事管理AI
+it can't beat the Emperor's Sword. With AI,
+[01:27] 当然要学天子剑，而不是庶人剑
+wield the Emperor's Sword, not a commoner's blade.
+[01:30] 谷歌生态
+And the Google ecosystem
+[01:31] 当然就是最符合天子剑的说法的
+is the truest match for the Emperor's Sword.
+[01:34] 我们先把今天要介绍的
+First, let's list all 10 heavyweight tools
+[01:35] 十款非常能打的软件，给它列出来
+we're breaking down in today's video.
+[01:38] 大家可以先大致看一下，每一款软件
+Take a quick look at what each tool
+[01:40] 分别是能够处理哪些需求的
+is built to handle for you.
+[01:43] 那先看第一个工具，AI Studio
+First up, tool number one: AI Studio.
+[01:45] 它能做的东西很多，比如试模型跑API
+It does a lot—test models, run APIs,
+[01:48] 做单页的前端小游戏
+or build single-page web mini-games.
+[01:50] 但我认为它最有价值的点
+But to me, its single biggest edge
+[01:52] 在于它的审美水准

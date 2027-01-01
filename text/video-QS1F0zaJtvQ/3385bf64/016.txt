@@ -1,0 +1,100 @@
+Stitch Skills. GitHub already has
+[26:59] 目前已经有15个官方技能了
+15 official skills available right now,
+[27:01] 包括11月刚出的这个Stitch Loop
+including Stitch Loop, just out in November
+[27:03] 我们把这个design.md
+Once we drop this design.md
+[27:05] 丢进项目里以后，前端根目录
+into our frontend project's root folder,
+[27:07] 不管是Stitch去继续拓展新页面
+whether Stitch is building new pages
+[27:10] 还是Antigravity
+or Antigravity invokes
+[27:11] 调 Stitch Skills
+Stitch Skills to turn
+[27:12] 把设计稿转成组件
+those designs into components,
+[27:13] 都会让整套项目的配色
+the entire project's colors,
+[27:16] 间距、组件风格
+spacing, and component styling
+[27:17] 全都维持不跑偏的状态
+will stay locked in without drifting
+[27:20] 这个才是真正打通了
+That's what truly bridges
+[27:21] 从设计到工程的这么一个路径
+the gap from design to engineering
+[27:25] 而且Stitch同样是免费的
+And Stitch is completely free too
+[27:26] 我直接接到这个中控台里面
+I wired it straight into our control hub
+[27:28] 当做一个设计的快捷入口就行了
+as a quick shortcut for design work
+[27:32] 聊完设计，下一个工具
+That wraps up design. Next tool:
+[27:34] 我不知道这个怎么读
+I'm not sure how to pronounce this,
+[27:35] Pomelli 还是什么
+Pomelli, or something like that?
+[27:36] 但我必须要多夸一下这个工具
+But I have to rave about this tool
+[27:38] 这真的是谷歌生态里面超级好用
+It's a total gem in Google's ecosystem
+[27:41] 但网上几乎没有人认真介绍过的
+that almost nobody online really talks about,
+[27:43] 产品包装的神器
+an absolute powerhouse for product packaging
+[27:45] 你想一想
+Just think about it
+[27:46] 我们独立开发者或者一人公司
+For indie devs or a solo company,
+[27:47] 好不容易把产品写出来上线了
+after finally building and shipping a product,
+[27:50] 最头疼的是什么呢
+what's the biggest headache?
+[27:51] 当然是包装和宣发了
+Packaging and marketing, of course
+[27:53] 你如果去找外包做一套社媒海报
+Outsourcing social media posters,
+[27:56] Banner宣传短片，既贵又慢
+banners, and promo clips is slow and pricey
+[27:59] 你自己用 AI 工具去抠呢，又浪费时间
+Tweaking them yourself with AI eats up time
+[28:02] 拿我们上期做的
+Let's test it on the
+[28:03] AI泡沫温度计来测试给大家看
+AI Bubble Thermometer we built last episode
+[28:06] 我们不用写几百字的品牌手册
+No need to write a massive brand guide
+[28:08] 直接把线上的网址丢给 Pomelli
+Just drop your live URL into Pomelli
+[28:10] 它自己就会去扒网站的配色
+It automatically scrapes your color palette,
+[28:13] 字体调性和核心卖点
+fonts, tone, and core selling points
+[28:15] 提炼出一套品牌基因
+to distill your complete brand DNA
+[28:16] 一分钟之内就会把一套
+Within a minute, it spits out
+[28:18] 统一风格的海报
+a cohesive set of posters,
+[28:20] 社媒海报和营销的物料全部吐出来
+social graphics, and marketing assets
+[28:22] 更狠的是，12月的时候
+Even crazier, back in December,
+[28:24] 谷歌给它免费加上了
+Google added a free
+[28:25] 短宣传的视频功能
+short promo video feature to it
+[28:27] 直接可以把你的静态产品图
+It turns your static product shots
+[28:28] 变成带节奏的宣发短视频
+into punchy, rhythmic promo videos
+[28:30] 一个人就干一支市场部
+One person doing a whole marketing team's job
+[28:35] 第九个工具
+Tool number nine:
+[28:37] Google Flow
+Google Flow
+[28:37] 至于Google Flow能够干什么呢

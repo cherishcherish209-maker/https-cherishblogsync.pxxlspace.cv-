@@ -1,0 +1,83 @@
+[07:50] If you're a developer, go try code mode
+[07:52] this week. Start one task with one
+[07:55] model, switch midway, and see how much
+[07:57] context actually carries over.
+[08:00] If you're not a developer, don't worry
+[08:02] about the coding side of this at all.
+[08:04] Just pay attention to the pattern. One
+[08:06] AI does the work. second one checks it,
+[08:10] a third one polishes it. That pattern is
+[08:13] what you want to be using in your own
+[08:15] business, whatever that business is.
+[08:17] If you're someone who manages a team,
+[08:20] start thinking about which repetitive
+[08:22] reviews or check-ins in your business
+[08:24] could be handled the exact same way. One
+[08:27] AI drafts it, another reviews it, and a
+[08:30] human only steps in at the end to
+[08:32] approve it.
+[08:33] And look, I'll be honest about the
+[08:35] harder part, too. A lot of people are
+[08:38] nervous watching AI take on more of the
+[08:40] review process, not just the first
+[08:42] draft. That's a real feeling, and I'm
+[08:45] not going to pretend it isn't. But the
+[08:47] tools aren't replacing the judgment
+[08:49] part. They're replacing the slow,
+[08:51] repetitive part. Someone still has to
+[08:54] decide what gets approved and what gets
+[08:56] sent back.
+[08:57] That part hasn't changed. There's a
+[09:00] window open right now where most
+[09:02] business owners haven't even touched
+[09:04] this kind of multi-modal setup yet, and
+[09:06] that window is not going to stay open
+[09:08] forever.
+[09:09] Inside the AI Profit Boardroom, we've
+[09:12] got daily tutorials walking you through
+[09:14] tools like Perplexity's code mode the
+[09:17] same week they drop. Four coaching calls
+[09:19] every week to go deep on setups just
+[09:22] like this one.
+[09:23] A prompt library built for multi-modal
+[09:25] workflows and a member map so you can
+[09:28] connect with people near you already
+[09:30] running this stuff. Link in the
+[09:32] description or go to
+[09:33] aiprofitboardroom.com.
+[09:36] And if you want the full process, the
+[09:37] SOPs, and over 100 AI use cases like
+[09:41] this one, join the AI Success Lab. It's
+[09:44] our free community. Links in the
+[09:46] comments and description. You'll get all
+[09:48] the video notes from this episode, plus
+[09:51] access to our members who are already
+[09:53] using AI to move faster in their own
+[09:56] work every single day.
+
+## 中文翻译稿
+
+[00:00] Perplexity 的新更新太疯狂了，等你看到它实际在做什么，就会明白为什么。证据在这：Perplexity 的两名工程师用了数百个 AI 智能体，花了两个月重建了他们自己系统的一个核心部分。
+[00:17] 它叫 CobbleDB，是负责快速拉取网页的那部分。以前抓取一批网页要 31.4 毫秒，之后只要 5.6 毫秒，下降了约 82%。这不是演示，也不是路演 PPT 里的一页，而是他们自己的生产系统跑得更快了，由 AI 智能体协作建成。
+[00:42] 让这句话沉淀一下。两个人、数百个智能体、两个月，他们交付的东西比之前快了一大截。
+[00:53] 一年前，工作方式不是这样的。你选一个 AI 编程工具，整个项目都用它。想要第二意见，就得打开另一个应用、开新对话，把整个项目从头再解释一遍。那费时间，也打断心流，过去就是这样。
+[01:12] 现在 Perplexity 在做不同的事。他们建了一个共享空间，几个 AI 模型可以同时处理同一个项目。他们叫它 Code Mode。把它想成接力赛，但每个跑者都能看到整场比赛到目前为止的全过程。一个模型建好东西，你交给另一个模型，第二个模型已经知道发生了什么，不会让你再解释，它直接从上一个停下的地方接手。
+[01:40] 这为什么重要？比如一个 AI 模型给你写了新功能，然后你切到另一个模型，让它修同一功能里的 bug。旧方式下你得从头开始，重新解释整个项目、重新上传文件、重新描述需求。用 Code Mode，这些都不用。项目保持打开，历史都在，你只是换了干活的人。
+[02:09] 现在是我觉得最有意思的部分。你可以让一个 AI 模型写代码，让一个完全不同的 AI 模型检查它。不是同一模型检查自己的工作，而是另一个思维方式不同的模型，找第一个可能漏掉的错误。
+[02:27] 而且不限于两个。你可以引入第三个模型，找完全不同类型的问题。一个写，一个查安全漏洞，一个查只有真人开始用后才出现的 bug。想象三位独立顾问在作品出门前审视同一份工作，这就是它。不再只信一个意见，你得到三个，而且在任何东西上线前都能看到全部三个。
+[02:54] 在我展示其余内容前快速暂停一下，因为这部分重要。我们在 AI Profit Boardroom 里建了完整的 30 天多模型 AI 路线图。第一天为自己的业务任务搭建这样的共享工作区。第二天把初稿交给一个 AI，把审查交给第二个。第三天建立自己的三步检查系统，就像 Perplexity 刚推出的那样。我们每周有四次辅导通话，成员已经在为自己的项目运行这套确切的组合了。链接在简介里，或者去 aiprofitboardroom.com。
+[03:35] 如果你想要这套多模型设置的完整拆解、确切的提示词，以及把 Code Mode 变成真正工作流的分步流程，那都在 AI Success Lab 里，是我们的免费社区。你会得到这支视频的笔记，外加 100 多个以同样方式拆解的 AI 用例。链接在评论和简介里。
+[03:59] 好，回到更新。聊聊模型本身，因为这比人们意识到的更重要。Perplexity 不把你锁在自家 AI 模型里。他们让你引入前沿模型——各大 AI 实验室的知名大模型——以及开放权重模型，也就是任何人都能访问并在其上构建的模型。
+[04:21] 不同模型擅长不同的事。一个可能更擅长推理棘手问题，另一个写干净代码更快，还有一个更擅长抓错误。与其选一个并希望它样样行，不如为每项工作选对的那个。这才是真正的转变。不是找那个完美的 AI 模型，而是组建一个小团队，让每个做它真正最擅长的。
+[04:49] 现在聊数字，因为我想跟你直说，而不是炒作。Perplexity 让他们的组合跑了一个叫 Artificial Analysis Coding Agent Index 的编码基准。他们的组合得了 60.2 分。GitHub 的 Copilot Fusion 得了 60.1 分。差距很小，十分之一分。我不会坐在这告诉你光这个数字就证明 Perplexity 更好。它只是在一个测试、用一种特定模型组合时勉强胜出。如果你换掉用的模型，分数可能变动。我会把那个基准当一个数据点，而不是标题。
+[05:29] 真正的故事是工作流本身，不是它是否在某个测试里以微弱优势获胜。这是你今天实际能用它的地方。它是更大的产品 Perplexity for Engineering 的一部分。如果你用的是 Pro、Max 或 Enterprise 计划就能用。你可以通过他们的 Mac 应用或命令行工具使用，后者在 Mac 和 Linux 上都能跑。
+[05:53] 而且它不只是坐在你的笔记本上。你可以把编码任务交给 Perplexity，选择实际运行它的机器，然后从网页浏览器、Slack、手机上查看，无论 iOS 还是 Android。你在笔记本上开始任务，走开，之后从口袋里查进度。
+[06:11] 最后那部分比听起来更大。我们正从一个人坐在一台电脑前盯着一个 AI 工具，转向在你做其他事时它持续工作的东西。Perplexity 甚至有个名字：持久化队友。智能体在长任务上持续推进，而不是你一关标签页就停。
+[06:35] 我理解这种怀疑。我知道你们有些人在想，这听起来只是给开发者的。我懂，但想想底下实际发生的事。它其实不关乎代码，而是交接一份工作，自动获得第二、第三意见，并比你独自一人更快拿到最终结果。
+[06:57] 无论你在建软件、写销售页、为业务建工作流，还是做演示文稿，都适用。这个工具现在恰好是给编码用的，它背后的想法比编码更大。
+[07:10] 那么这走向何方？一年前，任务中途切换 AI 模型还不是真事。模型互相审查工作也不是真事。现在它已在人们工作中在用的产品里交付了。再给一年，我预计这种多模型协作会出现在编码工具之外。写作工具、设计工具、业务自动化工具。Perplexity 刚证明的模式——把任务交给一个 AI，让另一个检查，让第三个润色——这个模式将无处不在。
+[07:50] 如果你是开发者，这周去试 Code Mode。用一个模型开始一项任务，中途切换，看看实际有多少上下文带过去。如果你不是开发者，完全不用担心编码那部分。只注意这个模式：一个 AI 干活，第二个检查，第三个润色。无论你做什么业务，这都是你想在自己业务里用的模式。
+[08:17] 如果你管理团队，开始想想业务里哪些重复的审查或跟进可以用同样方式处理。一个 AI 起草，另一个审查，人只在最后介入批准。
+[08:33] 说实话，也谈谈更难的部分。很多人看着 AI 接管更多审查过程、而不只是初稿，会紧张。那是真实感受，我不会假装不是。但工具不是在取代判断部分，它们取代的是缓慢、重复的部分。仍然得有人决定什么获批、什么退回。那部分没变。
+[08:57] 现在有个窗口期，大多数企业主还没碰过这种多模态设置，而这个窗口不会永远开着。在 AI Profit Boardroom 里，我们有每日教程，在工具像 Perplexity 的 Code Mode 推出同一周就带你过一遍。每周四次辅导通话，深入这类设置。一个为多模态工作流建的提示词库，还有成员地图，让你联系附近已经在这样做的人。链接在简介里，或去 aiprofitboardroom.com。
+[09:36] 如果你想要完整流程、SOP 和 100 多个这样的 AI 用例，加入 AI Success Lab，是我们的免费社区。链接在评论和简介里。你会得到本期全部视频笔记，外加接触每天已在用 AI 更快推进工作的成员。

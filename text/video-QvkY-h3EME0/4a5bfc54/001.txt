@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 08:50:00 CST｜转写成功 2027-01-01 08:53:17 CST】
+【来源：官方自动字幕（QvkY-h3EME0.en-orig.json3），第1次尝试成功】
+[00:00] New Hermes agent 1.1.2 is insane. Did
+[00:03] your AI just make your work worse? You
+[00:06] asked for one small fix. It rewrote the
+[00:08] whole thing. So, is the good version
+[00:10] gone? Maybe not, but there's one switch
+[00:13] you need to find first. Hermes agent
+[00:15] 1.1.2 just dropped, and it has a way to
+[00:18] go back in time on a single file. I'm
+[00:20] going to show you where that switch is
+[00:22] and the limits you need to know before
+[00:24] you trust it. And later on, there's a
+[00:26] new trick that lets your agents on
+[00:27] different computers talk in the same
+[00:29] chat with no setup. First, the quick
+[00:32] background. Hermes agent is an open
+[00:35] source AI agent from Nous Research. An
+[00:37] agent is an AI that can actually do
+[00:39] things. It can read your files, change
+[00:42] them, run commands, and remember what
+[00:44] you told it. You can use it in a
+[00:45] terminal or in the desktop app. That's
+[00:48] really handy. It's also a little scary
+[00:50] because an AI that can change your files
+[00:52] can also change them in a way you don't
+[00:54] like. This is where version history
+[00:56] comes in. In Hermes desktop, you can now
+[00:59] open a file and see its saved versions.
+[01:01] You pick one by the time it was saved.
+[01:03] You can look at it. You can compare it
+[01:05] with the file you have right now. And if
+[01:07] the old one is better, you bring it
+[01:09] back.
+[01:09] Only that file gets restored. Your chat
+[01:12] stays as it is. Your other files stay as
+[01:14] they are. The Hermes docs give a nice
+[01:16] example. Say you edited a proposal and a
+[01:19] spreadsheet together. You can bring back
+[01:21] the earlier proposal and still keep the
+[01:23] new spreadsheet. You can open this
+[01:25] history from the file itself. You can
+[01:27] also open it from the changed files card
+[01:29] in your chat. So when Hermes tells you
+[01:31] what it changed, the way back is right
+[01:33] there.
+[01:34] The history also belongs to your project
+[01:36] folder, not just to one chat. So if you
+[01:38] open a new chat in the same project, the
+[01:40] saved versions don't vanish with the old
+[01:42] conversation. That matters when you come
+[01:44] back to the same files day after day.
+[01:47] Now, here's the switch. In the desktop
+[01:49] app, go to settings, then safety, then
+[01:52] checkpoints. Turn it on. A checkpoint is
+[01:55] just a saved snapshot of your files
+[01:57] taken before Hermes changes them. It's
+[01:59] off when start. And this part really
+[02:01] matters. Turning it on will not bring
+[02:03] back changes that already happened. So
+[02:05] don't wait until something breaks. Go
+[02:07] and switch it on before your next task.
+[02:09] Quick pause before I show you the next
+[02:11] part. If you want to learn Hermes step
+[02:13] by step, come and join the AI Profit
+[02:15] boardroom. We've got a 30-day Hermes
+[02:17] roadmap that takes you from your first
+[02:19] setup to everyday workflows. There are
+[02:21] four coaching calls every week. So if
+[02:23] you're stuck on a setting like
+[02:25] checkpoints or anything else in Hermes,
+[02:27] you can bring it to a call and ask. Link
+[02:29] in the description or go to
+[02:30] aiprofitboardroom.com.
+[02:32] And if you'd rather start with our free
+[02:34] community, that's the AI Success Lab.
+[02:37] It's a place to learn how to use AI for
+[02:39] real work next to other people who are
+[02:41] learning too. You'll find the video
+[02:43] notes from this episode in there so you
+[02:44] can follow the checkpoint steps at your
+[02:46] own speed instead of pausing and
+[02:48] rewinding. It's a simple way to get
+[02:50] started. The links are in the comments
+[02:52] and the description. Okay, back to
+[02:54] Hermes. Before you relax, you need to
+[02:56] know what checkpoints don't do. Hermes
+[02:59] doesn't save a new version after every
+[03:01] tiny edit. It takes at most one snapshot
+[03:03] per folder each time it takes a turn. So
+[03:06] if it makes five edits to your file in
+[03:08] one go, you can't step through all five.
+[03:11] You go back to how things were before.
+[03:13] There are size limits, too. By default,
+[03:15] files over 10 megabytes get skipped and
+[03:17] you keep up to 20 checkpoints for each
+[03:19] project. And if you leave a project
+[03:21] alone for a week, Hermes can clear out
+[03:23] its old history.
+[03:24] There's also no history for a file

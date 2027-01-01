@@ -1,0 +1,100 @@
+a miniature sun is floating in midair.
+[14:14] 这个画面挺刺激的对吧，这可是真正的
+Wild visual, right? Yet even the most
+[14:19] 地球上最耐热的金属
+heat-resistant metal on Earth
+[14:21] 不到四千度就会融化
+melts below 4,000 degrees.
+[14:29] 这里再分享一个
+Let me also share a practical workflow
+[14:30] 我自己在长期项目管理中
+I use all the time for managing
+[14:31] 比较常用的一个实操吧
+long-term projects.
+[14:34] 它不限于这个Gemini的任务模式
+It's not just for Gemini's Task Mode.
+[14:36] 就是平时你任何
+Whenever you're in any long task
+[14:37] 跟Gemini对话的长任务长对话
+or lengthy chat with Gemini,
+[14:39] 聊了几十轮
+after dozens of turns,
+[14:40] 然后上下文开始变得很重的时候
+when the context starts getting heavy,
+[14:42] 准备切新对话之前
+right before opening a fresh chat,
+[14:44] 你直接把整个对话里面
+dump all the important context
+[14:46] 重要的信息上下文
+from that entire conversation
+[14:48] 存进 Notebook
+straight into a Notebook,
+[14:48] 并且标注上日期和时间
+tagged with the date and time.
+[14:50] 等你开新对话的时候
+Then when you start a new chat,
+[14:52] 直接引入Notebook里面，已有的内容
+just pull in that saved Notebook,
+[14:54] AI瞬间就接管，全部的上下文
+and AI instantly picks up full context.
+[14:56] 你后面项目有调整
+Whenever your project shifts later,
+[14:58] 继续往这个记录里面修改
+just keep updating and evolving
+[14:59] 和变化就行了
+that same running log.
+[15:00] 你一个对话会过期
+A single chat will eventually go stale,
+[15:02] 但是带有这种时间线的Notebook
+but a timeline-tagged Notebook becomes
+[15:04] 是你长期项目的一个
+an ultra-efficient external brain
+[15:06] 非常高效的，外挂的一个大脑和记忆库
+and memory bank for long-term projects.
+[15:10] 当然真的资料沉淀了很多之后
+Of course, once tons of sources pile up,
+[15:13] 确确实实，它还是有它的缺点
+it definitely still has its downsides.
+[15:16] 还是会有幻觉的，不是绝对零幻觉
+Hallucinations still happen—not zero.
+[15:18] 所以如果我们真的有特别复杂的项目
+So for truly complex projects,
+[15:21] 可能要分开几个 Notebook 项目去管理
+split them across several Notebooks—
+[15:25] 每一个模块或者每一个功能去管理
+manage each module or feature separately.
+[15:27] 这样会好一点
+That works much better.
+[15:28] 因为如果你把所有的杂事
+Because if you dump every random thing,
+[15:30] 包括开会的一些会议纪要
+including all your meeting notes,
+[15:32] 都塞进同一个Notebook的话
+into the exact same Notebook,
+[15:34] 它的检索效果肯定也是会被稀释的
+its retrieval quality gets diluted.
+[15:36] 这个是AI注意力特性的
+That's an unavoidable flaw
+[15:38] 不可绕过的缺陷，大家可以注意一下
+in AI attention—just keep it in mind.
+[15:41] 而且我相信呢
+Still, I'm pretty confident
+[15:43] Notebook未来可能就在几个月之内
+within the next few months, Notebook
+[15:45] 它会出子笔记本的功能
+will roll out sub-notebooks.
+[15:47] 这样的话就好了
+That'll solve everything.
+[15:48] 建一个大的Notebook
+Create one main Notebook,
+[15:49] 然后里面可以建子 Notebook
+then nest sub-notebooks inside it—
+[15:52] 这样就解决这个问题
+problem completely solved.
+[15:53] 我相信一两个月之后应该就有了
+I bet we'll see it in a month or two.
+[15:55] 接下来第四个工具就是Google Colab
+Next up, tool number four: Google Colab.
+[15:57] 这个比较冷门了
+This one's more niche.
+[15:59] 你看它那个UI

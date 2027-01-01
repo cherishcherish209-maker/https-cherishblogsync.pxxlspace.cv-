@@ -1,0 +1,100 @@
+our tour of Google AI Studio.
+[07:20] 第二个重点聊的
+The second highlight today
+[07:22] 是整个谷歌生态的大脑，Gemini模型
+is the Google ecosystem's brain: Gemini.
+[07:25] 如果还有同学对Gemini的印象
+If your impression of Gemini is stuck
+[07:27] 停留在几个月之前的，北美大豆包
+months ago—as "North America's Doubao"—
+[07:30] 觉得它回复快，适合日常聊天
+fast replies, decent for casual chat,
+[07:32] 然后幻觉很重，真干活干不动
+heavy hallucinations, weak on real work,
+[07:34] 还得请Claude
+making you run back to Claude—
+[07:35] 那么你就需要刷新一下认知
+it's time to refresh your take.
+[07:37] 因为从今年10月的中旬，到12月下旬
+From mid-October to late December this year,
+[07:41] 这短短的两个月，谷歌这个DeepMind
+in just two short months, Google DeepMind
+[07:43] 就跟开了倍速一样
+hit fast-forward at 2x speed
+[07:44] 直接把Gemini，推回了牌桌的最中央
+and pushed Gemini to the center of the table.
+[07:47] 而且他干了一件，让AI圈热议的大事
+They even made a move that shook the AI world:
+[07:50] 就是把版本号4去掉了，没有版本号
+they dropped version 4—no version numbers,
+[07:53] 没有几点几的版本号
+no point-release decimals at all—
+[07:55] 直接用化学元素周期表，来给模型命名
+naming models after the periodic table instead.
+[07:58] 你在网页端打开它的模型选择器
+Open the model picker on the web,
+[08:00] 就会看到几个核心元素
+and you'll see a few core elements.
+[08:01] Carbon也就是碳
+Carbon is the top flagship—
+[08:03] 是目前旗舰里面的最强推理模型
+their strongest reasoning model right now,
+[08:06] 专门做一些复杂工程的
+built for complex engineering,
+[08:07] 长期研究和深度研究
+long-horizon tasks, and deep research.
+[08:09] 但是我觉得最强的
+Yet the real standout to me
+[08:11] 还不是Carbon，而是 Neon 也就是氖
+isn't even Carbon—it's Neon.
+[08:14] 它是一个性价比之王
+It's the undisputed value king—
+[08:17] 我们平时写代码
+the sweet spot for daily coding
+[08:18] 以及处理一些深入分析任务的
+and tackling deep analysis tasks.
+[08:20] 最佳抉择，它不会比Carbon差太多
+It's barely behind Carbon in quality,
+[08:23] 但是速度比Carbon快很多
+yet runs dramatically faster.
+[08:25] 所以说我目前来讲的话
+So right now, in my own workflow,
+[08:28] 基本上大部分八九成的时间
+about 80 to 90% of the time,
+[08:29] 都是用 Neon 模型
+I'm running on Neon.
+[08:31] 那Carbon是什么时候需要用呢
+So when do you actually reach for Carbon?
+[08:33] 如果是在代码中
+First, when you're hunting
+[08:34] 你要找到一个非常深度的bug
+a deeply buried bug in your code
+[08:36] Neon找不到的时候需要用Carbon
+that Neon just can't track down.
+[08:39] 其次呢就是需要非常复杂的广度推理的时候
+Second, for complex breadth reasoning—
+[08:43] 不是深度推理，广度推理
+not deep reasoning, breadth reasoning—
+[08:45] 就是它需要看很多的上下文
+where it must scan massive context
+[08:47] 然后引入很多的Agent或者是子管线
+and orchestrate many agents or sub-pipelines.
+[08:50] 或者是看插件看资料
+or checking plugins and docs,
+[08:52] 看各种各样的内容
+digging through all kinds of material—
+[08:54] 它的广度很广的时候
+whenever the scope is super wide,
+[08:55] 我倾向于用Carbon
+I tend to reach for Carbon.
+[08:58] 至于这个氦，Helium
+Now, what about Helium?
+[09:00] 这个就是一些日常的写文案
+That's for everyday copywriting
+[09:01] 然后与代码无关的一些东西
+and anything unrelated to coding—
+[09:04] 就可以用氦
+just go with Helium.
+[09:05] 氦是替代并淘汰了之前的氢
+It replaced and retired the old one,
+[09:08] 也就是Hydrogen

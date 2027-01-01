@@ -1,0 +1,100 @@
+[03:57] Links in the comments and description.
+[03:59] Okay, back to the update. Let's [gasps]
+[04:01] talk about the models themselves,
+[04:03] because this matters more than people
+[04:05] realize. Perplexity isn't locking you
+[04:08] into their own AI model. They're letting
+[04:10] you bring in frontier models, the big,
+[04:13] well-known ones from major AI labs, and
+[04:16] open-weight models, which are models
+[04:18] anyone can access and build on top of.
+[04:21] Different models are good at different
+[04:22] things. One might be stronger at
+[04:25] reasoning through a tricky problem.
+[04:27] Another might be faster at writing clean
+[04:29] code. Another might be better at
+[04:31] catching mistakes.
+[04:33] Instead of picking one and hoping it's
+[04:35] good at everything, you pick the right
+[04:37] one for each job. That's the real shift
+[04:40] here. It's not about finding the one
+[04:42] perfect AI model. It's about building a
+[04:45] small team of them and letting each one
+[04:47] do what it's actually best at. Now,
+[04:49] let's talk numbers, because I want to be
+[04:51] straight with you instead of hyping this
+[04:53] up.
+[04:54] Perplexity ran their setup through a
+[04:56] coding benchmark called the Artificial
+[04:59] Analysis Coding Agent Index. Their
+[05:01] combination scored 60.2.
+[05:04] GitHub's Copilot Fusion scored 60.1.
+[05:08] That is a tiny difference, 1/10 of a
+[05:11] point. I'm not going to sit here and
+[05:13] tell you that number alone proves
+[05:15] Perplexity is better. It barely edges it
+[05:18] out on one test using one specific
+[05:20] combination of models. If you swap out
+[05:23] which models you're using, that score
+[05:25] could move. I'd take that benchmark as
+[05:27] one data point, not the headline.
+[05:29] The real story is the workflow itself,
+[05:32] not whether it wins by a sliver on one
+[05:34] test. Here's where you can actually use
+[05:37] this today. It's part of a bigger
+[05:39] product called Perplexity for
+[05:41] Engineering. It's available if you're on
+[05:43] their Pro plan, their Max plan, or an
+[05:45] Enterprise plan. You can use it through
+[05:48] their Mac app or through their command
+[05:50] line tool, which works on both Mac and
+[05:52] Linux. And it's not just sitting on your
+[05:54] laptop, either. You can hand a coding
+[05:56] task over to Perplexity, pick which
+[05:59] machine actually runs it, and then check
+[06:01] on it from your web browser, from Slack,
+[06:04] from your phone, whether that's iOS or
+[06:06] Android. You start a task on your
+[06:08] laptop, walk away, and check progress
+[06:11] later from your pocket. That last part
+[06:14] is bigger than it sounds. We're moving
+[06:16] from one person sitting at one computer,
+[06:19] babysitting one AI tool, towards
+[06:22] something that keeps working while
+[06:23] you're doing other things. Perplexity
+[06:26] even has a name for this, persistent
+[06:29] teammates.
+[06:30] Agents that keep going on long tasks
+[06:32] instead of stopping the second you close
+[06:34] the tab. I get the skepticism here. I
+[06:37] know some of you are thinking, this
+[06:39] sounds like it's only for developers. I
+[06:42] get that, but think about what's
+[06:43] actually happening underneath. It's not
+[06:46] really about code. It's about handing
+[06:48] off a piece of work, getting a second
+[06:50] and third opinion on it automatically,
+[06:53] and getting the final result back faster
+[06:55] than you could alone.
+[06:57] That applies whether you're building
+[06:58] software, writing a sales page, building
+[07:01] a workflow for your business, or putting
+[07:04] together a presentation. The tool
+[07:06] happens to be for coding right now.
+[07:08] The idea behind it is bigger than
+[07:10] coding. So, where is this heading? A
+[07:13] year ago, switching AI models mid-task
+[07:17] wasn't really a thing.
+[07:18] Models reviewing each other's work
+[07:20] wasn't really a thing. Now, it's
+[07:23] shipping inside a product people are
+[07:25] already using at work. Give it another
+[07:27] year, and I'd expect this kind of
+[07:29] multi-model teamwork to show up outside
+[07:32] of coding tools entirely.
+[07:34] Writing tools, design tools, business
+[07:37] automation tools. The pattern that
+[07:39] Perplexity just proved out here, hand a
+[07:42] task to one AI, let another one check
+[07:45] it, let a third one polish it, that
+[07:47] pattern is going to show up everywhere.

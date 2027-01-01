@@ -1,0 +1,100 @@
+[07:18] Watch closely,
+[07:19] this is called a freeze frame.
+[07:20] Time is frozen.
+[07:21] Bullet time.
+[07:22] Time stands still,
+[07:23] the camera orbits around.
+[07:24] Oh my goodness,
+[07:24] look at you, you silly thing.
+[07:25] Reverse playback—time runs backward.
+[07:28] Honey, how did I get back?
+[07:29] It's all because you couldn't keep your hands off it.
+[07:30] All you do all day is show off.
+[07:33] Oh no, here we go again.
+[07:34] This is called a dolly zoom.
+[07:36] The background pulls away.
+[07:38] What are you looking at?
+[07:39] So what if I'm looking?
+[07:39] Over-cranked slow motion.
+[07:41] The action slows down.
+[07:44] Again?
+[07:45] Beyond generating all kinds of videos and images,
+[07:47] Higgsfield has plenty of other features.
+[07:49] For example, you can make anime with it.
+[07:51] There are lots of learning materials,
+[07:53] you can join various competitions,
+[07:54] there are communities,
+[07:55] studios,
+[07:56] and all kinds of agents.
+[07:58] You can also use various audio features.
+[07:59] There's a New Year promotion happening now.
+[08:01] There are several plans.
+[08:02] There's Starter for creators new to AI,
+[08:05] Plus for everyday AI creation,
+[08:07] and if you're ambitious about AI,
+[08:09] I'd recommend the Ultra plan.
+[08:11] It includes access to all models,
+[08:13] 3,000 credits per month,
+[08:14] plus some models you can use unlimited for 7 days.
+[08:17] There are also free generation credits.
+[08:18] In the video description and comments,
+[08:20] you'll find our official exclusive link.
+[08:22] Click the link
+[08:23] and give it a try.
+
+## 中文翻译稿
+
+[00:00] 五连！
+[00:01] 六六顺，喝！
+[00:04] 哎哟，小娘子，这腰真细！
+[00:07] 何不坐到我腿上喝几杯？
+[00:10] 来，小娘子，给你的赏钱。
+[00:16] 今天在 Higgsfield 平台上，
+[00:18] 我们一次实测今年12月发布的四个全新模型，
+[00:21] 外加一位神秘嘉宾。
+[00:23] 链接、完整提示词和 AI 工具包都在评论区。
+[00:26] 只管坐好观看演示。
+[00:29] 进入主页后，
+[00:30] 选择最新的 Seedance 2.6 模型，
+[00:33] 然后粘贴这段提示词。
+[00:35] 这段提示词总时长15秒。
+[00:37] 现在正在生成。
+[00:38] 之前生成了一条15秒片段，
+[00:40] 现在再生成一条30秒的，
+[00:41] 看它理解得怎么样。
+[00:42] 看看 Seedance 2.6 会生成什么。
+[00:45] 好，完成了。
+[00:46] 来看一下。
+[00:52] 哎哟，小娘子，这腰真细！
+[00:54] 何不坐到我腿上喝几杯？
+[00:57] 哼，来，小娘子，给你的赏钱。
+[01:03] 哈哈哈。
+[01:17] 如你所见，在这条30秒视频里，
+[01:19] Seedance 自行加入了一些细节。
+[01:22] 例如这位舞女
+[01:24] 捡起地上掉落的钱；
+[01:26] 另外，
+[01:27] 它还在开头增加了更多镜头。
+[01:29] 现在点击“延长视频”（Extend Video），
+[01:31] 选择该视频，
+[01:32] 在这里做反转生成。
+[01:34] 好，看看结果。
+[01:48] 与描述完全一致。
+[01:50] 提示词说这位女子
+[01:52] 把富商一脚踢飞。
+[01:54] 检查一下——是的，
+[01:56] 踢飞了，
+[01:57] 然后富商肥胖的
+[01:59] 身体撞断了木柱。
+[02:01] 接着舞女从舞台上跌落，
+[02:03] 刚才付钱的男子接住了她。
+[02:06] Seedance 2.6 对提示词的理解非常准确。
+[02:09] Seedance 2.6 于12月16日推出，
+[02:12] 最长支持30秒，
+[02:13] 可生成同步音频，
+[02:14] 最高支持4K，
+[02:16] 最多可使用50个参考素材。
+[02:18] 与2.5相比，
+[02:19] 本次更新聚焦多动作、
+[02:21] 更准确的运镜与对白跟随，
+[02:23] 以及更稳定的快速运动。

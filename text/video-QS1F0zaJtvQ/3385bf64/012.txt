@@ -1,0 +1,100 @@
+Plus, each batch of compute units
+[19:50] 它不是一个月就失效
+doesn't expire in just one month—
+[19:51] 它是90天内失效
+it lasts for 90 days.
+[19:52] 比如说你这个月充了，下个月还能用
+So units from this month work next month,
+[19:55] 下下个月还能用
+and the month after that too.
+[19:56] 但是要记住啊，它只要GPU是连着的
+Just remember: while the GPU is connected,
+[19:59] 就会按小时去扣算力单位
+it deducts compute units by the hour.
+[20:01] 所以说你活干完了之后
+So once your job is done,
+[20:02] 一定要手动断开，运行时别挂着白烧
+disconnect the runtime—don't burn units!
+[20:04] 当然我这里希望能把这种
+Of course, I'd love to pull this
+[20:07] 是否断开的状态
+disconnect status straight
+[20:08] 接入到这个中控台里面
+into my control hub as well.
+[20:10] 但不知道能不能拿得到这个信息
+Not sure if I can fetch that data yet—
+[20:12] 会试一下
+I'll give it a shot.
+[20:14] 接下来重磅登场的就是
+Next up, the heavy hitter—
+[20:16] 工程编程的核心
+the core of software engineering,
+[20:18] 目前阶段的Agent绝对王者
+the undisputed king of coding Agents today:
+[20:21] Antigravity
+Antigravity.
+[20:22] 关于他非常细致的用法和完整的实战录屏
+For a deep dive and full hands-on walkthrough,
+[20:27] 我这一期节目里面已经做过拆解
+I already broke it down in that episode.
+[20:29] 没看过的同学呢，直接回看上期就行
+If you missed it, go watch the last one.
+[20:32] 这里就不重复教基础的操作了
+I won't rehash the basics here.
+[20:35] 今天我只讲一个最核心的判断
+Today I'll share one core verdict:
+[20:38] 论真实干活的综合能力
+in real-world, end-to-end capability,
+[20:40] Antigravity已经远远远远
+Antigravity has way, way, way
+[20:43] 碾压超过Claude Code了碾压
+outclassed Claude Code—utterly crushed it.
+[20:45] 为什么呢说白了
+Why? Let's be blunt:
+[20:47] Claude Code到现在依然死守着
+Claude Code is still clinging to
+[20:49] 上个时代的 CLI 风格
+a last-era CLI paradigm.
+[20:51] 用久了你
+Use it long enough, and
+[20:52] 甚至会产生一种非常强烈的割裂感
+you get this intense sense of disconnect.
+[20:54] 就感觉Anthropic的模型部门
+It feels like Anthropic's model team
+[20:56] 跟工具部门完全是割裂的两组人
+and tooling team live on different planets.
+[20:58] 模型部门世界顶尖
+The model team is world-class,
+[20:59] 而做工具的那组人，尸位素餐一样
+while the tooling team is asleep at the wheel.
+[21:02] 空有顶级的模型底子
+Sitting on a world-class model foundation,
+[21:04] 就把用户按在一个
+they still shove users into a
+[21:05] 纯文字黑框里面去敲命令
+plain-text black box typing commands.
+[21:07] 即便他有Cowork
+Even though they have Cowork,
+[21:09] 但是Cowork有多拉胯
+just how underwhelming Cowork is—
+[21:11] 大家是有目共睹的
+everybody can see that for themselves.
+[21:12] 而反观Antigravity
+Now look at Antigravity:
+[21:13] 它就会把代码工程
+it fuses software engineering,
+[21:15] 实时的可视化的预览
+live visual previews,
+[21:16] MCP插件的生态
+the MCP plugin ecosystem,
+[21:18] 和原来的一个Firebase
+and existing Firebase
+[21:20] 后端部署，揉在一个Agent工作台里面
+backend deploys into one Agent workbench.
+[21:23] 它有很多高阶的技巧，可视化的方案
+It has tons of pro workflows and visual tools.
+[21:27] 而且补一个，上期没有来得及讲的
+Plus, here's a killer tip I didn't get
+[21:30] 但是巨好用的小技巧
+to cover in the last video.
+[21:31] 就平时写代码的时候

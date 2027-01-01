@@ -1,0 +1,100 @@
+so make sure you save right away.
+[17:59] 把那个东西保存之后
+Once you've saved that,
+[18:00] 就相当于我们已经对模型的参数
+you've effectively fine-tuned
+[18:02] 进行过一次微调了
+the model's parameters once.
+[18:04] 这样在本地安装的时候
+So when you install it locally,
+[18:05] 就可以直接把默认参数设置为微调好的参数
+you can set the defaults to your tuned weights.
+[18:09] 而且啊
+And by the way,
+[18:10] 这个不只是你像我做量化系统可以微调
+this isn't just for quant systems like mine;
+[18:14] 一些图形系统也可以的
+graphics and image systems work too.
+[18:17] 你比如说你是游戏公司对吧
+Say you're a game studio, right?
+[18:19] 你们需要自己搭建一套快速生成
+You need a pipeline to rapidly generate
+[18:22] 符合你们游戏UI风格的人物对啊
+characters matching your game's UI style—
+[18:26] 人物图或者是那种二次元的半身图
+character art, anime half-body shots,
+[18:29] 全身图等等等等，你就可以在云端训练
+full-body sprites, etc. Train in the cloud,
+[18:33] 训练完成之后微调
+fine-tune it when training's done,
+[18:34] 微调好之后的参数
+and pass those fine-tuned weights
+[18:36] 给到本地模型
+over to your local model.
+[18:38] 这样的话你就省了自己的算力
+That saves you your own compute power.
+[18:40] 你也可以不用来训练，而是直接使用
+Or skip training and run models directly—
+[18:43] 比如装千问生图
+like installing Qwen for image generation.
+[18:44] 只要是开源模型装上了
+Once any open-source model is installed,
+[18:46] 直接生图生视频，在云端就帮你生成
+generate images and videos right in the cloud.
+[18:49] 当然是需要消耗那个点数
+Sure, it burns through your credits,
+[18:51] 但这个点数不用白不用嘛，我刚才说了
+but use 'em or lose 'em. Like I said,
+[18:53] 谷歌的生态下，所有的东西
+across Google's ecosystem, every tool
+[18:55] 它额度都是分开计算，这里不用
+has its own separate quota. Not using it here
+[18:57] 那也纯粹是浪费对不对
+is just throwing it away, right?
+[19:00] 反正跟着它跑就行了
+Anyway, just follow its lead and run it.
+[19:01] 然后你可能需要自己准备数据
+You might need to prep your own data,
+[19:04] 也可以让大模型去准备
+or have the LLM prepare it for you.
+[19:07] 因为有很多 GitHub 仓库
+Since there are tons of GitHub repos,
+[19:09] 可以直接让他去准备
+you can tell it to prep everything
+[19:11] 帮我生成启动训练的完整代码等等
+and generate the full training code.
+[19:13] 这里我就不演示了
+I won't demo that part here—
+[19:15] 大家自行去做就可以了
+you can try it out on your own.
+[19:17] 总之呢Colab要注意的就是
+In short, the key tip for Colab is:
+[19:19] 一定要打开这个Gemini
+always turn on Gemini inside it.
+[19:21] 你缺什么需要怎么样
+Whatever you're missing or need done,
+[19:22] 全在内部跟Gemini进行沟通
+just talk to Gemini right in Colab
+[19:25] 让他辅助你去进行一个使用就可以了
+and let it guide you through everything.
+[19:29] 免费版就能白嫖一块15G显存的T4
+The free tier gives you a 15GB T4 GPU.
+[19:33] 那开了Pro
+Upgrade to Pro, and you get
+[19:33] 每个月直接赠送200个算力单位
+200 compute units every single month—
+[19:35] 足够你在云端开 22G 显存的 L4
+enough to run a 22GB L4 in the cloud
+[19:39] 上100个小时我感觉没问题
+for easily over 100 hours, no problem.
+[19:41] 到了这个Ultra
+Step up to Ultra—
+[19:42] 就是100刀的这个会员
+that's the $100 plan—
+[19:43] 每个月甚至直接能给到
+and every month it hands you
+[19:45] 2000个算力单位
+a whopping 2,000 compute units.
+[19:46] 都可以挂上H100这种顶级算力卡
+You can even spin up a top-tier H100 GPU.
+[19:48] 而且每批算力单位呢

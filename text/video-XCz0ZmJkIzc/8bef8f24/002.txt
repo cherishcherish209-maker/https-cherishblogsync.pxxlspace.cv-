@@ -1,0 +1,100 @@
+[03:55] Browse them to see where a crew of AI
+[03:57] workers could fit your day. Then pick
+[03:59] one idea and build your first brand file
+[04:02] around it. Come learn with us. The links
+[04:04] are in the comments and description.
+[04:06] Okay, now the ads. Don't start by asking
+[04:09] for 20, ask for one.
+[04:11] Check that your product looks right and
+[04:13] the headline reads well on a phone. Fix
+[04:16] it, then ask for the rest. Aim for five
+[04:18] or six good ones because different
+[04:20] scenes speak to different people and you
+[04:22] want to see which one makes someone
+[04:24] stop. Give each ad its own place, but
+[04:26] keep the same product, colors, and
+[04:28] headline spot so they feel like one
+[04:30] campaign. Starnet writes the briefs,
+[04:33] runs them, checks what comes back, and
+[04:35] files it.
+[04:36] The pictures can come from the image
+[04:38] tool in ChatGPT using a ChatGPT sign-in.
+[04:41] So your job is taste. You're the one who
+[04:44] says the words are too small or the
+[04:46] scene doesn't fit.
+[04:47] Before anyone makes a picture, think
+[04:49] about where your product belongs in real
+[04:51] life. For Beamlet, I asked for six
+[04:54] places. A bedroom wall became a lake,
+[04:56] the kitchen looked over the sea, the
+[04:58] ceiling turned into space, and the
+[05:00] hallway led to Tokyo.
+[05:02] Next came three short videos with
+[05:04] presenters made by AI, about eight
+[05:06] seconds each. Use this recipe. One
+[05:09] person and their outfit, one room and
+[05:11] its light, one thing their hands do, one
+[05:14] line in quotes, then the moment the wall
+[05:16] changes. Write the line yourself, label
+[05:19] the video as AI, and never pass an actor
+[05:22] off as a customer. Starnet sends the job
+[05:24] to an outside video model, so read that
+[05:27] card first.
+[05:28] Then the carousel. Every slide should
+[05:30] leave a door open so people keep
+[05:32] swiping. Read only the headlines. If the
+[05:35] story still makes sense, you've nailed
+[05:37] it. Start every slide from the same
+[05:39] product picture, so slide seven matches
+[05:41] slide one. My first launch page wasn't
+[05:44] good enough because the top was all
+[05:46] words. So I sent six notes. Best ad at
+[05:49] the top, real picture over the drawing,
+[05:51] every ad shown whole, facts in one row,
+[05:55] gaps closed, and videos side by side.
+[05:58] Version two showed the product right
+[06:00] away. Talk to your workers like
+[06:01] designers. Make it better gets you
+[06:04] nothing. Here's the moment I promised.
+[06:06] Nova wanted to check that a picture was
+[06:08] there, but her command would have
+[06:10] searched my whole computer. I press
+[06:12] deny. She looked in her own folder with
+[06:14] her file tools, found it, and carried
+[06:17] on. She also said what she hadn't
+[06:18] checked, so I checked it. On that last
+[06:21] job, the crew worked about 6 minutes,
+[06:23] then waited nearly 14 for me. So keep
+[06:25] the station in view. On the campaign
+[06:27] wall, you approve a piece or ask for a
+[06:30] change, and your note is saved beside
+[06:32] it. One button then packs only the
+[06:34] approved pieces into a launch folder.
+[06:36] Agent OS has more than the wall. Mission
+[06:39] control is the front door. The memory
+[06:41] galaxy holds your notes so your next
+[06:43] campaign doesn't start from zero. Muse
+[06:46] helps with ideas and Astros watches
+[06:48] what's moving in your topic. There are
+[06:50] spaces for websites, thumbnails, music,
+[06:53] and longer video. And in the mastermind,
+[06:56] different AI models can debate which ad
+[06:58] goes first. The old way, you explain
+[07:00] your product to a designer, then again
+[07:02] to a video person.
+[07:03] The new way, you write it down once and
+[07:06] you pick what's good. It doesn't have to
+[07:08] be a gadget. An online shop could show a
+[07:10] water bottle on a mountain or a desk. An
+[07:13] agency could give each client its own
+[07:15] folder.
+[07:16] A coach could turn each ad into a moment
+[07:18] in someone's week. Is it safe? Keep it
+[07:21] on the setting that asks first. Give it
+[07:23] a new, empty folder, keep private files
+[07:25] out, and read every card.
+[07:28] If you don't understand one, say no and
+[07:30] ask why. Leave full access alone while
+[07:32] you're learning. So here's your week.
+[07:34] Connect your AI, write the brand file,
+[07:36] and build just two rooms, an ad studio

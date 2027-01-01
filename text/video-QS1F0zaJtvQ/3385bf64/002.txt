@@ -1,0 +1,100 @@
+is its sheer aesthetic taste.
+[01:53] 它的产出比直接用Agent去写页面
+Its output beats having an agent code a page,
+[01:56] 甚至先出设计图再写页面的方式
+and even mockup-first coding workflows,
+[01:58] 都要漂亮很多
+looking way more polished.
+[01:59] 唯一麻烦的就是
+The only catch is that
+[02:00] 你要在里面调整好页面之后
+once you finish dialing in the page there,
+[02:02] 需要把代码下载下来
+you have to download the code
+[02:03] 再放到自己的长线项目里面重构一遍
+and refactor it into your main codebase.
+[02:05] 使用非常简单
+Using it is dead simple.
+[02:06] 直接在Build的输入框里面
+Right inside the Build prompt box,
+[02:08] 拖一张符合你审美的参考截图
+drop in a reference screenshot you like,
+[02:10] 配两句自然语言，说明你要做一个
+add a couple lines describing your goal—
+[02:12] 比如我们这期的谷歌AI工具
+like our Google AI tool hub
+[02:14] 和Chrome的插件面板
+and Chrome extension panel in this video.
+[02:15] 那为什么要直接提供截图呢
+Why give it a screenshot directly?
+[02:18] 因为我本身是设计出身
+Because I come from a design background
+[02:19] 有一定的审美能力
+and have a solid eye for aesthetics,
+[02:20] 那么我在使用的时候就直接找到
+so I can just grab a reference
+[02:22] 符合我审美的参考就可以了
+that already matches the look I want.
+[02:24] 大家当然也可以用语言去描述一下
+Of course, you can also just describe
+[02:26] 你喜欢什么样的风格
+the visual style you're going for
+[02:27] 然后慢慢地去看也是可以的
+and iterate gradually until it clicks.
+[02:29] 总之要注意一个坑点
+Just watch out for one major pitfall:
+[02:31] 就是千万不要自己
+never manually micromanage
+[02:32] 去给它定字号定风格定颜色
+its font sizes, styling, or exact colors.
+[02:35] 因为这会破坏它本身生态中
+That breaks the built-in consistency
+[02:36] 设计语言系统的一致性
+of its native design system.
+[02:38] 你看这里我给到截图之后
+Watch—as soon as I drop the screenshot in,
+[02:40] 右侧会很快就渲染出
+the right side rapidly renders
+[02:42] 一个可交互的前端页面
+a live, interactive frontend page.
+[02:44] 反正哪里看着不对，哪里看着别扭
+Whenever anything looks off or awkward,
+[02:46] 直接跟它用自然语言聊天跟着改
+just chat naturally to tweak it.
+[02:49] 直到视觉确认到位之后
+Once the visuals look dialed in,
+[02:51] 就可以把代码下载下来
+you can download the code
+[02:52] 准备我们后续的这个工程里面去使用
+and plug it into your actual project later.
+[02:55] 要注意了
+Now pay close attention:
+[02:56] AI Studio 除了可以快速出前端页面
+beyond fast frontend builds, AI Studio
+[02:59] 还有一个非常重要的隐藏福利
+hides another huge perk you can't miss.
+[03:01] 开了谷歌订阅的，务必要领取一下
+If you pay for Google AI, go claim this.
+[03:03] 只要你开了这个AI Pro
+With an AI Pro subscription,
+[03:05] 谷歌每个月就都会送你
+Google gives you every single month
+[03:06] 10美元的API的赠送费
+$10 in free API credits,
+[03:08] 是在AI Studio上领取的
+claimed right inside AI Studio.
+[03:10] 那如果你开的是Ultra
+And if you're on Ultra,
+[03:11] 就会送40美元
+you get $40 every month;
+[03:13] 200的就可以送100美元
+on the $200 tier, you get $100.
+[03:14] 总之每一笔按 12 个月滚动累积有效
+Each grant rolls over for 12 months.
+[03:17] 这个就很nice了
+That's seriously awesome.
+[03:18] 当然前提是你一定要领
+Of course, you actually have to claim it.
+[03:19] 这里呢我直接录屏演示一下怎么去领取
+Here's a quick screen demo on claiming it,
+[03:22] 以及怎么设置每个月的额度上限

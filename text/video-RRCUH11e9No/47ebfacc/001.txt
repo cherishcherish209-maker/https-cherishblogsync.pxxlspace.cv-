@@ -1,0 +1,100 @@
+【转写开始 2026-12-31 09:38:42 CST｜转写成功 2026-12-31 09:40:00 CST】
+【来源：官方人工字幕（RRCUH11e9No.zh-Hans.json3），第1次尝试成功】
+[00:00] Five in a row!
+[00:01] Six, six, all smooth—drink!
+[00:04] Oh my, little lady, what a waist!
+[00:07] Why not come sit in my lap and have a few drinks?
+[00:10] Here, little lady, a tip for you.
+[00:16] Today, on Higgsfield's platform,
+[00:18] we're testing all four brand-new models
+[00:20] released this December in one go,
+[00:21] plus one more mystery guest.
+[00:23] The link, full prompts, and AI
+[00:24] toolkit are all in the comments.
+[00:26] Just sit back and watch the demo.
+[00:29] Once we're on the homepage,
+[00:30] we select
+[00:31] the latest Seedance 2.6 model
+[00:33] and then paste in this prompt.
+[00:35] This prompt runs 15 seconds in total.
+[00:37] It's generating right now.
+[00:38] Earlier we generated a 15-second clip.
+[00:40] Now let's generate a 30-second one
+[00:41] to see how well it understands.
+[00:42] Let's see what Seedance 2.6 comes up with.
+[00:45] All right, done.
+[00:46] Let's take a look.
+[00:52] Oh my, little lady, what a waist!
+[00:54] Why not come sit in my lap and have a few drinks?
+[00:57] Hmph, here, little lady, a tip for you.
+[01:03] Hahaha.
+[01:17] As you can see, in this 30-second video,
+[01:19] Seedance added
+[01:20] some details of its own.
+[01:22] For example, this dancer
+[01:24] picks up the money dropped on the ground.
+[01:26] And for another,
+[01:27] it added more shots at the beginning.
+[01:29] Now let's click Extend Video.
+[01:31] Select the video.
+[01:32] And do a reverse generation here.
+[01:34] All right, let's see the result.
+[01:48] It matches the description exactly.
+[01:50] The prompt says this woman
+[01:52] kicks this rich patron far away.
+[01:54] Let's check—yes,
+[01:56] kicked far away,
+[01:57] and then the patron's hefty
+[01:59] body smashes the wooden post.
+[02:01] Then the dancer falls off the stage,
+[02:03] and the man who just paid catches her.
+[02:06] Seedance 2.6's
+[02:08] understanding of the prompt is spot on.
+[02:09] Seedance 2.6 launched on December 16,
+[02:12] supports up to 30 seconds,
+[02:13] generates synced audio,
+[02:14] supports up to 4K,
+[02:16] and can take up to 50 reference assets.
+[02:18] Compared with 2.5,
+[02:19] this update focuses on multi-action,
+[02:21] more accurate camera work and dialogue following,
+[02:23] and more stable fast motion.
+[02:24] It also supports video extension.
+[02:27] Click Recreate.
+[02:28] Let's try Muse Video 2.0 instead.
+[02:31] We'll paste this prompt in.
+[02:33] Select MUSE 2.0.
+[02:34] Set the duration to 30 seconds.
+[02:36] Click Generate.
+[02:37] Done.
+[02:37] Let's click here to download.
+[02:39] And open it.
+[02:44] Hahaha.
+[02:59] Okay.
+[03:04] Muse Video 2 is Meta's new model.
+[03:06] It keeps Muse's signature realism,
+[03:08] while solving a tricky problem from before:
+[03:11] the character looking different across shots.
+[03:12] The previous Muse generated three 10-second clips,
+[03:15] so the three segments could have different-looking people.
+[03:17] But this time, Muse can generate 30 seconds in one go,
+[03:19] so the character's clothing, face shape,
+[03:22] movements, and expressions stay fully consistent.
+[03:27] Let's try MAGI 2.5 next.
+[03:29] It's a newly launched exclusive model.
+[03:31] We'll enter this prompt,
+[03:33] select 15 seconds,
+[03:34] and turn on audio.
+[03:35] Generate.
+[03:35] Done in no time.
+[03:36] Let's open it.
+[03:39] The Yellow River's waters come pouring from heaven!
+[03:42] The endless Yangtze rolls on in surging waves!
+[03:50] Hahaha.
+[03:52] MAGI 2.5 launched recently,
+[03:54] exclusively hosted on Higgsfield.
+[03:55] 2.5 is all about this blockbuster-grade
+[03:58] cinematic feel and grand-scale staging.
+[04:00] Let's have it make another one:
+[04:01] a realistic tsunami surging over the city
+[04:03] with massive waves crashing in.

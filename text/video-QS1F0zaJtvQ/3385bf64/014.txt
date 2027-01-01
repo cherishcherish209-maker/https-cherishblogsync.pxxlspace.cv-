@@ -1,0 +1,100 @@
+even watching its thinking process—
+[23:27] 尤其是像我们上文所说
+especially like I just showed you,
+[23:29] 撞见灵感的时候，直接侧边栏开分支
+you branch to sidebar when a spark hits—
+[23:31] 你才能发觉到，原本没有想到的好方案
+you uncover great ideas you'd never imagine.
+[23:34] 所以 CLI 或者说是
+So CLIs, or rather
+[23:36] 命令行编程工具
+command-line coding tools,
+[23:37] 我认为一定是会被淘汰，也应该被淘汰
+will be phased out—and should be phased out—
+[23:40] 就像IDE目前
+just like traditional IDEs have
+[23:41] 其实已经被Agent淘汰了一样
+already been displaced by Agents.
+[23:43] 至于你说我是程序员
+Now if you say, "I'm a developer,
+[23:45] 我还是觉得这种 CLI 更适合我
+I still feel a CLI fits me better;
+[23:49] 感觉用Agent的话不够专业
+using an Agent doesn't feel pro enough,
+[23:52] 浪费了我程序员，学了这么多年的东西
+wastes all my years learning to code."
+[23:55] 好 没关系
+Okay, no problem.
+[23:56] 我们看看真正在与代码相关的领域中
+Let's look at a tool in the coding space
+[23:59] 可以帮助你拓展视野的工具，是什么呢
+that truly expands your horizons. What is it?
+[24:02] Code Wiki
+Code Wiki.
+[24:03] 这是谷歌产品的沧海遗珠
+This is a hidden gem in Google's lineup.
+[24:05] 我相信大家几乎刷不到这个产品
+I bet you've barely seen it in your feed,
+[24:07] 但它真的很有用
+yet it's insanely useful.
+[24:08] 它解决的是这么一个痛点
+Here's the pain point it solves:
+[24:10] 就是当你想参考一个
+when you want to study an open-source repo
+[24:12] 几万行代码的开源项目的时候比如
+with tens of thousands of lines—say,
+[24:15] DeepSeek开源的GitHub
+DeepSeek's open-source GitHub repo,
+[24:16] 或者就是Claude开源的GitHub
+or Claude's open-source GitHub repo—
+[24:19] 你光靠自己一层层去翻目录
+digging through folders layer by layer,
+[24:21] 半天都抓不住重点的
+you spend hours missing the big picture,
+[24:23] 也理不清里面的调用链
+can't trace the call chains,
+[24:24] 也不知道哪里写的好
+and can't tell which parts are well written.
+[24:26] 这个时候，Code Wiki就非常省事了
+That's where Code Wiki saves tons of effort.
+[24:28] 你把公开的仓库链接丢进去
+Just drop in a public repo link,
+[24:30] 他直接会把整套的代码库
+and it breaks the entire codebase down
+[24:32] 拆成可视化的架构图和模块文章
+into visual architecture diagrams and docs.
+[24:35] 而且你可以跟他对话，你哪里不懂的
+Plus you can chat with it—ask what's unclear
+[24:37] 哪里觉得这个仓库做的好的地方
+or what this repo actually does best—
+[24:39] 他都知道，会告诉你并且跳出回答
+it knows it all and pops up the answer.
+[24:42] 大概十分钟，你就能摸清别人
+In about 10 minutes, you'll grasp the code
+[24:44] 写了半年甚至十年的工程骨架
+skeleton built over months or even a decade.
+[24:48] 比如这里，我们可以让Antigravity
+For example, here we can have Antigravity
+[24:49] 直接去 GitHub 搜索
+search GitHub directly:
+[24:51] 问他有没有好的公共项目
+ask if there are great public repos
+[24:52] 是专门做量化的
+built specifically for quant trading
+[24:53] 能够融入到我们的量化系统
+that can integrate into our quant system—
+[24:56] 足够权威的商业化的仓库呢
+authoritative, production-grade repos.
+[24:59] 然后丢到Code Wiki里面
+Then drop them straight into Code Wiki,
+[25:00] 最后生成一个架构图
+generate an architecture diagram,
+[25:02] 给到我们自己的项目进行参考
+and use it as a blueprint for our project.
+[25:05] 哇
+Whoa.
+[25:06] 这个才是有效的code有关的领域
+Now that actually moves the needle for code,
+[25:09] 而不是上面的 CLI
+not those CLI tools above.
+[25:11] 关键它本身是免费的，没有额度消耗

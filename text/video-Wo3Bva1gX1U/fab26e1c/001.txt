@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 10:26:05 CST｜转写成功 2027-01-01 10:31:40 CST】
+【来源：官方自动字幕（Wo3Bva1gX1U.en-orig.json3），第1次尝试成功】
+[00:00] HY 4.1 Flash plus OpenDevin is insane.
+[00:04] Which would you dare a brand new AI to
+[00:06] build first? A dashboard, a basketball
+[00:09] game, or a laser puzzle? I threw all
+[00:11] three at one. It's only days old, and
+[00:13] right now it's free to try. So, why let
+[00:16] everyone else find it before you? Stick
+[00:18] with me for my three exact prompts, how
+[00:21] to judge them, and two tips at the end.
+[00:23] So, here's the news. HY 4.1 Flash is
+[00:26] free in OpenDevin for a limited time.
+[00:29] So, if you want to test it, don't sit on
+[00:31] it. HY 4.1 Flash is a new AI model from
+[00:35] Tencent, a big tech company from China.
+[00:37] A model is the brain. It has 220 billion
+[00:41] parameters, which are like little dials,
+[00:43] but it only uses about 12 billion for
+[00:45] each tiny piece of text. It reads text
+[00:48] and pictures, and it can hold about a
+[00:50] million tokens, which are small chunks
+[00:52] of words.
+[00:54] You can download the model, but it's too
+[00:55] big for most laptops. So, this free
+[00:58] hosted version is handy. OpenDevin is an
+[01:01] open source AI coding agent. It can read
+[01:04] your files, write code, and run steps.
+[01:07] HY 4.1 Flash is the brain. OpenDevin is
+[01:11] the hands. Use it in your terminal or in
+[01:13] the desktop app for Mac, Windows, and
+[01:15] Linux. Here's how it works. You type
+[01:18] what you want in plain English. The
+[01:20] model writes the code, and OpenDevin
+[01:22] puts it into your project. If something
+[01:24] breaks, tell it. By default, the model
+[01:27] thinks before it answers. Tencent says
+[01:30] it's built for office work, front end
+[01:32] design, and using a computer. Front end
+[01:35] is the part you see and click. It
+[01:37] reports 74.9%
+[01:39] on a computer use test called OSWorld
+[01:42] 2.1.
+[01:43] Making games is different, so test it
+[01:45] yourself. To open it, install OpenDevin
+[01:48] from opendevin.ai
+[01:49] and run it in an empty folder. Type
+[01:52] slash models, then pick HY 4.1 Flash
+[01:55] free. OpenDevin's docs say this one
+[01:58] keeps none of your data and train on it.
+[02:01] Now for the fun part. The first thing I
+[02:03] tried was this prompt. Build an amazing
+[02:06] AI profit boardroom dashboard with a
+[02:08] futuristic dark theme, smart AI tools,
+[02:11] interactive features, and stunning 3D
+[02:14] animations.
+[02:15] Here's how to judge what comes back and
+[02:17] why. Start with the layout. Can you tell
+[02:20] where to look first? A dark theme can
+[02:22] look cool, but small gray text on black
+[02:25] is hard to read.
+[02:26] Next, click everything. The prompt asks
+[02:29] for interactive features, so a button
+[02:31] that does nothing is a miss. Then look
+[02:33] at the smart AI tools. Are they really
+[02:36] working or are they only boxes with nice
+[02:38] labels?
+[02:39] A page can't think by itself unless it's
+[02:41] connected to a model. Last, watch the
+[02:44] 3D. It should add to the page, not slow
+[02:47] it down or cover the words. Why does
+[02:49] this matter?
+[02:50] Because words like amazing and stunning
+[02:53] are loose. The AI has to guess what you
+[02:55] mean. So your first build shows you its
+[02:58] taste. Your next prompt is where you get
+[03:00] specific.
+[03:01] Quick pause before I show you the next
+[03:03] part. We've got a 30-day roadmap inside
+[03:05] the AI Profit Boardroom to help you
+[03:07] learn tools like OpenCode one step at a
+[03:10] time. It's there so you're not guessing
+[03:12] what to learn next or jumping between
+[03:14] random videos and hoping it clicks.
+[03:17] There are four coaching calls every
+[03:18] week. So when your build breaks or your
+[03:21] screen goes blank, you can bring it to a
+[03:23] call and ask for help. You just heard
+[03:25] what the brain and the hands do. The
+[03:27] roadmap helps you put them to work. Link
+[03:29] in the description or go to
+[03:31] aiprofitboardroom.com.
+[03:33] And if you want to start with our free
+[03:35] community first, join the AI Success
+[03:37] Lab. It costs nothing to get in. Inside,
+[03:40] you'll find the video notes from this
+[03:42] episode, so you've got something to come
+[03:44] back to when you sit down to try this
+[03:45] yourself. You'll also find SOPs, which
+[03:48] are simple step-by-step guides and over

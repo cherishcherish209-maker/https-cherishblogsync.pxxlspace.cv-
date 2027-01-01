@@ -1,0 +1,100 @@
+[03:26] that's been deleted or for files inside
+[03:28] a sandbox, which is a walled off space
+[03:30] where an agent works. Your whole home
+[03:33] folder is never snapshotted either. So
+[03:35] keep your work in a proper project
+[03:37] folder. One more thing. The time you see
+[03:39] is when Hermes saved the snapshot. It's
+[03:42] not always the last time you edited the
+[03:43] file, so compare before you restore.
+[03:46] Think of this as a safety net. It's not
+[03:48] a full backup. Keep your normal backups.
+[03:51] And if you use Hermes in the terminal,
+[03:53] you've got this too. Start your session
+[03:55] with the checkpoints flag, then use the
+[03:57] rollback command to see your snapshots.
+[03:59] You can preview what changed and you can
+[04:01] restore just one
+[04:03] The release also makes approval cards
+[04:05] clearer. When Hermes wants to write to a
+[04:07] file that's protected, the card now
+[04:09] draws the change so you can see what
+[04:11] you're saying yes to.
+[04:13] Now let's talk about that group chat.
+[04:14] You may have Hermes on your laptop and
+[04:16] another one on a second computer. Now
+[04:19] you can put agents from your saved
+[04:20] machines into one group chat. The docs
+[04:23] say there's nothing to set up for it. No
+[04:25] key, no address, no tunnel. You open a
+[04:28] new group chat, pick your agents and
+[04:30] create it. Each agent still does its
+[04:32] work on its own machine. Only text gets
+[04:35] sent to agents on other computers.
+[04:37] One machine runs the chat and keeps the
+[04:39] record, and Hermes picks which one for
+[04:41] you. If one computer is asleep, the
+[04:43] others keep talking and that one answers
+[04:45] when it comes back. There's one known
+[04:48] bug. In the browser version, if you open
+[04:50] a chat from another machine in its own
+[04:52] window, it also connects back to the
+[04:54] first Hermes. The chat still works and a
+[04:57] fix is planned for the next release.
+[04:59] Next up, SSH machines. SSH is a safe way
+[05:03] to control another computer from yours.
+[05:05] You can give each saved machine a short
+[05:07] description of what it's for.
+[05:09] Then for the machines you've allowed,
+[05:10] Hermes can use that to choose where to
+[05:12] run a job. You might label one for
+[05:14] builds and another for tests. Now for
+[05:17] memory, because this one fixes an
+[05:19] annoying problem.
+[05:20] [gasps] Say you change something Hermes
+[05:22] has saved about you or your project, but
+[05:24] you've already got a chat open. With
+[05:26] this update, your next message carries a
+[05:28] short note to the model about what
+[05:30] changed, so the open chat can catch up
+[05:33] and you don't need to start over.
+[05:35] One exception. Chats running on the
+[05:37] Codex app server only pick it up in a
+[05:39] new session. You can also check memory
+[05:41] changes before they stick. There's now
+[05:43] one window in the desktop app that shows
+[05:45] the changes waiting for you. You read
+[05:47] them, then you approve or reject them.
+[05:49] To use it, you need memory write
+[05:51] approval turned on because it's off by
+[05:53] default. I'd turn that on. A wrong
+[05:55] memory can follow you into lots of
+[05:57] chats. It's much easier to stop it at
+[05:59] the door. There's also a smaller change
+[06:01] you'll notice right away. When you open
+[06:03] the desktop app, it can show your last
+[06:05] chat straight away, even while Hermes is
+[06:07] still starting up. You can read where
+[06:09] you left off. Sending just waits until
+[06:12] it's ready. Then there's the backup
+[06:14] model. If you use a News plan and hit
+[06:16] its usage limit, Hermes normally stops
+[06:18] that turn and lets you choose what to
+[06:20] do. Now you can opt in to have it switch
+[06:22] to a backup model you've set up. Once
+[06:24] your plan resets, it goes back to your
+[06:26] main one.
+[06:27] This is off unless you turn it on, so
+[06:29] nothing swaps without your say. The
+[06:31] release notes also mention speed
+[06:32] improvements for long chats, for
+[06:34] switching between chats, and for busy
+[06:36] gateways. So how do you get it? Run
+[06:39] Hermes update in your terminal or use
+[06:41] the updater inside the desktop app. If
+[06:43] you got it from the Microsoft Store,
+[06:45] update it there. If you run it in
+[06:47] Docker, pull the new image and recreate
+[06:49] the container. Then do this. Turn on
+[06:52] checkpoints. Pick a test file you don't
+[06:54] care about. Ask Hermes to rewrite it.

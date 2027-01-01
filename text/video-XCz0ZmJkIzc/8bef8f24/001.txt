@@ -1,0 +1,100 @@
+【来源：官方自动字幕（XCz0ZmJkIzc.en-orig.json3），第1次尝试成功】
+[00:00] Starnet plus Agent OS changes AI
+[00:03] forever. Can you launch a product that
+[00:05] isn't even real? No camera, no studio,
+[00:09] no designer, not one actor in sight.
+[00:12] Just one idea and a very odd office.
+[00:15] That office floats in space next [music]
+[00:17] to Agent OS. If your next launch is
+[00:20] stuck, look at this. Today, one made-up
+[00:23] gadget turns into six ads, three talking
+[00:26] videos, a seven-slide carousel, and a
+[00:29] launch page.
+[00:30] I'll show you the crew that made them,
+[00:31] what to say to them, and the one moment
+[00:33] where I told a worker, no. That part
+[00:36] matters more than you think. The tool is
+[00:38] called Starnet. It's open source and
+[00:41] runs on your own computer, on Windows or
+[00:44] Mac. You connect the AI you want using a
+[00:46] sign-in, an API key, or a local model.
+[00:49] An API key is a private password that
+[00:52] connects one app to another. Starnet
+[00:54] shows your AI workers as little pixel
+[00:56] people in a space station. A room is a
+[00:59] team. A hallway passes work between
+[01:01] teams, and the objects you place decide
+[01:03] what workers can use.
+[01:05] It's still early, so expect a few rough
+[01:07] edges. Now, Agent OS. It's one home base
+[01:11] where your agents, notes, and tools
+[01:13] share a dashboard. Starnet is available
+[01:16] inside Agent OS. You can use it there
+[01:18] too, and that's how we're using it
+[01:20] today. Finished work lands on a big
+[01:22] screen in Agent OS that I call the
+[01:24] campaign wall. You can filter it, open
+[01:27] any piece big enough to judge, and
+[01:29] nothing leaves that wall until you say
+[01:31] yes.
+[01:32] Here's how you start. You get an empty
+[01:34] station and one lead worker, and you
+[01:36] talk to the lead in plain English.
+[01:39] The lead can read a design guide, plan
+[01:41] the floor, place rooms and hallways, and
+[01:44] check how it all looks on screen. Before
+[01:46] it builds, you get a card that shows the
+[01:48] plan and waits for your answer. That
+[01:50] card comes up again and again. Starnet
+[01:53] asks, you answer, then it moves.
+[01:56] For me, it looked like this. My lead,
+[01:58] Nova, planned a launch station for
+[02:00] Beamlet, a cube I invented that turns
+[02:02] your wall into somewhere else. I pressed
+[02:05] approve once and the rooms dropped in.
+[02:07] Then she fixed two gaps and the design
+[02:10] score went from 70 to 82.
+[02:13] Why make it look like a game? In a
+[02:15] normal chat window, five AI workers look
+[02:18] like five piles of text. In a station,
+[02:20] one glance shows who's at a desk and
+[02:22] who's waiting on you.
+[02:24] Once your rooms are up, give each
+[02:25] specialist one job and one folder. Then
+[02:28] write one short page that every worker
+[02:31] reads. I call it the brand file. Put in
+[02:33] what the product is, what it looks like,
+[02:36] how your headlines sound, and the few
+[02:38] facts they're allowed to use. Add a list
+[02:40] called never. No made-up reviews, no
+[02:43] made-up numbers, no awards, and no
+[02:46] presenter posing as a customer. 10 lines
+[02:48] is plenty. Why one folder each? It keeps
+[02:51] the work separate so you can find it and
+[02:53] fix it fast. And why one shared page?
+[02:56] Every worker starts from the same facts,
+[02:58] so your ads, videos, and launch page
+[03:01] sound like one company. Quick pause
+[03:03] before I show you the next part. If you
+[03:05] want Agent OS running for your own work,
+[03:07] the full Agent OS zip file is inside the
+[03:10] AI Profit Boardroom, ready to install
+[03:12] with a complete 30-day roadmap to go
+[03:14] with it. You also get the campaign wall,
+[03:17] the Starnet crew, the skills, the
+[03:19] prompts, the automation template, and
+[03:21] the training. The roadmap helps you put
+[03:24] those pieces together. There are four
+[03:26] coaching calls every week, so if a room
+[03:28] won't build or a card confuses you,
+[03:30] bring it along and get unstuck. Link in
+[03:33] the description or go to
+[03:34] aiprofitboardroom.com.
+[03:37] And if you'd like a place to start
+[03:38] learning first, join the AI Success Lab.
+[03:41] It's our free community. You'll get all
+[03:43] the video notes from this episode so you
+[03:45] can follow along without rewinding.
+[03:47] You'll also find the full process, the
+[03:49] SOPs, which are simple step-by-step
+[03:51] guides, and over 100 AI use cases.

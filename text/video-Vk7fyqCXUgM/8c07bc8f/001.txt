@@ -1,0 +1,100 @@
+【来源：官方自动字幕（Vk7fyqCXUgM.en-orig.json3），第1次尝试成功】
+[00:00] This is ChatGPT.jarvis,
+[00:02] [music] and it already knows who needs
+[00:04] you this morning. Jarvis, what matters
+[00:07] today?
+[00:08] >> Noah first, before 10.
+[00:10] Review Felix and Priya next. Your
+[00:13] support chat is at one.
+[00:15] >> Every one of those pearls is moving
+[00:17] because it heard a question. Ask about
+[00:19] your leads and they turn into people.
+[00:22] Ask about your messages and they fold
+[00:24] into an envelope. Ask for a post and
+[00:26] they deal out five finished slides. And
+[00:29] it all lives in the ChatGPT account
+[00:31] you've already got.
+[00:33] So in this video, you'll get your own
+[00:35] Jarvis, one that sorts your morning,
+[00:37] picks who to answer first, writes the
+[00:39] replies, and then waits for your yes.
+[00:42] Stay with me for the part where a
+[00:44] stranger's email tries to take it over.
+[00:46] I put that email there on purpose, and
+[00:48] you'll see what Jarvis did with it. By
+[00:50] the end, you'll know what runs inside
+[00:53] dots, what runs beside it, and the exact
+[00:55] words to set yours up. Let's get into
+[00:57] it. So, can you really build Jarvis
+[01:01] inside ChatGPT dots? Yes, and it comes
+[01:04] in two halves. The first half is the
+[01:07] dot. A dot is an agent that lives in
+[01:10] ChatGPT. OpenAI launched them at the end
+[01:13] of September. You give it a name, a
+[01:15] look, and a job. It remembers how you
+[01:18] like things done. It can use the apps
+[01:20] you connect. It can work on a schedule
+[01:22] while you're doing something else, and
+[01:24] you can ring it up and talk to it. So
+[01:26] the dot is the brain, the memory, and
+[01:29] the phone.
+[01:30] The second half is what you're looking
+[01:32] at. I call it Jarvis HQ. A dot talks to
+[01:35] you in a chat, so there's nowhere in
+[01:38] there to put a glowing orb and a
+[01:39] dashboard.
+[01:40] That's the bit you have to build, and
+[01:42] ChatGPT will host it for you. It's
+[01:45] called a ChatGPT site. It's a private
+[01:48] page with its own little database, and
+[01:50] it sits in the same account.
+[01:52] So the dot does the thinking. HQ is
+[01:55] where you see it. Two halves, one
+[01:57] Jarvis. Now, let me show you around. In
+[02:00] the middle, you've got the orb, 7,000
+[02:04] pearls. When it's listening, blue
+[02:06] ripples run across it. When it's
+[02:08] thinking, it pulls apart into rings.
+[02:11] When it speaks, it swells with every
+[02:14] word. And when you approve something, it
+[02:16] turns into a big green tick. Around it,
+[02:19] there are five jobs: morning brief,
+[02:22] leads, follow-ups, content, and your
+[02:24] week.
+[02:25] You can tap one, you can type, or you
+[02:28] can press the microphone and just ask.
+[02:30] The business on the board is called
+[02:32] Tidebook. I made it up. It's a booking
+[02:34] app for coaches, and every person you'll
+[02:37] meet today is made up too.
+[02:38] That way, nobody's real inbox ends up on
+[02:41] your screen. But the work is real. I
+[02:44] gave ChatGPT a messy inbox and a page of
+[02:47] rough notes, and everything on this
+[02:49] board came back from it.
+[02:51] Before we go through all five jobs, if
+[02:53] you want this in your own account, come
+[02:55] and join us inside the AI Profit
+[02:57] boardroom. You get the whole
+[02:59] ChatGPT.Jarvis
+[03:00] system, the HQ dashboard, the
+[03:02] instructions, the prompts for all five
+[03:05] agents, the skills, the automation
+[03:07] template, the training, and a 30-day
+[03:10] roadmap. So your morning starts sorted
+[03:12] and nobody who wanted to buy from you
+[03:14] gets forgotten. You also get coaching
+[03:17] calls, daily tutorials, and more than
+[03:19] 3,900 members who've got your back.
+[03:22] And if you'd like to make videos like
+[03:24] this one, that system's in there too.
+[03:26] Search for .Jarvis 1229. The link is in
+[03:29] the comments and description or go to
+[03:31] aiprofitboardroom.com.
+[03:34] Okay, job one, your morning. Here's what
+[03:37] I gave it. 12 messages. Some are people
+[03:40] who want to buy. One wants to know about
+[03:42] gift cards. One can't change a profile
+[03:45] photo.
+[03:45] And here are my notes from the night
+[03:47] before. Half sentences, no order at all.

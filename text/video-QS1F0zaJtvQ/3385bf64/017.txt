@@ -1,0 +1,100 @@
+So what can Google Flow actually do?
+[28:40] 当然是 Vibe Coding 视频
+Vibe Coding videos, of course
+[28:41] 或说 Vibe 视频吧
+Or "Vibe Video," let's call it
+[28:43] 自然语言出视频，就是这么屌
+Videos from natural language—it's that good
+[28:45] 不是那种写一段咒语去抽盲盒不是的
+Not some prompt-and-pray slot machine
+[28:48] Google Flow是一整套在浏览器里面跑的
+Google Flow is a full browser-based
+[28:51] 自然语言的视频工作室
+natural-language video studio
+[28:53] 比如像我这里
+For example, right here,
+[28:54] 昨天做了一个阴阳五行的视频
+I made a Yin-Yang & Five Elements video
+[28:56] 用来科普一下我们中国玄学的
+to explain Chinese metaphysics
+[28:59] 其实就非常简单，一开始就一句话
+Super simple—I started with just one line,
+[29:02] 让它做一个玄学的科普
+asking for a metaphysics explainer
+[29:03] 然后风格要搭配
+with a matching visual style
+[29:05] 然后它就会生成一个完整的方案
+Then it builds out a complete plan
+[29:08] 这个时候不用着急生成视频
+No rush to render the video yet
+[29:10] 就可以先参考图
+You can generate reference images first
+[29:13] 有了参考图之后，我觉得整体还可以
+Once those are ready and look solid overall,
+[29:16] 这种风格我觉得还可以
+and the style feels right to me,
+[29:18] 就可以让它去生成视频
+I tell it to generate the video
+[29:21] 生成视频之后，它就是一个相对完整的
+And out comes a pretty complete piece:
+[29:24] 中国玄学，是古人观照天地的哲学模型
+Chinese metaphysics: an ancient cosmic model
+[29:27] 万象之始，分出阴阳
+At the dawn of all things, Yin and Yang divide
+[29:30] 昼夜更迭，寒暑往来
+Day turns to night, cold yields to warmth
+[29:34] 孤阴不生，独阳不长
+Neither Yin nor Yang can thrive alone
+[29:36] 阴阳演化出五行
+From Yin and Yang emerge the Five Elements
+[29:40] 木生火火生土
+Wood feeds Fire, and Fire creates Earth
+[29:42] 由萌发归于厚载
+From sprouting life to sustaining ground
+[29:45] 土生金，金生水，水再润木
+Earth bears Metal; Metal, Water; Water, Wood
+[29:49] 相生不息
+An endless cycle of generation
+[29:52] 有生必有克
+Where there is creation, there is restraint
+[29:54] 水火金木土相互制约
+The Five Elements hold mutual restraint
+[29:57] 克并非毁灭，而是维持秩序的节制
+Not destruction, but discipline keeping order
+[30:02] 生克制化，动态平衡
+Creation and restraint in dynamic balance
+[30:05] 这便是东方玄学的智慧
+Such is the wisdom of Eastern metaphysics
+[30:10] 非常简单的几句话就能够生成
+Generated from just a few simple sentences
+[30:13] 实际上我们可以发现，你看这里对不对
+And look closely here—you'll notice
+[30:17] 这其实是一个网页版的
+this is basically a web-based version
+[30:19] 类似于剪映的东西
+of something like CapCut
+[30:22] 样式图片，然后视频
+Style images, video clips,
+[30:25] 语音角色等等等等，虚拟形象
+voices, characters, avatars, and more,
+[30:28] 还有上传的内容
+plus all your uploaded files
+[30:29] 它实际上是一个素材库
+It acts as a unified asset library
+[30:30] 在输入框里直接打 @
+Just type @ right in the prompt box
+[30:32] 就能调用项目里面的素材
+to pull in any asset from your project
+[30:33] 跨镜头的风格，或者是主体
+Your style and subjects stay locked
+[30:35] 都能够锁住
+consistently across every shot
+[30:36] 而且呢生成视频时候
+Plus, when generating a video,
+[30:38] 连语音原生的音效和对白
+it generates native sound effects and dialogue
+[30:39] 都可以一起出，不用再到处去找音效包
+all at once—no hunting for SFX packs
+[30:43] 第二呢它是支持用自然语言，去改视频
+Second, you can use natural language
+[30:46] 修改

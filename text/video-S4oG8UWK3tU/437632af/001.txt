@@ -1,0 +1,100 @@
+【来源：官方自动字幕（S4oG8UWK3tU.en-orig.json3），第1次尝试成功】
+[00:00] New Perplexity update is wild, and once
+[00:03] you see what it's actually doing, you'll
+[00:05] understand why. Here's the proof. Two
+[00:08] engineers at Perplexity used hundreds of
+[00:11] AI agents over two months to rebuild a
+[00:14] core piece of their own system.
+[00:17] It's called CobbleDB. It's the part that
+[00:20] pulls web pages up fast. Before, it took
+[00:23] 31.4 milliseconds to grab a batch of
+[00:26] pages.
+[00:27] After, it took 5.6 milliseconds. That's
+[00:31] about an 82% drop. Not a demo, not a
+[00:35] slide in a pitch deck, their own
+[00:37] production system running faster, built
+[00:39] by AI agents working together.
+[00:42] Let that sit for a second. Two people,
+[00:45] hundreds of agents, two months, and the
+[00:48] thing they shipped is faster than what
+[00:50] came before it by a huge margin.
+[00:53] A year ago, this wasn't how it worked.
+[00:55] You picked one AI coding tool. You stuck
+[00:58] with it for the whole project. If you
+[01:01] wanted a second opinion, you had to open
+[01:03] a different app, start a new chat, and
+[01:06] explain your whole project all over
+[01:08] again from scratch.
+[01:10] That took time. That broke your flow.
+[01:12] That's just how it was. Now, Perplexity
+[01:15] is doing something different. They built
+[01:17] one shared space where several AI models
+[01:20] can work on the same project at the same
+[01:22] time.
+[01:23] They call it code mode. Think of it like
+[01:26] a relay race, but every runner can see
+[01:28] the entire race so far. One model builds
+[01:31] something. You hand it off to another
+[01:33] model.
+[01:34] That second model already knows what
+[01:36] happened. It doesn't ask you to explain
+[01:38] it again. It just picks up where the
+[01:40] last one left off. Here's why that
+[01:43] matters.
+[01:44] Say one AI model writes a new feature
+[01:47] for you. Then you switch to a different
+[01:49] model and ask it to fix a bug in that
+[01:51] same feature. In the old way, you'd be
+[01:54] starting over, re-explaining the whole
+[01:56] project, re-uploading files,
+[01:59] re-describing what you want. With code
+[02:01] mode, you don't do any of that. The
+[02:04] project stays open. The history stays
+[02:06] there. You just switch who's working on
+[02:09] it.
+[02:09] Now, here's the part I think is the most
+[02:11] interesting. You can have one AI model
+[02:14] write the code and a completely
+[02:16] different AI model check it. Not the
+[02:19] same model checking its own work, a
+[02:21] different one with a different way of
+[02:23] thinking, looking for mistakes the first
+[02:25] one might have missed.
+[02:27] And you're not stuck at two. You can
+[02:29] bring in a third model to look for a
+[02:31] totally different kind of problem. One
+[02:34] writes it. One checks it for security
+[02:36] holes.
+[02:37] One checks it for bugs that only show up
+[02:40] once real people start using it. Picture
+[02:42] three separate advisers looking over the
+[02:45] same piece of work before it goes out
+[02:47] the door. That's what this is. Instead
+[02:49] of trusting one opinion, you get three,
+[02:52] and you get [gasps] to see all three
+[02:54] before anything goes live. Quick pause
+[02:57] before I show you the rest of this,
+[02:58] because this part matters.
+[03:00] We built a full 30-day multi-model AI
+[03:03] roadmap inside the AI Profit Boardroom.
+[03:06] Day one is setting up a shared workspace
+[03:09] like this for your own business tasks.
+[03:11] Day two is handing your first draft to
+[03:14] one AI and a review pass to a second.
+[03:17] Day three is building your own
+[03:19] three-step check system, just like what
+[03:22] Perplexity just launched. We've got four
+[03:24] coaching calls every week, and members
+[03:26] are already running this exact stack for
+[03:29] their own projects right now. Link in
+[03:31] the description or go to
+[03:33] aiprofitboardroom.com.
+[03:35] And if you want the full breakdown of
+[03:37] this multi-model setup, the exact
+[03:39] prompts, and the step-by-step process
+[03:41] for turning something like code mode
+[03:43] into a real workflow, that's all inside
+[03:46] the AI Success Lab. It's our free
+[03:48] community. You'll get the notes from
+[03:50] this exact video, plus over 100 other AI
+[03:54] use cases broken down the same way.
