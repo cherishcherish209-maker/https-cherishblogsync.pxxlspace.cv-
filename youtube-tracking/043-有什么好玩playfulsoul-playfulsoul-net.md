@@ -1,11 +1,11 @@
 # 有什么好玩playfulsoul（@playfulsoul-net）
 
 - 原链接：https://www.youtube.com/@playfulsoul-net
-- 时间：2026-12-26
+- 时间：2026-12-30
 - 分类：追踪频道
 - 板块：YouTuber 追踪
 
 ## 概括
 
-空间内已导入 21 条视频，最新视频 2026-12-26。
+空间内已导入 23 条视频，最新视频 2026-12-30。
 

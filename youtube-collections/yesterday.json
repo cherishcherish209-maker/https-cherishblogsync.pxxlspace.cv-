@@ -1,11 +1,11 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-31",
  "timezone": "Asia/Shanghai",
- "sourceCapturedAt": "2026-12-28T09:33:25+08:00",
- "generatedAt": "2026-12-28T09:33:30.884150+08:00",
- "previousAvailableDate": "2026-12-26",
- "previousAvailableCount": 4,
- "total": 7,
+ "sourceCapturedAt": "2027-01-01T11:23:52.524814+08:00",
+ "generatedAt": "2027-01-01T11:23:52.524814+08:00",
+ "previousAvailableDate": "2026-12-30",
+ "previousAvailableCount": 17,
+ "total": 0,
  "categoryCounts": [
   0,
   0,
@@ -14,71 +14,7 @@
   0,
   0,
   0,
-  7
+  0
  ],
- "items": [
-  {
-   "collectionId": 406,
-   "title": "🔥 2026最新TikTok起号教程！从手机刷机到静态IP配置，保姆级演示！小白也能养出“天选号”！(附独家工具推荐)",
-   "collectedAt": "2026-12-27T04:57:44.184Z",
-   "category": null,
-   "channelName": "站长三月",
-   "page": "youtube-collections/collection-406.html",
-   "md": "youtube-collections/collection-406.md"
-  },
-  {
-   "collectionId": 405,
-   "title": "荳荳要「這樣揉」？1G竟超有感覺！讓女生更快高潮a訣竅就在這！ 性致聊研究室 20231222 #1G老濕 #卡卡老師  @1g317",
-   "collectedAt": "2026-12-27T04:52:01.001Z",
-   "category": null,
-   "channelName": "性致聊研究室",
-   "page": "youtube-collections/collection-405.html",
-   "md": "youtube-collections/collection-405.md"
-  },
-  {
-   "collectionId": 404,
-   "title": "打造自动收入，保姆级拆解闲鱼虚拟资料项目玩法第一课",
-   "collectedAt": "2026-12-27T04:23:41.794Z",
-   "category": null,
-   "channelName": "可行的复利之路",
-   "page": "youtube-collections/collection-404.html",
-   "md": "youtube-collections/collection-404.md"
-  },
-  {
-   "collectionId": 403,
-   "title": "不到1小时！我把中国谷歌号硬改成美区：免扫码用Antigravity，直通谷歌AI Pro！",
-   "collectedAt": "2026-12-27T02:52:17.111Z",
-   "category": null,
-   "channelName": "萌祥种树",
-   "page": "youtube-collections/001-不到1小时-我把中国谷歌号硬改成美区-免扫码用Antigravity-直通谷歌AI-Pro.html",
-   "md": "youtube-collections/001-不到1小时-我把中国谷歌号硬改成美区-免扫码用Antigravity-直通谷歌AI-Pro.md"
-  },
-  {
-   "collectionId": 402,
-   "title": "MUSE + 10 万次Keenable 搜索 api，进阶版教程",
-   "collectedAt": "2026-12-27T02:43:05.401Z",
-   "category": null,
-   "channelName": "三少科技",
-   "page": "youtube-collections/002-MUSE-10-万次Keenable-搜索-api-进阶版教程.html",
-   "md": "youtube-collections/002-MUSE-10-万次Keenable-搜索-api-进阶版教程.md"
-  },
-  {
-   "collectionId": 401,
-   "title": "抖音小站，注册+游戏制作+上架，完整教程",
-   "collectedAt": "2026-12-27T02:35:53.102Z",
-   "category": null,
-   "channelName": "三少科技",
-   "page": "youtube-collections/003-抖音小站-注册-游戏制作-上架-完整教程.html",
-   "md": "youtube-collections/003-抖音小站-注册-游戏制作-上架-完整教程.md"
-  },
-  {
-   "collectionId": 400,
-   "title": "不要错过！免费领3台服务器共1.5GB内存，Botkeep圣诞活动赶快领取！",
-   "collectedAt": "2026-12-27T02:34:08.321Z",
-   "category": null,
-   "channelName": "科技自习室",
-   "page": "youtube-collections/004-不要错过-免费领3台服务器共1-5GB内存-Botkeep圣诞活动赶快领取.html",
-   "md": "youtube-collections/004-不要错过-免费领3台服务器共1-5GB内存-Botkeep圣诞活动赶快领取.md"
-  }
- ]
+ "items": []
 }
