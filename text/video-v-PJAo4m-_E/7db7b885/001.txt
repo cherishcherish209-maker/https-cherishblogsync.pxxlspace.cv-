@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 08:18:24 CST｜转写成功 2027-01-01 08:22:17 CST】
+【来源：官方自动字幕（v-PJAo4m-_E.en-orig.json3），第1次尝试成功】
+[00:00] Google Anti-Gravity's swarm mode is
+[00:02] insane. Nine AI agents, one prompt. I
+[00:06] gave one prompt to a beehive. Not real
+[00:08] bees, nine AI agents. Some of them built
+[00:11] my app.
+[00:12] Some of them said, nope, fix it. And you
+[00:14] can run this from inside Agent OS.
+[00:17] Today, you'll see three systems I had
+[00:19] the agents build. On one of them, the
+[00:22] checkers sent work back.
+[00:23] I'll show you what they caught and what
+[00:25] to put in your prompt so they check
+[00:27] properly. The tool is Google
+[00:28] Anti-Gravity's new swarm mode. It's
+[00:31] available inside Agent OS, and that's
+[00:33] what I'm using in this video.
+[00:35] Anti-Gravity is Google's platform where
+[00:37] AI agents build software for you. On
+[00:40] November 10th, Google added two things
+[00:42] to it. The first is Gemini 4 Carbon.
+[00:45] Google calls it their strongest model.
+[00:47] It's built for long, hard jobs like big
+[00:50] software builds. At launch, Google said
+[00:52] it ranked number one on a coding test
+[00:55] called Cursorbench 4.0.
+[00:57] The second thing is a command called
+[01:00] /swarm. It's still in preview, so expect
+[01:02] some rough edges. Before this, you might
+[01:04] have had one agent grinding through your
+[01:06] whole project. Now, you can have a team.
+[01:09] So, how does that team work? You type
+[01:12] /swarm, then your task. The chat you're
+[01:14] in becomes the coordinator. Think of it
+[01:16] like a site manager. It doesn't lay the
+[01:18] bricks. It splits the job into pieces
+[01:21] that don't bump into each other. Then it
+[01:23] brings in workers. Each worker gets a
+[01:25] short brief. What you own, what you must
+[01:28] not touch, what done looks like. When
+[01:31] workers need to edit at the same time,
+[01:32] the coordinator can give them their own
+[01:34] copies of the project. Next come the
+[01:37] verifiers. These are the inspectors.
+[01:39] They review the changes, run tests, and
+[01:42] send problems back to the worker who
+[01:43] wrote the code.
+[01:45] Everyone talks on one shared board, so
+[01:48] you can read the whole conversation. A
+[01:50] waiting agent sleeps and uses no tokens.
+[01:53] Tokens are the little chunks of text an
+[01:55] AI reads and writes.
+[01:57] In the app, you get a side panel with
+[01:59] three tabs. Board is the live feed.
+[02:01] Members shows every agent. Graph shows
+[02:04] who called on who, and you can replay
+[02:06] it. I wanted to see the swarm, not just
+[02:09] read about it. So I built something I
+[02:11] call the hive. It's a 3D honeycomb that
+[02:14] replays each real swarm run. Every bee
+[02:17] is a real agent. Every cell is real
+[02:19] code.
+[02:20] Why does that matter? Because with a
+[02:22] team of agents, the hard part is knowing
+[02:24] what's going on. Who's building? Who's
+[02:27] checking? What's finished? The board
+[02:29] tells you in words. The hive shows you
+[02:31] the same story in pictures. The most
+[02:34] important thing I did happened before
+[02:36] any bee moved. I chose jobs that split
+[02:38] cleanly. Each one had four parts, and
+[02:41] each part got its own owner. Then I told
+[02:44] the verifiers what would count as a
+[02:46] fail. That's the difference between
+[02:47] please check this and a real inspection.
+[02:50] Each job got one prompt. Each prompt
+[02:53] started with slash swarm.
+[02:55] Here's what came out. First up, the
+[02:57] client system. I asked for a client
+[02:59] system for a web design agency with
+[03:01] leads, follow-ups, bookings, and reviews
+[03:04] joined by one shared layout. In about 24
+[03:07] minutes, I had 11 files, including a
+[03:10] drag and drop pipeline and follow-ups
+[03:12] with the message already drafted. Quick
+[03:14] pause before I show you the next part.
+[03:16] If you want to learn this properly, come
+[03:18] into the AI Profit Boardroom. The full
+[03:20] agent OS zip file is in there, ready to
+[03:23] install with a complete 30-day roadmap
+[03:25] to go with it. The roadmap gives you an
+[03:27] order to follow, so you're not guessing
+[03:29] what to learn next.
+[03:31] You'll also find the swarm prompts from
+[03:32] this video, the hive itself, and the
+[03:35] setup guide. There are four coaching
+[03:37] calls every week, so if your swarm
+[03:39] stalls or you're not sure how to split
+[03:41] your task, you can bring it to a call.

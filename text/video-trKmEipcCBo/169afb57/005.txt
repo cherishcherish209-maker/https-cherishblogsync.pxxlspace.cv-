@@ -1,0 +1,100 @@
+[15:27] once in March. You know when somebody
+[15:29] remembers a small detail about you?
+[15:32] Clients notice that. And here we are,
+[15:34] the top floor, the control room. You've
+[15:37] met a lot of bots. If they all messaged
+[15:40] you separately, you'd turn them off by
+[15:41] Thursday.
+[15:42] So on this floor, they report to one
+[15:45] place. This is Halo. It holds a staff
+[15:48] meeting every morning before you're up.
+[15:50] Each bot says what it did and what it
+[15:52] needs. Then Halo hands you a short list
+[15:55] and you tap yes or no. Forecast lives
+[15:58] above a city at night. When something
+[16:00] needs you, a storm gathers over that
+[16:02] part of town.
+[16:04] Abyss Lab puts your bots in glowing
+[16:06] domes at the bottom of the sea. It could
+[16:08] have been a table, but nobody opens a
+[16:10] table because they want to look at it.
+[16:12] Star map is everything your bots know
+[16:15] drawn as stars. Click one and the notes
+[16:18] to it light up. Memory Metro does the
+[16:21] same as an underground map. You type a
+[16:23] question, and it takes you to the
+[16:24] station where the answer is.
+[16:26] AI boardroom gives you five advisers, a
+[16:29] chief, a customer, a numbers person, a
+[16:32] marketer, and a skeptic. You bring the
+[16:34] decision, they argue, and they vote.
+[16:37] Mayor runs a little town at dusk and
+[16:39] gives you the morning news from the town
+[16:41] hall. Team Doctor checks which bots are
+[16:44] poorly, and Watchtower keeps an eye out
+[16:46] all night.
+[16:47] That's the top of the tower. 100
+[16:49] Grokbots and one person in charge of
+[16:52] them. So, how do you make one? It's less
+[16:54] work than you think because you make it
+[16:57] by asking.
+[16:58] Open Grokbot, make a new bot, and give
+[17:01] it a name. Then send it this message.
+[17:04] You are my morning news desk. Every
+[17:06] weekday at 7:00, read my orders, my
+[17:09] inbox, and my calendar.
+[17:11] Write me five short lines. Start with
+[17:13] the one thing that needs me. If you
+[17:15] don't know something, say so. Never send
+[17:18] anything without my yes. That's it.
+[17:21] That's a bot. Look at what's in there.
+[17:23] It has one job. It has a time. It knows
+[17:26] what to read. It knows how long the
+[17:28] answer should be. It's allowed to say it
+[17:30] doesn't know, and it has a gate.
+[17:33] The best of the 100 Grokbots in this
+[17:35] tower all come back to those six things.
+[17:38] Then, when that works, you add the fun.
+[17:40] Ask it for a full screen scene that
+[17:42] moves. Tell it to show each client as a
+[17:45] balloon or each order as a wave. Or take
+[17:48] the report it writes and give it to
+[17:50] Gran. The old way was to open nine tabs,
+[17:53] read all of it, work out what matters,
+[17:55] and then try to remember it at lunch.
+[17:57] And if you were busy, you skipped it,
+[17:59] which is how the late parcel becomes the
+[18:01] angry email. The new way is that
+[18:04] something has already read it. You get
+[18:06] five lines or a TV show or a man
+[18:09] shouting, and you decide. Now, you might
+[18:12] have a few questions. You might be
+[18:14] thinking, do I really need a hundred?
+[18:16] No, nobody does. You need one and then
+[18:20] maybe three. Think of the tower as a
+[18:22] shop window, not a to-do list. You might
+[18:25] be thinking, isn't this a bit daft? A
+[18:28] dog with three heads reading my email?
+[18:30] It is daft, but think about the reports
+[18:33] you've set up before, the sensible ones.
+[18:35] How long did you keep reading them? You
+[18:37] look at things you enjoy looking at. You
+[18:40] might be thinking, what if it sends
+[18:42] something wrong?
+[18:43] That's what the gate is for. These bots
+[18:45] write drafts. They wait for you. And
+[18:48] when you start, keep it that way for a
+[18:50] few weeks until you trust the drafts.
+[18:53] And the last one, I'm not technical.
+[18:55] That's fine because there's nothing to
+[18:57] be technical about. If you can write a
+[18:59] message to a new starter on their first
+[19:01] day telling them what the job is and
+[19:03] what good looks like, then you can make
+[19:06] a Grokbot. Here's what I'd do this week.
+[19:08] Step one, write down the job you put off
+[19:11] the most. Not the biggest one, the one
+[19:14] you keep moving to tomorrow. Step two,
+[19:17] go up the tower and find the bot that's
+[19:19] closest to it. If it's chasing people,
+[19:21] that's Sarge or Gone Quiet. If it's

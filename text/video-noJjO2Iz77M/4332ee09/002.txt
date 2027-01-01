@@ -1,0 +1,100 @@
+[03:07] downloading, verify the checksum against
+[03:09] the one published officially before
+[03:11] installing. We have already verified
+[03:12] ours, and it matches perfectly. The
+[03:14] installation process is straightforward
+[03:16] ; just keep clicking "Next." We’re
+[03:17] testing in a virtual machine, so the
+[03:19] first launch was a bit slow, taking
+[03:20] about 40 seconds. Once inside, the
+[03:21] interface is in Chinese, and it’s ready
+[03:23] to use immediately without needing to
+[03:25] register an account. The list in the
+[03:26] center displays all your browser windows
+[03:28] . Let’s create two new windows right now
+[03:30] to compare them. We’ll name the first
+[03:32] one "demoA," set the system to Windows,
+[03:34] select an Intel graphics card, and
+[03:35] customize the language and time zone
+[03:37] before saving. For the second one, "
+[03:38] demoB," we’ll intentionally create a big
+[03:40] difference by setting the system to
+[03:42] macOS and the graphics card to an Apple
+[03:43] M1 Pro. We’ll check later to see how
+[03:45] convincing the spoofing is. Now, just
+[03:47] treat A as your work account and B as
+[03:48] your personal account. For our first
+[03:50] test, we’ll look at the most common
+[03:52] concern: do account sessions bleed into
+[03:53] each other? With A on the left and B on
+[03:55] the right, we open the same test website
+[03:57] simultaneously. Neither is logged in at
+[03:58] first; I’ll sign in on A, then switch to
+[04:00] B and refresh repeatedly—it remains
+[04:02] logged out, showing no session bleed
+[04:04] between them. From now on, you can just
+[04:06] keep your work and personal accounts
+[04:07] side-by-side without having to switch
+[04:09] back and forth. For the second test,
+[04:11] let’s see if their digital identities
+[04:12] are truly separated. Using the same test
+[04:14] site, we’ll run A and B at the same time
+[04:16] . You can see the identification codes
+[04:18] for both sides are now different. Next,
+[04:20] I closed the windows and reopened them,
+[04:22] testing three times in a row, and each
+[04:24] window's ID remained fixed to its own
+[04:26] value. This is critical; if it
+[04:27] randomized every time you opened it, it
+[04:29] would look like the same account using a
+[04:30] new computer every day, which is even
+[04:32] more suspicious. Does this look like a
+[04:34] sure bet so far? Not so fast; scroll
+[04:36] down, and we hit our first pitfall. Look
+[04:38] closely at the image and audio columns;
+[04:40] A and B are actually identical. They are
+[04:42] even exactly the same as that original,
+[04:43] standard Edge browser. I looked into it
+[04:45] and found this isn't a bug. In the
+[04:47] window's fingerprint settings, there are
+[04:48] two switches: one for canvas noise and
+[04:50] one for audio noise. They are turned off
+[04:52] by default. The developer's reasoning is
+[04:54] that some detection sites specifically
+[04:55] look for this noise, so turning it on
+[04:57] might seem deliberate, leaving the
+[04:59] choice to the user. To see the effect,
+[05:00] we created two more windows and turned
+[05:02] both switches on; testing again, the
+[05:04] image and audio were now distinct. So,
+[05:06] what exactly did it change? Putting the
+[05:08] images rendered by both windows
+[05:10] side-by-side, the naked eye can't see
+[05:11] any difference. Only by highlighting the
+[05:13] discrepancies in orange can you see it
+[05:15] clearly. It just made very restrained,
+[05:16] minor adjustments to a few hundred
+[05:18] pixels at the edges of the text. So,
+[05:19] after installing, remember to check
+[05:21] these two switches in the settings;
+[05:22] don't assume everything is perfect just
+[05:24] because you created a new window. At
+[05:26] this point, friends who know a bit of
+[05:27] front-end might ask: can't I just write
+[05:29] a script myself to change these
+[05:30] parameters? We actually wrote a script
+[05:32] to compare, using common methods to
+[05:34] change the CPU core count from two to
+[05:36] six, but as soon as the test page
+[05:38] checked in the background thread, it was
+[05:40] immediately exposed. It honestly
+[05:42] answered "two cores." We prepared eight
+[05:45] checks specifically to see if the
+[05:46] various responses were consistent. This
+[05:48] script only passed three. The most
+[05:50] technical part of Mosk is that it
+[05:52] directly modifies the Chromium C ++
+[05:54] source code, effectively unifying the
+[05:56] answers from the browser's roots. No
+[05:58] matter how the webpage asks, it always
+[06:00] gets the same consistent story. For the

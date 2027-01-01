@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 08:09:14 CST｜转写成功 2027-01-01 08:12:14 CST】
+【来源：官方字幕(transcript-api)（transcript-api），第1次尝试成功】
+[00:01] It is currently 10:17 PM on December
+[00:04] 31st.
+[00:05] As this is the final day of 2026, I
+[00:08] wanted to record a podcast episode about
+[00:10] my reflections.
+[00:13] It’s an impulsive decision; I haven't
+[00:15] done any planning or scripting, as I
+[00:17] wanted to challenge my ability to speak
+[00:19] off the cuff.
+[00:21] With only about an hour and a half left
+[00:23] until midnight, what is it that I want
+[00:25] to talk about?
+[00:28] First, let's talk about this channel.
+[00:33] It’s been exactly one year, and I’ve
+[00:36] reached over 9,000 subscribers, which I
+[00:38] find quite satisfying for my first
+[00:40] channel.
+[00:43] During the process, I actually
+[00:45] encountered quite a few problems along
+[00:47] the way.
+[00:51] As long-time viewers probably know, my
+[00:53] initial thumbnails and titles were done
+[00:56] very poorly, mostly using AI, which
+[00:58] often resulted in strange outcomes.
+[01:05] The phrasing and the tone were just very
+[01:07] off-putting.
+[01:10] Later on, my first video to go viral was
+[01:12] the one about quantitative trading.
+[01:17] I never expected that simply sharing my
+[01:19] insights from my trading journey and
+[01:21] building quantitative systems would
+[01:23] receive so much recognition.
+[01:26] Of course, looking back at that first
+[01:28] quantitative trading video now, there
+[01:30] are still many issues with it. For one,
+[01:32] it really only works well in range-bound
+[01:34] markets; it’s not suitable at all when
+[01:37] the market experiences a surge or a
+[01:39] sharp, one-sided crash.
+[01:45] So, over the past few months, I’ve been
+[01:47] using AI to explore the boundaries of
+[01:49] quantitative trading, and only recently
+[01:52] have I gained a higher-level
+[01:54] understanding of what "quant" really
+[01:56] means.
+[02:01] While I could make money before, there
+[02:03] was an element of luck involved, as well
+[02:05] as a boost from AI capabilities.
+[02:08] But now, I believe that even without AI
+[02:10] tools, the quantitative system I wrote
+[02:13] myself can consistently help me make
+[02:15] money.
+[02:17] That covers the quantitative system side
+[02:19] of things.
+[02:20] Then there is the use of AI.
+[02:23] I am a very heavy user of AI tools in my
+[02:25] daily life.
+[02:27] Especially with agents—not just for
+[02:30] coding, but also for managing my company
+[02:32] , my personal life, myself, and even my
+[02:35] interpersonal relationships and emotions
+[02:38] ; I use AI to assist with every aspect.
+[02:43] Actually, AI is very effective for
+[02:45] managing one’s personal life and
+[02:47] day-to-day relationships.
+[02:50] It doesn't just solve professional
+[02:51] problems; it can handle many qualitative
+[02:54] issues that require a bit more wisdom.
+[02:59] We are approaching the New Year very
+[03:01] soon.
+[03:03] I’d like to wish all my viewers a Happy
+[03:05] New Year in advance.
+[03:10] Well, maybe not "in advance," since I’m
+[03:12] definitely timing this to post right at
+[03:14] midnight.
+[03:16] Anyway, Happy New Year to you all, and
+[03:18] wishing you the best of luck in the year
+[03:20] ahead.
+[03:25] I personally really enjoy reflecting on
+[03:27] life’s principles, and you should know
+[03:30] that I’m the type of person who is
+[03:32] always searching for the one true
+[03:33] solution—whether it’s for formulas,
+[03:36] parameters, technical indicators, or
+[03:38] trading strategies.
+[03:42] I don’t really like having too many
+[03:44] options, or exploring a scattered range
+[03:47] of possibilities.
+[03:48] I am someone who prefers taking the
+[03:51] proper path; for example, if I am in a
+[03:53] huge hurry to get home, say, back to my
+[03:56] hometown.
+[03:58] No matter how urgent it is, I will never
+[04:01] take a shortcut. The more urgent I am,
+[04:03] the more I’ll stick to the highway; even
+[04:05] if I have to speed, I’d rather take that
+[04:07] main road. I will always seek out that
+[04:10] one singular choice.

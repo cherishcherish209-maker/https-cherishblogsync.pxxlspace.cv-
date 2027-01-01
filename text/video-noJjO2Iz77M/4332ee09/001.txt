@@ -1,0 +1,100 @@
+【转写开始 2027-01-01 09:54:26 CST｜转写成功 2027-01-01 09:58:25 CST】
+【来源：官方字幕(transcript-api)（transcript-api），第1次尝试成功】
+[00:00] Hello everyone, and welcome to Sanshao
+[00:01] Technology. Today, I'll be testing a
+[00:03] rapidly growing open-source anti-detect
+[00:05] browser called MoreLogin. The 1.0
+[00:07] official version has only been out for
+[00:09] three weeks, but it gained over 2,000
+[00:11] stars just this past week, reaching
+[00:12] 3,000 in total. Honestly, I've seen free
+[00:14] , open-source anti-detect browsers
+[00:16] before, but getting this many stars is
+[00:18] truly rare. If you manage multiple
+[00:20] accounts—like work accounts, personal
+[00:23] accounts, or client storefronts—you know
+[00:25] how tiring it is to constantly log out
+[00:27] and log back in every day. If you look
+[00:29] for existing anti-detect browsers, some
+[00:31] free versions only give you two windows
+[00:33] , and you have to pay monthly for a
+[00:35] third. If you're tired of these
+[00:36] subscription traps, this project is
+[00:38] worth a look; it's fully open-source and
+[00:40] officially states it's permanently free
+[00:42] with no in-app purchases. So, is it
+[00:44] actually any good? Today, we'll install
+[00:46] it, run a full test to see if accounts
+[00:48] leak, and check if websites can still
+[00:50] identify it as the same computer.
+[00:52] Finally, we'll connect Claude to let the
+[00:54] AI control the browser and do the work.
+[00:57] Of course, I’ll also share any flaws or
+[00:59] shortcomings I discover along the way.
+[01:01] Before the test, let's take half a
+[01:03] minute to understand why websites might
+[01:05] still recognize you even after you clear
+[01:07] cookies or use Incognito mode. Cookies
+[01:09] are like a membership card from a
+[01:11] website; clearing them is like throwing
+[01:13] that card away. But websites can still
+[01:15] see your "features"—your screen size, OS
+[01:17] , installed fonts, time zone, and even
+[01:19] the unique way your computer renders an
+[01:21] image. Taken individually, everyone
+[01:23] looks similar, but when combined, it's
+[01:26] easy to pinpoint your specific computer
+[01:28] . This is what we call a browser
+[01:29] fingerprint. Instead of just talking,
+[01:31] let's look at a test page that converts
+[01:33] this information into a unique ID code,
+[01:36] or hash value. I'll open it in standard
+[01:38] Edge—remember this code—then clear all
+[01:40] site data and re-test: it remains
+[01:42] exactly the same. I'll switch to an
+[01:43] Incognito window and test again—still
+[01:45] the same—even if I create a brand-new
+[01:47] user profile in Edge, nothing changes.
+[01:48] I’ve tested it 15 times in total, and
+[01:50] not a single character has changed. So,
+[01:52] while a browser's built-in multi-user
+[01:54] feature keeps your logins separate, your
+[01:55] computer’s "identity" remains the same.
+[01:57] If you only need to keep logins separate
+[01:59] , that's enough, and you don't need to
+[02:00] go through the trouble. Antidetect
+[02:02] browsers go a step further by opening
+[02:03] multiple independent windows on the same
+[02:05] computer, each with separate login
+[02:07] states and unique digital fingerprints.
+[02:09] You can think of it as having several
+[02:11] small, separate computers inside one
+[02:12] physical machine. So, who is this for?
+[02:15] First, those who genuinely manage
+[02:16] multiple accounts, such as cross-border
+[02:18] e-commerce sellers, content creators, or
+[02:19] agencies managing clients 'social media
+[02:21] . Second, front-end developers and
+[02:23] testers who need to quickly check how a
+[02:25] webpage displays when changing languages
+[02:27] or time zones. Third, a trending use
+[02:29] case: giving AI its own dedicated window
+[02:31] to interact with the web so it doesn't
+[02:33] mess up your primary browser. I should
+[02:36] clarify that bulk registration and view
+[02:37] farming are not permitted on these
+[02:39] platforms. The project documentation
+[02:40] explicitly states that it must be used
+[02:42] legally and compliantly, so we will only
+[02:43] discuss legitimate use cases today.
+[02:45] Alright, let’s jump straight into the
+[02:46] installation. Go to its GitHub page,
+[02:48] click on the "releases" tab; you’ll find
+[02:50] installers for Windows, macOS, and Linux
+[02:53] . We are testing on Windows today, so
+[02:54] we’ll just download the exe file. A
+[02:56] security detail to keep in mind: the
+[02:58] Windows installer currently lacks a
+[03:00] digital signature, so never download it
+[03:03] from third-party sites—only use the
+[03:05] official GitHub repository. After

@@ -1,0 +1,100 @@
+【来源：官方自动字幕（mGZiy6lGsMs.en-orig.json3），第1次尝试成功】
+[00:00] Grokbot Agent OS is absurd. What if your
+[00:03] to-do list was a place? A place you
+[00:06] could fly around with little workers
+[00:08] inside it and lights that come on when
+[00:10] jobs land.
+[00:12] Ever watched your AI work? You're about
+[00:14] to. Today it's Grokbot and Agent OS.
+[00:18] Stick around because one bot in here
+[00:20] said no 16 times, and it might be the
+[00:23] one you copy first.
+[00:24] Everything you're about to see was built
+[00:26] by Grokbots from typed messages. Workers
+[00:29] on floating islands. A tower with a bot
+[00:33] on every floor. Grokbot is available
+[00:36] inside Agent OS, and that's what we're
+[00:38] using in this video.
+[00:40] So what's a Superbot? Grokbot is an app
+[00:43] where you make your own AI helpers. You
+[00:45] give each one a name, a job, and a few
+[00:48] rules. Then you message it like someone
+[00:50] at work.
+[00:51] It runs on a computer in the cloud, so
+[00:53] it can keep working after you close
+[00:55] yours. Every bot also has its own
+[00:57] memory, so your rules don't have to live
+[00:59] in your head. A normal chatbot answers
+[01:01] you. A Superbot takes a job from start
+[01:03] to finish, hands you something you can
+[01:05] open, and waits for your yes. Fleet
+[01:07] Control is a good example. It got one
+[01:10] job, launch a yellow kids raincoat for a
+[01:12] made-up shop called Puddlejump. It
+[01:14] passed the work to eight other bots.
+[01:16] They wrote the ad, the script, and the
+[01:18] announcement. They made the search page,
+[01:21] the signup box, the shop page, and a
+[01:23] sign-off checklist. One message in,
+[01:25] eight drafts back.
+[01:27] Then came a cheekier ask. Build an Agent
+[01:30] OS as one file with 50 characters on
+[01:33] eight islands. That's Fleet OS. Every
+[01:36] island is a department, and every
+[01:38] character is a job.
+[01:39] Nine have gold rings, and those are real
+[01:42] bots. The other 41 are roles to grow
+[01:44] into. Send the fleet a goal, and the
+[01:46] islands light up. Little cards fly from
+[01:49] team to team, and you can click any
+[01:51] island to see who works there. And every
+[01:53] piece of work waits at an approvals area
+[01:56] until you tick it. Now meet Marketing
+[01:59] Jarvis. Jarvis runs a marketing team.
+[02:02] The job was to launch a heavy hoodie for
+[02:04] a sample store called North Peak
+[02:06] Apparel. The reply was a line of nine
+[02:08] stations from planning to checking.
+[02:10] But first, Jarvis asked how many were in
+[02:13] the first run and if there was a drop
+[02:15] date. It wouldn't guess those facts.
+[02:17] Then a review pack arrived. All drafts,
+[02:20] nothing sent.
+[02:22] Now for the bot who says no. In my
+[02:24] hoodie launch, inspector cut or rewrote
+[02:26] 16 lines. It caught the warmest hoodie
+[02:29] you'll own. Says who?
+[02:31] It caught a star rating from early
+[02:33] testers, but there were no testers. So
+[02:35] don't let one bot mark its own homework.
+[02:38] Give a second bot one page of true
+[02:40] facts. If a line isn't backed by that
+[02:42] page, it doesn't go out.
+[02:44] Once you have a few bots, give them a
+[02:46] manager. Quick pause before I show you
+[02:48] the next part. We've got a 30-day
+[02:50] GrokBot roadmap inside the AI Profit
+[02:53] Boardroom, so you know what to set up
+[02:55] first.
+[02:55] You get the full Agent OS zip file ready
+[02:58] to install, plus the super bots, skills,
+[03:01] prompts, and training. Members are
+[03:03] already building with these bots, and
+[03:05] there are four coaching calls every
+[03:07] week. So if your bot gets stuck or Agent
+[03:09] OS won't behave, bring it along and get
+[03:12] help. Link in the description or go to
+[03:14] aiprofitboardroom.com.
+[03:17] And if you want somewhere free to start,
+[03:19] come into the AI Success Lab. It's our
+[03:21] free community for people learning to
+[03:23] use AI in their work. The video notes
+[03:26] from this episode are in there, so you
+[03:27] don't have to scribble down bot names.
+[03:30] You also get SOPs, which are
+[03:32] step-by-step instructions and over 100
+[03:35] AI use cases. If today's islands gave
+[03:37] you an idea, it's a good place to see
+[03:39] where it could fit. The links are in the
+[03:41] comments and description. GrokBot Tower
+[03:44] has a bot on every floor. Chief Brain is

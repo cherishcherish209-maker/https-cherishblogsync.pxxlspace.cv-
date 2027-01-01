@@ -1,0 +1,100 @@
+[03:44] than three bots, which is, what is
+[03:46] everybody doing right now?
+[03:48] Then the managers move in and this part
+[03:51] is clever. Gatekeeper stands at the door
+[03:54] and only wakes a bot when there's new
+[03:56] work. Batcher collects the small jobs
+[03:58] and hands them over together.
+[04:00] Token Diet keeps the instructions short
+[04:02] and trimmer tidies up what they
+[04:04] remember. On one real account, the bots
+[04:07] were waking up 40 times a week. With the
+[04:10] managers on, it was 24.
+[04:12] A lot less noise. Next door is fleet
+[04:15] control. It puts your bots on floating
+[04:17] islands at sunset, grouped by the job
+[04:19] they do. You click an island and you see
+[04:22] who lives there.
+[04:23] And then there's mission control, which
+[04:25] is the bot I'd show to anyone who thinks
+[04:27] this is only for fun. You type one goal,
+[04:30] a planner splits it up, a builder makes
+[04:33] the pieces, a reviewer checks them. In
+[04:36] one run, the reviewer sent back six
+[04:38] fixes before I'd looked at anything. So,
+[04:41] you're not marking homework anymore. It
+[04:43] turns up already marked. Third floor,
+[04:46] the voices.
+[04:47] Headphones on. Let's start with Jarvis.
+[04:50] You ask him a question and he looks in
+[04:52] your notes before he opens his mouth. So
+[04:55] I asked, what needs me today?
+[04:57] >> Good morning. Mira's booking page copy,
+[05:00] OCI's proposal, and Lumen's report all
+[05:03] need a yes. You have promised Mira the
+[05:05] copy by Wednesday and OCI the proposal
+[05:08] by Thursday.
+[05:10] >> Three things to approve and two promises
+[05:12] with dates on. That's a whole morning of
+[05:15] scrolling in about 10 seconds. And when
+[05:17] he doesn't know, he tells you.
+[05:19] >> I do not have a note on the number of
+[05:21] people who work at Tidewell.
+[05:24] >> That matters. A bot that can say I don't
+[05:26] know is a bot you can believe the rest
+[05:29] of the time. Now, some of you don't need
+[05:31] a butler. Some of you need Sarge.
+[05:34] Sarge looks after your follow-ups. He
+[05:36] reads the list of people who asked for a
+[05:38] quote and never heard back, and he takes
+[05:41] it personally.
+[05:42] >> Listen up. You have a lead called Copper
+[05:45] Lane. She asked for a quote on Monday.
+[05:47] It is now Thursday. My grandmother calls
+[05:50] people back faster than you, and she is
+[05:52] a houseplant. Pick up that phone. Move.
+[05:56] >> You will never ignore a lead again. You
+[05:59] wouldn't dare. And that's the trick with
+[06:01] a voicebot. A A of names is easy to
+[06:04] close. A shouting the name at you is
+[06:07] quite hard to close. Then there's Gran.
+[06:10] You show Gran your advert, and Gran
+[06:12] tells you what she thinks. She's lovely
+[06:14] about it, sort of.
+[06:16] >> Oh, sweetheart.
+[06:18] I've had a look at your new advert.
+[06:21] [sighs and gasps]
+[06:22] It says, quality solutions for modern
+[06:25] brands. What does that mean, love?
+[06:28] I read it twice and I still don't know
+[06:30] what you sell. [gasps] Have a biscuit.
+[06:33] Then have another go.
+[06:35] >> And underneath the biscuits, she's
+[06:37] right.
+[06:38] She read the advert as a customer would.
+[06:40] She found the line that says nothing and
+[06:42] she sends you back to fix it. This one
+[06:45] is wildlife. It covers the leads that
+[06:48] have gone cold as if they were rare
+[06:50] animals.
+[06:51] >> And here, in the long grass of the
+[06:53] inbox, we find it, a lead. It has not
+[06:57] been fed for 19 days. Look how still it
+[07:01] is.
+[07:02] One kind message and it may yet be
+[07:05] saved.
+[07:06] >> And Hollywood takes the thing you sell
+[07:08] and gives it a film trailer.
+[07:10] >> In a world of forgotten passwords and
+[07:13] nine open tabs, one online course dared
+[07:16] to do something no one had done before.
+[07:20] Get finished. The Calm Founder.
+[07:23] Enrolling this January.
+[07:26] >> There are more of them on this floor.
+[07:28] Midnight does an overnight radio show
+[07:30] about your numbers. Captain announces
+[07:33] the pages on your site that are close to
+[07:35] the top of search as if you're coming
+[07:37] into land. Commentary calls your orders
+[07:39] like a cup final.
+[07:41] [clears throat] Mastermind reads you

@@ -1,0 +1,100 @@
+[06:02] same eight checks, it passed seven; the
+[06:04] remaining one relates to the graphics
+[06:06] card, which couldn't be tested in our
+[06:08] virtual machine, so it wasn't a pass or
+[06:10] a fail. So, does it have no flaws at all
+[06:12] ? Not quite; our testing caught two. The
+[06:15] first one is on window B, which is
+[06:16] pretending to be a Mac; since it claims
+[06:18] to be macOS, we had the webpage look for
+[06:21] fonts native to Apple systems, but it
+[06:22] didn't find a single one. The reason is
+[06:24] simple: it’s actually running on Windows
+[06:26] , so it can’t just conjure up Apple
+[06:28] fonts out of thin air. The second flaw
+[06:30] is the graphics card. Window A claims to
+[06:32] be using an Intel GPU, but when asked to
+[06:34] render an image, the result is identical
+[06:36] to software-only rendering without a GPU
+[06:38] —it's like changing a name tag while the
+[06:40] same person does all the actual work. Of
+[06:43] course, this was tested in a virtual
+[06:45] machine without a real GPU; results
+[06:46] might differ on your own computer. From
+[06:49] these two flaws, we get a practical tip
+[06:50] : stick to the OS your computer is
+[06:52] actually running when creating new
+[06:54] windows. If you’re on Windows, choose
+[06:56] Windows; if you’re on Mac, choose Mac.
+[06:58] Don’t force a fake setup—the more you
+[07:00] pretend, the easier it is to get caught
+[07:02] . Also, a quick reminder: the browser
+[07:04] manages windows, but not your network.
+[07:07] If you open 10 windows, they all default
+[07:09] to your home broadband. It supports
+[07:11] individual proxies for each window, but
+[07:13] you have to provide those yourself at an
+[07:15] extra cost.
+[07:16] Next, let's test a feature I really like
+[07:19] : letting AI operate the browser
+[07:21] directly. We integrated Coze and gave it
+[07:23] a simple instruction: open the lab
+[07:25] record in Window A, fill in the name and
+[07:27] quantity, submit it, and tell me the
+[07:30] result.
+[07:31] Look at the left side—the AI opened the
+[07:33] page, found the input fields, filled
+[07:35] them in, and hit submit in under half a
+[07:37] minute, while Window B on the right
+[07:39] remained completely untouched. Just
+[07:42] dedicate one window to the AI for its
+[07:43] tasks so you don't have to hand over
+[07:45] your primary browser. There was a small
+[07:47] hiccup at first—it failed the first two
+[07:49] times and wouldn't even open the page.
+[07:51] After checking, I realized I had to
+[07:53] authorize the actions of opening pages,
+[07:54] filling forms, and clicking over in Coze
+[07:56] . Once permissions were granted, the
+[07:58] next three attempts all succeeded. Of
+[08:00] course, I still wouldn't recommend
+[08:02] letting AI handle sensitive accounts
+[08:04] like online banking or payments. Finally
+[08:06] , let's talk about what everyone cares
+[08:08] about most: security. Is it safe to put
+[08:10] your accounts into such a new tool? The
+[08:12] developers state that all data is stored
+[08:14] locally on your computer, with no cloud
+[08:15] account registration required. We kept
+[08:17] it idle and monitored it for 10 minutes
+[08:19] , observing no outgoing requests to
+[08:21] external URLs. However, objectively
+[08:23] speaking, this only covers those 10
+[08:25] minutes and doesn't prove it never
+[08:26] connects to the network. Plus, the
+[08:28] project is still new and lacks
+[08:30] third-party security audits. To be safe
+[08:32] , I recommend using a burner account
+[08:34] first, and only moving your main account
+[08:36] once you're comfortable. Back to the
+[08:38] initial question: is this free,
+[08:40] open-source fingerprint browser actually
+[08:42] any good? If you need to manage multiple
+[08:44] accounts separately or want a dedicated
+[08:45] space for AI tasks, I think it's
+[08:47] sufficient, and you won't have to pay
+[08:48] monthly fees based on the number of
+[08:49] windows. There are three things to
+[08:51] remember when getting started: first,
+[08:52] try to match the window's system
+[08:53] settings to your actual computer; don't
+[08:55] force it to mimic a different one.
+[08:56] Second, decide for yourself whether to
+[08:58] enable the noise injection for canvas
+[09:00] and audio. Third, if you want separate
+[09:02] network connections, you'll need to
+[09:03] provide your own proxies. But if anyone
+[09:05] tells you that installing this
+[09:06] guarantees your accounts are safe,
+[09:07] they're just pulling your leg. No
+[09:09] browser can offer you a "get out of jail
