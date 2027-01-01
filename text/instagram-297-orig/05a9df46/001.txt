@@ -1,0 +1,8 @@
+S1: What happens when you ask Claude to humanize your text so that it actually passes every AI detector?
+S1: I tried this and the results literally came back as zero percent AI generated.
+S1: First come over to Claude and say I want you to humanize all my text moving forward so it doesn't sound like AI.
+S1: Then go over to Wikipedia and look up the page with the signs of AI writing and list out every single pattern that gives away AI text.
+S1: Then make sure to never use any one of those things. Claude is then going to stop using every em dash, robotic phrases, and tone issues.
+S1: Here's the trick. Stay in the same chat, put a slash, then choose skill creator and say build me a personal humanizer skill based off everything we just found so I never have to explain any of this ever again.
+S1: Claude is then going to build you your own custom humanizer skill. Just install it and now before you write anything, just put slash human and Claude is going to write text that comes back as zero percent AI detected.
+S1: So if you want a full step by step guide on exactly how to set this up, just follow me and comment human and I'll shoot it over to you.
