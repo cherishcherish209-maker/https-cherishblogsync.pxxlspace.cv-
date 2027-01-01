@@ -1,0 +1,100 @@
+[0:00] What's the easiest way for beginners to
+[0:02] make money online using AI? That's one
+[0:04] of the most common questions I get asked
+[0:06] every single day. And honestly, when you
+[0:09] see what AI can do these [music] days,
+[0:11] it's not hard to understand why. I've
+[0:13] made videos like this one before, but
+[0:15] things are moving so fast, the best
+[0:17] opportunities have already changed. So,
+[0:19] as a millionaire businessman, [music]
+[0:21] I'm going to compare all the best ways
+[0:23] to make money online with AI right now,
+[0:25] starting with the easiest method for
+[0:27] beginners and working our way to the
+[0:29] opportunities with the biggest income
+[0:31] potential.
+[0:34] >> [music]
+[0:34] >> What if you could make money from
+[0:36] YouTube without ever showing your face,
+[0:38] filming a video, or learning how to
+[0:40] edit? Well, that's exactly what you can
+[0:42] do with AI. And some people are making
+[0:45] an absolute fortune from faceless
+[0:47] YouTube channels. Look, I don't agree
+[0:48] with the way most people are doing this,
+[0:50] but we'll get onto that in a second
+[0:52] after I've explained how it works. I
+[0:54] watch this channel all the time with my
+[0:56] son. It makes mini documentaries about
+[0:59] everything from travel to economics. But
+[1:01] unlike my channel, there's no one
+[1:03] appearing on camera and most people
+[1:05] watching have no idea who's behind it.
+[1:07] Now, let's say you get 5 million views
+[1:09] in a month and YouTube pays you uh $6
+[1:12] for every thousand views, which is about
+[1:15] average. That's around $30,000 a month
+[1:18] from YouTube ads alone. If you make good
+[1:21] stuff, getting views like this is
+[1:22] actually pretty achievable. The first
+[1:24] step is to connect Claude to a tool like
+[1:26] Higgsfield. Add custom connector,
+[1:29] call it HF
+[1:32] and paste this link. And you only have
+[1:35] to do this once. In fact, we'll be using
+[1:37] this connection again later for some of
+[1:39] the other money making methods, so it's
+[1:41] worth getting it all set up. Now, with
+[1:43] the actual videos, I'd focus on topics
+[1:45] that teach people something, but in an
+[1:47] entertaining way. It's called
+[1:49] edutainment. And I particularly like
+[1:51] this type of content because advertisers
+[1:53] are often willing to pay more to reach
+[1:55] these curious audiences. As a quick
+[1:57] example, let's type in I to create a one
+[2:02] minute faceless YouTube video about what
+[2:07] you should actually do if you win the
+[2:09] lottery. I'll add all of the prompts I
+[2:11] use in this video to a free cheat sheet
+[2:13] down in the description if you guys want
+[2:15] to try it for yourself. Feel free. Okay,
+[2:17] so it's generated the full script for us
+[2:19] and then planned out each shot. And then
+[2:21] it's asked, would you like to go ahead
+[2:23] and generate the full video using
+[2:25] Higgsfield? Let's click yes. And it
+[2:28] looks like it's already getting to work.
+[2:30] If you were doing this properly, then
+[2:31] I'd recommend putting in a lot more
+[2:33] thought to it. Okay, let's have a look
+[2:35] at what it's created.
+[2:36] >> You beat odds of nearly 300 million to
+[2:39] one.
+[2:43] The next 48 hours decide if it was worth
+[2:45] it.
+[2:46] Say your jackpot is a billion dollars.
+[2:51] Beating the odds was the easy part.
+[2:53] Still being rich in 10 years, that part
+[2:56] is on you.
+[2:57] >> Seeing as we gave it the most basic
+[2:59] instructions and this is our first
+[3:01] attempt, that is pretty impressive. So,
+[3:04] how easy is it to make a faceless
+[3:06] channel? For learning curve, I'm going
+[3:08] to say one to three days. You've just
+[3:11] seen how quickly we made a video, so the
+[3:13] tools themselves take hardly any time to
+[3:15] learn. For AI does, I'd say 90%. Your
+[3:19] 10% is choosing what to make, checking
+[3:22] it's accurate, and making sure each
+[3:24] video is actually worth watching. For
+[3:25] startup capital, we use Claude's Opus
+[3:28] 5.5 on Claude's Pro tier, which is about
+[3:31] $20 a month. And then Higgsfield Ultra
+[3:34] plan, which is around $129 a month
+[3:37] before any discounts. So, let's estimate
+[3:39] around $150 a month in total for
+[3:42] creating AI faceless YouTube videos.
+[3:45] This is going to be the highest number

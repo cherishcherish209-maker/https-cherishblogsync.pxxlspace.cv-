@@ -1,0 +1,100 @@
+[0:00] Right now, you can uh literally download
+[0:02] an AI that will just take over your
+[0:04] computer mouse.
+[0:04] >> It's wild.
+[0:05] >> Like, it just navigates your screen,
+[0:07] does all your digital chores for you,
+[0:09] and you just sit back and watch.
+[0:10] >> Just completely hands-free.
+[0:13] >> Exactly. I mean, it is Tuesday, December
+[0:14] 15th, 2026, and we are quite literally
+[0:17] living in the future.
+[0:19] But, uh, at this exact same second, more
+[0:22] than half of our physical public schools
+[0:26] can't even keep a basic hacker out of
+[0:28] their email systems.
+[0:29] >> Right? It's well it's really the
+[0:30] defining paradox of our era.
+[0:32] >> Yeah.
+[0:33] >> We are just sprinting forward with this
+[0:35] bleeding edge technology while
+[0:37] simultaneously we're kind of tripping
+[0:39] over the crumbling digital
+[0:40] infrastructure of our everyday lives.
+[0:42] >> Which is exactly why we have this
+[0:44] massive stack of notes from today's
+[0:46] morning briefing sitting right in front
+[0:47] of us because we know you want to get
+[0:49] smart on this incredibly complex world
+[0:51] uh without just drowning in information
+[0:53] overload.
+[0:54] >> There's so much noise out there.
+[0:55] >> So much noise. So the mission for this
+[0:57] deep dive is to really connect the dots.
+[0:59] We're going to look at global diplomacy,
+[1:01] everyday education, this whole new arms
+[1:03] race in AI and international cyber
+[1:05] security.
+[1:06] >> Big topics today,
+[1:07] >> huge. And we're going to show you how
+[1:08] these seemingly disconnected events are
+[1:10] heavily heavily intertwined
+[1:12] >> because I mean a diplomatic summit in
+[1:14] Miami and a ransomware attack on a local
+[1:16] middle school. They might seem worlds
+[1:18] apart,
+[1:18] >> right? Totally unrelated,
+[1:19] >> but they're absolutely sharing the same
+[1:21] digital bloodstream.
+[1:22] >> Okay, let's unpack this. I want to start
+[1:24] at the macro level. We're looking at how
+[1:26] global geopolitical and health crises
+[1:29] are currently relying on and frankly
+[1:31] being completely shaped by technology.
+[1:33] >> Oh, absolutely.
+[1:34] >> Look at the Democratic Republic of
+[1:36] Congo. There is an Ebola outbreak going
+[1:38] on right now that has surpassed uh
+[1:40] 13,000 confirmed cases,
+[1:43] >> which is just a staggering number.
+[1:45] >> It's awful. But armed clashes in the
+[1:47] region are physically blocking access
+[1:49] for health workers. They literally
+[1:51] cannot get in. So international aid
+[1:53] groups are having to heavily rely on
+[1:55] satellite mapping and mobile data to
+[1:57] track the cases.
+[1:58] >> Right. And we really need to look at how
+[1:59] that actually works on the ground
+[2:01] because they aren't just, you know,
+[2:02] taking photos from space. No.
+[2:03] >> You know, these aid groups are analyzing
+[2:05] anonymous mobile data. They're literally
+[2:07] tracking the pings from cell phones to
+[2:09] local cell towers.
+[2:10] >> Oh wow.
+[2:10] >> Yeah. By seeing where those signals are
+[2:12] moving, they can map where populations
+[2:14] are fleeing like away from the conflict
+[2:16] zones,
+[2:16] >> which lets them see where the virus goes
+[2:18] to.
+[2:18] >> Exactly. It allows epidemiologists to
+[2:20] predict where it's going to spread next.
+[2:23] But this is where the reality of
+[2:24] infrastructure just hits hard.
+[2:26] >> How so?
+[2:27] >> Because the technology offers this
+[2:29] incredible lifeline. But there are
+[2:31] massive connectivity gaps in these
+[2:32] contested zones. I mean, if a cell tower
+[2:35] goes down in a conflict, the map goes
+[2:37] dark.
+[2:37] >> Just blind.
+[2:38] >> Completely blind.
+[2:39] >> You know, you see a similar dynamic
+[2:40] playing out in the war between Russia
+[2:42] and Ukraine right now.
+[2:43] >> Yeah. The ceasefire,
+[2:44] >> right? They just agreed to a holiday
+[2:46] ceasefire in a prisoner exchange. broad

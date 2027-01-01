@@ -1,0 +1,100 @@
+[11:07] had the best telescope in the world at the time . In 1924,
+[11:08] Hubble, who was only 35 years old at the time, began to
+[11:11] search for new stars in the nebulae
+[11:12] . He was also targeting Andromeda
+[11:14] . Andromeda was listed 31st
+[11:18] in the nebula catalog
+[11:19] by astronomer Messier in the mid-19th century,
+[11:20] so we now call Andromeda M31.
+[11:24] Hubble discovered Cepheid variable stars in Andromeda,
+[11:26] which is what we just said.
+[11:28] If you find the Cepheids, you can also measure
+[11:30] the distance from the Earth to Andromeda.
+[11:32] After calculations,
+[11:33] Hubble found that the distance between Andromeda and the Earth
+[11:35] exceeds millions of light years.
+[11:37] This distance is too far.
+[11:39] It cannot belong to the Milky Way,
+[11:41] but to the Milky Way. Hubble
+[11:43] sent this observation result
+[11:45] to Shapley. When Shapley saw this letter, he felt that
+[11:47] his view of the universe collapsed instantly.
+[11:50] But in fact, what Shapley said was not entirely wrong.
+[11:52] We now know about the solar system. It is indeed
+[11:55] not at the center of the Milky Way
+[11:56] , but the Milky Way is not as big as he said.
+[11:58] The diameter of the Milky Way is about 100,000 to 180,000 light years.
+[12:06] Although Cepheids can help humans
+[12:08] measure the scale of the universe
+[12:09] , they still have certain limitations.
+[12:11] Human telescopes at that time The furthest one can only observe
+[12:14] celestial objects that are a few million light-years away
+[12:16] . But the universe
+[12:17] is far more than a few million light-years away.
+[12:18] What should we do
+[12:20] if we want to see further
+[12:21] ? This problem still needs to be solved by Hubble
+[12:23] . 192 In eight years,
+[12:24] Hubble attended the International Astronomical Union.
+[12:26] At the meeting, he heard the theory about the expansion of the universe.
+[12:29] After Einstein launched the general theory of relativity,
+[12:31] some scientists calculated based on its field equations
+[12:34] that the universe has been expanding
+[12:36] . However, Einstein himself did not He doesn’t think so.
+[12:38] He thinks that the universe should be static and
+[12:40] the size of the universe is constant.
+[12:43] For this reason,
+[12:43] Einstein introduced a cosmological constant
+[12:45] into his gravitational field equation.
+[12:47] This constant can make the calculated universe remain static.
+[12:51] Hubble does not Believing in the cosmological constant given by Einstein,
+[12:54] he decided to find the answer by himself. If
+[12:56] he wanted to know whether the universe was expanding
+[12:59] , he only needed to know whether the distance between galaxies was getting closer
+[13:02] or farther away.
+[13:03] But what to use? The method
+[13:05] is the Doppler effect,
+[13:06] also called Doppler shift.
+[13:08] This phenomenon refers to when a wave source
+[13:10] moves relative to the observer.
+[13:12] A phenomenon in which the frequency or wavelength of waves received by an observer
+[13:15] changes.
+[13:16] This phenomenon is often encountered in our daily life.
+[13:18] For example, when a car is honking its horn and driving towards you,
+[13:21] the horn sound you hear will become louder and louder. The bigger
+[13:24] the car is, the
+[13:25] lower the sound you hear will be.
+[13:26] When the car approaches,
+[13:28] the sound wave will be compressed.
+[13:29] The frequency will increase,
+[13:30] and the sound will become higher.
+[13:31] When the car moves away,
+[13:33] the sound wave will be stretched,
+[13:34] the frequency will decrease,
+[13:35] and the sound will decrease. Get lower.
+[13:36] This is a sound
+[13:37] wave. Light waves are also waves.
+[13:38] This also applies to the Doppler effect.
+[13:40] In the universe,
+[13:41] if a star moves toward the earth,
+[13:43] the spectral lines of light will move in the direction of purple light,
+[13:46] which is called a blue shift.
+[13:46] If the galaxy moves away from the earth,
+[13:48] the spectral lines of light will shift. Moving in the direction of red light
+[13:51] is called red shift.
+[13:52] In 1929,
+[13:53] Hubble and his assistant Hermason
+[13:55] measured
+[13:56] the distances of twenty-four extragalactic galaxies.
+[13:58] They found that these galaxies were indeed
+[14:00] moving away from the Earth.
+[14:02] And the farther away the galaxy is, the faster it moves.
+[14:05] Hubble also discovered that the red shift speed of a galaxy
+[14:08] is proportional to its distance from us.
+[14:10] Now Hubble found evidence of the expansion of the universe.
+[14:12] He summarized the observation results into a mathematical formula
+[14:15] where v is the away velocity of the galaxy
+[14:17] , d is the distance between the galaxy and the earth
+[14:19] , h0 is the Hubble constant.
+[14:22] The value calculated by Hubble at that time was 526.
+[14:25] So based on the Hubble constant,
