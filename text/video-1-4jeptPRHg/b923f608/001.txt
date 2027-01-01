@@ -1,0 +1,20 @@
+【转写开始 2027-01-01 09:10:24 CST｜转写成功 2027-01-01 09:12:10 CST】
+【来源：官方人工字幕（1-4jeptPRHg.zh-Hans.json3），第1次尝试成功】
+[00:00] 紧急警报！潜伏 26 年 Linux 高危漏洞公开
+[00:05] CVE-2026-136270，CVSS 高危 7.8 分
+[00:09] 默认 Ubuntu 普通账号几秒免密提权 root！
+[00:14] Wakefield 团队借 AI Agent 挖出完整利用链
+[00:19] OUTPUT_CHARSET 未在 AT_SECURE 中过滤
+[00:24] 直接传入 su / sudo / passwd 等提权程序
+[00:28] 强转 UTF-7 破坏结束符，越界读写直取 root
+[00:34] glibc ≥ 2.32（或含回溯补丁）且装语言包中招
+[00:40] Ubuntu / Debian / RHEL / Fedora / Arch / VPS 中招
+[00:46] 注意：Ubuntu 20.04 LTS 及更老版本仍未修复
+[00:51] musl 系统不受影响：Alpine / 多数 OpenWrt
+[00:56] 无语言包的极简云镜像与标准 Docker 同样安全
+[01:01] 上游 12 月 8 日已补丁，主流发行版已推送
+[01:06] Ubuntu / Debian：sudo apt update && upgrade
+[01:11] RHEL / Fedora 用 dnf，Arch 用 pacman -Syu
+[01:17] 更新后重启服务或整机，排查 VPS 异常账号
+[01:24] 核自 NVD / GNU / 各发行版，完整表见配套博客
+[01:31] 关注我爱研究 ILovestudy，评论区报个平安！

@@ -1,0 +1,100 @@
+[02:47] you. As long as group members or users
+[02:49] you brought in continue to use this bot
+[02:51] to search, and provided it meets the
+[02:52] rules, it can repeatedly generate a
+[02:54] share for you. However, in terms of
+[02:55] operation, we must understand that we
+[02:57] should never grant excessive admin
+[02:59] permissions to unknown bots just to earn
+[03:01] a few cents in commissions. First,
+[03:02] confirm what permissions it needs; will
+[03:04] it start spamming promotional messages
+[03:06] in the group? It only counts as active
+[03:07] once we test it and see the records in
+[03:09] the backend. Let's return to the
+[03:10] comparison table on the screen; the gap
+[03:12] in the search revenue column is quite
+[03:13] obvious. We can first look at Shenma
+[03:15] Search, which is marked at 0.04 U per
+[03:17] search. For Cishu, the highest direct
+[03:19] referral rate is written as 0.03. For
+[03:21] JiSou, the highest direct referral rate
+[03:23] here is 0.028 U. For JiSou JiSou, the
+[03:26] direct referral rate is 0.0058. For
+[03:28] KuaiSou group owners, it's 0.005. For
+[03:30] HaiSou, the highest is written as 0.0036
+[03:33] . Because we aren't very sensitive to
+[03:35] numbers after the decimal point, the gap
+[03:37] is actually quite large, like 0.04
+[03:39] compared to HaiSou's 0.0036. The
+[03:41] difference between the two is more than
+[03:42] tenfold. There are two key points here,
+[03:44] guys. First, when you see "maximum,"
+[03:46] don't automatically assume it's the
+[03:48] average. There’s an invisible, ambiguous
+[03:50] part here where the max for direct
+[03:52] referrals is 0.03. For Jisou, the max
+[03:54] for direct referrals is 0.028. This is
+[03:56] something we need to pay attention to.
+[03:58] Second, let's look at these search bots
+[03:59] . Some only count searches in group
+[04:01] chats; you don't get paid just by
+[04:03] messaging them privately. So, we need to
+[04:05] understand the definition of a "valid
+[04:07] search"—some pay for group searches,
+[04:09] others pay for private messages too.
+[04:12] Let's pull out the calculator and see
+[04:13] how many valid searches are
+[04:15] theoretically needed to earn 100U
+[04:16] through search commissions. For example
+[04:19] , at 0.04 U with Shenma, 100 divided by
+[04:22] 0.04 is 2,500 searches. Spread over 30
+[04:25] days, that's about 84 per day.
+[04:28] If you calculate it using Jisou at
+[04:30] 0.0058, it comes out to about 575
+[04:33] searches per day.
+[04:35] If you calculate it using Kuaisou groups
+[04:38] at 0.005, that’s about 20,000 per month
+[04:41] , or roughly 667 per day.
+[04:43] So, we must be sensitive to what's after
+[04:46] the decimal point; missing a zero makes
+[04:48] a huge difference. Looking solely at
+[04:49] public group chat rates, Shenma is
+[04:51] indeed the most prominent. If you
+[04:53] already have a niche group with users
+[04:55] who have real daily search needs, it is
+[04:57] definitely worth researching in depth.
+[04:59] Through these numbers, we can see the
+[05:00] essence of the search bot business very
+[05:02] clearly.
+[05:04] A niche group of a few hundred people
+[05:05] with daily search needs has much higher
+[05:07] commercial value than a zombie group of
+[05:09] tens of thousands.
+[05:11] What truly raises the income ceiling is
+[05:13] the third type: advertising agency. User
+[05:15] acquisition is one-time money, while
+[05:17] search fees are volume-based—and, of
+[05:18] course, continuous. What ad agencies
+[05:20] earn is the continuous budget spent by
+[05:22] advertisers. Currently, looking at the
+[05:23] public rules, these three companies
+[05:25] represent three different business
+[05:26] models. Take Shenma, for example; it
+[05:28] uses tiered distribution plus "
+[05:29] parachute" referrals. Search groups
+[05:31] default to a linked promo code, with
+[05:33] commissions split into four tiers based
+[05:36] on accumulation: 5,000 U gets 13%,
+[05:38] 10,000 U gets 18%, and the max is 20,000
+[05:40] U for 38%. Of course, there is a hard
+[05:42] floor here at a 12%discount. It's
+[05:44] designed to prevent low-price
+[05:45] competition, ensuring you don't offer
+[05:47] customers such low prices that all your
+[05:49] profit margin disappears. There is
+[05:50] another point here: as soon as you
+[05:51] withdraw from the alliance, your
+[05:52] commission relationship automatically
+[05:53] expires. The second is quick search. In
+[05:55] quick search scenarios, it captures

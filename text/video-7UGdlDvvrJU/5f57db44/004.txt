@@ -1,0 +1,50 @@
+[10:27] remember to test them out on your own
+[10:28] phones. Next, I’ll show you roughly how
+[10:30] much of my quota was consumed after all
+[10:32] this trouble.
+[10:34] From start to finish, I only sent about
+[10:36] six prompts to get both the native iOS
+[10:39] version and the web version created.
+[10:41] Before I started, my quota was full, and
+[10:44] after I finished, I checked: in five
+[10:46] hours, I used about 31%of the total
+[10:48] limit, and this specific task only
+[10:50] consumed 5%.
+[10:52] So, if you already have a Plus
+[10:53] subscription, the quota is definitely
+[10:55] sufficient for building these kinds of
+[10:57] small tools.
+[10:58] Now, returning to the three initial
+[11:00] questions, the conclusion is now quite
+[11:01] clear.
+[11:03] First, this cloud-based environment
+[11:05] isn't a Mac, but even without a Mac, you
+[11:07] can indeed write iOS code and test it
+[11:09] within the preview.
+[11:12] Second, if you really want to install a
+[11:14] native app onto a phone, you'll still
+[11:16] need to borrow a Mac for that final step
+[11:18] .
+[11:19] Otherwise, you could just build it as a
+[11:20] web app and run it directly on your
+[11:22] screen.
+[11:23] Third, besides the membership fee, you
+[11:25] don't need to pay Apple for personal use
+[11:27] , but you will need to pay that $ 99 USD
+[11:29] if you want to publish it.
+[11:32] So, my personal take is that, at this
+[11:33] stage, it’s definitely not suitable to
+[11:36] rely on this to build a commercial-grade
+[11:38] app to make money.
+[11:40] But if you have some niche needs in your
+[11:42] daily life or work, and you've searched
+[11:44] the App Store only to find everything is
+[11:46] either ad-filled or subscription-based,
+[11:48] it’s much better to spend ten minutes
+[11:50] building one yourself.
+[11:53] Seeing your own idea running on your
+[11:55] phone is a really great experience.
+[11:58] Alright, that wraps up this video. Thank
+[12:00] you all so much for watching. If you
+[12:02] enjoyed this video, please remember to
+[12:04] like and subscribe. See you next time.

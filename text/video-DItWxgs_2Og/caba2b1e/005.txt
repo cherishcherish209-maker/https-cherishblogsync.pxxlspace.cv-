@@ -1,0 +1,100 @@
+[15:41] And if it won't all fit, I say so rather
+[15:44] than cram.
+[15:46] >> It uses the Claude code app that you're
+[15:48] already signed into, so there isn't a
+[15:50] separate key to set up.
+[15:52] Third, Claude sends back a plan, and the
+[15:55] app checks it before you see it. It
+[15:57] makes sure that nothing overlaps, that
+[15:59] fixed times haven't moved, and that
+[16:01] finished jobs stay finished. And fourth,
+[16:04] the plan lands on the ring and Jarvis
+[16:06] reads it out. The voice is the free one
+[16:08] that's built into your computer, and you
+[16:10] can swap in a fancier one, which is what
+[16:12] you're hearing in this video.
+[16:14] Your days are saved in one small file on
+[16:16] your own machine. When ask for a plan,
+[16:19] that request does go to Claude in the
+[16:21] same way as any other chat with it.
+[16:23] There are two buttons at the bottom of
+[16:25] the list as well. One of them sends the
+[16:27] day to your calendar app, and the other
+[16:29] saves it as a note in Obsidian with the
+[16:32] ticks and the score. So, if Obsidian is
+[16:34] your second brain, it'll have a page for
+[16:36] every day of 2027.
+[16:39] Before you set it up, there's one more
+[16:41] question that's worth asking him. What
+[16:44] should I tell you about myself so you
+[16:46] can plan better?
+[16:48] >> Tell me when your mind is sharpest,
+[16:50] which meetings never move, and what
+[16:52] Juniper and Atlas each need from you
+[16:54] weekly.
+[16:55] Add your big goals for the year and
+[16:58] whatever you habitually put off. I shall
+[17:00] be discreet about the last one.
+[17:03] >> Setting it up takes four steps.
+[17:05] You'll need Claude code and you'll need
+[17:07] to be signed into it with your own
+[17:09] Claude plan. Then you download the
+[17:11] planner folder and unzip it. You open
+[17:14] that folder in Claude code and say,
+[17:16] start my planner. And then you open the
+[17:18] page in Chrome and you press the button
+[17:20] that says wake Jarvis. The first time
+[17:23] you talk to him, your browser will ask
+[17:25] about the microphone, so say yes to
+[17:27] that.
+[17:28] Before you plan anything, open the
+[17:30] settings, write two sentences about what
+[17:32] you do, and tell him when your day
+[17:34] starts and ends. And if you'd rather
+[17:36] build your own from nothing, here's the
+[17:38] sentence to begin with.
+[17:40] Ask Claude for a planner where you say
+[17:42] your whole day in one go, where fixed
+[17:44] times never move, and where anything
+[17:46] that doesn't fit gets parked instead of
+[17:49] squeezed.
+[17:50] Now, you might be thinking that your
+[17:51] days are too messy for this, and a messy
+[17:54] day is really what it's for. You might
+[17:57] also be wondering what happens when he
+[17:59] gets a time wrong.
+[18:01] What if you've guessed wrong about how
+[18:02] long the reels will take?
+[18:05] >> Then the day bends rather than breaks.
+[18:08] Filming can overrun by a full hour with
+[18:11] emails and your run sliding later, and
+[18:13] you'd still finish by six.
+[18:16] Beyond that, I'd move the emails to
+[18:18] tomorrow and protect the run.
+[18:21] >> He
+[18:21] >> get some wrong because he's guessing how
+[18:23] long your jobs take. So, correct him out
+[18:26] loud or click the block and change the
+[18:28] time yourself and look over the plan
+[18:30] before you trust it. And if talking to a
+[18:33] ball of light feels strange, it does for
+[18:36] a minute, and then you notice that it's
+[18:37] quicker than typing. So, here's what you
+[18:40] can do this week. On the first morning,
+[18:42] only do the brain dump and don't try to
+[18:45] make it neat.
+[18:46] On the second day, tell him the moment
+[18:48] something runs late instead of waiting
+[18:50] for the evening. On the third day, ask
+[18:53] for the review and look at the score
+[18:54] without being hard on yourself. And at
+[18:57] the weekend, tell him your four goals
+[18:59] and let him plan the following week
+[19:01] around them. Then the mornings start to
+[19:03] sound like this. Morning. What matters
+[19:06] most today?
+[19:09] >> Good morning. The customer welcome
+[19:11] series matters most at half past eight
+[19:13] while you're fresh. After that, edit
+[19:15] Monday's reels so today's can go out
+[19:18] before lunch. The 40 emails can wait

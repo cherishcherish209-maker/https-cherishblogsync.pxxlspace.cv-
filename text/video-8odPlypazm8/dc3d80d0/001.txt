@@ -1,0 +1,10 @@
+【转写开始 2027-01-01 09:54:26 CST｜转写成功 2027-01-01 09:58:05 CST】
+【来源：官方自动字幕（8odPlypazm8.en-orig.json3），第1次尝试成功】
+[00:00] Stop prompting Muse like a search
+[00:02] engine. Type keywords like that and you
+[00:05] get generic soup. Give it a role, your
+[00:08] context, and a format.
+[00:10] Role, context, format. Same Muse, better
+[00:15] instructions. Now, go back and watch
+[00:18] what you typed. Stop prompting Muse like
+[00:21] a search engine.

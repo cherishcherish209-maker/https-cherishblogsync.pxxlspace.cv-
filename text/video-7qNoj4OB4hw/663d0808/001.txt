@@ -1,0 +1,100 @@
+【来源：官方自动字幕（7qNoj4OB4hw.en-orig.json3），第1次尝试成功】
+[00:00] New Anthropic update is crazy. Google
+[00:03] just made Anthropic work in 30
+[00:06] languages. Not five, not 10, 30. Let me
+[00:10] explain why this matters and why anyone
+[00:13] using AI tools to run a business should
+[00:15] care about it. Anthropic is Google's AI
+[00:18] development platform. People use it to
+[00:21] build apps, automate tasks, and get work
+[00:23] done faster with an AI agent sitting
+[00:26] right next to them while they work.
+[00:28] Up until now, the whole thing lived
+[00:30] mostly in English. If you weren't
+[00:32] comfortable reading English menus and
+[00:34] settings, you were stuck translating
+[00:37] everything in your head just to use the
+[00:39] tool.
+[00:39] That just changed. On December 25th,
+[00:42] Google announced that the Anthropic
+[00:44] desktop app now supports 30 languages.
+[00:48] Japanese, Korean, Spanish, Hindi,
+[00:52] French, German, Vietnamese, Portuguese.
+[00:56] The list goes on and on, covering a huge
+[00:59] chunk of the world's population. And
+[01:01] here's the part that actually matters
+[01:03] most. The app can look at your
+[01:05] computer's language settings and switch
+[01:07] itself automatically.
+[01:09] You don't touch a single menu. You don't
+[01:11] go digging through settings. It just
+[01:13] knows what language you use on your
+[01:15] computer and it matches it the moment
+[01:18] you open the app.
+[01:19] If you want to change it by hand
+[01:20] instead, you can do that too. Settings,
+[01:23] then appearance, then language. Pick
+[01:26] what you want. No restart needed. The
+[01:29] interface updates right in front of you,
+[01:31] instantly.
+[01:32] A year ago, most AI tools barely
+[01:35] bothered with this kind of thing.
+[01:37] English was the default and everyone
+[01:39] else had to adapt around it. Now, the
+[01:41] tool adapts to you instead.
+[01:44] That's a real shift in how these
+[01:46] companies are thinking about who their
+[01:47] users actually are. Here's a detail a
+[01:50] lot of people are going to miss when
+[01:52] they hear about this update.
+[01:54] This update translates the buttons, the
+[01:57] menus, the settings, all the stuff you
+[02:00] click around in. It does not force the
+[02:02] AI agent itself to answer you in a
+[02:04] different language. So you could run the
+[02:07] whole interface in Hindi and still type
+[02:09] your prompts in English.
+[02:11] The agent just responds based on what
+[02:13] you type, not what language the screen
+[02:15] happens to be set to. That's actually a
+[02:18] smart design choice when you think about
+[02:20] it. It means teams with mixed language
+[02:22] preferences, say a boss who prefers
+[02:25] Spanish and an assistant who prefers
+[02:28] English, can both use the exact same
+[02:30] tool at the exact same time without
+[02:33] stepping on each other or needing two
+[02:35] separate setups.
+[02:36] Right now, this is rolling out on
+[02:38] desktop and web for Mac, Windows, and
+[02:41] Linux. Mobile just follows whatever
+[02:43] language your phone is already set to,
+[02:46] so there's nothing extra to configure
+[02:48] there.
+[02:48] The command line version is still
+[02:50] English only for now, so if you're
+[02:52] someone who lives in the terminal, this
+[02:54] particular update doesn't touch your
+[02:56] workflow yet. Now, let's pause here for
+[02:59] a second because this is exactly the
+[03:01] kind of tool we build full playbooks
+[03:04] around.
+[03:05] Inside the AI Profit boardroom, we've
+[03:07] got a 30-day roadmap built specifically
+[03:10] around antigravity. Day one is getting
+[03:13] it installed and set up in your own
+[03:15] language.
+[03:16] Day two is connecting it to a real task
+[03:18] in your business, something small like
+[03:21] organizing leads or drafting follow-up
+[03:23] messages. Day three is building your
+[03:26] first automation that runs without you
+[03:29] touching it. We've got members already
+[03:31] using this exact tool for their own
+[03:33] businesses and four coaching calls every
+[03:36] single week where you can bring your
+[03:38] setup and get help live.
+[03:40] Link in the description or go to
+[03:42] aiprofitboardroom.com.
+[03:44] And if you want to go even deeper on
+[03:46] exactly how to set this up step by step,

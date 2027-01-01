@@ -1,0 +1,100 @@
+[03:30] delete entries.
+[03:32] Start with a few common food examples,
+[03:34] but there’s one crucial sentence you
+[03:36] should add when you try this yourself.
+[03:39] Once it's done, show me a live,
+[03:41] interactive preview.
+[03:43] By making that clear, it will open a
+[03:45] preview in the sidebar on the right once
+[03:47] it finishes building.
+[03:49] Alright, the prompt is written, so let’s
+[03:51] send it off.
+[03:53] The first version took about 10 minutes
+[03:55] because it runs in the cloud, so you
+[03:56] don’t need to stare at the screen; even
+[03:58] if you close your laptop, the task won’t
+[04:00] stop.
+[04:03] After ten minutes or so, the interface
+[04:05] appeared: the chat on the left and the
+[04:07] interactive app on the right.
+[04:09] As you can see, the pre-loaded milk
+[04:11] expires today and is at the top, while
+[04:13] the strawberries are second.
+[04:16] I tried manually adding tofu expiring
+[04:18] tomorrow, clicked save, and the list
+[04:20] immediately reordered itself, placing it
+[04:23] third, right after the strawberries.
+[04:27] The logic works perfectly, so if there’s
+[04:29] anything you don’t like, you can just
+[04:31] continue the chat to modify the
+[04:32] requirements.
+[04:34] For example, if the expiration alerts
+[04:36] aren't clear enough, I can ask it to
+[04:38] highlight items expiring within three
+[04:40] days in red and add a "What to eat
+[04:42] tonight" button.
+[04:44] The second round was much faster,
+[04:45] finished in under five minutes.
+[04:48] Tap the new button, and it suggests a
+[04:50] creamy broccoli soup based on the milk
+[04:52] and broccoli about to expire, including
+[04:54] the recipe—and you can just tap to swap
+[04:56] if you don't like it.
+[04:59] For instance, I tapped it, and it
+[05:00] immediately switched to this stir-fried
+[05:02] milk dish.
+[05:04] However, there is a detail here; I later
+[05:06] looked at the source code, and these
+[05:08] recipes were pre-written into the app by
+[05:10] Codex.
+[05:11] Tapping the button just matches the
+[05:13] ingredients, rather than asking the AI
+[05:15] every single time. One benefit is that
+[05:17] it can still provide recommendations
+[05:19] offline without extra costs. So, up to
+[05:21] this point, I haven't had to write a
+[05:23] single line of code, and it helped me
+[05:24] build an app. Then the question arises:
+[05:27] is the cloud-based preview actually
+[05:29] running on a real Mac?
+[05:31] Honestly, I initially thought OpenAI had
+[05:33] the deep pockets to set up a massive
+[05:35] farm of Macs, but it turns out that’s
+[05:36] not the case.
+[05:37] Some developers dug into its runtime
+[05:39] environment files and found that it’s
+[05:41] actually a Linux virtual machine
+[05:43] underneath.
+[05:46] An OpenAI employee who worked on Codex
+[05:48] explained why on X: for one, there
+[05:50] aren't enough resources to give every
+[05:52] user their own iOS simulator, and for
+[05:54] another, they said Apple has strange
+[05:57] terms regarding the use of macOS in the
+[05:59] cloud.
+[06:03] So, OpenAI took a clever workaround: it
+[06:06] writes actual native Apple code for you
+[06:08] , but during the preview, it compiles
+[06:10] that code into a browser-compatible
+[06:12] format so you can interact with it on
+[06:14] the web.
+[06:18] Simply put, the cloud preview is like a
+[06:20] model home you visit; you can test the
+[06:22] layout, flow, and interactions on-site,
+[06:24] but it’s not a real device environment.
+[06:28] For example, the box of tofu I manually
+[06:30] added earlier disappears as soon as I
+[06:32] hit "reload" at the bottom, reverting
+[06:34] back to the original eight ingredients.
+[06:38] Take the camera, for example. When I
+[06:40] asked if it could take pictures of the
+[06:41] ingredients directly, it told me quite
+[06:43] plainly that the camera isn't accessible
+[06:45] in the preview and would require a real
+[06:47] Apple device to function.
+[06:48] Another issue is that it can't handle
+[06:51] overly complex projects. For instance, a
+[06:53] developer ran 15 build tests on it to
+[06:55] specifically check various Apple system
+[06:58] functions, and nine of them failed.
+[07:00] So, I think using it to build

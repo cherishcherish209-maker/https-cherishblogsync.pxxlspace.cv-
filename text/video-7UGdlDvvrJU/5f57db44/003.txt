@@ -1,0 +1,100 @@
+[07:02] lightweight tools like accounting,
+[07:04] check-in, or to-do list apps is
+[07:06] perfectly fine, but expecting it to
+[07:08] handle complex applications or large
+[07:10] games is currently unrealistic. If you
+[07:12] really want to do that, I still
+[07:14] recommend getting your hands on a Mac.
+[07:16] Once you understand the principles, the
+[07:18] question I get asked most in the
+[07:19] comments is: once you've finished
+[07:21] building it, how do you install it on
+[07:22] your iPhone?
+[07:24] CodeX generates a private link for you.
+[07:27] If you log into the same account on your
+[07:29] phone and open it, you can start using
+[07:30] it.
+[07:32] But don't be misled—it's still just a
+[07:34] webpage in your browser; it hasn't
+[07:35] actually been installed on your phone.
+[07:39] Moreover, this link is bound to your
+[07:41] account, so if you send it to a friend,
+[07:43] they won't be able to open it.
+[07:45] If you absolutely must install a native
+[07:47] app on your phone, then sorry, you can't
+[07:49] get around the final step: you still
+[07:51] need a Mac.
+[07:53] If you don't have one, you can borrow
+[07:55] one from a friend, or even rent one from
+[07:57] a cloud platform.
+[08:00] You need to have CodeX bundle the
+[08:02] complete Xcode project, download it,
+[08:04] open it on that Mac using Xcode, connect
+[08:06] your iPhone, and then sign and install
+[08:09] it.
+[08:11] If it's just for personal use, you can
+[08:13] sign it with a free, standard Apple ID
+[08:15] without paying any money.
+[08:18] The only drawback is that the free
+[08:19] signature is only valid for seven days.
+[08:22] Once it expires, the app won't open, so
+[08:24] you have to reinstall it.
+[08:27] If you don't want to go through the
+[08:29] hassle every week, or if you want to
+[08:31] publish it on the Apple App Store for
+[08:32] others to use, then you'll have to pay
+[08:34] Apple the $ 99 annual developer fee, and
+[08:36] if you're publishing, you'll also have
+[08:38] to pass Apple's review process.
+[08:41] So, if I don't have a Mac on hand, can't
+[08:44] borrow one, and don't want to pay the $
+[08:46] 99, am I completely out of luck? I threw
+[08:49] this question directly to Claude, and it
+[08:51] listed four paths for me.
+[08:54] The one I recommend most is to turn it
+[08:56] into a web app, or what is commonly
+[08:57] known as a PWA, and then add it to the
+[08:59] iPhone home screen.
+[09:01] Following its lead, I had it create
+[09:03] another version; the interface remains
+[09:05] the same, it works offline, data is
+[09:07] stored locally on the phone, and it's
+[09:09] still there after closing and reopening
+[09:11] .
+[09:12] It was finished in about eight minutes.
+[09:14] The previous native preview version
+[09:15] would lose all data as soon as you
+[09:17] refreshed it. This time, I tested it
+[09:19] again by entering "chive and soft tofu,
+[09:21] " saved it, and refreshed the page; the
+[09:23] data was still there.
+[09:25] What's more, it's interesting that after
+[09:27] switching to this web version, it
+[09:29] conveniently added a camera button for
+[09:31] me, a feature that wasn't in the native
+[09:33] version earlier.
+[09:34] Once done, it bundles the entire web
+[09:36] file for you.
+[09:39] You just need to find a platform that
+[09:40] hosts static websites, upload it, and
+[09:42] you're good to go—like GitHub Pages,
+[09:44] which we covered in a previous episode,
+[09:46] where you can get a public URL.
+[09:49] Note that it must start with "https."
+[09:52] Open this link in the default Apple
+[09:54] browser, tap the share button, and
+[09:56] select "Add to Home Screen."
+[09:58] You'll then have a standalone icon on your
+[10:00] desktop, and tapping it feels just
+[10:02] like using an app.
+[10:04] With this, the Mac and the $ 99 annual
+[10:07] fee are all saved. However, I must be
+[10:09] objective here: for this web version,
+[10:11] I've only tested saving data in a
+[10:13] computer browser. I haven't put it
+[10:15] online yet, nor have I tested the camera
+[10:17] function or offline usage on an iPhone.
+[10:19] As for the native version, I only
+[10:21] downloaded the project and didn't
+[10:23] install it onto an actual phone. So, if
+[10:25] you all want to try these two routes,

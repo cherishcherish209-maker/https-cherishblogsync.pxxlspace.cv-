@@ -1,0 +1,11 @@
+【转写开始 2027-01-01 09:06:04 CST｜转写成功 2027-01-01 09:06:49 CST】
+【来源：官方字幕(transcript-api)（transcript-api），第1次尝试成功】
+[00:00] Happy 2027! Aimili VPN V1.3.26 is out
+[00:06] 1. Built-in subscriptions & QR codes
+[00:12] Manual switch updates exit IP live
+[00:17] 2. Live fraud scores + low-risk ≤40
+[00:23] Key rule: ★ Favorited IPs bypass filter
+[00:29] 3. SOCKS5 / HTTP residential outbound
+[00:37] Auto-switches Tunnel vs Proxy mode
+[00:44] Singapore residential IP: 0 fraud score
+[00:50] Tap linked video below — see you there!
