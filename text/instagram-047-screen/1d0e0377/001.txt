@@ -1,0 +1,20 @@
+How to stop ChatGPT from getting dumber 😳
+CHATGPT
+how much dumber is chatgpt in long chats
+Research shows that AI models like ChatGPT perform roughly 39% worse on average during long, multi-turn conversations compared to receiving all instructions in a single prompt.
+39%
+LLMs Get Lost In Multi-Turn Conversation
+Microsoft Research
+Model FULL
+200,000+ simulated conversations
+multi-turn conversations
+average drop of 39%
+How to fix this 👉
+Japan trip in April
+Summarize everything important from this conversation into one prompt I can paste into a new chat, including every decision we made and every detail you need.
+Keep planning my Japan trip: - April 3 to 13 - $4,000, flights included - Tokyo, Kyoto, Osaka - No shellfish, I'm allergic - Hotels near a train station - Next: redo dinner on day 6
+Got it, I'm all caught up: Dates: April 3 to 13 Budget: $4,000 with flights Route: Tokyo, Kyoto, Osaka Hotels: near a train station Food: no shellfish
+Here's the trick 👉
+Plan my mom's 60th birthday party. Before you start, ask me every question you need answered, all at once.
+Happy to. Answer these first: 1. When: What day is it? 2. Guests: How many people? 3. Budget: What can you spend? 4. Place: Home or a venue? 5. Food: Any allergies? 6. Surprise: Does she know? Then I'll plan the whole thing in one go.
+Follow and comment "Smart" and I'll DM you

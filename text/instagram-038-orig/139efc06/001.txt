@@ -1,0 +1,6 @@
+S1: If you upload a photo of any bill and type slash overcharged, it finds every single charge that you shouldn't be paying.
+S1: If you type slash price drop with anything you want to buy, it's going to check if the price dropped and then send you a notification when it's the lowest.
+S1: If you type slash refund with any order you're unhappy with, it writes the exact message that gets your money back.
+S1: If you upload a photo of anything that's broken and then type slash warranty, it tells you if it's still covered and writes the claim for you.
+S1: If you type slash paycheck, it finds every mistake that's costing you money.
+S1: And if you type refund in the comments and follow me, I'll send you 200 more codes exactly like this.

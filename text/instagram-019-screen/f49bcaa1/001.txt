@@ -1,0 +1,14 @@
+Claude must call you by your name 😳
+CLAUDE
+Start every response with my name and save this to your memory.
+Got it, Maverick — I'll start every response with your name from here on.
+Output Quality Degrades as Context Fills Up
+Claude's context window acts as its working memory...
+You never know 🤔
+Canary
+The canary is a small early warning sign, when the session begins to lose context or hallucinate.
+How to set it up 👉
+Claude: Sign in
+You're here!
+Put this into your instructions
+Follow and comment "Canary" and I'll DM you

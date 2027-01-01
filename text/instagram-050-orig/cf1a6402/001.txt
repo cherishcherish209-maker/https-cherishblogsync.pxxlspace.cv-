@@ -1,0 +1,6 @@
+S1: What happens when you ask ChatGPT to delete everything Google knows about you? I tried this and it found things that Google should have not known about me.
+S1: So first you're going to want to install the ChatGPT Chrome extension, click on it, then the model name and inside the chat box set it to high. Then just say go into my Google account and show me everything Google has saved about me.
+S1: ChatGPT is then going to open up your Google account and pull up every search you've made, every place you've been, every YouTube video you've watched, and even recordings of your voice. And mine went all the way back to 2011.
+S1: And now here's the trick. You want to stay in the same chat and then say now delete all of it and turn on auto delete so Google can never back it up. ChatGPT is then going to go through every single site and wipe them one by one.
+S1: And here's the bonus. You want to say now show me what Google has guessed about me for ads and turn that off too. And this one's honestly the creepiest because mine had guessed how much money I make and even my relationship status.
+S1: So if you want the exact prompts that I used for this, just follow me and drop erase in the comments and I'll shoot them all over to you.

@@ -1,0 +1,17 @@
+How to stop ChatGPT from getting dumber 😳
+CHATGPT
+39%
+LLMs GET LOST IN MULTI-TURN CONVERSATION
+Microsoft Research
+Salesforce Research
+200,000+ simulated conversations
+multi-turn conversations
+average drop of 39%
+How to fix this 👉
+I said no shellfish. You're right, I'm sorry. I forgot that.
+Summarize everything important from this conversation into one prompt I can paste into a new chat, including every decision we made and every detail you need.
+Keep planning my Japan trip: - April 3 to 13 - $4,000, flights included - Tokyo, Kyoto, Osaka - No shellfish, I'm allergic - Hotels near a train station - Next: redo dinner on day 6
+Here's the trick 👉
+Plan my mom's 60th birthday party. Before you start, ask me every question you need answered, all at once.
+Happy to. Answer these first: 1. When: What day is it? 2. Guests: How many people? 3. Budget: What can you spend? 4. Place: Home or a venue? 5. Food: Any allergies? 6. Surprise: Does she know? Then I'll plan the whole thing in one go.
+Follow and comment "Smart" and I'll DM you

@@ -1,0 +1,4 @@
+S1: ChatGPT makes things up about one in every ten times that it answers you. So here's the exact prompt to force it to always tell the truth.
+S1: So first you're going to want to come over to ChatGPT, click on your name, then settings, then personalization, and under custom instructions paste in this. Never guess. If you're not sure, say I don't know. Back every fact with a real source I can check and tell me how confident you are in every answer. Then just hit save. And from now on, ChatGPT remembers this at the start of every chat.
+S1: And now here's the trick. After any answer that really matters, say what in your last answer are you least sure about? And ChatGPT is going to tell you exactly which part you need to double-check.
+S1: So if you want my full-length truth prompt for ChatGPT, just follow me and drop truth in the comments and I'll shoot it over to you.

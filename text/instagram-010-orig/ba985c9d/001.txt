@@ -1,0 +1,10 @@
+S1: С Новым годом!
+S2: Mutlu yıllar!
+S3: ¡Feliz Año Nuevo!
+S4: Happy New Year!
+S5: Bonne année à tous !
+S6: 새해 복 많이 받으세요!
+S7: Happy New Year!
+S8: ¡Feliz Año Nuevo!
+S9: سنة سعيدة!
+S10: 祝世界瓦友 新年快乐

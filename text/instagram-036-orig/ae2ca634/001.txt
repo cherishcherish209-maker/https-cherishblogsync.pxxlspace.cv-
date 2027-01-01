@@ -1,0 +1,7 @@
+S1: What happens when you ask Claude to stop your phone from listening to you? I tried this and it caught three apps using my microphone when I wasn't even on my phone.
+S1: First you're going to want to open up your settings on your iPhone, then go to privacy and security, scroll all the way down to app privacy report and turn it on.
+S1: Once you leave it on for a few days, you're going to want to mirror your iPhone to your Mac. Just click iPhone mirroring in your dock and then type in your phone's passcode.
+S1: Now set up Claude. Come over to computer use, just go to settings, capabilities, scroll down and turn on computer use.
+S1: Then come over to Claude and make sure your computer use is turned on. Just go to settings, then say my phone is mirrored to my computer. Go on it, open my app privacy report and find every app that's using my microphone when I wasn't even on my phone.
+S1: Once you leave it on for a few days, you're going to want to mirror your iPhone to your Mac... Claude is then going to go into your settings and shut off the microphone for every single one of them.
+S1: If you want the exact prompt that I use for this, just follow me and drop listen in the comments and I'll shoot it over to you.

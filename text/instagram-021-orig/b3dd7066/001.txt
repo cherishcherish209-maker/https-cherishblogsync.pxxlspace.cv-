@@ -1,0 +1,8 @@
+S1: What happens when you ask Claude to apply to as many jobs as possible? I tried this and literally landed seven interviews in 24 hours.
+S1: First, open Claude, upload your resume and say, act as a senior recruiter. Based on my resume, list every single job title I'm qualified for and the exact keywords ATS system scan for in each so I can apply to as many as possible.
+S1: Once you get the results, you want to stay in the same chat and run the second prompt.
+S1: Rewrite my resume into a master template I can tailor instantly to any job. Use the Google XYZ formula and strip out any red flag a hiring manager would spot in under 10 seconds.
+S1: Now here's the final bonus prompt that actually makes the difference.
+S1: Head over to Claude Cowork at the Chrome connector and then say, go on my LinkedIn, apply to as many jobs as you can that match my resume, customizing each application based on the job description.
+S1: Claude is then going to open your browser and apply to every single one while you do absolutely nothing.
+S1: If you want all these prompts and more, follow me and comment apply and I'll shoot them over to you.
