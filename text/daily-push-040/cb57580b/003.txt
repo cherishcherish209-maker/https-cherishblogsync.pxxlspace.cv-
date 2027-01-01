@@ -1,0 +1,100 @@
+[05:39] technology companies putting it all
+[05:41] together for you. So how would you
+[05:42] start? You go on Claude and you
+[05:44] basically find the top companies and the
+[05:46] top startups, test the product yourself,
+[05:47] and then you find businesses that would
+[05:49] potentially want to buy this kind of
+[05:51] things. [music] And how much can you
+[05:53] charge? $1,000 to $10,000 to install the
+[05:55] thing and then maybe hundreds of dollars
+[05:57] or even thousands of dollars per month
+[05:58] to keep it actively running. So if you
+[06:00] were to visualize AI implementation,
+[06:02] basically AI has a startup, right? They
+[06:04] have some proprietary data and models.
+[06:06] You [music] just basically just
+[06:08] middleman it. You install it for the
+[06:09] company. You find the client that wants
+[06:11] to install it, and then you charge a
+[06:13] profit, right? And the business
+[06:14] basically pays for it. And why would
+[06:15] they pay for it? Because that software
+[06:17] or that AI product helps them make more
+[06:19] money, save time, and save money. Okay,
+[06:22] so basically I created a Claude skill,
+[06:23] and if you want this skill and follow
+[06:24] along, you can use the link in the
+[06:26] description to get it for free.
+[06:27] Essentially use the skill and then you
+[06:29] would say, hey, I'm looking for the top
+[06:30] companies where I can sell AI
+[06:31] implementation. Find these startups and
+[06:33] then, [music] you know, make a list of
+[06:34] them, right? Once you run the skill,
+[06:35] it's going to create a list for you like
+[06:37] this, right? Same model of like AI
+[06:38] startup. You are the middleman. You sell
+[06:40] to local businesses. Doesn't have to be
+[06:41] local either, by the way. And then here
+[06:43] we have a few companies that have raised
+[06:45] a lot of money. So with all this money,
+[06:47] their product probably is pretty good.
+[06:49] And so we rank in all the products, how
+[06:50] much money they raised. Uh for example,
+[06:52] let's say Broccoli, right? Broccoli
+[06:53] raised $50 million. It's a AI agent that
+[06:56] answers contractor calls for like HVAC
+[06:59] and plumbing and all that kind of stuff.
+[07:00] So you see like um on YouTube, [music]
+[07:02] like people are always saying like, oh,
+[07:03] sell the HVAC, right? And it's true.
+[07:04] These guys buy. But why would you want
+[07:06] to make this whole software for them
+[07:08] when you can [music] just use a company
+[07:11] that raised $50 million and it has all
+[07:13] the data already and you can just
+[07:14] install it and get paid a profit. And
+[07:16] why would a company pay you to do this
+[07:18] versus doing it themselves? Because they
+[07:20] don't know how to integrate it. They
+[07:21] don't know how to run it. And even if
+[07:22] they ran it themselves, they're going to
+[07:23] have to pay someone a full-time salary
+[07:25] to do it. So might as well pay you the
+[07:26] AI expert. So not only can you install
+[07:29] one software, but you can look at their
+[07:30] business and find other things you can
+[07:31] install and then you can make more money
+[07:33] on top of that, right? It's very similar
+[07:34] to how in the past when Salesforce,
+[07:37] Oracle, which I used to work at Oracle,
+[07:39] you know, were are still very popular.
+[07:40] There were a lot of consulting companies
+[07:41] that came out of nowhere and they just
+[07:43] installed it for you and helped [music]
+[07:44] you run it. And they made a lot of money
+[07:45] doing that. So basically history is kind
+[07:48] of repeating itself, except it's taking
+[07:50] the form of like AI. AI essentially is
+[07:52] new software. So let's go ahead and rank
+[07:54] AI implementation, AI consulting. Easy
+[07:56] to start. I give it four out of five
+[07:58] because really you're just finding
+[07:59] companies that need it, install it,
+[08:01] pretty much it. You can use Claude to
+[08:02] help figure out the whole thing. Speed
+[08:04] to first client, four out of five
+[08:05] because you're leveraging on the demand
+[08:08] that is in the market and you have a
+[08:10] product that can solve [music] it and
+[08:11] you don't have to build it yourself,
+[08:12] right? Active buyers, five out of five.
+[08:13] People need this, they want it, they
+[08:15] want to make more money. Competition,
+[08:16] not a lot of people are doing this
+[08:17] because these startups only raise this
+[08:19] money like in the last 12 months.
+[08:20] Long-term potential, four out of five.
+[08:22] There definitely will be more
+[08:23] competitors coming in, but I think if

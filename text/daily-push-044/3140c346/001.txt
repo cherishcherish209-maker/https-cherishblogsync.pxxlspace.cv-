@@ -1,0 +1,100 @@
+【来源：官方自动字幕（39k6CK760TE.en-orig.json3），第2次尝试成功】
+[00:00] Physics is the rule book for everything
+[00:02] that moves, which, bad news, is
+[00:05] everything. Your coffee is cooling down
+[00:07] right now. Leave it alone for a thousand
+[00:09] years and it will never warm itself back
+[00:11] up, not once.
+[00:13] The moon is falling toward Earth right
+[00:15] now. It has been falling your entire
+[00:17] life. It never lands. And the map on
+[00:20] your phone only works because someone
+[00:22] corrected the clocks in orbit for time
+[00:24] running faster up there.
+[00:26] Time running faster, like it's late for
+[00:29] something. So, how does one rule book
+[00:31] cover a mug, a moon, [music] and time
+[00:33] itself? Fair question. The answer starts
+[00:36] with something extremely dumb, a shove,
+[00:39] and it ends deep inside an atom where
+[00:41] even the experts admit they don't really
+[00:43] get it.
+[00:45] Put a hockey puck on ice and give it a
+[00:47] shove. It slides and slides and keeps
+[00:51] sliding, way longer than feels polite.
+[00:53] Now, shove a brick across a carpet. It
+[00:56] stops almost instantly. Look at the
+[00:58] brick and you'd guess that things
+[01:00] naturally want to stop. Nope. Things
+[01:02] don't want anything. A moving object
+[01:04] keeps moving in a straight line at the
+[01:06] same speed until a force messes with it.
+[01:09] A still object stays still. That's
+[01:11] inertia. In plain English, stuff is lazy
+[01:14] about changing what it's already doing.
+[01:16] The brick stopped because the carpet was
+[01:18] rubbing against it. That rubbing is a
+[01:20] force called friction. Ice barely has
+[01:23] any, hence, hockey. You've felt inertia
+[01:25] in a car. The driver slams the brakes.
+[01:28] The car stops. You don't. Your body just
+[01:31] keeps doing what it was doing, which is
+[01:32] going forward until the seat belt
+[01:34] applies a force and changes its mind.
+[01:37] This is Newton's first law. Isaac Newton
+[01:39] published it in 1687 in a book called
+[01:42] The Principia, along with two more laws
+[01:44] of motion and the law of universal
+[01:46] gravitation. Pretty productive book. So,
+[01:49] what's a force? A push or a pull in some
+[01:51] direction, a kick, a magnet, your friend
+[01:54] shoving you into a pool. All forces.
+[01:57] Newton's second law says what a actually
+[02:00] does. Force equals mass times
+[02:02] acceleration. F equals m a. Mass is how
+[02:06] much stuff something is made of.
+[02:07] Acceleration is how fast its speed or
+[02:10] direction is changing, [music] not the
+[02:11] speed itself, the change. So, push an
+[02:14] empty shopping cart and a full one
+[02:16] equally hard. The empty one shoots off.
+[02:18] The full one barely budges. Same force,
+[02:21] more mass, less acceleration. That's the
+[02:23] whole law. You've been doing physics
+[02:25] every time you went grocery shopping.
+[02:27] The unit of force is even named after
+[02:30] him. One Newton is the push that speeds
+[02:32] up 1 kilogram by 1 meter per second
+[02:34] every second. That's about what a 100
+[02:37] gram bar of chocolate weighs in your
+[02:38] hand. Not a lot. Newton was a modest
+[02:41] unit. Third law. Every action has an
+[02:43] equal and opposite reaction. Push on a
+[02:46] wall, and the wall pushes back on you
+[02:48] exactly as hard. That's why punching a
+[02:50] wall hurts your hand and not the wall's
+[02:52] feelings. Rockets are this law with a
+[02:55] budget. A rocket throws hot gas out of
+[02:57] the back. The gas pushes the rocket
+[02:59] forward. That's it. No air needed. In
+[03:01] fact, rockets work better in space than
+[03:03] in air. Puck, cart, rocket.
+[03:06] Forces change how things move. But
+[03:09] here's a problem. Drop your keys. Nobody
+[03:11] pushed them. Nobody's touching them, and
+[03:13] they still speed up all the way to the
+[03:15] floor. So, who's doing the pushing?
+[03:19] Newton had a story about this. Years
+[03:21] later, he and a friend took tea in a
+[03:23] garden under some apple trees, and
+[03:25] Newton told him that's exactly the kind
+[03:27] of spot he was in when the idea of
+[03:28] gravity first hit him, sparked, in his
+[03:31] telling, by an apple falling while he
+[03:33] sat there thinking. Nobody gets bonked
+[03:35] on the head in that version. Sorry. His
+[03:38] big idea? Every mass pulls on every
+[03:40] other mass. The Earth pulls on you. You
+[03:43] pull on the Earth. You pull on your
+[03:44] phone, the moon, and the stranger across
+[03:46] the room, just very weakly because

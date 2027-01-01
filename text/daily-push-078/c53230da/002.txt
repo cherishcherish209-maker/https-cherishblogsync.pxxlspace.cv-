@@ -1,0 +1,66 @@
+[04:31] Wednesday. Much of that money went to AI
+[04:34] companies that then buy its chips, which
+[04:36] ties Nvidia's fortunes even closer to
+[04:39] the AI boom. [snorts] Analysts told CNBC
+[04:42] the company could pull back on that kind
+[04:44] of financing in 2027 if the swings in AI
+[04:48] stocks continue. Remember, S&P cut
+[04:51] Nvidia's credit rating just this week.
+[04:54] Next, chat GPT. Your chats now follow
+[04:58] you from your iPhone into Word, Excel,
+[05:00] and PowerPoint.
+[05:03] Open AAI is rolling out shared chat
+[05:05] history for its Microsoft Office addin
+[05:08] 9to5 Mac reported on Tuesday. Start a
+[05:11] question on your phone, then open that
+[05:13] same chat inside a spreadsheet on your
+[05:15] Mac. The addin works on every chat GPT
+[05:18] plan, including free. Two catches. Excel
+[05:22] chat still can't use memory and it does
+[05:24] not reach the Google Sheets addin.
+[05:27] AI voice. Google's Gemini is now riding
+[05:31] in a Cadillac.
+[05:33] On Tuesday, General Motors began rolling
+[05:35] out its Gemini powered OnStar Assistant,
+[05:38] starting with eligible 2027 Cadillac
+[05:41] Lyric vehicles. It arrives as an
+[05:43] over-the-air update and drivers opt in.
+[05:46] Reports say it is included in OnStar
+[05:49] basics with no extra fee. Silverado and
+[05:52] Sierra trucks are expected next year.
+[05:55] One open question, how much works
+[05:57] without a signal? Google and Cadillac
+[06:00] described that differently for builders.
+[06:03] A Vienna company called Aendil released
+[06:06] Pyro on Monday, December 21st. It calls
+[06:10] it an open-source operating system for
+[06:12] AI agents.
+[06:14] The idea, long-running agents that
+[06:17] several people can share, running on
+[06:19] hardware you control, not just in
+[06:21] someone else's cloud. It is a public
+[06:23] alpha, so expect rough edges. Edendil
+[06:26] also announced a $25 million seed round
+[06:30] led by USV, Excel, and Balderton.
+[06:33] New tech, China's Moonshot AI released
+[06:37] Kimmy K 3.2 Flash, a smaller, cheaper
+[06:40] model. Reports give the date as December
+[06:43] 21st or 22nd.
+[06:46] It reads text, images, and video, and
+[06:48] coverage says it can hold 1 million
+[06:51] tokens at once. It is rolling out in
+[06:53] Moonshots apps first. The developer API
+[06:56] and open weights are promised in the
+[06:58] coming weeks. And our daily AI video
+[07:01] check. No new video model in the last 3
+[07:04] days. That's the AI daily brief for
+[07:07] Thursday, December 24th, 2026.
+[07:11] The big picture and this is my opinion.
+[07:15] AI is getting more powerful and this
+[07:18] week even its makers and its outside
+[07:20] checkers are saying the oversight has to
+[07:23] catch up. So here is my question for
+[07:25] you. Should the government be able to
+[07:27] cap how smart AI gets? Tell me in the
+[07:30] comments. Merry Christmas Eve. Subscribe
+[07:33] for the daily brief.

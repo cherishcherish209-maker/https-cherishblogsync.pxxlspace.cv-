@@ -1,0 +1,100 @@
+[04:09] bold and thin. But it's not just about
+[04:12] looking cool. [संगीत]
+[04:13] Contrast is really about accessibility
+[04:16] and when things are clear, people
+[04:18] [संगीत] can actually read them and find
+[04:21] their way around. So, quick hack for
+[04:24] normal body [संगीत] text.
+[04:26] You want a contrast ratio of at least
+[04:29] 4.5
+[04:30] to 1 against the background. That's
+[04:33] [संगीत] the accessibility standard.
+[04:35] There are plugins at Figma that check
+[04:37] [संगीत] it in like 10 seconds. So there
+[04:40] is no excuse. And don't rely on color
+[04:44] alone. Mix it with size and weight too.
+[04:48] That way it still work for someone who
+[04:50] [संगीत] is color blind or even if it's
+[04:53] printed in black and white. And trust
+[04:55] me, if you mention accessibility in an
+[04:58] interview, you are already ahead of most
+[05:01] of the candidates. Big companies
+[05:04] actually get audited on this stuff.
+[05:07] Okay, number [संगीत] four is repetition.
+[05:10] Repetition, repetition, repeat. [संगीत]
+[05:13] Yeah, you get it. Repetition kind of
+[05:16] gets a bad name, right? But in design,
+[05:19] it's literally what builds a brand.
+[05:22] [संगीत] Think about it. One shape on its
+[05:24] own, you might think it's a logo, but
+[05:27] you see that the same shape three times,
+[05:30] now it has [संगीत] theme. Whatever gets
+[05:33] repeated is what people remember. And
+[05:36] it's also [संगीत]
+[05:37] just about being consistent. Same color,
+[05:40] same fonts, and same tone of voice
+[05:43] across everything you make.
+[05:46] So what I do is I don't design [संगीत]
+[05:48] screens. I design pieces. One button,
+[05:52] one card, one input field, and then I
+[05:56] reuse them everywhere.
+[05:57] [संगीत]
+[05:57] That's honestly how a design system
+[06:00] starts. And this is [संगीत] huge for
+[06:02] your career because when you join
+[06:05] company, you are almost never designing
+[06:07] from scratch. You are walking inside a
+[06:10] design [संगीत] system. People who think
+[06:13] in components get hired faster and they
+[06:16] grow faster.
+[06:17] Simple as that. Number five is
+[06:20] proportion. Proportion [संगीत]
+[06:22] is just how big things are compared to
+[06:25] each other and it kind of come naturally
+[06:29] after you [संगीत] have sorted out
+[06:31] emphasis, balance and contrast.
+[06:34] The basic rule is things [संगीत] that
+[06:36] are similar should be similar in size.
+[06:40] If two cars are doing the same job, why
+[06:43] would one be bigger? It just [संगीत]
+[06:45] looks off. A really easy hack here is to
+[06:48] use a typeface. Don't just pick random
+[06:51] fault sizes. Pick a ratio something like
+[06:54] 1.25
+[06:56] and build from there.
+[06:57] 16, [संगीत]
+[06:58] 20, 25, 31. Your typography just feels
+[07:03] like it's fit together and keep it to
+[07:07] like four or five text sizes. [संगीत]
+[07:09] If you have got 11 different font sizes
+[07:12] in one project, that's not a design,
+[07:15] that's chaos. Number six [संगीत] is
+[07:18] movement.
+[07:19] And no, movement doesn't really mean
+[07:22] animation. [संगीत]
+[07:23] It's about how your eyes travel across a
+[07:27] design. Good movement kind of tells a
+[07:30] little story.
+[07:31] [संगीत]
+[07:31] There is a clear start and a clear end.
+[07:34] You know where to look first and you
+[07:36] know where you are supposed to end up.
+[07:39] And you can guide that with color really
+[07:42] subtly. Curve shape do it too. Even the
+[07:45] direction someone's looking in a photo,
+[07:47] [संगीत] your eye just follows it. So one
+[07:51] thing to know, people usually scan text
+[07:53] heavy [संगीत] pages in a F shape and
+[07:56] simpler pages in a Z shape. So put your
+[08:00] main message and your button along those
+[08:03] paths and always, always end on an
+[08:07] action, a button, a form, a [संगीत] next
+[08:10] step because in UX, where the eye goes
+[08:14] is where the click goes [संगीत] and that
+[08:16] click is literally what the business is
+[08:18] paying you for.
+[08:19] And finally, the last one, which [संगीत]
+[08:22] funny enough is all about that's left,
+[08:26] white space. White space is the
+[08:29] so-called empty [संगीत] bits in your
+[08:31] design and when you adjust it, you are

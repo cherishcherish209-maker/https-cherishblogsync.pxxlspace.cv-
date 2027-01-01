@@ -1,0 +1,100 @@
+[04:25] Claude finds it on its own. You don't
+[04:28] have to write a skill from scratch
+[04:30] either. Ask Claude, write me a skill
+[04:32] with design rules for modern product
+[04:34] websites.
+[04:36] Then read it and cut anything you don't
+[04:38] agree with. The more websites you build,
+[04:42] the better your skill gets because every
+[04:45] time you fix something, you can add that
+[04:47] rule to the file.
+[04:49] Now the picture.
+[04:51] Why a picture? Because modern means
+[04:54] something different to everyone. A
+[04:56] picture means one thing. I asked [music]
+[04:59] ChatGPT to design a concept screen for
+[05:02] the tool, the headline, the calculator
+[05:05] card, one green accent.
+[05:07] Three things made that prompt work. I
+[05:10] named the exact color, I listed what
+[05:12] goes on the screen, and I told it what
+[05:14] not to do, like fake logos or stock
+[05:17] photos.
+[05:18] Here's what came back. It's not a
+[05:21] website, just a picture of one. And
+[05:24] that's exactly what we want. A picture
+[05:27] is fast to change.
+[05:29] If you don't like it, ask for another
+[05:32] one in 10 seconds before a single line
+[05:35] of code exists. I dropped it in the
+[05:37] project folder next to the skill.
+[05:40] Claude can look at images, so now it has
+[05:43] the rules and the feel. Time to tell it
+[05:46] what to build. Here's the whole prompt.
+[05:51] First line, what the product is and who
+[05:54] it's for. [music] An instant quote tool
+[05:56] for local service businesses. Then the
+[05:59] sections in order, a hero with the
+[06:01] product, three steps, the calculator,
+[06:04] pricing $39 a month, a final call to
+[06:08] action.
+[06:09] The calculator is the one thing that has
+[06:12] to work for real.
+[06:13] Pick a service, set a size, choose how
+[06:16] often, see a price range and book. Then
+[06:20] the look. Follow the skill. Follow the
+[06:23] picture.
+[06:24] Plain HTML so it runs anywhere and great
+[06:28] on phones.
+[06:30] Then the business details, which trades,
+[06:32] a light theme with one dark section and
+[06:35] sample prices that say they're samples.
+[06:39] And the last line is my favorite. When
+[06:41] you're done, open it and check your own
+[06:44] work on a laptop and on a phone. The
+[06:47] full prompt is in the description, so
+[06:50] you can copy it and swap in your own
+[06:52] idea.
+[06:54] Notice what's not in there. No code. No
+[06:58] design words I'd have to look up. Just
+[07:01] what I want in the order I want it.
+[07:04] Three mistakes I see all the time. One,
+[07:08] being vague. Make me a nice website gets
+[07:11] you the purple template. [music] Name
+[07:14] the product, the customer and the
+[07:16] sections.
+[07:18] Two, asking for everything at once.
+[07:21] [music] Get the page right first. Add
+[07:24] extras like the form and the share image
+[07:26] later, one sentence at a time.
+[07:29] Three, forgetting to ask Claude to check
+[07:31] its work. That one line at the end saves
+[07:35] you from opening a broken page on your
+[07:37] phone in front of a client.
+[07:39] I hit send and Claude gets to work.
+[07:43] First, it reads the skill and looks at
+[07:45] the picture the same way you'd read a
+[07:48] brief before starting a job.
+[07:51] Then it makes a short plan, write the
+[07:53] page, check it in a browser and fix what
+[07:56] it finds. Now it builds. I sped this
+[08:00] part up.
+[08:01] In real time, it took eight and a half
+[08:03] minutes. The page itself,
+[08:07] the
+[08:09] and the calculator logic. Then, without
+[08:12] me asking twice, it opens the page in a
+[08:15] browser and checks it, first on desktop,
+[08:18] then [music] at phone width.
+[08:20] And it tells me what it built and what
+[08:23] it fixed along the way. I didn't open a
+[08:26] single file myself. Let's [music] open
+[08:29] it.
+[08:31] Big, sharp headline. [music] The product
+[08:35] right next to it, and it's live. The
+[08:37] code changes on its own. Notice why it
+[08:40] doesn't look like a template.
+[08:43] One font in a few sizes, one green
+[08:46] accent, cards with soft depth, and copy
+[08:50] written for lawn care owners, not
+[08:52] filler.

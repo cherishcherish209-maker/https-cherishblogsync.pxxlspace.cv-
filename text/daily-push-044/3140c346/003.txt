@@ -1,0 +1,100 @@
+[07:37] 840,000
+[07:39] joules. That's enough to lift a 100
+[07:41] kilogram fridge about 850 meters
+[07:44] straight up, if your body were a perfect
+[07:46] machine. Have you met your body? There's
+[07:49] also how fast you spend it. That's
+[07:51] power, and it's measured in watts. One
+[07:54] watt is one joule every second. So a 10
+[07:57] watt light bulb burns through 10 joules
+[07:59] every second it's on. That's 10
+[08:01] chocolate bar lifts a second just to
+[08:03] light your hallway.
+[08:04] Back to motion. Kinetic energy is one
+[08:07] half mass times speed squared. Squared
+[08:10] is the scary part. Double your speed and
+[08:13] you carry four times the energy. Triple
+[08:15] it and you carry nine times. So, a car
+[08:17] crash at 100 kilometers per hour isn't
+[08:20] twice as bad as one at 50. It's four
+[08:22] times the energy that has to go
+[08:24] somewhere. Physics doesn't do speed
+[08:26] limits. It just does math.
+[08:28] Speaking of going somewhere, hit the
+[08:29] brakes and the car stops. Its kinetic
+[08:31] energy didn't vanish. It can't. Friction
+[08:34] in the brakes turned it into heat. The
+[08:36] brakes get hot, which raises an awkward
+[08:38] question. What even is hot?
+[08:42] Zoom into your coffee. Weigh in. It's
+[08:45] made of molecules and they are not
+[08:47] sitting still. They're jiggling,
+[08:49] bumping, bouncing off each other.
+[08:51] Temperature is just a measure of how
+[08:52] hard they jiggle, on average. Hot
+[08:54] coffee, fast jiggle. Iced coffee, slow
+[08:57] jiggle. So, when the car's brakes got
+[09:00] hot, the car's neat forward motion
+[09:02] turned into tiny chaotic jiggling. Same
+[09:05] energy, way less organized. Slow the
+[09:07] jiggling down enough and you hit the
+[09:09] floor. Absolute zero. Minus 273.15
+[09:14] degrees Celsius. Minus 459.67
+[09:17] Fahrenheit. Back in the day, scientists
+[09:20] called it infinite cold. Today, we call
+[09:22] it zero Kelvin because the Kelvin scale
+[09:24] starts right there at absolute zero. No
+[09:27] negative numbers, no drama. On that
+[09:29] scale, a comfy room sits at about 294
+[09:32] Kelvin, which sounds hot. It isn't. It's
+[09:35] just counting from the real bottom.
+[09:37] Now, heat has a habit. It flows from hot
+[09:40] to cold, always. Your coffee warms the
+[09:43] room. The room never pays it back. Drop
+[09:45] an ice cube in a drink and the ice melts
+[09:47] while the drink cools. You have never
+[09:49] once seen a drink spontaneously freeze
+[09:52] into an ice cube while the glass gets
+[09:53] warmer.
+[09:55] And it's a one-way door in another
+[09:57] sense, too. Friction can turn all of a
+[09:59] car's motion into heat. The reverse
+[10:01] never happens. A hot brake disc sitting
+[10:03] still will never spontaneously cool down
+[10:06] and shove the car forward. Shame. Free
+[10:09] parking lot rides. That's the second law
+[10:11] of thermodynamics, and it comes with a
+[10:13] famous word, entropy. In plain English,
+[10:16] entropy counts how many ways the tiny
+[10:18] pieces of something can be shuffled
+[10:19] around without you noticing any
+[10:21] difference. Few arrangements, low
+[10:23] entropy. Meet tons of arrangements, high
+[10:26] entropy. Messy. Molecules drift from
+[10:28] setups with few arrangements to setups
+[10:30] with many, not because the universe
+[10:32] hates you, messy just has more options.
+[10:35] The law says the total entropy of an
+[10:37] isolated system never goes down. Yes,
+[10:40] you can clean your room. Your room's
+[10:42] entropy drops, but to do it, you burned
+[10:44] food and gave off body heat. Add it all
+[10:46] up, and the total mess still went up.
+[10:49] Sorry. A physicist named Ludwig
+[10:51] Boltzmann turned this counting idea into
+[10:53] a short equation. It's carved on his
+[10:55] tombstone. That's commitment to a bit.
+[10:57] And here's the strange part. Film two
+[11:00] billiard balls bouncing off each other
+[11:01] and play it backwards, looks fine. Film
+[11:04] your coffee cooling and play it
+[11:05] backwards, you instantly know it's fake.
+[11:07] The British physicist Arthur Eddington
+[11:09] called this one-way street the arrow of
+[11:12] time, and he believed it was somehow
+[11:13] tied to entropy. Back in the coffee,
+[11:16] those jiggling molecules are made of
+[11:17] atoms, and atoms carry something even
+[11:20] more dramatic than heat.
+[11:23] Rub a balloon on your hair. Now your
+[11:25] hair stands up and follows the balloon

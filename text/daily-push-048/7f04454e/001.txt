@@ -1,0 +1,100 @@
+【来源：官方人工字幕（paG8n8z-1ME.en.json3），第1次尝试成功】
+[00:00] You started a course.
+[00:02] You completed twelve percent.
+[00:04] Then you stopped.
+[00:06] Or you finished one,
+[00:07] and a month later you couldn't explain
+[00:10] a single thing from it.
+[00:12] In the next few minutes,
+[00:13] I will show you why that happens,
+[00:16] and a three-step way to learn anything.
+[00:19] But first, a question.
+[00:21] In 1984, a scientist tested 733 people
+[00:26] on the Spanish they learned at school.
+[00:29] For some of them,
+[00:30] that was fifty years ago.
+[00:32] They forgot a lot in the first
+[00:34] few years. After that,
+[00:36] they almost stopped forgetting.
+[00:39] Even fifty years later,
+[00:41] they still remembered a lot.
+[00:43] So why did some people still remember
+[00:46] their Spanish? Take a guess.
+[00:48] I will tell you later.
+[00:51] Most of us think a forgotten memory
+[00:53] is gone. Deleted,
+[00:55] like deleting a file from a computer.
+[00:58] But many scientists think it's often still
+[01:01] there. Your brain just can't reach it.
+[01:05] Like a path in the grass.
+[01:07] When people walk on it,
+[01:08] it stays clear.
+[01:10] When nobody walks on it,
+[01:12] it fades.
+[01:13] So how fast does it fade?
+[01:15] In the 1880s,
+[01:17] a man, Hermann Ebbinghaus,
+[01:19] tested his own memory.
+[01:21] He learned a list of made-up words,
+[01:24] then checked how many he could remember.
+[01:27] Within a few hours,
+[01:28] he forgot most of the words.
+[01:30] After that, the forgetting slowed down.
+[01:33] In 2015, scientists did the same test
+[01:37] again. They got almost the same result.
+[01:41] So your brain didn't delete it.
+[01:44] It just can't reach it,
+[01:46] the place where it is stored.
+[01:48] Then how do you make sure it
+[01:50] always can?
+[01:51] What you learn is stored in brain
+[01:54] cells, and the cells are linked to
+[01:56] each other. Scientists believe that each time
+[01:59] you use a memory,
+[02:01] those links get stronger.
+[02:03] So what do most of us do
+[02:05] with what we learned?
+[02:06] We read it again.
+[02:08] In 2006, two scientists gave students a
+[02:11] short text to remember.
+[02:13] One group read it four times.
+[02:15] The other group read it once,
+[02:17] then wrote down everything they could remember,
+[02:21] three times, without looking.
+[02:23] Five minutes later,
+[02:25] when they were tested,
+[02:26] the readers remembered more.
+[02:29] But a week later,
+[02:30] it flipped. The writers remembered 61 percent.
+[02:34] The readers, only 40 percent.
+[02:37] So doing it yourself,
+[02:39] from memory, keeps the path clear.
+[02:42] Coming back to it after a gap
+[02:44] helps too. You want to remember it
+[02:47] for longer? Leave bigger gaps.
+[02:50] Now, your guess.
+[02:52] Which people still remember their Spanish fifty
+[02:55] years later? The ones who learned it
+[02:58] well in the first place.
+[03:01] So the rule is:
+[03:02] do it from memory,
+[03:04] come back after a gap,
+[03:06] and learn it well.
+[03:07] But most people never get that far.
+[03:10] They quit first.
+[03:12] I've seen it again and again.
+[03:15] We don't quit because it's hard.
+[03:17] We quit because we can't see any
+[03:21] result.
+[03:22] You read a chapter.
+[03:23] You watch a video.
+[03:25] By the end of the day,
+[03:26] there's nothing you made that you can
+[03:29] actually see. So it starts to feel
+[03:31] boring.
+[03:33] Say you want to learn AI.
+[03:34] You start with Python,
+[03:36] learning the syntax,
+[03:38] the rules of the code,
+[03:39] one piece at a time.
+[03:41] Then the math:

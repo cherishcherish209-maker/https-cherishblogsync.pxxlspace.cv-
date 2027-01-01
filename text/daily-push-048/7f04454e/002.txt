@@ -1,0 +1,100 @@
+[03:42] calculus, statistics. Then how machine learning works
+[03:46] on paper. Then deep learning,
+[03:49] and so on.
+[03:50] You stick with it for weeks,
+[03:52] then months, but you still haven't built
+[03:56] anything. That's where I see most people
+[03:58] quit: somewhere in the math.
+[04:02] Or you say you want to build
+[04:03] websites. You start with HTML,
+[04:06] CSS, moving boxes and colors around a
+[04:10] page. And right there,
+[04:12] in those first steps,
+[04:14] so many people give up.
+[04:16] Sound familiar?
+[04:18] It's not just you.
+[04:19] In MIT and Harvard's free online courses,
+[04:23] out of every 100 people who plan
+[04:25] to finish, only about 15 did.
+[04:29] Now imagine a walking robot you built,
+[04:32] taking its first steps.
+[04:34] Or a paper toy you folded yourself.
+[04:37] That feels completely different.
+[04:40] So the way to stop quitting isn't
+[04:42] more willpower. It's a different way to
+[04:45] learn, in three steps.
+[04:47] Step one. Pick one goal,
+[04:49] and mark exactly where it ends.
+[04:52] Think of a boat on a river.
+[04:55] If no stop is marked on the
+[04:56] map, you never know when to stop.
+[04:59] You just keep sailing, forever.
+[05:02] Many studies back this up.
+[05:04] A clear goal works better than "just
+[05:06] do your best".
+[05:08] But first, you have to pick the
+[05:10] right goal. Don't write "learn AI".
+[05:13] Write: get hired as a machine learning
+[05:16] engineer. Business? Make my first sale online.
+[05:20] Robotics? Build a robot arm that sorts
+[05:23] things by color.
+[05:24] Each one has a result you can
+[05:26] see. Write yours in one sentence.
+[05:30] That's your pin on the map.
+[05:32] Step two. Find out exactly what your
+[05:36] goal asks for.
+[05:37] From real sources,
+[05:39] not guesses.
+[05:40] If you guess,
+[05:41] you learn what you think matters.
+[05:44] That's how people end up studying things
+[05:46] their goal doesn't even ask for.
+[05:49] On the river,
+[05:50] these are the bends and rapids between
+[05:53] you and your pin.
+[05:55] Now they're on your map.
+[05:57] So you want an AI job at
+[05:59] Meta, Apple, Amazon,
+[06:02] Netflix or Google.
+[06:04] Don't guess what they want.
+[06:05] Open their real job posts.
+[06:08] Here's one real job post from Meta.
+[06:11] It asks for Python,
+[06:12] and tools like PyTorch.
+[06:14] Building AI that ranks,
+[06:16] recommends or understands language.
+[06:19] Testing it with real users.
+[06:21] And leading projects across teams.
+[06:25] Or say you want to start a
+[06:26] business. The US government's small business office
+[06:29] lists the steps:
+[06:31] study your market,
+[06:33] write a plan,
+[06:34] count your costs,
+[06:35] then register and get your licenses.
+[06:39] Cybersecurity, software, robotics,
+[06:42] a business. Same move.
+[06:44] Your goal tells you what to learn.
+[06:47] So now you have your checklist,
+[06:49] and every line on it came from
+[06:51] the real world.
+[06:53] Step three. Turn the checklist into small
+[06:56] missions. Don't learn the checklist one at
+[06:59] a time. Build missions instead,
+[07:01] where each one covers several lines at
+[07:04] once. That's mission-based learning.
+[07:06] Each one a few hours long,
+[07:09] each one ending in something you can
+[07:11] see working.
+[07:12] Why small? Research finds that small,
+[07:15] close goals you can finish keep people
+[07:18] going better than one big,
+[07:21] far-off goal.
+[07:22] And why is finishing important?
+[07:24] In 2012, scientists asked people to fold
+[07:27] a frog out of paper.
+[07:29] The people who finished thought their beginner
+[07:32] frog was worth almost as much as
+[07:35] an expert's.
+[07:37] But in the same research,
+[07:39] when people didn't get to finish their
