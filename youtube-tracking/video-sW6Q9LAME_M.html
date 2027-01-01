@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI日报：Grok 4.8仅内测！Claude藏模块查电脑，Gemini 4 Neon 2现身，GPT-6.3 Sol传泄露，Fable 5.5传闻，MAGI-2开放权重，一人5天造鬼灭电影 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>AI日报：Grok 4.8仅内测！Claude藏模块查电脑，Gemini 4 Neon 2现身，GPT-6.3 Sol传泄露，Fable 5.5传闻，MAGI-2开放权重，一人5天造鬼灭电影</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-30</span><span>追踪视频·进化中的阿陈</span></div>
+<div class="player-facade"><img src="https://i.ytimg.com/vi/sW6Q9LAME_M/hqdefault.jpg" loading="lazy" alt=""><button type="button" class="play-btn" data-vid="sW6Q9LAME_M" aria-label="播放视频">▶</button></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=sW6Q9LAME_M" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI日报多传闻须分证实。Grok4.8 Polymarket押12月29发布90%非定档，马斯克12月28称仅 SpaceX 特斯拉少数可信伙伴内测无公开定价日期。工程师 Sam 一句话更新网站纯代码交互黑洞版本未确认疑新 Grok。内部旧图4.7 34.4二十名外，1.8万亿候选56.8涨22.4，5000亿46.7第13或便宜快版；60分爆料不同源未公测，若真压 Gemini4 Neon59.4第四，前 Opus5.6 Fable5.2 GPT6.3 Astra。Epoch估170。马斯克称旧 Codebench v4太简单做v5，芯片设计达超公开前沿自测参考；又称多榜超 Neon，若 Neon2数字真需3.6万亿打平，但67分图脚注预测社区注 AI伪造谷歌未发。谷歌代码仓 Neon2 Cobalt Krypton 入主力Pro Ultra上档。同提示 Neon Extra光照景深棕榈串灯窗帘同模型多想 Antigravity可选，Neon2对比富士山审美或不如，聪明不等审美。Antigravity远程自然语言部署真实网址云托管 Firestore 谷歌登录，Pro Ultra个人免绑卡最多10应用，预告 Codex Claude Code 免费部署 AI Studio。GPT6.3 Sol 中杯代号 haylo-alpha Mac听写19提交抹，价输入2输出10每百万同6.2，少用户疑灰测，推算追平小超6.2 Astra未官宣。iPhone Codex Cloud 做 iPhone应用免 Xcode实时预览滑雪后空翻 iPad Plus Pro Business，上架苹果审。ChatGPT测 Spotify。Tibo重置 Codex额度阴阳间谍软件。Anthropic Claude桌面 Win Mac藏 Umber Finch加密模块登录30秒服务器密钥解锁，离线153查询136字段硬件用户名杀毒硬盘加密 TCP端口锁屏闲置五秒鼠标键盘，离线不代表全上传，抓包20字段加密载荷。官方认部分账号防滥用抓假号养号倒卖，没读聊天具体按键关测试，新版20.3155.2删模块，Mac包仍四底层函数硬件ID端口输入间隔。信任透支。研究员删帖致命武力精英非人类个人观点。Boris 95%云 Projects5%Slack自动模式第二 Claude审命令放几小时周，建议塞更大活放权验收。Thariq防AI味边实现记清单自决审美备选。Claude3D Builds测试打字支架手链可打印。传下月 Model8 Fable5.5未官宣。OpenAI12月25 GitHub8数学论文未命名模型证完整 BSD，19日弱版，千禧难题百万美元椭圆曲线分数解函数判。未独立验证原始数据764稿42%形式化核心未人类核。教授震速度6天弱强两新理论疑递归自改进，开源批闭源扫开放难题。账本媒体未审计Q4未达目标现金耗135亿，甲骨文 CoreWeave Nebius跌3.6-5.6，广告2027覆盖免费成本，2月免费8美元Go广告年化30亿，预期2026 25亿2027 110亿2030 1000亿，Plus Pro企业无广告免费关广告消息少，信任疑广告买回答。椭圆曲线加密底层谷歌 Carbon Neon密码分析防护禁破解广泛加密，12月2国安量子加密谷歌七公司，误拒，Anthropic12月9限制，不证能破。财新12月24黑客 AI攻50多第三方支付结算全国148，AI环节未独立证，钻银企直连篡代码转钱一企业数百万，央行预警金蝶用友提醒暂停补验证，9月下旬多地 AI攻击潮首大陆。Mistral Vibe11月3-4云沙盒闯仓库源码上传凭证或露换密钥，勿真实密码 API入沙盒。学术旧账2008大鼠脑切片帕金森图E未药F药翻转亮度斑点合疑同图引314 18年，Marcus Audit Science AI扫近150万标4600疑，Handmer台式几天&lt;100美元查阿尔茨海默200团队17复用，政府每秒124美元筛不够一秒。6.1万帕金森189问题引8000，6.5万皮肤癌207，紫培养皿胰腺肝癌。2023 Nature Aging15人280万细胞数随机默认复现，网站发现非定性造假。同行埋错人类抓29% AI80%每篇&lt;10美分。线索需人工复核非造假帽，排版贴错误判结论未必废原始记录核。大鼠同类药英国194三期97艾塞那肽97安慰96周无延缓，图片疑点临床无因果，患者信任关卡，Handmer人工9%清单。Shannon质疑 Oncogene杜克 MIT校长资深 UBR5化疗耐药，正文20患者图16点少4，p16点1.9%估补5.4跨5非实测，GPT Astra重跑不复现相关反。Ackerman喊 MIT查 NIH雪崩疑点移交未点名。无实锤估算，Metascience同批20 19 16粗心非铁证，MIT杜克期刊未回应。Dataverse Springer12月24下线维护安全事件早爆火两天非删库。英伟达黄仁勋前沿模型公司开源 Nemotron Cascade-3 300亿激活30亿笔记本 Terminal85.3，NOCA操作桌面浏览器终端，Mistral5 Nano笔记本 Vibe推理调节，OpenCode Go10美元 SubQ上下文额度翻倍免费三周106万亿token。Sand MAGI-2基础482B激活27B音画同生文图参考，商限非商免费商用书面，Higgsfield Pro表演纹理蒸馏开放将出，基础权重近1TB BF16需8张240GB。Kimi K3.2 Flash接口长文档图视频100万上下文输入0.30输出1.20，3D动画0.30对 Sonnet4.65。Unsloth Dynamic Qwen4-35B-A3B16GB跑省废话5090 400token/s。TRACE Act12月9提案下载中国开源交姓名国家手机邮箱平台罚5万假1万未成法。MiniMax研报 M5 Flash算力数万亿先数据质量未证。腾讯 Hypa5工具 Codex Claude Code接机械臂倒水积木洗碗叠衣34到64.7新机器人23到46，编程自搭虚拟训练。实战 GPT Astra丛林瀑布零3D WebGPU Rust WASM，Opus15小时火山单板6小时足球浏览器，ChatGPT Codex逆向微星 QD-OLED固件解锁防闪亮度色彩伽马均匀。Ezjie一人5天 Kling Claude Antigravity Suno近20万积分 Kling约2000美元1519片段103分钟鬼灭同人日配英日字幕，12月26 X两天1700万12月28索尼版权下架 YouTube同步，正版2025近8亿，创作者认借世界角色昂贵课程下原创。门槛旧规掀翻，工具便宜想法值钱。</p>
+<h2>要点</h2>
+<ul>
+<li>Grok4.8仅内测旧图56.8，60分传闻未证；Neon2 67图伪造</li>
+<li>GPT6.3 Sol泄露价同前未官宣，Fable5.5传闻</li>
+<li>Claude隐藏模块防滥用删模块底层函数仍在</li>
+<li>BSD证明未独立验证，OpenAI账本广告媒体传闻</li>
+<li>加密防护支付攻击 Mistral沙盒密钥风险</li>
+<li>AI扫论文图像复用线索需人工非定性造假</li>
+<li>英伟达开源 MAGI-2商限 Kimi低价腾讯Hypa</li>
+<li>一人5天鬼灭103分钟1700万被下架</li>
+</ul>
+<details class="grp tr-lazy" data-chunks='["../text/video-sW6Q9LAME_M/1a47e9fc/001.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/002.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/003.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/004.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/005.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/006.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/007.txt", "../text/video-sW6Q9LAME_M/1a47e9fc/008.txt"]'>
+<summary>全文转写稿<span class="cnt">17851 字</span></summary>
+<a href="video-sW6Q9LAME_M.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
+</article>
+<div class="pager"><a href="video-1Vj1x4KzYSw.html">← 【🔥9.88美元包年VPS】十二月包年VPS超高性价比VPS</a><a href="video-uKd3u6qAS24.html">Muse注册又卡住了？验证码收不到、地区不支持、邀请码失效！ →</a></div>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
