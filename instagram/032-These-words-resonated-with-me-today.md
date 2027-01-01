@@ -1,24 +1,24 @@
 # These words resonated with me today.
 
-- 原链接：https://www.instagram.com/reel/DhSVvI2xE6o/
-- 时间：2026-12-23
+- 原链接：https://www.instagram.com/reel/DhhyplRx7CD/
+- 时间：2026-12-29
 - 分类：@boyaunshackled
 - 板块：Instagram 追踪
 
 ## 概括
 
-作者分享了一段今天特别触动、引起自己共鸣的话，但文案未写明具体内容。
+作者分享了一段今天令自己产生强烈共鸣的话语。
 
 账号：Boya Unshackled（@boyaunshackled）
 
-点赞：116
+点赞：74
 
-播放：2867
+播放：2129
 
 ## 要点
 
-- 作者称这些话今天引起了共鸣
-- 文案未说明具体话语内容
+- 作者表示这些话语今天打动了自己
+- 文案未写明具体话语内容
 
 ## 文案全文
 
@@ -26,52 +26,44 @@ These words resonated with me today.
 
 ## 中文转写稿
 
-S1: 最近流行一个词
-S1: 叫关闭沟通权限
-S1: 当我们无法改变周围某些人的品行和素质的时候，我们可以选择不纠缠
-S1: 这个不是你不会说话，而是懒得解释
-S1: 好的人教会你真诚跟信任，坏的人教会你清醒跟防备
-S1: 三观不在一条线上的人，再多的争辩都是消耗
-S1: 不抬杠不辩解，不要去试图叫醒一个装睡的人
-S1: 适时的时候关掉你的沟通，降低你的期待，这是放过别人，也是放过自己
+S1：如果说当你开始相信因果这两个字
+S1：你就会发现很多很复杂的东西你再也不想去参与了
+S1：什么简单你就爱干什么而且保持一个清清爽爽的能量你会发现是一个很大的福报
+S1：空心度日万事随缘其实这个社会他一直宠爱的是擅长演戏的人但是因果他是不会去亏待内心真诚的人的
+S1：我摘抄了一句话念给你听夺天意定因果诸般枷锁困真我顺天意成因果今日方知我是
+
+
+## 原文转写稿
+
+S1: 如果说当你开始相信因果这两个字
+S1: 你就会发现很多很复杂的东西你再也不想去参与了
+S1: 什么简单你就爱干什么而且保持一个清清爽爽的能量你会发现是一个很大的福报
+S1: 空心度日万事随缘其实这个社会他一直宠爱的是擅长演戏的人但是因果他是不会去亏待内心真诚的人的
+S1: 我摘抄了一句话念给你听夺天意定因果诸般枷锁困真我顺天意成因果今日方知我是
 
 
 ## 画面文字
 
-关闭
-沟通
+静待归期
 boya
-最近流行一个词
-A popular word recently
-叫关闭沟通权限
-Call to close communication permission
-当我们无法改变周围
-When we can't change our surroundings
-某些人的品行和素质的时候
-The character and quality of certain people
-我们可以选择不纠缠
-we can choose not to entangle.
-这个不是你不会说话
-It's not that you can't speak,
-而是懒得解释
-but just don't bother to explain.
-好的人教会你真诚跟信任
-Good people teach you sincerity and trust.
-坏的人教会你清醒跟防备
-Bad people teach you to be awake and wary.
-三观不在一条线上的人
-People with different outlooks
-再多的争辩都是消耗
-anymore arguments are just a waste.
-不抬杠不辩解
-Don't argue or defend.
-不要去试图叫醒一个装睡的人
-Don't try to wake up someone who is pretending to sleep.
-适时的时候关掉你的沟通
-At the right time, turn off your communication
-降低你的期待
-lower your expectations.
-这是放过别人
-It's about letting go.
-也是在放过自己
-and also letting go of yourself.
+如果说当你
+开始相信因果这两个字
+你就会发现
+很多很复杂的东西
+你再也不想去参与了
+什么简单你就爱干什么
+而且保持一个
+清清爽爽的能量
+你会发现是一个很大的福报
+空心度日
+万事随缘
+其实这个社会他一直
+宠爱的是擅长演戏的人
+但是因果他是不会去
+亏待内心真诚的人的
+我摘抄了
+一句话念给你听一下
+夺天意定因果
+诸般枷锁困真我
+顺天意成因果
+今日方知我是
