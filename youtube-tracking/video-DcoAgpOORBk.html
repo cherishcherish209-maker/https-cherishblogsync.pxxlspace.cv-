@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十分鐘帶你看完 Hermes Agent 大更新！ · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html" class=on>YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html">Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">首页</a> / <a href="index.html">YouTuber 追踪</a></div>
+<article>
+<h1>十分鐘帶你看完 Hermes Agent 大更新！</h1>
+<div class="meta"><span class="tag">YouTuber 追踪</span><span>2026-12-30</span><span>追踪视频·Gary Chen</span></div>
+<div class="player-facade"><img src="https://i.ytimg.com/vi/DcoAgpOORBk/hqdefault.jpg" loading="lazy" alt=""><button type="button" class="play-btn" data-vid="DcoAgpOORBk" aria-label="播放视频">▶</button></div>
+<a class="orig-btn" href="https://www.youtube.com/watch?v=DcoAgpOORBk" target="_blank" rel="noopener">打开原链接</a>
+<h2>概括</h2>
+<p>AI频道工具更新快，刚发Hermes Agent教程官方已改造桌面界面并推出iOS/Android应用。过去界面复杂难用新手麻烦、无即插即用移动版易用落后，更新直解决痛点，保留开源完全自架又有其他代理便利，升级不错。讲新功能移动应用设置充分利用。已装桌面右下更新，或告诉Hermes自行升级自动取新版安装。最大变化界面，旧左侧功能多新用户不知所措，新侧边简洁流畅似ChatGPT/Claude，顶部聊天原会话显示对话，下代理原机器人/个人资料，同一实例多代理页面管理新增调整。过去Slack网关多机器人配置追踪难，桌面移动清楚显示代理消息管理易。联系过去插件整合难找界面笨拙手动CLI/MCP，现点几下连Telegram Discord Slack外部工具MCP。Hermes Market分散插件技能集中官方市场浏览安装更新团队社区工具，模型控Blender 3D演示预制插件安装立即接管。库集中代理发送链接文件图像。例程即cron计划，过去Slack多频道任务久忘、不再看日程每日跑耗代币，现所有代理日程一页按执行代理标记暂停删除。真正意义不只移按钮，首次一窗管理所有电脑所有代理，解锁多计算机多模型群聊。聊天群聊加号添加代理，不同电脑Hermes连接，Mac Mini、云VPS、笔记本三代理同组合分配任务。代理连不同模型云Claude/GPT强、本地免费开源，云规划分解、本地耗令牌编码，无标准答案设计网页每人方案多版本选喜欢。官方代理限自有模式，混合开源灵活少限。即使家有电脑建议保留云VPS：方便无需自机全天待命关机睡眠失访问，自维护软件不担心主机24/7；门槛低无需数千美元Mac Mini，几百租VPS跑几月再决定硬件稳健；安全隔离，代理运行命令联网装插件主工作机问题危及资产密码，安全事件谨慎，VPS隔离故障不蔓延日常电脑。不需多资源归己，永不休眠适合n8n24/7自动化云代码库，手机全天访问不束缚桌前。云部署推荐赞助Hostinger，控制面板设Hermes最简单，描述链接部署，方案非高性能VM1需升级VM2，选择套餐订阅期限，AI积分网络搜索附加后连自模型无需勾，服务器位置订单摘要优惠券付款设凭证部署，仍进CLI初始设模型提供商正式用，私有云全天AI员工杂乱不影响日常。单代理控制不同电脑，告诉想连接另一台逐步引导，桌面安全隧道连另一台后台Hermes，通常免费Tailscale官网下载安装，手机连接关键。不同电脑安全通道找彼此直谈，同家网络自然连，外出手机不在家网，家机默认不允外部手机拨打问题，Tailscale专隧道，所有设备装同账号安全私有网络仅设备访问，任何地通信代理协同。设置因电脑环境异不详，请Hermes帮设。跨设备优势安全分任务权限风险隔离，家Mac mini机密文件不必要联网、视频编辑3D只能高性能机，外部邮件通知云Hermes分工，需本地文件性能指示家机整理重活，机密不迁云自动化顺。跨平台应用Mac Windows不同电脑Hermes同时测试报告省手动切换。官方移动应用iOS iPad Android免费，查开发者确保官方勿盗版，连接自Hermes，首次付费方案，自托管电脑VPS不需官方云返回，底部连自托管免费，SSH设置勿慌找代理截图按官方文档逐步教。移动应用遥控器需安全通道原机，装Tailscale手机电脑，消息路由家机处理结果回。主画面对话按设备代理整理，右下特定代理新聊天多代理群聊似桌面。新对话附件绘图直接画图发代理，改界面3D画想要调整设计模型，手绘胜大段文字。独特手机看记忆技能联系，代理页记忆网络图AI存记忆技能如何连，清楚管理删除不认识不用技能记忆。已用Hermes更新诚意执行好，习惯其他代理新内容不多。选哪个关键非功能最强而适合工作流，多工具如公司不只一员工代理一起工作，大公司整合功能产品相似，与其追求最多先明确问题找工具。喜欢动手维护开源满足工匠构建刺激控制不被公司束缚，继续支持OpenClaw Hermes期待更快更好。</p>
+<h2>要点</h2>
+<ul>
+<li>Hermes桌面改版官方iOS Android</li>
+<li>侧栏聊天代理联系库例程集中</li>
+<li>Market插件技能MCP一键连接</li>
+<li>一窗跨电脑多模型群聊分工</li>
+<li>云VPS方便低门槛安全隔离</li>
+<li>Tailscale安全隧道连自托管</li>
+<li>手机绘图记忆技能网络图</li>
+<li>选代理看工作流非功能最多</li>
+</ul>
+<details class="grp tr-lazy" data-chunks='["../text/video-DcoAgpOORBk/9122338f/001.txt", "../text/video-DcoAgpOORBk/9122338f/002.txt", "../text/video-DcoAgpOORBk/9122338f/003.txt", "../text/video-DcoAgpOORBk/9122338f/004.txt"]'>
+<summary>全文转写稿<span class="cnt">9182 字</span></summary>
+<a href="video-DcoAgpOORBk.md">查看完整 Markdown 稿件</a>
+<pre class="tr-pre"></pre><button type="button" class="tr-next" hidden>加载下一块</button></details>
+</article>
+<div class="pager"><a href="video-PvccLkMwFF4.html">← 【AI新聞】YouTube 不再分錢給 AI 音樂？用 AI</a><a href="video-PO_Si2RfODg.html">GPT 0.09倍率+Claude 0.15折+全模型开源破 →</a></div>
+<script>
+document.querySelectorAll('.play-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.vid+'?autoplay=1';
+    frame.title=document.querySelector('article h1').textContent;
+    frame.allow='autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    btn.parentElement.replaceChildren(frame);
+  });
+});
+document.querySelectorAll('.tr-lazy').forEach(group=>{
+  const files=JSON.parse(group.dataset.chunks);
+  const pre=group.querySelector('.tr-pre'), btn=group.querySelector('.tr-next');
+  let next=0;
+  async function more(){
+    if(btn.disabled || next>=files.length) return;
+    btn.disabled=true;
+    btn.hidden=false;
+    btn.textContent='加载中…';
+    try{
+      const response=await fetch(files[next]);
+      if(!response.ok) throw Error(response.status);
+      pre.textContent+=new TextDecoder('utf-8',{ignoreBOM:true}).decode(await response.arrayBuffer());
+      next++;
+      btn.textContent='加载下一块';
+      btn.hidden=next===files.length;
+    }catch(error){
+      btn.textContent='加载失败，点击重试';
+    }finally{
+      btn.disabled=false;
+    }
+  }
+  group.addEventListener('toggle',()=>{if(group.open && next===0) more()});
+  btn.addEventListener('click',more);
+});
+</script>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>
