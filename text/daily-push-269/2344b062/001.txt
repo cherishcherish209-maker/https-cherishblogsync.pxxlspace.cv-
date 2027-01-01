@@ -1,0 +1,100 @@
+[00:00] We are truly on a generational run this
+[00:02] month with some incredible AI models,
+[00:05] and today could potentially be the day
+[00:06] OpenAI finally releases GPT-6.3 Astra.
+[00:11] And my god, if this is the model we have
+[00:13] been hearing about from those internal
+[00:16] evaluations, we're in for an absolutely
+[00:18] insane model drop. OpenAI employees have
+[00:21] been teasing something big.
+[00:23] GPT-6.3 Astra is likely that, and it has
+[00:25] been spotted on OpenAI's own website
+[00:28] with a mysterious new persistent
+[00:30] reasoning mode, and an unreleased
+[00:32] frontier model from OpenAI appeared
+[00:34] within Code Interpreter.
+[00:36] We've even seen some incredible early
+[00:38] previews that we're going to be
+[00:39] showcasing today. Google is also making
+[00:42] some crazy strides as well, finally
+[00:44] allowing AI Ultra subscribers to use
+[00:47] Gemini models within third-party coding
+[00:49] tools. This is alongside a new Gemini 4
+[00:52] checkpoint that could potentially be the
+[00:54] new Gemini 4 Gallium model. We also have
+[00:57] a new Qwen 4 Air model on the horizon,
+[01:00] massive Claude code upgrades, incredible
+[01:02] new results from the latest Sonnet next
+[01:04] checkpoint, which should be available in
+[01:06] most people's Claude code sessions.
+[01:08] Codex integration with Dots, a potential
+[01:11] new DeepSeek model coming this week, and
+[01:13] a powerful new local AI model. But
+[01:16] things get even crazier. Anthropic has
+[01:18] revealed some genuinely concerning
+[01:20] behaviors from its experimental AI
+[01:22] model, Model 4.
+[01:24] XQC, a streamer, is spending hundreds of
+[01:27] dollars on Vibe coding a Roblox game,
+[01:29] and we're starting to see how AI
+[01:31] generated games could potentially be
+[01:34] impacting the gaming industry.
+[01:36] And to wrap things up on a lighter note,
+[01:38] someone recreated Home Alone using AI,
+[01:41] and it's absolutely comedy gold because
+[01:44] apparently all we want for Christmas is
+[01:46] AGI.
+[01:47] But there's absolutely a ridiculous
+[01:49] amount of AI news to cover today. So
+[01:51] without wasting any time, it would truly
+[01:53] mean the world to me if you guys can go
+[01:54] ahead and like this video and subscribe
+[01:56] and turn on the notification bell as it
+[01:58] truly supports me and allows me make
+[02:00] videos for you guys on a day-to-day
+[02:01] basis. Now, starting off with arguably
+[02:04] the biggest news of the day, I
+[02:06] reportedly talked about how OpenAI could
+[02:08] be potentially releasing GPT-6.3 this
+[02:11] week. And it looks like there is a
+[02:13] growing amount of evidence that I'm
+[02:14] going to be talking about right now,
+[02:16] suggesting that it is going to be
+[02:17] releasing imminently as in today.
+[02:19] Multiple OpenAI employees have already
+[02:22] started teasing that something big is
+[02:23] coming. But what's even more interesting
+[02:25] is that GPT-6.3 Astra has now been
+[02:28] spotted directly on OpenAI's own domain.
+[02:31] OpenAI's Codex enterprise page briefly
+[02:34] exposed workspace permission keys for
+[02:36] GPT-6.3 Astra, sitting right alongside
+[02:39] GPT-6.2 Astra, as well as GPT-6.2 Soul.
+[02:44] And what's particularly interesting is
+[02:46] that the sheer number of reasoning
+[02:47] efforts associated with this model. You
+[02:50] got low, medium, high, extra high, max,
+[02:54] ultra, and persistent. There are also
+[02:57] references to fast and ultra-fast speed
+[02:59] modes. Every other GPT-6 model
+[03:02] reportedly has nine permission keys,
+[03:04] whereas GPT-6.3 Astra has 10 with the
+[03:08] additional one being persistent
+[03:09] reasoning. Now, we don't know exactly
+[03:12] what persistent reasoning entails, but
+[03:14] it could potentially be a new mode
+[03:16] designed for sustained reasoning and
+[03:18] longer running agentic tasks. That alone
+[03:21] is something I'm extremely excited about
+[03:23] and I am definitely going to be diving
+[03:25] deeper into that when they do officially
+[03:27] release this. But that's not all.
+[03:29] A new stealth model called Branzino had
+[03:31] appeared within Code Arena and it is a
+[03:35] frontier model from OpenAI cuz it has
+[03:38] the strings attached to it.
+[03:39] Their tokenizer probe triggered glitches
+[03:42] on all eight OpenAI specific 0200k
+[03:46] tokens with zero glitches across models
+[03:49] from other AI labs. It also scored nine
+[03:51] out of 10 on their obscure knowledge

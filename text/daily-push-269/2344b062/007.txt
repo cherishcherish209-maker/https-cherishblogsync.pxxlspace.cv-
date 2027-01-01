@@ -1,0 +1,100 @@
+[23:23] second one is arguably more exciting,
+[23:25] and that is asynchronous tool support
+[23:28] across messages API and Claude managed
+[23:31] agents. Essentially, Claude can now
+[23:33] continue working on other tasks instead
+[23:35] of sitting idle while a tool finishes
+[23:38] executing. Now, this is going to be
+[23:40] quite useful for lengthy operations such
+[23:42] as running test suites, as well as
+[23:44] processing large datasets or conducting
+[23:46] complex searches.
+[23:47] You can even continue communicating with
+[23:49] Claude and redirect its work while these
+[23:52] operations are continuing in the
+[23:53] background. Both of these upgrades
+[23:55] should make Claude powered agents more
+[23:57] autonomous, efficient, and capable of
+[23:59] handling complex workflows with less
+[24:01] human intervention. Anthropic also
+[24:03] revealed that its pull requests were
+[24:05] doubling every 45 days with 96% of code
+[24:09] changes now going through one human or
+[24:11] fewer and roughly a third requiring a
+[24:14] human review at all.
+[24:16] Despite shipping over seven times more
+[24:18] changes, its code revert rate dropped by
+[24:21] nearly 67%, and it shows how AI is
+[24:24] accelerating its own software
+[24:26] development. Anthropic is also expanding
+[24:28] governance within its self-hosted cloud
+[24:31] managed agents with automated risk
+[24:33] detection. Claude can now review agent
+[24:36] sessions daily and flag suspicious
+[24:38] behavior, such as misusing credentials
+[24:41] or transferring sensitive company data
+[24:43] externally.
+[24:44] Moving over to OpenAI, dots have now
+[24:46] been spotted in Codex CLI alpha source
+[24:48] code, and it allows users to access
+[24:50] their personal AI agents directly
+[24:52] through the slash doc command.
+[24:54] You'll be able to communicate with
+[24:56] personal and shared dots, search
+[24:58] conversation history, and send image
+[25:00] attachments without leaving your coding
+[25:01] environment. This is something that is
+[25:03] under development, but this is something
+[25:06] that could make Codex even more powerful
+[25:08] with its agentic workspace.
+[25:10] OpenAI is also expanding ChatGPT health,
+[25:13] and it's going to allow users to connect
+[25:15] lab results from Labcorp as well as
+[25:17] Quest Diagnostics alongside function
+[25:20] health to track changes over time and
+[25:22] better prepare for doctor's visits.
+[25:24] They're also making it easier to find
+[25:26] available doctor appointments for Zocdoc
+[25:29] and schedule lab appointments through
+[25:30] Labcorp and Quest Diagnostics, further
+[25:33] expanding ChatGPT's healthcare
+[25:35] capabilities.
+[25:36] Now, this next one is particularly
+[25:38] interesting because there have been a
+[25:40] lot of controversy surrounding how much
+[25:42] electricity and water AI actually
+[25:45] consumes.
+[25:46] Now, there hasn't been an external test
+[25:49] that is going to validate all of these
+[25:51] different claims. Maybe OpenAI has done
+[25:53] and I'm not educated on it just yet, but
+[25:55] OpenAI did publish this technical report
+[25:58] based on real ChatGPT and Codex usage
+[26:00] from July 2026 that reveals a typical
+[26:03] query that is consuming about 0.33 watts
+[26:07] per hour of electricity, equivalent to
+[26:10] watching TV for 15 minutes, about 0.002
+[26:14] ml of water directly at a data center,
+[26:17] 0.91 ml of water indirectly through
+[26:20] electricity generation, and 0.15 grams
+[26:23] of CO2 equivalent. To put all of this
+[26:26] into perspective, according to OpenAI,
+[26:29] taking a single shower consumes as much
+[26:31] water as 30 million typical queries. In
+[26:34] terms of direct data center water
+[26:36] consumption, now running a microwave for
+[26:39] a minute consumes as much electricity as
+[26:42] 51 typical queries.
+[26:44] What's even more impressive is that
+[26:46] between March and July, average
+[26:48] electricity consumption per query
+[26:50] decreased by 27%, while direct water
+[26:53] consumption decreased by 49%, despite
+[26:56] queries using more tokens overall. Now,
+[26:58] obviously, more demanding agentic tasks
+[27:01] consume significantly more resources,
+[27:03] and this study excludes model training,
+[27:05] API traffic, and infrastructure
+[27:07] manufacturing. But it's interesting to
+[27:09] see actual usage data rather than
+[27:12] relying entirely on hypothetical

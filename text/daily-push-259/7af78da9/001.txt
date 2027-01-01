@@ -1,0 +1,100 @@
+[00:00] No, I was wrong by one day, but OpenAI
+[00:02] has officially unveiled the GPT-6.3
+[00:05] Astra. It's new flagship model that can
+[00:08] build things end to end that no other
+[00:11] model could do before, including the
+[00:13] announcement video that you're seeing
+[00:14] right now. It sets a new frontier across
+[00:17] coding, visual design, and professional
+[00:19] work while being much better as a
+[00:21] collaborator. It's smarter, faster, more
+[00:24] creative, and significantly better at
+[00:26] understanding your intentions and
+[00:28] following instructions. For the first
+[00:30] time, Astra can also natively understand
+[00:32] audio and video, which unlocks an
+[00:35] entirely new level of multimodal
+[00:37] intelligence. Not only is this OpenAI's
+[00:40] fastest frontier model to date, but
+[00:42] ChatGPT Plus, Pro, and business users
+[00:45] are also getting three times more usage
+[00:48] compared to GPT-6.2 Astra on the exact
+[00:51] same subscription.
+[00:52] But how much better is it really? Well,
+[00:54] in today's video, we're going to be
+[00:56] breaking it down as in the benchmarks,
+[00:58] exploring its new capabilities, and
+[01:00] putting it to the test ourselves.
+[01:02] Looking at the official benchmark scores
+[01:04] from OpenAI, GPT-6.3 Astra is a
+[01:07] substantial upgrade over GPT-6.2 Astra,
+[01:11] literally mogging it like on software
+[01:13] and hardware engineering. You can see
+[01:15] that it is a lot more efficient and it
+[01:17] scores higher drastically over the
+[01:20] GPT-6.2 Astra. It is something that does
+[01:23] better particularly in coding, visual
+[01:25] design, and efficiency. It achieves near
+[01:28] state-of-the-art scores of 67.3%
+[01:31] on Terminal Bench 4.1, which is
+[01:33] outperforming both Claude Fable 5.2 and
+[01:36] Gemini 4 Neon while just costing nearly
+[01:39] 11 times less per task than Fable.
+[01:42] But where GPT-6.3 Astra really mogs is
+[01:45] its predecessor in its front-end
+[01:47] development domain, cuz there's this
+[01:49] internal test that OpenAI ran across 855
+[01:52] website prompts. Reviewers basically
+[01:54] preferred Astra 6.3 at its design taste
+[01:58] in nearly 80% of
+[02:00] up against the Astra 6.2, showcasing
+[02:03] significantly better design taste,
+[02:04] creativity, and responsiveness. On top
+[02:07] of that, the API serving speeds are 25%
+[02:10] faster and ChatGPT Plus, Pro, and
+[02:13] business users are getting three times
+[02:14] more usage on the same subscription.
+[02:17] So you're essentially getting a smarter,
+[02:19] faster, more creative, and more
+[02:21] efficient model without having to pay
+[02:23] more for your subscription. Sorry to
+[02:25] interrupt guys, but if you guys haven't,
+[02:26] it would truly mean the world to me if
+[02:28] you guys could go ahead and just simply
+[02:29] go ahead and subscribe and like this
+[02:31] video.
+[02:32] Just take a look at this front end that
+[02:34] I had generated with the GPT 6.3 Astra.
+[02:37] You can truly tell the design taste is
+[02:39] just something else. It surpasses Opus
+[02:42] as well as Fable and many of these
+[02:44] different cases that I'm going to be
+[02:45] showcasing throughout today's video. And
+[02:47] I just really love how it has perfected
+[02:50] this design taste, especially with a lot
+[02:52] of these different front ends. On the
+[02:54] world of AI benchmark, this is where the
+[02:57] GPT 6.3 Astra is just slightly behind
+[03:00] Fable 5.2, marginally.
+[03:02] And you can see that by the small point
+[03:05] differential, but it feels like it is a
+[03:08] lot better than Fable 5.2, especially
+[03:10] when you consider the cost efficiency as
+[03:13] well as the speed. And you're getting
+[03:14] more usage now, especially with the
+[03:16] three-time usage limit. Now, this is
+[03:19] where it has the exact same pricing as
+[03:21] the previous GPT 6.2 Astra, where it's
+[03:24] listed at $8 per million input tokens
+[03:26] and $40 per million output tokens. And
+[03:29] it still has the same context window as
+[03:32] the previous one. Looking at the
+[03:34] findings from artificial analysis, GPT
+[03:36] 6.3 Astra is now the second most
+[03:39] intelligent model, scoring a 64 on the
+[03:41] intelligence index, just one point
+[03:43] behind Claude Fable 5.2 and ahead of
+[03:46] Gemini 4 Neon.
+[03:47] What's impressive is its efficiency
+[03:49] because Astra is over four times cheaper
+[03:51] per task than Fable 5.2 while generating

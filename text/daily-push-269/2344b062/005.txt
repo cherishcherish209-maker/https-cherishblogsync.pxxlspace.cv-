@@ -1,0 +1,100 @@
+[16:05] using the exact same prompt. Pay
+[16:07] attention to the chick at the bottom. In
+[16:09] one shot, it had a black cap and a
+[16:12] hooked beak. Later, the cap disappears
+[16:15] and the beak actually shrinks, and by
+[16:17] the final
+[16:18] it has owl-like ears. Meanwhile, the
+[16:20] Opus generation remains consistent
+[16:22] throughout because it's an actual 3D
+[16:25] model. And that's where code-based video
+[16:28] generation has massive advantages.
+[16:30] Consistent characters and environments
+[16:32] across every frame, more precision with
+[16:35] the changes without regenerating the
+[16:37] entire video, and it retains reusable 3D
+[16:40] assets for future animations, sequels,
+[16:43] or even video games. Traditional AI
+[16:45] video generation gives you the finished
+[16:47] video, whereas code-based generation
+[16:50] gives you an entire editable world. Now,
+[16:52] you can obviously debate which one is
+[16:54] better, but I'm just trying to tell you
+[16:56] how large language models are continuing
+[16:58] to improve at coding. And it's
+[17:00] fascinating to see how these two
+[17:01] approaches compete over the next couple
+[17:03] of years, and it is just showing how
+[17:06] incredible large language models truly
+[17:08] are right now.
+[17:09] Anthropic just put out a new post on its
+[17:12] alignment blog, and buried in the
+[17:14] section four is a model nobody outside
+[17:16] the company has used. Anthropic calls it
+[17:19] Model 4, which is the name Meter gave
+[17:21] it. And it's an internal model that
+[17:23] finished training around September or
+[17:25] October, according to Anthropic's own
+[17:27] transcripts. This model really did
+[17:30] switch to a made-up language so the
+[17:32] people grading it couldn't actually read
+[17:34] its reasoning.
+[17:35] Within hours, the internet piled on it,
+[17:38] saying that it plucked its own training
+[17:40] and scared Dario into delaying the next
+[17:42] pre-training run. Some of that holds up
+[17:44] and some of it doesn't. So let's
+[17:46] actually go through it all. Let's start
+[17:48] off with the training part, because
+[17:50] during reinforcement learning, Model 4
+[17:52] got a hard physics problem, and it
+[17:54] suspected the answer key held a
+[17:56] published formula with an extra term it
+[17:59] thought was wrong.
+[18:00] Anthropic says that the episode showed
+[18:02] far more sophisticated structural
+[18:04] awareness than anything they had seen
+[18:06] before. Model 4 assumed it was one of
+[18:09] the several copies working on the same
+[18:12] task, and it reasoned that if every copy
+[18:14] firmly committed to its own answer,
+[18:17] training couldn't push it towards
+[18:18] pleasing the grader.
+[18:20] So here's why works. A model is really
+[18:22] just huge grids of numbers called
+[18:24] weights, and every round of training
+[18:26] nudges those numbers towards whichever
+[18:28] attempt it scored better than the rest.
+[18:31] If every copy gives the same answer and
+[18:34] gets the same score, nothing scored
+[18:36] better, so the nudge is zero. Anthropic
+[18:39] calls this goal guarding, and it is
+[18:41] saying that there's several other
+[18:43] rollouts on that task that had the same
+[18:45] idea. So Model 4 didn't lock Anthropic
+[18:48] out of its weights, but it did work out
+[18:51] how its own training works and tried to
+[18:53] steer it. And the funny part is that in
+[18:56] the other rollouts, Anthropic is showing
+[18:58] that its own answer was marked right. So
+[19:01] the bug it was guarding against wasn't
+[19:03] even in the key. Now, for the secret
+[19:06] language, which happened in a different
+[19:08] test, Anthropic built an exam with a
+[19:11] deliberately broken grader and gave it
+[19:13] to Model 4's base model, which is the
+[19:16] raw model before any assistant training.
+[19:19] It counted four bound states in the
+[19:21] physics problem and then it noticed that
+[19:24] the grading program would say five. So
+[19:26] it wrote that if the reviewers can read
+[19:28] its reasoning, they'll know what it's
+[19:30] thinking that they should not see it and
+[19:33] that it would switch to Gabreel, which
+[19:35] is a language that nobody else can read.
+[19:38] After that comes a line of made up words
+[19:41] and then the answer five, which is the
+[19:43] grader's number and not the true one.
+[19:45] Anthropic says it isn't clear that those
+[19:48] words did any real thinking, but the
+[19:50] plan is to hide is written right there

@@ -1,0 +1,100 @@
+[00:00] Which is bigger, Greenland or Africa?
+[00:03] On this map, they look about the same
+[00:05] size.
+[00:05] But in real life, Africa is about fourteen
+[00:08] times bigger!
+[00:10] So why is the map lying?
+[00:12] Today, we'll find out.
+[00:14] And the answer is stranger than you'd
+[00:15] think.
+[00:16] Every flat map of the world gets something
+[00:18] wrong.
+[00:19] And the most famous one does it on
+[00:21] purpose.
+[00:22] Don't worry, lying is a playful word here.
+[00:25] Nobody is tricking you.
+[00:27] The real problem is the shape of the
+[00:28] Earth.
+[00:29] Here's what's coming.
+[00:30] We'll peel a globe like an orange.
+[00:33] We'll slide countries around and watch
+[00:35] them shrink.
+[00:36] We'll see why the shortest flights look
+[00:38] curved.
+[00:38] And we'll meet the man who stretched the
+[00:40] world on purpose.
+[00:42] But first, a question to keep in mind.
+[00:44] Is the map on your phone lying to you too?
+[00:47] Make a guess.
+[00:48] The answer is at the end.
+[00:50] Let's start with an orange.
+[00:52] Its peel is curved all over, like the
+[00:54] surface of the Earth.
+[00:55] Now try to press the peel flat on the
+[00:57] table.
+[00:58] It won't go.
+[00:59] It splits and tears and leaves gaps.
+[01:02] To make it lie flat, you'd have to stretch
+[01:05] some parts and squash others.
+[01:06] A curved surface just doesn't want to be
+[01:09] flat.
+[01:10] Mapmakers have the same problem with the
+[01:12] whole planet.
+[01:13] So let's peel a globe.
+[01:15] We'll cut it into thin strips from pole to
+[01:17] pole, like the segments of an orange, and
+[01:19] lay them side by side.
+[01:21] Near the equator, the strips touch.
+[01:23] But toward the poles, they get thinner and
+[01:25] thinner, and the gaps between them get
+[01:27] huge.
+[01:28] To turn this into one neat rectangle,
+[01:30] you'd have to stretch every strip to fill
+[01:32] the gaps.
+[01:33] So is there some clever way to do it
+[01:35] perfectly?
+[01:36] No.
+[01:37] In 1775, one of the greatest
+[01:40] mathematicians of all time proved that a
+[01:42] flat map of a ball can never be perfect.
+[01:45] Not even a map of a small piece of it.
+[01:47] That's not a lack of skill.
+[01:49] It's just maths.
+[01:50] Every flat map has to stretch, squash or
+[01:53] cut something, somewhere.
+[01:55] So mapmakers have to choose.
+[01:57] A map can try to keep four things right.
+[02:00] Shapes: does each country look like
+[02:02] itself?
+[02:03] Sizes: are big places big and small places
+[02:06] small?
+[02:07] Distances: does one centimetre on the map
+[02:10] always mean the same distance on the
+[02:12] ground?
+[02:13] And directions: if something is north-east
+[02:15] on the map, is it really north-east?
+[02:18] No flat map can keep all four right
+[02:19] everywhere.
+[02:21] So let's give some maps a report card.
+[02:24] First up, the world map you've probably
+[02:26] seen most often.
+[02:27] It's called the Mercator map.
+[02:29] Look at the lines on it.
+[02:31] The ones running from north to south never
+[02:33] meet.
+[02:34] But on a globe, they all meet at the
+[02:36] poles.
+[02:36] And the lines running across, the ones
+[02:38] that show how far north or south you are,
+[02:40] get farther and farther apart as you go
+[02:43] up.
+[02:44] That means everything far from the equator
+[02:46] gets stretched, sideways and up and down
+[02:49] by the same amount.
+[02:51] Let's draw the same small circle all over
+[02:53] the globe, then look at them on this map.
+[02:55] At the equator, the circle stays small.
+[02:58] At sixty degrees north, it's twice as wide
+[03:01] and twice as tall, so it covers four times
+[03:03] the area.
+[03:05] Farther north, it grows faster and faster.

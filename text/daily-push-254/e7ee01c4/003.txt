@@ -1,0 +1,100 @@
+[06:31] deal.
+[06:31] It wasn't a trick.
+[06:33] It was a tool.
+[06:34] Report card: shapes and directions right,
+[06:37] sizes and distances wrong.
+[06:40] Mercator never explained exactly how he
+[06:43] worked out his spacing.
+[06:45] Thirty years later, an English
+[06:46] mathematician, Edward Wright, published
+[06:49] tables that showed how to build the map
+[06:51] properly.
+[06:51] Sailors used charts like this for
+[06:53] centuries, and most sea charts still use
+[06:55] Mercator's idea today, for the very same
+[06:57] reason.
+[06:59] But there's a catch.
+[07:00] A straight line on this map is a steady
+[07:02] compass course, not the shortest way.
+[07:04] And that's why flights look so strange on
+[07:07] flat maps.
+[07:08] Here's London, and here's Los Angeles.
+[07:10] On the map, the straight line between them
+[07:12] crosses the Atlantic.
+[07:14] But the shortest path bends way up north,
+[07:16] right over Greenland.
+[07:18] To see why, stretch a string tight between
+[07:20] the two cities on a globe.
+[07:22] A tight string always finds the shortest
+[07:25] way.
+[07:26] On the globe, the string looks perfectly
+[07:28] straight.
+[07:29] But on the flat map, that same path turns
+[07:31] into a curve.
+[07:33] It looks longer, because the map stretches
+[07:35] the north.
+[07:35] In real life, it's almost a thousand
+[07:37] kilometres shorter than the map's straight
+[07:39] line.
+[07:41] Some shortest paths look even wilder.
+[07:43] From Bangkok to New York, the shortest way
+[07:45] goes north over Asia, almost over the
+[07:48] North Pole, and down the other side.
+[07:50] On this map, it's a giant arch that climbs
+[07:53] right to the top edge.
+[07:54] Real flights don't always take the exact
+[07:56] shortest path, because of winds and other
+[07:59] limits, but they often stay close to it.
+[08:02] So Mercator keeps directions.
+[08:04] Are there maps that keep sizes instead?
+[08:07] Yes.
+[08:08] They're called equal-area maps.
+[08:10] On this one, every place gets its true
+[08:12] share of space.
+[08:14] Greenland and Africa finally look right.
+[08:16] It's called Equal Earth, made in 2018 by
+[08:19] three mapmakers.
+[08:21] But look near the edges.
+[08:22] Shapes there get squeezed and tilted.
+[08:25] Report card: sizes right, shapes and
+[08:27] directions off.
+[08:29] Then there are compromise maps.
+[08:32] They don't get anything perfectly right,
+[08:34] but they don't get anything badly wrong
+[08:36] either.
+[08:36] Sizes are a little off, shapes are a
+[08:38] little off, and the whole world looks
+[08:40] about right.
+[08:42] One of the best known was made in 1963 by
+[08:45] a mapmaker named Arthur Robinson, and many
+[08:48] atlases and classrooms use maps like it.
+[08:51] And some maps go right back to our orange.
+[08:54] They cut the oceans open so the land can
+[08:56] lie almost flat, with true sizes and
+[08:59] shapes that aren't too bent.
+[09:01] This one is about a hundred years old, and
+[09:03] people really do call it the orange-peel
+[09:06] map.
+[09:06] The price?
+[09:08] The oceans are cut into pieces.
+[09:10] Great for land.
+[09:11] Not so great for sailors.
+[09:14] Now, back to our question.
+[09:16] Is the map on your phone lying to you too?
+[09:19] A little, yes.
+[09:20] Most online maps use a version of
+[09:22] Mercator's map.
+[09:23] And there's a good reason.
+[09:24] When you zoom in on your street, it keeps
+[09:26] shapes and angles right.
+[09:28] Corners look square, and a roundabout
+[09:30] looks round.
+[09:31] Across one town, the stretch barely
+[09:33] changes.
+[09:34] It only shows when you zoom way out.
+[09:36] And some map apps now turn into a globe
+[09:38] when you do.
+[09:40] So every flat map lies a little, but each
+[09:43] one picks its lie for a job.
+[09:45] Mercator keeps directions, for sailors and
+[09:48] for street maps.

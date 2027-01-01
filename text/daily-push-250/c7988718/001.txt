@@ -1,0 +1,100 @@
+[0:00.08] Hey guys. So, in today's video, we're
+[0:01.92] covering the different ways to actually
+[0:03.44] make money from home using AI in 2026.
+[0:05.76] There are thousands of ways to make
+[0:06.88] money with AI right now, but I've sorted
+[0:08.48] through them all and come up with my own
+[0:10.08] list based on my own experience of
+[0:11.44] building AI businesses for the past 3
+[0:13.44] years and what's actually working for
+[0:15.28] real people inside my communities.
+[0:17.28] Everything we're talking about is tried
+[0:18.88] and true, and I'm going to be showing
+[0:20.08] you the real tools, the real platforms,
+[0:22.00] and exactly how you can do each one of
+[0:23.84] these yourself. Honestly, you need to
+[0:25.20] know what the latest stuff is right now
+[0:26.72] because there are so many new models and
+[0:28.32] tools coming out that the opportunities
+[0:30.00] today look completely different than
+[0:31.76] what they did even 6 months ago. So,
+[0:33.36] let's get into number one. So, the first
+[0:34.80] method is what I call the instant
+[0:36.24] website flipper. Here's the idea. Your
+[0:38.08] local dentist, local plumber, local
+[0:40.00] accountant. Their website probably looks
+[0:41.60] like a fossil from 2005. They know it,
+[0:43.92] you know it, the customers know it, and
+[0:45.44] they also know that a web design agency
+[0:47.12] is going to charge them $10,000 and take
+[0:49.60] 3 months just to fix it. But you can now
+[0:51.44] do it with AI in just about 2 minutes.
+[0:53.28] Okay, so to start off with flipping
+[0:54.64] these websites, you're going to want to
+[0:55.68] head to orura.build. No affiliation with
+[0:57.52] this tool, but it's a really, really
+[0:59.04] good platform for rapidly creating
+[1:00.72] beautiful websites with AI. Now, to show
+[1:02.56] you an example, I found some random
+[1:04.24] dentist business near me in Oakuckland.
+[1:06.16] So, the way to do this is you need to
+[1:07.44] take their information off the website
+[1:08.72] somehow. You can either kind of copy
+[1:10.56] everything or the better way is to
+[1:12.24] actually rightclick and go to view page
+[1:14.00] source. Going to copy all of this page
+[1:16.32] source. We're going to head back to Aura
+[1:18.48] here and then we're going to go to the
+[1:19.84] template section. And here we actually
+[1:21.68] have a dental template that we can use.
+[1:23.44] So we can click on this. Take a look at
+[1:25.04] it. Looks great. I'm going to go use for
+[1:27.44] free here. Then I'm going to remix the
+[1:29.92] full template. Then we just need a quick
+[1:31.28] prompt saying that we want to redo the
+[1:33.20] website. Here's the source code and
+[1:34.96] here's some tips and tricks on what we
+[1:36.16] want you to do with it. So remember that
+[1:37.60] I pasted in all of the source code that
+[1:39.52] we got from uh the website over here. So
+[1:41.76] I've added that into the prompt and now
+[1:43.20] it's going to rebuild us the website
+[1:44.88] using all the information but in that
+[1:46.56] template style. And then just like that,
+[1:48.00] we have a website that looks far better
+[1:49.60] than the previous one. And it's even got
+[1:51.04] all the pictures of their team here from
+[1:52.88] the website. It's got the services they
+[1:54.48] have, their assessment, and their logo
+[1:56.08] as well. And with the old one and the
+[1:57.84] new one side by side here, I think you
+[1:59.12] can agree just how much better and more
+[2:00.72] modern this looks in just a few minutes.
+[2:02.40] So now you've got this beautiful
+[2:03.84] finished website. You're going to walk
+[2:05.28] into their office. Then you're going to
+[2:06.48] show it to them on their laptop and say,
+[2:07.92] "This is your new website. You can start
+[2:09.68] selling these at $500. Get a bit better,
+[2:11.84] charge a,000 or 2,000. You do two or
+[2:14.00] three of these a week and you're already
+[2:14.96] hitting $10,000 a month. And from there,
+[2:16.72] you can upsell them on other stuff like
+[2:18.48] the other methods that I'm about to
+[2:20.00] share with you in this video. All right,
+[2:21.36] let's get into number two. Method two is
+[2:22.96] my personal favorite and it's probably
+[2:24.48] the easiest way to get started if you're
+[2:26.08] not technical at all. You don't know how
+[2:27.36] to code or you've never had any exposure
+[2:28.88] to that sort of stuff before. It's
+[2:30.08] called an AI tools audit. And here is
+[2:32.32] the problem that you're solving. Every
+[2:33.68] small business owner right now knows
+[2:35.12] that they need to be using AI. They're
+[2:36.72] seeing the headlines, their competitors
+[2:38.32] talking about it, but they have
+[2:39.36] absolutely no idea what tools to use
+[2:41.28] because there's thousands of AI tools
+[2:42.80] out there and they don't have the time
+[2:44.00] to research them all and figure out

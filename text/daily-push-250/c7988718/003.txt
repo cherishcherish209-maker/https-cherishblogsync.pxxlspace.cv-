@@ -1,0 +1,100 @@
+[5:34.88] But I'm more than happy to be showing
+[5:36.00] you guys the exact tool that I'm using
+[5:37.68] in my creative team right now. So video
+[5:39.92] you can get there. The link will be in
+[5:41.04] the description to sign up. And you can
+[5:42.24] either sign up to create an account or
+[5:43.84] you can log in if you already have one.
+[5:45.20] And once inside, you'll see this input
+[5:46.72] where you can add in a prompt. This will
+[5:48.24] trigger Nvidia's video agent, which is
+[5:50.00] going to make a bunch of creative
+[5:51.20] decisions for us under the hood and is
+[5:52.72] capable of generating complex longer
+[5:54.80] videos for us. For now, since we want to
+[5:56.32] keep things short and sweet, let's head
+[5:57.76] to the agent and models tab. So, I came
+[5:59.52] on here earlier and just grabbed a mug.
+[6:00.96] I took a photo of my mug and then I put
+[6:02.40] it into Invido and I was able to
+[6:03.92] generate all these different types of
+[6:05.36] content in just a few minutes. Starting
+[6:06.80] with some product photos that would be
+[6:08.16] suitable for e-commerce. You can see you
+[6:10.16] can put them with literally just a
+[6:11.44] simple prompt like this. You can get
+[6:13.12] crazy kind of Black Friday ads like this
+[6:14.96] using some of their trending formats
+[6:16.40] which you can do by just coming into
+[6:17.76] here clicking on trends. I also did some
+[6:19.60] really luxury style ads like this. Just
+[6:21.84] a bit of footage
+[6:24.56] and you can even generate UGC clips like
+[6:26.40] this.
+[6:26.80] >> This Lac Cruzette mug is genuinely the
+[6:29.04] best. Still perfectly hot. I use it
+[6:31.20] every single day.
+[6:32.40] >> Now, these are obviously quite quick and
+[6:33.60] dirty, but it shows you in just a few
+[6:34.96] minutes what I've been able to generate
+[6:36.40] uh with just a few very basic prompts.
+[6:38.00] So, if you make this your platform and
+[6:39.60] you really spend time learning how to
+[6:41.20] use all the features, learn which models
+[6:42.72] are best for what, you can literally
+[6:44.24] become a one person AI creative studio
+[6:46.48] using a tool like this. And if you're
+[6:47.92] serious about it, you can invest in a
+[6:49.52] generative account, which is $100 a
+[6:51.04] month. So, generating those literally
+[6:52.32] took me a few minutes. But you can see
+[6:53.84] how if you really lean into and learn a
+[6:55.92] tool like Invido, you can become
+[6:57.84] essentially a oneperson creative studio
+[7:00.16] and have a handful of clients that you
+[7:01.84] help with those kind of creative needs.
+[7:03.20] Now, to get this off the ground, you're
+[7:04.32] going to approach small businesses and
+[7:05.68] offer them a simple monthly package,
+[7:07.36] something like $2,000 a month, which
+[7:09.20] will get them 150 images and 10 videos,
+[7:12.40] and you're basically just going to be on
+[7:13.52] standby. They're going to send their
+[7:14.72] requests, and you'll deliver them the
+[7:16.24] creatives that they need fast. Once you
+[7:18.00] stack a few of these clients, you're at
+[7:19.52] 10K per month pretty quickly. All right,
+[7:21.20] getting into method number four. So,
+[7:22.64] method number four is one of the fastest
+[7:24.32] growing opportunities that I'm seeing
+[7:25.68] right now, and it's writing the enormous
+[7:27.76] AI agents weight. Now, think about how
+[7:29.76] many times you pulled a business and
+[7:31.28] nobody picked up or you got put on hold
+[7:33.36] forever or you just had a simple
+[7:34.88] question and couldn't get an answer. And
+[7:36.64] this kind of stuff happens constantly
+[7:38.16] and every time it does, that business is
+[7:40.16] losing money because you're going to end
+[7:41.52] up going to their competitor. So, you
+[7:43.04] can solve this by building them an AI
+[7:44.88] phone line that answers customer
+[7:46.40] questions 24/7. We're going to go on to
+[7:48.40] my go-to platform for this at the
+[7:49.68] moment, which is 11 Labs. You can log
+[7:51.60] in. They do have a free plan. Literally
+[7:53.36] 2 minutes, we're going to be able to
+[7:54.40] build an AI voice agent that does
+[7:55.76] customer support for our friends at
+[7:57.44] Parnell Dentistry. Again, no uh
+[7:59.52] affiliation with them. They're just a
+[8:01.52] target that we're going for this time.
+[8:02.80] So, a new agent here. We can go to a
+[8:04.72] business agent, healthcare and medical.
+[8:06.64] Then, we're going to make it a customer
+[8:08.00] support. We're going to call this PA now
+[8:10.96] dentistry support agent. We can put in
+[8:14.40] Paral Dentistry.
+[8:16.72] Pop them in there.
+[8:19.04] All right. So, if you want to set this
+[8:20.08] up super quick, you just need to put a

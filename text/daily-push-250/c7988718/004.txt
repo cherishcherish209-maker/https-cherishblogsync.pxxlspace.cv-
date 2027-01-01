@@ -1,0 +1,100 @@
+[8:21.36] really good prompt in here just to give
+[8:22.56] it an idea of the main goal. So, you're
+[8:24.00] a customer support representative for
+[8:25.68] Panau Dentistry. You answer questions
+[8:27.20] about the company's service, location,
+[8:28.72] team, etc. from the knowledge base you
+[8:30.88] have been provided with cuz we're going
+[8:31.92] to give it a knowledge base in a sec. If
+[8:33.52] people ask about booking or pricing, you
+[8:35.20] redirect them to the website at the link
+[8:37.28] here. So, we can create the agent. 11
+[8:39.04] Labs going to do most of the work for us
+[8:40.56] thankfully. And there we go. 11 Labs has
+[8:42.40] written out our prompt for us here. Now,
+[8:43.76] we can just go to knowledge base. Now,
+[8:45.28] off camera, I just went on to pine
+[8:46.96] choose websites. I copied a bunch of the
+[8:48.32] pages and then I pasted into chat GBT.
+[8:50.24] Asked it to write me a knowledgebased
+[8:51.76] document with all the key information
+[8:53.20] that an agent would need to know. Then I
+[8:54.88] can just copy this,
+[8:57.12] add a document, create text,
+[9:02.08] paste it in there. Then we can go back
+[9:04.48] to our agent. Make sure that the prompt
+[9:06.00] is mentioning the knowledge base. You
+[9:07.92] have access to a knowledge base about
+[9:09.12] Pyon Dentistry. Your primary goal is to
+[9:10.88] answer questions. If customers inquire
+[9:12.40] about bookings or pricing, send them to
+[9:13.84] here. And we can add a nice
+[9:15.12] conversational first message here. Then
+[9:16.96] we can configure the voice. I'm going to
+[9:19.12] try to find a New Zealand.
+[9:22.00] We've got our John here. Great LLM
+[9:25.28] provider. We can just keep it as Gemini
+[9:26.88] 2.5 Flash and then we're ready to give
+[9:28.96] this a spin.
+[9:32.08] >> Hi, welcome to Parnell Dentistry. This
+[9:34.08] is Mike speaking. How can I help today?
+[9:36.48] >> Hey Mike. Um, I was just wondering uh
+[9:38.80] what your mission is at Parnell
+[9:40.32] dentistry.
+[9:41.20] >> Hello. Our mission at Parnell Dentistry
+[9:43.44] is to prioritize our patients oral
+[9:45.36] health with compassion. We aim to
+[9:47.20] deliver a pleasant and stressfree
+[9:48.64] journey.
+[9:49.12] >> Okay. Yeah. Yeah, mate. That sounds
+[9:50.32] great. Now, I really want to know who's
+[9:52.00] on your team. Give me one of the
+[9:53.60] dentists on your team.
+[9:54.80] >> Certainly. One of the dentists on our
+[9:56.48] team is Dr. Cavendra and I do. We have a
+[9:58.88] wonderful team of fully qualified.
+[10:00.48] >> Excellent. Appreciate it, mate. So, we
+[10:02.00] just built a working AI customer support
+[10:03.92] line in about a minute. But to turn this
+[10:05.68] into a business that you can make money
+[10:07.12] from consistently, you need to find some
+[10:08.96] local businesses, build them a quick
+[10:10.80] demo using their actual information like
+[10:12.48] I just did there, and then you walk in
+[10:14.24] and let them talk to it. Let them ask
+[10:16.16] questions about their own businesses and
+[10:17.84] watch their faces as they realize what's
+[10:19.92] possible. And this kind of stuff is just
+[10:21.52] the starting point really. Once you
+[10:22.80] understand the basics, you can move into
+[10:24.48] much more advanced AI voice agents that
+[10:26.56] can book appointments over the phone,
+[10:28.08] which allows you to charge thousands of
+[10:29.60] dollars to build up front and then
+[10:30.88] hundreds or thousands of dollars or more
+[10:32.48] per month for every single client in
+[10:34.40] order to manage and improve that system
+[10:35.84] for them. If this stuff seems
+[10:37.12] interesting to you and you want to learn
+[10:38.40] more about this path into essentially
+[10:40.24] learning how to build with AI, that same
+[10:42.00] full course on starting AI business,
+[10:43.44] which I mentioned before, is going to be
+[10:44.64] linked below. That's going to explain
+[10:46.00] the whole model to you so you can get
+[10:47.44] into it. So, I highly recommend you
+[10:48.56] check that out after this. Now, method 5
+[10:50.32] might sound basic, but do not sleep on
+[10:52.08] it because companies are spending
+[10:53.60] thousands of dollars on AI tools like
+[10:55.52] Chachi Bet and Claude and all the other
+[10:57.36] ones, but their teens are still using
+[10:59.36] them to do really basic stuff like
+[11:01.12] writing birthday messages or drafting
+[11:02.96] emails. And it's a massive waste of
+[11:04.32] these tools. And these businesses are
+[11:05.84] desperate for someone to be able to
+[11:07.12] teach their people how to actually use
+[11:09.28] and get value out of the stuff. And I
+[11:10.72] know firsthand that this stuff works
+[11:12.00] because it's one of the things we sell

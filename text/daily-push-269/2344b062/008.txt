@@ -1,0 +1,100 @@
+[27:13] estimates. OpenAI has also partnered
+[27:16] with Mazda to explore how Astra and
+[27:19] Codex could design and simulate
+[27:20] automotive components to reduce
+[27:22] aerodynamic drag and improve crash
+[27:25] safety. It's going to help engineers
+[27:27] achieve performance gains while
+[27:28] preserving the car's distinct design.
+[27:31] Now, this is pretty cool if you are a
+[27:32] car lover like me. So if you're
+[27:34] interested, this is something that you
+[27:35] should definitely take a look at within
+[27:37] their blog post. Moving over to Black
+[27:39] Forest Labs, they have introduced Flux
+[27:41] 3.1 video, a new reference to video
+[27:43] generation model designed to preserve
+[27:45] characters and product consistency. Its
+[27:48] quality and fast variants debuted as one
+[27:51] and two on Design Arena's video
+[27:53] generation benchmarks. You can also
+[27:55] license the model weights for
+[27:56] customization, and they're offering a
+[27:58] 50% discount for the next two weeks
+[28:00] alongside free access through their new
+[28:02] studio.
+[28:03] Moving over to DeepSeek, DeepSeek Flash
+[28:05] UltraFast is now available through the
+[28:08] open code API, and just look at how
+[28:10] ridiculously fast this model is at
+[28:13] generating code.
+[28:14] And speaking of DeepSeek, Command Code
+[28:16] has once again hinted at an upcoming
+[28:19] DeepSeek update. This is suggesting that
+[28:21] we could potentially see another model
+[28:23] release very soon, whether that is
+[28:25] DeepSeek version 4.2 or the highly
+[28:28] anticipated version 5.
+[28:30] So I hope that we see this model before
+[28:32] the end of this year. Moving over to the
+[28:34] open source AI space, Nanbeige has
+[28:37] released Nanbeige 4.33B.
+[28:40] This is a tiny reasoning model with 4.17
+[28:43] billion total parameters and a loop
+[28:45] transformer architecture optimized for a
+[28:47] gentic task.
+[28:48] What's absolutely incredible with this
+[28:50] model is that it scored a 15 score on
+[28:53] the artificial analysis intelligence
+[28:55] index, making it the highest scoring
+[28:57] openweight model under 20 billion total
+[28:59] parameters, outperforming MiniCPM 5,
+[29:02] which just released with 15 billion
+[29:05] parameters, and even GBT 6 Luna at low
+[29:08] reasoning, while approaching Kimi K3 at
+[29:10] low reasoning as well.
+[29:12] It also demonstrates better knowledge
+[29:14] reliability and a lower hallucination
+[29:16] rate than Qwen 3.8 27B at extra high
+[29:20] reasoning. However, the tradeoff is
+[29:22] significantly higher token consumption,
+[29:24] which averages about 121k
+[29:28] output tokens per intelligence index
+[29:30] tasks. Now, I genuinely think that
+[29:32] Nanbeige is one of the most underrated
+[29:34] AI labs right now, and I would love to
+[29:36] see them as well as more AI Chinese labs
+[29:40] adopt loop transformer architectures,
+[29:42] especially considering how much
+[29:43] intelligence they're squeezing out of
+[29:45] these small models.
+[29:47] Now, this next story is absolutely
+[29:49] hilarious. You guys probably know XQC if
+[29:52] you are like near your 20s or under 20,
+[29:55] cuz this is one of the biggest streamers
+[29:57] in the world, and he's recently gotten
+[29:59] into Vibe coding, a Plants vs. Zombies
+[30:02] inspired Roblox game using Claude code.
+[30:05] Despite already paying for Claude Ultra,
+[30:07] his viewers were actually roasting him
+[30:09] for using Opus 5.5, so he switched over
+[30:11] to Fable 5.2 fast mode, enabled extra
+[30:15] usage credits, set a 10,000 monthly
+[30:18] spending limit, and spawned over 65 sub
+[30:21] agents to build his game. He later
+[30:23] checked his weekly usage, which was
+[30:25] still sitting at 0%, only to realize
+[30:28] that he had already burned through $564
+[30:31] in additional credits, and his reaction
+[30:33] is essentially, it's not that bad.
+[30:35] Bro is single-handedly funding
+[30:37] Anthropic's next training run just to
+[30:40] build a simple Roblox game. Now, he's
+[30:42] back on day two, continuing development
+[30:45] and even attempting to generate his own
+[30:48] 3D assets from scratch rather than
+[30:50] purchasing them. But this actually leads
+[30:52] me into a much bigger discussion
+[30:54] surrounding AI generated games. A
+[30:57] staggering 83% of games, demos, DLCs
+[31:01] released on Steam in November reportedly

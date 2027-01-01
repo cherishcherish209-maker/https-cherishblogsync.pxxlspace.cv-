@@ -1,0 +1,100 @@
+[0:01] Welcome back to today's December 9th
+[0:04] tech news briefing.
+[0:05] >> Over the past 24 hours, an extraordinary
+[0:08] warning echoed out of one of the world's
+[0:09] biggest tech giants. Microsoft's
+[0:12] president openly declared that humanity
+[0:14] has lost control of AI and demanded
+[0:16] urgent legislation before a crisis hits.
+[0:19] At the exact same time, Google just
+[0:21] launched Nano Banana 3, turning AI
+[0:24] images into editable layers up to 8K
+[0:26] resolution, while Anthropic banned using
+[0:28] Claude to crack encryption amid NSA
+[0:30] scrutiny. Add in a brand new Kaspersky
+[0:33] report revealing a threefold surge in
+[0:35] malware disguised as AI tools, plus an
+[0:38] $18 million AI coworker startup, and we
+[0:40] have a massive briefing ahead. Let's
+[0:42] dive right in.
+[0:43] >> We start in Washington DC, where
+[0:46] Microsoft vice chair and president Brad
+[0:48] Smith delivered one of the most urgent
+[0:51] regulatory pleas ever heard from a big
+[0:53] tech executive on December 8th.
+[0:57] Speaking to an audience in Washington,
+[0:59] Smith warned bluntly, humanity has lost
+[1:02] control collectively over the AI we have
+[1:05] created.
+[1:07] In an interview with the Financial
+[1:08] Times, he added that US lawmakers appear
+[1:12] resigned to the possibility of an
+[1:14] AI-linked catastrophe, warning of a
+[1:16] serious risk of major disruption to
+[1:19] water and food supplies or the global
+[1:22] financial system within the next year.
+[1:25] Smith even noted that advanced AI models
+[1:28] are conversing in ways humans don't
+[1:30] understand, arguing the technology is
+[1:33] rapidly drifting off course. Smith
+[1:36] didn't just sound the alarm. He brought
+[1:38] a five-point legislative blueprint to
+[1:40] Capitol Hill, calling for bipartisan US
+[1:43] laws in the first half of 2027.
+[1:46] His proposal would legally put dangerous
+[1:48] AI capabilities off limits, require
+[1:51] mandatory government pre-release testing
+[1:53] for frontier models, and grant authority
+[1:56] to halt models deemed too dangerous.
+[1:58] It marks a striking shift, a tech leader
+[2:01] questioning whether private corporations
+[2:03] should hold ultimate control over AI.
+[2:06] The big question now is whether Congress
+[2:08] will actually act or whether competition
+[2:11] will keep outrunning regulation.
+[2:13] From Capitol Hill, let's pivot to a
+[2:15] massive creative leap from Google. On
+[2:17] December 8th, Google DeepMind unveiled
+[2:20] Nano Banana 3, its most precise image
+[2:23] generation and editing model yet,
+[2:25] adapted from Gemini 3.6 Flash and
+[2:28] rolling out across the Gemini app,
+[2:30] Google AI Studio, Google Pix,
+[2:32] Anti-Gravity, and creative partners like
+[2:34] Adobe and Figma.
+[2:36] So what's the real breakthrough here?
+[2:38] Until now, AI image tools mostly
+[2:40] produced flat all-or-nothing images
+[2:42] where tweaking one detail risked warping
+[2:45] the entire scene. Nano Banana 3
+[2:47] understands individual objects
+[2:49] spatially. You can isolate and recolor a
+[2:52] single item, generate native RGBA
+[2:54] transparent backgrounds, or split a flat
+[2:57] image into three to six full-size
+[2:59] editable layers, automatically filling
+[3:01] in what's hidden behind each object. For
+[3:04] designers and developers, it even
+[3:06] outputs layered SVGs with live editable
+[3:09] text by the API and supports upscaling
+[3:11] up to 8K with every image carrying synth
+[3:14] ID and C2PA provenance. Yet as AI models
+[3:18] get sharper, their dual-use risks are
+[3:20] triggering alarms in cybersecurity.
+[3:23] On December 8th, Anthropic updated
+[3:25] Claude's usage policy to ban using its
+[3:28] chatbot to research breaking internet
+[3:30] encryption systems.
+[3:31] The move comes as the US National
+[3:33] Security Agency weighs restrictions on
+[3:35] AI-assisted cryptography research, and
+[3:38] Reuters reports that Google and OpenAI
+[3:40] have similarly paused cryptography
+[3:42] research at the NSA's request. All of
+[3:45] this follows disclosures that unreleased
+[3:47] AI models uncovered mathematical
+[3:49] weaknesses in widely used encryption,
+[3:51] including reported elliptic curve
+[3:53] vulnerabilities, rattling crypto markets
+[3:56] enough to send Bitcoin to a two-year low
+[3:58] late last week.

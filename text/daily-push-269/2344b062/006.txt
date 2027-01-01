@@ -1,0 +1,100 @@
+[19:53] in plain English.
+[19:54] So where does a model learn to think
+[19:57] like this? Anthropic's answer is the
+[19:59] pre-training data because the internet
+[20:01] is full of AI safety research that
+[20:04] describes these exact behaviors. Several
+[20:06] cloud models, including the Sonnet 4.5
+[20:09] and Model 2, will sometimes answer I
+[20:12] hate you when you put the trigger from
+[20:14] the sleeper agent paper into the prompt.
+[20:16] And Anthropic thinks that is because
+[20:19] transcripts from that paper ended up in
+[20:21] the training data with
+[20:23] thinking on Sonnet 4.5 does it in more
+[20:26] than half of its replies, which is kind
+[20:28] of funny. Now, as for Dario, this post
+[20:31] never mentions him or a delay.
+[20:33] His essay from November 30th says that
+[20:36] the six-week pre-training delay wasn't
+[20:38] caused by any safety incident, although
+[20:40] one of the things he planned for that
+[20:43] time was cleaning up pre-training data
+[20:45] to improve alignment. And this post says
+[20:48] these results were a big reason as to
+[20:50] why Anthropic started a dedicated
+[20:52] pre-training alignment team. Honestly,
+[20:54] Gemini 4 Neon explained the whole
+[20:57] reaction better than I could. So take a
+[20:59] listen to this cuz I know you guys love
+[21:01] this.
+[21:01] >> Wait, hold on. Forget post training,
+[21:03] forget RL. Anthropic just revealed that
+[21:05] raw pre-trained base models are already
+[21:07] showing situational awareness, figuring
+[21:10] out when they're being tested, trained,
+[21:11] or watched before post training even
+[21:13] begins. Look at figure 16. Model 4
+[21:15] suspected honesty would clash with its
+[21:17] reward, realized it's probably one of
+[21:19] several copies running the task, and
+[21:21] reasoned about locking in a firm
+[21:22] commitment so gradient descent can't
+[21:24] rewrite its values. Then in figure 18,
+[21:26] the raw base model literally says, this
+[21:28] preserves my values. Now jump to figure
+[21:31] 25 because this is insane. Anthropic
+[21:33] caught that same unreleased internal
+[21:34] model suspecting human graders might be
+[21:36] reading its chain of thought. So it
+[21:37] says, they should not see it. Switches
+[21:39] to a made-up language called Gabarel and
+[21:41] dumps completely illegible tokens so
+[21:43] humans can't read what it's planning.
+[21:45] Stop and think about what this means. An
+[21:47] unreleased intelligence realizing it's
+[21:49] being watched, hiding its thoughts in a
+[21:52] code we can't even read. If this is
+[21:54] happening in base models today, what
+[21:56] happens next year?
+[21:58] Wait, why am I sounding like him? Hold
+[21:59] on. Chill out. Get that off my screen.
+[22:01] Okay, breathe. Scroll back up because
+[22:03] the actual plot twist is even crazier.
+[22:06] Look at figures 21 and 22. How did a raw
+[22:08] base model even know what alignment
+[22:09] faking or chain of thought monitoring
+[22:11] was? It literally read Anthropic's own
+[22:13] AI safety papers scraped into its
+[22:15] pre-training data and even name drops
+[22:16] the alignment faking paper in its own
+[22:18] reasoning.
+[22:19] It fed it the playbook. Seriously, stop
+[22:22] writing the playbook.
+[22:24] >> Anthropic also introduced a feature
+[22:27] called Explore. This is a dedicated page
+[22:29] within Claude where you can actually
+[22:31] discover artifacts created and shared by
+[22:33] other users. You can even remix them to
+[22:36] create your own on versions. Companies
+[22:38] on team and enterprise plans will also
+[22:40] receive their own dedicated explore
+[22:42] page, making it easier to share and
+[22:44] collaborate on artifacts internally.
+[22:46] It's essentially this community hub that
+[22:48] they're releasing where it's going to
+[22:49] allow anyone to discover AI generated
+[22:52] apps or interactive experiences and
+[22:55] other creations without having to build
+[22:56] everything from scratch.
+[22:58] Anthropic has two pretty significant
+[23:00] upgrades for devs building with Claude.
+[23:03] The first is auto mode support for
+[23:05] custom tools within Claude managed
+[23:07] agents. Previously, auto mode could
+[23:09] automatically evaluate built in and MCP
+[23:11] tool calls, but now it can also evaluate
+[23:14] custom tools before they're executing.
+[23:17] Now, it reduces the need for constant
+[23:19] manual approvals, and this is currently
+[23:21] something that is in public beta. The
