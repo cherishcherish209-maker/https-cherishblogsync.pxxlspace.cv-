@@ -1,0 +1,100 @@
+【来源：官方自动字幕（GlVMojkHgHk.en-orig.json3），第1次尝试成功】
+[00:00] This is Claude Opus 5.6 for local
+[00:02] [music] business, running inside Agent
+[00:05] OS. It wrote every film you can see on
+[00:07] this wall. A dog with its own life
+[00:10] jacket, a boat trip at [music] sunset, a
+[00:12] first drum lesson, and a cottage that
+[00:15] builds itself while you watch.
+[00:17] They're all for small local businesses,
+[00:20] and they live in short studio, which is
+[00:22] one of the rooms in Agent OS. There's a
+[00:24] carousel too, and an advert you'd stop
+[00:27] for.
+[00:28] And behind that gate, people are waiting
+[00:30] to book. So today, you're getting a full
+[00:33] tour of Agent OS, and it's going to run
+[00:35] a small local business while we walk
+[00:37] round. You'll watch it do four jobs. Get
+[00:40] seen, get chosen, get booked, and get
+[00:43] remembered. Stay with me, because a
+[00:46] three year old, a dog, and a brand new
+[00:48] knee all want to go out on Saturday, and
+[00:50] there's no boat that fits all of them.
+[00:52] By the end of this video, you'll know
+[00:54] which room to open first and which job
+[00:56] to hand over. Let's go in. Here's the
+[00:59] trouble with a good local business. From
+[01:02] the outside, it can look like this.
+[01:04] It's lovely, and nobody can see a thing.
+[01:07] Somebody two streets away wants exactly
+[01:09] what you do, and they go with whoever
+[01:12] they could find. So this is Agent OS.
+[01:15] It's our agentic operating system. One
+[01:18] place where your agents, your notes, and
+[01:20] your tools sit together. Every room down
+[01:23] the side does a different job, and they
+[01:25] all work for the same business.
+[01:27] This room is called Harbor Light. We
+[01:29] built it into Agent OS for local
+[01:31] businesses. There are six lamps around
+[01:34] the bay. Approve a piece of promotion
+[01:36] and a lamp comes on. The fog moves back
+[01:38] and more of the town can see you. The
+[01:41] business is called Salt Light and it
+[01:42] runs small boat trips. I made it up, so
+[01:45] every name and every number in it is a
+[01:47] sample. The work is real though. You're
+[01:49] looking at what came back. So, what's
+[01:52] new? Anthropic released Opus 5.6 on the
+[01:55] 21st of December and three parts of it
+[01:58] matter if you something local. First, it
+[02:01] checks its own work more. Anthropic says
+[02:04] it reads sources deeply and does more to
+[02:07] check what it's done.
+[02:08] For you, that's the gap between an
+[02:10] answer that sounds right and an answer
+[02:12] that is right. Second, it's much better
+[02:15] at seeing things and at building things
+[02:18] you can see, web pages, moving drawings,
+[02:21] little films. It makes those by writing
+[02:23] code, so it isn't a picture generator.
+[02:26] The painted pictures in this video came
+[02:28] from a separate image tool. Third, it
+[02:31] can work for hours with very little
+[02:33] steering. So you can hand over a whole
+[02:35] job and go and serve somebody. There's
+[02:37] also a test for everyday business jobs
+[02:40] called automation bench. The last Opus
+[02:42] scored 27%.
+[02:44] This one scored 63. It isn't the top
+[02:47] score. Gemini 4 Neon got 71 on the same
+[02:51] test. And 63 still means it gets plenty
+[02:54] wrong.
+[02:55] That's why nothing in this system goes
+[02:57] out until you've read it. So that's the
+[02:59] brain. Now, here's Claude Opus 5.6 for
+[03:02] local business at work inside Agent OS.
+[03:06] Quick one first. If you want Agent OS
+[03:09] set up like this for your own business,
+[03:11] it's inside the AI Profit boardroom. You
+[03:14] get Agent OS, the Harborlight system,
+[03:16] the four agents, the skills, every
+[03:18] prompt from this video, the automation
+[03:20] template, the training, and a 30-day
+[03:23] roadmap that lights one lamp at a time.
+[03:26] So fewer inquiries go quiet and there's
+[03:28] less left to do after you've closed up.
+[03:31] You'll be in there with over 3,900
+[03:33] people with coaching calls for when
+[03:35] you're stuck. The faceless video system
+[03:37] is in there too, if you'd like to make
+[03:39] videos like this one. Search the
+[03:41] classroom for Local Biz 1227. The link
+[03:44] is in the comments and description, or
+[03:46] go to aiprofitboardroom.com.
+[03:49] Right, let's walk in. This is mission
+[03:52] control, the front door of Agent OS. You
+[03:55] ask for what you need up here and every
+[03:57] room is down the side, so you're never
+[03:59] hunting for the right tool.

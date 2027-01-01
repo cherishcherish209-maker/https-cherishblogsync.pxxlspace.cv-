@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram 追踪 · 第 14 页 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap"><div class="hero"><h1>Instagram 追踪</h1><p>追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（337/430 条）、原文转写稿与画面文字，无语音/图片帖如实标注。 共 430 条，更新时间 2027-01-01 11:23 CST。</p><div class="actions"></div></div><a class="strip" href="391-我才不會羨慕現在能玩到GTA6的人呢-盤子才會為了GTA6買一台鎖30幀主機-而我卻連盤子都當不了.html"><div class="ph">I</div><div class="body"><h3>我才不會羨慕現在能玩到GTA6的人呢 盤子才會為了GTA6買一台鎖30幀主機 而我卻連盤子都當不了🫠🙃🤑🤡😵🤮😭</h3><p>作者自嘲羡慕能玩GTA6的人，称自己连为它买锁30帧主机的“盘子”都当不了。</p><div class="meta"><span>2026-11-18</span><span>Blue王</span></div></div><span class="badge">@bluee_wong</span></a><a class="strip" href="392-男友們注意-女友睡爛計畫正式啟動.html"><div class="ph">I</div><div class="body"><h3>🚨 男友們注意！女友睡爛計畫正式啟動！😴💗</h3><p>Luna Spa 師傅小七傳授男友3招女友放鬆術，助睡不好的女友睡前放鬆，並提醒收藏或標記男友學習。</p><div class="meta"><span>2026-11-18</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="393-今年最後一場耶耶耶.html"><div class="ph">I</div><div class="body"><h3>\ 今年最後一場耶耶耶 /</h3><p>文案宣布「今年最後一場」，並感嘆好久沒主辦活動，帶著興奮又想哭的心情。</p><div class="meta"><span>2026-11-17</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="394-決勝時刻-現代戰爭-4-Logitech-G-的聯名真的有夠好看.html"><div class="ph">I</div><div class="body"><h3>《決勝時刻：現代戰爭 4》× Logitech G 的聯名真的有夠好看！🔥</h3><p>展示《決勝時刻：現代戰爭 4》×Logitech G联名电竞外设，称联名涂装好看且功能强劲。</p><div class="meta"><span>2026-11-17</span><span>Blue王</span></div></div><span class="badge">@bluee_wong</span></a><a class="strip" href="395-老闆出來找人啦.html"><div class="ph">I</div><div class="body"><h3>📣 老闆出來找人啦！！🤣🔥</h3><p>Luna Spa 主理人幾羹公開招募按摩師，歡迎有經驗或對按摩有熱情者透過官網私訊了解。</p><div class="meta"><span>2026-11-15</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="396-无文案.html"><div class="ph">I</div><div class="body"><h3>(无文案)</h3><div class="meta"><span>2026-11-13</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="397-這集我用-Claude-做了三種動畫.html"><div class="ph">I</div><div class="body"><h3>這集我用 Claude 做了三種動畫：</h3><p>示範用 Claude 製作三種動畫的方法，並提供含做法、指令與練習素材的懶人包，留言「動畫」可索取。</p><div class="meta"><span>2026-11-10</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="398-第一次按摩好緊張.html"><div class="ph">I</div><div class="body"><h3>第一次按摩好緊張？😳</h3><p>針對第一次按摩的緊張與尷尬，介紹師傅迪伍如何以溝通與引導陪新手安心體驗放鬆。</p><div class="meta"><span>2026-11-09</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="399-男友們-這堂課真的要認真學起來.html"><div class="ph">I</div><div class="body"><h3>📣 男友們！這堂課真的要認真學起來！🤣</h3><p>師傅迪伍教男友幫女友放鬆肩頸的手法與力道技巧，讓男友能實際照顧喊痠的另一半。</p><div class="meta"><span>2026-11-07</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="400-里程碑-get.html"><div class="ph">I</div><div class="body"><h3>里程碑 get 🥺😭</h3><p>分享達成一項里程碑，並感謝親子天下與 NTSRL 的肯定。</p><div class="meta"><span>2026-11-06</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="401-用-Claude-拆解頂尖創作者的剪片流程.html"><div class="ph">I</div><div class="body"><h3>用 Claude 拆解頂尖創作者的剪片流程！</h3><p>介紹用 Claude 以4步拆解頂尖創作者剪片流程、剪出個人風格影片，留言「我要」可索取懶人包。</p><div class="meta"><span>2026-11-06</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="402-第一次來按摩的客人-通常都有點小緊張吧.html"><div class="ph">I</div><div class="body"><h3>第一次來按摩的客人，通常都有點小緊張吧？🤣</h3><p>Luna Spa 師傅肖戰安撫首次按摩緊張害羞的新客人，強調會溝通引導、確認力道，讓客人安心放鬆。</p><div class="meta"><span>2026-11-05</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="403-你也有被AI搞到崩潰的經驗嗎.html"><div class="ph">I</div><div class="body"><h3>你也有被AI搞到崩潰的經驗嗎?</h3><p>作者邀請觀眾分享被 AI 搞到崩潰的經驗，並附上配樂與素材來源署名。</p><div class="meta"><span>2026-11-04</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="404-一小時的講座-不用看完.html"><div class="ph">I</div><div class="body"><h3>一小時的講座，不用看完</h3><p>介紹用 yt-dlp 加 faster-whisper，把一小時講座自動整理成一頁附時間標記的重點筆記。</p><div class="meta"><span>2026-11-03</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="405-第一次來按摩很緊張.html"><div class="ph">I</div><div class="body"><h3>第一次來按摩很緊張？🥹</h3><p>Luna Spa 安撫首次按摩緊張的新手，強調交給師傅引導即可安心放鬆，不必預先做功課。</p><div class="meta"><span>2026-11-02</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="406-這-AI-眼鏡真的要愛瘋.html"><div class="ph">I</div><div class="body"><h3>這 AI 眼鏡真的要愛瘋 😭 </h3><p>作者表達對 Even Realities G2 AI 智慧眼鏡的喜愛與驚豔。</p><div class="meta"><span>2026-11-02</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="407-不要再學剪輯軟體了.html"><div class="ph">I</div><div class="body"><h3>不要再學剪輯軟體了</h3><p>主張不用再學剪輯軟體，將毛片交給 AI 後用口述方式修改成片。</p><div class="meta"><span>2026-11-01</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="408-你也有叫AI做事崩潰的經驗嗎.html"><div class="ph">I</div><div class="body"><h3>你也有叫AI做事崩潰的經驗嗎?</h3><p>作者邀請觀眾在留言區分享叫 AI 做事時崩潰的經驗。</p><div class="meta"><span>2026-10-31</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="409-自動剪片系統-我直接免費送.html"><div class="ph">I</div><div class="body"><h3>自動剪片系統，我直接免費送。</h3><p>作者宣布免費送出自動剪片系統，呼籲想用的人先追蹤，詳情待下支影片。</p><div class="meta"><span>2026-10-29</span><span>Jeff｜懶人創作流</span></div></div><span class="badge">@jeff.creatorflow</span></a><a class="strip" href="410-謝謝-vos_hong-臨演殭屍.html"><div class="ph">I</div><div class="body"><h3>謝謝 @vos_hong 臨演殭屍😍</h3><p>作者感谢 @vos_hong 客串扮演僵尸。</p><div class="meta"><span>2026-10-21</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="411-下次來拍喪屍片好了.html"><div class="ph">I</div><div class="body"><h3>下次來拍喪屍片好了😍</h3><p>作者提议下次拍摄丧尸片，并标注 Higgsfield 相关账号与话题。</p><div class="meta"><span>2026-10-19</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="412-歡迎留言拿我設計的這條-AI-生圖流程.html"><div class="ph">I</div><div class="body"><h3>歡迎留言拿我設計的這條 AI 生圖流程！！</h3><p>作者邀请留言领取自设计的 AI 生图流程，并推广华硕 ProArt P16 的购机与订阅优惠。</p><div class="meta"><span>2026-10-16</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="413-最後四天-歡迎留言了解.html"><div class="ph">I</div><div class="body"><h3>最後四天，歡迎留言了解 🪖</h3><p>作者提醒只剩最后四天，并邀请读者留言了解详情。</p><div class="meta"><span>2026-10-15</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="414-屁股緊到不行-你可能真的需要好好放鬆一下了.html"><div class="ph">I</div><div class="body"><h3>🍑 屁股緊到不行？你可能真的需要好好放鬆一下了！</h3><p>Luna Spa 指出久坐、开车或运动后臀部易紧绷，提醒放松臀部深层肌肉，并引导搜寻了解技巧。</p><div class="meta"><span>2026-10-14</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="415-女友腰痠怎麼辦-男友的加分時刻來了.html"><div class="ph">I</div><div class="body"><h3>女友腰痠怎麼辦？男友的加分時刻來了！💗</h3><p>帖子建议男友在女友腰酸时以温柔按摩帮忙放松，以贴心行动提升幸福感，并引导搜寻 Luna Spa 学技巧。</p><div class="meta"><span>2026-10-13</span><span>Luna SPA仕女按摩</span></div></div><span class="badge">@lunaspa_tw</span></a><a class="strip" href="416-AI-更新速度快得離譜-昨天出新-今天開源-明天又更新.html"><div class="ph">I</div><div class="body"><h3>AI 更新速度快得離譜，昨天出新、今天開源、明天又更新......</h3><p>林上哲谈 AI 更新迅速时不必焦虑、够用就好，应善用其执行力与生产力累积脚印、连接与学习。</p><div class="meta"><span>2026-09-24</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="417-Don-t-let-gossip-extinguish-your-ambition.html"><div class="ph">I</div><div class="body"><h3>Don’t let gossip extinguish your ambition</h3><p>帖子以一句话勉励读者，不要让流言蜚语熄灭自己的雄心壮志。</p><div class="meta"><span>2026-09-18</span><span>Boya Unshackled</span></div></div><span class="badge">@boyaunshackled</span></a><a class="strip" href="418-巡演的-12-天都洗-greenvines_official-跟-auscentic_official-去年被廣告打到買.html"><div class="ph">I</div><div class="body"><h3>巡演的 12 天都洗 @greenvines_official 跟 @auscentic_official ，去年被廣告打到買了一瓶，專業的成分我沒有細細細細看，但成分真的少，味道</h3><p>作者分享巡演12天使用两个品牌产品，今年与之小合作走完台湾，并推荐觉醒呼吸精萃。</p><div class="meta"><span>2026-06-08</span><span>林上哲</span></div></div><span class="badge">@nuva.now</span></a><a class="strip" href="419-這次COMPUTEX最讓我印象深刻的絕對是機器人.html"><div class="ph">I</div><div class="body"><h3>這次COMPUTEX最讓我印象深刻的絕對是機器人!🤖</h3><p>分享COMPUTEX观展印象，重点介绍机器人应用与元太科技BMW变色概念车，感叹AI已走入生活。</p><div class="meta"><span>2026-06-02</span><span>Blue王</span></div></div><span class="badge">@bluee_wong</span></a><a class="strip" href="420-這次受邀參加-Intel-新品發布會.html"><div class="ph">I</div><div class="body"><h3>這次受邀參加 Intel® 新品發布會，</h3><p>受邀参加Intel新品发布会，体验近30款Core Ultra系列3设备，介绍桌面与笔电处理器的性能升级。</p><div class="meta"><span>2026-03-29</span><span>Blue王</span></div></div><span class="badge">@bluee_wong</span></a><div class="pager"><a href="index.html">首页</a><a href="index.d059a4f8.p13.html" rel="prev">上一页</a><span>第 14 / 15 页</span><a href="index.d059a4f8.p15.html" rel="next">下一页</a></div>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

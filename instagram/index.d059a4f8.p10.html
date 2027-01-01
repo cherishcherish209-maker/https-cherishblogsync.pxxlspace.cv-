@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram 追踪 · 第 10 页 · cherish 追踪空间同步博客</title>
+<meta name="description" content="cherish 各追踪空间的同步文章库：YouTube 收集、YouTuber 追踪、每日推送、Instagram、抖音。">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#12100d;--surface:#1d1a15;--surface2:#26221b;--text:#ece7db;--muted:#a39a89;--border:#373126;--accent:#e08a4e;--tag:#33291b;--ph1:#3a2c1c;--ph2:#241d14}
+@media(prefers-color-scheme:light){:root{--bg:#faf9f7;--surface:#fff;--surface2:#f4f0e8;--text:#1c1a17;--muted:#6f6a61;--border:#e7e2d9;--accent:#b3541e;--tag:#f3e9dd;--ph1:#f0ddc4;--ph2:#e3cdb0}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 64px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:10}
+.top-in{max-width:860px;margin:0 auto;padding:12px 14px 8px}
+.site-name{font-size:20px;font-weight:700}
+.site-name span{color:var(--accent)}
+nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:8px 0 4px;font-size:14px;scrollbar-width:none}
+nav a{color:var(--muted);padding-bottom:2px}
+nav a.on{color:var(--accent);font-weight:600;border-bottom:2px solid var(--accent)}
+.hero{padding:24px 0 6px}
+.hero h1{font-size:25px;margin:0 0 6px}
+.hero p{color:var(--muted);margin:0;font-size:14px}
+.sec-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.sec-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px}
+.sec-card b{display:block;font-size:15px}
+.sec-card span{color:var(--muted);font-size:13px}
+.sec-card:hover{border-color:var(--accent)}
+h2.list-title{font-size:18px;margin:26px 0 4px}
+/* 空间同款横向细条：左封面 / 中标题概括 / 右小徽标 */
+.strip{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:96px}
+.strip:hover{border-color:var(--accent)}
+.strip .thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--tag)}
+.strip .ph{width:96px;aspect-ratio:16/9;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--accent);background:linear-gradient(135deg,var(--ph1),var(--ph2))}
+.strip .body{min-width:0;flex:1}
+.strip h3{margin:0 0 3px;font-size:15.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip p{margin:0;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .meta{margin-top:5px;font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{flex:none;align-self:flex-start;background:var(--tag);color:var(--accent);border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{display:flex;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.tag{background:var(--tag);color:var(--accent);border-radius:99px;padding:1px 9px;font-weight:600}
+.hero .actions,.archives,.counts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:12px 0;font-size:14px}
+.actions a,.archives a,.tr-lazy a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.actions .cta{background:var(--accent);color:var(--bg);padding:6px 14px;border-radius:20px;font-weight:700;text-decoration:none}
+.counts span{border-radius:6px;background:var(--surface2);padding:3px 8px}
+.hero .notice{margin-top:10px;color:var(--accent);font-weight:600}
+details.grp{margin:14px 0 4px}
+details.grp>summary{cursor:pointer;list-style:none;font-size:16px;font-weight:700;padding:8px 2px;display:flex;align-items:center;gap:8px}
+details.grp>summary::before{content:"▸";color:var(--accent);font-size:13px}
+details.grp[open]>summary::before{content:"▾"}
+details.grp>summary .cnt{color:var(--muted);font-size:13px;font-weight:400}
+.crumb{color:var(--muted);font-size:13.5px;padding:18px 0 0}
+article h1{font-size:25px;line-height:1.4;margin:10px 0 10px}
+.player-facade{position:relative;width:100%;aspect-ratio:16/9;margin:16px 0 4px;border-radius:14px;overflow:hidden;background:#000}
+.player-facade img,.player-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play-btn{position:absolute;inset:0;margin:auto;width:76px;height:52px;border:0;border-radius:14px;background:#b52119;color:white;font-size:26px;cursor:pointer}
+.tr-pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:14.5px}
+.tr-next{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:18px;padding:6px 14px;cursor:pointer}
+article h2{font-size:18px;margin:28px 0 8px}
+article p{margin:10px 0}
+article ul{padding-left:22px}
+article li{margin:5px 0}
+blockquote{border-left:3px solid var(--accent);margin:16px 0;padding:4px 14px;color:var(--muted);background:var(--surface);border-radius:0 8px 8px 0}
+.orig-btn{display:inline-block;margin:14px 0 2px;background:var(--accent);color:#fff;padding:9px 22px;border-radius:99px;font-weight:600;font-size:15px}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{color:var(--accent);max-width:48%}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+footer a{color:var(--accent)}
+@media(max-width:520px){
+ .strip{display:grid;grid-template-columns:80px minmax(0,1fr);min-height:88px;padding:9px 10px;gap:5px 10px}
+ .strip .thumb,.strip .ph{width:80px;grid-row:1/3}
+ .strip h3{font-size:14.5px;white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+ .strip .meta{white-space:normal;overflow-wrap:anywhere;gap:2px 8px}
+ .strip .badge{grid-column:2;justify-self:start;max-width:100%;font-size:11px;padding:1px 7px}
+ .hero h1{font-size:22px}article h1{font-size:21px}
+}
+</style></head><body>
+<header class="top"><div class="top-in">
+<div class="site-name"><a href="../index.html">cherish <span>追踪空间</span>同步博客</a></div>
+<nav><a href="../index.html">首页</a><a href="../youtube-collections/yesterday/index.html">昨日新增</a><a href="../youtube-collections/index.html">YouTube 收集</a><a href="../youtube-tracking/index.html">YouTuber 追踪</a><a href="../daily-push/index.html">每日 YouTube 推送</a><a href="../instagram/index.html" class=on>Instagram 追踪</a><a href="../douyin/index.html">抖音追踪</a><a href="../bilibili/index.html">Bilibili 追踪</a><a href="../youtube-collections/yesterday.json">昨日 JSON</a><a href="../youtube-collections/yesterday.md">昨日 Markdown</a></nav>
+</div></header>
+<div class="wrap"><div class="hero"><h1>Instagram 追踪</h1><p>追踪 10 个 Instagram 账号的帖子/Reels（不含限时动态），含文案全文、中文转写稿（337/430 条）、原文转写稿与画面文字，无语音/图片帖如实标注。 共 430 条，更新时间 2027-01-01 11:23 CST。</p><div class="actions"></div></div><a class="strip" href="271-I-can-t-sit-through-a-single-course-that-teaches-girls-how-t.html"><div class="ph">I</div><div class="body"><h3>I can’t sit through a single course that teaches girls how to grow.</h3><p>作者直言，自己无法完整看完任何一门教女孩如何成长的课程。</p><div class="meta"><span>2026-12-18</span><span>Boya Unshackled</span></div></div><span class="badge">@boyaunshackled</span></a><a class="strip" href="272-万妖城怪谈-第四话-你看我像啥.html"><div class="ph">I</div><div class="body"><h3>《万妖城怪谈》第四话｜你看我像啥？🪙</h3><p>《万妖城怪谈》第四话讲黄鼠狼讨封，张大宝随口封其为财神，三天后雷公多了四百个同行。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="273-These-words-resonated-with-me-today.html"><div class="ph">I</div><div class="body"><h3>These words resonated with me today.</h3><p>作者表示，今天这些话深深触动了自己，引发了共鸣。</p><div class="meta"><span>2026-12-18</span><span>Boya Unshackled</span></div></div><span class="badge">@boyaunshackled</span></a><a class="strip" href="274-海贼王-卡普-VS-赤犬.html"><div class="ph">I</div><div class="body"><h3>《海贼王｜卡普 VS 赤犬》🔥</h3><p>《海贼王｜卡普 VS 赤犬》AI二创，设想战国未拦住卡普时的对决，呈现粉丝多年脑补之战。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="275-Comment-Customer-and-I-ll-send-you-the-free-skill.html"><div class="ph">I</div><div class="body"><h3>Comment “Customer” and I’ll send you the free skill 👇</h3><p>介绍用Claude免费技能Lead Finder刷社交媒体找客户，并自动生成私信话术的方法。</p><div class="meta"><span>2026-12-18</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="276-做筆記軟體的人-自己平常怎麼記筆記.html"><div class="ph">I</div><div class="body"><h3>做筆記軟體的人，自己平常怎麼記筆記？</h3><p>介绍Obsidian执行长kepano的笔记库模板，并推广结合Claude归档的Skill Shot 31课程。</p><div class="meta"><span>2026-12-18</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="277-木叶夜行-父子篇.html"><div class="ph">I</div><div class="body"><h3>《木叶夜行｜父子篇》🧡</h3><p>《木叶夜行｜父子篇》AI二创，感慨长大后走路的样子越来越像父亲，并询问哪对父子最像。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="278-他叫-AI-做一款打蟑螂的遊戲-場景就是他自己的房間.html"><div class="ph">I</div><div class="body"><h3>他叫 AI 做一款打蟑螂的遊戲，場景就是他自己的房間</h3><p>实况主Asmongold用Codex做出以自己房间为场景的打蟑螂游戏《Roach Raid》。</p><div class="meta"><span>2026-12-18</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="279-海贼王-路飞-VS-路奇.html"><div class="ph">I</div><div class="body"><h3>《海贼王｜路飞 VS 路奇》😂</h3><p>《海贼王｜路飞 VS 路奇》AI二创，对比上次路飞拼到站不起来与这次笑着开五档的重逢。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="280-他話還沒講完-AI-就直接插嘴-說他術語太多.html"><div class="ph">I</div><div class="body"><h3>他話還沒講完，AI 就直接插嘴，說他術語太多</h3><p>介绍Google的Gemini Live Duplex 1，可边看边听边讲，甚至主动插嘴纠错。</p><div class="meta"><span>2026-12-18</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="281-成功路上必需要過的三個劫.html"><div class="ph">I</div><div class="body"><h3>成功路上必需要過的三個劫</h3><p>帖子以“成功路上必须要过的三个劫”为题，属认知提升与强者思维类内容。</p><div class="meta"><span>2026-12-18</span><span>謝星辰</span></div></div><span class="badge">@jason_xie1</span></a><a class="strip" href="282-木叶夜行-战争序幕04.html"><div class="ph">I</div><div class="body"><h3>《木叶夜行｜战争序幕04》🌙</h3><p>《木叶夜行｜战争序幕04》AI二创，让自来也和大蛇丸再度同框，设想重选一次结局是否改变。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="283-睡前怪谈-今晚-影子值夜班.html"><div class="ph">I</div><div class="body"><h3>《睡前怪谈｜今晚，影子值夜班》🌙</h3><p>《睡前怪谈｜今晚，影子值夜班》讲小孩熟睡时墙上影子坐起，并提示留意床头娃娃的反转细节。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="284-留言-吊飾-我把規格和價格整理傳給你.html"><div class="ph">I</div><div class="body"><h3>留言「吊飾」，我把規格和價格整理傳給你。</h3><p>介绍宏达电随身AI吊饰VIVEE的规格、售价与实测表现，并对比Meta同类装置。</p><div class="meta"><span>2026-12-18</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="285-海贼王-白胡子-VS-赤犬.html"><div class="ph">I</div><div class="body"><h3>《海贼王｜白胡子 VS 赤犬》🔥</h3><p>《海贼王｜白胡子 VS 赤犬》AI二创，称这一拳是老爹替艾斯打的，并问全盛时期谁能站到最后。</p><div class="meta"><span>2026-12-18</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="286-攝影機要自動跟著人拍-原廠授權一台-800-美元-他乾脆自己做一套.html"><div class="ph">I</div><div class="body"><h3>攝影機要自動跟著人拍，原廠授權一台 800 美元，他乾脆自己做一套</h3><p>Jake Gosselin用Claude Code低成本自制摄影机自动追踪及教会影音工具，并免费开源。</p><div class="meta"><span>2026-12-17</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="287-木叶夜行-战争序幕03.html"><div class="ph">I</div><div class="body"><h3>《木叶夜行｜战争序幕03》🔥</h3><p>《木叶夜行｜战争序幕03》AI二创，以志乃出场勾起回忆，询问谁记得他第一次登场的样子。</p><div class="meta"><span>2026-12-17</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="288-宝可梦-甲贺忍蛙-VS-喷火龙.html"><div class="ph">I</div><div class="body"><h3>《宝可梦｜甲贺忍蛙 VS 喷火龙》💧🔥</h3><p>非官方二创的宝可梦对决短片，甲贺忍蛙对阵喷火龙，并质疑只看水克火属性判断胜负。</p><div class="meta"><span>2026-12-17</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="289-AI打戏-一棍劈开漫天火光.html"><div class="ph">I</div><div class="body"><h3>《AI打戏｜一棍劈开漫天火光》🔥</h3><p>Kling 4.5制作的AI国风打戏，突出长棍劈开漫天火光的瞬间与压迫感。</p><div class="meta"><span>2026-12-17</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="290-AI打戏-这一拳-画风都变了.html"><div class="ph">I</div><div class="body"><h3>《AI打戏｜这一拳，画风都变了》👊</h3><p>Kling 4.5制作的45秒AI打戏短片，两人对打中连画风都发生变化。</p><div class="meta"><span>2026-12-17</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="291-全公司只有一個人會修-Wi-Fi-經理把他開除了.html"><div class="ph">I</div><div class="body"><h3>全公司只有一個人會修 Wi-Fi，經理把他開除了。</h3><p>用Manus Creative Studio只重做AI短剧最后一镜，生成机甲、金龙、保镖三种结局。</p><div class="meta"><span>2026-12-17</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="292-火影忍者-小李-VS-我爱罗.html"><div class="ph">I</div><div class="body"><h3>《火影忍者｜小李 VS 我爱罗》🔥</h3><p>非官方AI二创重现《火影忍者》中忍考试小李对战我爱罗，唤起摘下负重的经典记忆。</p><div class="meta"><span>2026-12-17</span><span>GSKH</span></div></div><span class="badge">@gskh00799</span></a><a class="strip" href="293-這雙機器手會自己彈鋼琴-它學的是一段人彈琴的影片.html"><div class="ph">I</div><div class="body"><h3>這雙機器手會自己彈鋼琴，它學的是一段人彈琴的影片</h3><p>Persim Labs机器手通过观看人类影片学习弹钢琴等动作，示范影片获大量观看。</p><div class="meta"><span>2026-12-17</span><span>AI郵報</span></div></div><span class="badge">@aiposthub</span></a><a class="strip" href="294-Comment-YouTube-and-I-ll-send-you-the-full-guide.html"><div class="ph">I</div><div class="body"><h3>Comment “YouTube” and I’ll send you the full guide 👇</h3><p>帖子引导评论“YouTube”获取完整指南，主题为用Claude技能做YouTube。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="295-Comment-YouTube-and-I-ll-send-you-the-full-setup.html"><div class="ph">I</div><div class="body"><h3>Comment “YouTube” and I’ll send you the full setup 👇</h3><p>介绍可连接Claude到YouTube频道的免费YouTube agent技能组，共11项，可规划并撰写频道内容。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="296-Comment-Invest-and-I-ll-send-you-the-exact-setup.html"><div class="ph">I</div><div class="body"><h3>Comment “Invest” and I’ll send you the exact setup 👇</h3><p>帖子引导评论“Invest”获取具体设置，主题为用Claude进行投资。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="297-Comment-Human-and-I-ll-send-you-the-link.html"><div class="ph">I</div><div class="body"><h3>Comment “Human” and I’ll send you the link 👇</h3><p>帖子引导评论“Human”获取链接，主题涉及AI、Claude与humanize。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="298-Comment-Tricks-and-I-ll-send-you-the-full-guide.html"><div class="ph">I</div><div class="body"><h3>Comment “Tricks” and I’ll send you the full guide 👇</h3><p>帖子引导评论“Tricks”以获取完整指南，主题涉及AI、ChatGPT与secret codes。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="299-Comment-Upgrade-and-I-ll-send-you-the-link.html"><div class="ph">I</div><div class="body"><h3>Comment “Upgrade” and I’ll send you the link 👇</h3><p>帖子引导评论“Upgrade”以获取链接，主题涉及AI与Claude。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><a class="strip" href="300-Comment-Codes-and-I-ll-send-you-200-more.html"><div class="ph">I</div><div class="body"><h3>Comment “Codes” and I’ll send you 200 more 👇</h3><p>帖子引导评论“Codes”以再获取200个，主题涉及AI、Claude与secret codes。</p><div class="meta"><span>2026-12-17</span><span>Maverick Maltin | AI &amp; ChatGPT</span></div></div><span class="badge">@mavgpt</span></a><div class="pager"><a href="index.html">首页</a><a href="index.d059a4f8.p09.html" rel="prev">上一页</a><span>第 10 / 15 页</span><a href="index.d059a4f8.p11.html" rel="next">下一页</a></div>
+<footer>更新时间：2027-01-01 11:23 CST · 本站是 cherish 各追踪空间的静态同步镜像，含全文转写稿，待补的如实标注。<br>
+给 AI 读：<a href="../index.md">index.md</a> · <a href="../llms.txt">llms.txt</a> · <a href="../data.json">data.json</a></footer>
+</div></body></html>

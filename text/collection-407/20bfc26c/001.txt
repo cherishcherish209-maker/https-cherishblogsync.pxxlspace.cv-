@@ -1,0 +1,100 @@
+【来源：官方自动字幕（nIKf5-ULm8E.en-orig.json3），第1次尝试成功】
+[00:00] New Hermes Agent OS is absurd. There's a
+[00:03] ladder hiding inside Hermes, six steps
+[00:06] tall. Most people are still standing on
+[00:08] the bottom one. They type, it answers.
+[00:11] That's it. So what's waiting at the top?
+[00:13] Agent OS shows you, and it's absurd.
+[00:16] Today you'll find your level and your
+[00:18] next step. Stick around because near the
+[00:20] top, one AI builds a page and another
+[00:23] marks its homework.
+[00:25] First, two names. Hermes Agent is the
+[00:28] worker. It's an open source AI agent
+[00:30] from new research, and you give it jobs
+[00:32] in plain words. Agent OS is our own
+[00:35] dashboard that runs on your computer,
+[00:37] and you open it like a website. Hermes
+[00:40] is available inside Agent OS, and that's
+[00:42] what we're using in this video. Hermes
+[00:45] has been moving fast. Version 1.0
+[00:48] arrived on December 8th. Version 1.1
+[00:50] landed on December 23rd with new live
+[00:53] voice chat options and a goal mode that
+[00:55] runs up to 250 turns. So let's climb.
+[00:58] Level one is ask. You open a chat, type
+[01:01] a sentence, and press enter. You might
+[01:03] ask for a three-step plan to launch
+[01:05] something new. The trick is how you ask.
+[01:08] Say what the job is, who it's for, and
+[01:11] how long the answer should be.
+[01:12] Leave one out and you'll often get a
+[01:14] vague answer that could fit any business
+[01:16] on earth. So here's your first job. Take
+[01:19] the last thing you asked an AI, add who
+[01:21] it's for and how long you want it. Run
+[01:23] it again and compare the two. Level one
+[01:26] has a limit. In a fresh chat with
+[01:28] nothing saved, the AI only has your
+[01:30] sentence. You explain your work, you
+[01:33] carry the plan.
+[01:34] You're the glue. That gets tiring by
+[01:37] Thursday. So here's level two. See, the
+[01:39] Hermes desktop app lets you see the
+[01:41] worker's desk. You've got chats, agents,
+[01:44] a library, and routines for repeat jobs.
+[01:47] Each agent or bot can have its own role,
+[01:50] memory, and chat. So if the black window
+[01:53] with the blinking cursor scared you off,
+[01:55] start here. Give each part of your work
+[01:57] its own chat. One for
+[02:00] one for content, one for your launch. No
+[02:03] more scrolling forever to find that one
+[02:05] good answer from last week. But your
+[02:07] notes are still in another app.
+[02:09] Your news is somewhere else. The desk is
+[02:12] tidy and the building is empty. Right.
+[02:15] Level three is connect. This is where
+[02:17] Agent OS takes over. You land in mission
+[02:20] control with doors to every room.
+[02:22] That glowing button in the corner is
+[02:24] Apollo, which is Hermes with a voice.
+[02:27] You talk and it talks back. Ask what's
+[02:29] waiting or tell it to make a note. Your
+[02:32] notes live in the memory galaxy. They're
+[02:34] plain files on your computer. Hermes,
+[02:37] Apollo, and your agents all read them,
+[02:39] so you only write something down once.
+[02:41] So write 10 short notes. What you sell,
+[02:44] who it helps, what people always ask.
+[02:47] One idea in each. There's also Hermes
+[02:50] Oracle. It searches for the AI stories
+[02:52] people are talking about and gives each
+[02:54] one an angle you could use. If it can't
+[02:56] check something, it leaves a blank.
+[02:58] Quick pause before I show you the next
+[03:00] part. We've got a 30-day roadmap for
+[03:02] Hermes inside Agent OS, and it takes you
+[03:05] up one level at a time. The full Agent
+[03:08] OS zip file is inside the AI Profit
+[03:11] boardroom, ready to install with that
+[03:13] roadmap to go with it. You start with
+[03:15] asking better questions, then move on to
+[03:17] chats, notes, agents, and goals. There
+[03:20] are four coaching calls every week, so
+[03:22] if your notes won't connect or a goal
+[03:24] stalls, bring it to a call and get
+[03:26] unstuck. Link in the description or go
+[03:28] to aiprofitboardroom.com.
+[03:31] If you want the full process, the SOPs,
+[03:33] and over 100 AI use cases like this one,
+[03:36] join the AI Success Lab. It's our free
+[03:39] community. Links in the comments and
+[03:41] description. You'll get all the video
+[03:43] notes from this episode plus access to
+[03:45] the community. The AI Success Lab is a
+[03:48] place to learn how to use AI in your
+[03:50] work.
+[03:51] Open the notes beside you, try the job
+[03:53] for your level, and then move up when
+[03:55] you're ready. It's free to join, so come

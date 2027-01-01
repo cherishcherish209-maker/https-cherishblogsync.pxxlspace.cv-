@@ -1,0 +1,100 @@
+[03:57] and learn with us. Level four is team.
+[04:00] Five helpers, one job each. Scout
+[04:03] researches, writer drafts, builder makes
+[04:06] pages, helper replies to customers, and
+[04:08] checker reads each draft against your
+[04:10] notes before you see it. They can also
+[04:13] pass work along. In the test for this
+[04:15] video, we used Fernite, a made-up
+[04:17] software company. Scout saw that three
+[04:19] consultants kept asking if their clients
+[04:21] need an account and asked writer for a
+[04:23] friendly reply. Writer answered that
+[04:26] clients don't need one because they can
+[04:27] just open their private link. To start,
+[04:30] make just two agents, a writer and a
+[04:32] checker. One drafts and the other
+[04:35] catches mistakes.
+[04:36] Level five is autopilot. You set a
+[04:39] finish line and walk away. This is goal
+[04:41] mode. Tell it what finished looks like,
+[04:43] which facts it can use, and how long
+[04:45] each piece should be.
+[04:47] That lowers the chance it makes
+[04:48] something up. Still read it before you
+[04:50] use it. Now for the part I promised.
+[04:53] It's called Loop. One AI builds what you
+[04:56] describe. A second AI scores it out of
+[04:58] 100. If the score is too low, it goes
+[05:01] back with notes. We asked Loop for a
+[05:03] landing page about Fernite's client
+[05:05] reminders. One AI built it. The page was
+[05:08] tested in a browser, and a different
+[05:10] model gave it 98 out of 100 on the first
+[05:13] round. The whole run took under two
+[05:15] minutes. Why use a second AI?
+[05:18] Because the one who made something can
+[05:20] easily miss its own mistakes. People do
+[05:22] that too. So tell your checker what good
+[05:25] looks like. Does the button work? Does
+[05:27] it read well on a phone?
+[05:28] >> Is every claim in your notes? Maybe
+[05:30] you're thinking, what if it runs off and
+[05:32] does something I didn't want? That's
+[05:34] what the pipeline is for. You drop in a
+[05:36] messy idea. It sorts it, gives it a
+[05:39] name, and writes a plan.
+[05:40] Then it stops and waits. Nothing gets
+[05:43] built until you read the plan and press
+[05:45] approve. You can put small jobs on a
+[05:47] timer too, like a morning check or a
+[05:49] weekly review.
+[05:51] Run a job by hand a few times first.
+[05:53] Switch the timer on once you trust it.
+[05:55] Level six is run. At this level, you
+[05:58] stop thinking about agents and start
+[06:00] thinking about your business.
+[06:02] This is the agent stage. Two robots,
+[06:05] Jarvis and Apollo, walk on and give you
+[06:07] your morning briefing. Jarvis is the
+[06:09] calm one. Apollo thinks every piece of
+[06:12] news is about him.
+[06:13] They turn your notes into a little show
+[06:15] with what's open, what needs your yes,
+[06:18] and one thing to do today. So picture
+[06:20] your morning. You watch the briefing. A
+[06:22] customer question goes from scout to
+[06:24] writer.
+[06:25] A new idea goes into the pipeline. An
+[06:27] email runs as a goal while you're on a
+[06:29] call. Then you check the work and
+[06:31] decide. You don't need every room on day
+[06:34] one. Add the [clears throat] next one
+[06:35] when you catch yourself doing the same
+[06:36] job for the third time.
+[06:38] So what is Agent OS? It's our own system
+[06:41] that puts your AI tools on one screen.
+[06:44] It isn't made by news research. It's the
+[06:46] building, and Hermes is one of the
+[06:48] workers inside it. You can use Hermes
+[06:51] inside Agent OS along with your notes,
+[06:53] team, and goals. You go from typing to
+[06:56] deciding. There's a window right now
+[06:58] where most business owners haven't
+[07:00] figured this out yet, and that window
+[07:02] won't stay open forever.
+[07:03] Now's a good time to get ahead on
+[07:05] learning it. Inside the AI Profit
+[07:07] boardroom, the full Agent OS zip file is
+[07:10] ready to install with a 30-day roadmap.
+[07:13] Daily tutorials walk you through tools
+[07:15] like Hermes, one lesson at a time. Four
+[07:18] weekly coaching calls are where you ask
+[07:20] questions and get help when you're
+[07:22] stuck. The prompt library gives you
+[07:24] starting words for your own jobs.
+[07:26] The member map helps you find other
+[07:28] members. Link in the description or go
+[07:30] to aiprofitboardroom.com.
+[07:32] If you want the full process, the SOPs,
+[07:35] and over 100 AI use cases like this one,
