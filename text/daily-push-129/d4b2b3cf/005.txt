@@ -1,0 +1,100 @@
+[12:15] you can get top tier performance without
+[12:17] blowing up the compute budget, why is
+[12:19] Wall Street still throwing mountains of
+[12:21] money at pure speed rather than a
+[12:23] measured approach? That's a great
+[12:24] question
+[12:25] >> because Anthropic is publicly advocating
+[12:27] for a much slower safety first pace of
+[12:29] AI development, but the market doesn't
+[12:31] seem to care at all.
+[12:32] >> The divergence between stated safety
+[12:34] goals and market behavior is really
+[12:36] becoming the defining theme of the
+[12:38] industry right now.
+[12:39] >> Venture capital flows are pricing in
+[12:41] rapid unchecked capability gains. The
+[12:44] market doesn't just want AI to be
+[12:46] cheaper.
+[12:46] >> It wants it to be first.
+[12:47] >> Exactly. It demands the next massive
+[12:49] leap in artificial reasoning before a
+[12:51] competitor gets there. Anthropic is
+[12:53] trying to hold the line on safety, but
+[12:55] the financial incentive to ship faster
+[12:57] and break things is just overwhelming
+[12:59] the cautious voices.
+[13:00] >> And when you combine that relentless
+[13:02] push for faster tech with the shrinking
+[13:04] IT budgets and exhausted personnel we
+[13:07] talked about at the local level, you
+[13:09] create an incredibly porous environment,
+[13:11] >> very dangerous.
+[13:13] >> We are practically rolling out the red
+[13:14] carpet for hackers. The attack surface
+[13:17] in cyber security is expanding at just
+[13:19] an alarming rate. The tactics are
+[13:22] evolving just as fast as the defensive
+[13:24] technology. We are really looking at a
+[13:26] multiffront war here.
+[13:28] >> Like take the one password breach. One
+[13:31] password is a major password manager and
+[13:33] they just disclosed a breach. But it
+[13:35] wasn't some brute force technical hack
+[13:37] of their mainframe.
+[13:39] >> Right. The encrypted customer vaults
+[13:40] were actually entirely safe.
+[13:42] >> Safe. Instead, an attacker used a fake
+[13:45] recruiter's coding exercise to trick a
+[13:47] one password developer.
+[13:48] >> Social engineering.
+[13:50] >> Yeah.
+[13:50] They compromised the developer machine
+[13:52] and stole a token to pull customer
+[13:55] account records. It's like it's like
+[13:58] spending millions of dollars on a
+[13:59] state-of-the-art bank vault door, but
+[14:01] the bank robber just creates a fake
+[14:03] LinkedIn profile, messages the bank
+[14:05] manager asking for a resume review and
+[14:08] hides the vault combination, stealing
+[14:09] malware inside the PDF attachment.
+[14:11] >> That's exactly it. Social engineering
+[14:14] completely bypasses the cryptographic
+[14:16] locks.
+[14:16] >> It's wild. But you know, the
+[14:18] infrastructure side is just as
+[14:19] vulnerable right now, too.
+[14:21] >> True. Look at the news out of Mel. They
+[14:23] just confirmed that hackers are actively
+[14:25] exploiting eight different flaws in
+[14:27] their My Collab and My Voice business
+[14:28] platforms.
+[14:29] >> Eight flaws.
+[14:31] >> The briefing calls these remote code
+[14:33] execution bugs. Essentially, that means
+[14:35] someone on the other side of the planet
+[14:37] can bypass the login screen entirely and
+[14:39] run their own commands directly on your
+[14:41] server.
+[14:42] >> That is the exact mechanism.
+[14:43] >> They don't even need a password.
+[14:45] >> Jeez. They just send a specially crafted
+[14:48] message that the server misinterprets as
+[14:50] a system command. Since these Mel
+[14:52] platforms are the foundational
+[14:54] communication networks for countless
+[14:56] businesses, hospitals, and schools,
+[14:59] >> a remote code execution flaw gives
+[15:01] attackers instant, deep access to
+[15:03] internal networks.
+[15:05] >> Exactly.
+[15:06] >> And the hits just keep coming. This
+[15:08] week, CISA, the Federal Cyber Security
+[15:10] and Infrastructure Security Agency,
+[15:12] added 21 new vulnerabilities to its
+[15:15] known exploited vulnerabilities catalog.
+[15:17] >> 21 in one week.
+[15:19] >> We are talking about critical actively
+[15:21] exploited flaws in software like Ping
+[15:23] AM, Barracuda ESG and Drupal.

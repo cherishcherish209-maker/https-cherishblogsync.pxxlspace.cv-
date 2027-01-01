@@ -1,0 +1,100 @@
+[02:53] metric for whether tensions with Iran
+[02:55] will dramatically escalate or if they'll
+[02:58] begin to cool.
+[02:59] >> And that matters for the whole chain.
+[03:01] >> Huge. That level of regional stability
+[03:03] dictates oil prices, global markets, and
+[03:06] ultimately, you know, the supply chains
+[03:07] that literally feed the entire
+[03:09] technology sector.
+[03:10] >> Okay, hold on though.
+[03:12] >> I need to push back on something here
+[03:13] before we move further down the chain.
+[03:15] >> Sure, go ahead.
+[03:16] >> I can see how European regulation and
+[03:18] Middle Eastern supply chains matter to
+[03:20] big tech obviously. But I am kind of
+[03:23] stuck on this Bank of Japan news,
+[03:24] >> the interest rate hike.
+[03:26] >> Yeah. Why does a quarter point rate hike
+[03:28] in Tokyo shake up the global tech world?
+[03:31] Like it's like finding out the landlord
+[03:33] just quietly raised the rent on the
+[03:34] factory where all the AI parts are made.
+[03:36] >> That's actually a great way to put it.
+[03:38] >> But really, why is a Silicon Valley AI
+[03:40] company borrowing in yen in the first
+[03:42] place? That just sounds like a massive
+[03:45] unnecessary risk.
+[03:46] >> I know it sounds super counterintuitive,
+[03:48] but it all comes down to this financial
+[03:50] mechanism called the carry trade. Okay,
+[03:52] >> building artificial intelligence
+[03:54] infrastructure, the chips, the sprawling
+[03:56] data centers, those immense energy
+[03:58] grids, it requires billions of dollars
+[04:00] in upfront capital,
+[04:01] >> right? It's not cheap.
+[04:02] >> Not at all. And for decades, the Bank of
+[04:04] Japan kept interest rates at basically
+[04:06] zero.
+[04:07] >> Oh, wow.
+[04:08] >> So massive global tech expansions were
+[04:10] financed by borrowing yen for almost
+[04:12] nothing. They'd convert that cheap money
+[04:14] into US dollars and use it to buy Nvidia
+[04:16] chips and build server farms.
+[04:18] >> Oh, I see. So when the Bank of Japan
+[04:21] suddenly hikes that rate to a 30-year
+[04:23] high, that entire financial foundation
+[04:26] just sort of shakes.
+[04:27] >> Exactly. The era of basically free money
+[04:29] just evaporated.
+[04:31] >> So the math fundamentally changes
+[04:33] >> overnight. The cost of capital for
+[04:35] chipmakers and AI developers spikes. It
+[04:37] is this macrolevel tremor that hits the
+[04:39] absolute bedrock of Silicon Valley.
+[04:41] >> Man, so if money is suddenly this
+[04:43] expensive to borrow, the companies
+[04:45] building the hardware have absolutely
+[04:47] zero margin for error.
+[04:48] >> None. which makes what just happened at
+[04:50] Nvidia genuinely terrifying. I mean,
+[04:53] they are the undisputed engine of the
+[04:55] entire AI boom.
+[04:56] >> Yeah, without question.
+[04:57] >> But their board just revealed to a US
+[04:58] senator that their CEO, Jensen Wong,
+[05:01] actually briefly resigned,
+[05:03] >> which is wild to even think about.
+[05:05] >> The board went into a total panic
+[05:07] because they realized they had zero
+[05:09] succession plan. Like none at all.
+[05:12] >> They scrambled hard.
+[05:13] >> Yeah. They literally spoke with Trump
+[05:15] administration officials the very next
+[05:17] day and somehow managed to reinstate him
+[05:19] within days.
+[05:20] >> Right.
+[05:20] >> But to realize the most important
+[05:23] company in the AI supply chain basically
+[05:25] has no spare tire and no map if the
+[05:27] driver steps out, that is wild.
+[05:30] >> It really exposes a vulnerability we
+[05:33] just rarely consider. I mean, the
+[05:34] assumption is always that these trillion
+[05:37] dollar tech giants are impenetrable,
+[05:39] perfectly oiled machines, right?
+[05:41] >> Yeah. They have a plan for everything.
+[05:43] >> Exactly. But Nvidia's uniquely thin
+[05:46] leadership bench isn't just corporate
+[05:47] gossip anymore.
+[05:48] >> No, it's much bigger than that.
+[05:50] >> Because of their near monopoly on the
+[05:51] hardware that powers artificial
+[05:53] intelligence, lawmakers are now actually
+[05:55] viewing this as a severe vulnerability
+[05:57] in critical national infrastructure.
+[05:59] >> Wow.
+[06:00] >> Yeah. If Nvidia stalls because of some
